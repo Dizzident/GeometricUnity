@@ -7,7 +7,7 @@
 
 > Additional revision note (March 8, 2026, third completion pass): items 5–8 of the blocker-priority list were audited against the full manuscript before any new text was added. That audit found that augmented torsion, the Shiab family, the functional-analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the minimal GU v1 data model, and the lowering/reproducibility contract already appear later in the document as branch-level completions. The present pass therefore does not pretend those layers were absent; instead it reconciles the early summaries and blocker tables with the stronger later chapters, adds a standalone theorem-and-proof program chapter, and records which residual obligations are now strengthening obligations rather than blocker-level gaps.
 
-> Additional revision note (March 8, 2026, fourth completion pass): the document now includes a standalone Branch Choice Register, a consolidated Appendix D proof-obligation appendix, a standalone Appendix F variational/PDE workbook, and a standalone Appendix H simulation benchmark suite. Early placeholder references to these artifacts have been retired or rewritten so that the manuscript consistently treats them as present branch-governance and verification instruments rather than future placeholders.
+> Additional revision note (March 8, 2026, fourth completion pass): the document now includes a standalone Branch Choice Register, a consolidated Appendix D proof-obligation appendix, a standalone Appendix F variational/PDE workbook, and a standalone Appendix H simulation benchmark suite. Early placeholder references to these artifacts have been retired or rewritten so that the manuscript consistently treats them as present branch-governance and verification instruments rather than future placeholders. The same pass now closes the remaining Wave 1 governance work by making the theorem-program status rules, mandatory demotions, and status-normalization filter explicit.
 
 
 ---
@@ -5787,7 +5787,7 @@ That rule is the minimum needed to keep the completion document honest about the
 
 ### 31. Theorem and Proof Program
 
-This chapter is now written as a standalone proof program for the branch-closed completion layer. It does **not** claim that all desired theorems are already proved. It does fix the proof architecture, the admissible support levels, the order in which theorems may depend on one another, and the exact residual obligations still separating branch-local closure from full branch-independent closure.
+This chapter is now written as a standalone proof program for the branch-closed completion layer. It also serves as the document-wide status-normalization authority for what counts as a blocker, what counts as a strengthening obligation, and what may be cited as completed branch support. It does **not** claim that all desired theorems are already proved. It does fix the proof architecture, the admissible support levels, the order in which theorems may depend on one another, and the exact residual obligations still separating branch-local closure from full branch-independent closure.
 
 ### 31.1 Governing rule
 
@@ -5880,7 +5880,18 @@ The following demotions are now mandatory.
 3. No simulation claim may be called validation unless the exact lowering map, artifact schema, and reproducibility contract are all attached.
 4. No variational identity may be cited as proved unless the regularity and boundary hypotheses required by IA-F1 and IA-F2 are named locally.
 
-### 31.6 Residual strengthening obligations
+### 31.6 Status-normalization pass now adopted
+
+Wave 1 is now completed by an explicit status-normalization rule. From this point onward, every unresolved item named elsewhere in the manuscript must be read through the following normalization filter before it is counted as a blocker.
+
+1. If the manuscript already contains a typed branch-local object, theorem target, workbook, register, or executable validation instrument for the item, then the item is **not** to be described as absent. It must instead be labeled either **branch-complete**, **partially consolidated**, or **strengthening obligation**.
+2. If the manuscript contains only a disciplined placeholder with typed obligations and no active branch realization, the item remains an **open blocker**.
+3. If the manuscript contains a phenomenological interpretation without a completed extraction theorem, the interpretation is **not** to be promoted beyond mapping status.
+4. If an early roadmap table, blocker list, or outline sentence conflicts with a later completed branch chapter or appendix, the later completed branch chapter or appendix governs.
+
+Under this rule, older references that still speak of augmented torsion, the Shiab family, the Sobolev analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the Minimal GU v1 data model, the lowering contract, Appendix D, Appendix F, or Appendix H as if they were wholly missing are now superseded. They are present in branch-level or appendix-level form and may be criticized only for residual nonuniqueness, branch dependence, proof consolidation gaps, or missing branch-independent strengthening theorems.
+
+### 31.7 Residual strengthening obligations
 
 The theorem program leaves the following items explicitly open as strengthening obligations rather than blocker-level absences:
 
@@ -5891,7 +5902,7 @@ The theorem program leaves the following items explicitly open as strengthening 
 - branch-independent recovery theorems connecting native fields on \(Y\) to observed fields on \(X\);
 - quantitative phenomenological extraction beyond structural prediction records.
 
-### 31.7 Interpretation rule
+### 31.8 Interpretation rule
 
 From this point onward, the theorem-and-proof program should be read as follows: the manuscript now has enough closure to support branch-local mathematics, controlled deformation analysis, typed prediction records, and auditable lowering into executable artifacts; it does **not** yet have enough branch-independent closure to treat the stronger physical identifications as established theorems.
 
