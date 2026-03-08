@@ -11,6 +11,8 @@
 
 > Additional revision note (March 8, 2026, fifth completion pass): the remaining Wave 2 items are now completed at the document level. The manuscript now includes an explicit observed-sector recovery program, a standalone Appendix G computational specification, and a standalone Appendix I observational comparison template suite; distributed linearization and deformation material is now formally recognized as consolidated through the theorem program, the deformation chapter, and the variational/PDE workbook. Earlier placeholder language describing those items as pending has been retired or rewritten so the manuscript consistently treats them as present branch-local execution and empirical-contact infrastructure while preserving the genuinely open branch-independence and quantitative-validation problems.
 
+> Additional revision note (March 8, 2026, sixth completion pass): the Wave 3 strengthening layer is now completed in document form. The manuscript now includes an explicit canonicity-strengthening program, a typed physical-identification gate, a prediction-to-test matrix discipline attached to the prediction registry, and a standalone PDE well-posedness program for the active bosonic branch. A dedicated **Research Gap** section now isolates the remaining nontrivial frontier as branch-independence, full PDE/stability proofs, and quantitative confrontation with external observations. Earlier wording that treated these Wave 3 instruments as merely planned is now superseded; what remains open are the actual proofs, uniqueness results, and empirical validations, not the document-level governance or program structure.
+
 
 ---
 
@@ -5891,26 +5893,40 @@ Wave 1 is now completed by an explicit status-normalization rule. From this poin
 3. If the manuscript contains a phenomenological interpretation without a completed extraction theorem, the interpretation is **not** to be promoted beyond mapping status.
 4. If an early roadmap table, blocker list, or outline sentence conflicts with a later completed branch chapter or appendix, the later completed branch chapter or appendix governs.
 
-Under this rule, older references that still speak of augmented torsion, the Shiab family, the Sobolev analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the Minimal GU v1 data model, the lowering contract, the observed-sector recovery program, Appendix D, Appendix F, Appendix G, Appendix H, or Appendix I as if they were wholly missing are now superseded. They are present in branch-level or appendix-level form and may be criticized only for residual nonuniqueness, branch dependence, proof consolidation gaps, or missing branch-independent strengthening theorems.
+Under this rule, older references that still speak of augmented torsion, the Shiab family, the Sobolev analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the Minimal GU v1 data model, the lowering contract, the observed-sector recovery program, the canonicity-strengthening program, the typed physical-identification gate, the prediction-to-test matrix, the PDE well-posedness program, Appendix D, Appendix F, Appendix G, Appendix H, or Appendix I as if they were wholly missing are now superseded. They are present in branch-level or appendix-level form and may be criticized only for residual nonuniqueness, branch dependence, proof consolidation gaps, missing uniqueness/recovery theorems, or absent quantitative validation.
+
 
 ### 31.7 Residual strengthening obligations
 
-The theorem program leaves the following items explicitly open as strengthening obligations rather than blocker-level absences:
+With Wave 3 completed in document form, the manuscript now distinguishes sharply between **programmatic strengthening instruments that are present** and **mathematical/empirical results that remain open**. The following items are no longer to be described as missing document components: the canonicity-strengthening program, the typed physical-identification gate, the prediction-to-test matrix discipline, and the PDE well-posedness program. What remains open is the substantive content those instruments are meant to organize.
+
+The residual strengthening obligations are therefore now read in two layers.
+
+**Layer A — completed strengthening instruments.**
+The manuscript now contains explicit sections fixing:
+
+- the canonicity questions for branch-selected data and the admissible routes by which a branch choice could be retired or made intrinsic;
+- the physical-identification gate separating structural extraction from physical interpretation;
+- the prediction-to-test matrix that binds every prediction claim to theorem dependencies, branch manifests, observable maps, comparison assets, and falsifiers;
+- the PDE well-posedness program specifying the exact classification, gauge, solution-notion, and numerical-legitimacy questions that must be answered before solver output can be promoted beyond heuristic evidence.
+
+**Layer B — still-open substantive obligations.**
+Even with those instruments present, the following remain open as actual strengthening targets rather than blocker-level absences:
 
 - classification or uniqueness of admissible Shiab operators;
 - intrinsic or canonical selection of the augmented-torsion extractor;
-- branch-independence of observed-field extraction projectors;
-- full PDE classification and well-posedness of the second-order bosonic branch;
+- branch-independence of observed-field extraction projectors and recovery maps;
+- full PDE classification, well-posedness, and stability of the second-order bosonic branch beyond the presently stated program;
 - branch-independent recovery theorems connecting native fields on \(Y\) to observed fields on \(X\);
-- quantitative phenomenological extraction beyond structural prediction records.
+- quantitative phenomenological extraction and confrontation with external observations beyond typed prediction records and comparison templates.
 
 ### 31.8 Interpretation rule
 
-From this point onward, the theorem-and-proof program should be read as follows: the manuscript now has enough closure to support branch-local mathematics, controlled deformation analysis, typed prediction records, and auditable lowering into executable artifacts; it does **not** yet have enough branch-independent closure to treat the stronger physical identifications as established theorems.
+From this point onward, the theorem-and-proof program should be read as follows: the manuscript now has enough closure to support branch-local mathematics, controlled deformation analysis, typed prediction records, auditable lowering into executable artifacts, explicit canonicity-governance rules, and a disciplined separation between structural extraction and physical interpretation; it does **not** yet have enough branch-independent closure to treat the stronger physical identifications as established theorems.
 
 ### 31.9 Observed-sector recovery program now adopted
 
-Wave 2 is completed at the structural-recovery layer by fixing an explicit observed-sector recovery program for the active manuscript branch. This program does **not** claim branch-independent recovery of Einstein, Yang--Mills, Dirac, Higgs-, Yukawa-, or family-level physics. It instead fixes the minimum typed chain by which native branch-local data on \(Y\) may be converted into disciplined structural outputs on \(X\).
+Wave 2 is completed at the structural-recovery layer by fixing an explicit observed-sector recovery program for the active manuscript branch. This program does **not** claim branch-independent recovery of Einstein--Yang--Mills, Dirac, Higgs-, Yukawa-, or family-level physics. It instead fixes the minimum typed chain by which native branch-local data on \(Y\) may be converted into disciplined structural outputs on \(X\).
 
 The recovery program is organized into four gates.
 
@@ -5930,6 +5946,116 @@ The terminology of later chapters is now normalized accordingly. When the manusc
 - **branch-independent recovery**, only if the relevant uniqueness and invariance theorems are actually proved.
 
 Older prose that appears to slide directly from extraction to physical identification is superseded by this rule.
+
+### 31.11 Canonicity strengthening program now adopted
+
+Wave 3 begins by making the canonicity problem explicit rather than leaving it diffused across branch notes. The manuscript now treats canonicity as a governed strengthening program with named targets, admissible retirement conditions, and a formal distinction between *branch-selected usability* and *branch-independent necessity*.
+
+The canonicity-strengthening program is organized by branch-sensitive object class.
+
+1. **Affine-origin and distinguished-connection data.** The branch choice for \(A_0\) remains usable as active branch data, but it may be retired from the Branch Choice Register only by proving intrinsic construction, uniqueness up to declared equivalence, or invariance of all downstream observables under the admissible \(A_0\)-family.
+2. **Augmented-torsion extractor.** The corrected augmented torsion branch is admissible for the active program, but canonicity requires either a universal characterization theorem, uniqueness in the admissible class, or a proof that all admissible choices induce the same branch-local dynamics and observed outputs under the declared comparison relation.
+3. **Shiab family.** The active operator branch \(\Sigma_{\mathrm{mc}}\) is executable, but may be called canonical only after classification of admissible Shiab operators, uniqueness in the relevant symbol/adjoint class, or invariance of the quantities cited later in the prediction and comparison layers.
+4. **Observation and extraction projectors.** Any projector or descent rule used to build observed outputs must remain in the Branch Choice Register unless branch-independence of the recovered structural content is actually proved.
+5. **Analytic completion and regularity regime.** The default Sobolev branch remains the active analytic branch. It becomes canonical only if branch-comparison theorems show invariance of the cited variational identities, linearization package, and admissible numerical outputs across the declared comparison class.
+
+For every branch-selected item, the strengthening program now requires a **canonicity docket** containing: the object class, equivalence relation, active branch representative, theorems already proved, the exact statement of the desired invariance or uniqueness result, and the downstream claims that remain branch-scoped until the docket is closed.
+
+Under this program, “noncanonical” no longer means “unusable.” It means only that the object remains tracked in the Branch Choice Register and cannot be used to support branch-independent claims.
+
+### 31.12 Typed physical-identification gate now adopted
+
+Wave 3 next fixes an explicit physical-identification gate. This gate governs every passage from a structural object already extracted on \(X\) to any language suggestive of Einstein, Yang--Mills, Dirac, Higgs, Yukawa, charge, family, or other observed-physics interpretation.
+
+A physical identification is now admissible only if all of the following fields are present locally in the manuscript or in the associated registry entry:
+
+1. **formal source object** on \(Y\) or \(X\), named with branch manifest;
+2. **observation/extraction map** carrying the source into the claimed observed object;
+3. **support status**, identifying whether the claim is a theorem, deferred theorem target, structural extraction only, phenomenological mapping, postdiction target, or speculative interpretation;
+4. **approximation status**, identifying what idealizations, truncations, symmetry restrictions, low-energy reductions, or regime assumptions are being used;
+5. **comparison target**, naming the observable, dataset class, benchmark, or external phenomenon to which the claim would eventually be confronted;
+6. **falsifier**, naming what would count as failure of the identification.
+
+If any of these six fields are absent, the statement must be demoted at least one tier in the claim-status ledger. In particular, a structural recovery statement cannot be promoted to a physical derivation merely because it resembles a known field equation, representation, or coupling pattern.
+
+This gate now governs the physical dictionary, prediction registry, observational templates, benchmark captions, and all later prose that uses the language of “recovery,” “identification,” or “comparison with known physics.”
+
+### 31.13 Prediction registry now lowered into a typed test matrix
+
+The prediction registry is now strengthened by an explicit typed test matrix. The purpose of the matrix is to prevent the later validation layers from treating structurally extracted outputs, branch-local numerical surrogates, and comparison-ready quantitative claims as if they were all the same kind of evidence.
+
+Each prediction or comparison-facing record must now carry, at minimum, the following columns.
+
+| Field | Required content |
+|---|---|
+| Test ID | Stable identifier tied to the prediction registry and artifact schema. |
+| Claim class | Exact structural consequence, approximate structural surrogate, postdiction target, or speculative interpretation. |
+| Formal source | The governing theorem, proof obligation, or branch-local residual from which the test claim originates. |
+| Branch manifest | The branch choices inherited from the Branch Choice Register. |
+| Observable map | The extraction, projection, descent, or numerical readout used to produce the reported quantity. |
+| Theorem dependency status | Proved, branch-complete but unproved, deferred, or open. |
+| Numerical dependency status | Manufactured-solution only, benchmark-ready, exploratory simulation only, or comparison-ready. |
+| External comparison asset | Dataset family, literature benchmark, or observational source class, if any. |
+| Falsifier | Explicit failure criterion for the claim. |
+| Artifact linkage | The emitted schema objects, benchmark runs, or notebook/report artifacts carrying the test evidence. |
+
+The matrix induces four mandatory reading rules.
+
+1. A record with open theorem dependencies may be used for planning or heuristic simulation, but not for theorem-level physical support.
+2. A record with no external comparison asset remains internal even if numerically stable.
+3. A record with no falsifier is not a valid prediction record.
+4. A record whose branch manifest is incomplete is not admissible as reproducible evidence.
+
+Under this rule, the prediction registry is no longer a simple list of hoped-for consequences. It is a typed bridge between theorem status, branch governance, executable artifacts, and eventual empirical confrontation.
+
+### 31.14 PDE well-posedness program now adopted
+
+Wave 3 is completed on the analytic-strengthening side by a dedicated PDE well-posedness program for the active bosonic branch. This program does **not** claim that the second-order system is already proved elliptic, hyperbolic, parabolic, mixed-type, or well-posed under the full set of intended boundary conditions. It does make the admissible questions, solution notions, and numerical demotions explicit.
+
+The PDE well-posedness program is organized into six tasks.
+
+1. **Principal-operator classification.** Determine the principal symbol and type of the active second-order bosonic branch after all branch choices, gauge conditions, and constraint splittings are fixed.
+2. **Gauge and constraint management.** Separate genuine evolution variables from gauge directions and constraints; specify what gauge-fixing or constrained formulation is required before numerical claims are interpretable.
+3. **Solution notion.** State whether the intended local theory is classical, weak, mild, variational, distributional, or mixed, and under what regularity assumptions on data and coefficients.
+4. **Local well-posedness target.** Formulate the exact existence, uniqueness, and continuous-dependence theorem sought on the active analytic branch.
+5. **Boundary and domain regime.** Specify the admissible domain class, boundary data, compatibility conditions, and any geometric restrictions required for the target theorem.
+6. **Numerical legitimacy filter.** State what kinds of solver output count only as diagnostics, what counts as manufactured-solution support, and what would count as evidence relevant to the target PDE theorem.
+
+Until these six tasks are resolved by actual proofs or narrower branch restrictions, solver outputs from the second-order bosonic branch must be read through a demotion filter:
+
+- they may count as **diagnostic numerical artifacts** when they test consistency of the lowering and residual machinery;
+- they may count as **benchmark artifacts** when they reproduce manufactured solutions or controlled branch-local reference problems;
+- they may **not** count as mathematical evidence of well-posedness or as physical validation by themselves.
+
+This program now governs all later mentions of stability, convergence, solver correctness, and numerical evidence.
+
+### 31.15 Consequence for Wave 3 status
+
+Wave 3 is now complete at the document-governance level. The next remaining work is no longer to add the strengthening instruments themselves, but to discharge the strongest substantive tasks they isolate. Accordingly, any earlier wording that treated canonicity governance, physical-identification discipline, the prediction-to-test matrix, or the PDE well-posedness program as future placeholders is now superseded. They are present and controlling. What remains open are the proofs, classifications, comparison theorems, and external validations named by those instruments.
+
+## Research Gap
+
+The manuscript now has enough structure to separate ordinary completion work from the actual frontier. The **research gap** is the residual set of questions that cannot be honestly closed by document reorganization, governance tightening, theorem-list consolidation, or branch-local artifact design alone. These are the points where new mathematics, new comparison theorems, or new empirical work are genuinely required.
+
+### RG.1 Branch-independence and canonicity
+
+The first research gap is the transition from branch-explicit closure to branch-independent closure. The document now fixes active branches for \(A_0\), augmented torsion, Shiab operators, extraction projectors, and analytic regularity, but it does not yet prove that these choices are unique, intrinsic, or invariant in the sense required for theory-level claims. Closing this gap requires classification, uniqueness, or invariance theorems rather than additional editorial normalization.
+
+### RG.2 Recovery theorems beyond branch-local extraction
+
+The second research gap is the move from branch-local structural recovery to branch-independent recovery of observed sectors. The document now has typed extraction chains and physical-identification gates, but it does not yet prove that the extracted gravitational, gauge-like, fermionic, scalar-like, charge-like, or family-like structures are uniquely determined by the theory rather than by the active branch. This requires real recovery theorems, not better language discipline.
+
+### RG.3 Full PDE classification, well-posedness, and stability
+
+The third research gap is the actual analytic closure of the second-order bosonic system and any richer coupled branches. The document now contains a PDE well-posedness program, variational legality discipline, and benchmark-aware solver demotions, but it does not yet prove local or global well-posedness, stability, or the exact type of the full system under the desired gauges and boundary conditions. Those are mathematical results still to be obtained.
+
+### RG.4 Quantitative confrontation with external observations
+
+The fourth research gap is empirical rather than merely structural. The manuscript now contains observational comparison templates, falsification rules, and a typed test matrix, but it still lacks quantitative results showing that a stabilized branch reproduces or predicts external observations with acceptable error bars, robustness, and branch transparency. This gap cannot be closed by registry work alone; it requires actual datasets, simulations, calibrations, and comparison procedures.
+
+### RG.5 Why these remain the frontier
+
+Everything above this point in the document can now be read as support infrastructure for these four frontier classes. Once the manuscript is branch-typed, theorem-audited, variationally disciplined, computationally lowered, benchmarked, and comparison-ready, the limiting factors are no longer editorial coherence or missing registries. They are the unresolved uniqueness theorems, recovery theorems, analytic proofs, and quantitative validations that would be needed to promote the active branch from a disciplined executable program to a genuinely verified theory fragment.
 
 ### 32. Ambiguity Register
 
@@ -6046,7 +6172,7 @@ Fourth, lower the stabilized branch into computable objects, discrete residual s
 
 This register should be read as a **completion-program instrument**, not as an indictment of the draft. The draft itself states that it is stitched together from heterogeneous sources, contains notation and methodological drift, and is expected to contain missing components and unresolved issues; the completion document’s purpose is precisely to expose those missing derivations, undefined objects, hidden assumptions, ambiguities, and computational prerequisites without silently repairing them.  
 
-I can turn this into a stricter appendix format next, with IDs like **OP.8.1**, **OP.17.3**, status tags such as **[UNPROVED] [AMBIGUOUS] [SIM-DEPENDENT]**, and a final column for **dependencies / owner chapter / completion criterion**.
+The open problems register should now be read together with the Branch Choice Register, the theorem-and-proof program, and the Research Gap section: the register inventories unresolved work broadly, while the Research Gap isolates the subset that still requires new mathematics or empirical validation rather than additional document-level completion.
 
 
 ## Completion Audit Addendum — Priority Items 5–8
