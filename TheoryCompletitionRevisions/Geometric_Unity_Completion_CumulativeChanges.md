@@ -12736,6 +12736,340 @@ The Minimal GU v1 data model is considered complete only if the following hold s
 If any of these fail, the implementation blueprint remains only partially executable.
 
 
+
+## Minimal GU v1 Artifact Schema and Reproducibility Contract
+
+This section fixes the persisted-run contract for Minimal GU v1. Its purpose is to make every admitted numerical or symbolic result replayable, comparable, and auditable across backends. The artifact schema is not a convenience layer; it is part of the scientific claim. A run that cannot be reconstructed from its artifact package does not count as a validation-grade result.
+
+### 1. Contract goals
+
+The artifact and reproducibility contract is governed by six requirements.
+
+1. **Identity**: every artifact package must identify the exact branch, code revision, numerical backend, and source-equation revision that produced it.
+2. **Completeness**: the package must contain enough data to re-evaluate declared residuals, validation checks, and extracted observables without guessing hidden settings.
+3. **Semantic stability**: artifact keys and meanings must remain stable across backends and software versions, with explicit migration records when changes occur.
+4. **Deterministic replay**: for deterministic branches, a replay run from the artifact package must reproduce the same logical outputs up to declared numeric tolerances.
+5. **Controlled non-determinism**: if randomness, asynchronous reduction order, or non-deterministic hardware paths are used, the package must declare them and specify the admissible replay envelope.
+6. **Failure preservation**: failed runs, invalid comparisons, and branch-breaking outcomes are first-class artifacts and must not be discarded.
+
+### 2. Canonical artifact package
+
+Every admitted Minimal GU v1 run must serialize a canonical artifact package
+\[
+\mathfrak P_{\mathrm{run}}
+=
+(\mathfrak M_{\mathrm{branch}},
+ \mathfrak M_{\mathrm{geometry}},
+ \mathfrak M_{\mathrm{runtime}},
+ \mathfrak S_{\mathrm{initial}},
+ \mathfrak S_{\mathrm{final}},
+ \mathfrak S_{\mathrm{derived}},
+ \mathfrak R,
+ \mathfrak L,
+ \mathfrak O,
+ \mathfrak V,
+ \mathfrak H),
+\]
+where:
+
+- \(\mathfrak M_{\mathrm{branch}}\) is the branch manifest;
+- \(\mathfrak M_{\mathrm{geometry}}\) is the geometry / discretization manifest;
+- \(\mathfrak M_{\mathrm{runtime}}\) is the runtime environment manifest;
+- \(\mathfrak S_{\mathrm{initial}}\) is the initial discrete state;
+- \(\mathfrak S_{\mathrm{final}}\) is the final or sampled terminal state;
+- \(\mathfrak S_{\mathrm{derived}}\) is the selected derived-state bundle;
+- \(\mathfrak R\) is the residual bundle;
+- \(\mathfrak L\) is the optional linearization bundle;
+- \(\mathfrak O\) is the observed-state / observable bundle;
+- \(\mathfrak V\) is the validation bundle;
+- \(\mathfrak H\) is the integrity and provenance hash bundle.
+
+A package may contain additional debugging or performance artifacts, but none of the above objects may be omitted from a validation-grade run.
+
+### 3. Required top-level schema
+
+The minimal top-level persisted schema is:
+
+```yaml
+ArtifactBundle:
+  schemaVersion: string
+  artifactId: string
+  createdAtUtc: string
+  branchManifestRef: string
+  geometryManifestRef: string
+  runtimeManifestRef: string
+  initialStateRef: string
+  finalStateRef: string
+  derivedStateRefs: [string]
+  residualBundleRef: string
+  linearizationBundleRef: string | null
+  observedStateRef: string | null
+  validationBundleRef: string
+  integrityBundleRef: string
+  replayContractRef: string
+  migrationHistory: [string]
+```
+
+This top-level object is branch-stable. Backends may add private caches, but the public package must preserve these keys and their meanings.
+
+### 4. Required manifests
+
+#### 4.1 Branch manifest payload
+
+The branch manifest must include at least:
+
+- semantic branch identifier;
+- branch tuple for observerse, chimeric realization, principal-bundle closure, distinguished connection, augmented torsion, Shiab, analytic branch, observable extraction branch, and validation branch;
+- normalization, signature, and unit conventions;
+- source-document references and hashes;
+- compatibility constraints and forbidden substitutions;
+- declared proof obligations still open;
+- admissible validation records for this branch.
+
+#### 4.2 Geometry manifest payload
+
+The geometry manifest must include:
+
+- mesh, atlas, or basis descriptor;
+- patch and overlap metadata;
+- quadrature rules;
+- derivative / projection operators by identifier;
+- boundary tagging;
+- refinement level and lineage;
+- symbol-sampling sets used for operator diagnostics.
+
+#### 4.3 Runtime manifest payload
+
+The runtime manifest must include:
+
+- code revision;
+- build configuration;
+- backend type and backend version;
+- hardware profile;
+- solver implementation identifier;
+- deterministic / non-deterministic execution flags;
+- random seeds if any;
+- floating-point mode and precision;
+- parallel-reduction policy where relevant.
+
+### 5. State serialization rules
+
+#### 5.1 Initial and final state rules
+
+Both initial and final state objects must serialize:
+
+- field tensors with names, signatures, geometry bindings, and data buffers;
+- optional gauge-fixing, multiplier, or boundary auxiliary blocks;
+- units / normalization metadata where declared;
+- provenance metadata linking the state to the generating manifest and solver stage.
+
+#### 5.2 Derived-state rules
+
+A derived-state snapshot must record:
+
+- exact dependency on the parent discrete state identifier;
+- the builder implementation identifier used to compute it;
+- the list of included derived fields;
+- whether the snapshot is full, sampled, or compressed;
+- lossless vs lossy encoding flag.
+
+A lossy derived-state snapshot cannot be used as the sole source for replay-grade validation.
+
+#### 5.3 Linearization-state rules
+
+If a run claims deformation, stability, or operator-spectrum conclusions, the package must include:
+
+- background-state identifier;
+- linearized operator identifier;
+- operator storage or matrix-free replay handle;
+- adjoint representation or an explicit statement that none is available;
+- gauge-variation map identifier;
+- symbol diagnostic samples and outputs;
+- deformation summaries \(H_h^0,H_h^1,H_h^2\) if claimed.
+
+#### 5.4 Observed-state rules
+
+If a run claims any branch-to-observation result, the package must include:
+
+- observed decomposition identifier;
+- observable extraction identifier;
+- auxiliary package identifier;
+- extracted observable values;
+- comparison-ready observable formatting;
+- invalid-comparison flags when the branch is not admissible for empirical comparison.
+
+### 6. Validation and comparison records
+
+The validation bundle must serialize each validation item as a standalone record with:
+
+- record identifier;
+- formal source reference;
+- branch identifier;
+- input-state references;
+- output-state references;
+- computed diagnostics;
+- thresholds / tolerances;
+- comparison rule;
+- outcome status;
+- failure classification;
+- escalation rule;
+- reproduction instructions.
+
+A minimal schema shape is:
+
+```yaml
+ValidationRecord:
+  recordId: string
+  formalSourceRef: string
+  branchId: string
+  inputRefs: [string]
+  outputRefs: [string]
+  diagnostics: object
+  toleranceModelRef: string
+  comparisonRuleRef: string
+  outcome: pass | fail | invalid | inconclusive
+  failureClass: string | null
+  escalationRule: string | null
+  reproductionScriptRef: string
+```
+
+Validation bundles must preserve negative results. Deleting failed records from a later artifact package is prohibited.
+
+### 7. Integrity bundle and hashing
+
+Every artifact package must carry an integrity bundle \(\mathfrak H\) with:
+
+- content hashes for every persisted object;
+- a package-level Merkle-style root or equivalent aggregate hash;
+- byte-order and serialization-format declaration;
+- optional detached signatures for signed releases;
+- schema migration markers.
+
+At minimum, manifests, state tensors, operator payloads, residual bundles, and validation records must each have individually addressable hashes.
+
+### 8. Replay contract
+
+Every admitted package must include an explicit replay contract declaring what “reproduce this run” means.
+
+#### 8.1 Deterministic replay class
+
+A package belongs to the deterministic replay class if, on the same branch and same solver implementation, a replay produces:
+
+- identical discrete topology and manifest identifiers;
+- numerically identical symbolic diagnostics;
+- fieldwise agreement up to serialization-preserving roundoff;
+- identical pass/fail outcomes for all validation records.
+
+#### 8.2 Tolerance replay class
+
+A package belongs to the tolerance replay class if the implementation uses permitted sources of non-determinism. In this case the package must specify:
+
+- deterministic invariants that must still match exactly;
+- scalar diagnostics that must remain inside declared tolerances;
+- norm-based field comparison rules;
+- validation outcomes that must remain unchanged.
+
+#### 8.3 Invalid replay class
+
+A replay is invalid if:
+
+- branch identifiers do not match;
+- required manifests are missing;
+- required hashes fail;
+- private backend state is needed but not serialized;
+- a validation record depends on undeclared external inputs.
+
+Invalid replay is a packaging failure, not a scientific outcome.
+
+### 9. Reproducibility tiers
+
+The Minimal GU v1 contract distinguishes four reproducibility tiers.
+
+1. **Tier R0 — archival only**: package is stored but not sufficient for replay.
+2. **Tier R1 — structural replay**: manifests, branch selection, and validation logic can be replayed, but full field-state reproduction is incomplete.
+3. **Tier R2 — numerical replay**: state, residuals, and validation outcomes can be reproduced within declared tolerances.
+4. **Tier R3 — cross-backend replay**: the same logical run can be reproduced by at least two backend classes, one of which must be the reference backend.
+
+Only Tier R2 or above supports an admitted validation claim. Only Tier R3 supports a backend-parity claim.
+
+### 10. Migration and schema evolution
+
+The artifact schema may evolve, but only under explicit migration discipline.
+
+- every schema change increments `schemaVersion`;
+- every persisted object records the version used to write it;
+- migration transforms must be versioned and hashable;
+- migrations may add fields or rename keys only if a semantic-equivalence statement is recorded;
+- migrations may never silently reinterpret a mathematical object.
+
+A result that can be read only through undocumented migration code is not reproducible by contract.
+
+### 11. Minimal file and folder contract
+
+A validation-grade artifact package must be writable in a stable folder layout such as:
+
+```text
+run/
+  manifest/
+    branch.json
+    geometry.json
+    runtime.json
+  state/
+    initial_state.bin
+    final_state.bin
+    derived/
+  residuals/
+    residual_bundle.json
+  linearization/
+    linearization_bundle.json
+  observed/
+    observed_state.json
+  validation/
+    validation_bundle.json
+    records/
+  integrity/
+    hashes.json
+    package_root.txt
+  replay/
+    replay_contract.json
+    reproduce.sh
+  logs/
+    solver.log
+    environment.txt
+```
+
+Equivalent archive formats are acceptable, but the logical partition must remain visible.
+
+### 12. Minimal reproducibility procedure
+
+A package counts as reproducible only if the following procedure succeeds:
+
+1. verify integrity hashes;
+2. load manifests and check branch coherence;
+3. load initial state and geometry context;
+4. rebuild derived-state objects using persisted builder identifiers;
+5. re-evaluate residuals;
+6. if present, rebuild linearization diagnostics;
+7. if present, rerun observed extraction;
+8. rerun validation records;
+9. compare outcomes against the replay contract;
+10. emit a replay report with pass, fail, or invalid status.
+
+This procedure is part of the scientific method of the project, not merely deployment infrastructure.
+
+### 13. Acceptance criterion for the artifact contract
+
+The Minimal GU v1 artifact schema and reproducibility contract is complete only if all of the following hold:
+
+- every admitted run writes a canonical artifact package;
+- every validation record is reconstructible from persisted references;
+- every replay class is explicitly declared rather than assumed;
+- every failure outcome is preserved;
+- cross-backend comparisons can be attached to the same semantic artifact schema;
+- schema evolution is versioned and auditable.
+
+If any of these fail, the implementation remains below the level of a reproducible research artifact.
+
 ## Falsification and Validation Tightening Addendum
 
 The validation framework is strengthened by making three distinctions mandatory: formal source, extraction rule, and comparison scope.
