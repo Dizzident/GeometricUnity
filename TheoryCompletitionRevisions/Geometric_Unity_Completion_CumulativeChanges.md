@@ -11290,7 +11290,7 @@ The source identifies this appendix as required but does not yet provide it in s
 
 ### Appendix G. Computational Specification
 
-The computational content now appears principally in Minimal GU v1, Mathematical-to-Computational Lowering, and the implementation strategy; a dedicated appendix extraction remains to be done.
+The computational content now appears principally in Minimal GU v1, Mathematical-to-Computational Lowering, the Minimal End-to-End Numerical Branch Specification, and the implementation strategy; a dedicated appendix extraction remains to be done.
 
 ### Appendix H. Simulation Benchmark Suite
 
@@ -11795,6 +11795,221 @@ Any later section that invokes “the Lagrangian,” “the Euler--Lagrange equa
 - or an inserted assumption stating that the derivation is being adopted rather than proved.
 
 This is the mechanism that prevents later phenomenological or computational chapters from borrowing variational authority they have not yet earned.
+
+
+
+
+## Minimal End-to-End Numerical Branch Specification
+
+This section fixes the first fully declared executable branch of the completion program. Its role is not to claim physical realism. Its role is to provide the smallest branch-consistent path from formal objects to residual evaluation, validation records, and reproducible numerical artifacts.
+
+### 1. Purpose and scope
+
+The minimal numerical branch, denoted \(\mathfrak N_{\min}\), is the lowest-complexity branch that simultaneously supports:
+
+- the bosonic master residual \(\Upsilon_\omega\),
+- the augmented-torsion covariance workflow from Worked Validation Record W.1,
+- the Shiab principal-symbol / ellipticity workflow from Worked Validation Record W.2,
+- branch-local observable extraction for structural outputs,
+- and deformation-aware linearized analysis around a declared background.
+
+It is intentionally restricted to the bosonic sector with branch-local observed extraction. Fermionic coupling, full Lorentzian evolution, and phenomenological fitting remain outside this first executable branch.
+
+### 2. Active branch declaration
+
+The active end-to-end branch is the tuple
+\[
+\mathfrak N_{\min} =
+(\mathfrak B_{\mathrm{obs}},\ \mathfrak B_{\mathrm{chim}},\ \mathfrak B_G,\ \mathfrak B_{A_0},\ \mathfrak B_{T^{\mathrm{aug}}},\ \mathfrak B_{\Sigma},\ \mathfrak B_{\mathrm{an}},\ \mathfrak B_{\mathrm{num}}),
+\]
+where:
+
+- \(\mathfrak B_{\mathrm{obs}}\) is the globally admissible observerse branch adopted in the observerse completion;
+- \(\mathfrak B_{\mathrm{chim}}\) is the canonical chimeric branch with explicit separation between structural chimeric data and any chosen tangent realization;
+- \(\mathfrak B_G\) is the typed principal-bundle / tilted-gauge branch fixed earlier in the main bundle chapter;
+- \(\mathfrak B_{A_0}\) is the chosen distinguished-connection branch;
+- \(\mathfrak B_{T^{\mathrm{aug}}}\) is the active augmented-torsion branch using the extractor \(\Theta_{A_0}\);
+- \(\mathfrak B_{\Sigma}\) is the active Shiab branch \(\Sigma_{\mathrm{mc}}\);
+- \(\mathfrak B_{\mathrm{an}}\) is the elliptic-background Sobolev branch from the regularity chapter;
+- \(\mathfrak B_{\mathrm{num}}\) is the discrete branch defined below.
+
+A computation is admitted into this branch only if each artifact records this branch tuple or a compatible subtuple. Any silent branch substitution invalidates the result.
+
+### 3. Continuous state and residual objects
+
+The continuous state of the minimal branch is
+\[
+z=(A,\omega) \in \mathcal X^s_{\mathrm{num}} \subset \mathcal A^s \times \Omega^s(\mathcal K),
+\]
+with \(s\) chosen high enough for the declared nonlinear products and extraction maps. The primary residuals are:
+
+1. the bosonic master residual
+\[
+R_{\mathrm{master}}(z)=\Upsilon_\omega = S_\omega - T^{\mathrm{aug}}_\omega,
+\]
+2. the gauge-fixing residual \(R_{\mathrm{gf}}(z)\) associated to the active analytic branch,
+3. the boundary / admissibility residual \(R_{\partial}(z)\),
+4. and the extraction residuals used in worked validation records.
+
+The full branch residual is therefore
+\[
+R_{\mathrm{full}}(z)=\big(R_{\mathrm{master}}(z),\ R_{\mathrm{gf}}(z),\ R_{\partial}(z),\ R_{\mathrm{obs}}(z)\big).
+\]
+
+The first numerical objective of \(\mathfrak N_{\min}\) is not time evolution or parameter fitting. It is stable and reproducible evaluation of \(R_{\mathrm{full}}\) and its linearization.
+
+### 4. Discrete geometric representation
+
+The first admissible discrete realization is a patchwise Euclidean background with controlled boundary, chosen only because it is the simplest environment in which the current branch claims can be tested.
+
+The discrete geometry package is:
+
+- a finite patch decomposition \(X_h\) of the observed base with coordinate charts;
+- a matching discretization \(Y_h\) of the observerse branch sufficient to represent pullback and projection data used by the active extraction maps;
+- typed field containers for connection coefficients, \(\omega\)-fields, augmented torsion, Shiab outputs, and extracted observables;
+- discrete derivative operators \(D_h\) and adjoint-compatible operators \(D_h^*\) on the chosen grid / mesh family;
+- and branch-preserving discrete gauge-action routines \(\Gamma_h\).
+
+For the first branch, the recommended concrete realization is a structured patch grid with ghost layers and explicit coordinate metadata, because this is the easiest environment for manufactured solutions, residual checks, and GPU kernels. More geometric discretizations remain allowed later, but are not required for \(\mathfrak N_{\min}\).
+
+### 5. Discrete fields and operator lowering
+
+The minimum discrete state is
+\[
+z_h=(A_h,\omega_h).
+\]
+The required lowered objects are:
+
+- \(A_h\): discrete representation of the branch-local connection data;
+- \(B_{\omega,h}\): discrete companion connection induced by the active branch;
+- \(T^{\mathrm{aug}}_{\omega,h}\): discrete augmented torsion obtained from the active extractor or its branch-compatible explicit realization;
+- \(\Sigma_{\mathrm{mc},h}\): discrete Shiab operator with declared stencil / assembly rule;
+- \(S_{\omega,h}=\Sigma_{\mathrm{mc},h}(F_{A_h})\): discrete swerved curvature;
+- \(\Upsilon_{\omega,h}=S_{\omega,h}-T^{\mathrm{aug}}_{\omega,h}\): discrete master field;
+- \(\mathfrak D_{\mathrm{obs},h}\): branch-local observed decomposition map;
+- \(\mathcal O_h\): discrete observable extraction map.
+
+A result is not admitted into the end-to-end branch if any one of these objects is only described in prose rather than represented by a typed implementation artifact.
+
+### 6. Preserved structures and invariants
+
+The discrete branch must preserve, exactly or to controlled order, the following structures:
+
+- branch identity and metadata provenance;
+- corrected gauge covariance for the augmented-torsion branch;
+- principal-symbol consistency of \(\Sigma_{\mathrm{mc},h}\) with the declared continuous symbol in the refinement limit;
+- compatibility of the discrete adjoint with the chosen discrete inner product;
+- gauge-fixed linearization consistency for the deformation-complex program;
+- and extraction-map branch coherence.
+
+The minimal acceptance rule is:
+
+1. exact preservation where a symbolic identity is declared in the branch,
+2. convergence to the declared identity under refinement where only asymptotic preservation is expected,
+3. and explicit logging of any non-preserved structure as a branch violation rather than a mere numerical inconvenience.
+
+### 7. Manufactured-solution and reference-test package
+
+The first executable branch must include reference tests before any free-form simulation is admitted.
+
+The mandatory test families are:
+
+- **MS.1** manufactured background with \(\Upsilon_\omega=0\) by construction;
+- **MS.2** infinitesimal gauge orbit tests for the W.1 covariance workflow;
+- **MS.3** symbol-sampling and plane-wave tests for the W.2 Shiab workflow;
+- **MS.4** linearized perturbation tests for the gauge-fixed deformation operator;
+- **MS.5** branch-coherent extraction tests where raw fields, observed sectors, and extracted observables are all known analytically or by construction.
+
+The reference implementation for these tests may be slow, CPU-based, and patch-local. It exists to certify correctness of the lowering map before performance optimization.
+
+### 8. Solver stack and execution stages
+
+The end-to-end execution stack is fixed in stages.
+
+**Stage N0 — branch initialization**
+- load branch tuple;
+- load background geometry and discretization metadata;
+- allocate typed state containers.
+
+**Stage N1 — residual-only execution**
+- assemble \(A_h\), \(B_{\omega,h}\), and branch-local derived data;
+- evaluate \(T^{\mathrm{aug}}_{\omega,h}\), \(S_{\omega,h}\), and \(\Upsilon_{\omega,h}\);
+- evaluate gauge-fixing, boundary, and extraction residuals;
+- emit full validation artifact bundle.
+
+**Stage N2 — linearized execution**
+- assemble the discrete linearization \(DR_{\mathrm{full},h}\);
+- evaluate null-space indicators, smallest singular values, and gauge-compatibility diagnostics;
+- compute the discrete Hessian-style composite when the branch declares it.
+
+**Stage N3 — nonlinear solve / relaxation**
+- apply Newton-like, Gauss--Newton, descent, or continuation methods to reduce \(\|R_{\mathrm{full},h}\|\);
+- require residual decrease logs, branch metadata, and stability diagnostics.
+
+**Stage N4 — observable extraction and validation comparison**
+- apply \(\mathfrak D_{\mathrm{obs},h}\) and \(\mathcal O_h\);
+- instantiate a prediction or validation record;
+- evaluate pass / conditional pass / fail / invalid-comparison status.
+
+No later stage is admissible unless all earlier stages run on the same declared branch.
+
+### 9. Reference/backend split
+
+The implementation is split into:
+
+- a **reference backend** for transparency and correctness,
+- a **performance backend** for CUDA acceleration,
+- and an optional **visualization backend** for branch-aware rendering.
+
+The reference backend should be implemented first in branch-transparent C# code with direct tensor/container semantics. The performance backend may lower the same operators into CUDA kernels only after the reference backend passes the manufactured-solution suite. The visualization backend may use Vulkan or other rendering infrastructure only for fields that are already validated in the reference branch.
+
+The backends must share a common branch manifest format so that a rendered image, a GPU residual, and a reference residual can all be traced back to the same mathematical branch declaration.
+
+### 10. Minimal artifact schema
+
+Every numerical run admitted into the document must emit the following artifact package:
+
+- branch manifest;
+- geometry / mesh manifest;
+- state snapshot;
+- residual snapshot;
+- linearization diagnostics;
+- observable snapshot;
+- validation record instantiation;
+- code revision, solver settings, and random-seed metadata where relevant.
+
+This package is the minimum evidence needed for a numerical claim to be citable elsewhere in the manuscript.
+
+### 11. Acceptance criteria for the minimal branch
+
+The branch \(\mathfrak N_{\min}\) counts as implemented only if all of the following hold:
+
+1. every continuous object named in Section 5 has a typed discrete counterpart;
+2. residual-only execution succeeds on the manufactured-solution suite;
+3. Worked Validation Record W.1 can be instantiated numerically on at least one gauge-orbit family;
+4. Worked Validation Record W.2 can be instantiated numerically on at least one symbol-sampling family;
+5. the discrete linearization can report at least one deformation-aware diagnostic;
+6. branch-local observable extraction runs end-to-end on at least one structural test case;
+7. and every output is reproducible from the emitted artifact package.
+
+If any one of these criteria fails, the result must be labeled as a partial prototype rather than a completed minimal end-to-end branch.
+
+### 12. What this branch does and does not claim
+
+What this branch claims:
+
+- branch-consistent lowering of the current bosonic formalism into executable residual form;
+- a reproducible path from formal definitions to validation records;
+- and a concrete baseline for later C# / CUDA / Vulkan implementation work.
+
+What this branch does not claim:
+
+- physical correctness of any GU branch,
+- full coupled boson--fermion closure,
+- full Lorentzian dynamics,
+- or successful comparison to external experimental datasets beyond structural and internal consistency targets.
+
+This is the correct first numerical milestone because it tests whether the manuscript's mathematics can survive contact with implementation before stronger scientific claims are attempted.
 
 
 ## Mathematical-to-Computational Lowering Addendum
