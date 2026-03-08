@@ -12403,6 +12403,339 @@ Every performance-oriented backend must be paired with a slower symbolic or high
 
 Minimal GU v1 is now sharpened as follows. A branch counts as a valid Minimal GU v1 implementation only if every formal object used in its equations and every quantity used in its claimed observables appears in the lowering table with an implemented typed counterpart. Missing even one of these objects demotes the result to a partial prototype.
 
+
+## Minimal GU v1 Data Model and State Representation
+
+This section converts the implementation blueprint into a concrete runtime data model. Its purpose is to declare the minimum in-memory and serialized objects required for a mathematically traceable Minimal GU v1 implementation. It does not prescribe one programming language runtime, but it does prescribe the object semantics that every backend must preserve.
+
+### 1. Design goals
+
+The Minimal GU v1 data model is governed by five requirements.
+
+1. **Branch traceability**: every state object must carry enough metadata to identify the exact branch, lowering rules, and validation status used to construct it.
+2. **Typed mathematical semantics**: objects representing fields, operators, observables, and validation artifacts must preserve domain/codomain meaning rather than collapsing to anonymous arrays.
+3. **Backend portability**: the same logical object must be representable in the reference backend and the CUDA backend without changing its mathematical interpretation.
+4. **Reproducible serialization**: every admitted run must be writable to a stable artifact format that can be replayed and revalidated.
+5. **Deformation compatibility**: the state representation must support residual evaluation, linearization, adjoint actions, and gauge-compatibility diagnostics without inventing a second incompatible data model.
+
+### 2. Canonical state layers
+
+The Minimal GU v1 runtime state is organized into the following canonical layers:
+\[
+\texttt{BranchManifest}
+\to \texttt{GeometryContext}
+\to \texttt{DiscreteState}
+\to \texttt{DerivedState}
+\to \texttt{LinearizationState}
+\to \texttt{ObservedState}
+\to \texttt{ValidationBundle}
+\to \texttt{ArtifactBundle}.
+\]
+
+Each layer is persistent in meaning even if a backend fuses or caches computations internally.
+
+#### 2.1 BranchManifest
+
+The branch manifest is the root object for all later states. It contains:
+
+- branch identifier and semantic version;
+- exact branch tuple for observerse, chimeric realization, principal-bundle closure, distinguished connection, augmented torsion branch, Shiab branch, analytic branch, and observable extraction branch;
+- hashes of the mathematical source sections used to justify the branch;
+- allowed sub-branch substitutions and forbidden substitutions;
+- normalization conventions, unit conventions, and signature conventions;
+- proof-obligation references and current validation status.
+
+A state without a branch manifest is not an admissible GU state.
+
+#### 2.2 GeometryContext
+
+The geometry context stores all branch-local geometric and discretization metadata needed to interpret field arrays. It contains:
+
+- atlas / patch identifiers;
+- coordinate charts and overlap metadata;
+- boundary-region tags;
+- metric / measure descriptors used by the active branch;
+- discrete derivative, quadrature, and projection packages;
+- tangent / cotangent sample sets used for principal-symbol diagnostics;
+- pullback / projection metadata required by observed extraction.
+
+The geometry context must be immutable over the life of a run except through explicit refinement or regridding records.
+
+#### 2.3 DiscreteState
+
+The discrete state contains the independent branch variables. In Minimal GU v1, this is the minimum state
+\[
+z_h = (A_h,\ \omega_h,\ \lambda_h,\ \eta_h),
+\]
+where:
+
+- \(A_h\) is the discrete connection state on the main bundle branch;
+- \(\omega_h\) is the discrete branch-local bosonic auxiliary / master-field parameterization used to build \(B_{\omega,h}\);
+- \(\lambda_h\) is an optional gauge-fixing or multiplier block, present only when the chosen residual branch requires it;
+- \(\eta_h\) is an optional boundary or extraction auxiliary block.
+
+All optional blocks must be declared explicitly in the branch manifest. They may not appear implicitly in solver code.
+
+#### 2.4 DerivedState
+
+The derived state contains quantities computed from the discrete state and geometry context:
+\[
+\texttt{DerivedState} = (B_{\omega,h},\ F_{A_h},\ T^{\mathrm{aug}}_{\omega,h},\ S_{\omega,h},\ \Upsilon_{\omega,h},\ G_h^{\mathrm{fix}},\ C_h^{\partial}).
+\]
+
+Here:
+
+- \(B_{\omega,h}\) is the branch-local derived connection or coupled field used by the active augmented-torsion branch;
+- \(F_{A_h}\) is the discrete curvature of \(A_h\);
+- \(T^{\mathrm{aug}}_{\omega,h}\) is the discrete augmented torsion;
+- \(S_{\omega,h}\) is the discrete swerved curvature obtained from the active Shiab branch;
+- \(\Upsilon_{\omega,h}=S_{\omega,h}-T^{\mathrm{aug}}_{\omega,h}\) is the bosonic master field;
+- \(G_h^{\mathrm{fix}}\) is the gauge-fixing contribution when present;
+- \(C_h^{\partial}\) is the boundary-condition / admissibility contribution when present.
+
+Derived-state objects are not solver-owned scratch arrays. They are first-class state artifacts and must be serializable on demand.
+
+#### 2.5 LinearizationState
+
+The linearization state packages the perturbative information around a background \(z_{\star,h}\). It contains:
+
+- background state identifier;
+- tangent-space descriptor;
+- linearized residual operator or matrix-free action;
+- adjoint action handle or explicit adjoint representation;
+- gauge-variation map;
+- gauge-fixed perturbation operator;
+- symbol-sampling diagnostics;
+- deformation-space summaries \((H^0_h,H^1_h,H^2_h)\) when computed.
+
+This state is what makes the deformation complex computationally testable rather than merely symbolic.
+
+#### 2.6 ObservedState
+
+The observed state is the branch-local output of the observed decomposition and extraction pipeline:
+\[
+\texttt{ObservedState} = (\mathfrak D_{\mathrm{obs},h},\ \mathcal O_h,\ \mathfrak A_h).
+\]
+
+It contains:
+
+- the discrete observed decomposition package \(\mathfrak D_{\mathrm{obs},h}\);
+- the extracted observable snapshot \(\mathcal O_h\);
+- the declared auxiliary package \(\mathfrak A_h\) used to turn branch-local decomposition outputs into empirical comparison objects.
+
+No phenomenological claim is admissible unless it references an observed state.
+
+### 3. Core data structures
+
+The following logical data structures are required irrespective of implementation language.
+
+#### 3.1 Field containers
+
+Every field container must encode all of the following:
+
+- symbolic field name;
+- tensor rank and variance;
+- value kind (real, complex, Lie-algebra-valued, spinorial, projected observable, diagnostic scalar, etc.);
+- component layout;
+- geometry binding (patch, grid, basis, ghost layers);
+- active branch identifier;
+- units / normalization metadata when declared;
+- provenance and validation status.
+
+A minimal abstract form is:
+
+```csharp
+public sealed record FieldTensor(
+    string Name,
+    TensorSignature Signature,
+    ValueKind ValueKind,
+    ComponentLayout Layout,
+    GeometryBinding Binding,
+    BranchRef Branch,
+    NormalizationMeta Normalization,
+    ProvenanceMeta Provenance,
+    ValidationStamp Validation,
+    ArrayBuffer Data);
+```
+
+#### 3.2 Sparse operator containers
+
+Operators must not be stored as anonymous matrices without metadata. The minimum operator container must include:
+
+- operator identifier;
+- declared domain and codomain;
+- assembly provenance;
+- linearity flag;
+- adjoint-availability flag;
+- principal-symbol sampling support flag;
+- sparse or matrix-free storage payload.
+
+A minimal abstract form is:
+
+```csharp
+public sealed record LinearOperatorModel(
+    string OperatorId,
+    SpaceRef Domain,
+    SpaceRef Codomain,
+    bool IsLinear,
+    bool HasAdjoint,
+    bool HasPrincipalSymbol,
+    AssemblyMeta Assembly,
+    OperatorStorage Storage,
+    ValidationStamp Validation);
+```
+
+#### 3.3 Residual containers
+
+Residuals are packaged both componentwise and as a combined bundle:
+\[
+R_{\mathrm{full},h}=(R_{\mathrm{master},h},R_{\mathrm{gf},h},R_{\partial,h},R_{\mathrm{obs},h}).
+\]
+
+Each residual component must store:
+
+- residual identifier;
+- source section / formal equation trace;
+- norm family used for diagnostics;
+- current scalar summary values;
+- per-patch or per-block decomposition;
+- pass/fail thresholds when tied to a validation record.
+
+#### 3.4 Artifact and manifest containers
+
+The artifact model must support full replay. At minimum it contains:
+
+- branch manifest;
+- geometry manifest;
+- initial state;
+- final state or sampled state sequence;
+- derived state snapshots;
+- residual bundle;
+- validation bundle;
+- extracted observables;
+- code revision and backend revision identifiers;
+- random seed, solver settings, and hardware profile.
+
+### 4. State representation rules
+
+#### 4.1 Independent vs derived storage rule
+
+Independent variables and derived quantities must remain distinguishable in memory and in artifacts. It is acceptable to cache derived quantities, but not acceptable to serialize them without recording their dependency relation to the independent state.
+
+#### 4.2 Branch-stable naming rule
+
+Field names, operator names, and artifact keys must be stable across backends. A CUDA implementation may change memory layout, but it may not rename \(T^{\mathrm{aug}}_{\omega,h}\) into a backend-private identifier in the public artifact schema.
+
+#### 4.3 Basis and component-order rule
+
+Every tensor-like object must declare basis conventions and component order. Silent changes in index order between CPU and GPU backends are forbidden unless an explicit conversion step is recorded in provenance metadata.
+
+#### 4.4 Adjoint-compatibility rule
+
+Any operator participating in variational or deformation calculations must either provide an explicit adjoint representation or declare that the adjoint is unavailable for the active branch. Silent use of a numerical transpose is inadmissible unless the branch declares that approximation and records it in the validation bundle.
+
+#### 4.5 Partial-state invalidity rule
+
+A serialized state missing branch, geometry, or provenance metadata is invalid as a research artifact, even if the raw numeric arrays are present.
+
+### 5. Backend representation strategy
+
+The same logical state may be represented differently in different backends, but only under a common semantic contract.
+
+#### 5.1 Reference backend
+
+The reference backend should prefer clarity over memory compactness. Recommended representation:
+
+- patch-partitioned dense field arrays;
+- explicit sparse matrices or transparent matrix-free operator objects;
+- direct host-visible metadata objects;
+- simple immutable manifests plus versioned state snapshots.
+
+#### 5.2 CUDA backend
+
+The CUDA backend may use structure-of-arrays layouts, fused kernels, and packed operator buffers, provided that:
+
+- a reversible mapping to the logical state model exists;
+- memory-layout descriptors are serialized in the artifact bundle;
+- backend parity tests map raw kernel buffers back to the same public state semantics.
+
+#### 5.3 Visualization backend
+
+Visualization consumes artifact-state snapshots only. It may build render-optimized buffers, but those buffers are derivatives of the canonical serialized state and never replace it.
+
+### 6. Serialization schema
+
+The Minimal GU v1 artifact format is a multi-part schema consisting of:
+
+1. **manifest.json**: branch, build, backend, and run metadata;
+2. **geometry/**: patch, overlap, derivative, and quadrature metadata;
+3. **state/**: independent-state tensors;
+4. **derived/**: derived tensors and diagnostic fields;
+5. **operators/**: sparse-operator metadata and optional payloads;
+6. **residuals/**: residual tensors, norms, and convergence traces;
+7. **observed/**: observed decomposition and extracted observables;
+8. **validation/**: worked-record instantiations and adjudication outcomes.
+
+For binary numeric payloads, a stable endian and precision policy must be declared. For JSON or text manifests, all symbolic names must match the branch manifest exactly.
+
+### 7. Minimal concrete type inventory
+
+The following concrete runtime types are the minimum needed to implement Minimal GU v1 coherently:
+
+- `BranchManifest`
+- `BranchRef`
+- `GeometryContext`
+- `GeometryBinding`
+- `DiscreteState`
+- `DerivedState`
+- `LinearizationState`
+- `ObservedState`
+- `FieldTensor`
+- `LinearOperatorModel`
+- `ResidualComponent`
+- `ResidualBundle`
+- `ValidationRecord`
+- `ValidationBundle`
+- `ObservableSnapshot`
+- `ArtifactBundle`
+- `ProvenanceMeta`
+- `ValidationStamp`
+- `NormalizationMeta`
+- `TensorSignature`
+- `SpaceRef`
+
+Any implementation that lacks one of these semantic categories must emulate it explicitly elsewhere. Omitting the category entirely means the codebase has fallen below the Minimal GU v1 traceability threshold.
+
+### 8. State transitions and lifecycle
+
+A valid run follows this lifecycle:
+
+1. load `BranchManifest`;
+2. construct `GeometryContext`;
+3. allocate `DiscreteState`;
+4. build `DerivedState`;
+5. evaluate `ResidualBundle`;
+6. optionally build `LinearizationState`;
+7. optionally solve or relax the state;
+8. build `ObservedState`;
+9. run validation harnesses into `ValidationBundle`;
+10. serialize `ArtifactBundle`.
+
+Every transition must be monotone in provenance: later states may add metadata, but may not discard the metadata needed to reconstruct earlier states.
+
+### 9. Acceptance criterion for the data model
+
+The Minimal GU v1 data model is considered complete only if the following hold simultaneously:
+
+- every object appearing in the active branch equations has a typed runtime counterpart;
+- every validation record can cite concrete state objects rather than prose labels;
+- every backend can serialize and reload the canonical state layers without semantic loss;
+- linearization and adjoint-based diagnostics can be represented without inventing an incompatible side model;
+- observed extraction and empirical comparison can be attached to the same branch-stable artifact bundle.
+
+If any of these fail, the implementation blueprint remains only partially executable.
+
+
 ## Falsification and Validation Tightening Addendum
 
 The validation framework is strengthened by making three distinctions mandatory: formal source, extraction rule, and comparison scope.
