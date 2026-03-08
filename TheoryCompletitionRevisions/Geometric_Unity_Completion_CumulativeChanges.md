@@ -12012,6 +12012,347 @@ What this branch does not claim:
 This is the correct first numerical milestone because it tests whether the manuscript's mathematics can survive contact with implementation before stronger scientific claims are attempted.
 
 
+
+
+## Minimal GU v1 Implementation Blueprint
+
+This section converts the minimal end-to-end numerical branch from an executable specification into a buildable software blueprint. Its role is to define the first implementation target with enough precision that separate reference, CUDA, and visualization backends can be built against the same mathematical contract.
+
+### 1. Build target and implementation scope
+
+The first implementation target is the **Minimal GU v1 Reference-to-CUDA Blueprint**, denoted \(\mathfrak I_{\min}\). It realizes the branch \(\mathfrak N_{\min}\) through a layered codebase with:
+
+- a branch-aware core model,
+- a reference numerical backend,
+- a CUDA acceleration backend with the same typed interfaces,
+- a validation harness tied to Worked Validation Records W.1 and W.2,
+- and an optional Vulkan visualization layer that is downstream of validated state artifacts.
+
+The first build does not attempt full phenomenology, distributed scaling, or coupled boson--fermion simulation. It attempts only the smallest implementation that can ingest branch declarations, build residual operators, run the manufactured-solution suite, and emit admissible validation artifacts.
+
+### 2. Assembly / project layout
+
+The minimum codebase is organized into the following assemblies or top-level modules.
+
+#### 2.1 Core branch and type system
+
+**GU.Branches**
+- branch manifest schema;
+- typed branch tuple \(\mathfrak N_{\min}\);
+- branch compatibility and sub-branch checks;
+- serialization and hashing for reproducibility.
+
+**GU.Core.Types**
+- chart, patch, and atlas metadata;
+- typed scalar, vector, tensor, and adjoint-valued field containers;
+- connection, curvature, torsion, and observable wrapper types;
+- discrete inner-product and norm descriptors;
+- units / normalization descriptors where declared.
+
+**GU.Core.Symbolics**
+- operator and residual identifiers;
+- source-to-code traceability tags;
+- symbolic labels for lowered objects;
+- proof-obligation references and validation-status markers.
+
+#### 2.2 Geometry and discretization
+
+**GU.Geometry**
+- patch grids and coordinate metadata;
+- ghost-layer and boundary-region descriptors;
+- pullback/projection metadata needed by branch-local extraction;
+- discrete chart overlap and transition bookkeeping.
+
+**GU.Discretization**
+- finite patch grid builders;
+- discrete derivative operators \(D_h\) and adjoint-compatible \(D_h^*\);
+- sparse operator assembly utilities;
+- quadrature / weight packages;
+- boundary-condition lowering and admissibility checks.
+
+#### 2.3 Physics / operator layer
+
+**GU.Fields**
+- state objects for \(A_h\), \(\omega_h\), \(B_{\omega,h}\);
+- derived objects for \(F_{A_h}\), \(T^{\mathrm{aug}}_{\omega,h}\), \(S_{\omega,h}\), \(\Upsilon_{\omega,h}\);
+- branch-local observed decomposition containers.
+
+**GU.Operators**
+- augmented-torsion extractor interface;
+- Shiab operator interface and active branch \(\Sigma_{\mathrm{mc},h}\);
+- gauge-fixing operator;
+- linearization and Hessian-style composite assembly;
+- adjoint and symbol-sampling utilities.
+
+**GU.Residuals**
+- master residual assembly;
+- gauge-fixing residual assembly;
+- boundary/admissibility residual assembly;
+- observed-extraction residual assembly;
+- combined residual object \(R_{\mathrm{full},h}\).
+
+#### 2.4 Execution / validation layer
+
+**GU.Solvers**
+- residual-only execution;
+- linearized execution and singular-value diagnostics;
+- Newton-like / Gauss--Newton / descent driver interfaces;
+- step-control and continuation policies.
+
+**GU.Validation**
+- manufactured-solution harness;
+- W.1 augmented-torsion covariance harness;
+- W.2 Shiab symbol / ellipticity harness;
+- validation-record builders;
+- pass / conditional pass / fail / invalid-comparison adjudication.
+
+**GU.Artifacts**
+- branch manifest writer;
+- mesh/state/residual/observable snapshot writers;
+- validation record emission;
+- code-revision and solver-setting capture;
+- deterministic run-bundle packaging.
+
+#### 2.5 Optional rendering layer
+
+**GU.Visualization**
+- artifact-driven field viewers;
+- branch-aware overlays for residuals, observables, and diagnostics;
+- no direct authority to define mathematical truth values.
+
+Visualization may consume only emitted artifacts. It may not become an alternate execution pathway.
+
+### 3. Canonical runtime objects
+
+The minimal runtime object graph is:
+\[
+\texttt{BranchManifest}
+\to \texttt{GeometryContext}
+\to \texttt{DiscreteState}
+\to \texttt{DerivedState}
+\to \texttt{ResidualBundle}
+\to \texttt{ValidationBundle}
+\to \texttt{ArtifactBundle}.
+\]
+
+The required objects are:
+
+- **BranchManifest**: exact branch tuple, hash, compatibility policy, symbolic source references;
+- **GeometryContext**: patch decomposition, coordinates, boundary tags, weights, transition metadata;
+- **DiscreteState**: \(A_h\), \(\omega_h\), and auxiliary branch-local state;
+- **DerivedState**: \(B_{\omega,h}\), \(F_{A_h}\), \(T^{\mathrm{aug}}_{\omega,h}\), \(S_{\omega,h}\), \(\Upsilon_{\omega,h}\);
+- **ResidualBundle**: \(R_{\mathrm{master},h}\), \(R_{\mathrm{gf},h}\), \(R_{\partial,h}\), \(R_{\mathrm{obs},h}\), norms, and diagnostics;
+- **ValidationBundle**: instantiated worked records, tolerances, comparison outcomes, escalation rules;
+- **ArtifactBundle**: serialized outputs sufficient for full replay of the run.
+
+No backend may bypass these runtime objects. CUDA kernels may accelerate their construction, but they may not replace them with opaque backend-only state.
+
+### 4. Interface contracts
+
+The blueprint requires explicit interface contracts so that the reference and CUDA backends are mathematically interchangeable.
+
+#### 4.1 Core interfaces
+
+```csharp
+public interface IBranchManifestProvider
+{
+    BranchManifest Load(string path);
+    void ValidateCompatibility(BranchManifest manifest);
+}
+
+public interface IGeometryBuilder
+{
+    GeometryContext Build(BranchManifest manifest, GeometrySpec spec);
+}
+
+public interface IStateFactory
+{
+    DiscreteState CreateInitialState(GeometryContext geometry, BranchManifest branch, StateSpec spec);
+}
+
+public interface IDerivedStateBuilder
+{
+    DerivedState Build(GeometryContext geometry, DiscreteState state, BranchManifest branch);
+}
+
+public interface IResidualOperator
+{
+    ResidualBundle Evaluate(GeometryContext geometry, DiscreteState state, DerivedState derived, BranchManifest branch);
+    LinearizationBundle Linearize(GeometryContext geometry, DiscreteState state, DerivedState derived, BranchManifest branch);
+}
+
+public interface IValidationHarness
+{
+    ValidationBundle Run(GeometryContext geometry, DiscreteState state, DerivedState derived,
+        ResidualBundle residuals, BranchManifest branch, ValidationSpec spec);
+}
+
+public interface IArtifactWriter
+{
+    void WriteRunBundle(ArtifactBundle bundle, string outputPath);
+}
+```
+
+#### 4.2 Operator-level interfaces
+
+```csharp
+public interface IAugmentedTorsionOperator
+{
+    FieldTensor Compute(GeometryContext geometry, DiscreteState state, DerivedState derived, BranchManifest branch);
+}
+
+public interface IShiabOperator
+{
+    FieldTensor ApplyToCurvature(GeometryContext geometry, DiscreteState state, DerivedState derived, BranchManifest branch);
+    SymbolDiagnostics SamplePrincipalSymbol(GeometryContext geometry, DiscreteState state, BranchManifest branch,
+        IReadOnlyList<CotangentSample> samples);
+}
+
+public interface IObservableExtractor
+{
+    ObservedDecomposition Decompose(GeometryContext geometry, DiscreteState state, DerivedState derived, BranchManifest branch);
+    ObservableSnapshot Extract(ObservedDecomposition decomposition, ObservableSpec spec);
+}
+```
+
+The implementation is free to optimize internal storage, but it is not free to alter the interface semantics. A backend substitution is valid only if these interfaces preserve branch identity, domain/codomain typing, and validation outputs.
+
+### 5. Reference-backend contract
+
+The reference backend is authoritative for correctness on reduced tests. It must satisfy the following contract:
+
+1. every lowered object is directly inspectable in host memory;
+2. every operator can emit intermediate fields for debugging and validation;
+3. linearization can be assembled explicitly or through a transparent matrix-free representation with probe diagnostics;
+4. manufactured-solution tests can be run deterministically;
+5. all worked validation records can be instantiated without GPU dependence.
+
+Recommended first implementation language and stack:
+- C# for orchestration, typing, artifact management, and validation harnesses;
+- a numerics library for sparse algebra only if its semantics are made explicit in the artifact bundle;
+- no hidden symbolic simplification beyond what is logged.
+
+### 6. CUDA-backend contract
+
+The CUDA backend exists to accelerate exactly the same mathematical branch as the reference backend. Its contract is:
+
+1. kernels consume and produce the same typed state semantics as the reference backend;
+2. memory layouts must be documented and versioned in the artifact package;
+3. every accelerated operator must have a backend-parity test against the reference backend;
+4. W.1 and W.2 validation harnesses must run in both backends on at least reduced-size cases;
+5. kernel fusion is allowed only if the emitted diagnostics still permit branch-level traceability.
+
+The recommended CUDA partition is:
+- field-wise derivative and stencil evaluation;
+- curvature / torsion / Shiab operator assembly;
+- residual norm reduction;
+- symbol-sampling batches;
+- Jacobian-vector or adjoint-vector probes.
+
+The following should remain reference-first until correctness is mature:
+- branch parsing and validation;
+- artifact writing;
+- validation-record adjudication;
+- irregular debugging workflows.
+
+### 7. Vulkan / visualization contract
+
+Visualization is allowed only as a consumer of artifact bundles or validated state snapshots. Its purpose is exploratory interpretation of already-computed fields.
+
+The visualization contract is:
+- no silent recomputation of physical fields outside the validated execution pipeline;
+- all rendered quantities must cite their source artifact and branch hash;
+- interpolation, smoothing, or colormap transforms must be marked as rendering transforms rather than mathematical transforms;
+- visual agreement never counts as validation without the corresponding record in \(\texttt{GU.Validation}\).
+
+### 8. Execution workflow
+
+The minimum executable workflow is:
+
+1. load and validate branch manifest;
+2. build geometry and discretization context;
+3. allocate initial state;
+4. build derived state;
+5. evaluate residual bundle;
+6. run the declared validation harnesses;
+7. optionally run linearization diagnostics or a nonlinear solver step;
+8. extract observables;
+9. emit artifact bundle;
+10. compare reference and CUDA outputs if both backends are enabled.
+
+A run is incomplete if it omits steps 6 or 9.
+
+### 9. Acceptance tests mapped to code modules
+
+The minimum implementation test matrix is:
+
+- **T.1 Branch manifest replay** \(\to\) GU.Branches, GU.Artifacts
+- **T.2 Manufactured residual zero-test** \(\to\) GU.Residuals, GU.Validation
+- **T.3 W.1 covariance parity test** \(\to\) GU.Operators, GU.Validation
+- **T.4 W.2 symbol / ellipticity parity test** \(\to\) GU.Operators, GU.Validation
+- **T.5 Linearization gauge-compatibility test** \(\to\) GU.Residuals, GU.Solvers
+- **T.6 Observable extraction coherence test** \(\to\) GU.Fields, GU.Validation
+- **T.7 Reference/CUDA parity on reduced problems** \(\to\) GU.Cuda, GU.Validation
+- **T.8 Artifact replay identity** \(\to\) GU.Artifacts, GU.Visualization
+
+A module is not considered implemented merely because it compiles. It is implemented only when its mapped acceptance tests pass on the declared branch.
+
+### 10. Runtime artifact and folder layout
+
+The first admissible run folder should contain:
+
+```text
+/run-<timestamp>-<branchhash>/
+  manifest/branch.json
+  manifest/geometry.json
+  state/state-initial.bin
+  state/state-final.bin
+  derived/curvature.bin
+  derived/augmented-torsion.bin
+  derived/shiab-output.bin
+  residuals/master.bin
+  residuals/gaugefix.bin
+  residuals/boundary.bin
+  validation/w1.json
+  validation/w2.json
+  observables/observed-decomposition.bin
+  observables/extracted.json
+  diagnostics/linearization.json
+  diagnostics/backend-parity.json
+  provenance/code-revision.json
+  provenance/solver-settings.json
+```
+
+Equivalent formats are permitted, but the semantic contents are mandatory.
+
+### 11. First implementation milestone sequence
+
+The recommended milestone order is:
+
+- **IB.1** branch manifest and typed runtime objects;
+- **IB.2** reference geometry/discretization and residual-only execution;
+- **IB.3** reference implementation of augmented torsion and Shiab operator;
+- **IB.4** W.1 and W.2 validation harnesses on the reference backend;
+- **IB.5** linearization diagnostics and deformation-aware outputs;
+- **IB.6** observable extraction and artifact replay;
+- **IB.7** CUDA parity backend for residual and symbol workflows;
+- **IB.8** optional visualization consuming emitted artifacts.
+
+This milestone order follows the methodological rule that correctness, traceability, and validation precede acceleration and rendering.
+
+### 12. Completion criterion for the blueprint
+
+The implementation blueprint is considered complete only when all of the following are true:
+
+1. the section defines a one-to-one mapping from the active numerical branch to code-level modules and interfaces;
+2. the reference backend can execute the manufactured-solution suite and worked validation records W.1 and W.2;
+3. the CUDA backend has a declared parity contract instead of merely a performance aspiration;
+4. the artifact bundle is sufficient for replay, comparison, and rendering;
+5. and no validation-relevant quantity exists only inside prose.
+
+At that point the document contains not merely a simulation aspiration, but a concrete build plan tied to the mathematical branch and its validation records.
+
+
 ## Mathematical-to-Computational Lowering Addendum
 
 The computational chapters are upgraded here from architectural sketches to strict acceptance criteria.
