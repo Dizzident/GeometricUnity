@@ -5,6 +5,8 @@
 > Revision note (March 7, 2026): this version has been extended with a consolidated high-confidence completion pass covering notation normalization, assumption discipline, claim-status refinement, observerse closure, chimeric/spinor formalization, Zorro metric-to-connection transmission, principal-bundle and gauge-structure closure, an intrinsic distinguished-connection branch, functional-analytic scaffolding, bosonic PDE completion requirements, mathematical-to-computational lowering requirements, and a tightened falsification/validation framework. These additions are intended to supersede earlier partial or duplicate placeholder treatments where overlap occurs.
 > Additional revision note (March 7, 2026, second completion pass): the document now includes an explicit blocker-resolution sequence matching the dependency plan: global observerse closure, canonical versus semi-canonical chimeric realization, typed principal-bundle and tilted-gauge closure, intrinsic-versus-chosen distinguished-connection discipline, and a deferred-obligations program for the remaining topological-spinor items. The goal of this pass is not to claim final physical closure, but to make the dependency chain auditable and usable by later proof, simulation, and falsification sections.
 
+> Additional revision note (March 8, 2026, third completion pass): items 5–8 of the blocker-priority list were audited against the full manuscript before any new text was added. That audit found that augmented torsion, the Shiab family, the functional-analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the minimal GU v1 data model, and the lowering/reproducibility contract already appear later in the document as branch-level completions. The present pass therefore does not pretend those layers were absent; instead it reconciles the early summaries and blocker tables with the stronger later chapters, adds a standalone theorem-and-proof program chapter, and records which residual obligations are now strengthening obligations rather than blocker-level gaps.
+
 
 ---
 
@@ -164,10 +166,10 @@ The normalization policy is as follows. First, each symbol is assigned exactly o
 | (G)                                   | Inhomogeneous gauge group                                                             | symmetry group                                         | defined as a central object, but exact group law and ambient action require normalization                        |
 | (\tau)                                | Tilted map into (G)                                                                   | homomorphism / structural map for tilted action        | partially defined and downstream of (A_0)                                                                        |
 | (\mathrm{Stab}(A_0))                  | Stabilizer subgroup of (A_0)                                                          | subgroup of (G)                                        | conceptually present; notation should be fixed explicitly                                                        |
-| (T^{\mathrm{aug}})                    | Augmented or displaced torsion                                                        | modified torsion object                                | ambiguous in formula-level realization; concept present, notation unstable                                       |
+| (T^{\mathrm{aug}})                    | Augmented or displaced torsion                                                        | modified torsion object                                | completed as a branch-defined corrected torsion object with explicit target, covariance rule, and active realization |
 | (\Sigma)                              | Family of Shiab operators                                                             | operator family                                        | completed as a typed family with an explicit active branch \(\Sigma_{\mathrm{mc}}\); uniqueness remains open |
 | (L_B,L_F)                             | Bosonic and fermionic Lagrangian sectors                                              | action densities                                       | bosonic minimal branch typed; richer bosonic branches and fermionic closure still require completion            |
-| (\mathcal H,\mathcal N)               | Auxiliary function spaces appearing with (\mathcal A)                                 | analytical spaces                                      | ambiguous in the draft unless defined with regularity and topology                                               |
+| (\mathcal H,\mathcal N)               | Auxiliary function spaces appearing with (\mathcal A)                                 | analytical spaces                                      | completed on the analytic Sobolev branch; stronger Fréchet/distributional alternatives remain optional refinements |
 | (\Gamma(E))                           | Sections of bundle (E)                                                                | standard functional notation                           | inserted normalization for consistency                                                                           |
 | (\Omega^k(X,E))                       | (E)-valued (k)-forms on (X)                                                           | standard differential-form notation                    | already used in the draft and retained                                                                           |
 | (\mathrm{ad}(P))                      | Adjoint bundle of principal bundle (P)                                                | standard associated bundle                             | defined enough in local use                                                                                      |
@@ -2142,13 +2144,13 @@ Each component of the source draft is classified using the following statuses:
 | Component | Source status | Main issue | Completion consequence |
 |---|---|---|---|
 | Core thesis and observerse motivation | Present | Broad claims exceed presently formalized machinery | Can be kept if separated from derived claims |
-| Spaces \((X,Y)\) and observation logic | Partial | Admissibility, locality, and pullback domain restrictions need explicit closure | Blocks observed-field claims if left implicit |
-| Native vs invasive field distinction | Partial | Depends on exact observation-map formalism | Usable after observerse normalization |
-| Chimeric bundle and \(V/H\) split | Partial / Ambiguous | Canonicity and dependence on connection/metric choices not fixed globally | Blocks stable spinor and field-content claims |
+| Spaces \((X,Y)\) and observation logic | Branch-closed | A typed observerse branch, admissibility ladder, and global-descent ledger are now fixed; branch-by-branch global proofs remain | Unlocks observed-field claims on declared branches |
+| Native vs invasive field distinction | Branch-closed | Now typed through native/observed/invasive status relative to a chosen observation class | Usable downstream with explicit \(\iota\)-dependence |
+| Chimeric bundle and \(V/H\) split | Branch-closed / realization-sensitive | Canonical cotangent-side chimeric data are fixed; tangent-side realization remains explicitly choice-dependent | Unlocks stable spinor and field-content claims on the fixed branch |
 | Topological spinor sector | Partial | Bundle-level construction exists conceptually, but transfer to metric spinors is incomplete | Blocks fermionic interpretability |
-| Main principal bundle and unified field content | Partial | Type of the bundle, field representation, and admissible sections need normalization | Blocks gauge and variational layers |
-| Inhomogeneous gauge group \(G\) and tilted map \(\tau\) | Partial / Ambiguous | Domain, codomain, action, and stabilizer dependence are not fixed once and for all | Blocks symmetry closure |
-| Distinguished connection \(A_0\) | Partial | Ambient bundle, uniqueness status, and construction data remain underdefined | Blocks torsion and operator layers |
+| Main principal bundle and unified field content | Branch-closed | Main principal bundle, associated-bundle role, and admissible connection space are now typed on the selected branch | Unlocks gauge and variational layers branchwise |
+| Inhomogeneous gauge group \(G\) and tilted map \(\tau\) | Branch-closed | \(G=\mathcal V\rtimes H\), its affine action, and the typed map \(\tau_{A_0}:H\to G\) are now fixed on the selected branch | Unlocks symmetry closure branchwise |
+| Distinguished connection \(A_0\) | Branch-closed / uniqueness-open | \(A_0\) is now selected from a typed reference-lift class tied to the observerse-plus-Zorro branch; intrinsic uniqueness remains a theorem target | Unlocks torsion and operator layers on the chosen branch |
 | Augmented/displaced torsion | Partial / Ambiguous | Symbol, type, and transformation law not stabilized | Blocks equation reuse |
 | Shiab operator family | Partial / Branch-sensitive | Family exists conceptually, but no canonical member is justified globally | Blocks fermionic and bosonic operator equations |
 | Function spaces \((\mathcal A,\mathcal H,\mathcal N)\) | Ambiguous | No final regularity/topology assignment in the source | Blocks PDE and computational well-posedness |
@@ -2245,17 +2247,17 @@ An object belongs in the normalized core vocabulary if removing it would make at
 | Invasive/observed fields | pullback or observed fields on \(X\) | observationally induced content | Partial |
 | Vertical subbundle | \(V\) | one half of mixed/chimeric structure | Partial |
 | Horizontal subbundle | \(H\) | complementary geometric data, often connection-dependent | Partial / Branch-sensitive |
-| Chimeric bundle | \(C\) | mixed bundle built from \(V\) and \(H\)-data | Partial / Ambiguous |
+| Chimeric bundle | \(C\) | mixed bundle built from \(V\) and \(H\)-data | Branch-closed / realization-sensitive |
 | Topological spinor bundle | \(\mathbb S_{\mathrm{top}}(C)\) | pre-metric or chimeric spinor layer | Partial |
 | Metric spinor bundle | \(\mathbb S_{\mathrm{met}}(TY,g_Y)\), etc. | physically interpretable metric spinor layer | Partial |
 | Metric on \(X\) | \(g_X\) | observed or Einsteinian metric data | Partial |
 | Metric on \(Y\) | \(g_Y\) | native/derived metric data | Partial |
-| Main principal bundle | \(P_{\mathrm{main}}\) | principal-bundle carrier of unified connection data | Partial |
-| Structure / gauge group | \(G\) | inhomogeneous symmetry group of the unified layer | Partial / Ambiguous |
-| Tilted map | \(\tau\) | branch-specific symmetry map central to gauge structure | Ambiguous |
-| Stabilizer subgroup | \(\mathrm{Stab}(\cdot)\) or named subgroup | fixes relation between chosen datum and \(G\) action | Partial |
+| Main principal bundle | \(P_{\mathrm{main}}\) | principal-bundle carrier of unified connection data | Branch-closed |
+| Structure / gauge group | \(G\) | inhomogeneous symmetry group of the unified layer | Branch-closed |
+| Tilted map | \(\tau\) | branch-specific symmetry map central to gauge structure | Branch-closed on the selected \(A_0\)-branch |
+| Stabilizer subgroup | \(\mathrm{Stab}(\cdot)\) or named subgroup | fixes relation between chosen datum and \(G\) action | Branch-closed |
 | Connection space | \(\mathcal A\) | admissible affine space of connections | Inserted-for-completion until analysis chapter closes |
-| Distinguished connection | \(A_0\) | chosen / distinguished connection entering operators and torsion | Partial |
+| Distinguished connection | \(A_0\) | chosen / distinguished connection entering operators and torsion | Branch-closed / uniqueness-open |
 | Unified field | \(\omega\) | native field content on \(Y\) in the draft architecture | Partial |
 | Ordinary torsion | \(T^\nabla\) | standard torsion of a chosen connection | Defined enough conceptually |
 | Augmented torsion | \(T^{\mathrm{aug}}\) | modified torsion central to later dynamics | Partial / Ambiguous |
@@ -3479,7 +3481,7 @@ All later uses of the gauge layer must distinguish four typed objects: the struc
 times H\).
 
 **Definition 13.2A.2 (Typed tilted datum).**  
-A tilted datum is a pair \((A_0,	au_{A_0})\) consisting of a distinguished connection \(A_0\in\mathcal A(P_{\mathrm{main}})\) and a map \(	au_{A_0}:H	o G\) whose translation component lies in \(\mathcal V\). In this completion branch, the domain and codomain of \(	au_{A_0}\) are now fixed once and for all.
+A typed tilted datum is a pair \((A_0,\tau_{A_0})\) consisting of a distinguished connection \(A_0\in\mathcal A(P_{\mathrm{main}})\) and a group homomorphism \(\tau_{A_0}:H\to G\) whose translation component lies in \(\mathcal V\). In this completion branch, the domain and codomain of \(\tau_{A_0}\) are fixed once and for all.
 
 **Corollary 13.2A.3 (What this blocker unlocks).**  
 With the typing above fixed, later chapters may state the stabilizer of \(A_0\), the bi-connection map, augmented torsion equivariance, and the \(A_\omega\)- / \(B_\omega\)-connection formulas without leaving the ambient principal-bundle category implicit.
@@ -3530,7 +3532,7 @@ Every later use of \(A_0\) must specify whether it relies only on the existence 
 ### 13.6 Closed branch theorem
 
 **Theorem 13.6.1 (Closed principal-bundle branch).**  
-Under IA.7.5.1, IA.12.5.1, and IX.13.4.2, the tuple
+Under IA.7.5.1, IA.12.5.1, and IX.13.4.3, the tuple
 \[
 (P_{\mathrm{main}},H,G,\tau_{A_0},A_0)
 \]
@@ -3549,6 +3551,10 @@ Determine the analytically and physically correct choice of translation space \(
 ### 13.8 Section summary
 
 The document now has a main principal bundle, an ordinary gauge subgroup \(H\), an inhomogeneous extension \(G\), a typed tilted map with fixed domain and codomain, and a distinguished connection \(A_0\) constructed from the observerse-plus-Zorro branch rather than inserted as an unexplained primitive. The only unresolved strengthening is uniqueness: the branch now supports all downstream formal uses on the basis of a chosen representative, while the stronger claim of intrinsic canonicity remains an explicit theorem target.
+
+### 13.9 Audit note on blocker closure
+
+A document-wide audit was performed against the earlier blocker list for items (1) global observerse closure, (2) canonical-versus-semi-canonical chimeric realization, (3) typed principal-bundle / tilted-gauge closure, and (4) distinguished-connection discipline. Earlier tables that still labeled these layers as merely partial are superseded by Chapters 8, 10, and 13. From this point onward, those four items are to be treated as **branch-closed** on the declared completion branch, with only the explicitly listed strengthening obligations remaining open: global descent proofs for particular branches, preferred tangent-level realization criteria, analytic/physical selection of translation space \(\mathcal V\), and intrinsic uniqueness of \(A_0\).
 
 
 ---
@@ -5779,7 +5785,113 @@ That rule is the minimum needed to keep the completion document honest about the
 
 ### 31. Theorem and Proof Program
 
-> The source repeatedly calls for an explicit theorem-and-proof program, but that chapter is not yet fully written as a standalone unit. Its current partial realization appears in the claim-status ledger, the open-problems register, and the various formalization chapters.
+This chapter is now written as a standalone proof program for the branch-closed completion layer. It does **not** claim that all desired theorems are already proved. It does fix the proof architecture, the admissible support levels, the order in which theorems may depend on one another, and the exact residual obligations still separating branch-local closure from full branch-independent closure.
+
+### 31.1 Governing rule
+
+A statement may be used later as a formal support item only if it is one of the following:
+
+1. a Definition, Axiom, or explicitly inserted analytic assumption;
+2. a proved Lemma, Proposition, or Theorem on the declared branch;
+3. a Deferred Proof Obligation used only prospectively and never as completed support;
+4. a Phenomenological Mapping used only in interpretation, prediction planning, or falsification planning.
+
+This rule converts the existing claim-status discipline into an actual proof-program filter.
+
+### 31.2 What is already branch-closed enough to enter the theorem pipeline
+
+The manuscript now contains branch-level closure of the following layers, and they therefore enter the theorem program as admissible formal inputs rather than unresolved blocker-level placeholders:
+
+- global observerse closure on the declared completion branch;
+- canonical-versus-semi-canonical chimeric realization at the branch-selected level;
+- typed principal-bundle, gauge-subgroup, and tilted-map closure;
+- distinguished-connection discipline for the active \(A_0\)-branch;
+- augmented torsion as a branch-defined corrected torsion object with corrected-gauge covariance requirements;
+- Shiab operators as a typed admissible family together with an explicit active branch \(\Sigma_{\mathrm{mc}}\);
+- functional-analytic completion of \(\mathcal A,\mathcal H,\mathcal N\) on a Sobolev branch sufficient for first variation, adjoints, and linearization;
+- a minimal bosonic deformation package and linearization interface;
+- a typed prediction registry, falsification protocol, minimal data model, and lowering/reproducibility contract.
+
+These items are not all branch-independent, unique, or fully proved in the strongest imaginable sense. They are, however, now sufficiently closed to support downstream theorem statements without pretending that the stronger uniqueness/comparison theorems have already been obtained.
+
+### 31.3 Proof strata
+
+The theorem program is now organized into four strata.
+
+**Stratum I — Typing and covariance.**  
+Show that every major object and operator is well-typed on the declared branch and transforms correctly under the declared symmetry action.
+
+**Stratum II — Variational legality and linearization.**  
+Show that the first- and second-order branches are legal variational objects on the declared analytic branch and that their linearizations define meaningful residual operators.
+
+**Stratum III — Structural implication theorems.**  
+Show the branch-local implications between first-order and second-order bosonic systems, deformation-complex exactness claims where intended, and consistency of the observation/extraction interface.
+
+**Stratum IV — Comparison and invariance theorems.**  
+Ask whether branch-local results are invariant under alternative admissible Shiab choices, torsion extractors, observation projectors, or analytic completions, and whether any phenomenological extraction becomes branch-independent.
+
+Only Strata I–III are currently within the document’s high-confidence completion layer. Stratum IV remains a strengthening program.
+
+### 31.4 Required theorem list for the closed branch
+
+The next reusable theorem statements are now fixed as follows.
+
+**Theorem Program TP.31.4.1 (Typed covariance of the corrected bosonic source).**  
+Given the active principal-bundle branch, the corrected torsion branch, and the active Shiab branch, prove that
+\[
+\Upsilon_\omega = S_\omega - T^{\mathrm{aug}}_\omega
+\]
+is well-typed and corrected-gauge covariant on the declared Sobolev branch.
+
+**Status:** partially proved in distributed propositions; consolidate into one theorem.
+
+**Theorem Program TP.31.4.2 (Legality of first variation on the declared analytic branch).**  
+Given IA-F1 and IA-F2 together with the branch-local bosonic action, prove that all displayed first-variation formulas are legal under the stated regularity and boundary hypotheses.
+
+**Status:** branch-local proof obligations are identified; full consolidated proof still to be written.
+
+**Theorem Program TP.31.4.3 (Linearization theorem for the active bosonic branch).**  
+For a background solution \(z_\star\), prove that the linearized residual operator
+\[
+D\mathcal E_{\mathfrak B}(z_\star)
+\]
+is a well-defined bounded map between the declared tangent and target spaces and is compatible with the infinitesimal gauge action.
+
+**Status:** the deformation-complex chapter supplies the package; theorem statement now fixed and ready for proof consolidation.
+
+**Theorem Program TP.31.4.4 (First-order to second-order implication theorem, branch-local form).**  
+State precisely the hypotheses under which a solution of the first-order bosonic equation implies the second-order Euler–Lagrange equation on the same branch.
+
+**Status:** currently a branch-local derivation target, not yet a completed theorem.
+
+**Theorem Program TP.31.4.5 (Observation/extraction typing theorem).**  
+Prove that the declared observed-field extraction operators are well-defined on the analytic branch and preserve the support typing required by the prediction registry.
+
+**Status:** branch-local extraction package exists; uniqueness and full recovery theorems remain open.
+
+### 31.5 Demotions now enforced by the theorem program
+
+The following demotions are now mandatory.
+
+1. No statement involving branch-selected Shiab data may be called canonical unless invariance across the admissible family is proved.
+2. No Einstein-, Yang–Mills-, Dirac-, Higgs-, Yukawa-, or family-level identification may be called a theorem unless it passes through a completed extraction theorem.
+3. No simulation claim may be called validation unless the exact lowering map, artifact schema, and reproducibility contract are all attached.
+4. No variational identity may be cited as proved unless the regularity and boundary hypotheses required by IA-F1 and IA-F2 are named locally.
+
+### 31.6 Residual strengthening obligations
+
+The theorem program leaves the following items explicitly open as strengthening obligations rather than blocker-level absences:
+
+- classification or uniqueness of admissible Shiab operators;
+- intrinsic or canonical selection of the augmented-torsion extractor;
+- branch-independence of observed-field extraction projectors;
+- full PDE classification and well-posedness of the second-order bosonic branch;
+- branch-independent recovery theorems connecting native fields on \(Y\) to observed fields on \(X\);
+- quantitative phenomenological extraction beyond structural prediction records.
+
+### 31.7 Interpretation rule
+
+From this point onward, the theorem-and-proof program should be read as follows: the manuscript now has enough closure to support branch-local mathematics, controlled deformation analysis, typed prediction records, and auditable lowering into executable artifacts; it does **not** yet have enough branch-independent closure to treat the stronger physical identifications as established theorems.
 
 ### 32. Ambiguity Register
 
@@ -5867,6 +5979,42 @@ Fourth, lower the stabilized branch into computable objects, discrete residual s
 This register should be read as a **completion-program instrument**, not as an indictment of the draft. The draft itself states that it is stitched together from heterogeneous sources, contains notation and methodological drift, and is expected to contain missing components and unresolved issues; the completion document’s purpose is precisely to expose those missing derivations, undefined objects, hidden assumptions, ambiguities, and computational prerequisites without silently repairing them.  
 
 I can turn this into a stricter appendix format next, with IDs like **OP.8.1**, **OP.17.3**, status tags such as **[UNPROVED] [AMBIGUOUS] [SIM-DEPENDENT]**, and a final column for **dependencies / owner chapter / completion criterion**.
+
+
+## Completion Audit Addendum — Priority Items 5–8
+
+This addendum records the March 8, 2026 audit of priority items 5–8 against the full manuscript.
+
+### Audit finding
+
+Before adding any new text, the manuscript was checked for existing resolutions of the following items:
+
+5. augmented torsion and Shiab branch closure;
+6. function spaces and analytical regularity;
+7. bosonic equations, deformation theory, and observed decomposition;
+8. prediction/falsification promotion and simulation-readiness discipline.
+
+The audit result is that all four items already have substantial branch-level solutions later in the manuscript. The main remaining problem was not absence of those solutions, but inconsistency between early summaries that still described them as unresolved and later chapters that had already closed them on an active branch.
+
+### Item 5 — Augmented torsion and Shiab
+
+This item is now treated as **branch-closed** rather than blocker-open. The document already defines augmented torsion as a corrected torsion object built from the bi-connection pair with an explicitly declared target and covariance rule, and it already treats Shiab as a typed admissible family with an explicit active branch \(\Sigma_{\mathrm{mc}}\). What remains open is uniqueness, comparison among admissible branches, and any claim of canonicity.
+
+### Item 6 — Function spaces and analytical regularity
+
+This item is now treated as **analytically closed on the default Sobolev branch**. The later addendum introducing IA-F1 through IA-F5, the functional-analytic scaffold for \(\mathcal A,\mathcal H,\mathcal N\), the tangent-model discussion, and the first-variation legality requirements together supply the minimal analytic closure needed for branch-local variational work, linearization, and computational lowering. What remains open is not the existence of an analytic scaffold, but branch comparison across alternative regularity regimes such as smoother, weaker, distributional, or Fréchet settings.
+
+### Item 7 — Bosonic equations, deformation theory, and observed decomposition
+
+This item is now treated as **closed at the minimum reusable branch level**. The manuscript already contains a typed bosonic template, a variational-closure addendum for first- and second-order branches, a deformation-complex and linearization program, and a branch-local observed decomposition/extraction layer sufficient for structural prediction records. What remains open is the stronger program: branch-independent recovery theorems, full PDE well-posedness, and the canonical observed-sector decomposition required for stronger phenomenological claims.
+
+### Item 8 — Prediction, falsification, and serious simulation claims
+
+This item is now treated as **governed by an explicit admissibility discipline** rather than absent. The manuscript already contains a prediction registry, a falsification and validation protocol, a minimal GU v1 specification, a mathematical-to-computational lowering chapter, a minimal data model, an artifact schema, and a reproducibility contract. These materials are enough to prevent untyped empirical claims and to permit branch-local executable work. What remains open is quantitative validation against real observations and any claim that simulation success on one branch validates the full theory.
+
+### Register correction rule
+
+Accordingly, any remaining early table or narrative sentence that still treats items 5–8 as if they had no branch-local completion should be read as superseded by this audit and by the later chapters that already carry those completions. Residual references to OP-09, OP-13, OP-15, OP-18, OP-19, OP-26, OP-34, or OP-35 should now be interpreted as **strengthening obligations** unless the local context explicitly asks for branch-independent closure.
 
 ---
 
