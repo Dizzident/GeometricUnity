@@ -9,6 +9,8 @@
 
 > Additional revision note (March 8, 2026, fourth completion pass): the document now includes a standalone Branch Choice Register, a consolidated Appendix D proof-obligation appendix, a standalone Appendix F variational/PDE workbook, and a standalone Appendix H simulation benchmark suite. Early placeholder references to these artifacts have been retired or rewritten so that the manuscript consistently treats them as present branch-governance and verification instruments rather than future placeholders. The same pass now closes the remaining Wave 1 governance work by making the theorem-program status rules, mandatory demotions, and status-normalization filter explicit.
 
+> Additional revision note (March 8, 2026, fifth completion pass): the remaining Wave 2 items are now completed at the document level. The manuscript now includes an explicit observed-sector recovery program, a standalone Appendix G computational specification, and a standalone Appendix I observational comparison template suite; distributed linearization and deformation material is now formally recognized as consolidated through the theorem program, the deformation chapter, and the variational/PDE workbook. Earlier placeholder language describing those items as pending has been retired or rewritten so the manuscript consistently treats them as present branch-local execution and empirical-contact infrastructure while preserving the genuinely open branch-independence and quantitative-validation problems.
+
 
 ---
 
@@ -5889,7 +5891,7 @@ Wave 1 is now completed by an explicit status-normalization rule. From this poin
 3. If the manuscript contains a phenomenological interpretation without a completed extraction theorem, the interpretation is **not** to be promoted beyond mapping status.
 4. If an early roadmap table, blocker list, or outline sentence conflicts with a later completed branch chapter or appendix, the later completed branch chapter or appendix governs.
 
-Under this rule, older references that still speak of augmented torsion, the Shiab family, the Sobolev analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the Minimal GU v1 data model, the lowering contract, Appendix D, Appendix F, or Appendix H as if they were wholly missing are now superseded. They are present in branch-level or appendix-level form and may be criticized only for residual nonuniqueness, branch dependence, proof consolidation gaps, or missing branch-independent strengthening theorems.
+Under this rule, older references that still speak of augmented torsion, the Shiab family, the Sobolev analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the Minimal GU v1 data model, the lowering contract, the observed-sector recovery program, Appendix D, Appendix F, Appendix G, Appendix H, or Appendix I as if they were wholly missing are now superseded. They are present in branch-level or appendix-level form and may be criticized only for residual nonuniqueness, branch dependence, proof consolidation gaps, or missing branch-independent strengthening theorems.
 
 ### 31.7 Residual strengthening obligations
 
@@ -5905,6 +5907,29 @@ The theorem program leaves the following items explicitly open as strengthening 
 ### 31.8 Interpretation rule
 
 From this point onward, the theorem-and-proof program should be read as follows: the manuscript now has enough closure to support branch-local mathematics, controlled deformation analysis, typed prediction records, and auditable lowering into executable artifacts; it does **not** yet have enough branch-independent closure to treat the stronger physical identifications as established theorems.
+
+### 31.9 Observed-sector recovery program now adopted
+
+Wave 2 is completed at the structural-recovery layer by fixing an explicit observed-sector recovery program for the active manuscript branch. This program does **not** claim branch-independent recovery of Einstein, Yang--Mills, Dirac, Higgs-, Yukawa-, or family-level physics. It instead fixes the minimum typed chain by which native branch-local data on \(Y\) may be converted into disciplined structural outputs on \(X\).
+
+The recovery program is organized into four gates.
+
+1. **Native-source gate.** Every recovery attempt must name the native field, operator, or residual on \(Y\) from which the observed quantity is extracted. No observed-sector record may begin from an informal interpretation alone.
+2. **Observation gate.** The pullback, projection, or descent mechanism to \(X\) must be named together with the observerse assumptions and the branch manifest used.
+3. **Extraction gate.** The algebraic or differential projector producing the claimed observed quantity must be typed, branch-traceable, and attached to a proof-obligation status, at minimum PO-17 for branch-local extraction.
+4. **Interpretation gate.** Any identification with known physical sectors must be labeled as exact structural output, approximate structural surrogate, postdiction target, or speculative interpretation in the sense of the prediction registry.
+
+Under this program, “observed-sector recovery” means only that a typed branch-local structural output on \(X\) has been produced together with its provenance. It does **not** yet mean that the output is unique, branch-independent, numerically validated, or physically correct. Those stronger claims remain downstream strengthening theorems or empirical tasks.
+
+### 31.10 Consequence for extraction and comparison language
+
+The terminology of later chapters is now normalized accordingly. When the manuscript says that a gravitational, gauge-like, fermionic, scalar-like, family, or quantum-number structure is “recovered,” the statement must be read in one of only three ways:
+
+- **branch-local structural recovery**, if the output is produced by the active extraction chain and remains branch-scoped;
+- **phenomenological mapping**, if the physical reading outruns the extraction theorem;
+- **branch-independent recovery**, only if the relevant uniqueness and invariance theorems are actually proved.
+
+Older prose that appears to slide directly from extraction to physical identification is superseded by this rule.
 
 ### 32. Ambiguity Register
 
@@ -8416,7 +8441,7 @@ Accordingly, the correct summary of the stack is:
 
 **C# governs branch semantics, provenance, workflows, and observation comparison; CUDA performs the heavy geometric and variational computation for Minimal GU v1; Vulkan provides diagnostic and comparative visualization; and all outward-facing claims must pass through the typed observation-comparison pipeline before they count as empirical contact.**
 
-The benchmark, observational-template, and computational-specification layers are now to be read together: Appendix H provides the benchmark suite, Appendix I provides the observational comparison templates, and Appendix G remains the natural extraction target for the distributed computational specification.
+The benchmark, observational-template, and computational-specification layers are now to be read together: Appendix H provides the benchmark suite, Appendix I provides the observational comparison templates, and Appendix G now provides the consolidated computational specification extracted from the distributed implementation chapters.
 
 ### 38. Visualization Path
 
@@ -8921,7 +8946,7 @@ Accordingly, the correct summary of the stack is:
 
 **C# governs branch semantics, provenance, workflows, and observation comparison; CUDA performs the heavy geometric and variational computation for Minimal GU v1; Vulkan provides diagnostic and comparative visualization; and all outward-facing claims must pass through the typed observation-comparison pipeline before they count as empirical contact.**
 
-The benchmark, observational-template, and computational-specification layers are now to be read together: Appendix H provides the benchmark suite, Appendix I provides the observational comparison templates, and Appendix G remains the natural extraction target for the distributed computational specification.
+The benchmark, observational-template, and computational-specification layers are now to be read together: Appendix H provides the benchmark suite, Appendix I provides the observational comparison templates, and Appendix G now provides the consolidated computational specification extracted from the distributed implementation chapters.
 
 ---
 
@@ -11606,7 +11631,71 @@ This appendix closes the *workbook* layer: it gives the manuscript a reusable ch
 
 ### Appendix G. Computational Specification
 
-The computational content now appears principally in Minimal GU v1, Mathematical-to-Computational Lowering, the Minimal End-to-End Numerical Branch Specification, and the implementation strategy; a dedicated appendix extraction remains to be done.
+This appendix consolidates the computational rules that were previously distributed across Minimal GU v1, Mathematical-to-Computational Lowering, the Minimal End-to-End Numerical Branch Specification, the implementation strategy, and the reproducibility contract. Its purpose is to prevent the software layer from silently fixing unresolved mathematics or collapsing branch dependence into undocumented engineering defaults.
+
+### G.1 Governing role
+
+A computational realization is admissible only if it preserves, in machine-readable form, the same typed dependence structure declared in the continuous branch. In particular, the implementation must never erase which observerse, bundle, distinguished-connection, torsion, Shiab, analytic, extraction, and comparison branches were used to generate an output.
+
+### G.2 Required computational object classes
+
+Every admissible implementation of the active branch must define typed representations for at least the following objects:
+
+1. branch manifest and branch-choice register digest;
+2. native-space geometry on \(Y\), observed-space geometry on \(X\), and observation-map metadata;
+3. principal-bundle and connection state for the active bosonic branch;
+4. augmented-torsion and Shiab-operator data on the declared branch;
+5. residual, linearization, adjoint/Hessian, and deformation-package artifacts where used;
+6. extraction operators and observational products;
+7. emitted benchmark and comparison records tied to proof-obligation IDs.
+
+If any one of these classes is absent, the result counts only as a partial prototype, not as a branch-complete computational realization.
+
+### G.3 Non-negotiable metadata fields
+
+Every emitted computational artifact must carry the following metadata fields:
+
+- artifact identifier and reproducibility digest;
+- exact manuscript branch IDs consumed;
+- proof-obligation IDs relied on;
+- discretization family, mesh/resolution data, and gauge treatment;
+- background state identifier where linearization is used;
+- extraction and comparison template identifiers where observational products are emitted;
+- code-version and parameter manifest sufficient for replay.
+
+### G.4 Lowering discipline
+
+The lowering map from continuous mathematics to discrete computation is now governed by four requirements.
+
+1. **Typed preservation.** Every discrete object must declare which continuous object it lowers.
+2. **Branch preservation.** Every discrete object must preserve the branch provenance of the continuous object it lowers.
+3. **Operator preservation.** Residuals, linearizations, adjoints, and extraction operators must be emitted in forms that can be benchmarked against symbolic or manufactured-reference expectations.
+4. **Observation preservation.** No empirical comparison may consume a raw numerical field directly; it must consume a typed observational product produced through the declared extraction pipeline.
+
+### G.5 CPU / GPU / visualization split
+
+The active implementation strategy now treats responsibilities as follows:
+
+- **C# orchestration layer:** branch semantics, manifests, workflow control, artifact emission, and observation/comparison governance;
+- **CUDA kernels or equivalent accelerated backend:** residual evaluation, operator application, linearization support, and large-scale geometric data movement;
+- **Vulkan or equivalent visualization layer:** diagnostic rendering of native and observed fields, always subordinate to the typed branch manifest and never a substitute for validation.
+
+This split is mandatory at the level of role separation even if a prototype temporarily collapses one layer into another language or runtime.
+
+### G.6 Admissible output classes
+
+Only the following output classes count as computationally admissible for the completion document:
+
+- branch-local residual and solver artifacts;
+- deformation and benchmark artifacts tied to Appendix H;
+- typed observational products tied to Appendix I;
+- provenance bundles sufficient for exact replay and audit.
+
+Plots, screenshots, dashboards, or rendered geometries without these supporting artifacts may be useful diagnostics, but they do not count as admissible computational evidence.
+
+### G.7 What this appendix closes and what it does not
+
+This appendix closes the **computational-specification** layer. The manuscript no longer treats the computational contract as merely distributed future work. What remains open is not whether a computational specification exists, but whether richer branches can satisfy it, whether gauge-compatible discretizations achieve the claimed numerical behavior, and whether any resulting observational products agree with external data.
 
 ### Appendix H. Simulation Benchmark Suite
 
@@ -11672,8 +11761,67 @@ The benchmark suite establishes **computational readiness**, not physical truth.
 
 ### Appendix I. Observational Comparison Templates
 
-The relevant material currently appears in the falsification and validation protocol and the implementation roadmap.
+This appendix consolidates the document’s empirical-contact discipline into reusable templates. Its purpose is not to validate the theory by template alone. Its purpose is to ensure that every attempted external comparison consumes a typed observational product, exposes its assumptions, and states its falsifier before any fit, plot, or narrative interpretation appears.
 
+### I.1 Governing admissibility rule
+
+No output may be compared with external observations unless it has first been converted into an **observational product** carrying:
+
+1. formal source on \(Y\) or on the lowered branch state;
+2. observation/extraction map to \(X\);
+3. proof-obligation and branch IDs relied on;
+4. observable definition and unit/normalization conventions;
+5. assumptions list;
+6. explicit falsifier or failure criterion;
+7. external dataset or reference source class.
+
+Anything missing one of these fields is a diagnostic or exploratory comparison only, not an admissible validation record.
+
+### I.2 Template classes
+
+| Template class | Use case | Minimum required fields | Typical failure mode it is meant to prevent |
+|---|---|---|---|
+| **I-T1. Structural extraction record** | Record a branch-local observed output before comparing to data. | native source, extraction map, branch manifest, proof IDs, target object on \(X\) | Mistaking internal structure for empirical evidence. |
+| **I-T2. Exact-claim comparison** | Compare a discrete structural claim with a yes/no or categorical external fact. | claim class, observable encoding, dataset class, falsifier | Treating approximate matches as exact confirmations. |
+| **I-T3. Approximate / surrogate comparison** | Compare a branch output expected to match only qualitatively or semi-quantitatively. | comparison metric, tolerance rule, uncertainty statement, falsifier | Overstating suggestive similarity as validation. |
+| **I-T4. Postdiction audit** | Evaluate a recovery claim against already-known physics. | mapping status, derivation status, observable target, counterexample rule | Promoting interpretive recovery language to theorem status. |
+| **I-T5. Branch-sensitivity comparison** | Compare the same observational product across nearby admissible branches. | branch delta, invariants tracked, divergence threshold, interpretation rule | Hiding dependence on arbitrary branch choices. |
+| **I-T6. Null / exclusion record** | Record a failed comparison or negative result. | failed observable, mismatch metric, failed assumptions, falsifier hit | Selective reporting of only favorable outputs. |
+
+### I.3 Canonical record layout
+
+Every observational comparison record should be emitted with the following fields in order:
+
+- record ID;
+- observational-template class;
+- branch manifest reference;
+- formal source object(s);
+- extraction pipeline used;
+- observable on \(X\);
+- external dataset / literature class;
+- metric or categorical comparison rule;
+- assumptions and approximations;
+- falsifier;
+- outcome classification: pass / fail / inconclusive / not yet admissible.
+
+### I.4 Outcome vocabulary
+
+The document now fixes four allowed outcome labels for external comparison records:
+
+- **Pass:** the comparison satisfied the declared rule on the declared branch and with the declared assumptions.
+- **Fail:** the falsifier was triggered or the declared tolerance rule was not met.
+- **Inconclusive:** the comparison ran, but uncertainty, missing calibration, or insufficient resolution prevents a clean decision.
+- **Not yet admissible:** the attempted comparison lacked the typed observational-product prerequisites and therefore does not count.
+
+Only the first three outcomes may enter the falsification ledger. The fourth outcome is a governance failure, not a physical result.
+
+### I.5 Relationship to the prediction registry
+
+Appendix I is now the outward-facing companion to the prediction registry. The registry classifies what kind of claim is being made; Appendix I defines how that claim may be exposed to external comparison without losing provenance or overstating certainty. A prediction entry without an Appendix I record is still only a structured claim.
+
+### I.6 What this appendix closes and what it does not
+
+This appendix closes the **observational-template** layer. The manuscript no longer treats empirical-comparison templates as merely distributed background material. What remains open is quantitative validation against real data, the choice of which datasets matter most, and any branch-independent theorem showing that the extracted observable is uniquely the one intended by the theory.
 
 ### Appendix J. Open Problems and Forking Paths
 
