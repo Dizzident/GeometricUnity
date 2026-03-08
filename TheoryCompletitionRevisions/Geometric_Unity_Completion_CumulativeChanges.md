@@ -7,6 +7,8 @@
 
 > Additional revision note (March 8, 2026, third completion pass): items 5–8 of the blocker-priority list were audited against the full manuscript before any new text was added. That audit found that augmented torsion, the Shiab family, the functional-analytic scaffold, the minimal deformation package, the prediction registry, the falsification protocol, the minimal GU v1 data model, and the lowering/reproducibility contract already appear later in the document as branch-level completions. The present pass therefore does not pretend those layers were absent; instead it reconciles the early summaries and blocker tables with the stronger later chapters, adds a standalone theorem-and-proof program chapter, and records which residual obligations are now strengthening obligations rather than blocker-level gaps.
 
+> Additional revision note (March 8, 2026, fourth completion pass): the document now includes a standalone Branch Choice Register, a consolidated Appendix D proof-obligation appendix, a standalone Appendix F variational/PDE workbook, and a standalone Appendix H simulation benchmark suite. Early placeholder references to these artifacts have been retired or rewritten so that the manuscript consistently treats them as present branch-governance and verification instruments rather than future placeholders.
+
 
 ---
 
@@ -5910,6 +5912,36 @@ For each axis, use:
 
 An item may be mathematically critical but computationally only medium, or physically high while mathematically medium. The register is therefore not a flat priority list; it is a dependency-aware map of unresolved work. This is consistent with the completion outline’s dependency chain from normalized definitions through observerse, spinors, bundle/symmetry structure, dynamics, recovery of observed field content, prediction, simulation, and observational comparison.
 
+### Branch Choice Register
+
+The ambiguity register is strengthened here by an explicit **Branch Choice Register**. Its purpose is to record every active branch-selecting commitment that materially affects later proofs, numerics, or observational interpretation. No later chapter may invoke an executable or phenomenological result without either inheriting this register or explicitly declaring a controlled deviation from it.
+
+### Register rules
+
+1. A branch choice is recorded whenever the manuscript fixes one admissible representative from a non-unique family, regularity regime, extraction rule, symmetry realization, gauge treatment, or discretization strategy.
+2. Each recorded branch choice must identify whether it is definitional for the active branch, an inserted simplifying choice, or a still-open canonicity surrogate.
+3. Every computational artifact and every prediction record must carry a branch manifest that is at least as specific as this register.
+4. A later theorem may retire a register entry only by proving branch-independence, proving uniqueness, or explicitly restricting scope to a stronger canonical branch.
+
+### Active register for the current manuscript
+
+| ID | Active branch choice | Present status | Why fixed now | Downstream dependence | Remaining open strengthening question |
+|---|---|---|---|---|---|
+| BR-01 | **Observerse branch:** work locally with the normalized observerse package and use the Einsteinian observerse as the primary strong-form model when explicit metric-induced examples are needed. | Active working branch | Provides the smallest reusable setting for pullback, induced metric, and connection discussion without pretending global existence is solved. | observerse recovery, induced connection, lowering, validation templates | Global existence, admissibility, and branch-independent recovery remain open. |
+| BR-02 | **Chimeric bundle branch:** adopt the normalized decomposition \(C(Y)=V\oplus H^*\) and \(C^*(Y)=V^*\oplus H\) whenever the manuscript needs concrete bundle-level formulas. | Active working branch | Stabilizes notation and downstream spinor/operator typing. | spinor constructions, bundle lowering, operator domains | Semi-canonical versus canonical identification with ordinary tangent/cotangent data remains open. |
+| BR-03 | **Spinor branch:** use topological/chimeric spinors as the pre-metric layer and treat metric spinors as recovered only after the declared metric/connection transmission data are chosen. | Active working branch | Preserves the manuscript’s stated ordering while preventing silent collapse of topological and metric spinors. | fermionic formalization, observed-sector interpretation, proof obligations | The precise topological-to-metric identification theorem and uniqueness conditions remain open. |
+| BR-04 | **Distinguished-connection branch:** treat \(A_0\) as chosen branch data unless and until an intrinsic unique construction is proved. | Branch-selecting inserted choice | Needed to stabilize the affine origin, twisted differentials, and bi-connection map. | torsion, Shiab, bosonic equations, simulation lowering | Canonical construction and uniqueness of \(A_0\) remain open. |
+| BR-05 | **Augmented torsion branch:** use the corrected augmented-torsion realization already fixed on the active branch, with covariance required at the level of the declared branch definition. | Branch-closed working realization | Converts earlier ambiguity into an executable typed object. | first-order bosonic residual, deformation package, simulation benchmarks | Uniqueness, branch comparison, and stronger identity theory remain open. |
+| BR-06 | **Shiab branch:** use the typed family \(\Sigma=\{\Sigma_\alpha\}_{\alpha\in I}\) with active executable branch \(\Sigma_{\mathrm{mc}}\). | Branch-closed operator choice | Allows principal-symbol analysis, adjoint discussion, and benchmark construction to proceed. | ellipticity checks, solver design, operator benchmarks | Classification and canonicity of admissible Shiab operators remain open. |
+| BR-07 | **Analytical regularity branch:** use the default Sobolev/Hilbert completion already fixed for \(\mathcal A,\mathcal H,\mathcal N\) in the variational branch. | Branch-closed analytic scaffold | This is the minimal setting in which first variation, linearization, and reproducible numerics can be typed. | variational workbook, deformation package, solver admissibility | Comparison with Fréchet, smooth, or distributional regimes remains open. |
+| BR-08 | **Dynamics branch:** treat the typed bosonic residual and its minimal compatible second-order variational branch as the current executable dynamics layer. | Minimal executable dynamics branch | Supports residual evaluation, manufactured solutions, and deformation-aware numerics without claiming full closure of richer branches. | Appendix D, Appendix F, Appendix H, Minimal GU v1 | Full coupled fermionic closure, richer potentials, and branch-independent recovery remain open. |
+| BR-09 | **Observation/comparison branch:** permit only typed structural extraction and typed observational products carrying explicit formal source, observable map, assumptions list, and falsifier. | Governance branch | Prevents simulation output from being mistaken for physical validation. | prediction registry, validation templates, observational comparisons | Quantitative validation against external data remains open. |
+| BR-10 | **Implementation branch:** use the Minimal GU v1 lowering and reproducibility contract as the only admissible software boundary for branch-local execution. | Active computational branch | Keeps orchestration, kernels, and emitted artifacts traceable to one declared mathematical branch. | computational appendix, roadmap, simulation benchmarks | Broader multi-branch and multi-regime implementation support remains future work. |
+
+### Register usage note
+
+The current document should therefore be read as **branch-explicit** rather than branch-free. A result that depends on BR-04 through BR-10 may still be mathematically useful and computationally reproducible, but it does not automatically promote to a canonical claim about the full theory. Later references to “the active branch,” “the executable branch,” “the minimal compatible branch,” or “the current numerical branch” should be interpreted through this register rather than as fresh undefined choices.
+
 | ID    | Open problem                                                                                                              | Mathematical severity | Physical severity | Computational severity | Why unresolved / what is missing                                                                                                                                                                                    | Immediate consequence if unresolved                                                                                                   |
 | ----- | ------------------------------------------------------------------------------------------------------------------------- | --------------------: | ----------------: | ---------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | OP-01 | **Global observerse existence and admissibility**                                                                         |          **Critical** |              High |                   High | The completion plan explicitly identifies open technical questions on existence and regularity for the observerse formalism, and even uses global observerse existence as a model open problem.                     | The recovery program cannot be stated globally; observation may remain only local or schematic.                                       |
@@ -8373,7 +8405,7 @@ Accordingly, the correct summary of the stack is:
 
 **C# governs branch semantics, provenance, workflows, and observation comparison; CUDA performs the heavy geometric and variational computation for Minimal GU v1; Vulkan provides diagnostic and comparative visualization; and all outward-facing claims must pass through the typed observation-comparison pipeline before they count as empirical contact.**
 
-I can write the next section as **Simulation Benchmark Suite**, **Observation Comparison Templates**, or **Appendix G: Computational Specification**.
+The benchmark, observational-template, and computational-specification layers are now to be read together: Appendix H provides the benchmark suite, Appendix I provides the observational comparison templates, and Appendix G remains the natural extraction target for the distributed computational specification.
 
 ### 38. Visualization Path
 
@@ -8878,7 +8910,7 @@ Accordingly, the correct summary of the stack is:
 
 **C# governs branch semantics, provenance, workflows, and observation comparison; CUDA performs the heavy geometric and variational computation for Minimal GU v1; Vulkan provides diagnostic and comparative visualization; and all outward-facing claims must pass through the typed observation-comparison pipeline before they count as empirical contact.**
 
-I can write the next section as **Simulation Benchmark Suite**, **Observation Comparison Templates**, or **Appendix G: Computational Specification**.
+The benchmark, observational-template, and computational-specification layers are now to be read together: Appendix H provides the benchmark suite, Appendix I provides the observational comparison templates, and Appendix G remains the natural extraction target for the distributed computational specification.
 
 ---
 
@@ -10007,7 +10039,7 @@ Second, no external observation comparison may occur until the output has been c
 
 Third, symbolic correctness must precede GPU acceleration. The computational chapters explicitly include “validation against symbolic reference implementation” before performance milestones are treated as meaningful. 
 
-Fourth, the roadmap must preserve branch traceability. The ambiguity register and the validation pipeline both require that free choices, inserted assumptions, and branch-specific completions remain explicit rather than disappearing into code defaults.  
+Fourth, the roadmap must preserve branch traceability. The ambiguity register, the Branch Choice Register, and the validation pipeline all require that free choices, inserted assumptions, and branch-specific completions remain explicit rather than disappearing into code defaults.  
 
 ### 2. Deliverable structure
 
@@ -10031,7 +10063,7 @@ This milestone fixes the exact Minimal GU v1 branch that will be implemented.
 * Minimal GU v1 Specification
 * Mathematical-to-Computational Lowering
 * C# / CUDA / Vulkan Implementation Strategy
-* the current ambiguity register and inserted-assumption list
+* the current ambiguity register, Branch Choice Register, and inserted-assumption list
 
 These inputs are necessary because the completion scaffold explicitly warns that multiple branches of completion remain possible and that some free choices materially affect outputs. 
 
@@ -10578,7 +10610,7 @@ Second, no external observation comparison may occur until the output has been c
 
 Third, symbolic correctness must precede GPU acceleration. The computational chapters explicitly include “validation against symbolic reference implementation” before performance milestones are treated as meaningful. 
 
-Fourth, the roadmap must preserve branch traceability. The ambiguity register and the validation pipeline both require that free choices, inserted assumptions, and branch-specific completions remain explicit rather than disappearing into code defaults.  
+Fourth, the roadmap must preserve branch traceability. The ambiguity register, the Branch Choice Register, and the validation pipeline all require that free choices, inserted assumptions, and branch-specific completions remain explicit rather than disappearing into code defaults.  
 
 ### 2. Deliverable structure
 
@@ -10602,7 +10634,7 @@ This milestone fixes the exact Minimal GU v1 branch that will be implemented.
 * Minimal GU v1 Specification
 * Mathematical-to-Computational Lowering
 * C# / CUDA / Vulkan Implementation Strategy
-* the current ambiguity register and inserted-assumption list
+* the current ambiguity register, Branch Choice Register, and inserted-assumption list
 
 These inputs are necessary because the completion scaffold explicitly warns that multiple branches of completion remain possible and that some free choices materially affect outputs. 
 
@@ -11426,7 +11458,57 @@ The manuscript now has an explicit ledger for the completion choices it relies o
 
 ### Appendix D. Proof Obligation List
 
-A full appendix-style proof obligation list remains to be assembled from the open problems register and later theorem/proof program.
+This appendix consolidates the manuscript’s proof obligations into an auditable register. It is not a claim that the listed results are already proved. Its purpose is to make every relied-upon theorem-like statement carry an explicit closure state, dependency chain, branch scope, and retirement criterion.
+
+### D.1 Governing rule
+
+A statement belongs in this appendix if any later section does one or more of the following:
+
+1. cites it as mathematical support;
+2. requires it to justify a computational lowering step;
+3. requires it to justify an observational extraction or comparison;
+4. depends on it to upgrade a branch-local result into a branch-independent one.
+
+No result may be treated as silently available once it appears here. The burden is always to state whether it is proved, sketched, branch-local, assumed, or still outstanding.
+
+### D.2 Status vocabulary
+
+| Status | Meaning | May support later formal work? | Notes |
+|---|---|---|---|
+| **Complete** | Fully stated with hypotheses and a completed proof in the active manuscript branch. | Yes | Still branch-scoped unless branch-independence is stated. |
+| **Sketched** | Substantive derivational pathway exists, but proof details are not yet fully written. | Conditionally | Must be cited with a warning. |
+| **Branch-Local** | Closed only on a declared active branch or under inserted branch choices. | Conditionally | Cannot be upgraded to canonical language without further proof. |
+| **Assumed** | Used through an inserted assumption or adopted branch choice rather than proved. | Conditionally | Downstream use must preserve that assumption. |
+| **Outstanding** | Needed for stronger claims but not yet available even branch-locally. | No, except in conditional programmatic discussion | Blocks any stronger theorem language. |
+
+### D.3 Core proof-obligation register
+
+| ID | Statement / theorem target | Present status | Active dependencies | Used later in | Retirement / completion criterion |
+|---|---|---|---|---|---|
+| PO-01 | **Observerse admissibility and typed pullback legality.** Show that the declared observation maps support the pullback operations used later on the active branch. | Branch-Local | observerse definitions, BR-01 | recovery, validation, lowering | Hypotheses, admissibility class, and pullback targets written and proved in one place. |
+| PO-02 | **Topological-spinor admissibility.** Establish the bundle-level existence and admissibility conditions for the active chimeric spinor branch. | Outstanding | BR-02, BR-03 | fermionic sector, spinor ledger | Complete bundle-theoretic construction with explicit hypotheses. |
+| PO-03 | **Topological-to-metric spinor identification.** Turn the asserted identification into a theorem with stabilized hypotheses. | Outstanding | D.11.1, D.11.2, D.12.1, BR-03 | fermionic interpretation, observed-sector recovery | A full theorem with uniqueness/scope statement. |
+| PO-04 | **Zorro / metric-to-connection transmission theorem.** Show the exact conditions under which the declared induced-connection mechanism is well defined. | Outstanding | observerse, metric branch, BR-01 | distinguished-connection origin story | Complete statement and proof of transmission law. |
+| PO-05 | **Typed closure of the principal bundle and tilted gauge structure.** | Sketched | symmetry chapter, BR-04 | torsion, operator, covariance claims | Group law, actions, and equivariance identities stated and proved in closed form. |
+| PO-06 | **Existence / uniqueness or canonicality of \(A_0\).** | Outstanding | BR-04, induced-connection data | torsion, Shiab, affine connection picture | Either intrinsic construction with proof or explicit theorem of non-uniqueness classification. |
+| PO-07 | **Covariance of the corrected augmented torsion realization on the active branch.** | Branch-Local | D.17.2, D.18.1, BR-05 | first-order dynamics, deformation package | Written proof of the branch covariance rule and target typing. |
+| PO-08 | **Identity theory for augmented torsion sufficient for second-order use.** | Sketched | PO-07, BR-05 | variational workbook, stability discussion | Algebraic and differential identities collected and proved. |
+| PO-09 | **Admissibility and principal-symbol control for \(\Sigma_{\mathrm{mc}}\).** | Branch-Local | D.19.1, BR-06 | ellipticity checks, operator benchmarks | Operator domain, codomain, symbol, and adjoint stated in reusable theorem form. |
+| PO-10 | **Classification or uniqueness theory for admissible Shiab branches.** | Outstanding | BR-06 | canonical operator claims | Either uniqueness theorem or classification theorem by covariance/symbol constraints. |
+| PO-11 | **Legality of first variation on the default analytic branch.** | Branch-Local | BR-07, regularity assumptions | variational workbook, second-order branch | Domains, adjoints, and boundary hypotheses stated and checked. |
+| PO-12 | **Typed Euler–Lagrange derivation for the minimal compatible bosonic branch.** | Sketched | BR-07, BR-08 | bosonic second-order equation, lowering | Full first variation leading to declared residual source operator. |
+| PO-13 | **First-order implies second-order on the minimal compatible bosonic branch.** | Sketched | PO-12, BR-08 | dynamics chapter, simulation admissibility | Completed derivation or theorem with exact branch scope. |
+| PO-14 | **Linearization theorem for the declared residual operator.** | Branch-Local | BR-07, BR-08 | deformation complex, numerical Newton tests | Explicit Fréchet derivative and typed background assumptions. |
+| PO-15 | **Adjoint/Hessian package for the minimal branch.** | Branch-Local | PO-14, BR-07 | stability, preconditioning, benchmark design | Adjoint conventions and Hessian-style operator written in closed form. |
+| PO-16 | **Gauge-fixed versus gauge-free PDE relation.** | Outstanding | PO-12, PO-14 | PDE classification, solver design | Precise relation between residual form, gauge choice, and PDE classification. |
+| PO-17 | **Branch-local observed extraction theorem.** Show that the structural extraction used in prediction records is well typed and branch-traceable. | Branch-Local | BR-09, PO-01, BR-08 | prediction registry, observational templates | Stated extraction theorem with explicit branch manifest. |
+| PO-18 | **Branch-independent observed-sector recovery theorem.** | Outstanding | PO-17 plus canonicity results | strong physical identifications | Recovery without dependence on provisional branch choices. |
+| PO-19 | **Lowering correctness theorem for Minimal GU v1 artifacts.** | Branch-Local | BR-10, PO-14, PO-17 | computational appendix, reproducibility contract | Proof or verified specification showing discrete objects preserve typed dependence. |
+| PO-20 | **Observation-comparison admissibility theorem.** Ensure every empirical comparison consumes a typed observational product with explicit falsifier. | Branch-Local | BR-09, BR-10 | validation protocol, Appendix I | Formal source, observable map, assumptions, comparison rule, and falsifier all present. |
+
+### D.4 Immediate consequence for the manuscript
+
+The current document now has a usable proof ledger. This changes the status discipline in three ways. First, later chapters may cite proof-obligation identifiers instead of borrowing theorem language that has not yet been earned. Second, branch-local closure is now visible as branch-local closure, not as silent generality. Third, any future completion pass can be audited by checking whether a proof obligation moved from **Outstanding** or **Sketched** to **Complete** rather than merely gaining more prose.
 
 ### Appendix E. Representation-Theory Workbook
 
@@ -11434,7 +11516,82 @@ The source identifies this appendix as required but does not yet provide it in s
 
 ### Appendix F. Variational and PDE Workbook
 
-The source identifies this appendix as required but does not yet provide it in standalone form.
+This appendix collects the minimum variational and PDE machinery required to treat the active bosonic branch as mathematically executable and numerically admissible without overstating full PDE closure. It is deliberately branch-explicit. It does not claim a complete global well-posedness theory.
+
+### F.1 Scope
+
+The workbook applies to the default analytic branch recorded in BR-07 and to the minimal compatible bosonic dynamics branch recorded in BR-08. Richer bosonic branches and the coupled fermionic branch may inherit its templates only after re-checking every domain, adjoint, and gauge-compatibility statement.
+
+### F.2 Required data for a completed variational branch
+
+A bosonic variational branch counts as completed only when the following package exists in the same declared branch:
+
+1. exact action density;
+2. typed field variables and background data;
+3. regularity assumptions on each field space;
+4. all pairings, inner products, and adjoint conventions used in the derivation;
+5. boundary or asymptotic conditions;
+6. full first variation;
+7. identified Euler–Lagrange operator;
+8. a statement of gauge covariance or exact gauge-fixing semantics;
+9. linearization and adjoint/Hessian package around a declared background.
+
+Any chapter that gives only the terminal field equation without this package may still be meaningful, but it is not a completed variational derivation.
+
+### F.3 Workbook checklist
+
+| Item | Question that must be answered | Present state on active branch | If missing, resulting status |
+|---|---|---|---|
+| V-PDE-01 | Are the field variables and configuration spaces typed? | Yes on BR-07 / BR-08 | Branch not numerically admissible |
+| V-PDE-02 | Is the action density explicitly declared? | Yes at minimal branch level, but richer branches remain partial | Destination formula only |
+| V-PDE-03 | Are adjoint conventions fixed? | Partially, sufficient for branch-local work | Sketched only |
+| V-PDE-04 | Are boundary/asymptotic conditions stated? | Minimal local branch only | No PDE interpretation |
+| V-PDE-05 | Is the first variation written out? | Sketched / branch-local | No theorem-level Euler–Lagrange claim |
+| V-PDE-06 | Is the Euler–Lagrange operator typed? | Yes on the active bosonic branch | Computational lowering blocked if absent |
+| V-PDE-07 | Is gauge covariance or gauge-fixing semantics explicit? | Partial | PDE classification remains open |
+| V-PDE-08 | Is the linearization available about a declared background? | Yes, branch-local package exists | No Newton-style or manufactured-solution workflow |
+| V-PDE-09 | Is the adjoint/Hessian-style operator available? | Yes, branch-local package exists | No stability/preconditioning discussion |
+| V-PDE-10 | Is the branch linked to a proof-obligation ID set? | Now yes through Appendix D | Later sections risk authority drift |
+
+### F.4 Linearization package
+
+For the active bosonic branch, the minimum reusable linearization package is the ordered pair
+
+\[
+D\Upsilon_{(A_\star,\omega_\star)}
+\qquad\text{and}\qquad
+D\Upsilon_{(A_\star,\omega_\star)}^*D\Upsilon_{(A_\star,\omega_\star)}
+\]
+
+about a declared background configuration \((A_\star,\omega_\star)\). The first operator supports residual sensitivity, manufactured-solution checks, and Newton-type solvers. The second supports Hessian-style diagnostics, stability heuristics, preconditioning strategies, and principal-symbol comparison on the active branch. Neither operator may be treated as available unless the background, regularity regime, and adjoint convention are explicitly fixed.
+
+### F.5 PDE classification worksheet
+
+The present workbook separates four questions that are often blurred together:
+
+1. **Residual definition:** is the equation well typed as a nonlinear residual operator?
+2. **Gauge semantics:** is the operator studied before gauge-fixing, after gauge-fixing, or with gauge constraints enforced separately?
+3. **Local PDE class:** does the principal symbol suggest elliptic, weakly elliptic, mixed, or hyperbolic behavior on the declared branch?
+4. **Well-posedness scope:** is the claim merely structural, locally analytic, weak-solution based, or numerically heuristic?
+
+For the active manuscript branch, only the first and parts of the second and third questions are sufficiently closed for reusable computational work. Full well-posedness remains an open strengthening obligation.
+
+### F.6 Minimal admissibility rules for numerics
+
+A numerical experiment on the active branch is admissible only if it records all of the following:
+
+- branch manifest matching the Branch Choice Register;
+- field discretization and background choice;
+- residual definition and normalization;
+- gauge treatment;
+- linearization source and whether it is exact, symbolic, or finite-difference checked;
+- boundary conditions;
+- convergence criterion;
+- emitted proof-obligation references for the mathematics it relies on.
+
+### F.7 What this appendix closes and what it does not
+
+This appendix closes the *workbook* layer: it gives the manuscript a reusable checklist for legal variation, typed Euler–Lagrange reasoning, linearization, and PDE-readiness discipline. It does **not** close the stronger research problems of global well-posedness, fully coupled fermionic variational closure, or branch-independent PDE statements.
 
 ### Appendix G. Computational Specification
 
@@ -11442,11 +11599,70 @@ The computational content now appears principally in Minimal GU v1, Mathematical
 
 ### Appendix H. Simulation Benchmark Suite
 
-The source identifies this appendix as required but does not yet provide it in standalone form.
+This appendix defines the minimum benchmark suite for branch-local executable work. Its purpose is not to prove the physical theory. Its purpose is to ensure that any numerical branch claiming computational readiness has passed explicit correctness, covariance, convergence, and provenance checks.
+
+### H.1 Benchmark policy
+
+Every benchmark record must declare:
+
+1. the exact branch manifest consumed;
+2. the formal source and proof-obligation IDs relied on;
+3. the discretization and gauge treatment;
+4. the expected success criterion;
+5. the failure interpretation;
+6. the emitted artifact set required by the reproducibility contract.
+
+A benchmark failure is not automatically falsification of the theory. It may instead indicate a broken lowering, a branch-sensitive implementation error, a missing gauge treatment, or an unresolved mathematical obligation. The benchmark record must classify which of these is under test.
+
+### H.2 Benchmark families
+
+| Benchmark family | Purpose | Minimum pass criterion | Main failure interpretation |
+|---|---|---|---|
+| **B1. Residual sanity / zero tests** | Check that declared trivial or manufactured reference states produce the expected residual behavior. | Residual norm matches the declared symbolic expectation within tolerance. | Lowering or residual implementation error. |
+| **B2. Covariance / equivariance checks** | Test branch-local covariance claims for augmented torsion and other transformed objects. | Numerical transformation agrees with branch-declared covariance rule. | Branch definition mis-implemented or proof obligation still unresolved in practice. |
+| **B3. Linearization consistency** | Compare exact/symbolic linearization against finite-difference or automatic-differentiation checks. | Linearization error scales with declared order. | Fréchet derivative or background typing error. |
+| **B4. Adjoint / Hessian consistency** | Validate adjoint pairing and Hessian-style operator semantics on the active branch. | Pairing mismatch remains below declared tolerance. | Adjoint convention or discretization inconsistency. |
+| **B5. Gauge-treatment sensitivity** | Distinguish gauge artifacts from branch-stable numerical behavior. | Gauge-fixed and gauge-aware runs agree on declared gauge-invariant outputs. | Gauge dependence is contaminating claimed outputs. |
+| **B6. Principal-symbol / ellipticity probes** | Test the computational realization of the chosen Shiab branch and related symbol diagnostics. | Symbol diagnostics match the declared branch classification. | Wrong active operator branch or symbol implementation error. |
+| **B7. Convergence under refinement** | Check discretization stability of residuals and extracted structural outputs. | Measured convergence trend matches declared scheme. | Discretization not consistent with lowering contract. |
+| **B8. Branch-sensitivity comparison** | Compare nearby admissible branches when available. | Differences remain attributable to declared branch choices and are provenance-traceable. | Hidden branch freezing or provenance loss. |
+| **B9. Performance after correctness** | Measure acceleration only after correctness gates pass. | Performance metrics emitted together with correctness artifacts. | Optimization outran validation. |
+| **B10. Observation-product generation** | Ensure structural outputs become typed observational products before external comparison. | Output artifact includes formal source, observable map, assumptions, and falsifier. | Simulation output is not yet admissible for empirical comparison. |
+
+### H.3 Minimum benchmark suite for the active manuscript branch
+
+The first complete benchmark pass for the current document should contain at least the following ordered tests:
+
+1. **H.3.1 Residual manufactured-solution test** for the minimal bosonic branch.
+2. **H.3.2 Augmented-torsion covariance test** using the active BR-05 realization.
+3. **H.3.3 Shiab principal-symbol consistency test** using \(\Sigma_{\mathrm{mc}}\).
+4. **H.3.4 Linearization versus finite-difference comparison** about a declared background.
+5. **H.3.5 Refinement/convergence test** for one branch-stable structural output.
+6. **H.3.6 Artifact-emission test** verifying branch manifest, proof-obligation references, and reproducibility metadata.
+
+A numerical branch should not be described as benchmarked unless all six tests are present in artifact form.
+
+### H.4 Required emitted artifacts per benchmark
+
+Each benchmark run must emit:
+
+- machine-readable branch manifest;
+- benchmark specification file;
+- input-state digest;
+- solver and discretization metadata;
+- raw output arrays or tensors sufficient for replay;
+- reduced summary metrics;
+- pass/fail classification with tolerance;
+- mapping from benchmark to proof-obligation IDs and branch-register IDs.
+
+### H.5 Interpretation discipline
+
+The benchmark suite establishes **computational readiness**, not physical truth. A passing benchmark shows that the chosen branch is internally executable and auditable at the tested numerical layer. It does not by itself establish branch independence, theoretical uniqueness, or agreement with nature.
 
 ### Appendix I. Observational Comparison Templates
 
 The relevant material currently appears in the falsification and validation protocol and the implementation roadmap.
+
 
 ### Appendix J. Open Problems and Forking Paths
 
