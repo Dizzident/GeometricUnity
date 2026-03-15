@@ -1,44 +1,8 @@
 {
-  "studyId": "atlas-phase7-real-bridge-atlas-20260315130333",
+  "studyId": "atlas-phase8-real-bridge-atlas-20260315141152",
   "levels": [
     {
-      "levelId": "bg-variant-87bfcd04a1b8109d",
-      "solverConverged": true,
-      "quantities": {
-        "residual-norm": 0,
-        "stationarity-norm": 0,
-        "objective-value": 0,
-        "gauge-violation": 0,
-        "solver-converged": 1,
-        "solver-iterations": 0
-      }
-    },
-    {
-      "levelId": "bg-variant-cb5790add48b36f3",
-      "solverConverged": true,
-      "quantities": {
-        "residual-norm": 0,
-        "stationarity-norm": 0,
-        "objective-value": 0,
-        "gauge-violation": 0,
-        "solver-converged": 1,
-        "solver-iterations": 0
-      }
-    },
-    {
-      "levelId": "bg-variant-4f769ab7983db9ca",
-      "solverConverged": true,
-      "quantities": {
-        "residual-norm": 0,
-        "stationarity-norm": 0,
-        "objective-value": 0,
-        "gauge-violation": 0,
-        "solver-converged": 1,
-        "solver-iterations": 0
-      }
-    },
-    {
-      "levelId": "bg-variant-488c9302eab6d0c2",
+      "levelId": "bg-variant-b072647f4a847ff0",
       "solverConverged": true,
       "quantities": {
         "residual-norm": 0,

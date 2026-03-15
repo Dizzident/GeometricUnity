@@ -52,8 +52,8 @@
       "totalUncertainty": 0.012
     },
     "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega",
-    "environmentId": "env-imported-synthetic-example",
-    "refinementLevel": "imported-example",
+    "environmentId": "env-imported-repo-benchmark",
+    "refinementLevel": "imported-repo-benchmark",
     "extractionMethod": "eigenvalue-ratio",
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",
@@ -115,8 +115,8 @@
       "totalUncertainty": 0.05
     },
     "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega",
-    "environmentId": "env-imported-synthetic-example",
-    "refinementLevel": "imported-example",
+    "environmentId": "env-imported-repo-benchmark",
+    "refinementLevel": "imported-repo-benchmark",
     "extractionMethod": "eigenvalue-ratio",
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",
@@ -178,8 +178,8 @@
       "totalUncertainty": 0.28
     },
     "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega",
-    "environmentId": "env-imported-synthetic-example",
-    "refinementLevel": "imported-example",
+    "environmentId": "env-imported-repo-benchmark",
+    "refinementLevel": "imported-repo-benchmark",
     "extractionMethod": "eigenvalue-ratio",
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",
@@ -241,8 +241,8 @@
       "totalUncertainty": 0.006
     },
     "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega",
-    "environmentId": "env-imported-synthetic-example",
-    "refinementLevel": "imported-example",
+    "environmentId": "env-imported-repo-benchmark",
+    "refinementLevel": "imported-repo-benchmark",
     "extractionMethod": "eigenvalue-ratio",
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",
@@ -304,8 +304,8 @@
       "totalUncertainty": 0.11
     },
     "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega",
-    "environmentId": "env-imported-synthetic-example",
-    "refinementLevel": "imported-example",
+    "environmentId": "env-imported-repo-benchmark",
+    "refinementLevel": "imported-repo-benchmark",
     "extractionMethod": "eigenvalue-ratio",
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",

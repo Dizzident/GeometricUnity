@@ -8,13 +8,13 @@
     "structuralMismatchScore": 0.35,
     "consistent": false,
     "inconsistencyDescription": "Candidate \u0027fermion-registry-phase4-toy-v1-0000\u0027 exposes only 1 persisted family source(s); at least 2 are required for the reference representation-content check.",
-    "origin": "bridge-derived",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -32,13 +32,13 @@
     "structuralMismatchScore": 0.04,
     "consistent": true,
     "inconsistencyDescription": "Candidate \u0027fermion-registry-phase4-toy-v1-0001\u0027 satisfies the reference representation-content check.",
-    "origin": "bridge-derived",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -56,13 +56,13 @@
     "structuralMismatchScore": 0.08,
     "consistent": true,
     "inconsistencyDescription": "Candidate \u0027fermion-registry-phase4-toy-v1-0002\u0027 satisfies the reference representation-content check.",
-    "origin": "bridge-derived",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",

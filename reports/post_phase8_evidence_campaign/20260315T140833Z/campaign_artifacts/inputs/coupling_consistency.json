@@ -1,0 +1,71 @@
+[
+  {
+    "recordId": "cpl-fermion-registry-phase4-toy-v1-0000",
+    "candidateId": "fermion-registry-phase4-toy-v1-0000",
+    "couplingType": "phase4-top-coupling-proxy",
+    "relativeSpread": 0,
+    "consistent": true,
+    "notes": "No persisted top-coupling entries referenced this candidate\u0027s contributing family modes; treated as zero-spread placeholder.",
+    "origin": "upstream-sourced",
+    "sourceArtifactRefs": [
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/coupling_atlas.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
+    ],
+    "provenance": {
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
+      "codeRevision": "cli",
+      "branch": {
+        "branchId": "cli",
+        "schemaVersion": "1.0.0"
+      },
+      "backend": "cpu"
+    }
+  },
+  {
+    "recordId": "cpl-fermion-registry-phase4-toy-v1-0001",
+    "candidateId": "fermion-registry-phase4-toy-v1-0001",
+    "couplingType": "phase4-top-coupling-proxy",
+    "relativeSpread": 0.1454443725688146,
+    "consistent": true,
+    "notes": "Derived from 7 persisted top-coupling sample(s) for contributing family modes.",
+    "origin": "upstream-sourced",
+    "sourceArtifactRefs": [
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/coupling_atlas.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
+    ],
+    "provenance": {
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
+      "codeRevision": "cli",
+      "branch": {
+        "branchId": "cli",
+        "schemaVersion": "1.0.0"
+      },
+      "backend": "cpu"
+    }
+  },
+  {
+    "recordId": "cpl-fermion-registry-phase4-toy-v1-0002",
+    "candidateId": "fermion-registry-phase4-toy-v1-0002",
+    "couplingType": "phase4-top-coupling-proxy",
+    "relativeSpread": 0.13731252612232364,
+    "consistent": true,
+    "notes": "Derived from 13 persisted top-coupling sample(s) for contributing family modes.",
+    "origin": "upstream-sourced",
+    "sourceArtifactRefs": [
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/coupling_atlas.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
+    ],
+    "provenance": {
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
+      "codeRevision": "cli",
+      "branch": {
+        "branchId": "cli",
+        "schemaVersion": "1.0.0"
+      },
+      "backend": "cpu"
+    }
+  }
+]

@@ -1,6 +1,6 @@
 {
   "tableId": "su2-branch-refinement-env-targets-v3",
-  "description": "Target table for the bridge-backed reference campaign. It mixes toy-placeholder controls, derived-synthetic checks, and one stronger evidence-grade benchmark that is anchored to imported-geometry provenance rather than direct experiment. This is still not real-world physics evidence, but it is strong enough to separate control-study success from benchmark mismatch.",
+  "description": "Target table for the bridge-backed reference campaign. It mixes toy-placeholder controls, internal derived-synthetic checks, and one stronger evidence-grade benchmark anchored to a real imported repository dataset path rather than to direct experiment. This is still not real-world physics evidence, but it is strong enough to separate control-study success from internal benchmark mismatch.",
   "targets": [
     {
       "observableId": "bosonic-eigenvalue-ratio-1",
@@ -10,6 +10,7 @@
       "source": "synthetic-toy-v1",
       "targetProvenance": "synthetic-toy-v1",
       "evidenceTier": "toy-placeholder",
+      "benchmarkClass": "control",
       "targetEnvironmentTier": "toy",
       "distributionModel": "gaussian",
       "notes": "Control-study target aligned with the historical toy reference table."
@@ -22,6 +23,7 @@
       "source": "synthetic-toy-v1",
       "targetProvenance": "synthetic-toy-v1",
       "evidenceTier": "toy-placeholder",
+      "benchmarkClass": "control",
       "targetEnvironmentTier": "toy",
       "distributionModel": "gaussian",
       "notes": "Control-study target aligned with the historical toy reference table."
@@ -34,6 +36,7 @@
       "source": "synthetic-toy-v1",
       "targetProvenance": "synthetic-toy-v1",
       "evidenceTier": "toy-placeholder",
+      "benchmarkClass": "control",
       "targetEnvironmentTier": "toy",
       "distributionModel": "gaussian",
       "notes": "Control-study target aligned with the historical toy reference table."
@@ -46,6 +49,7 @@
       "source": "synthetic-toy-v1",
       "targetProvenance": "synthetic-toy-v1",
       "evidenceTier": "toy-placeholder",
+      "benchmarkClass": "control",
       "targetEnvironmentTier": "toy",
       "distributionModel": "gaussian",
       "notes": "Control-study target aligned with the historical toy reference table."
@@ -58,6 +62,7 @@
       "source": "synthetic-toy-v1",
       "targetProvenance": "synthetic-toy-v1",
       "evidenceTier": "toy-placeholder",
+      "benchmarkClass": "control",
       "targetEnvironmentTier": "toy",
       "distributionModel": "gaussian",
       "notes": "Control-study target aligned with the historical toy reference table."
@@ -70,9 +75,10 @@
       "source": "derived-synthetic-su2-model-v2",
       "targetProvenance": "derived-synthetic-su2-model-v2",
       "evidenceTier": "derived-synthetic",
+      "benchmarkClass": "internal-benchmark",
       "targetEnvironmentTier": "structured",
       "distributionModel": "gaussian",
-      "notes": "Derived-synthetic check from the executable SU(2) toy model; useful for checking whether the structured-environment observable stays near the analytic reference."
+      "notes": "Derived-synthetic internal benchmark from the executable SU(2) toy model; useful for checking whether the structured-environment observable stays near the analytic reference."
     },
     {
       "observableId": "fermionic-eigenvalue-ratio-1",
@@ -82,6 +88,7 @@
       "source": "synthetic-small-sample-v1",
       "targetProvenance": "synthetic-small-sample-v1",
       "evidenceTier": "toy-placeholder",
+      "benchmarkClass": "control",
       "targetEnvironmentTier": "toy",
       "distributionModel": "student-t",
       "studentTDegreesOfFreedom": 4.0,
@@ -89,18 +96,19 @@
     },
     {
       "observableId": "bosonic-eigenvalue-ratio-2",
-      "label": "bosonic-mode-2-imported-geometry-benchmark",
+      "label": "bosonic-mode-2-imported-repo-benchmark",
       "value": 0.6,
       "uncertainty": 0.05,
       "uncertaintyLower": 0.03,
       "uncertaintyUpper": 0.05,
-      "source": "imported-geometry-benchmark-v1",
-      "targetProvenance": "imported-geometry-benchmark-v1",
+      "source": "imported-repo-benchmark-v1",
+      "targetProvenance": "imported-repo-benchmark-v1",
       "evidenceTier": "evidence-grade",
-      "targetEnvironmentId": "env-imported-synthetic-example",
+      "benchmarkClass": "internal-benchmark",
+      "targetEnvironmentId": "env-imported-repo-benchmark",
       "targetEnvironmentTier": "imported",
       "distributionModel": "gaussian-asymmetric",
-      "notes": "Stronger benchmark tied to the imported-geometry side of the campaign. It is evidence-grade within the repository contract because it is not a toy placeholder, but it is still not an experimental measurement."
+      "notes": "Stronger internal benchmark tied to the imported repository mesh side of the campaign. It is evidence-grade within the repository contract because it is not a toy placeholder, but it is still not an external measurement or outside dataset."
     }
   ]
 }

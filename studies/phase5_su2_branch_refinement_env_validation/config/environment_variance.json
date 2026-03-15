@@ -5,16 +5,16 @@
     "environmentTierId": "imported\u002Bstructured\u002Btoy",
     "relativeStdDev": 0.08122786587080687,
     "flagged": false,
-    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-synthetic-example.",
-    "origin": "bridge-derived",
+    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-repo-benchmark.",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_toy_record.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_structured_4x4_record.json",
-      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_example.json"
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_repo_benchmark.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -29,16 +29,16 @@
     "environmentTierId": "imported\u002Bstructured\u002Btoy",
     "relativeStdDev": 0.0282043451378447,
     "flagged": false,
-    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-synthetic-example.",
-    "origin": "bridge-derived",
+    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-repo-benchmark.",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_toy_record.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_structured_4x4_record.json",
-      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_example.json"
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_repo_benchmark.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -53,16 +53,16 @@
     "environmentTierId": "imported\u002Bstructured\u002Btoy",
     "relativeStdDev": 0.0243409913783556,
     "flagged": false,
-    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-synthetic-example.",
-    "origin": "bridge-derived",
+    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-repo-benchmark.",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_toy_record.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_structured_4x4_record.json",
-      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_example.json"
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_repo_benchmark.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -77,16 +77,16 @@
     "environmentTierId": "imported\u002Bstructured\u002Btoy",
     "relativeStdDev": 0.03227227540248601,
     "flagged": false,
-    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-synthetic-example.",
-    "origin": "bridge-derived",
+    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-repo-benchmark.",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_toy_record.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_structured_4x4_record.json",
-      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_example.json"
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_repo_benchmark.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -101,16 +101,16 @@
     "environmentTierId": "imported\u002Bstructured\u002Btoy",
     "relativeStdDev": 0.028217139152768304,
     "flagged": false,
-    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-synthetic-example.",
-    "origin": "bridge-derived",
+    "notes": "Derived from 3 environment-specific observable record(s): env-structured-4x4, env-toy-2d-trivial, env-imported-repo-benchmark.",
+    "origin": "upstream-sourced",
     "sourceArtifactRefs": [
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_toy_record.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_structured_4x4_record.json",
-      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_example.json"
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/env_imported_repo_benchmark.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",

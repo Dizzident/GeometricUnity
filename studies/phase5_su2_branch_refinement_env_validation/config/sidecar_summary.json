@@ -8,7 +8,7 @@
       "inputCount": 3,
       "outputCount": 3,
       "originCounts": {
-        "bridge-derived": 3
+        "upstream-sourced": 3
       }
     },
     {
@@ -17,7 +17,7 @@
       "inputCount": 5,
       "outputCount": 5,
       "originCounts": {
-        "bridge-derived": 5
+        "upstream-sourced": 5
       }
     },
     {
@@ -26,7 +26,7 @@
       "inputCount": 3,
       "outputCount": 3,
       "originCounts": {
-        "bridge-derived": 3
+        "upstream-sourced": 3
       }
     },
     {
@@ -40,7 +40,7 @@
     }
   ],
   "provenance": {
-    "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+    "createdAt": "2026-03-15T14:13:10.9228399+00:00",
     "codeRevision": "cli",
     "branch": {
       "branchId": "cli",

@@ -1,0 +1,17 @@
+{
+  "studyId": "atlas-phase8-real-bridge-atlas-20260315141152",
+  "levels": [
+    {
+      "levelId": "bg-variant-b072647f4a847ff0",
+      "solverConverged": true,
+      "quantities": {
+        "residual-norm": 0,
+        "stationarity-norm": 0,
+        "objective-value": 0,
+        "gauge-violation": 0,
+        "solver-converged": 1,
+        "solver-iterations": 0
+      }
+    }
+  ]
+}
