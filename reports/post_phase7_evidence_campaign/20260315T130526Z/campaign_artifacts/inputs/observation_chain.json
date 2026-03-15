@@ -1,0 +1,89 @@
+[
+  {
+    "candidateId": "fermion-registry-phase4-toy-v1-0000",
+    "primarySourceId": "cluster-0",
+    "observableId": "bosonic-eigenvalue-ratio-1",
+    "nativeArtifactRef": "spectral:bg-toy2d-cos-sin-su2-v1",
+    "observedArtifactRef": "observable:bosonic-eigenvalue-ratio-1:env-imported-synthetic-example",
+    "extractionArtifactRef": "registry:fermion-registry-phase4-toy-v1-0000",
+    "auxiliaryModelId": "phase4-observation-pipeline-bridge",
+    "completenessStatus": "complete",
+    "sensitivityScore": 0.2,
+    "auxiliaryModelSensitivity": 0.16,
+    "passed": true,
+    "notes": "Bridge-derived from persisted spectral artifact \u0027bg-toy2d-cos-sin-su2-v1\u0027 and registry observation confidence 0.",
+    "origin": "bridge-derived",
+    "sourceArtifactRefs": [
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_spectral_result.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json"
+    ],
+    "provenance": {
+      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "codeRevision": "cli",
+      "branch": {
+        "branchId": "cli",
+        "schemaVersion": "1.0.0"
+      },
+      "backend": "cpu"
+    }
+  },
+  {
+    "candidateId": "fermion-registry-phase4-toy-v1-0001",
+    "primarySourceId": "cluster-1",
+    "observableId": "bosonic-eigenvalue-ratio-2",
+    "nativeArtifactRef": "spectral:bg-toy2d-cos-sin-su2-v1",
+    "observedArtifactRef": "observable:bosonic-eigenvalue-ratio-2:env-imported-synthetic-example",
+    "extractionArtifactRef": "registry:fermion-registry-phase4-toy-v1-0001",
+    "auxiliaryModelId": "phase4-observation-pipeline-bridge",
+    "completenessStatus": "complete",
+    "sensitivityScore": 0.22,
+    "auxiliaryModelSensitivity": 0.18,
+    "passed": true,
+    "notes": "Bridge-derived from persisted spectral artifact \u0027bg-toy2d-cos-sin-su2-v1\u0027 and registry observation confidence 0.",
+    "origin": "bridge-derived",
+    "sourceArtifactRefs": [
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_spectral_result.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json"
+    ],
+    "provenance": {
+      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "codeRevision": "cli",
+      "branch": {
+        "branchId": "cli",
+        "schemaVersion": "1.0.0"
+      },
+      "backend": "cpu"
+    }
+  },
+  {
+    "candidateId": "fermion-registry-phase4-toy-v1-0002",
+    "primarySourceId": "cluster-2",
+    "observableId": "bosonic-eigenvalue-ratio-3",
+    "nativeArtifactRef": "spectral:bg-toy2d-cos-sin-su2-v1",
+    "observedArtifactRef": "observable:bosonic-eigenvalue-ratio-3:env-imported-synthetic-example",
+    "extractionArtifactRef": "registry:fermion-registry-phase4-toy-v1-0002",
+    "auxiliaryModelId": "phase4-observation-pipeline-bridge",
+    "completenessStatus": "complete",
+    "sensitivityScore": 0.24000000000000002,
+    "auxiliaryModelSensitivity": 0.2,
+    "passed": true,
+    "notes": "Bridge-derived from persisted spectral artifact \u0027bg-toy2d-cos-sin-su2-v1\u0027 and registry observation confidence 0.",
+    "origin": "bridge-derived",
+    "sourceArtifactRefs": [
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_spectral_result.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json",
+      "/home/josh/Documents/GitHub/GeometricUnity/studies/phase5_su2_branch_refinement_env_validation/config/observables.json"
+    ],
+    "provenance": {
+      "createdAt": "2026-03-15T13:05:59.8983816+00:00",
+      "codeRevision": "cli",
+      "branch": {
+        "branchId": "cli",
+        "schemaVersion": "1.0.0"
+      },
+      "backend": "cpu"
+    }
+  }
+]

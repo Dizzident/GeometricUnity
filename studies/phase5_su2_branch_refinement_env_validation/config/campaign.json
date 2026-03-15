@@ -2,12 +2,12 @@
   "campaignId": "phase5-su2-branch-refinement-env-validation",
   "schemaVersion": "1.1.0",
   "branchFamilySpec": {
-    "studyId": "phase5-su2-bridge-backed-branch-family",
+    "studyId": "phase7-su2-real-bridge-backed-branch-family",
     "branchVariantIds": [
-      "bg-variant-ca9db26f64fb3512",
-      "bg-variant-fc228fbd099d34cd",
-      "bg-variant-3c091fddace3b85f",
-      "bg-variant-4eeababb3ec0022f"
+      "bg-variant-87bfcd04a1b8109d",
+      "bg-variant-cb5790add48b36f3",
+      "bg-variant-4f769ab7983db9ca",
+      "bg-variant-488c9302eab6d0c2"
     ],
     "targetQuantityIds": [
       "residual-norm",
@@ -37,7 +37,7 @@
     ],
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",
-      "codeRevision": "phase6-bridge-reference-atlas-v1",
+      "codeRevision": "phase7-real-atlas-env-aware-v1",
       "branch": { "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega", "schemaVersion": "1.0" },
       "backend": "cpu"
     }
@@ -60,7 +60,7 @@
     ],
     "provenance": {
       "createdAt": "2026-03-16T00:00:00+00:00",
-      "codeRevision": "phase6-bridge-reference-atlas-v1",
+      "codeRevision": "phase7-real-atlas-env-aware-v1",
       "branch": { "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega", "schemaVersion": "1.0" },
       "backend": "cpu"
     }
@@ -74,10 +74,10 @@
   "falsificationPolicy": {},
   "provenance": {
     "createdAt": "2026-03-16T00:00:00+00:00",
-    "codeRevision": "phase6-bridge-reference-atlas-v1",
+    "codeRevision": "phase7-real-atlas-env-aware-v1",
     "branch": { "branchId": "V1-identity-shiab-trivial-torsion-simple-a0-omega", "schemaVersion": "1.0" },
     "backend": "cpu",
-    "notes": "Standard evidence campaign: bridge-backed branch/refinement evidence, explicit sidecars, multi-environment observables, and mixed target tiers."
+    "notes": "Phase VII standard evidence campaign: real persisted toy-control atlas for the bridge path, origin-labeled sidecars, multi-environment observables, and environment-aware mixed target tiers."
   },
   "branchQuantityValuesPath": "branch_quantity_values.json",
   "refinementValuesPath": "refinement_values.json",

@@ -1,52 +1,52 @@
 {
-  "studyId": "phase6-reference-background-atlas",
+  "studyId": "atlas-phase7-real-bridge-atlas-20260315130333",
   "levels": [
     {
-      "levelId": "bg-variant-ca9db26f64fb3512",
+      "levelId": "bg-variant-87bfcd04a1b8109d",
       "solverConverged": true,
       "quantities": {
-        "residual-norm": 0.012,
-        "stationarity-norm": 0.006,
-        "objective-value": 0.003,
-        "gauge-violation": 0.0002,
+        "residual-norm": 0,
+        "stationarity-norm": 0,
+        "objective-value": 0,
+        "gauge-violation": 0,
         "solver-converged": 1,
-        "solver-iterations": 18
+        "solver-iterations": 0
       }
     },
     {
-      "levelId": "bg-variant-fc228fbd099d34cd",
+      "levelId": "bg-variant-cb5790add48b36f3",
       "solverConverged": true,
       "quantities": {
-        "residual-norm": 0.0124,
-        "stationarity-norm": 0.0062,
-        "objective-value": 0.00305,
-        "gauge-violation": 0.00021,
+        "residual-norm": 0,
+        "stationarity-norm": 0,
+        "objective-value": 0,
+        "gauge-violation": 0,
         "solver-converged": 1,
-        "solver-iterations": 19
+        "solver-iterations": 0
       }
     },
     {
-      "levelId": "bg-variant-3c091fddace3b85f",
+      "levelId": "bg-variant-4f769ab7983db9ca",
       "solverConverged": true,
       "quantities": {
-        "residual-norm": 0.0118,
-        "stationarity-norm": 0.0059,
-        "objective-value": 0.00298,
-        "gauge-violation": 0.00019,
+        "residual-norm": 0,
+        "stationarity-norm": 0,
+        "objective-value": 0,
+        "gauge-violation": 0,
         "solver-converged": 1,
-        "solver-iterations": 18
+        "solver-iterations": 0
       }
     },
     {
-      "levelId": "bg-variant-4eeababb3ec0022f",
+      "levelId": "bg-variant-488c9302eab6d0c2",
       "solverConverged": true,
       "quantities": {
-        "residual-norm": 0.0121,
-        "stationarity-norm": 0.0061,
-        "objective-value": 0.00302,
-        "gauge-violation": 0.0002,
+        "residual-norm": 0,
+        "stationarity-norm": 0,
+        "objective-value": 0,
+        "gauge-violation": 0,
         "solver-converged": 1,
-        "solver-iterations": 19
+        "solver-iterations": 0
       }
     }
   ]
