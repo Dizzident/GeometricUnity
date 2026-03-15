@@ -13,11 +13,12 @@
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json",
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
     ],
+    "p11StabilizationNote": "Phase XI P11-M5 examination: candidate fermion-registry-phase4-toy-v1-0000 is a singleton cluster (cluster-0) with one contributing family source (ferm-family-0000). The Phase IV fermion family atlas (studies/phase4_fermion_family_atlas_001/output/fermion_family_atlas.json) was searched; no second persistent family exists for this cluster in the current repository context. Closing the fatal requires new branch variants that produce a second persistent fermion family for this candidate, or a revised atlas from a higher-fidelity study. This blocker is preserved as an unresolved scientific limitation per D-P11-004 and P11-006.",
     "provenance": {
-      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
-      "codeRevision": "cli",
+      "createdAt": "2026-03-15T14:46:41.6921496+00:00",
+      "codeRevision": "phase11-rep-content-stabilization-v1",
       "branch": {
-        "branchId": "cli",
+        "branchId": "phase11-m5-stabilization",
         "schemaVersion": "1.0.0"
       },
       "backend": "cpu"
@@ -38,7 +39,7 @@
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
+      "createdAt": "2026-03-15T14:46:41.6921496+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",
@@ -62,7 +63,7 @@
       "/home/josh/Documents/GitHub/GeometricUnity/studies/phase4_fermion_family_atlas_001/output/unified_particle_registry.json"
     ],
     "provenance": {
-      "createdAt": "2026-03-15T14:13:10.9228399+00:00",
+      "createdAt": "2026-03-15T14:46:41.6921496+00:00",
       "codeRevision": "cli",
       "branch": {
         "branchId": "cli",

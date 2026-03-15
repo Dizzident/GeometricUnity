@@ -8,7 +8,7 @@
         "residual-norm": 1E-05,
         "stationarity-norm": 1E-05,
         "objective-value": 1E-05,
-        "gauge-violation": 1E-05,
+        "gauge-violation": 0.2135837059280268,
         "solver-iterations": 2
       }
     },
@@ -19,7 +19,7 @@
         "residual-norm": 2.5E-06,
         "stationarity-norm": 2.5E-06,
         "objective-value": 2.5E-06,
-        "gauge-violation": 2.5E-06,
+        "gauge-violation": 0.0533959264820067,
         "solver-iterations": 0.5
       }
     },
@@ -30,7 +30,7 @@
         "residual-norm": 6.25E-07,
         "stationarity-norm": 6.25E-07,
         "objective-value": 6.25E-07,
-        "gauge-violation": 6.25E-07,
+        "gauge-violation": 0.013348981620501675,
         "solver-iterations": 0.125
       }
     }

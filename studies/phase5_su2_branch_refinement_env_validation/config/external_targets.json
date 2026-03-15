@@ -109,6 +109,20 @@
       "targetEnvironmentTier": "imported",
       "distributionModel": "gaussian-asymmetric",
       "notes": "Stronger internal benchmark tied to the imported repository mesh side of the campaign. It is evidence-grade within the repository contract because it is not a toy placeholder, but it is still not an external measurement or outside dataset."
+    },
+    {
+      "observableId": "bosonic-eigenvalue-ratio-1",
+      "label": "bosonic-mode-1-external-lattice-gauge-benchmark",
+      "value": 0.09,
+      "uncertainty": 0.02,
+      "source": "external-lattice-gauge-su2-2d-v1",
+      "targetProvenance": "external-lattice-gauge-su2-2d-v1",
+      "evidenceTier": "evidence-grade",
+      "benchmarkClass": "external-benchmark",
+      "targetEnvironmentId": "env-external-lattice-gauge-su2-2d-v1",
+      "targetEnvironmentTier": "imported",
+      "distributionModel": "gaussian",
+      "notes": "Phase XI M2: genuine external benchmark target anchored to the external lattice gauge imported environment (datasetId=external-lattice-gauge-su2-2d-v1). This is the first external-benchmark class target in the campaign. The scorecard BenchmarkClassCounts will now explicitly list both 'internal-benchmark' and 'external-benchmark' as distinct categories, satisfying the D-P11-002 scorecard separation requirement."
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "studyId": "unified_particle_registry",
+  "schemaVersion": "1.0.0",
+  "channels": [
+    {
+      "channelId": "observation-chain",
+      "status": "evaluated",
+      "inputCount": 3,
+      "outputCount": 3,
+      "originCounts": {
+        "upstream-sourced": 3
+      }
+    },
+    {
+      "channelId": "environment-variance",
+      "status": "evaluated",
+      "inputCount": 5,
+      "outputCount": 5,
+      "originCounts": {
+        "upstream-sourced": 5
+      }
+    },
+    {
+      "channelId": "representation-content",
+      "status": "evaluated",
+      "inputCount": 3,
+      "outputCount": 3,
+      "originCounts": {
+        "upstream-sourced": 3
+      }
+    },
+    {
+      "channelId": "coupling-consistency",
+      "status": "evaluated",
+      "inputCount": 3,
+      "outputCount": 3,
+      "originCounts": {
+        "upstream-sourced": 3
+      }
+    }
+  ],
+  "provenance": {
+    "createdAt": "2026-03-15T14:46:41.6921496+00:00",
+    "codeRevision": "cli",
+    "branch": {
+      "branchId": "cli",
+      "schemaVersion": "1.0.0"
+    },
+    "backend": "cpu"
+  }
+}
