@@ -6,6 +6,11 @@
     "mode-bg-phase12-bg-a-20260315212202-000",
     "mode-bg-phase12-bg-a-20260315212202-001"
   ],
+  "selectedFermionModeIndices": [
+    0,
+    1
+  ],
+  "fermionModeSourcePath": "studies/phase12_joined_calculation_001/output/background_family/fermions/fermion_modes_bg-phase12-bg-a-20260315212202.json",
   "geometry": {
     "meshSource": "ToyGeometryFactory.CreateStructuredFiberBundle2D(rows: 2, cols: 2).AmbientMesh",
     "vertexCount": 27,

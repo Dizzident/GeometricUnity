@@ -18,7 +18,7 @@
     "variationMethod": "analytic-dirac-variation-matrix-element:v1",
     "variationEvidenceId": "analytic-variation:bg-phase12-bg-a-20260315212202-mode-0:studies/phase12_joined_calculation_001/output/background_family/spectra/modes/bg-phase12-bg-a-20260315212202-mode-0.json",
     "provenance": {
-      "createdAt": "2026-04-30T00:55:38.8179204+00:00",
+      "createdAt": "2026-04-30T01:02:21.8239473+00:00",
       "codeRevision": "phase84-first-boson-prediction-attempt",
       "branch": {
         "branchId": "phase84-first-boson-prediction-attempt",
