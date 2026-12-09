@@ -139,6 +139,12 @@ const string Phase248HiggsScalarRepairabilityAuditPath = "studies/phase248_higgs
 const string Phase249InvariantOriginSearchPath = "studies/phase249_invariant_origin_search_for_near_miss_constants_001/output/invariant_origin_search_for_near_miss_constants.json";
 const string Phase250Phase46ElectroweakFeatureSourceLineageAuditPath = "studies/phase250_phase46_electroweak_feature_source_lineage_audit_001/output/phase46_electroweak_feature_source_lineage_audit.json";
 const string Phase628LegacyDefensibleValueLineageDemotionAuditPath = "studies/phase628_legacy_defensible_value_lineage_demotion_audit_001/output/legacy_defensible_value_lineage_demotion_audit_summary.json";
+const string Phase629DraftGenerationChargeTableBranchingAuditPath = "studies/phase629_draft_generation_charge_table_branching_audit_001/output/draft_generation_charge_table_branching_audit_summary.json";
+const string Phase630DraftUnitaryFormDegreeDecompositionAuditPath = "studies/phase630_draft_unitary_form_degree_decomposition_audit_001/output/draft_unitary_form_degree_decomposition_audit_summary.json";
+const string Phase631GaugeAnomalyObjectionTransferAuditPath = "studies/phase631_gauge_anomaly_objection_transfer_audit_001/output/gauge_anomaly_objection_transfer_audit_summary.json";
+const string Phase632ShiabFullTwoFormDomainUniquenessAuditPath = "studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/output/shiab_full_two_form_domain_uniqueness_audit_summary.json";
+const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/phase633_draft_standard_model_group_intersection_audit_001/output/draft_standard_model_group_intersection_audit_summary.json";
+const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase251UpstreamWzIdentityRuleSourceChainAuditPath = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit.json";
 const string Phase252WzNormalizationClosureSourceContractAuditPath = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit.json";
 const string Phase253GlobalObservedSectorVacuumScanPath = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan.json";
@@ -632,6 +638,12 @@ using var phase248 = TryParseJson(Phase248HiggsScalarRepairabilityAuditPath);
 using var phase249 = TryParseJson(Phase249InvariantOriginSearchPath);
 using var phase250 = TryParseJson(Phase250Phase46ElectroweakFeatureSourceLineageAuditPath);
 using var phase628 = TryParseJson(Phase628LegacyDefensibleValueLineageDemotionAuditPath);
+using var phase629 = TryParseJson(Phase629DraftGenerationChargeTableBranchingAuditPath);
+using var phase630 = TryParseJson(Phase630DraftUnitaryFormDegreeDecompositionAuditPath);
+using var phase631 = TryParseJson(Phase631GaugeAnomalyObjectionTransferAuditPath);
+using var phase632 = TryParseJson(Phase632ShiabFullTwoFormDomainUniquenessAuditPath);
+using var phase633 = TryParseJson(Phase633DraftStandardModelGroupIntersectionAuditPath);
+using var phase634 = TryParseJson(Phase634FourteenDimensionalAnomalyPolynomialAuditPath);
 using var phase251 = TryParseJson(Phase251UpstreamWzIdentityRuleSourceChainAuditPath);
 using var phase252 = TryParseJson(Phase252WzNormalizationClosureSourceContractAuditPath);
 using var phase253 = TryParseJson(Phase253GlobalObservedSectorVacuumScanPath);
@@ -1949,6 +1961,60 @@ var package = new
             legacyGatesEdited = JsonBool(phase628.RootElement, "legacyGatesEdited"),
             promotedPhysicalMassClaimCount = JsonInt(phase628.RootElement, "promotedPhysicalMassClaimCount"),
             decision = JsonString(phase628.RootElement, "decision"),
+        }
+        : null,
+    draftGenerationChargeTableBranchingAudit = phase629 is not null
+        ? new
+        {
+            status = JsonString(phase629.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase629.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase629.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase629.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    draftUnitaryFormDegreeDecompositionAudit = phase630 is not null
+        ? new
+        {
+            status = JsonString(phase630.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase630.RootElement, "passedCheckCount"),
+            checkCount = JsonInt(phase630.RootElement, "checkCount"),
+            promotedPhysicalMassClaimCount = JsonInt(phase630.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    gaugeAnomalyObjectionTransferAudit = phase631 is not null
+        ? new
+        {
+            status = JsonString(phase631.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase631.RootElement, "passedCheckCount"),
+            checkCount = JsonInt(phase631.RootElement, "checkCount"),
+            promotedPhysicalMassClaimCount = JsonInt(phase631.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    shiabFullTwoFormDomainUniquenessAudit = phase632 is not null
+        ? new
+        {
+            status = JsonString(phase632.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase632.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase632.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase632.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    draftStandardModelGroupIntersectionAudit = phase633 is not null
+        ? new
+        {
+            status = JsonString(phase633.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase633.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase633.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase633.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    fourteenDimensionalAnomalyPolynomialAudit = phase634 is not null
+        ? new
+        {
+            status = JsonString(phase634.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase634.RootElement, "passedCheckCount"),
+            checkCount = JsonInt(phase634.RootElement, "checkCount"),
+            promotedPhysicalMassClaimCount = JsonInt(phase634.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

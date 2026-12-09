@@ -47,6 +47,12 @@ const string Phase248Path = "studies/phase248_higgs_scalar_repairability_audit_0
 const string Phase249Path = "studies/phase249_invariant_origin_search_for_near_miss_constants_001/output/invariant_origin_search_for_near_miss_constants_summary.json";
 const string Phase250Path = "studies/phase250_phase46_electroweak_feature_source_lineage_audit_001/output/phase46_electroweak_feature_source_lineage_audit_summary.json";
 const string Phase628Path = "studies/phase628_legacy_defensible_value_lineage_demotion_audit_001/output/legacy_defensible_value_lineage_demotion_audit_summary.json";
+const string Phase629Path = "studies/phase629_draft_generation_charge_table_branching_audit_001/output/draft_generation_charge_table_branching_audit_summary.json";
+const string Phase630Path = "studies/phase630_draft_unitary_form_degree_decomposition_audit_001/output/draft_unitary_form_degree_decomposition_audit_summary.json";
+const string Phase631Path = "studies/phase631_gauge_anomaly_objection_transfer_audit_001/output/gauge_anomaly_objection_transfer_audit_summary.json";
+const string Phase632Path = "studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/output/shiab_full_two_form_domain_uniqueness_audit_summary.json";
+const string Phase633Path = "studies/phase633_draft_standard_model_group_intersection_audit_001/output/draft_standard_model_group_intersection_audit_summary.json";
+const string Phase634Path = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase251Path = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit_summary.json";
 const string Phase252Path = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit_summary.json";
 const string Phase253Path = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan_summary.json";
@@ -461,6 +467,12 @@ using var phase248 = File.Exists(Phase248Path) ? JsonDocument.Parse(File.ReadAll
 using var phase249 = File.Exists(Phase249Path) ? JsonDocument.Parse(File.ReadAllText(Phase249Path)) : null;
 using var phase250 = File.Exists(Phase250Path) ? JsonDocument.Parse(File.ReadAllText(Phase250Path)) : null;
 using var phase628 = File.Exists(Phase628Path) ? JsonDocument.Parse(File.ReadAllText(Phase628Path)) : null;
+using var phase629 = File.Exists(Phase629Path) ? JsonDocument.Parse(File.ReadAllText(Phase629Path)) : null;
+using var phase630 = File.Exists(Phase630Path) ? JsonDocument.Parse(File.ReadAllText(Phase630Path)) : null;
+using var phase631 = File.Exists(Phase631Path) ? JsonDocument.Parse(File.ReadAllText(Phase631Path)) : null;
+using var phase632 = File.Exists(Phase632Path) ? JsonDocument.Parse(File.ReadAllText(Phase632Path)) : null;
+using var phase633 = File.Exists(Phase633Path) ? JsonDocument.Parse(File.ReadAllText(Phase633Path)) : null;
+using var phase634 = File.Exists(Phase634Path) ? JsonDocument.Parse(File.ReadAllText(Phase634Path)) : null;
 using var phase251 = File.Exists(Phase251Path) ? JsonDocument.Parse(File.ReadAllText(Phase251Path)) : null;
 using var phase252 = File.Exists(Phase252Path) ? JsonDocument.Parse(File.ReadAllText(Phase252Path)) : null;
 using var phase253 = File.Exists(Phase253Path) ? JsonDocument.Parse(File.ReadAllText(Phase253Path)) : null;
@@ -989,6 +1001,42 @@ var legacyDefensibleValueLineageDemotionAuditPassed = legacyDefensibleValueLinea
     && JsonInt(phase628.RootElement, "effectiveValidPredictionCount") == 0
     && JsonBool(phase628.RootElement, "legacyGatesEdited") is false
     && JsonInt(phase628.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var draftGenerationChargeTableBranchingAuditMaterialized = phase629 is not null;
+var draftGenerationChargeTableBranchingAuditPassed = draftGenerationChargeTableBranchingAuditMaterialized
+    && JsonString(phase629!.RootElement, "terminalStatus") == "draft-charge-tables-reproduced-by-exact-branching-under-sum-reading-imposter-labelling-not-a-single-family-chirality-vector-like-only-in-full-dirac-content"
+    && JsonInt(phase629.RootElement, "checksPassed") == 42
+    && JsonInt(phase629.RootElement, "checksTotal") == 46
+    && JsonInt(phase629.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var draftUnitaryFormDegreeDecompositionAuditMaterialized = phase630 is not null;
+var draftUnitaryFormDegreeDecompositionAuditPassed = draftUnitaryFormDegreeDecompositionAuditMaterialized
+    && JsonString(phase630!.RootElement, "terminalStatus") == "draft-eq-3.26-3.27-confirmed-all-degrees-real-spin-equivariant-identification-with-exterior-algebra-exists"
+    && JsonInt(phase630.RootElement, "passedCheckCount") == 257
+    && JsonInt(phase630.RootElement, "checkCount") == 257
+    && JsonInt(phase630.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var gaugeAnomalyObjectionTransferAuditMaterialized = phase631 is not null;
+var gaugeAnomalyObjectionTransferAuditPassed = gaugeAnomalyObjectionTransferAuditMaterialized
+    && JsonString(phase631!.RootElement, "terminalStatus") == "objection-transfer-audit-completed-anomaly-component-does-not-transfer-as-stated-indefinite-form-component-transfers-modified-quantum-consistency-unresolved"
+    && JsonInt(phase631.RootElement, "passedCheckCount") == 18
+    && JsonInt(phase631.RootElement, "checkCount") == 18
+    && JsonInt(phase631.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var shiabFullTwoFormDomainUniquenessAuditMaterialized = phase632 is not null;
+var shiabFullTwoFormDomainUniquenessAuditPassed = shiabFullTwoFormDomainUniquenessAuditMaterialized
+    && JsonString(phase632!.RootElement, "terminalStatus") == "full-domain-audit-complete-einstein-member-not-forced-continuous-family-in-span-gauge-perp-dim-4-with-principal-helmholtz-dim-2-cubic-dim-0"
+    && JsonInt(phase632.RootElement, "checksPassed") == 22
+    && JsonInt(phase632.RootElement, "checksTotal") == 22
+    && JsonInt(phase632.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var draftStandardModelGroupIntersectionAuditMaterialized = phase633 is not null;
+var draftStandardModelGroupIntersectionAuditPassed = draftStandardModelGroupIntersectionAuditMaterialized
+    && JsonString(phase633!.RootElement, "terminalStatus") == "draft-intersection-claim-reproduced-as-textbook-fact-conditional-on-chosen-compatible-complex-structure-and-determinant-condition"
+    && JsonInt(phase633.RootElement, "checksPassed") == 26
+    && JsonInt(phase633.RootElement, "checksTotal") == 26
+    && JsonInt(phase633.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var fourteenDimensionalAnomalyPolynomialAuditMaterialized = phase634 is not null;
+var fourteenDimensionalAnomalyPolynomialAuditPassed = fourteenDimensionalAnomalyPolynomialAuditMaterialized
+    && JsonString(phase634!.RootElement, "terminalStatus") == "anomaly-polynomial-audit-completed-non-chiral-reading-vanishes-chiral-readings-non-zero-not-factorizable-split-signature-formal-only"
+    && JsonInt(phase634.RootElement, "passedCheckCount") == 23
+    && JsonInt(phase634.RootElement, "checkCount") == 23
+    && JsonInt(phase634.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11373,6 +11421,54 @@ var checklist = new[]
             ? $"legacyDefensibleValueLineageDemotionAuditPassed={JsonBool(phase628!.RootElement, "legacyDefensibleValueLineageDemotionAuditPassed")}; demotedRowCount={JsonInt(phase628.RootElement, "demotedRowCount")}; effectiveValidPredictionCount={JsonInt(phase628.RootElement, "effectiveValidPredictionCount")}"
             : "Phase628 artifact not materialized",
         Phase628Path),
+    new ObjectiveChecklistItem(
+        "draft-generation-charge-table-branching-audit-materialized",
+        "Test the draft's section 11 charge tables by exact branching and record the row comparison, including recorded mismatches; structural audit only, no mass claim.",
+        draftGenerationChargeTableBranchingAuditPassed ? "passed" : "failed",
+        draftGenerationChargeTableBranchingAuditMaterialized
+            ? $"terminalStatus={JsonString(phase629!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase629.RootElement, "checksPassed")}; checkCount={JsonInt(phase629.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase629.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase629 artifact not materialized",
+        Phase629Path),
+    new ObjectiveChecklistItem(
+        "draft-unitary-form-degree-decomposition-audit-materialized",
+        "Check the draft's form-degree decomposition of its orthogonal and unitary algebras exactly and record the spin-equivariant identification result; structural audit only, no mass claim.",
+        draftUnitaryFormDegreeDecompositionAuditPassed ? "passed" : "failed",
+        draftUnitaryFormDegreeDecompositionAuditMaterialized
+            ? $"terminalStatus={JsonString(phase630!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase630.RootElement, "passedCheckCount")}; checkCount={JsonInt(phase630.RootElement, "checkCount")}; promotedPhysicalMassClaimCount={JsonInt(phase630.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase630 artifact not materialized",
+        Phase630Path),
+    new ObjectiveChecklistItem(
+        "gauge-anomaly-objection-transfer-audit-materialized",
+        "Audit which components of the published consistency objection transfer to the draft's split-signature version and record the verdict table, including the unresolved rows; structural audit only, no mass claim.",
+        gaugeAnomalyObjectionTransferAuditPassed ? "passed" : "failed",
+        gaugeAnomalyObjectionTransferAuditMaterialized
+            ? $"terminalStatus={JsonString(phase631!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase631.RootElement, "passedCheckCount")}; checkCount={JsonInt(phase631.RootElement, "checkCount")}; promotedPhysicalMassClaimCount={JsonInt(phase631.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase631 artifact not materialized",
+        Phase631Path),
+    new ObjectiveChecklistItem(
+        "shiab-full-two-form-domain-uniqueness-audit-materialized",
+        "Evaluate the draft's contraction-operator family on the full space of algebra-valued two-forms and record whether the Einstein-matching member is forced; structural audit only, no mass claim.",
+        shiabFullTwoFormDomainUniquenessAuditPassed ? "passed" : "failed",
+        shiabFullTwoFormDomainUniquenessAuditMaterialized
+            ? $"terminalStatus={JsonString(phase632!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase632.RootElement, "checksPassed")}; checkCount={JsonInt(phase632.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase632.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase632 artifact not materialized",
+        Phase632Path),
+    new ObjectiveChecklistItem(
+        "draft-standard-model-group-intersection-audit-materialized",
+        "Check the draft's group-intersection statement for the internal symmetry algebra exactly and record which inputs are derived and which are chosen; structural audit only, no mass claim.",
+        draftStandardModelGroupIntersectionAuditPassed ? "passed" : "failed",
+        draftStandardModelGroupIntersectionAuditMaterialized
+            ? $"terminalStatus={JsonString(phase633!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase633.RootElement, "checksPassed")}; checkCount={JsonInt(phase633.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase633.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase633 artifact not materialized",
+        Phase633Path),
+    new ObjectiveChecklistItem(
+        "fourteen-dimensional-anomaly-polynomial-audit-materialized",
+        "Compute the formal fourteen-dimensional anomaly polynomial for each reading of the draft's fermion content, with known-answer controls, and record the verdict per reading; structural audit only, no mass claim.",
+        fourteenDimensionalAnomalyPolynomialAuditPassed ? "passed" : "failed",
+        fourteenDimensionalAnomalyPolynomialAuditMaterialized
+            ? $"terminalStatus={JsonString(phase634!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase634.RootElement, "passedCheckCount")}; checkCount={JsonInt(phase634.RootElement, "checkCount")}; promotedPhysicalMassClaimCount={JsonInt(phase634.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase634 artifact not materialized",
+        Phase634Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

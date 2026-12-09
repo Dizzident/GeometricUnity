@@ -1,0 +1,190 @@
+{
+  "phaseId": "phase631-gauge-anomaly-objection-transfer-audit",
+  "terminalStatus": "objection-transfer-audit-completed-anomaly-component-does-not-transfer-as-stated-indefinite-form-component-transfers-modified-quantum-consistency-unresolved",
+  "auditCompleted": true,
+  "checkCount": 18,
+  "passedCheckCount": 18,
+  "checks": [
+    {
+      "checkId": "C01-clifford-relations-cl77",
+      "passed": true,
+      "detail": "14 real 128x128 signed-permutation generators; 7 square to \u002B1, 7 square to -1, all pairs anticommute (exact)."
+    },
+    {
+      "checkId": "C02-form-b1-symmetric-signature-64-64",
+      "passed": true,
+      "detail": "B1 = product of the 7 negative generators satisfies gamma^T B1 = -B1 gamma for all 14 generators, is symmetric, squares to \u002B1 and has no diagonal entry: 64 hyperbolic 2x2 blocks, signature (64,64). Hermitian form h(x,y) = x^dagger B1 y on C^128 has signature (64,64)."
+    },
+    {
+      "checkId": "C03-u6464-clifford-grade-rule-matches-draft-3-27",
+      "passed": true,
+      "detail": "All 16384 monomials checked: e_S is B1-anti-self-adjoint iff grade = 1,2 mod 4 and B1-self-adjoint iff grade = 0,3 mod 4. Hence u(64,64) = span_R{e_S (grade 1,2 mod 4), i e_S (grade 0,3 mod 4)}, real dimension 16384, exactly draft eq (3.27). Real-coefficient elements: 8128; imaginary-coefficient elements: 8256."
+    },
+    {
+      "checkId": "C04-chirality-element-anti-self-adjoint",
+      "passed": true,
+      "detail": "Gamma = e_1...e_14: Gamma^2 = \u002B1, anticommutes with all 14 generators, Gamma^T B1 = -B1 Gamma (B1-ANTI-self-adjoint). So Gamma itself (real coefficient) lies in u(64,64) and generates the NON-COMPACT one-parameter group exp(s Gamma) = cosh s \u002B Gamma sinh s; i*Gamma is B1-self-adjoint and is NOT in u(64,64): the compact axial rotation exp(i theta Gamma) is not an element of U(64,64). Gamma is diagonal with 64 entries \u002B1 and 64 entries -1."
+    },
+    {
+      "checkId": "C05-half-spinors-are-null-for-the-64-64-form",
+      "passed": true,
+      "detail": "B1 pairs every Gamma=\u002B1 basis vector with a Gamma=-1 basis vector and has no entry inside either eigenspace: S\u002B and S- are each totally null (maximal isotropic, dimension 64) for the (64,64) form; the form is a perfect pairing S\u002B x S-. They are NOT the positive/negative subspaces. Agrees with draft eq (3.24)."
+    },
+    {
+      "checkId": "C06-alternative-reversal-form-same-conclusion",
+      "passed": true,
+      "detail": "The other Spin-invariant bilinear form B2 (gamma^T B2 = \u002BB2 gamma, reversal-type adjoint) is antisymmetric; i*B2 is again a Hermitian form of signature (64,64) (64 blocks [[0,i s],[-i s,0]]). Gamma is again anti-self-adjoint and the half-spinors are again null. The conclusion does not depend on which invariant form is taken."
+    },
+    {
+      "checkId": "C07-control-split-clifford-volume-adjoint-parity",
+      "passed": true,
+      "detail": "Known-answer control with teeth: in Cl(n,n) the volume element is anti-self-adjoint (half-spinors null) iff n is odd. Cl(1,1): volume element anti-self-adjoint, half-spinors null; Cl(2,2): volume element self-adjoint, half-spinors non-null; Cl(3,3): volume element anti-self-adjoint, half-spinors null; Cl(4,4): volume element self-adjoint, half-spinors non-null; Cl(5,5): volume element anti-self-adjoint, half-spinors null. n = 7 is in the odd class."
+    },
+    {
+      "checkId": "C08-linear-symmetry-of-clifford-multiplication-is-central-u1",
+      "passed": true,
+      "detail": "Elements of u(64,64) commuting with all 14 gamma matrices: real dimension 1 (the centre i*1 only). So the only subgroup of H = U(64,64) that is a linear symmetry of a fixed Clifford multiplication (any Dirac-type operator with a fixed symbol) is the central U(1); every other element of H, including exp(s Gamma), changes the symbol and is a symmetry only through the draft\u0027s epsilon-conjugation. 8192 basis elements commute with Gamma (chirality-preserving, even grades), 8192 anticommute (odd grades: they exchange S\u002B and S-), so H does mix the half-spinors."
+    },
+    {
+      "checkId": "C09-chirality-preserving-subgroup-is-gl64c",
+      "passed": true,
+      "detail": "Even part of u(64,64): real dimension 8192 = dim_R gl(64,C); 4096 compact generators (= dim u(64)) and 4096 non-compact. Exactly 2 even monomials (1 and Gamma) have non-zero trace on S\u002B, so the 4096 classes of even monomials modulo Gamma restrict to a trace-orthogonal basis of End(S\u002B): X -\u003E X|S\u002B is a real-linear bijection from the chirality-preserving subalgebra onto gl(64,C). Because the form pairs S\u002B with S-, the action on S- is forced to be X|S- = -(X|S\u002B)^dagger (conjugate-dual). The chirality-preserving subgroup of U(64,64) is GL(64,C), NOT U(64) x U(64); its maximal compact subgroup is a single diagonal U(64)."
+    },
+    {
+      "checkId": "C10-cartan-weight-pairing-xminus-equals-minus-conj-xplus",
+      "passed": true,
+      "detail": "For all 128 Cartan monomials H_S and all 128 weights w: H_S(w-bar) = (-1)^|S| H_S(w), w-bar the complementary weight (opposite chirality), and H_S enters u(64,64) with a real coefficient iff |S| is odd. Hence for every Cartan element X of the chirality-preserving subalgebra, eigenvalue(w-bar) = -conj(eigenvalue(w)): the spectrum on S- is minus the complex conjugate of the spectrum on S\u002B. Therefore Tr_\u002B(X^8) - Tr_-(X^8) = Tr_\u002B(X^8) - conj(Tr_\u002B(X^8)) = 2i Im Tr_\u002B(X^8) identically on the Cartan subalgebra."
+    },
+    {
+      "checkId": "C11-degree8-polynomial-on-cartan-family",
+      "passed": true,
+      "detail": "Exact symbolic P(X) = Tr_\u002B(X^8) - Tr_-(X^8) on X = s*Gamma \u002B i*theta*1 \u002B u*H_0 \u002B i*v*H_0H_1 \u002B t*H_0H_1H_2: 35 non-zero monomials, all purely imaginary. P vanishes identically when the non-compact parameters (s,u,t) are zero [maximal compact U(64): vector-like] and when the compact parameters (theta,v) are zero [real directions, contains Spin(7,7)]; it is NON-zero only on mixed compact/non-compact terms. On the two generators named by the objection (Gamma and the centre): P = 64[(s\u002Bi theta)^8 - (-s\u002Bi theta)^8] = i(-1024 s theta^7 \u002B 7168 s^3 theta^5 - 7168 s^5 theta^3 \u002B 1024 s^7 theta)."
+    },
+    {
+      "checkId": "C12-dense-exact-degree8-checks-off-the-cartan",
+      "passed": true,
+      "detail": "generic#0: Tr_\u002B(X^8)=9789440\u002B15138816i, Tr_-(X^8)=9789440-15138816i, difference=30277632i | generic#1: Tr_\u002B(X^8)=-28974080\u002B12156928i, Tr_-(X^8)=-28974080-12156928i, difference=24313856i | generic#2: Tr_\u002B(X^8)=55049280\u002B65323008i, Tr_-(X^8)=55049280-65323008i, difference=130646016i | compact#0: Tr_\u002B = Tr_- = 3805619776 | compact#1: Tr_\u002B = Tr_- = 1213513280 | spin(7,7) bivector element: Tr_\u002B(X^8) = Tr_-(X^8) = -397180928 | teeth: X = H_0\u002B...\u002BH_6 gives Tr_\u002B(X^7) = -322560, Tr_-(X^7) = 322560 (= \u002B-7!*64, the Pfaffian), so the half-spinor trace difference is odd under X -\u003E -X and has no degree-8 part on spin(7,7)"
+    },
+    {
+      "checkId": "C13-control-14d-abelian-degree8",
+      "passed": true,
+      "detail": "Known-answer controls for the D=14 degree-8 abelian polynomial: one Weyl fermion of charge 3 gives 3^8 = 6561 (non-zero); a Dirac fermion with the same charge on both chiralities gives 0; a Dirac fermion with compact vector\u002Baxial charges gives (V\u002BA)^8-(V-A)^8 = 16 V^7 A \u002B 112 V^5 A^3 \u002B 112 V^3 A^5 \u002B 16 V A^7 (the objection\u0027s abelian anomaly in the lecture setting)."
+    },
+    {
+      "checkId": "C14-trace-form-signature-neutral",
+      "passed": true,
+      "detail": "tr(XY) is diagonal on the Clifford basis of u(64,64) with 8192 positive (non-compact) and 8192 negative (compact) directions: signature (8192,8192). On su(64,64) (drop the compact centre): (8192,8191). The second invariant form tr(X)tr(Y) has rank 1, so every invariant symmetric form a*tr(XY)\u002Bb*tr(X)tr(Y) with a != 0 has at least 8191 directions of each sign: no definite invariant form exists. Bivectors so(7,7): 42 compact / 49 non-compact; normal-bundle so(6,4): 21 compact (= dim so(6)\u002Bso(4)) / 24 non-compact."
+    },
+    {
+      "checkId": "C15-control-4d-known-answers",
+      "passed": true,
+      "detail": "Known-answer controls: a single left-handed Weyl fermion with U(1) charge 1 has [U(1)]^3 = 1 and [grav]^2U(1) = 1 (anomalous). One Standard Model family in the draft\u0027s n = 6Y normalisation: [SU(3)]^3=0, [SU(3)]^2U(1)=0, [SU(2)]^2U(1)=0, [U(1)]^3=0, [grav]^2U(1)=0, doublet-index sum=4. Without the neutral singlet (15 states) still all zero. Deleting one colour-antitriplet singlet gives [SU(3)]^3=1, [SU(3)]^2U(1)=-2, [SU(2)]^2U(1)=0, [U(1)]^3=-24, [grav]^2U(1)=-6, doublet-index sum=4 (non-zero, so the test has teeth)."
+    },
+    {
+      "checkId": "C16-draft-family-tables-equal-spinor-branching",
+      "passed": true,
+      "detail": "Half-spinor 16 of so(10): the complete symmetric cubic Cartan tensor sum_w w_i w_j w_k and the linear sum vanish exactly. Its branching under colour x weak x n (n = (2,2,2,-3,-3).w) equals, as a weight multiset, the draft\u0027s first section-11.3 table [3x2]^1,[3bx1]^2,[3bx1]^-4,[1x2]^-3,[1x1]^6,[1x1]^0; the conjugate half-spinor equals the draft\u0027s second (\u0027cousin\u0027) table. All five sum rules vanish for each."
+    },
+    {
+      "checkId": "C17-draft-144-table-vs-exact-branching",
+      "passed": true,
+      "detail": "144 = (10 x 16) minus conjugate-16, built from weights (144 weights): symmetric cubic Cartan tensor and linear sum vanish exactly. The draft\u0027s printed 25-row table (total dimension 144) evaluated as printed: [SU(3)]^3=0, [SU(3)]^2U(1)=0, [SU(2)]^2U(1)=0, [U(1)]^3=0, [grav]^2U(1)=0, doublet-index sum=68. Weight-multiset comparison of the printed table with the exact branching: equals remainder of (10 x 16) = False; equals remainder of (10 x conjugate-16) = True. (With the family table fixed as the 16, the printed table is exactly the gamma-traceless remainder of 10 x conjugate-16, whose gamma-trace part is a 16; the printed table contains no misprint that affects any sum rule.)"
+    },
+    {
+      "checkId": "C18-4d-content-of-nu-and-zeta-vector-like-in-total",
+      "passed": true,
+      "detail": "Complexified 14D half-spinor S\u002B = (2_L x 16) \u002B (2_R x conj-16), S- = (2_L x conj-16) \u002B (2_R x 16), agreeing with draft (12.20). Left-normalised, S\u002B carries only 16-type internal weights and S- only conjugate-16-type: the internal weight multiset of S- is exactly minus that of S\u002B, so nu in the full Dirac spinor is vector-like in 4D (family plus conjugate partner). Same for zeta: the internal multiset of T*Y x S- is minus that of T*Y x S\u002B. Separately, each half ALONE has vanishing symmetric cubic and linear Cartan sums (both the spinor and the 10 x spinor multisets), because they are complete so(10) representations."
+    }
+  ],
+  "verdictTable": [
+    {
+      "componentId": "O1",
+      "component": "The gauge group contains the axial transformation exp(i theta gamma-bar) acting on psi_L/R with opposite phases",
+      "verdict": "does not transfer",
+      "evidenceClass": "P\u002BC",
+      "basis": "The compact axial rotation exp(i theta Gamma) is not in U(64,64) (i*Gamma is self-adjoint for the (64,64) form: C04). What is in U(64,64) is the non-compact exp(s Gamma), which preserves the pairing S\u002B x S- (a mass-type bilinear) and does not preserve any fixed Clifford multiplication."
+    },
+    {
+      "componentId": "O2",
+      "component": "The gauge group contains a gauged central U(1)",
+      "verdict": "transfers as stated",
+      "evidenceClass": "C",
+      "basis": "i*1 is in u(64,64) (grade 0, imaginary coefficient: C03). It acts with the same charge on S\u002B and S- (vector-like)."
+    },
+    {
+      "componentId": "O3",
+      "component": "Abelian chiral gauge anomaly between the central U(1) and the axial transformation, in D = 14 (degree-8 invariant)",
+      "verdict": "does not transfer as stated; a formal analogue survives only under an assumption the draft contradicts",
+      "evidenceClass": "P\u002BC (algebra), I (physical reading)",
+      "basis": "Formal chirality-graded degree-8 polynomial on the chirality-preserving subalgebra gl(64,C) is non-zero (C11, C12) but vanishes on the maximal compact U(64) and on all real directions including Spin(7,7); every generator on which it is non-zero fails to commute with Clifford multiplication (C08), so it is not the anomaly of any operator with those generators as linear symmetries. For the draft\u0027s stated non-chiral content with H acting by conjugation on a single operator on a single space, the regulated determinant is H-invariant (spectral argument; formal in (7,7) signature)."
+    },
+    {
+      "componentId": "O4",
+      "component": "Fermions are chiral (Weyl) in 14 dimensions so that left and right halves carry different gauge representations",
+      "verdict": "does not transfer (draft states the opposite); undetermined for the effective decoupled halves",
+      "evidenceClass": "source text \u002B I",
+      "basis": "Draft sections 9.3, 11.2, 12.9 and the summary: nu and zeta are \u0027unadorned non-chiral Dirac spinors\u0027 and spinor-valued one-forms; eq (9.16) carries both nu\u002B,nu- and zeta\u002B,zeta-. If one nevertheless took a single half as fundamental, H would have to be reduced to GL(64,C) and the formal single-half degree-8 trace is non-zero already on the central U(1) (64 theta^8) and a D = 14 gravitational anomaly is expected (L); the draft does not adopt that reading."
+    },
+    {
+      "componentId": "O5",
+      "component": "No anomaly cancellation mechanism is available / restricting to the spin group removes the anomaly but destroys the Shiab identification",
+      "verdict": "undetermined because the draft does not specify the quantum theory",
+      "evidenceClass": "I\u002BU",
+      "basis": "In both versions the homogeneous gauge group acts on the Clifford structure only through the group-valued field epsilon, on which it acts freely (compensator). The draft does not say whether epsilon is dynamical or pure gauge, gives no measure, no regularisation and no counterterms. The dilemma \u0027unitary group versus spin group\u0027 is not forced by an anomaly in the draft\u0027s non-chiral setting, but nothing in the draft demonstrates quantum consistency either."
+    },
+    {
+      "componentId": "O6",
+      "component": "Gauge anomalies break unitarity, so the quantum theory is ill-defined",
+      "verdict": "does not transfer via the anomaly route; unitarity is independently open (see O7)",
+      "evidenceClass": "I",
+      "basis": "No perturbative H-anomaly is identified for the stated non-chiral content; the unitarity problem comes instead from indefinite forms."
+    },
+    {
+      "componentId": "O7",
+      "component": "Complexified gauge group gives non-unitarity or energy unbounded in both directions (section 3.1 of the response)",
+      "verdict": "transfers in modified form",
+      "evidenceClass": "P\u002BC (indefiniteness), L (consequence), source text (draft concession)",
+      "basis": "The draft does not complexify: it uses the real form U(64,64). But every invariant symmetric form on u(64,64) is indefinite with at least 8191 directions of each sign (C14); a second-order kinetic term built from an invariant form has opposite-sign quadratic energy on compact and non-compact components. The base signature (7,7) is a second, independent source of indefiniteness. The draft concedes the difficulty (section 4.2, footnote 5) and supplies no reduction to a maximal compact subgroup, no Cartan-involution-twisted pairing and no constraint removing the non-compact components."
+    },
+    {
+      "componentId": "D1",
+      "component": "Four-dimensional Standard Model gauge anomaly of the content the draft lists",
+      "verdict": "no anomaly found: cancels exactly for every listed multiplet",
+      "evidenceClass": "C\u002BP (sum rules), L (spin-3/2 multiplicity factors), U (whether a 4D quantum theory with this content is defined)",
+      "basis": "Each listed multiplet is a complete so(10) representation; all cubic and linear Cartan sums vanish exactly (C16, C17, C18), independent of the spin-dependent multiplicity factor. The total content of non-chiral nu and zeta is vector-like in 4D. Consistency of charged spin-3/2 fields is a separate open problem not addressed here."
+    }
+  ],
+  "evidenceClassLegend": {
+    "p": "proved in STUDY.md",
+    "c": "verified by exact computation in this program",
+    "l": "standard literature result recalled, not re-derived",
+    "i": "inference of this audit",
+    "u": "unresolved"
+  },
+  "exactFacts": {
+    "hermitianFormSignature": [
+      64,
+      64
+    ],
+    "chiralityElementAdjointness": "anti-self-adjoint",
+    "halfSpinorsAreNull": true,
+    "compactAxialRotationInGaugeGroup": false,
+    "chiralityPreservingSubgroup": "GL(64,C), with S- the conjugate-dual of S\u002B",
+    "centraliserOfCliffordMultiplicationRealDimension": 1,
+    "degree8AbelianPolynomial": "64[(s\u002Bi theta)^8-(-s\u002Bi theta)^8] = i(-1024 s theta^7 \u002B 7168 s^3 theta^5 - 7168 s^5 theta^3 \u002B 1024 s^7 theta)",
+    "degree8VanishesOnMaximalCompactSubgroup": true,
+    "degree8VanishesOnRealDirections": true,
+    "traceFormSignatureOnU6464": [
+      8192,
+      8192
+    ]
+  },
+  "limitations": [
+    "The draft gives no quantisation, measure, regulator or counterterms; all anomaly statements are formal and conditional on the stated reading.",
+    "In signature (7,7) the fermion operator is ultrahyperbolic; determinants and spectral regularisation are formal.",
+    "The contribution of the spinor-valued one-form zeta to a 14D anomaly polynomial was not computed; only its non-chirality and 4D representation content were checked.",
+    "Global (non-perturbative) anomalies were not analysed beyond the 4D doublet-parity count.",
+    "No statement here is a physical prediction; this is a representation-theoretic and exact-arithmetic audit."
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}

@@ -1,0 +1,483 @@
+# Phase631: does the published chiral-gauge-anomaly objection transfer to the April 2021 draft?
+
+Analysis plus exact computation. No physical prediction is made or implied;
+`promotedPhysicalMassClaimCount = 0`. Everything here is representation theory,
+exact integer arithmetic, and reading of two source texts.
+
+Evidence classes used throughout:
+
+- **(P)** proved in this document;
+- **(C)** verified by exact computation in `Program.cs` (check ids `Cnn`);
+- **(L)** standard literature result recalled from memory, not re-derived
+  (confidence stated);
+- **(I)** inference of this audit;
+- **(U)** unresolved.
+
+Sources: the published technical response (sections 2.2, 3.1, 3.2) and the
+April 2021 draft (`docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt`,
+sections 3.5-3.6, 4, 5-7, 9.3, 11, 12.9, 12.11).
+
+## 0. Short answer
+
+1. The anomaly part of the objection **does not transfer as stated**. Its
+   essential ingredient - a compact axial rotation `exp(i theta gamma-bar)`
+   inside the gauge group - is absent: in the draft's group `H = U(64,64)` the
+   chirality element `Gamma` is anti-self-adjoint for the (64,64) form, so
+   `exp(s Gamma)` (non-compact) is in `H` and `exp(i theta Gamma)` is not
+   (P, C). The draft's fermions are stated to be non-chiral full Dirac
+   spinors, on which `H` acts by one representation (source text).
+2. That is **not** a clean bill of health. A formal chirality-graded degree-8
+   invariant on the chirality-preserving subgroup `GL(64,C)` is non-zero (C);
+   it is not the anomaly of any operator the draft writes down (P for the
+   algebraic reason, I for the physical reading), but a reader who insists on
+   treating a half-spinor as fundamental gets a worse problem than the one in
+   the objection.
+3. The positivity/unitarity part **transfers in modified form** and is the
+   live problem: every invariant symmetric form on `u(64,64)` is indefinite,
+   exactly half the generators having each sign (P, C), and the draft concedes
+   the difficulty without supplying a remedy (source text).
+4. The draft supplies no quantum theory (no measure, regulator, counterterms,
+   statement of which fields are physical). Whether a consistent quantisation
+   exists is **unresolved** (U). Absence of the specific anomaly named by the
+   objection is not evidence of consistency.
+
+## A. The objection as written
+
+Section 3.2 of the response, quoted in full:
+
+> "As stated in subsection 2.2, the gauge group of GU is the unitary
+> transformations acting on spinors in 14 dimensions, i.e. U(128), which is
+> then further refined into the 'tilted gauge group'. However, there is an
+> issue with gauging this particular group, due to the chiral anomaly present
+> in even dimensions [8]. Namely, since the entire group of unitary
+> transformations serves as the gauge group (rather than than the usual spin
+> group), a subgroup of the gauge group consists of axial transformations
+> psi -> exp(gamma-bar theta) psi, where gamma-bar is the chirality operator in
+> 14 dimensions (i.e. gamma-bar psi_L/R = +- psi_L/R for the left and
+> right-handed Weyl spinors). Since the gauge group U(128) also contains a
+> gauge connection associated to the central U(1) subgroup of U(128), this
+> gauge connection induces an abelian chiral gauge anomaly [8]. This breaks
+> invariance under the axial transformation and so the associated connection
+> will have a gauge anomaly. We are unaware of any possible anomaly
+> cancellation mechanism that could remedy this. Since gauge anomalies break
+> unitarity, this renders the quantum theory ill-defined for GU [12]. Recall
+> that U(128) arose from the choice of structure group of the bundle P. When P
+> was introduced in Section 2.2, we remarked that it was actually a
+> Spin(14)-bundle, in which case the use of Spin(14) instead of U(128) would
+> circumvent the aforementioned anomaly. But using a Spin(14) structure group
+> would render (3.1) impossible for basic dimensionality reasons and the shiab
+> operators could not be defined. Thus, it is impossible to both remove the
+> gauge anomaly and have a well-defined shiab operator, thereby rendering GU
+> inconsistent."
+
+And from section 3.1:
+
+> "Indeed, following [15], by complexifying the space of connections (and
+> hence the gauge group), the resulting quantum field theory will either fail
+> to be unitary (quantum operators will not be Hermitian) or else result in a
+> Hamiltonian that has energy spectrum unbounded in both the positive and
+> negative directions. Neither option is tenable."
+
+Assumptions the objection uses (explicit or implicit):
+
+| # | Assumption | Where |
+|---|------------|-------|
+| a1 | Base is a **Riemannian** 14-manifold; spinor bundle is complex of rank 128 with a **positive-definite** Hermitian form, so the unitary group is the compact `U(128)`. | response section 2.2 |
+| a2 | The gauged group is all of `U(128)` (then "tilted"), not `Spin(14)`. | 2.2, 3.2 |
+| a3 | The axial rotation generated by the 14D chirality operator is **in** the gauge group. As printed it is `exp(gamma-bar theta)`; for it to be unitary on a positive-definite form it must mean `exp(i theta gamma-bar)`. | 3.2 |
+| a4 | The central `U(1)` is gauged. | 3.2 |
+| a5 | There are fermions `psi = psi_L + psi_R` with a kinetic operator for which the axial rotation is a classical symmetry (acting with opposite phases on `psi_L`, `psi_R`). The response does not name the fermion fields or write their action; it speaks only of "spinors in 14 dimensions". | implicit |
+| a6 | "Anomaly" means the even-dimensional abelian chiral anomaly in **D = 14** (textbook reference [8]): divergence of the axial current proportional to the seventh power of the vector field strength, i.e. the degree-8 term of the anomaly polynomial. It is **not** a four-dimensional anomaly after reduction; no reduction is mentioned. | 3.2 |
+| a7 | No cancellation mechanism (extra fields or counterterms) is present. | 3.2 |
+| a8 | Removing the anomaly requires shrinking the group to `Spin(14)`, which destroys the identification of the adjoint bundle with forms used by the Shiab operator. | 3.2 |
+| a9 | (3.1) The gauge group must be complexified; a complex gauge group gives non-unitarity or two-sided unbounded energy. | 3.1 |
+
+Under a1-a5 the abelian computation is standard and correct (L, high
+confidence; reproduced as known-answer control `C13`): a 14D Dirac fermion with
+compact vector charge `V` and axial charge `A` has degree-8 polynomial
+`(V+A)^8 - (V-A)^8 = 16 V^7 A + 112 V^5 A^3 + 112 V^3 A^5 + 16 V A^7`, non-zero.
+
+A remark on a5 that applies to the lecture version too (I): the response
+describes the homogeneous group as acting on *the spinor bundle itself* and
+describes the Shiab operator with `Ad(epsilon^-1)` applied to its Clifford
+datum. A unitary automorphism of the spinor bundle does not commute with
+Clifford multiplication unless it is central. So in neither version is the
+full group a linear symmetry of a fixed Dirac symbol. The objection does not
+discuss this. This audit does not adjudicate the lecture version; the remark
+is recorded because it is the hinge of the draft analysis below.
+
+## B. What the draft specifies
+
+### B1. Fermion fields (source text)
+
+- "For nu, nu-bar in Omega^0(Y, S) and zeta, zeta-bar in Omega^1(Y, S)" (9.3);
+  the operator (9.16) is written on the column `(zeta+, zeta-, nu+, nu-)`:
+  **both** chiralities of both fields.
+- "a non-chiral Dirac operator operating on full Dirac Spinors" (12.9);
+  "Fermions on X^4 are pullbacks of unadorned non-chiral Dirac spinors nu in
+  Omega^0(Y,S) and 1-form valued spinors zeta in Omega^1(Y,S) ... emergent
+  effective chirality that disguises the non-chiral fundamental theory"
+  (12.11); "Chirality Is Merely Effective" (title of 12.9).
+- `S = P_H x_rho C^{64,64}` (3.36): the fermions sit in the **defining**
+  representation of `H = U(64,64)`, and the gauge action is on `S` itself.
+  There is no separate internal index.
+- The operator is conjugated by the group-valued field: (9.16) is sandwiched
+  as `rho(epsilon) . D . rho(epsilon^-1)`, (9.17) reads `D chi epsilon^-1`,
+  and the Shiab operator uses `epsilon^-1 Phi epsilon` (8.x, 9.x).
+- `H` acts on `G = H x| N` by right multiplication through the tilted map:
+  `(epsilon, varpi) . tau(h) = (epsilon h, h^-1 varpi h + h^-1 d_{A0} h)`
+  (sections 5-6). The action on the `epsilon` component is free and
+  transitive.
+
+Not specified by the draft (U): whether `nu-bar`, `zeta-bar` are independent
+or conjugates ("at the classical level take [them] to be four distinct
+fields"); a reality condition on `nu`, `zeta`; whether `epsilon` is dynamical
+or pure gauge; any path-integral measure, regulator or counterterm; which
+subgroup of `H` is supposed to be linearly realised on low-energy fields. The
+formula (9.16) is typographically damaged and the draft itself flags diagram
+(10.10) as possibly inconsistent.
+
+### B2. Chirality versus the (64,64) form (P, C)
+
+Explicit real representation of Cl(7,7) on R^128 by signed permutation
+matrices (`C01`). Results:
+
+- The bilinear form `B1` implementing the draft's adjoint ("canonical
+  automorphism composed with reversal", below (3.27)) is symmetric of signature
+  (64,64) (`C02`). A monomial of grade `k` is `B1`-anti-self-adjoint iff
+  `k = 1,2 mod 4`, self-adjoint iff `k = 0,3 mod 4`, for all 16384 monomials
+  (`C03`). This reproduces the draft's (3.27) exactly, including its
+  footnoted "should be checked" status: it checks out.
+- The chirality element `Gamma = e_1...e_14` has `Gamma^2 = +1`, grade
+  14 = 2 mod 4, and is **anti-self-adjoint** (`C04`).
+- Its `+1` and `-1` eigenspaces `S+`, `S-` are each **totally null**
+  (64-dimensional, maximal isotropic); the form is a perfect pairing
+  `S+ x S-` (`C05`). They are not the positive and negative subspaces. This
+  agrees with the draft's (3.24).
+- The same holds for the other invariant bilinear form (`C06`).
+
+Proof that this is convention-independent (P). `S+` and `S-` are irreducible,
+inequivalent real representations of Spin(7,7), and for rank 7 (odd) they are
+dual to each other and not self-dual. A Spin(7,7)-invariant sesquilinear form
+on `(S+ + S-) (x) C` restricted to `S_a x S_b` is an intertwiner
+`S_b -> conj(S_a)^* = S_a^*` (the representations are real). By Schur this is
+zero unless `S_b = S_a^*`, i.e. unless `a != b`. So **every** Spin-invariant
+Hermitian form has both half-spinors null, and with respect to any of them
+`Gamma` is anti-self-adjoint. Control `C07` confirms the rank parity: in
+Cl(n,n) the volume element is anti-self-adjoint with null half-spinors iff
+`n` is odd (checked for n = 1..5).
+
+Consequences (P, C):
+
+1. `Gamma` belongs to `u(64,64)` with a **real** coefficient. The
+   one-parameter group is `exp(s Gamma) = cosh s + Gamma sinh s`, a
+   non-compact rescaling `S+ -> e^s S+`, `S- -> e^-s S-`.
+2. `i Gamma` is self-adjoint, so the compact axial rotation
+   `exp(i theta Gamma)` is **not in** `U(64,64)`.
+3. The chirality-preserving subgroup (centraliser of `Gamma` in `H`) has Lie
+   algebra the even-grade part of `u(64,64)`, real dimension 8192, with 4096
+   compact and 4096 non-compact generators; restriction to `S+` is a bijection
+   onto `gl(64,C)`, and the action on `S-` is forced to be
+   `X|S- = -(X|S+)^dagger` (`C09`, `C10`). So the chirality-preserving
+   subgroup is **`GL(64,C)`** with `S-` the conjugate-dual of `S+`. It is
+   *not* `U(64) x U(64)`: the maximal compact subgroup of `GL(64,C)` is a
+   single diagonal `U(64)` acting identically on both halves. (The maximal
+   compact subgroup `U(64) x U(64)` of `U(64,64)` itself is the stabiliser of a
+   positive/negative splitting, which is transverse to the chiral splitting.)
+4. The other 8192 generators (odd grades) anticommute with `Gamma` and
+   exchange `S+` and `S-`: `H` does mix the half-spinors (`C08`).
+5. The centraliser in `u(64,64)` of all fourteen gamma matrices is the centre
+   `i R` (`C08`; P by Schur since Cl(7,7) (x) C is a full matrix algebra). The
+   only subgroup of `H` that preserves a fixed Clifford multiplication is the
+   central `U(1)`.
+
+A familiar analogue (L, high confidence): in four Lorentzian dimensions the
+group preserving the Dirac-adjoint bilinear is `U(2,2)`; it contains the spin
+group, the central phase and `exp(s gamma_5)`, but not `exp(i theta gamma_5)`.
+`U(64,64)` is the same kind of object: the invariance group of a mass-type
+bilinear, not of a kinetic operator.
+
+## C. The 14-dimensional perturbative anomaly under each reading
+
+### C1. Reading 1: non-chiral full Dirac content (the draft's stated reading)
+
+Two separate statements.
+
+(i) *Linearly realised subgroup.* With a fixed Clifford symbol the linear
+symmetry inside `H` is the central `U(1)` (B2.5). It acts with equal charge
+on both halves; its degree-8 polynomial is `64 theta^8 - 64 theta^8 = 0`
+(`C11` with `s = 0`, `C13`). No anomaly (C; standard reasoning L).
+
+(ii) *The rest of `H`.* It is a symmetry only together with the
+transformation of `epsilon`. Writing the fermion operator as an endomorphism
+`D[epsilon, A]` of the single space `V = Omega^1(S) + Omega^0(S)` (the draft's
+target `Omega^{13}(S) + Omega^{14}(S)` is identified with `V` by the Hodge
+star, which acts on form indices only and commutes with `H`), covariance means
+`D[epsilon h, A^h] = rho(h)^-1 D[epsilon, A] rho(h)`. Conjugate operators on
+one space have the same spectrum, so any spectrally defined determinant, and
+any regulator of the form `D + M` with `M` a multiple of the identity (the
+`H`-invariant pairing is exactly what makes this term invariant), is
+`H`-invariant (P, at the formal level). Equivalently: the fermion and its
+dual transform contragrediently under all of `H`, so the Jacobians cancel.
+An anomaly requires an operator between two *different* representation spaces;
+a non-chiral operator is not of that kind.
+
+So under reading 1 there is **no perturbative `H`-gauge anomaly**, for `nu`
+and for `zeta` alike (the argument does not care about the form degree).
+Qualifications, all of which matter:
+
+- Formal only: in signature (7,7) the operator is ultrahyperbolic and no
+  determinant is defined by the draft (U).
+- It relies on the fermion action really being `H`-covariant through
+  `epsilon` as (9.16)-(9.17) indicate; the printed formula is damaged (I).
+- It is a cheap result. Since `H` acts freely on `epsilon`, the gauge
+  `epsilon = 1` removes `H` completely; the theory is then a theory of a
+  one-form `varpi` with **no** homogeneous gauge invariance (I). The
+  invariance that normally protects a vector field from wrong-sign and
+  longitudinal modes is therefore not available in the usual way, and the
+  consistency burden moves to section E. "No anomaly" here means "the
+  objection's mechanism is absent", not "the quantum theory is consistent".
+- Pure gravitational anomalies exist in D = 14 for chiral fermions (L,
+  high confidence: dimensions 4k+2) but not for non-chiral content (L).
+
+### C2. The formal chirality-graded invariant (what a naive transfer computes)
+
+If one transfers the objection literally - treat `S+`, `S-` as two
+representations of the chirality-preserving group and form
+`P(X) = Tr_{S+}(X^8) - Tr_{S-}(X^8)` - the exact result is:
+
+- On the Cartan subalgebra, the spectrum on `S-` is minus the complex
+  conjugate of the spectrum on `S+` (`C10`, all 128 Cartan monomials and all
+  128 weights), hence `P(X) = 2i Im Tr_{S+}(X^8)`. By invariance and density
+  of semisimple elements this holds on all of `gl(64,C)` (P); confirmed off
+  the Cartan subalgebra on exact dense samples (`C12`).
+- `P` is **not zero**: on the two generators the objection names,
+  `X = s Gamma + i theta 1`,
+  `P = 64[(s + i theta)^8 - (-s + i theta)^8]
+     = i(-1024 s theta^7 + 7168 s^3 theta^5 - 7168 s^5 theta^3 + 1024 s^7 theta)`
+  (`C11`).
+- `P` **vanishes identically** on the maximal compact `u(64)` (anti-Hermitian
+  `X`) and on all real directions `gl(64,R)`, which contain `spin(7,7)`
+  (`C11`, `C12`). For `spin(7,7)` there is an independent reason: the
+  half-spinor character difference is a product of seven odd functions, so it
+  has only odd degrees, starting with the Pfaffian in degree 7 (`C12` teeth:
+  `Tr_+(X^7) = -Tr_-(X^7) = -+ 7! * 64`).
+- `P` is the same complex polynomial `Tr X_L^8 - Tr X_R^8` on
+  `gl(64,C) + gl(64,C)` that governs the lecture version; the lecture's
+  `u(64) + u(64)` and the draft's `gl(64,C)` are two real forms of the same
+  complex algebra, and a non-zero polynomial cannot vanish on a real form (P).
+  In that algebraic sense the objection's invariant "is still there".
+
+Why it is nevertheless not an anomaly of the draft's theory (P for the
+algebra, I for the reading): the anomaly polynomial of a chirality-graded
+operator applies to generators that are linear symmetries of that operator.
+Every generator on which `P` is non-zero has a non-compact component that
+fails to commute with Clifford multiplication (B2.5); e.g. `exp(s Gamma)`
+multiplies the standard kinetic bilinear `h(psi, gamma.d psi)` by `e^{2s}` on
+one half and `e^{-2s}` on the other, while leaving the mass-type bilinear
+invariant - the reverse of an axial symmetry. Those generators are symmetries
+only via `epsilon`, and then C1(ii) applies.
+
+Cohomological remark (L, moderate confidence): the class of `P` in the
+cohomology of the classifying space of `GL(64,C)` vanishes, because that space
+retracts to that of `U(64)` where `P = 0`; correspondingly `P(F)` is the
+exterior derivative of a globally defined transgression form once a positive
+Hermitian metric on `S+` (a reduction field) is supplied. Without such a field
+the polynomial is non-trivial in local cohomology for a reductive algebra (L,
+moderate confidence). The draft's `epsilon` could serve as such a field. Not
+relied upon for any verdict.
+
+### C3. Reading 2: a chiral half taken as fundamental (not the draft's reading)
+
+If only `nu in Omega^0(S+)` (say) existed, `H` could not act; the structure
+group would have to be reduced to `GL(64,C)` or smaller. The formal
+single-half invariant `Tr_{S+}(X^8)` is non-zero already on the central
+`U(1)` (`64 theta^8`) and on `spin(7,7)`-as-internal-group (`C12`: the two
+half traces are equal and non-zero), and a pure gravitational anomaly is
+expected in D = 14 (L). No cancellation is visible. So reading 2 would be in
+*worse* shape than the objection claims. The draft explicitly rejects reading
+2 at the fundamental level (B1). For the *effective* decoupled halves the
+draft asserts ("splits at the emergent level into two separate chiral
+theories", 11.2) no symmetry is lost by decoupling: the transformations still
+act on both halves, so the total remains as in C1 (I).
+
+### C4. The spinor-valued one-form zeta
+
+Qualitatively (I): `zeta in Omega^1(Y, S)` with both chiralities is
+non-chiral; C1(ii) covers it without change. Under reading 2 its contribution
+would be that of a chiral vector-spinor, whose D = 14 anomaly polynomial has a
+known closed form in the literature (L) that was **not** evaluated here. Also
+not examined: whether `zeta` has its own fermionic gauge invariance, without
+which a vector-spinor carries extra lower-spin components of indefinite norm
+(L, high confidence that this is a generic problem); the draft does not say.
+
+## D. The four-dimensional question
+
+What the draft lists (11.2-11.3, 12.9-12.10): under
+`Spin(1,3) x Spin(6,4)`, `S+ = (2_L x 16) + (2_R x conj-16)` and `S-` the
+opposite pairing (12.20); `T*Y x S = S + R` with the vector-spinor remainder
+branching to spin-3/2 x 16-type, spin-1/2 x 144-type and spin-1/2 x 16-type
+pieces (11.3, 11.6, 12.22); three printed tables of colour x weak x
+hypercharge content.
+
+Exact results:
+
+- Known-answer controls (`C15`): one Weyl fermion of unit `U(1)` charge is
+  anomalous; one Standard Model family cancels all five sum rules; deleting
+  one multiplet breaks them.
+- The half-spinor 16 of so(10) has vanishing symmetric cubic and linear Cartan
+  sums; its branching equals the draft's first table as a weight multiset, and
+  the conjugate equals the "cousin" table (`C16`).
+- The draft's printed 25-row table has dimension 144, satisfies all five sum
+  rules as printed, has an even doublet index, and equals exactly the
+  gamma-traceless remainder of `10 x conj-16` as a weight multiset (`C17`). The
+  printed table is internally correct.
+- Left-normalised (a right-handed field of weight `w` counted as a left-handed
+  field of weight `-w`), `S+` carries only 16-type weights and `S-` exactly
+  their negatives; likewise for `T*Y x S+-`. The **total** content of
+  non-chiral `nu` and `zeta` is vector-like in four dimensions (`C18`).
+
+Why each piece cancels separately (P given L): a cubic gauge anomaly
+coefficient is the restriction of a degree-3 invariant polynomial of so(10) to
+the subalgebra; so(10) has no degree-3 invariant (L, high confidence;
+confirmed on the Cartan subalgebra for every multiset used, `C16`-`C18`), and
+the mixed gravitational coefficient is the trace of a generator of a
+semisimple algebra, which is zero. Hence **any** field content organised in
+complete so(10) representations is free of perturbative Standard Model gauge
+anomalies, whatever spin-dependent multiplicity factor a spin-3/2 field
+carries (L: that factor is recalled as 3 for the gauge part; not needed).
+
+So: for the content the draft lists, the four-dimensional Standard Model
+gauge anomaly cancels exactly, both in total (vector-like) and for the
+would-be chiral half alone. Flags:
+
+- The draft's reduction is a pull-back along a section, not a compactification
+  with a spectrum; whether a four-dimensional quantum theory with this
+  content is defined is unspecified (U).
+- Complete representations are of the non-compact `Spin(6,4)`; the statement
+  above concerns the compact subgroup chain of the draft's (4.6) only.
+- The 16-plus-conjugate total is vector-like: nothing forbids pairing masses,
+  and the draft's mechanism for keeping one half light is a stylised toy
+  (12.12-12.17). That is a phenomenological issue, not an anomaly.
+- Interacting charged spin-3/2 fields have well-known consistency problems
+  (L); untouched here.
+
+## E. Positivity and unitarity
+
+Exact facts (P, C; `C14`):
+
+- `tr(XY)` on `u(64,64)` is diagonal in the Clifford basis with exactly 8192
+  positive (non-compact) and 8192 negative (compact) directions.
+- With the rank-one form `tr(X) tr(Y)` these span the invariant symmetric
+  forms (phase596 record: exactly two). Any combination with a non-zero
+  `tr(XY)` part has at least 8191 directions of each sign. **No definite
+  invariant form exists.** (Also P: `su(64,64)` is simple and non-compact.)
+- Inside `so(7,7)`: 42 compact, 49 non-compact generators; inside the
+  normal-bundle `so(6,4)`: 21 compact (`so(6) + so(4)`), 24 non-compact.
+
+What follows classically:
+
+- A second-order kinetic term `<F, F>` built from an invariant form gives, at
+  quadratic order, an energy that is a sum of identical positive expressions
+  weighted by the form: components along compact and non-compact generators
+  enter with **opposite signs** (P). Unbounded below and above; on
+  quantisation either negative-norm states or two-sided unbounded energy (L,
+  high confidence). This is the same dichotomy the response states for a
+  complexified group.
+- The draft does not complexify the gauge group: it selects the real form
+  `U(64,64)` of `GL(128,C)`, with a real adjoint bundle of rank 16384 equal to
+  the rank of the exterior algebra (`C03`). So assumption a9 is not met as
+  stated; the consequence is nonetheless reproduced by non-compactness.
+- Independently, the base signature (7,7) makes the form-index contraction
+  indefinite too, and there is no single time direction on `Y` with respect to
+  which an energy is defined.
+- The fermion form of signature (64,64) is **not** by itself a defect: a
+  Dirac-adjoint bilinear is always indefinite (L, high confidence).
+
+What the draft says (source text): non-compact groups "are difficult to
+accommodate in unitary Bosonic theories with bounded energy" (4.2); it is
+"natural to wonder whether the structure group breaking to a maximal compact
+subgroup with better stability behavior is advantaged" (4.1), discussed only
+for the normal-bundle group, not for `H`; footnote 5 recalls a technique
+"incorporating an endomorphism of the non-compact complements into the Hodge
+Star operators" and says the author has "yet to successfully resurrect the
+technique".
+
+What would have to be true to avoid the problem, and whether the draft
+provides it:
+
+| Escape | Provided by the draft? |
+|--------|------------------------|
+| Only a first-order, non-propagating (topological-type) bosonic action is used, for which non-compact groups are not obviously inconsistent (L, moderate confidence; the draft cites such a reference). | No: the draft also posits a second-order equation `D^* F = J` and propagating gauge potentials (9.2, 11.4). |
+| Reduction of `H` to its maximal compact subgroup `U(64) x U(64)` by a dynamical or fixed reduction field, with the pairing twisted by the corresponding Cartan involution. Breaks `H`-invariance to the compact subgroup. | No: mentioned as a lost technique (footnote 5). |
+| Constraints or a mass gap removing the 8192 non-compact components (in particular the 24 non-compact `so(6,4)` directions) from the low-energy spectrum. | No mechanism given. |
+| A physical-state condition from the inhomogeneous group or from `epsilon` that projects out wrong-sign modes. | Not stated. |
+
+Not overclaimed: this shows the *kinetic form is indefinite*, not that no
+consistent theory exists. The compact generators of the draft's (4.6) chain
+all carry the same sign, so a sector restricted to them would be definite.
+
+## F. Verdict table
+
+| Id | Component of the objection | Verdict | Class |
+|----|---------------------------|---------|-------|
+| O1 | Gauge group contains the axial rotation `exp(i theta gamma-bar)` | **Does not transfer.** Not an element of `U(64,64)`; the non-compact `exp(s Gamma)` is, and it is a mass-preserving, symbol-changing transformation. | P + C |
+| O2 | Gauged central `U(1)` | **Transfers as stated**; it is vector-like. | C |
+| O3 | Abelian chiral gauge anomaly in D = 14 between O1 and O2 | **Does not transfer as stated.** A formal degree-8 analogue is non-zero on `gl(64,C)` (mixed compact/non-compact only; zero on `U(64)` and `Spin(7,7)`) but is not the anomaly of any operator having those generators as linear symmetries. For the stated non-chiral content the determinant is formally `H`-invariant. | P + C (algebra); I (physical reading) |
+| O4 | Fermions chiral in 14D with different representations on the two halves | **Does not transfer**: the draft states the opposite. If a half were fundamental the situation would be worse than the objection says; **undetermined** how the "effective" halves are to be quantised. | source text; I; U |
+| O5 | No cancellation mechanism; restricting to the spin group kills the Shiab identification | **Undetermined because the draft does not specify** the quantum theory, the status of `epsilon` (dynamical or pure gauge), or any counterterm. The stated dilemma is not forced by an anomaly in the non-chiral setting. | I + U |
+| O6 | Anomaly breaks unitarity, theory ill-defined | **Does not transfer via the anomaly route.** Unitarity remains open for the independent reason O7. | I |
+| O7 | Complexified group gives non-unitarity or two-sided unbounded energy | **Transfers in modified form**: no complexification, but the real form is non-compact and every invariant form is indefinite, 8192 against 8192; the draft concedes and does not remedy. | P + C; L for the consequence; source text |
+| D1 | (Added) 4D Standard Model gauge anomaly of the listed content | **No anomaly**: every listed multiplet cancels exactly; total is vector-like. Whether a 4D quantum theory with this content exists is not specified. | C + P; L; U |
+
+## What is proved, computed, recalled, unresolved
+
+- **Proved**: half-spinors null for every Spin-invariant Hermitian form;
+  `Gamma` in `u(64,64)`, `i Gamma` not; chirality-preserving subgroup is
+  `GL(64,C)` with conjugate-dual halves; `P = 2i Im Tr_+ X^8`; no definite
+  invariant form; conjugation-covariant operators on one space have
+  `H`-invariant spectrum.
+- **Computed exactly**: all of the above on the explicit representation
+  (`C01`-`C12`, `C14`), plus the 4D sum rules and branching identities
+  (`C15`-`C18`) and controls (`C07`, `C13`, `C15`).
+- **Recalled (L)**: the D = 2n anomaly is governed by the degree-(n+1)
+  invariant; a regulator-invariant mass term implies no perturbative anomaly;
+  D = 4k+2 gravitational anomalies; absence of a cubic invariant of so(10);
+  consequences of indefinite kinetic forms; first-order topological-type
+  theories with non-compact groups.
+- **Unresolved**: everything that needs a quantisation the draft does not
+  give; the chiral vector-spinor polynomial in D = 14; global anomalies; any
+  fermionic gauge invariance of `zeta`; the precise operator behind the
+  damaged formula (9.16).
+
+## What a specialist should double-check
+
+1. The central inference: that `H`-covariance through `epsilon` plus
+   non-chirality removes the anomaly question, and that the `epsilon = 1`
+   gauge then leaves a vector field with no gauge invariance. If instead some
+   subgroup larger than the centre is meant to be linearly realised on a
+   chirality-graded operator, section C2 gives the relevant non-zero
+   polynomial and the objection revives in the mixed compact/non-compact
+   directions.
+2. Whether the operator (9.16) is really an endomorphism of one space (target
+   identified with source by the Hodge star) for the full non-chiral content.
+3. The lecture-version remark under assumption a5 (not adjudicated here).
+4. The local-cohomology statement in C2 for a non-compact reductive algebra.
+
+## Reproduce
+
+```bash
+cd studies/phase631_gauge_anomaly_objection_transfer_audit_001 && dotnet build -c Release
+cd ../.. && dotnet run --no-build -c Release --project studies/phase631_gauge_anomaly_objection_transfer_audit_001/Phase631GaugeAnomalyObjectionTransferAudit.csproj
+```
+
+Writes `output/gauge_anomaly_objection_transfer_audit.json` and
+`output/gauge_anomaly_objection_transfer_audit_summary.json`. Expected final
+lines: the terminal status, `checks: 18/18`,
+`promotedPhysicalMassClaimCount: 0`.
+
+Not wired into the generator, traversal, scanner exclusion lists or the
+integrity verifier: this study directory was created standalone under an
+instruction to touch no other repo file. Wiring (and scanner-exclusion
+registration, since this text names audit topic terms) is required before any
+checkpoint that includes it.

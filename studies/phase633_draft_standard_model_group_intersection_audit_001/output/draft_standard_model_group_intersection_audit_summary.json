@@ -1,0 +1,601 @@
+{
+  "phaseId": "phase633-draft-standard-model-group-intersection-audit",
+  "terminalStatus": "draft-intersection-claim-reproduced-as-textbook-fact-conditional-on-chosen-compatible-complex-structure-and-determinant-condition",
+  "checksPassed": 26,
+  "checksTotal": 26,
+  "checks": [
+    {
+      "checkId": "so64-explicit-basis",
+      "passed": true,
+      "detail": "45 explicit generators of so(6,4) for eta=diag(\u002B^6,-^4); rank 45; all preserve eta: True; commutators preserve eta: True"
+    },
+    {
+      "checkId": "maximal-compact-so6-plus-so4",
+      "passed": true,
+      "detail": "k = \u002B1 eigenspace of theta: dim 21 = so(6) 15 \u002B so(4) 6; p dim 24; trace form negative on k, positive on p, basis orthogonal: True"
+    },
+    {
+      "checkId": "so4-equals-su2L-plus-su2R",
+      "passed": true,
+      "detail": "so(4) block = span(weakLeft) \u002B span(weakRight) (phase467 conventions), the two ideals commute and each is perfect of dimension 3"
+    },
+    {
+      "checkId": "clifford-and-spinor-representation",
+      "passed": true,
+      "detail": "Cl(6,4) and Cl(10) relations exact on 32 dims: True/True; rho(X)=(1/4)(X eta)_ij gamma_i gamma_j is a Lie homomorphism covering the vector action on all 45 generators: True/True"
+    },
+    {
+      "checkId": "so6-is-su4-on-half-spinor",
+      "passed": true,
+      "detail": "Cl(6) half-spinor dimension 4; the 15 so(6) generators act by traceless anti-Hermitian 4x4 matrices of real rank 15 = dim su(4)"
+    },
+    {
+      "checkId": "pati-salam-16-decomposition",
+      "passed": true,
+      "detail": "on the chirality-plus 16 of so(6,4): 8 states are su(2)_L doublets and su(2)_R singlets with one so(6) chirality (4,2,1), 8 are su(2)_R doublets and su(2)_L singlets with the other (4bar,1,2); Casimirs exact"
+    },
+    {
+      "checkId": "split-complex-structures-give-u3-plus-u2",
+      "passed": true,
+      "detail": "for all 32 torus representatives J(s)=sum s_k E_{2k,2k\u002B1}: J^2=-1, J preserves eta and the 6\u002B4 split; centralizer in so(6,4) has dim 25 = 13 compact \u002B 12 noncompact (u(3,2)); (so(6)\u002Bso(4)) cap u(3,2) has dim 13 with derived algebra 11 = su(3) 8 \u002B su(2) 3 and centre 2 = span(J|R^6, J|R^4)"
+    },
+    {
+      "checkId": "two-u1-factors-before-determinant-condition",
+      "passed": true,
+      "detail": "the intersection is su(3)\u002Bsu(2)\u002Bu(1)\u002Bu(1): centre dimension is exactly 2 for every compatible J; imposing tr(JX)=0 (su(3,2), i.e. a complex volume form on C^{3,2}) cuts it to dim 12 with a 1-dimensional centre"
+    },
+    {
+      "checkId": "surviving-su2-fixed-by-orientation-of-J-on-R4",
+      "passed": true,
+      "detail": "Pfaffian sign of J on R^4 = \u002B1 -\u003E surviving su2_R; = -1 -\u003E surviving su2_L; the orientation on R^6 does not matter"
+    },
+    {
+      "checkId": "distinct-torus-intersections",
+      "passed": true,
+      "detail": "32 torus J\u0027s fall in 4 orientation classes of 8; they give 8 distinct u(3)\u002Bu(2) subalgebras (J and -J and sign flips of the R^4 part share one) and 16 distinct 12-dim special intersections (J up to overall sign)"
+    },
+    {
+      "checkId": "conjugacy-classes-of-split-J",
+      "passed": true,
+      "detail": "under SO(6)xSO(4) the split J fall in exactly the 4 Pfaffian-sign classes (explicit diagonal conjugators inside each class; Pfaffian sign is an SO invariant); the element r=diag(e5-\u003E-e5,e9-\u003E-e9) of S(O(6)xO(4)) in SO(6,4) swaps (o6,o4)-\u003E(-o6,-o4) and su(2)_L\u003C-\u003Esu(2)_R, and its even Clifford lift gamma_5 gamma_9 preserves the 16 and covers r on all 45 generators"
+    },
+    {
+      "checkId": "non-split-J-shrinks-the-intersection",
+      "passed": true,
+      "detail": "J\u0027=gJg^-1 for rational boosts g is still an eta-compatible complex structure with a 25-dim u(3,2), but it does not commute with the Cartan involution and (so(6)\u002Bso(4)) cap u(3,2)\u0027 drops below 13 (largest sample: 6); a boost inside U(3,2) leaves J fixed (control, dim 13)"
+    },
+    {
+      "checkId": "freedom-count",
+      "passed": true,
+      "detail": "eta-compatible J form O(6,4)/U(3,2) of dimension 45-25=20; those commuting with a fixed Cartan involution form (O(6)/U(3))x(O(4)/U(2)) of dimension (15-9)\u002B(6-4)=8 with 4 components; Cartan involutions form SO(6,4)/K of dimension 24"
+    },
+    {
+      "checkId": "special-unitary-reading-gives-hypercharge-pattern",
+      "passed": true,
+      "detail": "for each of the four split J representatives, the unique u(1) of (so(6)\u002Bso(4)) cap su(3,2) has charges on the 16 equal to the one-family pattern n=6Y=(1,-4,2,-3,6,0) up to overall sign and 3\u003C-\u003E3bar relabelling: JR\u002B/special-unitary: yes-after-overall-sign, survivor su2_L; JR-/special-unitary: yes-after-overall-sign, survivor su2_L; JL\u002B/special-unitary: yes-after-3-3bar-relabel, survivor su2_R; JL-/special-unitary: yes-after-3-3bar-relabel, survivor su2_R"
+    },
+    {
+      "checkId": "other-u1-readings-do-not-give-hypercharge",
+      "passed": true,
+      "detail": "the centre J of u(3,2), the R^6 block u(1) (B-L) and the R^4 block u(1) (T3 of the broken su(2)) each give a pattern that is NOT the hypercharge pattern; multiplet labels cross-checked against exact Casimirs"
+    },
+    {
+      "checkId": "hypercharge-is-two-isolated-rays-in-the-u1-plane",
+      "passed": true,
+      "detail": "scanning all coprime rays a*J6\u002Bb*J4 with |a|,|b|\u003C=12 in the 2-dim centre: the pattern occurs only at (a,b)=(2,\u002B-3) [R: (2,-3) (2,3); L: (2,-3) (2,3)]; these are exactly the two traceless directions for J=J6\u002B-J4, exchanged by the Weyl reflection of the broken su(2)"
+    },
+    {
+      "checkId": "two-rays-are-conjugate",
+      "passed": true,
+      "detail": "diag(e7-\u003E-e7,e9-\u003E-e9) in SO(4) maps J4_R to -J4_R, preserves su(2)_L and preserves the u(3)\u002Bu(2) intersection as a set: the two hypercharge rays 2*J6\u002B-3*J4_R are conjugate inside the maximal compact subgroup"
+    },
+    {
+      "checkId": "draft-eq-4.8-is-the-special-unitary-generator",
+      "passed": true,
+      "detail": "eq 4.8 exponents diag(1,1,1,-3) on the 4 and diag(3,-3) on the su(2)_R doublet correspond to the generator -2*J6 \u002B 3*(E67-E89); it is traceless for one of J6\u002B-J4_R, leaves su(2)_L unbroken and gives pattern match \u0027yes-exact\u0027"
+    },
+    {
+      "checkId": "group-level-z6-quotient",
+      "passed": true,
+      "detail": "with U(1) parametrized by the primitive integer charge n: the kernel of SU(3)xSU(2)xU(1) on the 10 is cyclic of order 6, on the 16 cyclic of order 6, and they coincide; so the image in SO(6,4) and its lift in Spin(6,4) are both (SU(3)xSU(2)xU(1))/Z_6 = S(U(3)xU(2)); no element acts trivially on the 10 and as -1 on the 16"
+    },
+    {
+      "checkId": "spin-lift-of-the-intersection",
+      "passed": true,
+      "detail": "closed torus loops (winding numbers m_k per plane) act on spinors as (-1)^(sum m_k): every loop in the torus of S(U(3)xU(2)) (sum s_k m_k = 0) has even total winding, so S(U(3)xU(2)) lifts isomorphically to Spin(6,4) and its full preimage is S(U(3)xU(2)) x Z_2; loops of U(3)xU(2) with odd winding exist, so its preimage is a connected double cover (the draft\u0027s \u0027U(3,2) subset Spin(6,4)\u0027 holds only for the double cover, or in SO(6,4))"
+    },
+    {
+      "checkId": "draft-eq-4.8-kernel",
+      "passed": true,
+      "detail": "the eq 4.8 homomorphism SU(3)xSU(2)xU(1) -\u003E SU(4)xSU(2)_LxSU(2)_R restricted to central elements has kernel of order 3 (Z_3) into the product and of order 6 (Z_6) on the 16 = (4,2,1)\u002B(4bar,1,2)"
+    },
+    {
+      "checkId": "compact-so10-textbook-control",
+      "passed": true,
+      "detail": "same code path in so(10): centralizer of J is u(5) (dim 25), su(5) dim 24 perfect and centreless; (su(5)\u002Bu(1)) cap (so(6)\u002Bso(4)) dim 13; su(5) cap (so(6)\u002Bso(4)) dim 12 = su(3)\u002Bsu(2)\u002Bu(1) with u(1) generator i*diag(2,2,2,-3,-3) on C^5; pattern match \u0027yes-after-overall-sign\u0027"
+    },
+    {
+      "checkId": "noncompact-intersection-equals-compact-intersection",
+      "passed": true,
+      "detail": "so(6)\u002Bso(4) is the same set of matrices in so(10) and so(6,4); u(5) and u(3,2) differ (they share exactly the 13-dim compact part) but their intersections with so(6)\u002Bso(4), with and without the trace condition, are identical matrix sets with identical charges on the 16: the (6,4) statement is the textbook compact statement"
+    },
+    {
+      "checkId": "phase467-commutant-reproduced",
+      "passed": true,
+      "detail": "commutant of su(3)_c\u002Bsu(2)_L (phase467 generators) is 4-dimensional in so(10) (4) and so(6,4) (4) and equals u(1)_(B-L)\u002Bsu(2)_R; the colour algebra found here as the derived part of the intersection on R^6 equals the phase467 colour span"
+    },
+    {
+      "checkId": "one-family-anomaly-sum-rules",
+      "passed": true,
+      "detail": "for the hypercharge generator on the 16: sum n = 0, sum n^3 = 0, SU(3)^2-U(1) = 0, SU(2)^2-U(1) = 0, even number of doublets. NOTE: the same sums vanish for EVERY u(1) reading tested (any u(1) inside so(10) is anomaly-free on the 16), so this is a consistency control, not evidence that selects hypercharge"
+    },
+    {
+      "checkId": "no-invariant-complex-structure-on-the-fibre-of-metrics",
+      "passed": true,
+      "detail": "on N=Sym^2(R^(1,3)) with the trace-reversed Frobenius form (inertia 6,4; plain Frobenius form 7,3), invariant under the induced so(1,3): the commutant of so(1,3) is span(1, trace projector) (dim 2), which contains no J with J^2=-1; even after reducing to so(3) (commutant dim 6) the Casimir eigenspaces have dims spin0:2, spin1:3, spin2:5 and the odd ones forbid an invariant J"
+    }
+  ],
+  "perReadingSummary": [
+    {
+      "readingId": "JR\u002B/special-unitary",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (-6)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "-6",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-6",
+        "(1,1)_0",
+        "(1,2)_3",
+        "(3,2)_-1",
+        "(3bar,1)_-2",
+        "(3bar,1)_4"
+      ],
+      "standardModelPatternMatch": "yes-after-overall-sign"
+    },
+    {
+      "readingId": "JR\u002B/full-unitary",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,2)_0",
+        "(3bar,1)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JR\u002B/centre-of-u32-kept",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (4)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "4",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-5",
+        "(1,1)_-1",
+        "(1,2)_3",
+        "(3,2)_-1",
+        "(3bar,1)_-1",
+        "(3bar,1)_3"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JR\u002B/block-u1-R6",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-3",
+        "(1,2)_3",
+        "(3,2)_-1",
+        "(3bar,1)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JR\u002B/block-u1-R4",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(0)*(B-L) \u002B (0)*T3_L \u002B (2)*T3_R",
+        "coefficientBMinusL": "0",
+        "coefficientT3L": "0",
+        "coefficientT3R": "2",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-1",
+        "(1,1)_1",
+        "(1,2)_0",
+        "(3,2)_0",
+        "(3bar,1)_-1",
+        "(3bar,1)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JR\u002B/separate-volume-forms",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,2)_0",
+        "(3bar,1)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JR-/special-unitary",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (6)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "6",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-6",
+        "(1,1)_0",
+        "(1,2)_3",
+        "(3,2)_-1",
+        "(3bar,1)_-2",
+        "(3bar,1)_4"
+      ],
+      "standardModelPatternMatch": "yes-after-overall-sign"
+    },
+    {
+      "readingId": "JR-/full-unitary",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,2)_0",
+        "(3bar,1)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JR-/centre-of-u32-kept",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (-4)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "-4",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-5",
+        "(1,1)_-1",
+        "(1,2)_3",
+        "(3,2)_-1",
+        "(3bar,1)_-1",
+        "(3bar,1)_3"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JR-/block-u1-R6",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-3",
+        "(1,2)_3",
+        "(3,2)_-1",
+        "(3bar,1)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JR-/block-u1-R4",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(0)*(B-L) \u002B (0)*T3_L \u002B (2)*T3_R",
+        "coefficientBMinusL": "0",
+        "coefficientT3L": "0",
+        "coefficientT3R": "2",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-1",
+        "(1,1)_1",
+        "(1,2)_0",
+        "(3,2)_0",
+        "(3bar,1)_-1",
+        "(3bar,1)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JR-/separate-volume-forms",
+      "survivingSu2": "su2_L",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,2)_0",
+        "(3bar,1)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JL\u002B/special-unitary",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (-6)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "-6",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_0",
+        "(1,1)_6",
+        "(1,2)_-3",
+        "(3,1)_-4",
+        "(3,1)_2",
+        "(3bar,2)_1"
+      ],
+      "standardModelPatternMatch": "yes-after-3-3bar-relabel"
+    },
+    {
+      "readingId": "JL\u002B/full-unitary",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,1)_0",
+        "(3bar,2)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JL\u002B/centre-of-u32-kept",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (4)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "4",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_1",
+        "(1,1)_5",
+        "(1,2)_-3",
+        "(3,1)_-3",
+        "(3,1)_1",
+        "(3bar,2)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JL\u002B/block-u1-R6",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_3",
+        "(1,2)_-3",
+        "(3,1)_-1",
+        "(3bar,2)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JL\u002B/block-u1-R4",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(0)*(B-L) \u002B (2)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "0",
+        "coefficientT3L": "2",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-1",
+        "(1,1)_1",
+        "(1,2)_0",
+        "(3,1)_-1",
+        "(3,1)_1",
+        "(3bar,2)_0"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JL\u002B/separate-volume-forms",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,1)_0",
+        "(3bar,2)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JL-/special-unitary",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (6)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "6",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_0",
+        "(1,1)_6",
+        "(1,2)_-3",
+        "(3,1)_-4",
+        "(3,1)_2",
+        "(3bar,2)_1"
+      ],
+      "standardModelPatternMatch": "yes-after-3-3bar-relabel"
+    },
+    {
+      "readingId": "JL-/full-unitary",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,1)_0",
+        "(3bar,2)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    },
+    {
+      "readingId": "JL-/centre-of-u32-kept",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (-4)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "-4",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_1",
+        "(1,1)_5",
+        "(1,2)_-3",
+        "(3,1)_-3",
+        "(3,1)_1",
+        "(3bar,2)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JL-/block-u1-R6",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(3)*(B-L) \u002B (0)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "3",
+        "coefficientT3L": "0",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_3",
+        "(1,2)_-3",
+        "(3,1)_-1",
+        "(3bar,2)_1"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JL-/block-u1-R4",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": {
+        "normalizedChargeN": "(0)*(B-L) \u002B (2)*T3_L \u002B (0)*T3_R",
+        "coefficientBMinusL": "0",
+        "coefficientT3L": "2",
+        "coefficientT3R": "0",
+        "verifiedOnAll32States": true
+      },
+      "charges16": [
+        "(1,1)_-1",
+        "(1,1)_1",
+        "(1,2)_0",
+        "(3,1)_-1",
+        "(3,1)_1",
+        "(3bar,2)_0"
+      ],
+      "standardModelPatternMatch": "no"
+    },
+    {
+      "readingId": "JL-/separate-volume-forms",
+      "survivingSu2": "su2_R",
+      "generatorInBMinusLAndT3": null,
+      "charges16": [
+        "(1,1)_0",
+        "(1,2)_0",
+        "(3,1)_0",
+        "(3bar,2)_0"
+      ],
+      "standardModelPatternMatch": "not-applicable"
+    }
+  ],
+  "derivedVersusChosen": {
+    "derivedGivenTheNormalBundleSignature": [
+      "so(6,4) and its maximal compact so(6)\u002Bso(4) = su(4)\u002Bsu(2)_L\u002Bsu(2)_R, unique up to conjugation (the choice of Cartan involution is a 24-dimensional contractible family, all conjugate)",
+      "GIVEN a complex structure J commuting with the Cartan involution: the intersection u(3)\u002Bu(2) = su(3)\u002Bsu(2)\u002Bu(1)\u002Bu(1)",
+      "GIVEN additionally the determinant condition for that same J: a single u(1), whose charges on the 16 are the one-family hypercharge pattern"
+    ],
+    "chosenNotDerived": [
+      "the complex structure J itself: the draft says the dimension \u0027suggests seeking\u0027 one; nothing in the quoted passages constructs it",
+      "compatibility of J with the maximal compact reduction (J commuting with the Cartan involution): 8-dimensional subfamily of the 20-dimensional space of eta-compatible J",
+      "the determinant (complex volume form) condition: the draft itself says SU(3,2) \u0027is not privileged\u0027 and that the factor \u0027may be removed or not\u0027",
+      "which su(2) is called L: fixed by the orientation of J on R^4, a discrete choice exchanged by an element of S(O(6)xO(4)) that preserves the 16"
+    ],
+    "freedom": {
+      "allCompatibleComplexStructuresDimension": 20,
+      "complexStructuresCommutingWithFixedCartanInvolutionDimension": 8,
+      "connectedComponentsOfSplitFamily": 4,
+      "classesUnderIdentityComponentOfMaximalCompact": 4,
+      "subalgebraClassesUnderIdentityComponentOfMaximalCompact": 2,
+      "subalgebraClassesUnderFullMaximalCompactOfSO64": 1,
+      "hyperchargeRaysPerIntersection": 2,
+      "hyperchargeRaysConjugate": true,
+      "u1PlaneRayFamilyWithoutDeterminantCondition": "continuous (a projective line of rays a*J6\u002Bb*J4); the pattern occurs at exactly two points of it"
+    },
+    "comparisonWithCompactTextbookStatement": "identical: so(6)\u002Bso(4), the intersection and the hypercharge generator are the same matrices as in u(5) cap (so(6)\u002Bso(4)) inside so(10). The real form (6,4) adds only that so(6)\u002Bso(4) is THE maximal compact subalgebra (so the first reduction is canonical up to conjugacy), and replaces su(5) by su(3,2). It does not derive J or the determinant condition."
+  },
+  "groupLevel": {
+    "level": "torus-and-centre data computed exactly; identification of the full groups from this data uses the standard facts that a discrete normal subgroup is central and that U(3,2) is connected with maximal compact U(3)xU(2) (recalled, not recomputed)",
+    "intersectionInSO64": {
+      "fullUnitary": "U(3) x U(2)  (connected; Lie algebra su(3)\u002Bsu(2)\u002Bu(1)\u002Bu(1))",
+      "specialUnitary": "S(U(3) x U(2)) = (SU(3) x SU(2) x U(1))/Z_6"
+    },
+    "intersectionInSpin64": {
+      "fullUnitary": "connected double cover of U(3) x U(2) (contains -1)",
+      "specialUnitary": "S(U(3) x U(2)) x Z_2 (identity component = (SU(3) x SU(2) x U(1))/Z_6, acting faithfully on the 16)"
+    },
+    "kernelOrderOn10": 6,
+    "kernelOrderOn16": 6,
+    "kernelGenerator": [
+      {
+        "su3CentreExponent": 1,
+        "su2CentreExponent": 1,
+        "u1Angle": "1/6"
+      },
+      {
+        "su3CentreExponent": 2,
+        "su2CentreExponent": 1,
+        "u1Angle": "5/6"
+      }
+    ],
+    "draftEq48KernelIntoProduct": 3,
+    "draftEq48KernelOn16": 6
+  },
+  "promotedPhysicalMassClaimCount": 0
+}

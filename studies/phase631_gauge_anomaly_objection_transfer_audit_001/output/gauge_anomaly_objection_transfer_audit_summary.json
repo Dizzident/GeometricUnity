@@ -1,0 +1,150 @@
+{
+  "phaseId": "phase631-gauge-anomaly-objection-transfer-audit",
+  "terminalStatus": "objection-transfer-audit-completed-anomaly-component-does-not-transfer-as-stated-indefinite-form-component-transfers-modified-quantum-consistency-unresolved",
+  "auditCompleted": true,
+  "checkCount": 18,
+  "passedCheckCount": 18,
+  "checks": [
+    {
+      "checkId": "C01-clifford-relations-cl77",
+      "passed": true,
+      "detail": "14 real 128x128 signed-permutation generators; 7 square to \u002B1, 7 square to -1, all pairs anticommute (exact)."
+    },
+    {
+      "checkId": "C02-form-b1-symmetric-signature-64-64",
+      "passed": true,
+      "detail": "B1 = product of the 7 negative generators satisfies gamma^T B1 = -B1 gamma for all 14 generators, is symmetric, squares to \u002B1 and has no diagonal entry: 64 hype..."
+    },
+    {
+      "checkId": "C03-u6464-clifford-grade-rule-matches-draft-3-27",
+      "passed": true,
+      "detail": "All 16384 monomials checked: e_S is B1-anti-self-adjoint iff grade = 1,2 mod 4 and B1-self-adjoint iff grade = 0,3 mod 4. Hence u(64,64) = span_R{e_S (grade 1,2..."
+    },
+    {
+      "checkId": "C04-chirality-element-anti-self-adjoint",
+      "passed": true,
+      "detail": "Gamma = e_1...e_14: Gamma^2 = \u002B1, anticommutes with all 14 generators, Gamma^T B1 = -B1 Gamma (B1-ANTI-self-adjoint). So Gamma itself (real coefficient) lies in..."
+    },
+    {
+      "checkId": "C05-half-spinors-are-null-for-the-64-64-form",
+      "passed": true,
+      "detail": "B1 pairs every Gamma=\u002B1 basis vector with a Gamma=-1 basis vector and has no entry inside either eigenspace: S\u002B and S- are each totally null (maximal isotropic,..."
+    },
+    {
+      "checkId": "C06-alternative-reversal-form-same-conclusion",
+      "passed": true,
+      "detail": "The other Spin-invariant bilinear form B2 (gamma^T B2 = \u002BB2 gamma, reversal-type adjoint) is antisymmetric; i*B2 is again a Hermitian form of signature (64,64) ..."
+    },
+    {
+      "checkId": "C07-control-split-clifford-volume-adjoint-parity",
+      "passed": true,
+      "detail": "Known-answer control with teeth: in Cl(n,n) the volume element is anti-self-adjoint (half-spinors null) iff n is odd. Cl(1,1): volume element anti-self-adjoint,..."
+    },
+    {
+      "checkId": "C08-linear-symmetry-of-clifford-multiplication-is-central-u1",
+      "passed": true,
+      "detail": "Elements of u(64,64) commuting with all 14 gamma matrices: real dimension 1 (the centre i*1 only). So the only subgroup of H = U(64,64) that is a linear symmetr..."
+    },
+    {
+      "checkId": "C09-chirality-preserving-subgroup-is-gl64c",
+      "passed": true,
+      "detail": "Even part of u(64,64): real dimension 8192 = dim_R gl(64,C); 4096 compact generators (= dim u(64)) and 4096 non-compact. Exactly 2 even monomials (1 and Gamma) ..."
+    },
+    {
+      "checkId": "C10-cartan-weight-pairing-xminus-equals-minus-conj-xplus",
+      "passed": true,
+      "detail": "For all 128 Cartan monomials H_S and all 128 weights w: H_S(w-bar) = (-1)^|S| H_S(w), w-bar the complementary weight (opposite chirality), and H_S enters u(64,6..."
+    },
+    {
+      "checkId": "C11-degree8-polynomial-on-cartan-family",
+      "passed": true,
+      "detail": "Exact symbolic P(X) = Tr_\u002B(X^8) - Tr_-(X^8) on X = s*Gamma \u002B i*theta*1 \u002B u*H_0 \u002B i*v*H_0H_1 \u002B t*H_0H_1H_2: 35 non-zero monomials, all purely imaginary. P vanish..."
+    },
+    {
+      "checkId": "C12-dense-exact-degree8-checks-off-the-cartan",
+      "passed": true,
+      "detail": "generic#0: Tr_\u002B(X^8)=9789440\u002B15138816i, Tr_-(X^8)=9789440-15138816i, difference=30277632i | generic#1: Tr_\u002B(X^8)=-28974080\u002B12156928i, Tr_-(X^8)=-28974080-121569..."
+    },
+    {
+      "checkId": "C13-control-14d-abelian-degree8",
+      "passed": true,
+      "detail": "Known-answer controls for the D=14 degree-8 abelian polynomial: one Weyl fermion of charge 3 gives 3^8 = 6561 (non-zero); a Dirac fermion with the same charge o..."
+    },
+    {
+      "checkId": "C14-trace-form-signature-neutral",
+      "passed": true,
+      "detail": "tr(XY) is diagonal on the Clifford basis of u(64,64) with 8192 positive (non-compact) and 8192 negative (compact) directions: signature (8192,8192). On su(64,64..."
+    },
+    {
+      "checkId": "C15-control-4d-known-answers",
+      "passed": true,
+      "detail": "Known-answer controls: a single left-handed Weyl fermion with U(1) charge 1 has [U(1)]^3 = 1 and [grav]^2U(1) = 1 (anomalous). One Standard Model family in the ..."
+    },
+    {
+      "checkId": "C16-draft-family-tables-equal-spinor-branching",
+      "passed": true,
+      "detail": "Half-spinor 16 of so(10): the complete symmetric cubic Cartan tensor sum_w w_i w_j w_k and the linear sum vanish exactly. Its branching under colour x weak x n ..."
+    },
+    {
+      "checkId": "C17-draft-144-table-vs-exact-branching",
+      "passed": true,
+      "detail": "144 = (10 x 16) minus conjugate-16, built from weights (144 weights): symmetric cubic Cartan tensor and linear sum vanish exactly. The draft\u0027s printed 25-row ta..."
+    },
+    {
+      "checkId": "C18-4d-content-of-nu-and-zeta-vector-like-in-total",
+      "passed": true,
+      "detail": "Complexified 14D half-spinor S\u002B = (2_L x 16) \u002B (2_R x conj-16), S- = (2_L x conj-16) \u002B (2_R x 16), agreeing with draft (12.20). Left-normalised, S\u002B carries only..."
+    }
+  ],
+  "verdictTable": [
+    {
+      "componentId": "O1",
+      "component": "The gauge group contains the axial transformation exp(i theta gamma-bar) acting on psi_L/R with opposite phases",
+      "verdict": "does not transfer",
+      "evidenceClass": "P\u002BC"
+    },
+    {
+      "componentId": "O2",
+      "component": "The gauge group contains a gauged central U(1)",
+      "verdict": "transfers as stated",
+      "evidenceClass": "C"
+    },
+    {
+      "componentId": "O3",
+      "component": "Abelian chiral gauge anomaly between the central U(1) and the axial transformation, in D = 14 (degree-8 invariant)",
+      "verdict": "does not transfer as stated; a formal analogue survives only under an assumption the draft contradicts",
+      "evidenceClass": "P\u002BC (algebra), I (physical reading)"
+    },
+    {
+      "componentId": "O4",
+      "component": "Fermions are chiral (Weyl) in 14 dimensions so that left and right halves carry different gauge representations",
+      "verdict": "does not transfer (draft states the opposite); undetermined for the effective decoupled halves",
+      "evidenceClass": "source text \u002B I"
+    },
+    {
+      "componentId": "O5",
+      "component": "No anomaly cancellation mechanism is available / restricting to the spin group removes the anomaly but destroys the Shiab identification",
+      "verdict": "undetermined because the draft does not specify the quantum theory",
+      "evidenceClass": "I\u002BU"
+    },
+    {
+      "componentId": "O6",
+      "component": "Gauge anomalies break unitarity, so the quantum theory is ill-defined",
+      "verdict": "does not transfer via the anomaly route; unitarity is independently open (see O7)",
+      "evidenceClass": "I"
+    },
+    {
+      "componentId": "O7",
+      "component": "Complexified gauge group gives non-unitarity or energy unbounded in both directions (section 3.1 of the response)",
+      "verdict": "transfers in modified form",
+      "evidenceClass": "P\u002BC (indefiniteness), L (consequence), source text (draft concession)"
+    },
+    {
+      "componentId": "D1",
+      "component": "Four-dimensional Standard Model gauge anomaly of the content the draft lists",
+      "verdict": "no anomaly found: cancels exactly for every listed multiplet",
+      "evidenceClass": "C\u002BP (sum rules), L (spin-3/2 multiplicity factors), U (whether a 4D quantum theory with this content is defined)"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}

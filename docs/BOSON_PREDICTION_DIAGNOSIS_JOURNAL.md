@@ -29823,3 +29823,138 @@ a valid dimensionless prediction. The only route the record leaves open is the
 source-derived local observable line (Phases 600 to 627 and its unallocated
 successors: coupled principal symbol, operator domain, observer reduction, quotient of
 redundant directions, pole extraction).
+
+### Strategic review: redirect from mass numerics to GU's structural claims (2026-12-09)
+
+Requested by the user ("the goal is fleshing out and proving geometric unity"). Two
+read-only reviews: an inventory of this repository's structural results, and a read
+of the April 2021 draft together with the published 2021 technical response to GU.
+
+Conclusions:
+1. The 2021 draft contains no numerical prediction. Its checkable content is
+   structural: signature, Clifford and group identifications, the Shiab operator,
+   the field equations, and the representation and charge tables of section 11.
+2. This repository has already established part of that content exactly (Phases 404,
+   406, 413, 416, 417, 425, 467, 591, 592, 595, 596) but files it as unfilled
+   mass-contract rows. Never attempted: the full 128 and vector-spinor branching with
+   signed hypercharge and chirality against the draft's section 11.3 table, the
+   two-plus-imposter generation claim, anomalies of the full gauge group, and
+   positivity for the non-compact group.
+3. The published response raises four objections against the lecture version
+   (Riemannian, compact group): complexification of the Shiab identification, a
+   chiral anomaly when the whole unitary group is gauged, supersymmetry in 14
+   dimensions, and omitted derivations. No source found analyses them for the
+   draft's (7,7), U(64,64) version. They are quantum or physical objections, not
+   refutations of the classical algebra.
+4. Mass ratios from the su(2) workbench cannot test GU: no hypercharge, no colour,
+   no observed-field map.
+
+Decision (in-session, unreviewed): the program's primary deliverable class becomes
+exact structural tests of the draft's own claims, each with a pass/fail against
+either the draft text or known Standard Model content. Order: (a) section 11.3
+generation and charge table, signed and chiral, including the imposter rows;
+(b) the draft's own request to check equations 3.26 to 3.27; (c) transfer of the
+anomaly and complexification objections to the (7,7) version; (d) Shiab uniqueness
+on all of the two-form space. The Phase627 line is paused, not abandoned: its budget
+measurements are retained. The boson-mass objective stays recorded as unmet.
+
+### A68: complete outcome-blind kernel budget sweep, all 700 germs (2026-12-09)
+
+Every germ's geometry and variation constructors ran on the retained phase626 input
+with only admission counters, time, memory and aggregate tensor sizes printed. No
+coefficient or check outcome was seen, nothing in the evidence layout was written and
+no scope was poisoned. Not a scientific execution. Raw lines are kept in
+studies/phase627_*/budget_measurements/ (kernel, Ward, diagnostic and JS recipe sweeps).
+
+Per point (350 germs): 7434 s at point0 and 7768 s at point1, about 2.1 hours each
+single-threaded; slowest variation 46 s and 56 s; peak working set 485 MB and 553 MB.
+Cumulative guarded integer operations 2.31e11 and 2.41e11; rational constructions
+3.17e10 and 3.32e10; tensor insertions 7.8e8 and 8.7e8; largest single step 1.5e9
+integer operations. Tensor sizes: largest variation tensor 8210 and 13071 records;
+largest rational 389 and 397 bits (numerator plus denominator); background tensors up
+to 22095 records.
+
+Whole-run estimate with the Ward controls (about 27 minutes) and diagnostics (under a
+minute): roughly 4.7 hours of kernel time single-threaded before evidence writing and
+the independent replay, with a memory ceiling of about 1.6 GB set by the Ward
+controls. The Phase627 line is paused by the strategic redirect; these figures are
+retained for when it resumes.
+
+### Structural tests, first three results: Phases 629-631 (2026-12-09)
+
+Run in parallel by delegated agents after the strategic redirect, each rerun by the
+main session. Exact arithmetic throughout. None is a statement about nature; each
+checks the draft's algebra against itself or against standard representation
+theory. Full records: IMPLEMENTATION_P629/P630/P631 and each study's STUDY.md.
+
+Phase629 (section 11 tables): all three charge tables reproduced, 23/23 rows of
+the 144 under the reading that sums the starred rows' printed multiplicities and
+with the spin-3/2 field in the opposite half-spinor. Two true families (spinor
+field; gamma-trace of the spin-3/2 field). NEGATIVE: the lines the draft labels as
+its third family do not form one family (dimension 28, not 16), and the draft uses
+that label for two different objects. Full-spinor content is vector-like.
+
+Phase630 (eqs 3.26-3.27): correct at every form degree under the draft's stated
+adjoint. u(64,64) lives only in the complexified Clifford algebra. A real
+spin-equivariant identification with the exterior algebra exists; it is not
+equivariant under the full unitary group. So the published complexification
+objection is narrowed, not refuted: the remaining question is whether the draft's
+contraction operator preserves the real form (Phase632).
+
+Phase631 (objection transfer): the chiral-anomaly component does not transfer as
+stated, because the axial rotation is not in U(64,64), half-spinors are null for
+the invariant form, and the draft's fermions are non-chiral. This rests on an
+unreviewed inference about the damaged fermion-operator formula. The positivity
+component DOES transfer: every invariant form on u(64,64) is indefinite and the
+draft gives no remedy. This is now the most serious known problem for the draft's
+version, and it is a question about the classical action that can be studied
+exactly (inertia of the constrained second variation).
+
+Follow-ups started the same day: Phase632 (Shiab operator on the full two-form
+domain), Phase633 (the draft's claim that the Standard Model group arises as an
+intersection with a unitary group of the normal bundle), Phase634 (anomaly
+polynomial including the spin-3/2 field), and a literature and talks search for
+existing answers.
+
+### Structural tests, results four to six, and outside-literature check (2026-12-09)
+
+Phase633 (internal symmetry algebra by intersection): the draft's algebra is
+correct and its eq 4.8 generator reproduces the hypercharge pattern on the 16.
+NEGATIVE on derivation: the complex structure, its compatibility with the compact
+reduction and the determinant condition are chosen, not supplied. The identical
+computation in the compact real form gives the same matrices, so this is the
+standard statement in another real form. The long-recorded "hypercharge is chosen"
+gap stands, now located precisely.
+
+Phase634 (formal anomaly polynomial with the vector-spinor): vanishes identically
+for the non-chiral reading; non-zero and not factorizable for either chiral
+reading, with no cancelling multiplicities. Sixteen known-answer controls pass.
+Consequence: non-chirality is the only surviving reading, so the draft's
+effective-chirality mechanism is required, not optional. In split signature these
+are formal obstructions only.
+
+Phase632 (contraction operator on the full two-form domain, no sampling): the
+Einstein-matching member is not forced. No two-term eq 9.3 member satisfies the
+gauge-perpendicularity symbol identity. Within the sixteen-dimensional span the
+identity leaves four dimensions, principal-order self-adjointness leaves a
+two-parameter continuous family, and the cubic-order condition leaves none.
+Phase592's chiral conclusion is an artefact of the tied two-term restriction on
+Riemann inputs. Limits: conjugating field at identity, principal-symbol level.
+
+Outside check (web survey by a delegated agent; sources not read by the main
+session; list at scratchpad web2/sources.txt): no errata, second version, or
+refereed paper exists, and no inspectable derivation resolves any open question.
+The author's public statements acknowledge the indefinite-form problem without a
+mechanism and state that the theory is not chiral. Two independent third-party
+machine-checked audits published in 2026 report, among other things, that the
+draft's definition does not fix the contraction operator and that the draft's
+field equation does not follow from its action. Phase632 was run blind to these
+and agrees on non-uniqueness and on the failure at cubic order. Their claims are
+unverified here and are treated as hypotheses.
+
+Standing after six audits: sections 3 and 11 algebra correct; third-family
+labelling loose; hypercharge chosen; anomaly objection inapplicable if non-chiral
+and fatal otherwise; positivity with the indefinite form open and serious;
+contraction operator not determined, and no member of the tested span is
+consistent at cubic order. Next exact tests: whether the field equation follows
+from the action; the inertia of the constrained second variation.

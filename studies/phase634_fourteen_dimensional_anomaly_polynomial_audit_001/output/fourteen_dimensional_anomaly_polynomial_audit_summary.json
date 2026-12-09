@@ -1,0 +1,436 @@
+{
+  "phaseId": "phase634-fourteen-dimensional-anomaly-polynomial-audit",
+  "terminalStatus": "anomaly-polynomial-audit-completed-non-chiral-reading-vanishes-chiral-readings-non-zero-not-factorizable-split-signature-formal-only",
+  "auditCompleted": true,
+  "promotedPhysicalMassClaimCount": 0,
+  "checkCount": 23,
+  "passedCheckCount": 23,
+  "controlCount": 16,
+  "passedControlsInvolvingSpinThreeHalvesPolynomial": 7,
+  "checks": [
+    {
+      "checkId": "K01-ahat-genus-matches-recalled-table-to-degree-16",
+      "passed": true,
+      "detail": "Ahat_1..Ahat_4 generated from log((x/2)/sinh(x/2)) and Newton identities equal the recalled closed forms (-p1/24, (7p1^2-4p2)/5760, (-31p1^3\u002B44p1p2-16p3)/967680, (381p1^4-904p1^2p2\u002B208p2^2\u002B512p1p3-192p4)/464486400)."
+    },
+    {
+      "checkId": "K02-l-genus-matches-recalled-table-to-degree-16",
+      "passed": true,
+      "detail": "L_1..L_4 generated from log(x/tanh x) equal the recalled closed forms (p1/3, (7p2-p1^2)/45, (62p3-13p1p2\u002B2p1^3)/945, (381p4-71p1p3-19p2^2\u002B22p1^2p2-3p1^4)/14175)."
+    },
+    {
+      "checkId": "K03-projective-space-signature-and-ahat-numbers",
+      "passed": true,
+      "detail": "For CP^n with p = (1\u002Bh^2)^(n\u002B1): L-genus gives signature 1 for n = 2,4,6,8 and Ahat[CP^n] = binom(n-(n\u002B1)/2, n) for n = 1..8 (Ahat[CP^2]=-1/8, Ahat[CP^4]=3/128, Ahat[CP^6]=-5/1024, Ahat[CP^8]=35/32768). Independent of any physics recollection."
+    },
+    {
+      "checkId": "K04-riemann-roch-line-bundle-control-spin-half-with-abelian-twist",
+      "passed": true,
+      "detail": "[Ahat e^f]_n evaluated on CP^n equals binom(n \u002B f - (n\u002B1)/2, n) identically in f for n = 1..8 (n = 8 is the degree-16 path used for D = 14). Validates every mixed gravitational-abelian coefficient of the spin-1/2 polynomial."
+    },
+    {
+      "checkId": "K05-riemann-roch-tangent-twist-control-vector-spinor-with-abelian-twist",
+      "passed": true,
+      "detail": "[Ahat tr(e^R) e^f]_n on CP^n (rank-2n real tangent bundle) equals (n\u002B1)[binom(n\u002Bk\u002B1,n)\u002Bbinom(n\u002Bk-1,n)] - 2 binom(n\u002Bk,n), k = f-(n\u002B1)/2, from the Euler sequence, identically in f for n = 1..8. Validates the tangent-twisted (vector-spinor) code path including mixed terms."
+    },
+    {
+      "checkId": "K06-d2-abelian-weyl-control",
+      "passed": true,
+      "detail": "D = 2: I_4 = ch_2 - p1/24; a charge-q Weyl fermion gives (q^2/2) f^2 - p1/24. Left charges {3,4} with right charge {5}: gauge coefficient 0 (9\u002B16-25), gravitational coefficient -1/24 (2-1 fermions) as expected."
+    },
+    {
+      "checkId": "K07-d4-abelian-weyl-control-hypercharge-cancellation",
+      "passed": true,
+      "detail": "D = 4: I_6 = ch_3 - p1 ch_1/24; unit charge gives f^3/6 - p1 f/24. One generation of left-handed Weyl fields with hypercharges 6x(1/6), 3x(-2/3), 3x(1/3), 2x(-1/2), 1x(1): both the cubic and the mixed gravitational coefficient vanish exactly."
+    },
+    {
+      "checkId": "K08-d10-irreducible-gravitational-term-requires-496-spin-half-fields",
+      "passed": true,
+      "detail": "D = 10: with I_3/2 = [Ahat (tr e^R - 1)]_12 (tr 1 = 10) the p3 (irreducible tr R^6) coefficient of I_3/2 - I_1/2 \u002B n I_1/2 vanishes iff n = 496. Ratio p3[I_3/2]/p3[I_1/2] = -495."
+    },
+    {
+      "checkId": "K09-d10-chiral-n2-content-cancels-all-three-gravitational-coefficients",
+      "passed": true,
+      "detail": "D = 10: I_3/2 - I_1/2 \u002B I_A with I_A = -L/8 vanishes identically (p1^3, p1 p2, p3 all cancel). I_1/2 = (-31/967680) p1^3 \u002B (11/241920) p1 p2 \u002B (-1/60480) p3; I_3/2 = (5/21504) p1^3 \u002B (-3/1792) p1 p2 \u002B (11/1344) p3; I_A = (-1/3780) p1^3 \u002B (13/7560) p1 p2 \u002B (-31/3780) p3."
+    },
+    {
+      "checkId": "K10-d10-gravitational-null-space-is-one-dimensional",
+      "passed": true,
+      "detail": "D = 10: the space of (n_1/2, n_3/2, n_A) with vanishing pure gravitational polynomial is 1-dimensional, spanned by (-1, 1, 1)."
+    },
+    {
+      "checkId": "K11-d6-irreducible-condition-nh-minus-nv-plus-29-nt-equals-273",
+      "passed": true,
+      "detail": "D = 6: p2 (irreducible tr R^4) coefficients in units of the spin-1/2 one: gravitino 245, self-dual tensor 28; gravity multiplet 273, tensor multiplet 29, so the condition reads n_H - n_V \u002B 29 n_T = 273."
+    },
+    {
+      "checkId": "K12-d6-reducible-remainder-proportional-to-nine-minus-nt",
+      "passed": true,
+      "detail": "D = 6: after imposing the irreducible condition the remaining polynomial is (-1/32) (9 - n_T) p1^2; it vanishes identically iff n_T = 9, the recalled known answer."
+    },
+    {
+      "checkId": "K13-d6-null-space-reproduces-21-tensor-multiplet-chiral-n2-solution",
+      "passed": true,
+      "detail": "D = 6: null space of the pure gravitational polynomial in (n_1/2, n_3/2, n_A) is spanned by (21, -1, 8); twice it is 2 gravitinos, 42 opposite-chirality spin-1/2 fields and a net 16 anti-self-dual tensors (5 - 21), the recalled chiral N=2 solution."
+    },
+    {
+      "checkId": "K14-so14-half-spinor-characters-brute-force",
+      "passed": true,
+      "detail": "ch_k(S\u002B-) for k = 0..8 from the 64\u002B64 explicit weights (\u002B-1/2)^7 at two rational root vectors equal 64 exp(sum log cosh) \u002B- E/2: the two half-spinor characters agree through degree 8 except for the Pfaffian term E at degree 7."
+    },
+    {
+      "checkId": "K15-phase631-abelian-degree-eight-control-reproduced",
+      "passed": true,
+      "detail": "8! [ch_8(f\u002Bg) - ch_8(f-g)] = 16 f^7 g \u002B 112 f^5 g^3 \u002B 112 f^3 g^5 \u002B 16 f g^7, the degree-8 abelian control of the phase631 audit."
+    },
+    {
+      "checkId": "K16-vector-lies-in-antisymmetric-square-of-half-spinor-in-fourteen-dimensions",
+      "passed": true,
+      "detail": "Given S\u002B x S\u002B = L^1 \u002B L^3 \u002B L^5 \u002B L^7_\u002B (14 \u002B 364 \u002B 2002 \u002B 1716 = 4096; recalled), the only sub-sum equal to dim Alt^2 = 2016 is 14 \u002B 2002, so the vector sits in the ANTISYMMETRIC square. The same count for so(10) puts the 10 in the symmetric square of the 16 (known answer). Consequence: a single real half-spinor Grassmann field has no first-order kinetic term in 14 dimensions."
+    },
+    {
+      "checkId": "R01-vector-spinor-decomposition-identity",
+      "passed": true,
+      "detail": "I_full = I_gamma-traceless - I_1/2 (trace part has opposite chirality) and I_full = I_gauge-fixed \u002B I_1/2; the three spin-3/2 conventions differ only by multiples of the spin-1/2 polynomial."
+    },
+    {
+      "checkId": "R02-d14-pure-gravitational-polynomials-linearly-independent",
+      "passed": true,
+      "detail": "D = 14: the 5x3 coefficient matrix of (I_1/2, I_vector-spinor, I_A) on (p1^4, p1^2 p2, p2^2, p1 p3, p4) has null space of dimension 0: no non-zero multiplicities (n_1/2, n_3/2, n_A), integer or rational, of any chirality signs, cancel the pure gravitational polynomial."
+    },
+    {
+      "checkId": "R03-d14-factorizable-multiplicity-rays-enumerated",
+      "passed": true,
+      "detail": "With the p4 coefficient cancelled, a weight-8 class in p1,p2,p3 factorizes iff the p2^2 coefficient vanishes (then p1 divides it) or the p1 p3 coefficient vanishes (then it is a binary quadratic form in p1^2, p2). Each condition cuts out one ray of multiplicities; see factorizableMultiplicityRays. None of the readings R2/R3 lies on either ray."
+    },
+    {
+      "checkId": "R04-non-chiral-reading-vanishes-identically-on-single-spinor-bundle",
+      "passed": true,
+      "detail": "R1 (Dirac nu and Dirac zeta) gives the zero polynomial for trivial gauge field, compact central U(1) and spin group identified with spacetime, under all three spin-3/2 conventions: the two chiralities carry the same twist and cancel term by term."
+    },
+    {
+      "checkId": "R05-chiral-readings-nonzero-and-not-factorizable-in-every-case",
+      "passed": true,
+      "detail": "R2 and R3 are non-zero with non-zero p4 coefficient in all 7 gauge cases x 3 spin-3/2 conventions. p4 has weight 8 and cannot occur in a product of two positive-weight classes, so none is of the form X_k wedge X_(16-k)."
+    },
+    {
+      "checkId": "R06-every-polynomial-classified",
+      "passed": true,
+      "detail": "Every computed polynomial received a definite verdict from the implemented exact tests (no case fell through to \u0027undetermined\u0027)."
+    },
+    {
+      "checkId": "R07-non-chiral-reading-on-gl64c-reproduces-phase631-structure",
+      "passed": true,
+      "detail": "R1 on the gl(64,C) Cartan (counterfactual multiplet reading): pure gauge part = 2 (15 \u002B delta) d_8 = (15 \u002B delta) * 2i Im ch_8(S\u002B), the phase631 invariant times the component count 1 \u002B 14 \u002B delta; it vanishes on the compact u(64) (d_k = 0) and is not factorizable (d_8 is an independent generator)."
+    }
+  ],
+  "gravitationalBuildingBlocksD14": {
+    "basis": [
+      "p1^4",
+      "p1^2 p2",
+      "p2^2",
+      "p1 p3",
+      "p4"
+    ],
+    "spinHalf": {
+      "p1^4": "127/154828800",
+      "p1^2 p2": "-113/58060800",
+      "p2^2": "13/29030400",
+      "p1 p3": "1/907200",
+      "p4": "-1/2419200"
+    },
+    "vectorSpinorFull": {
+      "p1^4": "1129/77414400",
+      "p1^2 p2": "-2711/29030400",
+      "p2^2": "3211/14515200",
+      "p1 p3": "-17/113400",
+      "p4": "-247/1209600"
+    },
+    "spinThreeHalvesGaugeFixed": {
+      "p1^4": "2131/154828800",
+      "p1^2 p2": "-5309/58060800",
+      "p2^2": "6409/29030400",
+      "p1 p3": "-137/907200",
+      "p4": "-493/2419200"
+    },
+    "spinThreeHalvesGammaTraceless": {
+      "p1^4": "53/3440640",
+      "p1^2 p2": "-41/430080",
+      "p2^2": "143/645120",
+      "p1 p3": "-1/6720",
+      "p4": "-11/53760"
+    },
+    "selfDualSevenForm": {
+      "p1^4": "1/37800",
+      "p1^2 p2": "-11/56700",
+      "p2^2": "19/113400",
+      "p1 p3": "71/113400",
+      "p4": "-127/37800"
+    },
+    "p4CoefficientInUnitsOfSpinHalf": {
+      "spinHalf": "1",
+      "vectorSpinorFull": "494",
+      "spinThreeHalvesGaugeFixed": "493",
+      "spinThreeHalvesGammaTraceless": "495",
+      "selfDualSevenForm": "8128"
+    },
+    "readingR2PureGravitationalFullVectorSpinor": {
+      "p1^4": "-2131/154828800",
+      "p1^2 p2": "5309/58060800",
+      "p2^2": "-6409/29030400",
+      "p1 p3": "137/907200",
+      "p4": "493/2419200"
+    },
+    "readingR3PureGravitationalFullVectorSpinor": {
+      "p1^4": "53/3440640",
+      "p1^2 p2": "-41/430080",
+      "p2^2": "143/645120",
+      "p1 p3": "-1/6720",
+      "p4": "-11/53760"
+    },
+    "readingR2PureGravitationalGaugeFixed": {
+      "p1^4": "-167/12902400",
+      "p1^2 p2": "433/4838400",
+      "p2^2": "-533/2419200",
+      "p1 p3": "23/151200",
+      "p4": "41/201600"
+    },
+    "readingR3PureGravitationalGaugeFixed": {
+      "p1^4": "1129/77414400",
+      "p1^2 p2": "-2711/29030400",
+      "p2^2": "3211/14515200",
+      "p1 p3": "-17/113400",
+      "p4": "-247/1209600"
+    },
+    "readingR2PureGravitationalGammaTraceless": {
+      "p1^4": "-1129/77414400",
+      "p1^2 p2": "2711/29030400",
+      "p2^2": "-3211/14515200",
+      "p1 p3": "17/113400",
+      "p4": "247/1209600"
+    },
+    "readingR3PureGravitationalGammaTraceless": {
+      "p1^4": "157/9676800",
+      "p1^2 p2": "-353/3628800",
+      "p2^2": "403/1814400",
+      "p1 p3": "-67/453600",
+      "p4": "-31/151200"
+    }
+  },
+  "pureGravitationalNullSpaceDimensionD14": 0,
+  "factorizableMultiplicityRays": [
+    {
+      "type": "p1 times weight-6 class (X_4 wedge X_12)",
+      "multiplicitiesSpinHalfVectorSpinorSelfDualForm": "(-494, 1, 0)",
+      "multiplicitiesInGaugeFixedBasis": "(-493, 1, 0)",
+      "polynomial": "(-1/2560) p1^4 \u002B (1/1152) p1^2 p2 \u002B (-1/1440) p1 p3",
+      "factorizable": true
+    },
+    {
+      "type": "product of two weight-4 classes (X_8 wedge X_8)",
+      "multiplicitiesSpinHalfVectorSpinorSelfDualForm": "(-2200, -12, 1)",
+      "multiplicitiesInGaugeFixedBasis": "(-2212, -12, 1)",
+      "polynomial": "(-1/512) p1^4 \u002B (1/192) p1^2 p2 \u002B (-1/288) p2^2",
+      "discriminant": "0",
+      "factorizableOverReals": true,
+      "factorizableOverRationals": true
+    }
+  ],
+  "verdicts": [
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "i-trivial",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "i-trivial",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "i-trivial",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-compact-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-compact-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-compact-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-gl1c",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, factorizable",
+        "gamma-traceless-part-only": "non-zero, factorizable"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-gl1c",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-gl1c",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, factorizable",
+        "gamma-traceless-part-only": "non-zero, factorizable"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iv-gl64c-cartan",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    }
+  ],
+  "signatureStatement": {
+    "lorentzian113": "s - t = 12 = 4 mod 8. Weyl spinors exist (64 complex components each); complex conjugation preserves chirality (D = 2 mod 4), so a single-chirality theory is possible and the degree-16 anomaly polynomial is the standard object. The half-spinors are quaternionic (pseudo-real): no Majorana and no Majorana-Weyl condition, only symplectic (pair) reality conditions. A self-dual 7-form field strength exists. (L, high confidence)",
+    "split77": "s - t = 0 mod 8. Gamma^2 = \u002B1 with real Gamma; S\u002B and S- are REAL 64-dimensional representations (Majorana-Weyl exists), mutually dual, each null for the invariant (64,64) form. A single real half-spinor Grassmann field has no first-order kinetic term (the vector lies in the antisymmetric square, check K16); a complex half-spinor does, via the form pairing S\u002B with S-. (L for the classification, C for the dimension count)",
+    "anomalyNotionInSplitSignature": "The standard derivation (Wick rotation to a Euclidean elliptic chiral operator, family index, descent from a (D\u002B2)-form) has no established analogue for signature (7,7): seven time directions, ultrahyperbolic operator, no Hamiltonian or unitarity statement to protect, no index. What survives is algebra: invariant polynomials of so(7,7) and of so(14) coincide after complexification and the descent/consistency construction is signature-blind, so the polynomials below are well-defined FORMAL characteristic-class obstructions (candidate cocycles). Whether a quantisation of a (7,7) theory would generate them, and with what reality properties, is unresolved. (I, U)",
+    "consequenceForVerdicts": "Verdicts are stated for the formal polynomial. Read physically they apply to a hypothetical (1,13) or Euclidean theory with the same field representations; for the draft\u0027s (7,7) base they are \u0027formal obstruction present/absent\u0027, not \u0027anomalous/anomaly-free\u0027."
+  }
+}

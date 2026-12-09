@@ -1,0 +1,2240 @@
+{
+  "phaseId": "phase634-fourteen-dimensional-anomaly-polynomial-audit",
+  "terminalStatus": "anomaly-polynomial-audit-completed-non-chiral-reading-vanishes-chiral-readings-non-zero-not-factorizable-split-signature-formal-only",
+  "auditCompleted": true,
+  "promotedPhysicalMassClaimCount": 0,
+  "checkCount": 23,
+  "passedCheckCount": 23,
+  "controlCount": 16,
+  "passedControlsInvolvingSpinThreeHalvesPolynomial": 7,
+  "checks": [
+    {
+      "checkId": "K01-ahat-genus-matches-recalled-table-to-degree-16",
+      "passed": true,
+      "detail": "Ahat_1..Ahat_4 generated from log((x/2)/sinh(x/2)) and Newton identities equal the recalled closed forms (-p1/24, (7p1^2-4p2)/5760, (-31p1^3\u002B44p1p2-16p3)/967680, (381p1^4-904p1^2p2\u002B208p2^2\u002B512p1p3-192p4)/464486400)."
+    },
+    {
+      "checkId": "K02-l-genus-matches-recalled-table-to-degree-16",
+      "passed": true,
+      "detail": "L_1..L_4 generated from log(x/tanh x) equal the recalled closed forms (p1/3, (7p2-p1^2)/45, (62p3-13p1p2\u002B2p1^3)/945, (381p4-71p1p3-19p2^2\u002B22p1^2p2-3p1^4)/14175)."
+    },
+    {
+      "checkId": "K03-projective-space-signature-and-ahat-numbers",
+      "passed": true,
+      "detail": "For CP^n with p = (1\u002Bh^2)^(n\u002B1): L-genus gives signature 1 for n = 2,4,6,8 and Ahat[CP^n] = binom(n-(n\u002B1)/2, n) for n = 1..8 (Ahat[CP^2]=-1/8, Ahat[CP^4]=3/128, Ahat[CP^6]=-5/1024, Ahat[CP^8]=35/32768). Independent of any physics recollection."
+    },
+    {
+      "checkId": "K04-riemann-roch-line-bundle-control-spin-half-with-abelian-twist",
+      "passed": true,
+      "detail": "[Ahat e^f]_n evaluated on CP^n equals binom(n \u002B f - (n\u002B1)/2, n) identically in f for n = 1..8 (n = 8 is the degree-16 path used for D = 14). Validates every mixed gravitational-abelian coefficient of the spin-1/2 polynomial."
+    },
+    {
+      "checkId": "K05-riemann-roch-tangent-twist-control-vector-spinor-with-abelian-twist",
+      "passed": true,
+      "detail": "[Ahat tr(e^R) e^f]_n on CP^n (rank-2n real tangent bundle) equals (n\u002B1)[binom(n\u002Bk\u002B1,n)\u002Bbinom(n\u002Bk-1,n)] - 2 binom(n\u002Bk,n), k = f-(n\u002B1)/2, from the Euler sequence, identically in f for n = 1..8. Validates the tangent-twisted (vector-spinor) code path including mixed terms."
+    },
+    {
+      "checkId": "K06-d2-abelian-weyl-control",
+      "passed": true,
+      "detail": "D = 2: I_4 = ch_2 - p1/24; a charge-q Weyl fermion gives (q^2/2) f^2 - p1/24. Left charges {3,4} with right charge {5}: gauge coefficient 0 (9\u002B16-25), gravitational coefficient -1/24 (2-1 fermions) as expected."
+    },
+    {
+      "checkId": "K07-d4-abelian-weyl-control-hypercharge-cancellation",
+      "passed": true,
+      "detail": "D = 4: I_6 = ch_3 - p1 ch_1/24; unit charge gives f^3/6 - p1 f/24. One generation of left-handed Weyl fields with hypercharges 6x(1/6), 3x(-2/3), 3x(1/3), 2x(-1/2), 1x(1): both the cubic and the mixed gravitational coefficient vanish exactly."
+    },
+    {
+      "checkId": "K08-d10-irreducible-gravitational-term-requires-496-spin-half-fields",
+      "passed": true,
+      "detail": "D = 10: with I_3/2 = [Ahat (tr e^R - 1)]_12 (tr 1 = 10) the p3 (irreducible tr R^6) coefficient of I_3/2 - I_1/2 \u002B n I_1/2 vanishes iff n = 496. Ratio p3[I_3/2]/p3[I_1/2] = -495."
+    },
+    {
+      "checkId": "K09-d10-chiral-n2-content-cancels-all-three-gravitational-coefficients",
+      "passed": true,
+      "detail": "D = 10: I_3/2 - I_1/2 \u002B I_A with I_A = -L/8 vanishes identically (p1^3, p1 p2, p3 all cancel). I_1/2 = (-31/967680) p1^3 \u002B (11/241920) p1 p2 \u002B (-1/60480) p3; I_3/2 = (5/21504) p1^3 \u002B (-3/1792) p1 p2 \u002B (11/1344) p3; I_A = (-1/3780) p1^3 \u002B (13/7560) p1 p2 \u002B (-31/3780) p3."
+    },
+    {
+      "checkId": "K10-d10-gravitational-null-space-is-one-dimensional",
+      "passed": true,
+      "detail": "D = 10: the space of (n_1/2, n_3/2, n_A) with vanishing pure gravitational polynomial is 1-dimensional, spanned by (-1, 1, 1)."
+    },
+    {
+      "checkId": "K11-d6-irreducible-condition-nh-minus-nv-plus-29-nt-equals-273",
+      "passed": true,
+      "detail": "D = 6: p2 (irreducible tr R^4) coefficients in units of the spin-1/2 one: gravitino 245, self-dual tensor 28; gravity multiplet 273, tensor multiplet 29, so the condition reads n_H - n_V \u002B 29 n_T = 273."
+    },
+    {
+      "checkId": "K12-d6-reducible-remainder-proportional-to-nine-minus-nt",
+      "passed": true,
+      "detail": "D = 6: after imposing the irreducible condition the remaining polynomial is (-1/32) (9 - n_T) p1^2; it vanishes identically iff n_T = 9, the recalled known answer."
+    },
+    {
+      "checkId": "K13-d6-null-space-reproduces-21-tensor-multiplet-chiral-n2-solution",
+      "passed": true,
+      "detail": "D = 6: null space of the pure gravitational polynomial in (n_1/2, n_3/2, n_A) is spanned by (21, -1, 8); twice it is 2 gravitinos, 42 opposite-chirality spin-1/2 fields and a net 16 anti-self-dual tensors (5 - 21), the recalled chiral N=2 solution."
+    },
+    {
+      "checkId": "K14-so14-half-spinor-characters-brute-force",
+      "passed": true,
+      "detail": "ch_k(S\u002B-) for k = 0..8 from the 64\u002B64 explicit weights (\u002B-1/2)^7 at two rational root vectors equal 64 exp(sum log cosh) \u002B- E/2: the two half-spinor characters agree through degree 8 except for the Pfaffian term E at degree 7."
+    },
+    {
+      "checkId": "K15-phase631-abelian-degree-eight-control-reproduced",
+      "passed": true,
+      "detail": "8! [ch_8(f\u002Bg) - ch_8(f-g)] = 16 f^7 g \u002B 112 f^5 g^3 \u002B 112 f^3 g^5 \u002B 16 f g^7, the degree-8 abelian control of the phase631 audit."
+    },
+    {
+      "checkId": "K16-vector-lies-in-antisymmetric-square-of-half-spinor-in-fourteen-dimensions",
+      "passed": true,
+      "detail": "Given S\u002B x S\u002B = L^1 \u002B L^3 \u002B L^5 \u002B L^7_\u002B (14 \u002B 364 \u002B 2002 \u002B 1716 = 4096; recalled), the only sub-sum equal to dim Alt^2 = 2016 is 14 \u002B 2002, so the vector sits in the ANTISYMMETRIC square. The same count for so(10) puts the 10 in the symmetric square of the 16 (known answer). Consequence: a single real half-spinor Grassmann field has no first-order kinetic term in 14 dimensions."
+    },
+    {
+      "checkId": "R01-vector-spinor-decomposition-identity",
+      "passed": true,
+      "detail": "I_full = I_gamma-traceless - I_1/2 (trace part has opposite chirality) and I_full = I_gauge-fixed \u002B I_1/2; the three spin-3/2 conventions differ only by multiples of the spin-1/2 polynomial."
+    },
+    {
+      "checkId": "R02-d14-pure-gravitational-polynomials-linearly-independent",
+      "passed": true,
+      "detail": "D = 14: the 5x3 coefficient matrix of (I_1/2, I_vector-spinor, I_A) on (p1^4, p1^2 p2, p2^2, p1 p3, p4) has null space of dimension 0: no non-zero multiplicities (n_1/2, n_3/2, n_A), integer or rational, of any chirality signs, cancel the pure gravitational polynomial."
+    },
+    {
+      "checkId": "R03-d14-factorizable-multiplicity-rays-enumerated",
+      "passed": true,
+      "detail": "With the p4 coefficient cancelled, a weight-8 class in p1,p2,p3 factorizes iff the p2^2 coefficient vanishes (then p1 divides it) or the p1 p3 coefficient vanishes (then it is a binary quadratic form in p1^2, p2). Each condition cuts out one ray of multiplicities; see factorizableMultiplicityRays. None of the readings R2/R3 lies on either ray."
+    },
+    {
+      "checkId": "R04-non-chiral-reading-vanishes-identically-on-single-spinor-bundle",
+      "passed": true,
+      "detail": "R1 (Dirac nu and Dirac zeta) gives the zero polynomial for trivial gauge field, compact central U(1) and spin group identified with spacetime, under all three spin-3/2 conventions: the two chiralities carry the same twist and cancel term by term."
+    },
+    {
+      "checkId": "R05-chiral-readings-nonzero-and-not-factorizable-in-every-case",
+      "passed": true,
+      "detail": "R2 and R3 are non-zero with non-zero p4 coefficient in all 7 gauge cases x 3 spin-3/2 conventions. p4 has weight 8 and cannot occur in a product of two positive-weight classes, so none is of the form X_k wedge X_(16-k)."
+    },
+    {
+      "checkId": "R06-every-polynomial-classified",
+      "passed": true,
+      "detail": "Every computed polynomial received a definite verdict from the implemented exact tests (no case fell through to \u0027undetermined\u0027)."
+    },
+    {
+      "checkId": "R07-non-chiral-reading-on-gl64c-reproduces-phase631-structure",
+      "passed": true,
+      "detail": "R1 on the gl(64,C) Cartan (counterfactual multiplet reading): pure gauge part = 2 (15 \u002B delta) d_8 = (15 \u002B delta) * 2i Im ch_8(S\u002B), the phase631 invariant times the component count 1 \u002B 14 \u002B delta; it vanishes on the compact u(64) (d_k = 0) and is not factorizable (d_8 is an independent generator)."
+    }
+  ],
+  "conventions": {
+    "weight": "weight k = 2k-form; anomaly polynomial of a D-dimensional theory = weight (D\u002B2)/2 part; D = 14 -\u003E weight 8 (16-form)",
+    "normalisation": "factors of i/(2 pi) absorbed into curvatures; overall sign is the chirality convention (positive chirality = \u002B)",
+    "ahat": "Ahat = prod (x_i/2)/sinh(x_i/2), p_j = e_j(x^2)",
+    "lGenus": "L = prod x_i/tanh(x_i) (same roots); self-dual form: I_A = -L/8",
+    "spinHalf": "I_1/2 = [Ahat(R) ch_r(F)]",
+    "spinThreeHalves": "I_3/2 = [Ahat(R) (tr e^R \u002B delta) ch_r(F)], tr over the rank-D tangent bundle (tr 1 = D); delta = 0 full vector-spinor, -1 gauge-fixed (ghost subtraction), \u002B1 gamma-traceless irreducible part",
+    "gaugeCharacter": "ch(r\u002B) = A \u002B Dd, ch(r-) = A - Dd; A = n \u002B sum a_k, Dd = sum d_k",
+    "readings": "R1 = 2 Ahat (1\u002BG) Dd; R2 = Ahat (1-G) A \u002B Ahat (1\u002BG) Dd; R3 = Ahat (1\u002BG)(A \u002B Dd); G = tr e^R \u002B delta"
+  },
+  "gravitationalBuildingBlocksD14": {
+    "basis": [
+      "p1^4",
+      "p1^2 p2",
+      "p2^2",
+      "p1 p3",
+      "p4"
+    ],
+    "spinHalf": {
+      "p1^4": "127/154828800",
+      "p1^2 p2": "-113/58060800",
+      "p2^2": "13/29030400",
+      "p1 p3": "1/907200",
+      "p4": "-1/2419200"
+    },
+    "vectorSpinorFull": {
+      "p1^4": "1129/77414400",
+      "p1^2 p2": "-2711/29030400",
+      "p2^2": "3211/14515200",
+      "p1 p3": "-17/113400",
+      "p4": "-247/1209600"
+    },
+    "spinThreeHalvesGaugeFixed": {
+      "p1^4": "2131/154828800",
+      "p1^2 p2": "-5309/58060800",
+      "p2^2": "6409/29030400",
+      "p1 p3": "-137/907200",
+      "p4": "-493/2419200"
+    },
+    "spinThreeHalvesGammaTraceless": {
+      "p1^4": "53/3440640",
+      "p1^2 p2": "-41/430080",
+      "p2^2": "143/645120",
+      "p1 p3": "-1/6720",
+      "p4": "-11/53760"
+    },
+    "selfDualSevenForm": {
+      "p1^4": "1/37800",
+      "p1^2 p2": "-11/56700",
+      "p2^2": "19/113400",
+      "p1 p3": "71/113400",
+      "p4": "-127/37800"
+    },
+    "p4CoefficientInUnitsOfSpinHalf": {
+      "spinHalf": "1",
+      "vectorSpinorFull": "494",
+      "spinThreeHalvesGaugeFixed": "493",
+      "spinThreeHalvesGammaTraceless": "495",
+      "selfDualSevenForm": "8128"
+    },
+    "readingR2PureGravitationalFullVectorSpinor": {
+      "p1^4": "-2131/154828800",
+      "p1^2 p2": "5309/58060800",
+      "p2^2": "-6409/29030400",
+      "p1 p3": "137/907200",
+      "p4": "493/2419200"
+    },
+    "readingR3PureGravitationalFullVectorSpinor": {
+      "p1^4": "53/3440640",
+      "p1^2 p2": "-41/430080",
+      "p2^2": "143/645120",
+      "p1 p3": "-1/6720",
+      "p4": "-11/53760"
+    },
+    "readingR2PureGravitationalGaugeFixed": {
+      "p1^4": "-167/12902400",
+      "p1^2 p2": "433/4838400",
+      "p2^2": "-533/2419200",
+      "p1 p3": "23/151200",
+      "p4": "41/201600"
+    },
+    "readingR3PureGravitationalGaugeFixed": {
+      "p1^4": "1129/77414400",
+      "p1^2 p2": "-2711/29030400",
+      "p2^2": "3211/14515200",
+      "p1 p3": "-17/113400",
+      "p4": "-247/1209600"
+    },
+    "readingR2PureGravitationalGammaTraceless": {
+      "p1^4": "-1129/77414400",
+      "p1^2 p2": "2711/29030400",
+      "p2^2": "-3211/14515200",
+      "p1 p3": "17/113400",
+      "p4": "247/1209600"
+    },
+    "readingR3PureGravitationalGammaTraceless": {
+      "p1^4": "157/9676800",
+      "p1^2 p2": "-353/3628800",
+      "p2^2": "403/1814400",
+      "p1 p3": "-67/453600",
+      "p4": "-31/151200"
+    }
+  },
+  "pureGravitationalNullSpaceDimensionD14": 0,
+  "factorizableMultiplicityRays": [
+    {
+      "type": "p1 times weight-6 class (X_4 wedge X_12)",
+      "multiplicitiesSpinHalfVectorSpinorSelfDualForm": "(-494, 1, 0)",
+      "multiplicitiesInGaugeFixedBasis": "(-493, 1, 0)",
+      "polynomial": "(-1/2560) p1^4 \u002B (1/1152) p1^2 p2 \u002B (-1/1440) p1 p3",
+      "factorizable": true
+    },
+    {
+      "type": "product of two weight-4 classes (X_8 wedge X_8)",
+      "multiplicitiesSpinHalfVectorSpinorSelfDualForm": "(-2200, -12, 1)",
+      "multiplicitiesInGaugeFixedBasis": "(-2212, -12, 1)",
+      "polynomial": "(-1/512) p1^4 \u002B (1/192) p1^2 p2 \u002B (-1/288) p2^2",
+      "discriminant": "0",
+      "factorizableOverReals": true,
+      "factorizableOverRationals": true
+    }
+  ],
+  "gaugeCases": [
+    {
+      "id": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "description": "No gauge field. One Weyl spinor per half (S itself is the spinor bundle; multiplicity 1).",
+      "chSymmetricPart": "(1) 1",
+      "chAntisymmetricPart": "0"
+    },
+    {
+      "id": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "description": "Compact centre of U(64,64): acts by the same phase on S\u002B and S-; a genuine line-bundle twist of the spinor bundle. Root f, charge 1.",
+      "chSymmetricPart": "(1/40320) f^8 \u002B (1/5040) f^7 \u002B (1/720) f^6 \u002B (1/120) f^5 \u002B (1/24) f^4 \u002B (1/6) f^3 \u002B (1/2) f^2 \u002B (1) f \u002B (1) 1",
+      "chAntisymmetricPart": "0"
+    },
+    {
+      "id": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "description": "Full centre of GL(64,C): compact root f plus non-compact rescaling exp(s Gamma) with formal root g = -i s (S\u002B root f\u002Bg, S- root f-g). The g-direction is non-compact: formal only.",
+      "chSymmetricPart": "(1/40320) f^8 \u002B (1/5040) f^7 \u002B (1/1440) f^6 g^2 \u002B (1/720) f^6 \u002B (1/240) f^5 g^2 \u002B (1/120) f^5 \u002B (1/576) f^4 g^4 \u002B (1/48) f^4 g^2 \u002B (1/24) f^4 \u002B (1/144) f^3 g^4 \u002B (1/12) f^3 g^2 \u002B (1/6) f^3 \u002B (1/1440) f^2 g^6 \u002B (1/48) f^2 g^4 \u002B (1/4) f^2 g^2 \u002B (1/2) f^2 \u002B (1/720) f g^6 \u002B (1/24) f g^4 \u002B (1/2) f g^2 \u002B (1) f \u002B (1/40320) g^8 \u002B (1/720) g^6 \u002B (1/24) g^4 \u002B (1/2) g^2 \u002B (1) 1",
+      "chAntisymmetricPart": "(1/5040) f^7 g \u002B (1/720) f^6 g \u002B (1/720) f^5 g^3 \u002B (1/120) f^5 g \u002B (1/144) f^4 g^3 \u002B (1/24) f^4 g \u002B (1/720) f^3 g^5 \u002B (1/36) f^3 g^3 \u002B (1/6) f^3 g \u002B (1/240) f^2 g^5 \u002B (1/12) f^2 g^3 \u002B (1/2) f^2 g \u002B (1/5040) f g^7 \u002B (1/120) f g^5 \u002B (1/6) f g^3 \u002B (1) f g \u002B (1/5040) g^7 \u002B (1/120) g^5 \u002B (1/6) g^3 \u002B (1) g"
+    },
+    {
+      "id": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "description": "Spin(7,7) acting on S IS the spacetime spin group (chimeric identification): its curvature is the gravitational curvature already contained in Ahat(R) and tr e^R. Identical to case i.",
+      "chSymmetricPart": "(1) 1",
+      "chAntisymmetricPart": "0"
+    },
+    {
+      "id": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "description": "Counterfactual: treat the spin group as an independent internal so(14) with the fermions in (spacetime spinor) x (internal half-spinor 64). Classes q_j, Pfaffian E. This is 64 times the draft\u0027s field content.",
+      "chSymmetricPart": "(1/161280) q1^4 \u002B (1/720) q1^3 \u002B (1/6720) q1^2 q2 \u002B (1/6) q1^2 \u002B (1/60) q1 q2 \u002B (1/630) q1 q3 \u002B (8) q1 \u002B (1/10080) q2^2 \u002B (2/3) q2 \u002B (1/15) q3 \u002B (17/2520) q4 \u002B (64) 1",
+      "chAntisymmetricPart": "(1/2) E"
+    },
+    {
+      "id": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "description": "As the previous case with the compact central U(1) (root f) added.",
+      "chSymmetricPart": "(1/630) f^8 \u002B (4/315) f^7 \u002B (1/90) f^6 q1 \u002B (4/45) f^6 \u002B (1/15) f^5 q1 \u002B (8/15) f^5 \u002B (1/144) f^4 q1^2 \u002B (1/3) f^4 q1 \u002B (1/36) f^4 q2 \u002B (8/3) f^4 \u002B (1/36) f^3 q1^2 \u002B (4/3) f^3 q1 \u002B (1/9) f^3 q2 \u002B (32/3) f^3 \u002B (1/1440) f^2 q1^3 \u002B (1/12) f^2 q1^2 \u002B (1/120) f^2 q1 q2 \u002B (4) f^2 q1 \u002B (1/3) f^2 q2 \u002B (1/30) f^2 q3 \u002B (32) f^2 \u002B (1/720) f q1^3 \u002B (1/6) f q1^2 \u002B (1/60) f q1 q2 \u002B (8) f q1 \u002B (2/3) f q2 \u002B (1/15) f q3 \u002B (64) f \u002B (1/161280) q1^4 \u002B (1/720) q1^3 \u002B (1/6720) q1^2 q2 \u002B (1/6) q1^2 \u002B (1/60) q1 q2 \u002B (1/630) q1 q3 \u002B (8) q1 \u002B (1/10080) q2^2 \u002B (2/3) q2 \u002B (1/15) q3 \u002B (17/2520) q4 \u002B (64) 1",
+      "chAntisymmetricPart": "(1/2) f E \u002B (1/2) E"
+    },
+    {
+      "id": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "description": "gl(64,C) Cartan element diag(i t_j \u002B s_j) on S\u002B, minus-conjugate-transpose on S- (phase631 convention): S\u002B roots rho_j = t_j - i s_j, S- roots conj(rho_j). a_k = Re sum rho^k/k!, d_k = i Im sum rho^k/k!. Counterfactual multiplet reading (64 spacetime Weyl spinors per half); d_k = 0 on the compact u(64).",
+      "chSymmetricPart": "(1) a1 \u002B (1) a2 \u002B (1) a3 \u002B (1) a4 \u002B (1) a5 \u002B (1) a6 \u002B (1) a7 \u002B (1) a8 \u002B (64) 1",
+      "chAntisymmetricPart": "(1) d1 \u002B (1) d2 \u002B (1) d3 \u002B (1) d4 \u002B (1) d5 \u002B (1) d6 \u002B (1) d7 \u002B (1) d8"
+    }
+  ],
+  "spinThreeHalvesConventions": [
+    {
+      "id": "full-vector-spinor",
+      "delta": 0,
+      "description": "zeta is the whole of Omega^1 x S with no gauge invariance: Ahat tr(e^R) ch"
+    },
+    {
+      "id": "gauge-fixed-spin-three-halves",
+      "delta": -1,
+      "description": "zeta has a local fermionic gauge invariance, ghosts subtracted: Ahat (tr(e^R) - 1) ch"
+    },
+    {
+      "id": "gamma-traceless-part-only",
+      "delta": 1,
+      "description": "only the irreducible gamma-traceless part of zeta is kept (its gamma-trace, a spin-1/2 field of opposite chirality, is dropped): Ahat (tr(e^R) \u002B 1) ch"
+    }
+  ],
+  "verdicts": [
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "i-trivial",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "i-trivial",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "i-trivial",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-compact-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-compact-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-compact-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-gl1c",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, factorizable",
+        "gamma-traceless-part-only": "non-zero, factorizable"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-gl1c",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-gl1c",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "vanishes identically",
+        "gauge-fixed-spin-three-halves": "vanishes identically",
+        "gamma-traceless-part-only": "vanishes identically"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, factorizable",
+        "gamma-traceless-part-only": "non-zero, factorizable"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iv-gl64c-cartan",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "verdictBySpinThreeHalvesConvention": {
+        "full-vector-spinor": "non-zero, not factorizable",
+        "gauge-fixed-spin-three-halves": "non-zero, not factorizable",
+        "gamma-traceless-part-only": "non-zero, not factorizable"
+      }
+    }
+  ],
+  "readings": [
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/2419200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/907200",
+        "p1^2 p2": "5309/58060800",
+        "p1^4": "-2131/154828800",
+        "p2^2": "-6409/29030400",
+        "p4": "493/2419200"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/53760; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/6720",
+        "p1^2 p2": "-41/430080",
+        "p1^4": "53/3440640",
+        "p2^2": "143/645120",
+        "p4": "-11/53760"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/201600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "23/151200",
+        "p1^2 p2": "433/4838400",
+        "p1^4": "-167/12902400",
+        "p2^2": "-533/2419200",
+        "p4": "41/201600"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-17/113400",
+        "p1^2 p2": "-2711/29030400",
+        "p1^4": "1129/77414400",
+        "p2^2": "3211/14515200",
+        "p4": "-247/1209600"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "17/113400",
+        "p1^2 p2": "2711/29030400",
+        "p1^4": "-1129/77414400",
+        "p2^2": "-3211/14515200",
+        "p4": "247/1209600"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "i-trivial",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -31/151200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-67/453600",
+        "p1^2 p2": "-353/3628800",
+        "p1^4": "157/9676800",
+        "p2^2": "403/1814400",
+        "p4": "-31/151200"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/2419200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/907200",
+        "p1^2 p2": "5309/58060800",
+        "p1^4": "-2131/154828800",
+        "p2^2": "-6409/29030400",
+        "p4": "493/2419200"
+      },
+      "mixed": {
+        "p1 f^6": "-11/17280",
+        "p1 p2 f^2": "361/483840",
+        "p1^2 f^4": "-331/138240",
+        "p1^3 f^2": "-101/1935360",
+        "p2 f^4": "253/34560",
+        "p3 f^2": "-491/120960"
+      },
+      "pureGauge": {
+        "f^8": "-13/40320"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/53760; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/6720",
+        "p1^2 p2": "-41/430080",
+        "p1^4": "53/3440640",
+        "p2^2": "143/645120",
+        "p4": "-11/53760"
+      },
+      "mixed": {
+        "p1 f^6": "1/1920",
+        "p1 p2 f^2": "-113/161280",
+        "p1^2 f^4": "23/9216",
+        "p1^3 f^2": "13/645120",
+        "p2 f^4": "-17/2304",
+        "p3 f^2": "163/40320"
+      },
+      "pureGauge": {
+        "f^8": "1/2688"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/201600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "23/151200",
+        "p1^2 p2": "433/4838400",
+        "p1^4": "-167/12902400",
+        "p2^2": "-533/2419200",
+        "p4": "41/201600"
+      },
+      "mixed": {
+        "p1 f^6": "-1/1440",
+        "p1 p2 f^2": "31/40320",
+        "p1^2 f^4": "-3/1280",
+        "p1^3 f^2": "-11/161280",
+        "p2 f^4": "7/960",
+        "p3 f^2": "-41/10080"
+      },
+      "pureGauge": {
+        "f^8": "-1/3360"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-17/113400",
+        "p1^2 p2": "-2711/29030400",
+        "p1^4": "1129/77414400",
+        "p2^2": "3211/14515200",
+        "p4": "-247/1209600"
+      },
+      "mixed": {
+        "p1 f^6": "1/1728",
+        "p1 p2 f^2": "-5/6912",
+        "p1^2 f^4": "169/69120",
+        "p1^3 f^2": "1/27648",
+        "p2 f^4": "-127/17280",
+        "p3 f^2": "7/1728"
+      },
+      "pureGauge": {
+        "f^8": "1/2880"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "17/113400",
+        "p1^2 p2": "2711/29030400",
+        "p1^4": "-1129/77414400",
+        "p2^2": "-3211/14515200",
+        "p4": "247/1209600"
+      },
+      "mixed": {
+        "p1 f^6": "-1/1728",
+        "p1 p2 f^2": "5/6912",
+        "p1^2 f^4": "-169/69120",
+        "p1^3 f^2": "-1/27648",
+        "p2 f^4": "127/17280",
+        "p3 f^2": "-7/1728"
+      },
+      "pureGauge": {
+        "f^8": "-1/2880"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-compact-u1",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -31/151200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-67/453600",
+        "p1^2 p2": "-353/3628800",
+        "p1^4": "157/9676800",
+        "p2^2": "403/1814400",
+        "p4": "-31/151200"
+      },
+      "mixed": {
+        "p1 f^6": "1/2160",
+        "p1 p2 f^2": "-41/60480",
+        "p1^2 f^4": "11/4320",
+        "p1^3 f^2": "1/241920",
+        "p2 f^4": "-1/135",
+        "p3 f^2": "61/15120"
+      },
+      "pureGauge": {
+        "f^8": "1/2520"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, factorizable",
+      "reason": "every monomial contains f: polynomial = f times a class of weight 7",
+      "pureGravitational": {},
+      "mixed": {
+        "p1 f g^5": "1/160",
+        "p1 f^3 g^3": "1/48",
+        "p1 f^5 g": "1/160",
+        "p1 p2 f g": "-113/40320",
+        "p1^2 f g^3": "23/1152",
+        "p1^2 f^3 g": "23/1152",
+        "p1^3 f g": "13/161280",
+        "p2 f g^3": "-17/288",
+        "p2 f^3 g": "-17/288",
+        "p3 f g": "163/10080"
+      },
+      "pureGauge": {
+        "f g^7": "1/168",
+        "f^3 g^5": "1/24",
+        "f^5 g^3": "1/24",
+        "f^7 g": "1/168"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/2419200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/907200",
+        "p1^2 p2": "5309/58060800",
+        "p1^4": "-2131/154828800",
+        "p2^2": "-6409/29030400",
+        "p4": "493/2419200"
+      },
+      "mixed": {
+        "p1 f g^5": "1/320",
+        "p1 f^2 g^4": "-11/1152",
+        "p1 f^3 g^3": "1/96",
+        "p1 f^4 g^2": "-11/1152",
+        "p1 f^5 g": "1/320",
+        "p1 f^6": "-11/17280",
+        "p1 g^6": "-11/17280",
+        "p1 p2 f g": "-113/80640",
+        "p1 p2 f^2": "361/483840",
+        "p1 p2 g^2": "361/483840",
+        "p1^2 f g^3": "23/2304",
+        "p1^2 f^2 g^2": "-331/23040",
+        "p1^2 f^3 g": "23/2304",
+        "p1^2 f^4": "-331/138240",
+        "p1^2 g^4": "-331/138240",
+        "p1^3 f g": "13/322560",
+        "p1^3 f^2": "-101/1935360",
+        "p1^3 g^2": "-101/1935360",
+        "p2 f g^3": "-17/576",
+        "p2 f^2 g^2": "253/5760",
+        "p2 f^3 g": "-17/576",
+        "p2 f^4": "253/34560",
+        "p2 g^4": "253/34560",
+        "p3 f g": "163/20160",
+        "p3 f^2": "-491/120960",
+        "p3 g^2": "-491/120960"
+      },
+      "pureGauge": {
+        "f g^7": "1/336",
+        "f^2 g^6": "-13/1440",
+        "f^3 g^5": "1/48",
+        "f^4 g^4": "-13/576",
+        "f^5 g^3": "1/48",
+        "f^6 g^2": "-13/1440",
+        "f^7 g": "1/336",
+        "f^8": "-13/40320",
+        "g^8": "-13/40320"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/53760; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/6720",
+        "p1^2 p2": "-41/430080",
+        "p1^4": "53/3440640",
+        "p2^2": "143/645120",
+        "p4": "-11/53760"
+      },
+      "mixed": {
+        "p1 f g^5": "1/320",
+        "p1 f^2 g^4": "1/128",
+        "p1 f^3 g^3": "1/96",
+        "p1 f^4 g^2": "1/128",
+        "p1 f^5 g": "1/320",
+        "p1 f^6": "1/1920",
+        "p1 g^6": "1/1920",
+        "p1 p2 f g": "-113/80640",
+        "p1 p2 f^2": "-113/161280",
+        "p1 p2 g^2": "-113/161280",
+        "p1^2 f g^3": "23/2304",
+        "p1^2 f^2 g^2": "23/1536",
+        "p1^2 f^3 g": "23/2304",
+        "p1^2 f^4": "23/9216",
+        "p1^2 g^4": "23/9216",
+        "p1^3 f g": "13/322560",
+        "p1^3 f^2": "13/645120",
+        "p1^3 g^2": "13/645120",
+        "p2 f g^3": "-17/576",
+        "p2 f^2 g^2": "-17/384",
+        "p2 f^3 g": "-17/576",
+        "p2 f^4": "-17/2304",
+        "p2 g^4": "-17/2304",
+        "p3 f g": "163/20160",
+        "p3 f^2": "163/40320",
+        "p3 g^2": "163/40320"
+      },
+      "pureGauge": {
+        "f g^7": "1/336",
+        "f^2 g^6": "1/96",
+        "f^3 g^5": "1/48",
+        "f^4 g^4": "5/192",
+        "f^5 g^3": "1/48",
+        "f^6 g^2": "1/96",
+        "f^7 g": "1/336",
+        "f^8": "1/2688",
+        "g^8": "1/2688"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, factorizable",
+      "reason": "every monomial contains f: polynomial = f times a class of weight 7",
+      "pureGravitational": {},
+      "mixed": {
+        "p1 f g^5": "1/144",
+        "p1 f^3 g^3": "5/216",
+        "p1 f^5 g": "1/144",
+        "p1 p2 f g": "-5/1728",
+        "p1^2 f g^3": "169/8640",
+        "p1^2 f^3 g": "169/8640",
+        "p1^3 f g": "1/6912",
+        "p2 f g^3": "-127/2160",
+        "p2 f^3 g": "-127/2160",
+        "p3 f g": "7/432"
+      },
+      "pureGauge": {
+        "f g^7": "1/180",
+        "f^3 g^5": "7/180",
+        "f^5 g^3": "7/180",
+        "f^7 g": "1/180"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/201600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "23/151200",
+        "p1^2 p2": "433/4838400",
+        "p1^4": "-167/12902400",
+        "p2^2": "-533/2419200",
+        "p4": "41/201600"
+      },
+      "mixed": {
+        "p1 f g^5": "1/288",
+        "p1 f^2 g^4": "-1/96",
+        "p1 f^3 g^3": "5/432",
+        "p1 f^4 g^2": "-1/96",
+        "p1 f^5 g": "1/288",
+        "p1 f^6": "-1/1440",
+        "p1 g^6": "-1/1440",
+        "p1 p2 f g": "-5/3456",
+        "p1 p2 f^2": "31/40320",
+        "p1 p2 g^2": "31/40320",
+        "p1^2 f g^3": "169/17280",
+        "p1^2 f^2 g^2": "-9/640",
+        "p1^2 f^3 g": "169/17280",
+        "p1^2 f^4": "-3/1280",
+        "p1^2 g^4": "-3/1280",
+        "p1^3 f g": "1/13824",
+        "p1^3 f^2": "-11/161280",
+        "p1^3 g^2": "-11/161280",
+        "p2 f g^3": "-127/4320",
+        "p2 f^2 g^2": "7/160",
+        "p2 f^3 g": "-127/4320",
+        "p2 f^4": "7/960",
+        "p2 g^4": "7/960",
+        "p3 f g": "7/864",
+        "p3 f^2": "-41/10080",
+        "p3 g^2": "-41/10080"
+      },
+      "pureGauge": {
+        "f g^7": "1/360",
+        "f^2 g^6": "-1/120",
+        "f^3 g^5": "7/360",
+        "f^4 g^4": "-1/48",
+        "f^5 g^3": "7/360",
+        "f^6 g^2": "-1/120",
+        "f^7 g": "1/360",
+        "f^8": "-1/3360",
+        "g^8": "-1/3360"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-17/113400",
+        "p1^2 p2": "-2711/29030400",
+        "p1^4": "1129/77414400",
+        "p2^2": "3211/14515200",
+        "p4": "-247/1209600"
+      },
+      "mixed": {
+        "p1 f g^5": "1/288",
+        "p1 f^2 g^4": "5/576",
+        "p1 f^3 g^3": "5/432",
+        "p1 f^4 g^2": "5/576",
+        "p1 f^5 g": "1/288",
+        "p1 f^6": "1/1728",
+        "p1 g^6": "1/1728",
+        "p1 p2 f g": "-5/3456",
+        "p1 p2 f^2": "-5/6912",
+        "p1 p2 g^2": "-5/6912",
+        "p1^2 f g^3": "169/17280",
+        "p1^2 f^2 g^2": "169/11520",
+        "p1^2 f^3 g": "169/17280",
+        "p1^2 f^4": "169/69120",
+        "p1^2 g^4": "169/69120",
+        "p1^3 f g": "1/13824",
+        "p1^3 f^2": "1/27648",
+        "p1^3 g^2": "1/27648",
+        "p2 f g^3": "-127/4320",
+        "p2 f^2 g^2": "-127/2880",
+        "p2 f^3 g": "-127/4320",
+        "p2 f^4": "-127/17280",
+        "p2 g^4": "-127/17280",
+        "p3 f g": "7/864",
+        "p3 f^2": "7/1728",
+        "p3 g^2": "7/1728"
+      },
+      "pureGauge": {
+        "f g^7": "1/360",
+        "f^2 g^6": "7/720",
+        "f^3 g^5": "7/360",
+        "f^4 g^4": "7/288",
+        "f^5 g^3": "7/360",
+        "f^6 g^2": "7/720",
+        "f^7 g": "1/360",
+        "f^8": "1/2880",
+        "g^8": "1/2880"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, factorizable",
+      "reason": "every monomial contains f: polynomial = f times a class of weight 7",
+      "pureGravitational": {},
+      "mixed": {
+        "p1 f g^5": "1/180",
+        "p1 f^3 g^3": "1/54",
+        "p1 f^5 g": "1/180",
+        "p1 p2 f g": "-41/15120",
+        "p1^2 f g^3": "11/540",
+        "p1^2 f^3 g": "11/540",
+        "p1^3 f g": "1/60480",
+        "p2 f g^3": "-8/135",
+        "p2 f^3 g": "-8/135",
+        "p3 f g": "61/3780"
+      },
+      "pureGauge": {
+        "f g^7": "2/315",
+        "f^3 g^5": "2/45",
+        "f^5 g^3": "2/45",
+        "f^7 g": "2/315"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "17/113400",
+        "p1^2 p2": "2711/29030400",
+        "p1^4": "-1129/77414400",
+        "p2^2": "-3211/14515200",
+        "p4": "247/1209600"
+      },
+      "mixed": {
+        "p1 f g^5": "1/360",
+        "p1 f^2 g^4": "-5/576",
+        "p1 f^3 g^3": "1/108",
+        "p1 f^4 g^2": "-5/576",
+        "p1 f^5 g": "1/360",
+        "p1 f^6": "-1/1728",
+        "p1 g^6": "-1/1728",
+        "p1 p2 f g": "-41/30240",
+        "p1 p2 f^2": "5/6912",
+        "p1 p2 g^2": "5/6912",
+        "p1^2 f g^3": "11/1080",
+        "p1^2 f^2 g^2": "-169/11520",
+        "p1^2 f^3 g": "11/1080",
+        "p1^2 f^4": "-169/69120",
+        "p1^2 g^4": "-169/69120",
+        "p1^3 f g": "1/120960",
+        "p1^3 f^2": "-1/27648",
+        "p1^3 g^2": "-1/27648",
+        "p2 f g^3": "-4/135",
+        "p2 f^2 g^2": "127/2880",
+        "p2 f^3 g": "-4/135",
+        "p2 f^4": "127/17280",
+        "p2 g^4": "127/17280",
+        "p3 f g": "61/7560",
+        "p3 f^2": "-7/1728",
+        "p3 g^2": "-7/1728"
+      },
+      "pureGauge": {
+        "f g^7": "1/315",
+        "f^2 g^6": "-7/720",
+        "f^3 g^5": "1/45",
+        "f^4 g^4": "-7/288",
+        "f^5 g^3": "1/45",
+        "f^6 g^2": "-7/720",
+        "f^7 g": "1/315",
+        "f^8": "-1/2880",
+        "g^8": "-1/2880"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "ii-central-gl1c",
+      "treatment": "single-spinor-bundle-formal-noncompact",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -31/151200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-67/453600",
+        "p1^2 p2": "-353/3628800",
+        "p1^4": "157/9676800",
+        "p2^2": "403/1814400",
+        "p4": "-31/151200"
+      },
+      "mixed": {
+        "p1 f g^5": "1/360",
+        "p1 f^2 g^4": "1/144",
+        "p1 f^3 g^3": "1/108",
+        "p1 f^4 g^2": "1/144",
+        "p1 f^5 g": "1/360",
+        "p1 f^6": "1/2160",
+        "p1 g^6": "1/2160",
+        "p1 p2 f g": "-41/30240",
+        "p1 p2 f^2": "-41/60480",
+        "p1 p2 g^2": "-41/60480",
+        "p1^2 f g^3": "11/1080",
+        "p1^2 f^2 g^2": "11/720",
+        "p1^2 f^3 g": "11/1080",
+        "p1^2 f^4": "11/4320",
+        "p1^2 g^4": "11/4320",
+        "p1^3 f g": "1/120960",
+        "p1^3 f^2": "1/241920",
+        "p1^3 g^2": "1/241920",
+        "p2 f g^3": "-4/135",
+        "p2 f^2 g^2": "-2/45",
+        "p2 f^3 g": "-4/135",
+        "p2 f^4": "-1/135",
+        "p2 g^4": "-1/135",
+        "p3 f g": "61/7560",
+        "p3 f^2": "61/15120",
+        "p3 g^2": "61/15120"
+      },
+      "pureGauge": {
+        "f g^7": "1/315",
+        "f^2 g^6": "1/90",
+        "f^3 g^5": "1/45",
+        "f^4 g^4": "1/36",
+        "f^5 g^3": "1/45",
+        "f^6 g^2": "1/90",
+        "f^7 g": "1/315",
+        "f^8": "1/2520",
+        "g^8": "1/2520"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/2419200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/907200",
+        "p1^2 p2": "5309/58060800",
+        "p1^4": "-2131/154828800",
+        "p2^2": "-6409/29030400",
+        "p4": "493/2419200"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/53760; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/6720",
+        "p1^2 p2": "-41/430080",
+        "p1^4": "53/3440640",
+        "p2^2": "143/645120",
+        "p4": "-11/53760"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/201600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "23/151200",
+        "p1^2 p2": "433/4838400",
+        "p1^4": "-167/12902400",
+        "p2^2": "-533/2419200",
+        "p4": "41/201600"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-17/113400",
+        "p1^2 p2": "-2711/29030400",
+        "p1^4": "1129/77414400",
+        "p2^2": "3211/14515200",
+        "p4": "-247/1209600"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/1209600; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "17/113400",
+        "p1^2 p2": "2711/29030400",
+        "p1^4": "-1129/77414400",
+        "p2^2": "-3211/14515200",
+        "p4": "247/1209600"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-spin-identified-with-spacetime",
+      "treatment": "single-spinor-bundle",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -31/151200; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-67/453600",
+        "p1^2 p2": "-353/3628800",
+        "p1^4": "157/9676800",
+        "p2^2": "403/1814400",
+        "p4": "-31/151200"
+      },
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/37800; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/14175",
+        "p1^2 p2": "5309/907200",
+        "p1^4": "-2131/2419200",
+        "p2^2": "-6409/453600",
+        "p4": "493/37800"
+      },
+      "mixed": {
+        "p1 p2 q1": "361/30240",
+        "p1 q1 q2": "-11/1440",
+        "p1 q1^3": "-11/17280",
+        "p1 q3": "-11/360",
+        "p1^2 q1^2": "-331/34560",
+        "p1^2 q2": "-331/8640",
+        "p1^3 q1": "-101/120960",
+        "p2 q1^2": "253/8640",
+        "p2 q2": "253/2160",
+        "p3 q1": "-491/7560"
+      },
+      "pureGauge": {
+        "q1 q3": "-13/630",
+        "q1^2 q2": "-13/6720",
+        "q1^4": "-13/161280",
+        "q2^2": "-13/10080",
+        "q4": "-221/2520"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/840; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/105",
+        "p1^2 p2": "-41/6720",
+        "p1^4": "53/53760",
+        "p2^2": "143/10080",
+        "p4": "-11/840"
+      },
+      "mixed": {
+        "p1 p2 q1": "-113/10080",
+        "p1 q1 q2": "1/160",
+        "p1 q1^3": "1/1920",
+        "p1 q3": "1/40",
+        "p1^2 q1^2": "23/2304",
+        "p1^2 q2": "23/576",
+        "p1^3 q1": "13/40320",
+        "p2 q1^2": "-17/576",
+        "p2 q2": "-17/144",
+        "p3 q1": "163/2520"
+      },
+      "pureGauge": {
+        "q1 q3": "1/42",
+        "q1^2 q2": "1/448",
+        "q1^4": "1/10752",
+        "q2^2": "1/672",
+        "q4": "17/168"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/3150; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "46/4725",
+        "p1^2 p2": "433/75600",
+        "p1^4": "-167/201600",
+        "p2^2": "-533/37800",
+        "p4": "41/3150"
+      },
+      "mixed": {
+        "p1 p2 q1": "31/2520",
+        "p1 q1 q2": "-1/120",
+        "p1 q1^3": "-1/1440",
+        "p1 q3": "-1/30",
+        "p1^2 q1^2": "-3/320",
+        "p1^2 q2": "-3/80",
+        "p1^3 q1": "-11/10080",
+        "p2 q1^2": "7/240",
+        "p2 q2": "7/60",
+        "p3 q1": "-41/630"
+      },
+      "pureGauge": {
+        "q1 q3": "-2/105",
+        "q1^2 q2": "-1/560",
+        "q1^4": "-1/13440",
+        "q2^2": "-1/840",
+        "q4": "-17/210"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/18900; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-136/14175",
+        "p1^2 p2": "-2711/453600",
+        "p1^4": "1129/1209600",
+        "p2^2": "3211/226800",
+        "p4": "-247/18900"
+      },
+      "mixed": {
+        "p1 p2 q1": "-5/432",
+        "p1 q1 q2": "1/144",
+        "p1 q1^3": "1/1728",
+        "p1 q3": "1/36",
+        "p1^2 q1^2": "169/17280",
+        "p1^2 q2": "169/4320",
+        "p1^3 q1": "1/1728",
+        "p2 q1^2": "-127/4320",
+        "p2 q2": "-127/1080",
+        "p3 q1": "7/108"
+      },
+      "pureGauge": {
+        "q1 q3": "1/45",
+        "q1^2 q2": "1/480",
+        "q1^4": "1/11520",
+        "q2^2": "1/720",
+        "q4": "17/180"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "vanishes identically",
+      "reason": "zero polynomial",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {}
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/18900; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "136/14175",
+        "p1^2 p2": "2711/453600",
+        "p1^4": "-1129/1209600",
+        "p2^2": "-3211/226800",
+        "p4": "247/18900"
+      },
+      "mixed": {
+        "p1 p2 q1": "5/432",
+        "p1 q1 q2": "-1/144",
+        "p1 q1^3": "-1/1728",
+        "p1 q3": "-1/36",
+        "p1^2 q1^2": "-169/17280",
+        "p1^2 q2": "-169/4320",
+        "p1^3 q1": "-1/1728",
+        "p2 q1^2": "127/4320",
+        "p2 q2": "127/1080",
+        "p3 q1": "-7/108"
+      },
+      "pureGauge": {
+        "q1 q3": "-1/45",
+        "q1^2 q2": "-1/480",
+        "q1^4": "-1/11520",
+        "q2^2": "-1/720",
+        "q4": "-17/180"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -62/4725; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-134/14175",
+        "p1^2 p2": "-353/56700",
+        "p1^4": "157/151200",
+        "p2^2": "403/28350",
+        "p4": "-62/4725"
+      },
+      "mixed": {
+        "p1 p2 q1": "-41/3780",
+        "p1 q1 q2": "1/180",
+        "p1 q1^3": "1/2160",
+        "p1 q3": "1/45",
+        "p1^2 q1^2": "11/1080",
+        "p1^2 q2": "11/270",
+        "p1^3 q1": "1/15120",
+        "p2 q1^2": "-4/135",
+        "p2 q2": "-16/135",
+        "p3 q1": "61/945"
+      },
+      "pureGauge": {
+        "q1 q3": "8/315",
+        "q1^2 q2": "1/420",
+        "q1^4": "1/10080",
+        "q2^2": "1/630",
+        "q4": "34/315"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, factorizable",
+      "reason": "every monomial contains f: polynomial = f times a class of weight 7",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {
+        "f E": "15"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/37800; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/14175",
+        "p1^2 p2": "5309/907200",
+        "p1^4": "-2131/2419200",
+        "p2^2": "-6409/453600",
+        "p4": "493/37800"
+      },
+      "mixed": {
+        "p1 f^2 q1^2": "-11/288",
+        "p1 f^2 q2": "-11/72",
+        "p1 f^4 q1": "-11/72",
+        "p1 f^6": "-11/270",
+        "p1 p2 f^2": "361/7560",
+        "p1 p2 q1": "361/30240",
+        "p1 q1 q2": "-11/1440",
+        "p1 q1^3": "-11/17280",
+        "p1 q3": "-11/360",
+        "p1^2 f^2 q1": "-331/1440",
+        "p1^2 f^4": "-331/2160",
+        "p1^2 q1^2": "-331/34560",
+        "p1^2 q2": "-331/8640",
+        "p1^3 f^2": "-101/30240",
+        "p1^3 q1": "-101/120960",
+        "p2 f^2 q1": "253/360",
+        "p2 f^4": "253/540",
+        "p2 q1^2": "253/8640",
+        "p2 q2": "253/2160",
+        "p3 f^2": "-491/1890",
+        "p3 q1": "-491/7560"
+      },
+      "pureGauge": {
+        "f E": "15/2",
+        "f^2 q1 q2": "-13/120",
+        "f^2 q1^3": "-13/1440",
+        "f^2 q3": "-13/30",
+        "f^4 q1^2": "-13/144",
+        "f^4 q2": "-13/36",
+        "f^6 q1": "-13/90",
+        "f^8": "-13/630",
+        "q1 q3": "-13/630",
+        "q1^2 q2": "-13/6720",
+        "q1^4": "-13/161280",
+        "q2^2": "-13/10080",
+        "q4": "-221/2520"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/840; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/105",
+        "p1^2 p2": "-41/6720",
+        "p1^4": "53/53760",
+        "p2^2": "143/10080",
+        "p4": "-11/840"
+      },
+      "mixed": {
+        "p1 f^2 q1^2": "1/32",
+        "p1 f^2 q2": "1/8",
+        "p1 f^4 q1": "1/8",
+        "p1 f^6": "1/30",
+        "p1 p2 f^2": "-113/2520",
+        "p1 p2 q1": "-113/10080",
+        "p1 q1 q2": "1/160",
+        "p1 q1^3": "1/1920",
+        "p1 q3": "1/40",
+        "p1^2 f^2 q1": "23/96",
+        "p1^2 f^4": "23/144",
+        "p1^2 q1^2": "23/2304",
+        "p1^2 q2": "23/576",
+        "p1^3 f^2": "13/10080",
+        "p1^3 q1": "13/40320",
+        "p2 f^2 q1": "-17/24",
+        "p2 f^4": "-17/36",
+        "p2 q1^2": "-17/576",
+        "p2 q2": "-17/144",
+        "p3 f^2": "163/630",
+        "p3 q1": "163/2520"
+      },
+      "pureGauge": {
+        "f E": "15/2",
+        "f^2 q1 q2": "1/8",
+        "f^2 q1^3": "1/96",
+        "f^2 q3": "1/2",
+        "f^4 q1^2": "5/48",
+        "f^4 q2": "5/12",
+        "f^6 q1": "1/6",
+        "f^8": "1/42",
+        "q1 q3": "1/42",
+        "q1^2 q2": "1/448",
+        "q1^4": "1/10752",
+        "q2^2": "1/672",
+        "q4": "17/168"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, factorizable",
+      "reason": "every monomial contains f: polynomial = f times a class of weight 7",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {
+        "f E": "14"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/3150; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "46/4725",
+        "p1^2 p2": "433/75600",
+        "p1^4": "-167/201600",
+        "p2^2": "-533/37800",
+        "p4": "41/3150"
+      },
+      "mixed": {
+        "p1 f^2 q1^2": "-1/24",
+        "p1 f^2 q2": "-1/6",
+        "p1 f^4 q1": "-1/6",
+        "p1 f^6": "-2/45",
+        "p1 p2 f^2": "31/630",
+        "p1 p2 q1": "31/2520",
+        "p1 q1 q2": "-1/120",
+        "p1 q1^3": "-1/1440",
+        "p1 q3": "-1/30",
+        "p1^2 f^2 q1": "-9/40",
+        "p1^2 f^4": "-3/20",
+        "p1^2 q1^2": "-3/320",
+        "p1^2 q2": "-3/80",
+        "p1^3 f^2": "-11/2520",
+        "p1^3 q1": "-11/10080",
+        "p2 f^2 q1": "7/10",
+        "p2 f^4": "7/15",
+        "p2 q1^2": "7/240",
+        "p2 q2": "7/60",
+        "p3 f^2": "-82/315",
+        "p3 q1": "-41/630"
+      },
+      "pureGauge": {
+        "f E": "7",
+        "f^2 q1 q2": "-1/10",
+        "f^2 q1^3": "-1/120",
+        "f^2 q3": "-2/5",
+        "f^4 q1^2": "-1/12",
+        "f^4 q2": "-1/3",
+        "f^6 q1": "-2/15",
+        "f^8": "-2/105",
+        "q1 q3": "-2/105",
+        "q1^2 q2": "-1/560",
+        "q1^4": "-1/13440",
+        "q2^2": "-1/840",
+        "q4": "-17/210"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/18900; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-136/14175",
+        "p1^2 p2": "-2711/453600",
+        "p1^4": "1129/1209600",
+        "p2^2": "3211/226800",
+        "p4": "-247/18900"
+      },
+      "mixed": {
+        "p1 f^2 q1^2": "5/144",
+        "p1 f^2 q2": "5/36",
+        "p1 f^4 q1": "5/36",
+        "p1 f^6": "1/27",
+        "p1 p2 f^2": "-5/108",
+        "p1 p2 q1": "-5/432",
+        "p1 q1 q2": "1/144",
+        "p1 q1^3": "1/1728",
+        "p1 q3": "1/36",
+        "p1^2 f^2 q1": "169/720",
+        "p1^2 f^4": "169/1080",
+        "p1^2 q1^2": "169/17280",
+        "p1^2 q2": "169/4320",
+        "p1^3 f^2": "1/432",
+        "p1^3 q1": "1/1728",
+        "p2 f^2 q1": "-127/180",
+        "p2 f^4": "-127/270",
+        "p2 q1^2": "-127/4320",
+        "p2 q2": "-127/1080",
+        "p3 f^2": "7/27",
+        "p3 q1": "7/108"
+      },
+      "pureGauge": {
+        "f E": "7",
+        "f^2 q1 q2": "7/60",
+        "f^2 q1^3": "7/720",
+        "f^2 q3": "7/15",
+        "f^4 q1^2": "7/72",
+        "f^4 q2": "7/18",
+        "f^6 q1": "7/45",
+        "f^8": "1/45",
+        "q1 q3": "1/45",
+        "q1^2 q2": "1/480",
+        "q1^4": "1/11520",
+        "q2^2": "1/720",
+        "q4": "17/180"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, factorizable",
+      "reason": "every monomial contains f: polynomial = f times a class of weight 7",
+      "pureGravitational": {},
+      "mixed": {},
+      "pureGauge": {
+        "f E": "16"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/18900; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "136/14175",
+        "p1^2 p2": "2711/453600",
+        "p1^4": "-1129/1209600",
+        "p2^2": "-3211/226800",
+        "p4": "247/18900"
+      },
+      "mixed": {
+        "p1 f^2 q1^2": "-5/144",
+        "p1 f^2 q2": "-5/36",
+        "p1 f^4 q1": "-5/36",
+        "p1 f^6": "-1/27",
+        "p1 p2 f^2": "5/108",
+        "p1 p2 q1": "5/432",
+        "p1 q1 q2": "-1/144",
+        "p1 q1^3": "-1/1728",
+        "p1 q3": "-1/36",
+        "p1^2 f^2 q1": "-169/720",
+        "p1^2 f^4": "-169/1080",
+        "p1^2 q1^2": "-169/17280",
+        "p1^2 q2": "-169/4320",
+        "p1^3 f^2": "-1/432",
+        "p1^3 q1": "-1/1728",
+        "p2 f^2 q1": "127/180",
+        "p2 f^4": "127/270",
+        "p2 q1^2": "127/4320",
+        "p2 q2": "127/1080",
+        "p3 f^2": "-7/27",
+        "p3 q1": "-7/108"
+      },
+      "pureGauge": {
+        "f E": "8",
+        "f^2 q1 q2": "-7/60",
+        "f^2 q1^3": "-7/720",
+        "f^2 q3": "-7/15",
+        "f^4 q1^2": "-7/72",
+        "f^4 q2": "-7/18",
+        "f^6 q1": "-7/45",
+        "f^8": "-1/45",
+        "q1 q3": "-1/45",
+        "q1^2 q2": "-1/480",
+        "q1^4": "-1/11520",
+        "q2^2": "-1/720",
+        "q4": "-17/180"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iii-so14-decoupled-internal-times-central-u1",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -62/4725; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-134/14175",
+        "p1^2 p2": "-353/56700",
+        "p1^4": "157/151200",
+        "p2^2": "403/28350",
+        "p4": "-62/4725"
+      },
+      "mixed": {
+        "p1 f^2 q1^2": "1/36",
+        "p1 f^2 q2": "1/9",
+        "p1 f^4 q1": "1/9",
+        "p1 f^6": "4/135",
+        "p1 p2 f^2": "-41/945",
+        "p1 p2 q1": "-41/3780",
+        "p1 q1 q2": "1/180",
+        "p1 q1^3": "1/2160",
+        "p1 q3": "1/45",
+        "p1^2 f^2 q1": "11/45",
+        "p1^2 f^4": "22/135",
+        "p1^2 q1^2": "11/1080",
+        "p1^2 q2": "11/270",
+        "p1^3 f^2": "1/3780",
+        "p1^3 q1": "1/15120",
+        "p2 f^2 q1": "-32/45",
+        "p2 f^4": "-64/135",
+        "p2 q1^2": "-4/135",
+        "p2 q2": "-16/135",
+        "p3 f^2": "244/945",
+        "p3 q1": "61/945"
+      },
+      "pureGauge": {
+        "f E": "8",
+        "f^2 q1 q2": "2/15",
+        "f^2 q1^3": "1/90",
+        "f^2 q3": "8/15",
+        "f^4 q1^2": "1/9",
+        "f^4 q2": "4/9",
+        "f^6 q1": "8/45",
+        "f^8": "8/315",
+        "q1 q3": "8/315",
+        "q1^2 q2": "1/420",
+        "q1^4": "1/10080",
+        "q2^2": "1/630",
+        "q4": "34/315"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator d8 is 30; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {},
+      "mixed": {
+        "p1 d6": "3/4",
+        "p1 p2 d2": "-113/40320",
+        "p1^2 d4": "23/192",
+        "p1^3 d2": "13/161280",
+        "p2 d4": "-17/48",
+        "p3 d2": "163/10080"
+      },
+      "pureGauge": {
+        "d8": "30"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 493/37800; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "137/14175",
+        "p1^2 p2": "5309/907200",
+        "p1^4": "-2131/2419200",
+        "p2^2": "-6409/453600",
+        "p4": "493/37800"
+      },
+      "mixed": {
+        "p1 a6": "-11/24",
+        "p1 d6": "3/8",
+        "p1 p2 a2": "361/241920",
+        "p1 p2 d2": "-113/80640",
+        "p1^2 a4": "-331/5760",
+        "p1^2 d4": "23/384",
+        "p1^3 a2": "-101/967680",
+        "p1^3 d2": "13/322560",
+        "p2 a4": "253/1440",
+        "p2 d4": "-17/96",
+        "p3 a2": "-491/60480",
+        "p3 d2": "163/20160"
+      },
+      "pureGauge": {
+        "a8": "-13",
+        "d8": "15"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "full-vector-spinor",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -11/840; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-1/105",
+        "p1^2 p2": "-41/6720",
+        "p1^4": "53/53760",
+        "p2^2": "143/10080",
+        "p4": "-11/840"
+      },
+      "mixed": {
+        "p1 a6": "3/8",
+        "p1 d6": "3/8",
+        "p1 p2 a2": "-113/80640",
+        "p1 p2 d2": "-113/80640",
+        "p1^2 a4": "23/384",
+        "p1^2 d4": "23/384",
+        "p1^3 a2": "13/322560",
+        "p1^3 d2": "13/322560",
+        "p2 a4": "-17/96",
+        "p2 d4": "-17/96",
+        "p3 a2": "163/20160",
+        "p3 d2": "163/20160"
+      },
+      "pureGauge": {
+        "a8": "15",
+        "d8": "15"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator d8 is 28; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {},
+      "mixed": {
+        "p1 d6": "5/6",
+        "p1 p2 d2": "-5/1728",
+        "p1^2 d4": "169/1440",
+        "p1^3 d2": "1/6912",
+        "p2 d4": "-127/360",
+        "p3 d2": "7/432"
+      },
+      "pureGauge": {
+        "d8": "28"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 41/3150; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "46/4725",
+        "p1^2 p2": "433/75600",
+        "p1^4": "-167/201600",
+        "p2^2": "-533/37800",
+        "p4": "41/3150"
+      },
+      "mixed": {
+        "p1 a6": "-1/2",
+        "p1 d6": "5/12",
+        "p1 p2 a2": "31/20160",
+        "p1 p2 d2": "-5/3456",
+        "p1^2 a4": "-9/160",
+        "p1^2 d4": "169/2880",
+        "p1^3 a2": "-11/80640",
+        "p1^3 d2": "1/13824",
+        "p2 a4": "7/40",
+        "p2 d4": "-127/720",
+        "p3 a2": "-41/5040",
+        "p3 d2": "7/864"
+      },
+      "pureGauge": {
+        "a8": "-12",
+        "d8": "14"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gauge-fixed-spin-three-halves",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -247/18900; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-136/14175",
+        "p1^2 p2": "-2711/453600",
+        "p1^4": "1129/1209600",
+        "p2^2": "3211/226800",
+        "p4": "-247/18900"
+      },
+      "mixed": {
+        "p1 a6": "5/12",
+        "p1 d6": "5/12",
+        "p1 p2 a2": "-5/3456",
+        "p1 p2 d2": "-5/3456",
+        "p1^2 a4": "169/2880",
+        "p1^2 d4": "169/2880",
+        "p1^3 a2": "1/13824",
+        "p1^3 d2": "1/13824",
+        "p2 a4": "-127/720",
+        "p2 d4": "-127/720",
+        "p3 a2": "7/864",
+        "p3 d2": "7/864"
+      },
+      "pureGauge": {
+        "a8": "14",
+        "d8": "14"
+      }
+    },
+    {
+      "reading": "R1-non-chiral-dirac-nu-and-zeta",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator d8 is 32; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {},
+      "mixed": {
+        "p1 d6": "2/3",
+        "p1 p2 d2": "-41/15120",
+        "p1^2 d4": "11/90",
+        "p1^3 d2": "1/60480",
+        "p2 d4": "-16/45",
+        "p3 d2": "61/3780"
+      },
+      "pureGauge": {
+        "d8": "32"
+      }
+    },
+    {
+      "reading": "R2-nu-in-S-plus-zeta-in-S-minus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is 247/18900; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "136/14175",
+        "p1^2 p2": "2711/453600",
+        "p1^4": "-1129/1209600",
+        "p2^2": "-3211/226800",
+        "p4": "247/18900"
+      },
+      "mixed": {
+        "p1 a6": "-5/12",
+        "p1 d6": "1/3",
+        "p1 p2 a2": "5/3456",
+        "p1 p2 d2": "-41/30240",
+        "p1^2 a4": "-169/2880",
+        "p1^2 d4": "11/180",
+        "p1^3 a2": "-1/13824",
+        "p1^3 d2": "1/120960",
+        "p2 a4": "127/720",
+        "p2 d4": "-8/45",
+        "p3 a2": "-7/864",
+        "p3 d2": "61/7560"
+      },
+      "pureGauge": {
+        "a8": "-14",
+        "d8": "16"
+      }
+    },
+    {
+      "reading": "R3-nu-and-zeta-both-in-S-plus",
+      "gaugeCase": "iv-gl64c-cartan",
+      "treatment": "counterfactual-internal-multiplet",
+      "spinThreeHalvesConvention": "gamma-traceless-part-only",
+      "verdict": "non-zero, not factorizable",
+      "reason": "coefficient of the weight-8 generator p4 is -62/4725; a weight-8 generator cannot appear in a product of two positive-weight classes",
+      "pureGravitational": {
+        "p1 p3": "-134/14175",
+        "p1^2 p2": "-353/56700",
+        "p1^4": "157/151200",
+        "p2^2": "403/28350",
+        "p4": "-62/4725"
+      },
+      "mixed": {
+        "p1 a6": "1/3",
+        "p1 d6": "1/3",
+        "p1 p2 a2": "-41/30240",
+        "p1 p2 d2": "-41/30240",
+        "p1^2 a4": "11/180",
+        "p1^2 d4": "11/180",
+        "p1^3 a2": "1/120960",
+        "p1^3 d2": "1/120960",
+        "p2 a4": "-8/45",
+        "p2 d4": "-8/45",
+        "p3 a2": "61/7560",
+        "p3 d2": "61/7560"
+      },
+      "pureGauge": {
+        "a8": "16",
+        "d8": "16"
+      }
+    }
+  ],
+  "signatureStatement": {
+    "lorentzian113": "s - t = 12 = 4 mod 8. Weyl spinors exist (64 complex components each); complex conjugation preserves chirality (D = 2 mod 4), so a single-chirality theory is possible and the degree-16 anomaly polynomial is the standard object. The half-spinors are quaternionic (pseudo-real): no Majorana and no Majorana-Weyl condition, only symplectic (pair) reality conditions. A self-dual 7-form field strength exists. (L, high confidence)",
+    "split77": "s - t = 0 mod 8. Gamma^2 = \u002B1 with real Gamma; S\u002B and S- are REAL 64-dimensional representations (Majorana-Weyl exists), mutually dual, each null for the invariant (64,64) form. A single real half-spinor Grassmann field has no first-order kinetic term (the vector lies in the antisymmetric square, check K16); a complex half-spinor does, via the form pairing S\u002B with S-. (L for the classification, C for the dimension count)",
+    "anomalyNotionInSplitSignature": "The standard derivation (Wick rotation to a Euclidean elliptic chiral operator, family index, descent from a (D\u002B2)-form) has no established analogue for signature (7,7): seven time directions, ultrahyperbolic operator, no Hamiltonian or unitarity statement to protect, no index. What survives is algebra: invariant polynomials of so(7,7) and of so(14) coincide after complexification and the descent/consistency construction is signature-blind, so the polynomials below are well-defined FORMAL characteristic-class obstructions (candidate cocycles). Whether a quantisation of a (7,7) theory would generate them, and with what reality properties, is unresolved. (I, U)",
+    "consequenceForVerdicts": "Verdicts are stated for the formal polynomial. Read physically they apply to a hypothetical (1,13) or Euclidean theory with the same field representations; for the draft\u0027s (7,7) base they are \u0027formal obstruction present/absent\u0027, not \u0027anomalous/anomaly-free\u0027."
+  },
+  "limitations": [
+    "Formal characteristic-class computation; not a statement about a quantised theory. The draft supplies no quantisation.",
+    "The anomaly notion has no established meaning in signature (7,7); see signatureStatement.",
+    "Only local (perturbative) polynomial data; no global anomalies, no eta-invariant or bordism analysis.",
+    "The gamma-traceless convention (delta = \u002B1) is a character identity; that a first-order operator on the gamma-traceless field has exactly this polynomial is an inference.",
+    "Gauge cases iii-decoupled and iv are counterfactual multiplet readings: in the draft the group acts on the spinor index itself and a general gl(64,C) connection is not a Clifford connection, so no index theorem applies to it.",
+    "Factorizability is decided as an algebraic question in the polynomial ring of independent invariant generators; no cancellation mechanism is proposed or assumed, and the draft gives none."
+  ]
+}
