@@ -103,7 +103,9 @@ back, NO new phase directory may be created outside this table.
 | 637 | Frame-dependent first-order action completion | DONE 2026-12-09 (completion study): reproduces gravity exactly; gives the internal gauge fields no dynamics. |
 | 638 | Four-dimensional chiral content completion search | DONE 2026-12-09 (completion study): every selection anomaly-free in 4D; three families only by splitting an irreducible piece; invariant fermion kinetic form indefinite. |
 | 639 | Complex structure order-parameter completion search | DONE 2026-12-09 (completion study): a five-form supplies two of three inputs; adjoint potential has no minimum and is unbounded below. |
-| 639+ | Unassigned - extend this registry before use | - |
+| 640 | Coset-dressed positive form completion | DONE 2026-12-09 (completion study): removes wrong-sign gauge and fermion modes at quadratic level if the internal group is frame-independent; breaks boosts if tied to the frame; needs a reference element absent from the draft. |
+| 641 | Compact-reduced five-form vacuum completion | DONE 2026-12-09 (completion study): stable vacuum with the required stabiliser exists on an open coupling region; not forced; no electroweak breaking. |
+| 641+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

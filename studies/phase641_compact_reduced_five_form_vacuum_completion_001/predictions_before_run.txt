@@ -1,0 +1,54 @@
+Phase641 predictions, written before any phase641 code was compiled or run (2026-12-09).
+Derived by hand; the program reports which held.
+
+Setting: compact algebra k = so(6)+so(4) (dimension 21) acting on Lambda^5(R^10),
+Euclidean (positive-definite) invariant forms. v0 = Re Omega_J with J = J6 + J4,
+J6 = E01+E23+E45, J4 = E67-E89 (phase639 convention).
+
+P1  Lambda^5 has exactly six real irreducible k-components, of dimensions
+    6, 6, 60, 60, 60, 60: two copies of (6;1,1), two copies of (15;2,2), and the
+    two complex-type pieces Lambda^3(R^6) (x) Lambda^2_+/-(R^4) = [(10;3,1)]_R and
+    [(10;1,3)]_R. Commutant dimension 12; quadratic invariants 8.
+P2  v0 lies entirely inside ONE 60-dimensional component (the one on which the
+    unbroken su(2) acts trivially), i.e. [(10;1,3)]_R; call it W.
+P3  Stabiliser of v0 in k: dimension 12, equal to su(3)+su(2)+u(1)_Y. The orbit
+    dimension is 21 - 12 = 9, NOT 33: the task statement's "45" is dim so(10),
+    not dim k. So there are 9 Goldstone directions and 243 others.
+P4  The h-fixed subspace of Lambda^5 is 2-dimensional = span(v0, J.v0); J.v0 is an
+    orbit direction, so the fixed space of the slice is the line of v0 and v0 is
+    automatically a critical direction of every K-invariant function.
+P5  No cubic K-invariants on Lambda^5. Quartic K-invariants on W: exactly 7
+    (5 invariant under the phase rotation of W, 2 of "holomorphic" determinant
+    type). Quartic invariants on all of Lambda^5: more than 100.
+P6  On W the 51 non-orbit directions split under h into 7 blocks on which every
+    invariant Hessian is a scalar: three colour sextets (12 real each), two
+    colour triplets (6 each), one charged colour singlet (2), and the radial
+    direction (1). The Hessian map from the 7 quartic couplings to these 7
+    curvatures has rank 5 only (the two determinant-type invariants vanish to
+    third order at v0): two linear relations among the curvatures.
+P7  A stable vacuum EXISTS: for V = -mu2 q + l1 q^2 - l2 F + m2 q_rest, with F the
+    fourth-power trace of the spinor bilinear matrix of the five-form (normalised
+    so F <= q^2) and l1 > l2 > 0, m2 > 0, the orbit of v0 is the global minimum,
+    and the Hessian at v0 has inertia (243, 0, 9) on Lambda^5.
+P8  Reversing the sign of l2 makes v0 unstable (not forced: it is one of several
+    possible vacua, selected by the sign of one quartic coupling and by which
+    component has the negative quadratic coefficient).
+P9  The fermion bilinear induced by v0 on a 16 has rank exactly 1: it pairs only
+    the Standard Model singlet state with itself; the other 15 states are
+    unpaired.
+P10 The 9 broken generators are: one complex colour triplet (6 real), one complex
+    charged colour singlet (2 real), one neutral singlet (1). |Y| of the triplet
+    is 2/3 of |Y| of the charged singlet. su(2)_L + u(1)_Y stays unbroken. A
+    colour-singlet su(2)_L doublet with |Y| = 1/2 (same unit) occurs in the
+    vector 10 and also inside the two (15;2,2) components of Lambda^5.
+P11 Controls: SO(3) on the 5 has 1, 1, 1 invariants in degrees 2, 3, 4; the toy
+    potential -9 p2 + p2^2 + 2 p3 has the uniaxial point diag(1,1,-2) as a
+    minimum with Hessian inertia (3,0,2) and the other uniaxial critical point
+    as a saddle.
+P12 Competitors: the direction in W with the same su(3)+su(2) but the "wrong"
+    u(1) also has a 12-dimensional stabiliser and lies strictly above v0 at the
+    stable coupling point; the mirror vacuum in the other complex-type component
+    (unbroken su(3)+su(2)_R+u(1)) is also 12-dimensional and is disfavoured only
+    by the choice of which component has the negative quadratic coefficient.
+    su(4)+u(1), so(6)+so(3) and su(3)+su(2)+su(2)+u(1) have NO fixed vector in
+    Lambda^5.

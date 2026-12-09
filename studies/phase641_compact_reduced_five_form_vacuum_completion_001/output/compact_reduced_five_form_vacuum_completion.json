@@ -1,0 +1,1591 @@
+{
+  "phaseId": "phase641-compact-reduced-five-form-vacuum-completion",
+  "terminalStatus": "construction-complete-stable-five-form-vacuum-with-standard-model-stabiliser-exists-as-global-minimum-on-an-open-coupling-region-not-forced-electroweak-breaking-not-supplied",
+  "scope": "Our construction in the spirit of the April 2021 draft, not the author\u0027s theory. ASSUMES the reduction of the internal symmetry to the compact algebra so(6)\u002Bso(4) with positive-definite invariant forms (tested separately in phase640). Exact Lie-algebra and invariant-theory computations only. No measured quantity is used or predicted.",
+  "checksPassed": 19,
+  "checksTotal": 19,
+  "checks": [
+    {
+      "checkId": "lambda5-action-is-a-lie-algebra-representation",
+      "passed": true,
+      "detail": "rho([X,Y]) = [rho(X),rho(Y)] on Lambda^5(R^10) for a sample of generator pairs of so(6)\u002Bso(4), exact"
+    },
+    {
+      "checkId": "decomposition-six-real-irreducible-components-total-252",
+      "passed": true,
+      "detail": "Lambda^5(R^10) = A1(6)\u002BA5(6)\u002BB2(60)\u002BB4(60)\u002BCL(60)\u002BW(60) = 252: mutually orthogonal integer bases (True), each k-invariant (True), weight multisets add up (True); per-component commutant dimensions 1,1,1,1,2,2 (irreducible over R: True); End_k(Lambda^5) has dimension 12 (A1~A5 and B2~B4 are isomorphic pairs: 4\u002B4\u002B2\u002B2), K-invariant quadratic forms: 8; su(2)_L trivial on W: True, su(2)_R trivial on CL: True"
+    },
+    {
+      "checkId": "v0-lies-in-the-single-component-w",
+      "passed": true,
+      "detail": "v0 = Re Omega_J has 16 unit coefficients (|v0|^2 = 16); squared projections: A1=0, A5=0, B2=0, B4=0, CL=0, W=16; J.v0 = -5 Im Omega: True. v0 lies entirely in W = [(10;1,3)]_R"
+    },
+    {
+      "checkId": "stabiliser-of-v0-is-su3-su2-u1y-dimension-12-orbit-dimension-9",
+      "passed": true,
+      "detail": "stabiliser of v0 in k = so(6)\u002Bso(4) (dim 21): dimension 12; equals the independently defined (centraliser of J in k, dim 13) with tr(XJ)=0 (dim 12): True; derived algebra 11 = su(3)(8) \u002B su(2)_L(3); centre 1 spanned by Y = 2 J6 - 3 J4: True; orbit dimension = rank of k.v0 = 9 = 21 - 12. NOTE: the task statement\u0027s \u002745 - 12 = 33\u0027 used dim so(10); dim k is 21, so there are 9 orbit (Goldstone) directions and 243 others"
+    },
+    {
+      "checkId": "h-fixed-subspace-is-two-dimensional-and-slice-fixed-space-is-the-line-of-v0",
+      "passed": true,
+      "detail": "vectors of Lambda^5 fixed by h = su(3)\u002Bsu(2)\u002Bu(1)_Y: dimension d_h = 2 = span(v0, Im Omega) (True); Im Omega = -J.v0/5 is an orbit direction (dim of fixed space inside k.v0 = 1); so the h-fixed part of the slice is the line R.v0. PROVED consequence (symmetric criticality): the gradient at v0 of every K-invariant function is h-fixed and orthogonal to the orbit, hence radial; v0 is a critical direction of every K-invariant function on the sphere, and criticality of a potential reduces to one radial equation"
+    },
+    {
+      "checkId": "control-invariant-counting-method-reproduces-known-cases",
+      "passed": true,
+      "detail": "Weyl-character counting (mult of the trivial rep = sum_w sgn(w) m(rho - w rho)): SO(3) on the 5 gives degrees 1..6 = 0,1,1,1,1,2 (known: Molien series 1/((1-t^2)(1-t^3)) = 0,1,1,1,1,2); SO(4) on R^4 gives degrees 1..4 = 0,1,0,1 (known 0,1,0,1); so(10) on Lambda^5 gives degrees 1..4 = 0,1,0,6 with commutant 2 (one invariant norm, complex type); Weyl group orders 1920 (D5) and 96 (D3 x D2)"
+    },
+    {
+      "checkId": "invariant-counts-degree-2-3-4",
+      "passed": true,
+      "detail": "K-invariant polynomials on Lambda^5 by exact weight counting: degree 1: 0, degree 2: 8, degree 3: 0 (so the general quartic potential has no cubic term), degree 4: 253. On W alone: degree 4: 7, of which 5 are invariant under the phase rotation of W. Quartic invariants of type W^3 X (X another component): 4; of type W^2 X Y: 47"
+    },
+    {
+      "checkId": "h-invariant-forms-on-the-slice-counted",
+      "passed": true,
+      "detail": "by weight counting for h: fixed vectors in Lambda^5 = 2 (agrees with the explicit computation); h-invariant quadratic forms on Lambda^5: 38; on the 243-dimensional slice: 34; on the 51-dimensional slice inside W: 7. These are the numbers of independent curvature parameters that symmetry allows at v0"
+    },
+    {
+      "checkId": "explicit-basis-of-quartic-invariants-on-w-is-complete",
+      "passed": true,
+      "detail": "96 candidate quartics tr(M M^T M M^T) built from the six flattenings of a (3,2)-form with the invariant complex structure I = star_6 inserted; exact rank of their values at 16 integer points = 7; exact character count of K-invariant quartics on W = 7; so the selected forms are a BASIS of all quartic invariants on W: True. Each selected form is K-invariant (\u003Cgrad Q, X.w\u003E = 0 for all 21 generators at 2 points: True) and satisfies Euler\u0027s identity (True). Selected: flat(0,0)[0000]; flat(1,0)[0000]; flat(1,0)[1000]; flat(1,0)[1010]; flat(1,0)[0110]; flat(0,1)[1010]; flat(1,1)[0000]"
+    },
+    {
+      "checkId": "spinor-quartic-f16-is-invariant-and-saturated-exactly-at-rank-one",
+      "passed": true,
+      "detail": "A(w) = sum w_I Gamma_I restricted S\u002B -\u003E S- (16x16, Euclidean Clifford algebra): Re tr(A(e_I) A(e_J)^dagger) = 16 delta_IJ on all 252x252 pairs (True), so tr(A^dagger A) = 16 q(w); equivariance 2rho_-(X) A(w) - A(w) 2rho_\u002B(X) = 2 A(X.w) for all 21 generators at v0 and at a probe (True); hence F16(w) = tr((A^dagger A)^2) is K-invariant (indeed so(10)-invariant) and F16 \u003C= (16 q)^2 with equality iff rank A = 1 (PROVED: sum sigma_i^4 \u003C= (sum sigma_i^2)^2). A(v0) has rank exactly 1 (True) and F16(v0) = 65536 = (16*16)^2 (True)"
+    },
+    {
+      "checkId": "hessians-at-v0-annihilate-the-nine-orbit-directions",
+      "passed": true,
+      "detail": "for each of the 7 basis quartics: gradient at v0 is radial (True; this is the automatic criticality), H.v0 = 3 grad (True), and after eliminating mu^2 by the radial equation the Hessian annihilates all 9 orbit directions (True). F16 restricted to W = sum f_a Q_a with f = (32, -64, 0, -32, 32, -32, 64), verified at 6 further points and for the Hessian entrywise (True)"
+    },
+    {
+      "checkId": "hessian-on-w-is-scalar-on-each-h-block-and-curvature-map-computed",
+      "passed": true,
+      "detail": "W splits under h into 9 blocks: (1,1)|Y|=0:dim 2 (orbit 1), (3,1)|Y|=1/3:dim 6 (orbit 0), (6,1)|Y|=1/3:dim 12 (orbit 0), (3,1)|Y|=2/3:dim 6 (orbit 6), (6,1)|Y|=2/3:dim 12 (orbit 0), (1,1)|Y|=1:dim 2 (orbit 2), (3,1)|Y|=4/3:dim 6 (orbit 0), (6,1)|Y|=4/3:dim 12 (orbit 0), (1,1)|Y|=2:dim 2 (orbit 0). Non-orbit directions in W: 51 in 7 blocks (= the 7 h-invariant forms allowed by symmetry); every basis Hessian is a scalar on each block (True). The linear map (7 quartic couplings) -\u003E (7 block curvatures) has rank 5; 2 linear relation(s) among the curvatures hold for EVERY quartic K-invariant potential on W; the kernel of the map has dimension 2 (quartic combinations that do not affect the Hessian at v0 at all; 1 of the basis forms is itself in the kernel). The relations concern the W-W block; W^3 X invariants, if switched on, add W-X mixing in the (3,1)|Y|=1/3 sector"
+    },
+    {
+      "checkId": "explicit-stable-coupling-point-hessian-positive-with-kernel-exactly-the-orbit",
+      "passed": true,
+      "detail": "at mu2=32, l1=2, l2=1, m2=64: v0 is critical (True); the exact 252x252 Hessian annihilates the 9 orbit directions and has inertia (243,0,9): True; Hessian entries agree with the generic exact finite-difference second derivative of the potential on 8 random direction pairs (True) and with the W-coordinate curvature map (True)"
+    },
+    {
+      "checkId": "reversed-sign-point-is-unstable",
+      "passed": true,
+      "detail": "at mu2=96, l1=2, l2=-1, m2=192 (same family, sign of l2 reversed, still bounded below): v0 is still critical but the Hessian has negative directions; the vacuum is not forced"
+    },
+    {
+      "checkId": "competing-strata-examined-and-compared",
+      "passed": true,
+      "detail": "15 candidate directions examined (exact stabilisers, fixed spaces, ray minima at both coupling points). At the stable point v0 has the strictly lowest value of all examined (True; consistent with the global-minimum proof); candidates that are critical there with no negative Hessian direction: v0 = Re Omega_J. At the reversed point the lowest examined ray minimum is \u0027e012 ^ (e67 - e89)\u0027 (-18432/17 vs v0 -768); critical with no negative direction there: e012 ^ (e67 - e89). Fixed vectors in Lambda^5: su(4): 0, so(6)\u002Bso(3): 0, su(3)\u002Bsu(2)\u002Bsu(2)\u002Bu(1): 0 (none), so(5)\u002Bso(4): 2 (a plane, one line in A1 and one in A5)"
+    },
+    {
+      "checkId": "fermion-bilinear-at-v0-pairs-only-the-singlet-state",
+      "passed": true,
+      "detail": "the 16x16 matrix A(v0): S\u002B -\u003E S- has exactly 1 nonzero entry in the weight basis (rank 1; the full 32x32 matrix has 2, one per chirality); the single S\u002B state n it acts on has weights (-1/2,-1/2,-1/2,-1/2,\u002B1/2), is annihilated by all 12 generators of h (True: the Standard Model singlet, right-handed-neutrino direction), with charges J=-5/2, J6=-3/2, J4=-1, Y=0; A(v0) n has exactly the opposite weights (True), i.e. the bilinear pairs n with itself (Majorana-type) and leaves the other 15 states of the family unpaired"
+    },
+    {
+      "checkId": "broken-generators-classified-nine",
+      "passed": true,
+      "detail": "the 9 broken generators (orthogonal complement of h in k) split under h as (1,1)|Y|=0:1, (3,1)|Y|=2/3:6, (1,1)|Y|=1:2 with Y normalised so that the vector-rep doublet has |Y| = 1/2: one complex colour triplet with |Y| = 2/3 (in su(4), J6-charge 2, i.e. B-L = 4/3 in the unit where the colour-triplet spinor states carry 1/3 and the colour-singlet ones -1: they connect the two and carry both baryon and lepton number), one charged colour singlet pair with |Y| = 1 (in su(2)_R), and one neutral combination of J6 and J4 orthogonal to Y. Mass-squared form scalar on each block: True"
+    },
+    {
+      "checkId": "electroweak-symmetry-not-broken-by-v0-and-doublet-located",
+      "passed": true,
+      "detail": "su(2)_L and Y annihilate v0 (True): electroweak breaking is NOT achieved by the five-form vacuum. Vector 10 under h: (3,1)|Y|=1/3:6, (1,2)|Y|=1/2:4; it contains one complex colour-singlet su(2)_L doublet with |Y| = 1/2 (real dimension 4). Lambda^5 itself also contains such doublets (total real dimension 8, in B2 and B4), but none in W"
+    },
+    {
+      "checkId": "control-toy-potential-so3-on-the-five-gives-the-uniaxial-vacuum",
+      "passed": true,
+      "detail": "SO(3) on the 5, V = -9 tr S^2 \u002B (tr S^2)^2 \u002B 2 tr S^3, through the same finite-difference Hessian and orbit-kernel code: the uniaxial point diag(1,1,-2) (stabiliser so(2), orbit dimension 2) is critical with Hessian inertia (3,0,2) = strict minimum modulo the group; the other uniaxial critical point -3/4 diag(1,1,-2) has inertia (1,2,2) (saddle). Textbook pattern: the cubic term selects the sign of the uniaxial vacuum"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "six real irreducible components 6,6,60,60,60,60; commutant 12; 8 quadratic invariants"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "v0 lies entirely in W = [(10;1,3)]_R"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "stabiliser dimension 12 = su(3)\u002Bsu(2)\u002Bu(1)_Y; orbit dimension 9 (not 33)"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "d_h = 2, slice-fixed line; automatically critical"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "no cubic invariants; quartics on W: 7 (phase-invariant 5); on Lambda^5: 253"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "block dimensions 1,2,6,6,12,12,12; curvature-map rank 5; relations 2"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "stable point exists; Hessian inertia (243,0,9); global-minimum inequality ingredients verified"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "reversed sign of l2: v0 unstable"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "fermion bilinear at v0 has rank 1 and pairs only the singlet with itself"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "broken generators 6\u002B2\u002B1 with |Y| ratio 2/3; su(2)_L\u002Bu(1)_Y unbroken; doublet in the vector 10 and inside Lambda^5 (real dimension 8)"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "SO(3) counts 1,1,1 and toy uniaxial inertia (3,0,2) / saddle"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "wrong-u(1) direction has a 12-dimensional stabiliser and lies above v0; mirror stabiliser dimension 12; ray minimum at the stable point 0 vs v0 -256; no fixed vectors for su(4), so(6)\u002Bso(3), su(3)\u002Bsu(2)\u002Bsu(2)\u002Bu(1)"
+    }
+  ],
+  "predictionsHeld": 12,
+  "predictionsTotal": 12,
+  "verdict": {
+    "question": "With compact symmetry k = so(6)\u002Bso(4), does a five-form order parameter have a stable vacuum with stabiliser exactly su(3)\u002Bsu(2)\u002Bu(1)_Y, and is it forced?",
+    "automaticallyCritical": "yes (computed d_h = 2, slice-fixed line; proved by symmetric criticality)",
+    "stable": "yes: explicit rational coupling point with exact Hessian inertia (243,0,9) on Lambda^5 and kernel exactly the 9 orbit directions; for that family the orbit of v0 is the unique global minimum (proved by hand from computed ingredients)",
+    "forced": "no: one of several. It is selected by (i) which of the six components has the negative quadratic coefficient (W, not its mirror CL nor A/B), and (ii) the sign of one quartic combination; with the sign reversed v0 is a saddle",
+    "orbitDimensionCorrection": "the orbit has dimension 9 = 21 - 12 (dim k = 21); the task statement\u0027s 33 = 45 - 12 used dim so(10)",
+    "notSupplied": "electroweak breaking (su(2)_L \u002B u(1)_Y stays unbroken); masses for the 15 non-singlet states of a family",
+    "scopeOfCompleteness": "the quartic invariants on W are enumerated completely (7, basis verified against the exact character count); the couplings of W to the other five components are only counted, and only the trivial portal family (component norms) is used, which suffices for the positive answer"
+  },
+  "tables": {
+    "decomposition": [
+      {
+        "component": "A1",
+        "description": "Lambda^1(R^6) (x) Lambda^4(R^4)",
+        "realDimension": 6,
+        "commutantDimension": 1,
+        "type": "real type (absolutely irreducible)",
+        "complexIrreducibles": [
+          {
+            "highestWeight": "1,0,0,0,0",
+            "su4Dynkin": "[0,1,0]",
+            "su2LDimension": 1,
+            "su2RDimension": 1,
+            "complexDimension": "6",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "component": "A5",
+        "description": "Lambda^5(R^6) (x) Lambda^0(R^4)",
+        "realDimension": 6,
+        "commutantDimension": 1,
+        "type": "real type (absolutely irreducible)",
+        "complexIrreducibles": [
+          {
+            "highestWeight": "1,0,0,0,0",
+            "su4Dynkin": "[0,1,0]",
+            "su2LDimension": 1,
+            "su2RDimension": 1,
+            "complexDimension": "6",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "component": "B2",
+        "description": "Lambda^2(R^6) (x) Lambda^3(R^4)",
+        "realDimension": 60,
+        "commutantDimension": 1,
+        "type": "real type (absolutely irreducible)",
+        "complexIrreducibles": [
+          {
+            "highestWeight": "1,1,0,1,0",
+            "su4Dynkin": "[1,0,1]",
+            "su2LDimension": 2,
+            "su2RDimension": 2,
+            "complexDimension": "60",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "component": "B4",
+        "description": "Lambda^4(R^6) (x) Lambda^1(R^4)",
+        "realDimension": 60,
+        "commutantDimension": 1,
+        "type": "real type (absolutely irreducible)",
+        "complexIrreducibles": [
+          {
+            "highestWeight": "1,1,0,1,0",
+            "su4Dynkin": "[1,0,1]",
+            "su2LDimension": 2,
+            "su2RDimension": 2,
+            "complexDimension": "60",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "component": "CL",
+        "description": "Lambda^3(R^6) (x) Lambda^2_sd(R^4) (su(2)_L triplet)",
+        "realDimension": 60,
+        "commutantDimension": 2,
+        "type": "complex type (irreducible over R, V\u002Bconj(V) over C)",
+        "complexIrreducibles": [
+          {
+            "highestWeight": "1,1,1,1,1",
+            "su4Dynkin": "[0,0,2]",
+            "su2LDimension": 3,
+            "su2RDimension": 1,
+            "complexDimension": "30",
+            "multiplicity": 1
+          },
+          {
+            "highestWeight": "1,1,-1,1,1",
+            "su4Dynkin": "[2,0,0]",
+            "su2LDimension": 3,
+            "su2RDimension": 1,
+            "complexDimension": "30",
+            "multiplicity": 1
+          }
+        ]
+      },
+      {
+        "component": "W",
+        "description": "Lambda^3(R^6) (x) Lambda^2_asd(R^4) (su(2)_R triplet, su(2)_L singlet)",
+        "realDimension": 60,
+        "commutantDimension": 2,
+        "type": "complex type (irreducible over R, V\u002Bconj(V) over C)",
+        "complexIrreducibles": [
+          {
+            "highestWeight": "1,1,1,1,-1",
+            "su4Dynkin": "[0,0,2]",
+            "su2LDimension": 1,
+            "su2RDimension": 3,
+            "complexDimension": "30",
+            "multiplicity": 1
+          },
+          {
+            "highestWeight": "1,1,-1,1,-1",
+            "su4Dynkin": "[2,0,0]",
+            "su2LDimension": 1,
+            "su2RDimension": 3,
+            "complexDimension": "30",
+            "multiplicity": 1
+          }
+        ]
+      }
+    ],
+    "stabiliser": {
+      "dimK": 21,
+      "stabiliserDimension": 12,
+      "orbitDimension": 9,
+      "nonOrbitDirections": 243,
+      "su3Dimension": 8,
+      "su2LDimension": 3,
+      "centreDimension": 1,
+      "agreesWithPhase639": "phase639 check b3 reported: inside so(6)\u002Bso(4) the stabiliser of the five-form singlet has dimension 12 and equals su(3)\u002Bsu(2)\u002Bu(1)_Y; reproduced here independently with the compact Euclidean realisation"
+    },
+    "fixedSpace": {
+      "dH": 2,
+      "spannedBy": "Re Omega (= v0) and Im Omega",
+      "normaliserAction": "J commutes with h, so exp(tJ) normalises H and rotates the fixed plane (J-charge 5); the fixed plane is one orbit of this U(1) times scale",
+      "sliceFixedDimension": 1,
+      "automaticallyCritical": true,
+      "evidence": "computed (dimensions) \u002B proved (symmetric criticality argument)"
+    },
+    "invariantCounts": {
+      "method": "multiplicity of the trivial representation in Sym^d from the weight multiset by the Weyl formula sum_w sgn(w) m(rho - w rho); exact integers",
+      "lambda5": {
+        "degree1": 0,
+        "degree2": 8,
+        "degree3": 0,
+        "degree4": 253
+      },
+      "perComponent": [
+        {
+          "component": "A1",
+          "degree2": 1,
+          "degree3": 0,
+          "degree4": 1
+        },
+        {
+          "component": "A5",
+          "degree2": 1,
+          "degree3": 0,
+          "degree4": 1
+        },
+        {
+          "component": "B2",
+          "degree2": 1,
+          "degree3": 0,
+          "degree4": 4
+        },
+        {
+          "component": "B4",
+          "degree2": 1,
+          "degree3": 0,
+          "degree4": 4
+        },
+        {
+          "component": "CL",
+          "degree2": 1,
+          "degree3": 0,
+          "degree4": 7
+        },
+        {
+          "component": "W",
+          "degree2": 1,
+          "degree3": 0,
+          "degree4": 7
+        }
+      ],
+      "wDegree4": 7,
+      "wDegree4PhaseInvariant": 5,
+      "wDegree4HolomorphicType": 2,
+      "typeW3X": 4,
+      "typeW3XPerComponent": [
+        {
+          "x": "A1",
+          "invariantsOfTypeW3X": 2
+        },
+        {
+          "x": "A5",
+          "invariantsOfTypeW3X": 2
+        },
+        {
+          "x": "B2",
+          "invariantsOfTypeW3X": 0
+        },
+        {
+          "x": "B4",
+          "invariantsOfTypeW3X": 0
+        },
+        {
+          "x": "CL",
+          "invariantsOfTypeW3X": 0
+        }
+      ],
+      "mixedTypeNote": "W^3 X invariants give W-X off-diagonal Hessian blocks at v0 (between h-isomorphic blocks); W^2 X Y invariants give the X-Y blocks. These mixed invariants are COUNTED here but not enumerated; only the products q_W q_X are used explicitly.",
+      "typeW2XY": [
+        {
+          "x": "A1",
+          "y": "A1",
+          "invariantsOfTypeW2XY": 3
+        },
+        {
+          "x": "A1",
+          "y": "A5",
+          "invariantsOfTypeW2XY": 4
+        },
+        {
+          "x": "A1",
+          "y": "B2",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "A1",
+          "y": "B4",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "A1",
+          "y": "CL",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "A5",
+          "y": "A5",
+          "invariantsOfTypeW2XY": 3
+        },
+        {
+          "x": "A5",
+          "y": "B2",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "A5",
+          "y": "B4",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "A5",
+          "y": "CL",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "B2",
+          "y": "B2",
+          "invariantsOfTypeW2XY": 8
+        },
+        {
+          "x": "B2",
+          "y": "B4",
+          "invariantsOfTypeW2XY": 12
+        },
+        {
+          "x": "B2",
+          "y": "CL",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "B4",
+          "y": "B4",
+          "invariantsOfTypeW2XY": 8
+        },
+        {
+          "x": "B4",
+          "y": "CL",
+          "invariantsOfTypeW2XY": 0
+        },
+        {
+          "x": "CL",
+          "y": "CL",
+          "invariantsOfTypeW2XY": 9
+        }
+      ],
+      "typeW2XYTotal": 47,
+      "controls": {
+        "so3OnFive": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "so4OnVector": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "so10OnLambda5": [
+          0,
+          1,
+          0,
+          6
+        ]
+      },
+      "boundedBelowCondition": "V = sum (quadratic invariants) \u002B sum l_a Q_a is bounded below iff the quartic part Q4 = sum l_a Q_a is \u003E= 0 on the unit sphere and the quadratic part is \u003E= 0 on the zero set of Q4; Q4 \u003E 0 on the unit sphere is sufficient and is an open condition on the couplings (the sphere is compact because the invariant quadratic forms of compact K are positive definite). With no cubic invariants the potential is even."
+    },
+    "sliceForms": {
+      "brokenWeights": 9,
+      "hInvariantQuadraticFormsOnLambda5": 38,
+      "onSlice243": 34,
+      "onSliceInsideW51": 7
+    },
+    "wBlocks": [
+      {
+        "block": "(1,1)|Y|=0",
+        "realDimension": 2,
+        "orbitDirections": 1,
+        "physicalDirections": 1
+      },
+      {
+        "block": "(3,1)|Y|=1/3",
+        "realDimension": 6,
+        "orbitDirections": 0,
+        "physicalDirections": 6
+      },
+      {
+        "block": "(6,1)|Y|=1/3",
+        "realDimension": 12,
+        "orbitDirections": 0,
+        "physicalDirections": 12
+      },
+      {
+        "block": "(3,1)|Y|=2/3",
+        "realDimension": 6,
+        "orbitDirections": 6,
+        "physicalDirections": 0
+      },
+      {
+        "block": "(6,1)|Y|=2/3",
+        "realDimension": 12,
+        "orbitDirections": 0,
+        "physicalDirections": 12
+      },
+      {
+        "block": "(1,1)|Y|=1",
+        "realDimension": 2,
+        "orbitDirections": 2,
+        "physicalDirections": 0
+      },
+      {
+        "block": "(3,1)|Y|=4/3",
+        "realDimension": 6,
+        "orbitDirections": 0,
+        "physicalDirections": 6
+      },
+      {
+        "block": "(6,1)|Y|=4/3",
+        "realDimension": 12,
+        "orbitDirections": 0,
+        "physicalDirections": 12
+      },
+      {
+        "block": "(1,1)|Y|=2",
+        "realDimension": 2,
+        "orbitDirections": 0,
+        "physicalDirections": 2
+      }
+    ],
+    "curvatureMap": {
+      "normalisation": "curvature = eigenvalue of the Hessian of sum l_a Q_a (after eliminating mu^2 by the radial equation at v0, |v0|^2 = 16) in an orthonormal basis",
+      "quarticBasis": [
+        "flat(0,0)[0000]",
+        "flat(1,0)[0000]",
+        "flat(1,0)[1000]",
+        "flat(1,0)[1010]",
+        "flat(1,0)[0110]",
+        "flat(0,1)[1010]",
+        "flat(1,1)[0000]"
+      ],
+      "quarticValuesAtV0": [
+        256,
+        384,
+        0,
+        -384,
+        384,
+        -256,
+        768
+      ],
+      "rows": [
+        {
+          "block": "radial (1,1)|Y|=0",
+          "realDimension": 1,
+          "curvaturePerUnitCoupling": [
+            "128",
+            "192",
+            "0",
+            "-192",
+            "192",
+            "-128",
+            "384"
+          ]
+        },
+        {
+          "block": "(3,1)|Y|=1/3",
+          "realDimension": 6,
+          "curvaturePerUnitCoupling": [
+            "0",
+            "0",
+            "0",
+            "64",
+            "-64",
+            "64",
+            "-32"
+          ]
+        },
+        {
+          "block": "(6,1)|Y|=1/3",
+          "realDimension": 12,
+          "curvaturePerUnitCoupling": [
+            "0",
+            "0",
+            "0",
+            "128",
+            "-128",
+            "64",
+            "-96"
+          ]
+        },
+        {
+          "block": "(6,1)|Y|=2/3",
+          "realDimension": 12,
+          "curvaturePerUnitCoupling": [
+            "0",
+            "64",
+            "0",
+            "192",
+            "-64",
+            "128",
+            "0"
+          ]
+        },
+        {
+          "block": "(3,1)|Y|=4/3",
+          "realDimension": 6,
+          "curvaturePerUnitCoupling": [
+            "0",
+            "0",
+            "0",
+            "64",
+            "-64",
+            "128",
+            "-128"
+          ]
+        },
+        {
+          "block": "(6,1)|Y|=4/3",
+          "realDimension": 12,
+          "curvaturePerUnitCoupling": [
+            "0",
+            "0",
+            "0",
+            "128",
+            "-128",
+            "0",
+            "-128"
+          ]
+        },
+        {
+          "block": "(1,1)|Y|=2",
+          "realDimension": 2,
+          "curvaturePerUnitCoupling": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "128",
+            "-192"
+          ]
+        }
+      ],
+      "rank": 5,
+      "kernelDimension": 2,
+      "relationsAmongCurvatures": [
+        "(2)*k[(3,1)|Y|=1/3] \u002B (-2)*k[(6,1)|Y|=1/3] \u002B (1)*k[(6,1)|Y|=4/3] = 0",
+        "(2)*k[(3,1)|Y|=1/3] \u002B (-2)*k[(3,1)|Y|=4/3] \u002B (1)*k[(1,1)|Y|=2] = 0"
+      ],
+      "stableConeDescription": "v0 is a strict local minimum modulo K of the potential restricted to W iff every row of this table, contracted with the couplings, is positive (an open polyhedral cone in the 7 couplings); boundedness is a separate open condition"
+    },
+    "couplingPoints": [
+      {
+        "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+        "potential": "V = -mu2 q \u002B l1 q^2 - l2 Fhat \u002B m2 (q - q_W), q = |w|^2, Fhat = F16/16^2 \u003C= q^2, q_W = squared norm of the W-component",
+        "couplingsInWBasis": [
+          "15/8",
+          "1/4",
+          "0",
+          "1/8",
+          "-1/8",
+          "1/8",
+          "-1/4"
+        ],
+        "valueAtV0": "-256",
+        "orbitDimension": 9,
+        "hessianAnnihilatesOrbit": true,
+        "hessianInertiaOn252": "(243,0,9)",
+        "strictLocalMinimumModuloK": true,
+        "blockCurvaturesInsideW": [
+          {
+            "block": "radial (1,1)|Y|=0",
+            "realDimension": 1,
+            "curvature": "128"
+          },
+          {
+            "block": "(3,1)|Y|=1/3",
+            "realDimension": 6,
+            "curvature": "32"
+          },
+          {
+            "block": "(6,1)|Y|=1/3",
+            "realDimension": 12,
+            "curvature": "64"
+          },
+          {
+            "block": "(6,1)|Y|=2/3",
+            "realDimension": 12,
+            "curvature": "64"
+          },
+          {
+            "block": "(3,1)|Y|=4/3",
+            "realDimension": 6,
+            "curvature": "64"
+          },
+          {
+            "block": "(6,1)|Y|=4/3",
+            "realDimension": 12,
+            "curvature": "64"
+          },
+          {
+            "block": "(1,1)|Y|=2",
+            "realDimension": 2,
+            "curvature": "64"
+          }
+        ]
+      },
+      {
+        "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+        "potential": "V = -mu2 q \u002B l1 q^2 - l2 Fhat \u002B m2 (q - q_W), q = |w|^2, Fhat = F16/16^2 \u003C= q^2, q_W = squared norm of the W-component",
+        "couplingsInWBasis": [
+          "17/8",
+          "-1/4",
+          "0",
+          "-1/8",
+          "1/8",
+          "-1/8",
+          "1/4"
+        ],
+        "valueAtV0": "-768",
+        "orbitDimension": 9,
+        "hessianAnnihilatesOrbit": true,
+        "hessianInertiaOn252": "(193,50,9)",
+        "strictLocalMinimumModuloK": false,
+        "blockCurvaturesInsideW": [
+          {
+            "block": "radial (1,1)|Y|=0",
+            "realDimension": 1,
+            "curvature": "384"
+          },
+          {
+            "block": "(3,1)|Y|=1/3",
+            "realDimension": 6,
+            "curvature": "-32"
+          },
+          {
+            "block": "(6,1)|Y|=1/3",
+            "realDimension": 12,
+            "curvature": "-64"
+          },
+          {
+            "block": "(6,1)|Y|=2/3",
+            "realDimension": 12,
+            "curvature": "-64"
+          },
+          {
+            "block": "(3,1)|Y|=4/3",
+            "realDimension": 6,
+            "curvature": "-64"
+          },
+          {
+            "block": "(6,1)|Y|=4/3",
+            "realDimension": 12,
+            "curvature": "-64"
+          },
+          {
+            "block": "(1,1)|Y|=2",
+            "realDimension": 2,
+            "curvature": "-64"
+          }
+        ]
+      }
+    ],
+    "globalMinimumArgument": {
+      "statement": "For l1 \u003E l2 \u003E 0, m2 \u003E 0, mu2 \u003E 0: V \u003E= -mu2^2/(4(l1-l2)) on all of Lambda^5, with equality exactly on the K-orbit of sqrt(mu2/(32(l1-l2))) v0. So the orbit of v0 is the unique global minimum, and V is bounded below.",
+      "proof": "V = [-mu2 q \u002B (l1-l2) q^2] \u002B l2 (q^2 - Fhat) \u002B m2 (q - q_W). Each bracket is bounded below; the second and third are \u003E= 0 (Fhat \u003C= q^2 from sum sigma^4 \u003C= (sum sigma^2)^2 for the singular values of A(w), computed normalisation tr(A^dagger A) = 16 q). Equality needs w in W, rank A(w) = 1 and q fixed. A rank-one symmetric bilinear x (x) x on the 16 lies in W iff x is a decomposable element a (x) b of the (4,1,2)-type half (hand argument: the Lambda^2 (x) Lambda^2 part of x (x) x must vanish), and such unit x form one orbit of SU(4) x SU(2)_R.",
+      "evidence": "proved by hand from computed ingredients (normalisation, invariance, saturation at v0); the local statement (Hessian inertia (243,0,9)) is computed exactly and independently",
+      "exactMinimumValueAtStablePoint": "-256"
+    },
+    "competingStrata": [
+      {
+        "candidate": "v0 = Re Omega_J",
+        "note": "target vacuum (W)",
+        "components": [
+          "W:16"
+        ],
+        "stabiliserDimension": 12,
+        "stabiliserDerivedDimension": 11,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 9,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 1,
+        "automaticallyCriticalDirection": true,
+        "fhatOverQSquared": "1",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "-512",
+            "quarticCoefficientAlongRay": "256",
+            "minimumAlongRay": "-256",
+            "minusValueAtV0": "0",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(243,0,9)",
+            "strictLocalMinimumModuloK": true
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "-1536",
+            "quarticCoefficientAlongRay": "768",
+            "minimumAlongRay": "-768",
+            "minusValueAtV0": "0",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(193,50,9)",
+            "strictLocalMinimumModuloK": false
+          }
+        ]
+      },
+      {
+        "candidate": "Re(omega3) ^ (e67 - e89)",
+        "note": "W; same su(3)\u002Bsu(2)_L, different u(1) (the neutral member of the su(2)_R triplet)",
+        "components": [
+          "W:8"
+        ],
+        "stabiliserDimension": 12,
+        "stabiliserDerivedDimension": 11,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 9,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 1,
+        "automaticallyCriticalDirection": true,
+        "fhatOverQSquared": "1/2",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "-256",
+            "quarticCoefficientAlongRay": "96",
+            "minimumAlongRay": "-512/3",
+            "minusValueAtV0": "256/3",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(229,2,21)",
+            "strictLocalMinimumModuloK": false
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "-768",
+            "quarticCoefficientAlongRay": "160",
+            "minimumAlongRay": "-4608/5",
+            "minusValueAtV0": "-768/5",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(195,36,21)",
+            "strictLocalMinimumModuloK": false
+          }
+        ]
+      },
+      {
+        "candidate": "mirror: Re Omega_J\u0027, J4\u0027 = L67\u002BL89",
+        "note": "CL; unbroken su(3)\u002Bsu(2)_R\u002Bu(1)",
+        "components": [
+          "CL:16"
+        ],
+        "stabiliserDimension": 12,
+        "stabiliserDerivedDimension": 11,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 9,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 1,
+        "automaticallyCriticalDirection": true,
+        "fhatOverQSquared": "1",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "512",
+            "quarticCoefficientAlongRay": "256",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "1536",
+            "quarticCoefficientAlongRay": "768",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "rank-2 sum in W",
+        "note": "W; sum of two orbit-type weight vectors",
+        "components": [
+          "W:32"
+        ],
+        "stabiliserDimension": 8,
+        "stabiliserDerivedDimension": 6,
+        "stabiliserCentreDimension": 2,
+        "orbitDimension": 13,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 1,
+        "automaticallyCriticalDirection": true,
+        "fhatOverQSquared": "1/2",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "-1024",
+            "quarticCoefficientAlongRay": "1536",
+            "minimumAlongRay": "-512/3",
+            "minusValueAtV0": "256/3",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(233,2,17)",
+            "strictLocalMinimumModuloK": false
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "-3072",
+            "quarticCoefficientAlongRay": "2560",
+            "minimumAlongRay": "-4608/5",
+            "minusValueAtV0": "-768/5",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(195,40,17)",
+            "strictLocalMinimumModuloK": false
+          }
+        ]
+      },
+      {
+        "candidate": "rank-3 sum in W",
+        "note": "W; sum of three",
+        "components": [
+          "W:48"
+        ],
+        "stabiliserDimension": 7,
+        "stabiliserDerivedDimension": 6,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 14,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 1,
+        "automaticallyCriticalDirection": true,
+        "fhatOverQSquared": "1/3",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "-1536",
+            "quarticCoefficientAlongRay": "3840",
+            "minimumAlongRay": "-768/5",
+            "minusValueAtV0": "512/5",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(223,5,24)",
+            "strictLocalMinimumModuloK": false
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "-4608",
+            "quarticCoefficientAlongRay": "5376",
+            "minimumAlongRay": "-6912/7",
+            "minusValueAtV0": "-1536/7",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(198,30,24)",
+            "strictLocalMinimumModuloK": false
+          }
+        ]
+      },
+      {
+        "candidate": "rank-4 sum in W",
+        "note": "W; sum of four (so(4) inside su(4))",
+        "components": [
+          "W:64"
+        ],
+        "stabiliserDimension": 9,
+        "stabiliserDerivedDimension": 9,
+        "stabiliserCentreDimension": 0,
+        "orbitDimension": 12,
+        "fixedSpaceDimension": 6,
+        "sliceFixedDimension": 3,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/4",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "-2048",
+            "quarticCoefficientAlongRay": "7168",
+            "minimumAlongRay": "-1024/7",
+            "minusValueAtV0": "768/7",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(213,9,30)",
+            "strictLocalMinimumModuloK": false
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "-6144",
+            "quarticCoefficientAlongRay": "9216",
+            "minimumAlongRay": "-1024",
+            "minusValueAtV0": "-256",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(202,20,30)",
+            "strictLocalMinimumModuloK": false
+          }
+        ]
+      },
+      {
+        "candidate": "e012 ^ (e67 - e89)",
+        "note": "W; decomposable three-form times anti-self-dual two-form",
+        "components": [
+          "W:2"
+        ],
+        "stabiliserDimension": 10,
+        "stabiliserDerivedDimension": 9,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 11,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/8",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "-64",
+            "quarticCoefficientAlongRay": "15/2",
+            "minimumAlongRay": "-2048/15",
+            "minusValueAtV0": "1792/15",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(193,29,30)",
+            "strictLocalMinimumModuloK": false
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "-192",
+            "quarticCoefficientAlongRay": "17/2",
+            "minimumAlongRay": "-18432/17",
+            "minusValueAtV0": "-5376/17",
+            "rayMinimumIsCriticalPoint": true,
+            "hessianInertia": "(222,0,30)",
+            "strictLocalMinimumModuloK": false
+          }
+        ]
+      },
+      {
+        "candidate": "e012 ^ (e67 \u002B e89)",
+        "note": "CL",
+        "components": [
+          "CL:2"
+        ],
+        "stabiliserDimension": 10,
+        "stabiliserDerivedDimension": 9,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 11,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/8",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "64",
+            "quarticCoefficientAlongRay": "15/2",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "192",
+            "quarticCoefficientAlongRay": "17/2",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "e012 ^ e67",
+        "note": "decomposable; mixes CL and W",
+        "components": [
+          "CL:1/2",
+          "W:1/2"
+        ],
+        "stabiliserDimension": 8,
+        "stabiliserDerivedDimension": 6,
+        "stabiliserCentreDimension": 2,
+        "orbitDimension": 13,
+        "fixedSpaceDimension": 4,
+        "sliceFixedDimension": 4,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/16",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "0",
+            "quarticCoefficientAlongRay": "31/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "0",
+            "quarticCoefficientAlongRay": "33/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "e01234",
+        "note": "decomposable; A5; so(5)\u002Bso(4)",
+        "components": [
+          "A5:1"
+        ],
+        "stabiliserDimension": 16,
+        "stabiliserDerivedDimension": 16,
+        "stabiliserCentreDimension": 0,
+        "orbitDimension": 5,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/16",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "32",
+            "quarticCoefficientAlongRay": "31/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "96",
+            "quarticCoefficientAlongRay": "33/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "e0 ^ e6789",
+        "note": "decomposable; A1; so(5)\u002Bso(4)",
+        "components": [
+          "A1:1"
+        ],
+        "stabiliserDimension": 16,
+        "stabiliserDerivedDimension": 16,
+        "stabiliserCentreDimension": 0,
+        "orbitDimension": 5,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/16",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "32",
+            "quarticCoefficientAlongRay": "31/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "96",
+            "quarticCoefficientAlongRay": "33/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "e01 ^ e678",
+        "note": "decomposable; B2",
+        "components": [
+          "B2:1"
+        ],
+        "stabiliserDimension": 10,
+        "stabiliserDerivedDimension": 9,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 11,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/16",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "32",
+            "quarticCoefficientAlongRay": "31/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "96",
+            "quarticCoefficientAlongRay": "33/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "e0123 ^ e6",
+        "note": "decomposable; B4",
+        "components": [
+          "B4:1"
+        ],
+        "stabiliserDimension": 10,
+        "stabiliserDerivedDimension": 9,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 11,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "1/16",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "32",
+            "quarticCoefficientAlongRay": "31/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "96",
+            "quarticCoefficientAlongRay": "33/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "(e01\u002Be23\u002Be45) ^ e678",
+        "note": "B2; Kaehler form of R^6 times a three-form",
+        "components": [
+          "B2:3"
+        ],
+        "stabiliserDimension": 12,
+        "stabiliserDerivedDimension": 11,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 9,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "7/48",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "96",
+            "quarticCoefficientAlongRay": "267/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "288",
+            "quarticCoefficientAlongRay": "309/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      },
+      {
+        "candidate": "(e0123\u002Be0145\u002Be2345) ^ e6",
+        "note": "B4; square of the Kaehler form times a one-form",
+        "components": [
+          "B4:3"
+        ],
+        "stabiliserDimension": 12,
+        "stabiliserDerivedDimension": 11,
+        "stabiliserCentreDimension": 1,
+        "orbitDimension": 9,
+        "fixedSpaceDimension": 2,
+        "sliceFixedDimension": 2,
+        "automaticallyCriticalDirection": false,
+        "fhatOverQSquared": "7/48",
+        "perPoint": [
+          {
+            "point": "stable point: mu2=32, l1=2, l2=1, m2=64",
+            "quadraticCoefficientAlongRay": "96",
+            "quarticCoefficientAlongRay": "267/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "256",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          },
+          {
+            "point": "reversed point: mu2=96, l1=2, l2=-1, m2=192",
+            "quadraticCoefficientAlongRay": "288",
+            "quarticCoefficientAlongRay": "309/16",
+            "minimumAlongRay": "0",
+            "minusValueAtV0": "768",
+            "rayMinimumIsCriticalPoint": false,
+            "hessianInertia": "not computed (not a critical point of this potential)",
+            "strictLocalMinimumModuloK": null
+          }
+        ]
+      }
+    ],
+    "subalgebrasWithoutFixedVector": {
+      "su4": 0,
+      "so6PlusSo3": 0,
+      "su3PlusSu2PlusSu2PlusU1": 0,
+      "so5PlusSo4FixedPlane": 2
+    },
+    "fermionBilinear": {
+      "rankOnS16": 1,
+      "pairedState": {
+        "weights": "-1/2,-1/2,-1/2,-1/2,\u002B1/2",
+        "annihilatedByH": true,
+        "charges": {
+          "J": "-5/2",
+          "J6": "-3/2",
+          "J4": "-1",
+          "Y": "0"
+        }
+      },
+      "pairing": "self-pairing of the Standard Model singlet (Majorana-type); verified by weights: weight(A n) = -weight(n)",
+      "otherFifteenStates": "no mass-type pairing from the five-form at v0 (h is unbroken, so none is allowed for chiral components)",
+      "evidence": "computed"
+    },
+    "brokenGenerators": {
+      "count": 9,
+      "blocks": [
+        {
+          "block": "(1,1)|Y|=0",
+          "realDimension": 1,
+          "gaugeFactor": "mixture of the su(4) and su(2)_R abelian generators",
+          "massSquaredPerUnitCouplingSquaredAndUnitNormSquared": "5",
+          "j6ChargeSquared": "0"
+        },
+        {
+          "block": "(3,1)|Y|=2/3",
+          "realDimension": 6,
+          "gaugeFactor": "so(6) = su(4) only",
+          "massSquaredPerUnitCouplingSquaredAndUnitNormSquared": "1",
+          "j6ChargeSquared": "4"
+        },
+        {
+          "block": "(1,1)|Y|=1",
+          "realDimension": 2,
+          "gaugeFactor": "so(4): su(2)_R only",
+          "massSquaredPerUnitCouplingSquaredAndUnitNormSquared": "1",
+          "j6ChargeSquared": "0"
+        }
+      ],
+      "neutralSector": {
+        "gramOfJ6AndJ4OnV0": [
+          [
+            "144",
+            "96"
+          ],
+          [
+            "96",
+            "64"
+          ]
+        ],
+        "note": "rank one: Y = 2 J6 - 3 J4 stays massless, the orthogonal combination is massive; with separate couplings g4, gR the massive eigenvalue is (3 g4^2 \u002B 2 gR^2)|v|^2 in the normalisation N(X) = tr(X^T X)/2"
+      },
+      "evidence": "computed; the baryon/lepton reading of the J6 charge is inferred from the computed charges"
+    },
+    "electroweak": {
+      "su2LAndYUnbroken": true,
+      "vectorRepBlocks": [
+        "(3,1)|Y|=1/3:6",
+        "(1,2)|Y|=1/2:4"
+      ],
+      "doubletInVectorRealDimension": 4,
+      "doubletsInsideLambda5": [
+        {
+          "component": "A1",
+          "realDimensionOfColourSingletDoubletsWithHalfUnitY": 0
+        },
+        {
+          "component": "A5",
+          "realDimensionOfColourSingletDoubletsWithHalfUnitY": 0
+        },
+        {
+          "component": "B2",
+          "realDimensionOfColourSingletDoubletsWithHalfUnitY": 4
+        },
+        {
+          "component": "B4",
+          "realDimensionOfColourSingletDoubletsWithHalfUnitY": 4
+        },
+        {
+          "component": "CL",
+          "realDimensionOfColourSingletDoubletsWithHalfUnitY": 0
+        },
+        {
+          "component": "W",
+          "realDimensionOfColourSingletDoubletsWithHalfUnitY": 0
+        }
+      ]
+    },
+    "hDecompositionOfLambda5": [
+      {
+        "component": "A1",
+        "blocks": [
+          {
+            "block": "(3,1)|Y|=1/3",
+            "realDimension": 6
+          }
+        ]
+      },
+      {
+        "component": "A5",
+        "blocks": [
+          {
+            "block": "(3,1)|Y|=1/3",
+            "realDimension": 6
+          }
+        ]
+      },
+      {
+        "component": "B2",
+        "blocks": [
+          {
+            "block": "(3,2)|Y|=1/6",
+            "realDimension": 12
+          },
+          {
+            "block": "(1,2)|Y|=1/2",
+            "realDimension": 4
+          },
+          {
+            "block": "(8,2)|Y|=1/2",
+            "realDimension": 32
+          },
+          {
+            "block": "(3,2)|Y|=7/6",
+            "realDimension": 12
+          }
+        ]
+      },
+      {
+        "component": "B4",
+        "blocks": [
+          {
+            "block": "(3,2)|Y|=1/6",
+            "realDimension": 12
+          },
+          {
+            "block": "(1,2)|Y|=1/2",
+            "realDimension": 4
+          },
+          {
+            "block": "(8,2)|Y|=1/2",
+            "realDimension": 32
+          },
+          {
+            "block": "(3,2)|Y|=7/6",
+            "realDimension": 12
+          }
+        ]
+      },
+      {
+        "component": "CL",
+        "blocks": [
+          {
+            "block": "(3,3)|Y|=1/3",
+            "realDimension": 18
+          },
+          {
+            "block": "(6,3)|Y|=1/3",
+            "realDimension": 36
+          },
+          {
+            "block": "(1,3)|Y|=1",
+            "realDimension": 6
+          }
+        ]
+      },
+      {
+        "component": "W",
+        "blocks": [
+          {
+            "block": "(1,1)|Y|=0",
+            "realDimension": 2
+          },
+          {
+            "block": "(3,1)|Y|=1/3",
+            "realDimension": 6
+          },
+          {
+            "block": "(6,1)|Y|=1/3",
+            "realDimension": 12
+          },
+          {
+            "block": "(3,1)|Y|=2/3",
+            "realDimension": 6
+          },
+          {
+            "block": "(6,1)|Y|=2/3",
+            "realDimension": 12
+          },
+          {
+            "block": "(1,1)|Y|=1",
+            "realDimension": 2
+          },
+          {
+            "block": "(3,1)|Y|=4/3",
+            "realDimension": 6
+          },
+          {
+            "block": "(6,1)|Y|=4/3",
+            "realDimension": 12
+          },
+          {
+            "block": "(1,1)|Y|=2",
+            "realDimension": 2
+          }
+        ]
+      }
+    ],
+    "toyControl": [
+      {
+        "point": "S = 1 * diag(1,1,-2)",
+        "value": "-30",
+        "critical": true,
+        "stabiliserDimension": 1,
+        "orbitDimension": 2,
+        "hessianAnnihilatesOrbit": true,
+        "inertia": "(3,0,2)",
+        "strictLocalMinimumModuloGroup": true
+      },
+      {
+        "point": "S = -3/4 * diag(1,1,-2)",
+        "value": "-891/64",
+        "critical": true,
+        "stabiliserDimension": 1,
+        "orbitDimension": 2,
+        "hessianAnnihilatesOrbit": true,
+        "inertia": "(1,2,2)",
+        "strictLocalMinimumModuloGroup": false
+      }
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 3.5
+}
