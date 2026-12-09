@@ -9,7 +9,28 @@ using FT=System.Collections.Generic.Dictionary<(int Form,int Blade,int K0,int K1
 // integer bit lengths, aggregated per object, never per coordinate or value)
 // are printed because the trace ceilings need them. This is a budget
 // measurement for the resource pack, NOT a scientific execution.
-// Usage: <repoRoot> <point> [metric,jet ...]   or   <repoRoot> --selftest
+// Usage: <repoRoot> <point> [metric,jet ...] | <repoRoot> --selftest |
+//        <repoRoot> --diagnostic gradeTen|acceleration|secondJets | <repoRoot> --ward <point> metric,jet ...
+// Discards every callback argument. Check outcomes, results and tensors are
+// never inspected, stored or printed; only the admission counters around the
+// call are reported. A thrown structural refusal would still be visible as a
+// crash and must then be reported as such, not hidden.
+sealed class Discard:IMixedDiagnosticEvidence
+{
+ public long Calls;
+ public void Check(string name,bool passed)=>Calls++;
+ public void Ward(string name,WardActionResult result)=>Calls++;
+ public void Acceleration(string name,WardAccelerationResult result)=>Calls++;
+ public void Original(string name,OriginalMixedResult result)=>Calls++;
+ public void SecondJet(string name,FT value)=>Calls++;
+ public void Begin(string diagnostic,DiagnosticMenu menu)=>Calls++;
+ public void Background(string name,MixedBackground background)=>Calls++;
+ public void GeometryLeaf(string name,int degree,FT value)=>Calls++;
+ public void Geometry(string name,MixedBackground background,MixedMetricGerm germ)=>Calls++;
+ public void Tensor(string name,int degree,FT value,bool expanded)=>Calls++;
+ public void Scalars(string name,Rational[] values)=>Calls++;
+ public void End(string diagnostic)=>Calls++;
+}
 static class KernelBudget
 {
  const long Max=9007199254740991;
@@ -86,6 +107,31 @@ static class KernelBudget
  {
   if(args.Length<2){Console.Error.WriteLine("usage: <repoRoot> <point> [metric,jet ...]");return 2;}
   if(args[1]=="--selftest")return SelfTest(args[0]);
+  if(args[1]=="--diagnostic")
+  {
+   using var d=MixedProducerAdmission.Enter(Open);var l=d.Snapshot();var c=Stopwatch.StartNew();var sink=new Discard();
+   switch(args[2])
+   {
+    case "gradeTen":MixedDiagnostics.GradeTen(sink);break;
+    case "acceleration":MixedDiagnostics.Acceleration(sink);break;
+    case "secondJets":MixedDiagnostics.SecondJets(sink);break;
+    default:return 2;
+   }
+   Report("diagnostic "+args[2],c,d,ref l,new{callbacks=sink.Calls});return 0;
+  }
+  if(args[1]=="--ward")
+  {
+   int wp=int.Parse(args[2]);using var w=MixedProducerAdmission.Enter(Open);var l=w.Snapshot();var c=Stopwatch.StartNew();
+   var wb=new MixedBackground(wp,LoadX(args[0],wp));Report("background point"+wp,c,w,ref l);
+   foreach(string pair in args.Skip(3))
+   {
+    var parts=pair.Split(',');var wg=new MixedMetricGerm(wb,int.Parse(parts[0]),int.Parse(parts[1]));
+    if(!MixedWardControls.InMenu(wg)){Console.Error.WriteLine("not a Ward menu germ: "+pair);return 2;}
+    Report("germ "+pair,c,w,ref l);var sink=new Discard();MixedWardControls.Evaluate(wb,wg,sink);
+    Report("ward "+pair,c,w,ref l,new{callbacks=sink.Calls});
+   }
+   return 0;
+  }
   int point=int.Parse(args[1]);using var scope=MixedProducerAdmission.Enter(Open);var last=scope.Snapshot();var clock=Stopwatch.StartNew();
   var x=LoadX(args[0],point);Report("loadX",clock,scope,ref last);
   var b=new MixedBackground(point,x);clock.Stop();var bs=Sizes(b);Report("background point"+point,clock,scope,ref last,bs);
