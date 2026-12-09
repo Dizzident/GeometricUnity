@@ -138,6 +138,7 @@ const string Phase247DirectBridgeRepairabilityAuditPath = "studies/phase247_dire
 const string Phase248HiggsScalarRepairabilityAuditPath = "studies/phase248_higgs_scalar_repairability_audit_001/output/higgs_scalar_repairability_audit.json";
 const string Phase249InvariantOriginSearchPath = "studies/phase249_invariant_origin_search_for_near_miss_constants_001/output/invariant_origin_search_for_near_miss_constants.json";
 const string Phase250Phase46ElectroweakFeatureSourceLineageAuditPath = "studies/phase250_phase46_electroweak_feature_source_lineage_audit_001/output/phase46_electroweak_feature_source_lineage_audit.json";
+const string Phase628LegacyDefensibleValueLineageDemotionAuditPath = "studies/phase628_legacy_defensible_value_lineage_demotion_audit_001/output/legacy_defensible_value_lineage_demotion_audit_summary.json";
 const string Phase251UpstreamWzIdentityRuleSourceChainAuditPath = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit.json";
 const string Phase252WzNormalizationClosureSourceContractAuditPath = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit.json";
 const string Phase253GlobalObservedSectorVacuumScanPath = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan.json";
@@ -630,6 +631,7 @@ using var phase247 = TryParseJson(Phase247DirectBridgeRepairabilityAuditPath);
 using var phase248 = TryParseJson(Phase248HiggsScalarRepairabilityAuditPath);
 using var phase249 = TryParseJson(Phase249InvariantOriginSearchPath);
 using var phase250 = TryParseJson(Phase250Phase46ElectroweakFeatureSourceLineageAuditPath);
+using var phase628 = TryParseJson(Phase628LegacyDefensibleValueLineageDemotionAuditPath);
 using var phase251 = TryParseJson(Phase251UpstreamWzIdentityRuleSourceChainAuditPath);
 using var phase252 = TryParseJson(Phase252WzNormalizationClosureSourceContractAuditPath);
 using var phase253 = TryParseJson(Phase253GlobalObservedSectorVacuumScanPath);
@@ -1934,6 +1936,19 @@ var package = new
             anyInvariantOriginPromotableForBosonMasses = JsonBool(phase249.RootElement, "anyInvariantOriginPromotableForBosonMasses"),
             newSourceEvidenceStillRequired = JsonBool(phase249.RootElement, "newSourceEvidenceStillRequired"),
             decision = JsonString(phase249.RootElement, "decision"),
+        }
+        : null,
+    legacyDefensibleValueLineageDemotionAudit = phase628 is not null
+        ? new
+        {
+            status = JsonString(phase628.RootElement, "terminalStatus"),
+            legacyDefensibleValueLineageDemotionAuditPassed = JsonBool(phase628.RootElement, "legacyDefensibleValueLineageDemotionAuditPassed"),
+            legacyPromotedRowCount = JsonInt(phase628.RootElement, "legacyPromotedRowCount"),
+            demotedRowCount = JsonInt(phase628.RootElement, "demotedRowCount"),
+            effectiveValidPredictionCount = JsonInt(phase628.RootElement, "effectiveValidPredictionCount"),
+            legacyGatesEdited = JsonBool(phase628.RootElement, "legacyGatesEdited"),
+            promotedPhysicalMassClaimCount = JsonInt(phase628.RootElement, "promotedPhysicalMassClaimCount"),
+            decision = JsonString(phase628.RootElement, "decision"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

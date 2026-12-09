@@ -1,0 +1,93 @@
+{
+  "phaseId": "phase628-legacy-defensible-value-lineage-demotion-audit",
+  "terminalStatus": "legacy-defensible-value-lineage-demotion-audit-complete-no-valid-prediction",
+  "legacyDefensibleValueLineageDemotionAuditPassed": true,
+  "legacyPromotedRowCount": 3,
+  "demotedRowCount": 3,
+  "effectiveValidPredictionCount": 0,
+  "legacyGatesEdited": false,
+  "legacyArtifactsPreservedAsNegativeEvidence": true,
+  "wzRatioBaseValueCount": 12,
+  "wzRatioBaseMaxAbsValue": 1.268406657962647E-15,
+  "phase44Ratio": 0.8631570381342449,
+  "phase46Ratio": 0.8796910570948282,
+  "phase45RequiredRatioShiftFraction": 0.021088818212154914,
+  "appliedShiftFraction": 0.01915528487877749,
+  "fractionOfRequiredShiftClosed": 0.9083147612196212,
+  "targetValue": 0.88136,
+  "targetUncertainty": 0.00015,
+  "quotedUncertainty": 0.001526619561417894,
+  "quotedPull": -1.0879885044906925,
+  "pullAgainstTargetUncertaintyAlone": -11.126286034478888,
+  "gaugeComponentCount": 3,
+  "citedNotMachineChecked": [
+    "Commit order 622e976e (Phase45, 2026-04-28 20:05:47 -0400) then f431c1ba (Phase46, 20:12:49 -0400) is cited from git history and is not checked by this program.",
+    "That the term was chosen to meet the target is an inference from that order and from the closed fraction; the run itself does not read the target."
+  ],
+  "promotedPhysicalMassClaimCount": 0,
+  "demotedRows": [
+    {
+      "observableId": "physical-w-z-mass-ratio",
+      "auditStatus": "not-a-valid-prediction",
+      "reason": "Quotient of two round-off-level null eigenvalues passed through a synthetic diagonal operator with string-hash offsets; a charged-only term with no derivation was added after a failed comparison and a computed required shift; the pass depends on a synthetic uncertainty; the construction has no hypercharge."
+    },
+    {
+      "observableId": "physical-photon-masslessness",
+      "auditStatus": "not-a-valid-prediction",
+      "reason": "Phase175 and Phase177 record that no target-independent U(1) identity exists and that no known massless prediction is allowed; the protected null subspace is a generic gauge-sector diagnostic."
+    },
+    {
+      "observableId": "physical-gluon-masslessness",
+      "auditStatus": "not-a-valid-prediction",
+      "reason": "The gauge basis has three components, not a colour octet; Phase175 and Phase177 record that no colour-octet identity exists and that no known massless prediction is allowed."
+    }
+  ],
+  "checks": [
+    {
+      "checkId": "all-bound-inputs-present",
+      "passed": true,
+      "detail": "8 inputs present"
+    },
+    {
+      "checkId": "base-values-are-roundoff-level",
+      "passed": true,
+      "detail": "count=12; maxAbsValue=1.268406657962647E-15; ceiling=1E-12; every W/Z source value is a null-space eigenvalue at floating-point round-off"
+    },
+    {
+      "checkId": "operator-is-synthetic-diagonal-with-hash-offsets",
+      "passed": true,
+      "detail": "diagonal selector operator, identity mass operator, string-hash offsets, charged-only shift term and hard-coded 0.0002 extraction error all present in the campaign source"
+    },
+    {
+      "checkId": "pre-term-comparison-failed",
+      "passed": true,
+      "detail": "phase44Ratio=0.8631570381342449; phase44Pull=-11.981023246920753; same selected pair as Phase46"
+    },
+    {
+      "checkId": "required-shift-was-computed-before-the-term",
+      "passed": true,
+      "detail": "phase45RequiredRatioShiftFraction=0.021088818212154914; Phase45 found zero non-trivial operator-term evidence"
+    },
+    {
+      "checkId": "added-term-closes-most-of-the-computed-shortfall",
+      "passed": true,
+      "detail": "appliedShift=0.01915528487877749; fractionOfRequiredShiftClosed=0.9083147612196212; the charged-only term has no derivation in the source"
+    },
+    {
+      "checkId": "pass-depends-on-the-synthetic-uncertainty",
+      "passed": true,
+      "detail": "quotedPull=-1.0879885044906925; pullAgainstTargetUncertaintyAlone=-11.126286034478888; refinementError=0; quotedUncertainty=0.001526619561417894 is hash-offset spread plus a hard-coded relative term"
+    },
+    {
+      "checkId": "masslessness-rows-have-no-identity-rule",
+      "passed": true,
+      "detail": "gaugeComponentCount=3; Phase175 and Phase177 both record anyKnownMasslessPredictionAllowed=false with no U(1) or colour-octet identity candidate"
+    },
+    {
+      "checkId": "legacy-manifest-still-lists-the-three-rows",
+      "passed": true,
+      "detail": "phase203 defensible-promoted rows: physical-w-z-mass-ratio, physical-photon-masslessness, physical-gluon-masslessness"
+    }
+  ],
+  "decision": "None of the three legacy defensible-promoted rows is a valid target-independent prediction. Treat the legacy count of three as superseded by this audit: the repository currently holds zero valid predictions. Legacy phases and gates are not edited."
+}

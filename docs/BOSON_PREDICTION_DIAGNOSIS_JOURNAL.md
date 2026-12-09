@@ -29723,3 +29723,70 @@ symbols and the absence of the unguarded links. A producer-side loader for the
 retained phase626 polynomial and its certified error was added with hash pins and
 refusal checks. Nothing calls it from Program, which remains the closed scaffold.
 No scientific execution occurred.
+
+### Lineage audit of the listed dimensionless W/Z ratio: NOT a prediction (2026-12-09)
+
+Finding (negative, preserved as a first-class result). The Phase192/203 row
+`physical-w-z-mass-ratio` = 0.8796910570948282 +/- 0.0015266 is not a target-blind
+prediction and should not be counted as a defensible value. Verified directly in the
+repository, nothing was rerun:
+
+1. Base quantities. Phase12 registry candidates 0 and 2 have massLikeEnvelope means
+   -1.0948e-15 and -1.2675e-15, claim class C0_NumericalMode, demoted for
+   BranchFragility. The journal's own later reading is that this persisted spectrum is
+   kernel-only at about 1e-15. The ratio starts as a quotient of two round-off-level
+   null eigenvalues.
+2. The "operator". InternalVectorBosonSourceMatrixCampaign.cs sets selectorValue =
+   |massLikeValue| * (1 + string-hash offset + string-hash offset + termShift) and
+   solves a diagonal 3x3 with identity mass matrix, so the eigen-solve returns
+   selectorValue. No mesh or background physics enters. The quoted uncertainty is the
+   spread of those hash offsets plus a hard-coded 0.0002 relative term.
+3. Target contamination by sequence. Phase44 recorded 0.86316, a failed comparison.
+   Phase45 (commit 622e976e, 2026-04-28 20:05) recorded requiredRatioShiftFraction =
+   0.0210888. Phase46 (commit f431c1ba, seven minutes later) added a charged-only term
+   relativeShift = chargedProjector * meanMagnitude * |dominantEnergy - 1/3| with no
+   derivation, which shifts the charged value by about +0.019 and produced the pass.
+   The run does not read the target, but the term's existence, sign and form followed
+   two recorded misses and a computed required shift. Intent is an inference; the
+   sequence is record.
+4. No hypercharge. The construction is su(2)-only with a Cartan axis relabelled as the
+   neutral direction; later records already state that a W/Z split is not measurable
+   without the hypercharge and coupling-ratio lineage.
+
+Consequence: the count of three defensible values is overstated. The two
+masslessness rows rest on the same kernel-only spectrum and need the same audit before
+they are relied on. No dimensionless ratio in the repository currently qualifies as a
+valid prediction. The Phase578 conditional rows (tree ratio 0.7906 and the two-loop
+weak angle 0.2106, both recorded misses) are the honest state of the electroweak
+comparisons. Planned: a new audit phase that demotes the row and preserves Phase46 as
+a negative artifact, without editing the old gates. physicalclaims0 unchanged.
+
+### A68: outcome-blind budgets for the Ward controls and the three diagnostics (2026-12-09)
+
+Measured with the kernel-budget harness and a sink that discards every callback
+argument; only admission counters, time and memory were printed, nothing was written,
+and no scope was poisoned. Not a scientific execution.
+
+Ward controls (three menu germs per point, m0 with jet indices 4, 10 and 24): 351 s,
+233 s and 233 s at point0 and 351 s, 240 s and 232 s at point1; 6.2e9 to 8.6e9
+guarded integer operations each; 630 callbacks each; peak working set about 1.6 GB.
+These six controls are by far the heaviest single steps, about 27 minutes in total.
+Diagnostics: grade-ten 25 s (9.0e8 operations, 4135 callbacks), acceleration 9 s
+(3.1e8, 331 callbacks), symmetric second jets under 0.1 s (842 callbacks).
+
+So the memory ceiling for the run is set by the Ward controls, not by ordinary germs
+(about 0.4 to 0.55 GB).
+
+### Phase628: the three legacy promoted rows are formally demoted (2026-12-09)
+
+The lineage finding above is now a machine-bound audit. Phase628 passes nine checks and
+reports effectiveValidPredictionCount=0. The two masslessness rows were examined and
+fall as well: Phase175 and Phase177 already recorded that no identity rule exists and
+that no known massless prediction is allowed, yet Phase192 listed them as promoted.
+The integrity verifier passes when run directly after Phase628, Phase101 and Phase202.
+Phase202 is now 407 passed and 4 failed; the fourth failure is the Phase627 row, which
+was added at the earlier checkpoint but never reflected in the verifier's expected
+count. That count is now stated explicitly together with the exact failed rows.
+
+User ruling the same day removes the O4 physicist sign-off as a gate; in-session
+rulings must be labelled unreviewed, validated and recorded.

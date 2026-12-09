@@ -91,6 +91,7 @@ back, NO new phase directory may be created outside this table.
 | 625 | Full algebraic kappa-jet and grade-five obstruction audit (A66) | FIRST frozen run passed: complete residuals vanish through order3 and retain600 grade5 terms at order4. Both response blocks and original-action controls pass; small-ansatz obstruction only, not a full-space no-go. |
 | 626 | Fixed-cubic full stationary-residual certificate (A67) | Frozen FIRST, independent full retained replay and final incremental validation passed; checkpoint1400b5dd pushed and remote-matched. Complete original G0..10/direct residual at conditional gamma1/lambda1/907712, auxiliary-l1 error about1.797679e-29, checklist406/3. No physical coupling, vacuum, pole or unit selected. |
 | 627 | Full mixed metric-native-field variation audit (A68) | Prospective: complete700 metric germs, all real-Clifford U/dU duals, actual dP5, full density/Green/Euler conversion, nonzero kappa, off-shell Ward acceleration and explicit error transfer. No scientific execution or physical-spectrum selection. |
+| 628 | Legacy defensible-value lineage demotion audit | DONE 2026-12-09 (`legacy-defensible-value-lineage-demotion-audit-complete-no-valid-prediction`): the three Phase192/203 promoted rows are not valid predictions; effective valid prediction count 0; legacy gates not edited. |
 | 628+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;

@@ -55,6 +55,32 @@ promote W/Z/H masses unless the source-lineage contracts are genuinely filled.
 
 ### Current Scientific Status
 
+PHASE628 DONE 2026-12-09 (legacy defensible-value lineage demotion audit, 9/9 checks):
+all three Phase192/203 promoted rows are demoted as not valid predictions;
+effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
+scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
+the closed Phase627 row) and the integrity verifier, which passes when run directly.
+NEXT FREE PHASE NUMBER: 629.
+
+USER RULING 2026-12-09 (Josh, in session): "Remove the sign off, proceed as you see fit,
+so long as you feel it's defensible, then I'm fine with moving forward. You are free to
+experiment and make mistakes, just validate your work and record your findings." The O4
+physicist sign-off is therefore REMOVED as a gate. Convention rulings may be made in
+session, must be labelled as unreviewed in-session rulings, and must be validated and
+recorded, negative results included. The O4 register and its machine checks are left
+in place as records; no existing pending flag is rewritten.
+
+LINEAGE FINDING 2026-12-09 (see the journal entry of the same date): the Phase192/203
+dimensionless W/Z ratio row 0.87969 is NOT a valid prediction. It is a quotient of two
+round-off-level Phase12 null eigenvalues passed through a synthetic diagonal operator
+with string-hash offsets, then shifted by a charged-only term added seven minutes
+after Phase45 computed the shift required to meet the target. Treat
+defensibleValueCount=3 as overstated; the two masslessness rows need the same audit.
+No ratio in the repository currently qualifies as a valid prediction. A demotion
+audit phase (next free number) is the planned record; old gates are not edited.
+ALSO: phase627 cannot itself yield a prediction under any outcome (its amendment
+forbids pole extraction); no successor phase is allocated.
+
 USER RULING 2026-12-09 (Josh, in session, after checkpoint 57342297): "If you review
 the current situation and there is nothing you need to get external validation from,
 you can remove that requirement. I'd much rather move faster autonomously, then have

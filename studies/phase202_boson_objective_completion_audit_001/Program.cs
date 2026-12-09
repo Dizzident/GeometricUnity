@@ -46,6 +46,7 @@ const string Phase247Path = "studies/phase247_direct_bridge_repairability_audit_
 const string Phase248Path = "studies/phase248_higgs_scalar_repairability_audit_001/output/higgs_scalar_repairability_audit_summary.json";
 const string Phase249Path = "studies/phase249_invariant_origin_search_for_near_miss_constants_001/output/invariant_origin_search_for_near_miss_constants_summary.json";
 const string Phase250Path = "studies/phase250_phase46_electroweak_feature_source_lineage_audit_001/output/phase46_electroweak_feature_source_lineage_audit_summary.json";
+const string Phase628Path = "studies/phase628_legacy_defensible_value_lineage_demotion_audit_001/output/legacy_defensible_value_lineage_demotion_audit_summary.json";
 const string Phase251Path = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit_summary.json";
 const string Phase252Path = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit_summary.json";
 const string Phase253Path = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan_summary.json";
@@ -459,6 +460,7 @@ using var phase247 = File.Exists(Phase247Path) ? JsonDocument.Parse(File.ReadAll
 using var phase248 = File.Exists(Phase248Path) ? JsonDocument.Parse(File.ReadAllText(Phase248Path)) : null;
 using var phase249 = File.Exists(Phase249Path) ? JsonDocument.Parse(File.ReadAllText(Phase249Path)) : null;
 using var phase250 = File.Exists(Phase250Path) ? JsonDocument.Parse(File.ReadAllText(Phase250Path)) : null;
+using var phase628 = File.Exists(Phase628Path) ? JsonDocument.Parse(File.ReadAllText(Phase628Path)) : null;
 using var phase251 = File.Exists(Phase251Path) ? JsonDocument.Parse(File.ReadAllText(Phase251Path)) : null;
 using var phase252 = File.Exists(Phase252Path) ? JsonDocument.Parse(File.ReadAllText(Phase252Path)) : null;
 using var phase253 = File.Exists(Phase253Path) ? JsonDocument.Parse(File.ReadAllText(Phase253Path)) : null;
@@ -979,6 +981,14 @@ var invariantOriginSearchPassed = invariantOriginSearchMaterialized
     && JsonBool(phase249.RootElement, "higgsInvariantFormulaSourceBacked") is false
     && JsonBool(phase249.RootElement, "anyInvariantOriginPromotableForBosonMasses") is false
     && JsonBool(phase249.RootElement, "newSourceEvidenceStillRequired") is true;
+var legacyDefensibleValueLineageDemotionAuditMaterialized = phase628 is not null;
+var legacyDefensibleValueLineageDemotionAuditPassed = legacyDefensibleValueLineageDemotionAuditMaterialized
+    && JsonBool(phase628!.RootElement, "legacyDefensibleValueLineageDemotionAuditPassed") is true
+    && JsonString(phase628.RootElement, "terminalStatus") == "legacy-defensible-value-lineage-demotion-audit-complete-no-valid-prediction"
+    && JsonInt(phase628.RootElement, "demotedRowCount") == 3
+    && JsonInt(phase628.RootElement, "effectiveValidPredictionCount") == 0
+    && JsonBool(phase628.RootElement, "legacyGatesEdited") is false
+    && JsonInt(phase628.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11355,6 +11365,14 @@ var checklist = new[]
             ? $"invariantOriginSearchPassed={JsonBool(phase249!.RootElement, "invariantOriginSearchPassed")}; wzInvariantFormulaCandidateFound={JsonBool(phase249.RootElement, "wzInvariantFormulaCandidateFound")}; wzInvariantFormulaSourceBacked={JsonBool(phase249.RootElement, "wzInvariantFormulaSourceBacked")}; higgsInvariantFormulaCandidateFound={JsonBool(phase249.RootElement, "higgsInvariantFormulaCandidateFound")}; higgsInvariantFormulaSourceBacked={JsonBool(phase249.RootElement, "higgsInvariantFormulaSourceBacked")}; anyInvariantOriginPromotableForBosonMasses={JsonBool(phase249.RootElement, "anyInvariantOriginPromotableForBosonMasses")}; decision={JsonString(phase249.RootElement, "decision")}"
             : "Phase249 artifact not materialized",
         Phase249Path),
+    new ObjectiveChecklistItem(
+        "legacy-defensible-value-lineage-demotion-audit-materialized",
+        "Audit the lineage of the three legacy defensible-promoted rows and record whether any is a valid target-independent prediction.",
+        legacyDefensibleValueLineageDemotionAuditPassed ? "passed" : "failed",
+        legacyDefensibleValueLineageDemotionAuditMaterialized
+            ? $"legacyDefensibleValueLineageDemotionAuditPassed={JsonBool(phase628!.RootElement, "legacyDefensibleValueLineageDemotionAuditPassed")}; demotedRowCount={JsonInt(phase628.RootElement, "demotedRowCount")}; effectiveValidPredictionCount={JsonInt(phase628.RootElement, "effectiveValidPredictionCount")}"
+            : "Phase628 artifact not materialized",
+        Phase628Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",
