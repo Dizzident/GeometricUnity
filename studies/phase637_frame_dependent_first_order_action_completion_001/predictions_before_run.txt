@@ -1,0 +1,47 @@
+Recorded 2026-12-09 before any phase637 code was written or run. Hand reasoning only; "guess" = low confidence.
+
+Notation: T = tangent (1,3) subspace, N = normal subspace, G_T = Clifford volume element of T, Om = volume element
+of the whole space, E = the term tr(G_T theta theta F), H = the term tr(theta theta F) (no insertion),
+a = connection perturbation, h = frame perturbation.
+
+P1 (control, derivable): Cl(1,3) Einstein-Cartan: Q (the algebraic a-a form) is invertible on all 24 components;
+   eliminated form = nonzero multiple of Fierz-Pauli on symmetric h; antisymmetric h (6) in the kernel for every k;
+   residue on-shell definite of rank 2; kernel at null k = 6 (symmetric) + 6 (antisymmetric) = 12.
+P2 (derivable): with theta in degree 1 and g = spin(p,q), p+q > 4, every insertion of the full volume element Om
+   gives an identically vanishing theta-theta-F term; the only Spin(p,q)-invariant member is H (one real form).
+   The E term is invariant only under spin(T)+spin(N).
+P3 (derivable): for g = u(...) (all degrees) the commutator does not preserve degree 1; the consistent W is the
+   whole algebra, and the only invariant insertion is the unit (Om, G_T are not central) -> exactly one real member.
+   For g = degree 1 + degree 2, W = degree 1 is not stable either.
+P4 (derivable): H with g = spin(7,7), W = degree 1, flat (1,3) background: tangent spin(1,3) components (24) are
+   determined; mixed tangent-normal components (160): only the part antisymmetric in (form index, tangent index)
+   is determined (6 per normal direction = 60), the symmetric part (100) drops out entirely; internal spin(6,4)
+   components (180) drop out entirely; no derivative terms for a. After elimination the quadratic form for h
+   vanishes IDENTICALLY (tangent part by the algebraic Bianchi identity, normal part is (d phi)^(d phi) = total
+   derivative): residue rank 0, no propagating mode at all. No gravity from the Spin(7,7)-invariant term.
+P5 (derivable): E with g = spin(T)+spin(N): tangent block is exactly the control (24 determined, Fierz-Pauli,
+   residue definite rank 2); normal components of h (40) and all internal a (180) drop out entirely.
+   With g = spin(7,7) and G_T held fixed (unitary gauge of an order-parameter field): the 160 mixed components
+   are all determined (and vanish), normal h still drops out.
+P6 (guess, medium): E + beta*H with g = spin(7,7), G_T fixed: the tangent-normal frame components acquire a
+   Maxwell-like kinetic form through the mixed connection, one vector per normal direction with sign following
+   the normal metric: residue inertia (2+12, 8) or (2+8, 12) up to overall sign pattern, i.e. wrong-sign modes
+   because N has signature (6,4). With g = spin(T)+spin(N) (no mixed connection) E + beta*H is just gravity.
+P7 (guess, low): g = W = u(64,64), unit insertion: residue rank 0 (dynamically empty like P4), with a large set
+   of connection components acting as Lagrange multipliers (ker Q that still couples to h).
+P8 (derivable): on configurations pulled back from a 4D metric, E gives exactly the vacuum Einstein equation;
+   H gives no equation on the metric at all once torsion vanishes. A cosmological term exists only with the
+   G_T insertion; tr(theta^4) and tr(Om theta^4) vanish for degree-1 theta. H is the Holst-type term.
+P9 (derivable): simplest F^F term at the flat background: with the trace form, compact and non-compact internal
+   generators get opposite signs (21 vs 24 for spin(6,4)); spin(6,4) is simple so EVERY invariant form does this
+   (space of invariant symmetric forms is 1-dimensional); frame-built insertions (G_T, Om, theta^mu X theta_mu)
+   are Spin(6,4)-invariant and cannot help. A Cartan involution (choice of maximal definite subspace of N, 24
+   parameters) is needed to change the relative sign, and it makes both parts positive rather than removing one.
+Wed 09 Dec 2026 02:58:10 PM EST
+
+--- appended after the run (the lines above are unchanged) ---
+Outcome: P1-P5, P9 held; P6 held ((10,12) in Cl(7,7), (2,4) in Cl(3,3)); P7 held; P8 held for a degree-1 frame
+but was incomplete: it did not foresee the spin(7,7)-invariant member tr(Omega theta theta F) with a degree-1 +
+degree-11 frame and dual-frame background (gravity only, residue (0,2)), nor its indefiniteness (2304,2304)
+when g is enlarged to the even part of u(64,64). A mid-run conjecture (degree-3 frame component imposing the
+Einstein equation) was wrong and failed its check; see STUDY.md section 9.

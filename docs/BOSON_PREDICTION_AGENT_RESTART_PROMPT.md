@@ -72,7 +72,11 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 637. (635-636 done 2026-12-09: no net-chiral unpaired
+NEXT FREE PHASE NUMBER: 640. GOAL CHANGED BY USER 2026-12-09: complete the
+theory in the spirit of the draft (our construction, labelled as such). First
+three completion studies 637-639 done; common root of every failure is the
+non-compact internal group Spin(6,4) as an exact symmetry; see the journal entry
+"Completion studies, first round". (635-636 done 2026-12-09: no net-chiral unpaired
 spectrum under any listed symmetry; wrong-sign on-shell modes in every reading
 of the second-order action. 629-634 done 2026-12-09: six exact structural audits of the draft; see the
 journal entries "Structural tests" and IMPLEMENTATION_P629..P634. Open

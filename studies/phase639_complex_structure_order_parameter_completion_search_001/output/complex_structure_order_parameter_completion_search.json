@@ -1,0 +1,1989 @@
+{
+  "phaseId": "phase639-complex-structure-order-parameter-completion-search",
+  "terminalStatus": "completion-search-complete-no-canonical-complex-structure-order-parameters-exist-in-draft-form-degrees-but-adjoint-potential-has-no-minimum-and-is-unbounded-below",
+  "scope": "Our completion attempt in the spirit of the April 2021 draft, not the author\u0027s theory. Exact Lie-algebra and invariant-theory computations only. No measured quantity is used or predicted.",
+  "potentialConvention": "V = mu2 tr(Phi^2) \u002B a (tr Phi^2)^2 \u002B b tr(Phi^4) on matrices Phi in so(p,q); mu2 \u003E 0 is the symmetry-breaking sign in the compact case (tr Phi^2 \u003C 0 there). This is the task\u0027s potential with the sign of the quadratic coefficient made explicit; both signs are covered.",
+  "checksPassed": 25,
+  "checksTotal": 25,
+  "checks": [
+    {
+      "checkId": "a1-fibre-form-and-lorentz-action",
+      "passed": true,
+      "detail": "trace-reversed form on Sym^2(R^(1,3)) has inertia (6,4,0); induced so(1,3) action is a Lie homomorphism: True; preserves the form: True"
+    },
+    {
+      "checkId": "a1-u-adapted-orthogonal-basis",
+      "passed": true,
+      "detail": "so(N,G) has 45 generators: True; adapted basis g:-4, u.z:-2, s:3/4, q0:6, u.x:-2, u.y:-2, x.z:2, y.z:2, xx-yy:2, x.y:2 is G-orthogonal: True; negative 4 = span(g, u.x, u.y, u.z), positive 6 = span(s, q0, x.z, y.z, xx-yy, x.y): True"
+    },
+    {
+      "checkId": "a1-compact-reduction-from-trace-line-and-u",
+      "passed": true,
+      "detail": "theta_u = \u002B1 on positive 6, -1 on span(g, u.e_i): isometry True, G*theta inertia (10,0,0) (Cartan involution), commutes with so(3)_u: True, moved by every boost: True; fixed subalgebra dimension 21 (so(6)\u002Bso(4))"
+    },
+    {
+      "checkId": "a1-so3-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "so(3)_u Casimir eigenspaces have dimensions 2,3,5 (l=0,1,2); any commuting J preserves the odd-dimensional ones, so J^2=-1 is impossible; commutant dimension 6; so(3)-scalars form a plane of inertia (1,1,0); centraliser of so(3)_u in so(N) has dimension 1"
+    },
+    {
+      "checkId": "a1-so13-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "so(1,3) Casimir has a 1-dimensional kernel (the trace line); commutant dimension 2 = span(1, trace projector); centraliser in so(N) has dimension 0"
+    },
+    {
+      "checkId": "a1-maximal-torus-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "boost along the axis has real eigenvalues \u002B2 and -2 with eigenspaces of dimension 1 and 1 (the squares of the two null covectors); a commuting J would preserve a real line; commutant dimension 12, centraliser in so(N) 5"
+    },
+    {
+      "checkId": "a1-null-stabilisers-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "stabiliser of a null vector: dimension 3, invariant vectors in N: 2 (span of g and l.l) with form inertia (0,1,1): the radical is a line preserved by any orthogonal commuting J; stabiliser of a null line: dimension 4, invariant vectors: 1 (odd)"
+    },
+    {
+      "checkId": "a1-so2-split-torus",
+      "passed": true,
+      "detail": "K = so(2) about the axis: commutant dimension 26 (gl(4,R)\u002Bgl(2,C)\u002Bgl(1,C)), centraliser in so(N) 11 (so(2,2)\u002Bu(1,1)\u002Bu(1)); elements also commuting with theta_u form a 5-dimensional abelian algebra spanned by plane rotations R_i with R_i^2 = -c_i P_i, c = (8, 9/2, 4, 4, 4), sum P_i = 1: True; rho(R_z) lies in it: True"
+    },
+    {
+      "checkId": "a1-so2-invariant-complex-structures",
+      "passed": true,
+      "detail": "the theta_u-split, so(2)-invariant compatible J are exactly J = sum_i (\u002B/-) R_i/sqrt(c_i): 2^5 = 32 (16 up to sign), exact in Q(sqrt 2) (2 of the 5 coefficients are irrational); all satisfy J^2 = -1: True; dropping the split condition, the family through each has dimension dim z(K) - dim z(K) cap u(J) = Zariski tangent dimension: histogram dim 2: 16, dim 4: 16"
+    },
+    {
+      "checkId": "a2-unique-canonical-generator-is-a-boost",
+      "passed": true,
+      "detail": "the centraliser of so(3)_u in so(N) is 1-dimensional and spanned by the generator of the (g, s) plane, s = u.u - g/4: True; tr(G^2) = 6 \u003E 0 and theta_u(G) = -G (hyperbolic, a boost, not a rotation); its centraliser in so(N) has dimension 29 (so(5,3)\u002Bso(1,1)) with theta-fixed part 13 (so(5)\u002Bso(3)) of rank \u003C= 3 \u003C 4: it cannot contain su(3)\u002Bsu(2)\u002Bu(1) (rank 4, dimension 12); for comparison rho(R_z) has centraliser dimension 11 \u003C 12"
+    },
+    {
+      "checkId": "a3-hodge-star-induces-nothing-on-the-fibre",
+      "passed": true,
+      "detail": "on Lambda^2 in signature (1,3): star^2 = -1: True, commutes with so(1,3): True, natural form inertia (3,3,0) and star is an ANTI-isometry of it: True; Hom_so(1,3)(Lambda^2, N) = 0, Hom(N, Lambda^2) = 0, Hom(T*, N) = 0, Hom(Lambda^0, N) = 1 (trace line only); End(T*) = 1 (real type: no J on the 4), End(Lambda^2) = 2 (span of 1 and star)"
+    },
+    {
+      "checkId": "b1-gradient-and-hessian-formulas-exact",
+      "passed": true,
+      "detail": "dV = tr(((2 mu2 \u002B 4a tr Phi^2) Phi \u002B 4b Phi^3) X) and (1/2)Hess/s = b Q1 \u002B a Q2 reproduce the exact polynomial V(Phi \u002B/- X) on random integer elements at critical and non-critical points (so(6,4) and so(10))"
+    },
+    {
+      "checkId": "b1-control-so10-cartan-classes-and-critical-patterns",
+      "passed": true,
+      "detail": "so(10): 1 Cartan classes (a,b,c,d) = (5,0,0,0), each an abelian self-centralising subalgebra of dimension 5: True; 31 support patterns, 0 of mixed/non-real type (cannot satisfy Phi(c \u002B 4b Phi^2) = 0), the pure ones give 5 elliptic and 0 hyperbolic orbit types (expected 5 and 0); the same type reached from different Cartan classes has the same stabiliser dimension: True"
+    },
+    {
+      "checkId": "b1-control-so10-stabilisers-and-hessians",
+      "passed": true,
+      "detail": "so(10): stabiliser dimensions and compact parts match u(r,s)\u002Bso(p-2r,q-2s) / gl(k,R)\u002Bso(p-k,q-k) for all 5 orbit types: True; orbit tangent in the Hessian kernel: True; Hessian block-diagonal across compact/non-compact directions: True; inertia uniform over the sampled a-grid within each sign region: True"
+    },
+    {
+      "checkId": "b1-control-so10-textbook-pattern",
+      "passed": true,
+      "detail": "so(10): critical orbit stabilisers u(1)\u002Bso(8), u(2)\u002Bso(6), u(3)\u002Bso(4), u(4)\u002Bso(2), u(5) with dimensions 29,19,15,17,25; u(5) strict local minimum for b\u003E0: True and saddle for b\u003C0: True; so(8)\u002Bso(2) strict local minimum for b\u003C0: True and saddle for b\u003E0: True; k=2,3,4 never minima: True; lowest critical value in the bounded region is u(5) for b\u003E0 and so(8)\u002Bso(2) for b\u003C0: True"
+    },
+    {
+      "checkId": "b1-so64-cartan-classes-and-critical-patterns",
+      "passed": true,
+      "detail": "so(6,4): 6 Cartan classes (a,b,c,d) = (3,2,0,0) (2,1,2,0) (1,0,4,0) (2,1,0,1) (1,0,2,1) (1,0,0,2), each an abelian self-centralising subalgebra of dimension 5: True; 186 support patterns, 93 of mixed/non-real type (cannot satisfy Phi(c \u002B 4b Phi^2) = 0), the pure ones give 11 elliptic and 4 hyperbolic orbit types (expected 11 and 4); the same type reached from different Cartan classes has the same stabiliser dimension: True"
+    },
+    {
+      "checkId": "b1-so64-stabilisers-and-hessians",
+      "passed": true,
+      "detail": "so(6,4): stabiliser dimensions and compact parts match u(r,s)\u002Bso(p-2r,q-2s) / gl(k,R)\u002Bso(p-k,q-k) for all 15 orbit types: True; orbit tangent in the Hessian kernel: True; Hessian block-diagonal across compact/non-compact directions: True; inertia uniform over the sampled a-grid within each sign region: True"
+    },
+    {
+      "checkId": "b2-potential-unbounded-below-on-so64",
+      "passed": true,
+      "detail": "so(6,4) contains A (rotation\u002Bboost quadruple, eigenvalues \u002B-1\u002B-i) with tr A^2 = 0, tr A^4 = -16 and B (one rotation plane \u002B one boost plane) with tr B^2 = 0, tr B^4 = 4: V(tA) = -16 b t^4 and V(tB) = 4 b t^4, so V is unbounded below for every a, every mu2 and every b != 0 (b\u003E0 along A, b\u003C0 along B); a nonzero nilpotent N (N^3 = 0) has V(tN) = 0 for all t, so V is never proper. For b = 0, V depends on tr Phi^2 only: bounded below iff a \u003E 0, with critical set the 44-dimensional level set tr Phi^2 = -mu2/(2a), which selects no orbit"
+    },
+    {
+      "checkId": "b2-compatible-complex-structure-orbit-is-a-saddle",
+      "passed": true,
+      "detail": "E(3,2) (Phi = theta J, stabiliser u(3,2), orbit dimension 20) is critical iff mu2/(10a\u002Bb) \u003E 0; transverse Hessian inertias by region: b\u003E0,mu2\u003E0: (13,12,20) [compact dirs (13,0,8), non-compact (0,12,12)]; b\u003E0,mu2\u003C0: (12,13,20) [compact dirs (12,1,8), non-compact (0,12,12)]; b\u003C0,mu2\u003E0: (13,12,20) [compact dirs (1,12,8), non-compact (12,0,12)]; b\u003C0,mu2\u003C0: (12,13,20) [compact dirs (0,13,8), non-compact (12,0,12)]; never a local minimum: True"
+    },
+    {
+      "checkId": "b2-compact-compatibility-not-automatic",
+      "passed": true,
+      "detail": "V is constant on the 20-dimensional orbit of J, which contains non-split J (explicit boost conjugate: J^2 = -1, in so(6,4), theta(J) != J, centraliser in so(6)\u002Bso(4) of dimension 6 instead of 13); the cross-invariant f(J) = tr(J theta(J)) equals -10 at split J and -29/2 at the boosted J; at split J its first variation vanishes: True and its second variation on the 20 orbit directions has inertia (0,12,8): split J are exactly the non-degenerate maxima of f (12 = 20 - 8 transverse directions)"
+    },
+    {
+      "checkId": "b3-algebras",
+      "passed": true,
+      "detail": "J = J6 \u002B J4 (J4 = E67 - E89, split); u(3,2) 25, su(3,2) 24, (so(6)\u002Bso(4)) cap u(3,2) 13 = su(3) 8 \u002B su(2)_L 3 \u002B span(J6, J4); Y = 2 J6 - 3 J4 is central there with tr(J Y) = 0; SM algebra dimension 12; 3Q = (3/2)(E67\u002BE89) \u002B Y/2 = J6 \u002B 3 E89; the centraliser of su(3,2) in so(6,4) is the line of J: True"
+    },
+    {
+      "checkId": "b3-spinor-singlet-charges",
+      "passed": true,
+      "detail": "16: electric charges -i rho(Q) = {-1, -1/3, -2/3, 0, 1, 1/3, 2/3}; the SM singlet (right-handed-neutrino direction) has charges J6 = -3/2, J4 = -1, J = -5/2, Y = 0, Q = 0; its stabiliser in so(6,4) has dimension 24 and equals su(3,2): True"
+    },
+    {
+      "checkId": "b3-five-form-singlet-is-the-complex-volume-form",
+      "passed": true,
+      "detail": "Lambda^5 of the 10: SM-invariant vectors form a real plane (2), equal to the su(3,2)-invariant plane (2) = span(Re Omega, Im Omega) of the complex volume form; rho(J)^2 = -25 on it (J-charge 5); the stabiliser of one of them in so(6,4) has dimension 24 and equals su(3,2): True; inside so(6)\u002Bso(4) it has dimension 12 and equals su(3)\u002Bsu(2)\u002Bu(1)_Y: True; induced norm = 16 (non-null)"
+    },
+    {
+      "checkId": "b4-compact-reduction-order-parameters",
+      "passed": true,
+      "detail": "so(6)\u002Bso(4)-invariant vectors: Lambda^4: 1 (the volume form of the negative 4-plane; stabiliser in so(6,4) of dimension 21 = so(6)\u002Bso(4)), Sym^2: 2 (eta^-1 and one traceless element; joint stabiliser 21); none in 10, 16, 45, 120, Lambda^5"
+    },
+    {
+      "checkId": "b4-electroweak-type-vectors",
+      "passed": true,
+      "detail": "10: vectors invariant under su(3)\u002Bu(1)_Q: 2 real (none SM-invariant); stabiliser of one inside the SM algebra has dimension 9 = su(3)\u002Bu(1)_Q: True; its stabiliser in so(6,4) has dimension 36; it lies in the negative 4 (norm -1)"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "no invariant compatible J for so(3)_u, so(1,3), maximal torus, null-vector stabiliser, null-line stabiliser"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "32 split J in Q(sqrt2); family dimensions 2:16, 4:16"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "unique so(3)_u-invariant generator is a boost; centraliser 29, compact part 13, rank bound 3"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "no equivariant map carries the Hodge star to N; star is an anti-isometry on Lambda^2"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "so(10) control reproduces the textbook pattern"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "so(6,4): 11 elliptic and 4 hyperbolic critical orbit types"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "V unbounded below on so(6,4) for all b != 0"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "E(3,2) always has 12 or 13 negative transverse directions; critical orbits of so(6,4) that are local minima in some region: none"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "E(3,2) tachyon-free relative to the invariant kinetic form in regions: b\u003E0,mu2\u003E0"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "alignment functional inertia (0,12,8), f(split) = -10, f(boosted) = -29/2"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "SM-singlet counts (SM / SM\u002BJ): 10 0/0, 16 1/0, 45 2/2, 54 1/1, 120 0/0, 210 3/3, Lambda^5 2/0; 16 singlet charges J6 -3/2, J4 -1, J -5/2"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "so(6)\u002Bso(4) invariants: 10 0, 16 0, 45 0, 54 1, 120 0, 210 1, Lambda^5 0; electroweak-type: 10 2, 16 1"
+    }
+  ],
+  "predictionsHeld": 12,
+  "predictionsTotal": 12,
+  "verdictTable": [
+    {
+      "input": "1: a metric-compatible complex structure J on the normal fibre R^(6,4)",
+      "suppliedCanonically": "no",
+      "canonicalEvidence": "computed\u002Bproved: no compatible J is invariant under so(1,3), so(3)_u, the maximal torus, or either null stabiliser; (u, spatial axis) leaves 32 split J and continuous non-split families; the Hodge star does not transfer to the fibre; the only canonical generator from (trace line, u) is a boost",
+      "orderParameter": "candidates exist in the draft\u0027s bosonic form degrees: an adjoint (Lambda^2 of the normal 10) scalar with vacuum value theta*J, or a five-form (Lambda^5) on the orbit of Re Omega, whose stabiliser is su(3,2) and which fixes J up to sign",
+      "potentialProperty": "for the adjoint with V = mu2 tr Phi^2 \u002B a (tr Phi^2)^2 \u002B b tr Phi^4: the J orbit is a critical orbit iff mu2/(10a\u002Bb) \u003E 0 but is NEVER a local minimum (12 or 13 negative transverse directions), and V is unbounded below for every b != 0; relative to the indefinite invariant kinetic form it is tachyon-free iff b\u003E0, mu2\u003E0, with 12 ghost-like transverse directions. No potential for the five-form was analysed (unresolved)",
+      "verdict": "can be supplied by an order parameter present in the draft\u0027s field content (Lambda^2 or Lambda^5 of the normal 10) only as a saddle of an unbounded potential with ghost-like directions; not supplied canonically",
+      "evidenceClass": "computed (critical orbits, Hessians, stabilisers); proved (completeness of the critical-orbit list); recalled (form degrees present in ad, phase630); unresolved (dynamics that would make the saddle acceptable)"
+    },
+    {
+      "input": "2: compatibility of J with the maximal compact reduction",
+      "suppliedCanonically": "partly: the compact reduction itself is canonical given the trace line and an observer u (theta_u); J is not, so the compatibility is not",
+      "canonicalEvidence": "computed: theta_u is a Cartan involution commuting with so(3)_u and moved by every boost",
+      "orderParameter": "the compact reduction as an order parameter needs a four-form (Lambda^4, present) or a 54 (absent); alignment of J with it is not automatic: V is constant on the 20-dimensional J orbit, of which split J are an 8-dimensional subfamily",
+      "potentialProperty": "a cross-coupling of the type -c tr(Phi theta(Phi)) with c \u003E 0 makes split J the non-degenerate extremum (second-variation inertia (0,12,8) of tr(J theta(J))); the sign of c is an input and the opposite sign is a runaway",
+      "verdict": "not automatic; can be arranged by a cross-coupling of one sign between two order parameters that are both present as form degrees; the sign is chosen, not derived",
+      "evidenceClass": "computed (inertia, explicit non-split J); proved (f \u003C= -10 with equality iff split); inferred (that a four-form/two-form invariant of this type exists in a full action)"
+    },
+    {
+      "input": "3: the determinant condition (removal of the u(1) generated by J)",
+      "suppliedCanonically": "no",
+      "canonicalEvidence": "nothing canonical distinguishes su(3,2) from u(3,2) once J is given (recalled from phase633; the draft says \u0027may be removed or not\u0027)",
+      "orderParameter": "smallest representations with a vector invariant under su(3)\u002Bsu(2)\u002Bu(1)_Y but not under J: the 16 (one complex direction, J-charge 5/2) and Lambda^5 = 126 \u002B conjugate (one complex direction, J-charge 5 = the complex volume form). None in 10, 45, 54, 120, 210",
+      "potentialProperty": "the five-form must take a value on the non-null orbit of Re Omega; whether an invariant potential prefers that orbit was not analysed",
+      "verdict": "can be supplied by an order parameter present in the draft\u0027s bosonic field content (Lambda^5 of the normal 10 = 126 \u002B conjugate): the draft\u0027s own \u0027complex volume form\u0027; the 16 route needs a fermion bilinear. The same five-form also supplies input 1",
+      "evidenceClass": "computed (invariant-vector table, stabilisers, charges); recalled (Lambda^5 occurs in ad); unresolved (potential)"
+    }
+  ],
+  "tables": {
+    "a1InvarianceLadder": [
+      {
+        "subgroup": "so(3)_u (unit timelike u)",
+        "commutantDimension": 6,
+        "centraliserInSoN": 1,
+        "invariantCompatibleJ": "none",
+        "reason": "Casimir eigenspaces of odd dimension 3 and 5",
+        "finiteCanonicalSet": false,
+        "evidence": "proved (odd-dimension obstruction) from computed dimensions"
+      },
+      {
+        "subgroup": "so(1,3)",
+        "commutantDimension": 2,
+        "centraliserInSoN": 0,
+        "invariantCompatibleJ": "none",
+        "reason": "trace line is an invariant line",
+        "finiteCanonicalSet": false,
+        "evidence": "proved from computed dimensions (reproduces phase633 result 12)"
+      },
+      {
+        "subgroup": "maximal torus of so(1,3) (rotation \u002B boost; stabiliser of a non-null two-form or of a 2-plane)",
+        "commutantDimension": 12,
+        "centraliserInSoN": 5,
+        "invariantCompatibleJ": "none",
+        "reason": "boost eigenvalue 2 has a 1-dimensional real eigenspace",
+        "finiteCanonicalSet": false,
+        "evidence": "proved from computed dimensions"
+      },
+      {
+        "subgroup": "stabiliser of a null vector (iso(2)-type)",
+        "commutantDimension": 6,
+        "centraliserInSoN": 1,
+        "invariantCompatibleJ": "none",
+        "reason": "invariant plane span(g, l.l) has a 1-dimensional radical",
+        "finiteCanonicalSet": false,
+        "evidence": "proved from computed dimensions"
+      },
+      {
+        "subgroup": "stabiliser of a null line (sim(2)-type)",
+        "commutantDimension": 2,
+        "centraliserInSoN": 0,
+        "invariantCompatibleJ": "none",
+        "reason": "invariant vectors form a line",
+        "finiteCanonicalSet": false,
+        "evidence": "proved from computed dimensions"
+      },
+      {
+        "subgroup": "so(2) (u and a spatial axis)",
+        "commutantDimension": 26,
+        "centraliserInSoN": 11,
+        "invariantCompatibleJ": "continuous: 32 components (16 of dimension 2, 16 of dimension 4), each containing exactly one theta_u-split J",
+        "reason": "weights 0 (R^(2,2)), \u002B-1 (C^(1,1)), \u002B-2 (C^1); the weight-0 block alone carries O(2,2)/U(1,1)",
+        "finiteCanonicalSet": false,
+        "evidence": "dimensions computed; component count and one-split-representative-per-component proved by block structure (not coded)"
+      },
+      {
+        "subgroup": "so(2) plus the u-split (J commutes with theta_u)",
+        "commutantDimension": 26,
+        "centraliserInSoN": 5,
+        "invariantCompatibleJ": "finite: 32 (16 up to overall sign), entries in Q(sqrt 2)",
+        "reason": "N splits into five definite 2-planes, each with exactly two orthogonal complex structures",
+        "finiteCanonicalSet": true,
+        "evidence": "computed (exact polynomial identities) \u002B proved"
+      }
+    ],
+    "a1Interpretation": {
+      "split": "positive 6 = span(s, five spatial traceless) ; negative 4 = span(g, u.e_i); it depends on u (every boost moves it) and, among so(3)_u-invariant splits, on the choice of the negative line in the (1,1) scalar plane: the trace line is the so(1,3)-invariant choice",
+      "datumThatWouldDetermineJ": "none of: a null direction, a null vector, a 2-plane, a (self-dual) two-form, u alone. u plus a spatial axis gives a finite set of 32 split J (five independent signs); no single J is selected without five further orientation conventions",
+      "unique": false
+    },
+    "a2CanonicalGenerators": [
+      {
+        "generator": "none from g alone",
+        "invariantUnder": "so(1,3)",
+        "type": "-",
+        "centraliserDimension": 45,
+        "containsStandardModelAlgebra": "n/a (zero generator)"
+      },
+      {
+        "generator": "G = rotation-like generator of the plane span(trace g, u.u)",
+        "invariantUnder": "so(3)_u",
+        "type": "hyperbolic (boost): tr G^2 \u003E 0, theta-odd",
+        "centraliserDimension": 29,
+        "containsStandardModelAlgebra": "no: maximal compact so(5)\u002Bso(3), rank 3"
+      },
+      {
+        "generator": "rho(R_z) (needs an axis)",
+        "invariantUnder": "so(2)",
+        "type": "elliptic, weights 0,0,0,0,\u002B-1,\u002B-1,\u002B-2",
+        "centraliserDimension": 11,
+        "containsStandardModelAlgebra": "no: dimension 11 \u003C 12"
+      }
+    ],
+    "a2Conclusion": "The trace line and u single out a (1,1) plane, not a definite plane: the only canonical generator is a boost exchanging the trace direction with s. The phase633 hypercharge generator is elliptic (tr Y^2 \u003C 0) and J is elliptic with centraliser u(3,2); G is hyperbolic with centraliser so(5,3)\u002Bso(1,1). The author\u0027s hint, read literally on this fibre, supplies the compact reduction (together with u) but not J and not a u(1).",
+    "a3HodgeStar": {
+      "starSquaredMinusOne": true,
+      "starCommutesWithLorentz": true,
+      "lambda2FormInertia": "(3,3,0)",
+      "starIsAntiIsometry": true,
+      "homLambda2ToN": 0,
+      "homNToLambda2": 0,
+      "homCovectorsToN": 0,
+      "homScalarsToN": 1,
+      "reason": "Lambda^2 (x) C = (1,0)\u002B(0,1), T* = (1/2,1/2), N = (0,0)\u002B(1,1): no common constituent except scalars, so every equivariant map from Lambda^2 \u002B T* (dimension 10) or Lambda^2 \u002B Lambda^0 \u002B Lambda^3 (dimension 11) to N is zero or lands in the trace line; and the star is not even orthogonal for the (3,3) form on Lambda^2",
+      "verdict": "no",
+      "ifInternalGroupIndependent": "If Spin(6,4) acts on an internal 10 that is not tied to the tangent frame (as in the draft\u0027s Spin(1,3) x Spin(6,4)), no tensor built from the spacetime metric, u, a null direction or a two-form transforms under so(6,4) at all, so none can select J: only a field valued in an so(6,4) representation (an internal order parameter) can."
+    },
+    "b1ControlSo10": [
+      {
+        "label": "E(1,0)",
+        "type": "elliptic",
+        "k": 1,
+        "stabiliserDimension": 29,
+        "stabiliserCompactDimension": 29,
+        "derivedDimension": 28,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(1)\u002Bso(8)",
+        "orbitDimension": 16,
+        "existenceCondition": "mu2/(2a\u002Bb) \u003E 0, theta^2 = mu2/(2(2a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(0,28,16)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(1,28,16)",
+            "inertiaOnCompactDirections": "(1,28,16)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(0,29,16)",
+            "inertiaOnCompactDirections": "(0,29,16)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(29,0,16)",
+            "inertiaOnCompactDirections": "(29,0,16)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": true,
+            "tachyonFreeRelativeToInvariantKineticForm": true,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(28,1,16)",
+            "inertiaOnCompactDirections": "(28,1,16)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": true,
+        "everGhostRelativeTachyonFree": true
+      },
+      {
+        "label": "E(2,0)",
+        "type": "elliptic",
+        "k": 2,
+        "stabiliserDimension": 19,
+        "stabiliserCompactDimension": 19,
+        "derivedDimension": 18,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(2)\u002Bso(6)",
+        "orbitDimension": 26,
+        "existenceCondition": "mu2/(4a\u002Bb) \u003E 0, theta^2 = mu2/(2(4a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(3,15,26)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(4,15,26)",
+            "inertiaOnCompactDirections": "(4,15,26)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(3,16,26)",
+            "inertiaOnCompactDirections": "(3,16,26)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(16,3,26)",
+            "inertiaOnCompactDirections": "(16,3,26)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(15,4,26)",
+            "inertiaOnCompactDirections": "(15,4,26)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(3,0)",
+        "type": "elliptic",
+        "k": 3,
+        "stabiliserDimension": 15,
+        "stabiliserCompactDimension": 15,
+        "derivedDimension": 14,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(3)\u002Bso(4)",
+        "orbitDimension": 30,
+        "existenceCondition": "mu2/(6a\u002Bb) \u003E 0, theta^2 = mu2/(2(6a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(8,6,30)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,6,30)",
+            "inertiaOnCompactDirections": "(9,6,30)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,7,30)",
+            "inertiaOnCompactDirections": "(8,7,30)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,8,30)",
+            "inertiaOnCompactDirections": "(7,8,30)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(6,9,30)",
+            "inertiaOnCompactDirections": "(6,9,30)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(4,0)",
+        "type": "elliptic",
+        "k": 4,
+        "stabiliserDimension": 17,
+        "stabiliserCompactDimension": 17,
+        "derivedDimension": 15,
+        "centreDimension": 2,
+        "stabiliserAlgebra": "u(4)\u002Bso(2)",
+        "orbitDimension": 28,
+        "existenceCondition": "mu2/(8a\u002Bb) \u003E 0, theta^2 = mu2/(2(8a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(15,1,28)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(16,1,28)",
+            "inertiaOnCompactDirections": "(16,1,28)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(15,2,28)",
+            "inertiaOnCompactDirections": "(15,2,28)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(2,15,28)",
+            "inertiaOnCompactDirections": "(2,15,28)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(1,16,28)",
+            "inertiaOnCompactDirections": "(1,16,28)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(5,0)",
+        "type": "elliptic",
+        "k": 5,
+        "stabiliserDimension": 25,
+        "stabiliserCompactDimension": 25,
+        "derivedDimension": 24,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(5)",
+        "orbitDimension": 20,
+        "existenceCondition": "mu2/(10a\u002Bb) \u003E 0, theta^2 = mu2/(2(10a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(24,0,20)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "10a\u002Bb \u003E 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(25,0,20)",
+            "inertiaOnCompactDirections": "(25,0,20)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": true,
+            "tachyonFreeRelativeToInvariantKineticForm": true,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "10a\u002Bb \u003C 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(24,1,20)",
+            "inertiaOnCompactDirections": "(24,1,20)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "10a\u002Bb \u003E 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(1,24,20)",
+            "inertiaOnCompactDirections": "(1,24,20)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "10a\u002Bb \u003C 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(0,25,20)",
+            "inertiaOnCompactDirections": "(0,25,20)",
+            "inertiaOnNonCompactDirections": "(0,0,0)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": true,
+        "everGhostRelativeTachyonFree": true
+      }
+    ],
+    "b1ControlSo10LowestCriticalValue": [
+      {
+        "a": "1/100",
+        "b": "1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(5,0)",
+        "value": "-25/11"
+      },
+      {
+        "a": "1",
+        "b": "1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(5,0)",
+        "value": "-5/22"
+      },
+      {
+        "a": "3",
+        "b": "1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(5,0)",
+        "value": "-5/62"
+      },
+      {
+        "a": "-1/20",
+        "b": "1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(5,0)",
+        "value": "-5"
+      },
+      {
+        "a": "1",
+        "b": "-1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(1,0)",
+        "value": "-1/2"
+      },
+      {
+        "a": "3",
+        "b": "-1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(1,0)",
+        "value": "-1/10"
+      },
+      {
+        "a": "3/5",
+        "b": "-1",
+        "mu2": "1",
+        "boundedBelow": true,
+        "lowestCriticalOrbit": "E(1,0)",
+        "value": "-5/2"
+      }
+    ],
+    "b1So64CriticalOrbits": [
+      {
+        "label": "E(0,1)",
+        "type": "elliptic",
+        "k": 1,
+        "stabiliserDimension": 29,
+        "stabiliserCompactDimension": 17,
+        "derivedDimension": 28,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(1)\u002Bso(6,2)",
+        "orbitDimension": 16,
+        "existenceCondition": "mu2/(2a\u002Bb) \u003E 0, theta^2 = mu2/(2(2a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(12,16,16)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(13,16,16)",
+            "inertiaOnCompactDirections": "(1,16,4)",
+            "inertiaOnNonCompactDirections": "(12,0,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(12,17,16)",
+            "inertiaOnCompactDirections": "(0,17,4)",
+            "inertiaOnNonCompactDirections": "(12,0,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(17,12,16)",
+            "inertiaOnCompactDirections": "(17,0,4)",
+            "inertiaOnNonCompactDirections": "(0,12,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": true,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(16,13,16)",
+            "inertiaOnCompactDirections": "(16,1,4)",
+            "inertiaOnNonCompactDirections": "(0,12,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": true
+      },
+      {
+        "label": "E(1,0)",
+        "type": "elliptic",
+        "k": 1,
+        "stabiliserDimension": 29,
+        "stabiliserCompactDimension": 13,
+        "derivedDimension": 28,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(1)\u002Bso(4,4)",
+        "orbitDimension": 16,
+        "existenceCondition": "mu2/(2a\u002Bb) \u003E 0, theta^2 = mu2/(2(2a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(16,12,16)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(17,12,16)",
+            "inertiaOnCompactDirections": "(1,12,8)",
+            "inertiaOnNonCompactDirections": "(16,0,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(16,13,16)",
+            "inertiaOnCompactDirections": "(0,13,8)",
+            "inertiaOnNonCompactDirections": "(16,0,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(13,16,16)",
+            "inertiaOnCompactDirections": "(13,0,8)",
+            "inertiaOnNonCompactDirections": "(0,16,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": true,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(12,17,16)",
+            "inertiaOnCompactDirections": "(12,1,8)",
+            "inertiaOnNonCompactDirections": "(0,16,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": true
+      },
+      {
+        "label": "E(0,2)",
+        "type": "elliptic",
+        "k": 2,
+        "stabiliserDimension": 19,
+        "stabiliserCompactDimension": 19,
+        "derivedDimension": 18,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(2)\u002Bso(6)",
+        "orbitDimension": 26,
+        "existenceCondition": "mu2/(4a\u002Bb) \u003E 0, theta^2 = mu2/(2(4a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(3,15,26)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(4,15,26)",
+            "inertiaOnCompactDirections": "(4,15,2)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(3,16,26)",
+            "inertiaOnCompactDirections": "(3,16,2)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(16,3,26)",
+            "inertiaOnCompactDirections": "(16,3,2)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(15,4,26)",
+            "inertiaOnCompactDirections": "(15,4,2)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(1,1)",
+        "type": "elliptic",
+        "k": 2,
+        "stabiliserDimension": 19,
+        "stabiliserCompactDimension": 9,
+        "derivedDimension": 18,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(1,1)\u002Bso(4,2)",
+        "orbitDimension": 26,
+        "existenceCondition": "mu2/(4a\u002Bb) \u003E 0, theta^2 = mu2/(2(4a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(9,9,26)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,9,26)",
+            "inertiaOnCompactDirections": "(2,7,12)",
+            "inertiaOnNonCompactDirections": "(8,2,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,10,26)",
+            "inertiaOnCompactDirections": "(1,8,12)",
+            "inertiaOnNonCompactDirections": "(8,2,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,9,26)",
+            "inertiaOnCompactDirections": "(8,1,12)",
+            "inertiaOnNonCompactDirections": "(2,8,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,10,26)",
+            "inertiaOnCompactDirections": "(7,2,12)",
+            "inertiaOnNonCompactDirections": "(2,8,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(2,0)",
+        "type": "elliptic",
+        "k": 2,
+        "stabiliserDimension": 19,
+        "stabiliserCompactDimension": 11,
+        "derivedDimension": 18,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(2)\u002Bso(2,4)",
+        "orbitDimension": 26,
+        "existenceCondition": "mu2/(4a\u002Bb) \u003E 0, theta^2 = mu2/(2(4a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(11,7,26)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(12,7,26)",
+            "inertiaOnCompactDirections": "(4,7,10)",
+            "inertiaOnNonCompactDirections": "(8,0,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(11,8,26)",
+            "inertiaOnCompactDirections": "(3,8,10)",
+            "inertiaOnNonCompactDirections": "(8,0,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,11,26)",
+            "inertiaOnCompactDirections": "(8,3,10)",
+            "inertiaOnNonCompactDirections": "(0,8,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,12,26)",
+            "inertiaOnCompactDirections": "(7,4,10)",
+            "inertiaOnNonCompactDirections": "(0,8,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(1,2)",
+        "type": "elliptic",
+        "k": 3,
+        "stabiliserDimension": 15,
+        "stabiliserCompactDimension": 11,
+        "derivedDimension": 14,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(1,2)\u002Bso(4)",
+        "orbitDimension": 30,
+        "existenceCondition": "mu2/(6a\u002Bb) \u003E 0, theta^2 = mu2/(2(6a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(4,10,30)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(5,10,30)",
+            "inertiaOnCompactDirections": "(5,6,10)",
+            "inertiaOnNonCompactDirections": "(0,4,20)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(4,11,30)",
+            "inertiaOnCompactDirections": "(4,7,10)",
+            "inertiaOnNonCompactDirections": "(0,4,20)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(11,4,30)",
+            "inertiaOnCompactDirections": "(7,4,10)",
+            "inertiaOnNonCompactDirections": "(4,0,20)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,5,30)",
+            "inertiaOnCompactDirections": "(6,5,10)",
+            "inertiaOnNonCompactDirections": "(4,0,20)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(2,1)",
+        "type": "elliptic",
+        "k": 3,
+        "stabiliserDimension": 15,
+        "stabiliserCompactDimension": 7,
+        "derivedDimension": 14,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(2,1)\u002Bso(2,2)",
+        "orbitDimension": 30,
+        "existenceCondition": "mu2/(6a\u002Bb) \u003E 0, theta^2 = mu2/(2(6a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(8,6,30)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,6,30)",
+            "inertiaOnCompactDirections": "(5,2,14)",
+            "inertiaOnNonCompactDirections": "(4,4,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,7,30)",
+            "inertiaOnCompactDirections": "(4,3,14)",
+            "inertiaOnNonCompactDirections": "(4,4,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,8,30)",
+            "inertiaOnCompactDirections": "(3,4,14)",
+            "inertiaOnNonCompactDirections": "(4,4,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(6,9,30)",
+            "inertiaOnCompactDirections": "(2,5,14)",
+            "inertiaOnNonCompactDirections": "(4,4,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(3,0)",
+        "type": "elliptic",
+        "k": 3,
+        "stabiliserDimension": 15,
+        "stabiliserCompactDimension": 15,
+        "derivedDimension": 14,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(3)\u002Bso(4)",
+        "orbitDimension": 30,
+        "existenceCondition": "mu2/(6a\u002Bb) \u003E 0, theta^2 = mu2/(2(6a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(8,6,30)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,6,30)",
+            "inertiaOnCompactDirections": "(9,6,6)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,7,30)",
+            "inertiaOnCompactDirections": "(8,7,6)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,8,30)",
+            "inertiaOnCompactDirections": "(7,8,6)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(6,9,30)",
+            "inertiaOnCompactDirections": "(6,9,6)",
+            "inertiaOnNonCompactDirections": "(0,0,24)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(2,2)",
+        "type": "elliptic",
+        "k": 4,
+        "stabiliserDimension": 17,
+        "stabiliserCompactDimension": 9,
+        "derivedDimension": 15,
+        "centreDimension": 2,
+        "stabiliserAlgebra": "u(2,2)\u002Bso(2)",
+        "orbitDimension": 28,
+        "existenceCondition": "mu2/(8a\u002Bb) \u003E 0, theta^2 = mu2/(2(8a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(7,9,28)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,9,28)",
+            "inertiaOnCompactDirections": "(8,1,12)",
+            "inertiaOnNonCompactDirections": "(0,8,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,10,28)",
+            "inertiaOnCompactDirections": "(7,2,12)",
+            "inertiaOnNonCompactDirections": "(0,8,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,7,28)",
+            "inertiaOnCompactDirections": "(2,7,12)",
+            "inertiaOnNonCompactDirections": "(8,0,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,8,28)",
+            "inertiaOnCompactDirections": "(1,8,12)",
+            "inertiaOnNonCompactDirections": "(8,0,16)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(3,1)",
+        "type": "elliptic",
+        "k": 4,
+        "stabiliserDimension": 17,
+        "stabiliserCompactDimension": 11,
+        "derivedDimension": 15,
+        "centreDimension": 2,
+        "stabiliserAlgebra": "u(3,1)\u002Bso(2)",
+        "orbitDimension": 28,
+        "existenceCondition": "mu2/(8a\u002Bb) \u003E 0, theta^2 = mu2/(2(8a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(9,7,28)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,7,28)",
+            "inertiaOnCompactDirections": "(10,1,10)",
+            "inertiaOnNonCompactDirections": "(0,6,18)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,8,28)",
+            "inertiaOnCompactDirections": "(9,2,10)",
+            "inertiaOnNonCompactDirections": "(0,6,18)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,9,28)",
+            "inertiaOnCompactDirections": "(2,9,10)",
+            "inertiaOnNonCompactDirections": "(6,0,18)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,10,28)",
+            "inertiaOnCompactDirections": "(1,10,10)",
+            "inertiaOnNonCompactDirections": "(6,0,18)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "E(3,2)",
+        "type": "elliptic",
+        "k": 5,
+        "stabiliserDimension": 25,
+        "stabiliserCompactDimension": 13,
+        "derivedDimension": 24,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "u(3,2)",
+        "orbitDimension": 20,
+        "existenceCondition": "mu2/(10a\u002Bb) \u003E 0, theta^2 = mu2/(2(10a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(12,12,20)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "10a\u002Bb \u003E 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(13,12,20)",
+            "inertiaOnCompactDirections": "(13,0,8)",
+            "inertiaOnNonCompactDirections": "(0,12,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": true,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "10a\u002Bb \u003C 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(12,13,20)",
+            "inertiaOnCompactDirections": "(12,1,8)",
+            "inertiaOnNonCompactDirections": "(0,12,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "10a\u002Bb \u003E 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(13,12,20)",
+            "inertiaOnCompactDirections": "(1,12,8)",
+            "inertiaOnNonCompactDirections": "(12,0,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "10a\u002Bb \u003C 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(12,13,20)",
+            "inertiaOnCompactDirections": "(0,13,8)",
+            "inertiaOnNonCompactDirections": "(12,0,12)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -5 mu2^2 / (2(10a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": true
+      },
+      {
+        "label": "H(1)",
+        "type": "hyperbolic",
+        "k": 1,
+        "stabiliserDimension": 29,
+        "stabiliserCompactDimension": 13,
+        "derivedDimension": 28,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "gl(1,R)\u002Bso(5,3)",
+        "orbitDimension": 16,
+        "existenceCondition": "mu2/(2a\u002Bb) \u003C 0, lambda^2 = -mu2/(2(2a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(13,15,16)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(14,15,16)",
+            "inertiaOnCompactDirections": "(13,0,8)",
+            "inertiaOnNonCompactDirections": "(1,15,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(13,16,16)",
+            "inertiaOnCompactDirections": "(13,0,8)",
+            "inertiaOnNonCompactDirections": "(0,16,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": true,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "2a\u002Bb \u003E 0",
+            "samples": 3,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(16,13,16)",
+            "inertiaOnCompactDirections": "(0,13,8)",
+            "inertiaOnNonCompactDirections": "(16,0,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "2a\u002Bb \u003C 0",
+            "samples": 9,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(15,14,16)",
+            "inertiaOnCompactDirections": "(0,13,8)",
+            "inertiaOnNonCompactDirections": "(15,1,8)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -1 mu2^2 / (2(2a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": true
+      },
+      {
+        "label": "H(2)",
+        "type": "hyperbolic",
+        "k": 2,
+        "stabiliserDimension": 19,
+        "stabiliserCompactDimension": 8,
+        "derivedDimension": 18,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "gl(2,R)\u002Bso(4,2)",
+        "orbitDimension": 26,
+        "existenceCondition": "mu2/(4a\u002Bb) \u003C 0, lambda^2 = -mu2/(2(4a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(9,9,26)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,9,26)",
+            "inertiaOnCompactDirections": "(7,1,13)",
+            "inertiaOnNonCompactDirections": "(3,8,13)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,10,26)",
+            "inertiaOnCompactDirections": "(7,1,13)",
+            "inertiaOnNonCompactDirections": "(2,9,13)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "4a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,9,26)",
+            "inertiaOnCompactDirections": "(1,7,13)",
+            "inertiaOnNonCompactDirections": "(9,2,13)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "4a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,10,26)",
+            "inertiaOnCompactDirections": "(1,7,13)",
+            "inertiaOnNonCompactDirections": "(8,3,13)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -2 mu2^2 / (2(4a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "H(3)",
+        "type": "hyperbolic",
+        "k": 3,
+        "stabiliserDimension": 15,
+        "stabiliserCompactDimension": 6,
+        "derivedDimension": 14,
+        "centreDimension": 1,
+        "stabiliserAlgebra": "gl(3,R)\u002Bso(3,1)",
+        "orbitDimension": 30,
+        "existenceCondition": "mu2/(6a\u002Bb) \u003C 0, lambda^2 = -mu2/(2(6a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(8,6,30)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(9,6,30)",
+            "inertiaOnCompactDirections": "(3,3,15)",
+            "inertiaOnNonCompactDirections": "(6,3,15)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(8,7,30)",
+            "inertiaOnCompactDirections": "(3,3,15)",
+            "inertiaOnNonCompactDirections": "(5,4,15)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "6a\u002Bb \u003E 0",
+            "samples": 4,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,8,30)",
+            "inertiaOnCompactDirections": "(3,3,15)",
+            "inertiaOnNonCompactDirections": "(4,5,15)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "6a\u002Bb \u003C 0",
+            "samples": 8,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(6,9,30)",
+            "inertiaOnCompactDirections": "(3,3,15)",
+            "inertiaOnNonCompactDirections": "(3,6,15)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -3 mu2^2 / (2(6a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      },
+      {
+        "label": "H(4)",
+        "type": "hyperbolic",
+        "k": 4,
+        "stabiliserDimension": 17,
+        "stabiliserCompactDimension": 7,
+        "derivedDimension": 15,
+        "centreDimension": 2,
+        "stabiliserAlgebra": "gl(4,R)\u002Bso(2)",
+        "orbitDimension": 28,
+        "existenceCondition": "mu2/(8a\u002Bb) \u003C 0, lambda^2 = -mu2/(2(8a\u002Bb))",
+        "hyperplaneInertiaForPositiveB": "(10,6,28)",
+        "radialDecouples": true,
+        "regions": [
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(11,6,28)",
+            "inertiaOnCompactDirections": "(1,6,14)",
+            "inertiaOnNonCompactDirections": "(10,0,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003E0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(10,7,28)",
+            "inertiaOnCompactDirections": "(1,6,14)",
+            "inertiaOnNonCompactDirections": "(9,1,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003C0",
+            "condition": "8a\u002Bb \u003E 0",
+            "samples": 5,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(7,10,28)",
+            "inertiaOnCompactDirections": "(6,1,14)",
+            "inertiaOnNonCompactDirections": "(1,9,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          },
+          {
+            "signB": "b\u003C0",
+            "signMu2": "mu2\u003E0",
+            "condition": "8a\u002Bb \u003C 0",
+            "samples": 7,
+            "uniformAcrossSamples": true,
+            "hessianInertia": "(6,11,28)",
+            "inertiaOnCompactDirections": "(6,1,14)",
+            "inertiaOnNonCompactDirections": "(0,10,14)",
+            "strictLocalMinimumModuloGroup": false,
+            "tachyonFreeRelativeToInvariantKineticForm": false,
+            "criticalValueFormula": "V = -4 mu2^2 / (2(8a\u002Bb))"
+          }
+        ],
+        "everLocalMinimum": false,
+        "everGhostRelativeTachyonFree": false
+      }
+    ],
+    "b2So64Summary": {
+      "criticalOrbitTypes": 15,
+      "localMinimaModuloGroup": [],
+      "zeroFieldHessian": "2 mu2 tr(X^2): indefinite (21 compact directions of one sign, 24 non-compact of the other) for either sign of mu2",
+      "unboundedBelow": "for every (a, b != 0, mu2)",
+      "tachyonFreeRelativeToInvariantKineticForm": [
+        {
+          "orbit": "E(0,1)",
+          "stabiliser": "u(1)\u002Bso(6,2)",
+          "regions": [
+            "b\u003C0,mu2\u003E0,2a\u002Bb \u003E 0"
+          ]
+        },
+        {
+          "orbit": "E(1,0)",
+          "stabiliser": "u(1)\u002Bso(4,4)",
+          "regions": [
+            "b\u003C0,mu2\u003E0,2a\u002Bb \u003E 0"
+          ]
+        },
+        {
+          "orbit": "E(3,2)",
+          "stabiliser": "u(3,2)",
+          "regions": [
+            "b\u003E0,mu2\u003E0,10a\u002Bb \u003E 0"
+          ]
+        },
+        {
+          "orbit": "H(1)",
+          "stabiliser": "gl(1,R)\u002Bso(5,3)",
+          "regions": [
+            "b\u003E0,mu2\u003E0,2a\u002Bb \u003C 0"
+          ]
+        }
+      ],
+      "reading": "As a function, V has no local minimum on so(6,4) at all. Relative to the invariant kinetic form -tr((dPhi)^2), which is negative on the 24 non-compact directions, the E(3,2) orbit has mass-squared of one sign on all 25 transverse directions exactly when b\u003E0 and mu2\u003E0 (the same sign region in which u(5) is the minimum for compact so(10)), but 12 of those directions (plus 12 of the 20 orbit directions) carry negative kinetic norm, and the energy is unbounded below."
+    },
+    "b2Input2Alignment": {
+      "automatic": false,
+      "everyCriticalJIsElliptic": "yes (proved: each J lies in some maximal compact subalgebra), but not in a given one",
+      "orbitDimension": 20,
+      "splitSubfamilyDimension": 8,
+      "misalignmentDirections": 12,
+      "crossInvariant": "f(J) = tr(J theta(J)) \u003C= -10 with equality iff J is split (proved: f = -10 - 2 tr(J_p^2), tr(J_p^2) \u003E= 0); second variation inertia (0,12,8)",
+      "consequence": "A coupling -c tr(Phi theta(Phi)) with c \u003E 0 between the J order parameter and whatever supplies theta aligns them at quadratic order (12 transverse directions lifted with one sign as a function); with c \u003C 0 it drives J away from every split configuration without bound. The sign of c is an input."
+    },
+    "b3InvariantVectorTable": [
+      {
+        "representation": "10 (vector, Lambda^1)",
+        "occursAmongDraftBosons": "yes: Lorentz-scalar degree-1 Clifford elements along the normal directions (and degree 4\u002B1 with the tangent volume) lie in ad; recalled from phase630 (every form degree occurs once in u(64,64))",
+        "so(6)\u002Bso(4)": 0,
+        "u(3,2)": 0,
+        "su(3,2)": 0,
+        "su(3)\u002Bsu(2)": 0,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 0,
+        "SM \u002B J-u(1)": 0,
+        "su(3)\u002Bu(1)_Q": 2,
+        "smInvariantButNotJInvariant": 0,
+        "removesExactlyTheJU1": false,
+        "electroweakTypeVectors": 2,
+        "countUnit": "real dimension"
+      },
+      {
+        "representation": "16 (half-spinor, complex)",
+        "occursAmongDraftBosons": "no: spinor representations do not occur among the bosons; only as a fermion, or through a fermion bilinear (16 x 16 contains 10, 120, 126-type)",
+        "so(6)\u002Bso(4)": 0,
+        "u(3,2)": 0,
+        "su(3,2)": 1,
+        "su(3)\u002Bsu(2)": 2,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 1,
+        "SM \u002B J-u(1)": 0,
+        "su(3)\u002Bu(1)_Q": 2,
+        "smInvariantButNotJInvariant": 1,
+        "removesExactlyTheJU1": true,
+        "electroweakTypeVectors": 1,
+        "countUnit": "complex dimension"
+      },
+      {
+        "representation": "45 (adjoint, Lambda^2)",
+        "occursAmongDraftBosons": "yes: Lorentz-scalar degree-2 Clifford elements along the normal directions (and degree 4\u002B2 with the tangent volume) lie in ad; recalled from phase630 (every form degree occurs once in u(64,64))",
+        "so(6)\u002Bso(4)": 0,
+        "u(3,2)": 1,
+        "su(3,2)": 1,
+        "su(3)\u002Bsu(2)": 4,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 2,
+        "SM \u002B J-u(1)": 2,
+        "su(3)\u002Bu(1)_Q": 3,
+        "smInvariantButNotJInvariant": 0,
+        "removesExactlyTheJU1": false,
+        "electroweakTypeVectors": 1,
+        "countUnit": "real dimension"
+      },
+      {
+        "representation": "54 (symmetric traceless)",
+        "occursAmongDraftBosons": "no: not a Lambda^k; Sym^2_0 of the normal 10 is not a constituent of the Clifford algebra viewed as the sum of Lambda^k of the normal 10 (inferred)",
+        "so(6)\u002Bso(4)": 1,
+        "u(3,2)": 0,
+        "su(3,2)": 0,
+        "su(3)\u002Bsu(2)": 1,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 1,
+        "SM \u002B J-u(1)": 1,
+        "su(3)\u002Bu(1)_Q": 4,
+        "smInvariantButNotJInvariant": 0,
+        "removesExactlyTheJU1": false,
+        "electroweakTypeVectors": 3,
+        "countUnit": "real dimension"
+      },
+      {
+        "representation": "120 (Lambda^3)",
+        "occursAmongDraftBosons": "yes: Lorentz-scalar degree-3 Clifford elements along the normal directions (and degree 4\u002B3 with the tangent volume) lie in ad; recalled from phase630 (every form degree occurs once in u(64,64))",
+        "so(6)\u002Bso(4)": 0,
+        "u(3,2)": 0,
+        "su(3,2)": 0,
+        "su(3)\u002Bsu(2)": 2,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 0,
+        "SM \u002B J-u(1)": 0,
+        "su(3)\u002Bu(1)_Q": 4,
+        "smInvariantButNotJInvariant": 0,
+        "removesExactlyTheJU1": false,
+        "electroweakTypeVectors": 4,
+        "countUnit": "real dimension"
+      },
+      {
+        "representation": "210 (Lambda^4)",
+        "occursAmongDraftBosons": "yes: Lorentz-scalar degree-4 Clifford elements along the normal directions (and degree 4\u002B4 with the tangent volume) lie in ad; recalled from phase630 (every form degree occurs once in u(64,64))",
+        "so(6)\u002Bso(4)": 1,
+        "u(3,2)": 1,
+        "su(3,2)": 1,
+        "su(3)\u002Bsu(2)": 5,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 3,
+        "SM \u002B J-u(1)": 3,
+        "su(3)\u002Bu(1)_Q": 6,
+        "smInvariantButNotJInvariant": 0,
+        "removesExactlyTheJU1": false,
+        "electroweakTypeVectors": 3,
+        "countUnit": "real dimension"
+      },
+      {
+        "representation": "126 \u002B conjugate (Lambda^5, real 252)",
+        "occursAmongDraftBosons": "yes: Lorentz-scalar degree-5 Clifford elements along the normal directions (and degree 4\u002B5 with the tangent volume) lie in ad; recalled from phase630 (every form degree occurs once in u(64,64))",
+        "so(6)\u002Bso(4)": 0,
+        "u(3,2)": 0,
+        "su(3,2)": 2,
+        "su(3)\u002Bsu(2)": 6,
+        "SM = su(3)\u002Bsu(2)\u002Bu(1)_Y": 2,
+        "SM \u002B J-u(1)": 0,
+        "su(3)\u002Bu(1)_Q": 8,
+        "smInvariantButNotJInvariant": 2,
+        "removesExactlyTheJU1": true,
+        "electroweakTypeVectors": 6,
+        "countUnit": "real dimension"
+      }
+    ],
+    "b3SpinorSingletCharges": {
+      "j6": "-3/2",
+      "j4": "-1",
+      "j": "-5/2",
+      "hypercharge": "0",
+      "electricCharge": "0",
+      "stabiliserInSo64": "su(3,2), dimension 24"
+    },
+    "b3FiveFormSinglet": {
+      "smInvariantRealDimension": 2,
+      "jChargeSquared": "25",
+      "stabiliserInSo64Dimension": 24,
+      "stabiliserIsSu32": true,
+      "stabiliserInCompactDimension": 12,
+      "stabiliserInCompactIsStandardModelAlgebra": true,
+      "norm": "16",
+      "identification": "the real part of a complex volume form Omega in Lambda^(5,0) of C^(3,2): exactly the object the draft\u0027s section 11.4 names (\u0027privileging a complex volume form\u0027)",
+      "note": "Since the centraliser of su(3,2) in so(6,4) is the line of J, a five-form of this orbit type determines J up to sign: one order parameter supplies inputs 1 and 3 together."
+    },
+    "b4BreakingRequirements": [
+      {
+        "breaking": "so(6,4) -\u003E so(6)\u002Bso(4) (maximal compact)",
+        "representationsWithInvariantVector": "54 (traceless symmetric, 1) and Lambda^4 = 210 (1; equivalently Lambda^6); none in 10, 16, 45, 120, Lambda^5",
+        "presentInDraftBosons": "Lambda^4/Lambda^6 of the normal 10: yes (form degrees); 54: no",
+        "solved": false,
+        "note": "the order parameter must sit on the orbit of the volume form of a negative-definite 4-plane (a decomposable, timelike-type four-form); whether any potential prefers that orbit was not studied"
+      },
+      {
+        "breaking": "su(2)\u002Bu(1)_Y -\u003E u(1)_Q (electroweak type)",
+        "representationsWithInvariantVector": "10 (2 real), 16 (1 complex), 45 (1), 54 (3), 120 (4), 210 (3), Lambda^5 (6)",
+        "presentInDraftBosons": "10 = Lambda^1 of the normal directions: yes",
+        "solved": false,
+        "note": "the doublet direction in the 10 lies in the negative 4; not studied dynamically"
+      }
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 1.2
+}

@@ -100,7 +100,10 @@ back, NO new phase directory may be created outside this table.
 | 634 | Fourteen-dimensional anomaly polynomial audit | DONE 2026-12-09: non-chiral reading vanishes; chiral readings non-zero and not factorizable; formal only in split signature. |
 | 635 | Effective chirality coupling classification audit | DONE 2026-12-09: decoupling of the halves is coherent but the unpaired spectrum is never net-chiral under any listed symmetry. |
 | 636 | Indefinite form quadratic action inertia audit | DONE 2026-12-09: wrong-sign on-shell principal-symbol modes in every reading; compact restriction is not a consistent truncation. |
-| 636+ | Unassigned - extend this registry before use | - |
+| 637 | Frame-dependent first-order action completion | DONE 2026-12-09 (completion study): reproduces gravity exactly; gives the internal gauge fields no dynamics. |
+| 638 | Four-dimensional chiral content completion search | DONE 2026-12-09 (completion study): every selection anomaly-free in 4D; three families only by splitting an irreducible piece; invariant fermion kinetic form indefinite. |
+| 639 | Complex structure order-parameter completion search | DONE 2026-12-09 (completion study): a five-form supplies two of three inputs; adjoint potential has no minimum and is unbounded below. |
+| 639+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

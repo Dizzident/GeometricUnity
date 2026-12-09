@@ -1,0 +1,1044 @@
+{
+  "phaseId": "phase637-frame-dependent-first-order-action-completion",
+  "terminalStatus": "completion-study-complete-spin-invariant-frame-completion-gives-gravity-only-no-internal-dynamics",
+  "checksPassed": 25,
+  "checksTotal": 25,
+  "promotedPhysicalMassClaimCount": 0,
+  "nature": "A construction of this repository in the spirit of the April 2021 draft (dynamical frame doing the curvature contraction, on 4D spacetime). It is NOT the draft\u0027s theory and makes no claim about measured quantities.",
+  "checks": [
+    {
+      "checkId": "fast-blade-sign-matches-phase632",
+      "passed": true,
+      "detail": "2004352 blade pairs (all of Cl(1,3), Cl(3,3); 2,000,000 seeded pairs of Cl(7,7)) agree with Phase632 Geo.BladeSign"
+    },
+    {
+      "checkId": "real-form-closed-under-commutator",
+      "passed": true,
+      "detail": "for all 268439808 ordered blade pairs of Cl(1,3), Cl(3,3), Cl(7,7): [f_I, f_J] is 0 or \u002B-2 f_(I xor J) (real structure constants: span_R f is a real Lie algebra, u(2,2)/u(4,4)/u(64,64)), and the parity rule used for commutation is exact"
+    },
+    {
+      "checkId": "control-ec-connection-equation-algebraic-unique",
+      "passed": true,
+      "detail": "Cl(1,3), S = Int eps tr(Gamma theta theta F), g = spin(1,3) (6), theta in degree 1 (4): the connection perturbation enters only through the constant form Q (no derivative of a multiplies a); rank Q = 24 of 24, inertia (12,12,0): Q a = -C(d) h has exactly one solution (the torsion-free connection of the frame perturbation)"
+    },
+    {
+      "checkId": "control-ec-eliminated-form-is-fierz-pauli",
+      "passed": true,
+      "detail": "after eliminating the connection, M(k) = -C(k)^T Q^-1 C(k) on the symmetric part of h equals 2 x (Phase636 Fierz-Pauli symbol form) entry by entry (800 entries over 8 covectors, rational arithmetic), and M(k) annihilates all 6 antisymmetric (local-Lorentz) directions for every tested k"
+    },
+    {
+      "checkId": "control-ec-residue-criterion-gravity-verdict",
+      "passed": true,
+      "detail": "Phase636 residue criterion: first-order pencil [[Q,C],[C^T,0]] gives residue (2,0,10) on a kernel of dimension 12 at the null covector (1,1,0,0) and (2,0,10) at (5,3,4,0); the eliminated form gives (2,0,10) on a kernel of 12: definite, 2 modes. Off shell M is indefinite: timelike (5,1,10), spacelike (3,3,10), null (3,1,12) (16 frame components; 6 Lorentz \u002B 4 diffeomorphism directions in the generic kernel)"
+    },
+    {
+      "checkId": "control-ec-helmholtz-conditions-hold",
+      "passed": true,
+      "detail": "joint Euler-Lagrange system (E_theta, E_A) written out independently of the action, at a seeded generic integer jet with 40 field components: Helmholtz violations 0 \u002B 0 of 4880 entries (exact derivatives). Negative control (theta-equations multiplied by 2): 216 \u002B 486 violations. The frame-dependent system is variational by construction, in contrast to the fixed-operator equation of Phase596"
+    },
+    {
+      "checkId": "control-el-expressions-reproduce-quadratic-model",
+      "passed": true,
+      "detail": "linearising the independently coded Euler-Lagrange expressions at theta = dx^mu gamma_mu, A = 0 reproduces Q and c^rho of the quadratic-model builder: 3648 entries compared, 0 mismatches; the background solves the equations"
+    },
+    {
+      "checkId": "control-pencil-criterion-first-order-yang-mills",
+      "passed": true,
+      "detail": "the same pencil criterion applied to first-order Yang-Mills (L = s b.b \u002B b.dA): one compact generator (2,0,1) on a kernel of 3 (Phase636 second-order control: (0,2,1) on 3); three compact (6,0,3); one compact \u002B two non-compact (2,4,3) (Phase636: (4,2,3) up to overall sign)"
+    },
+    {
+      "checkId": "control-ec-plus-holst-same-reduced-form",
+      "passed": true,
+      "detail": "adding beta x tr(theta theta F) (Holst-type, no insertion) for beta = 1, 3: Q stays invertible and the eliminated form is the same multiple of Fierz-Pauli (2, 2 vs 2); the Holst-type term does not change the reduced quadratic action (real beta)"
+    },
+    {
+      "checkId": "control-ec-linearised-gauge-invariance",
+      "passed": true,
+      "detail": "H(k) annihilates the 6 local-Lorentz vectors (a = k lambda, h = -[gamma, lambda]) and the 4 diffeomorphism vectors (h_mu = k_mu xi) at 4 covectors; violations 0, 0 (opposite sign convention: 6 violations)"
+    },
+    {
+      "checkId": "family-spin-degree1-only-holst-type-invariant",
+      "passed": true,
+      "detail": "theta in degree 1, g = spin: in Cl(3,3) and Cl(7,7) every insertion of the full volume element Omega vanishes identically and exactly one form (tr(theta theta F), Holst-type) is spin-invariant; tr(Gamma_T theta theta F) is non-zero but invariant only under spin(T)\u002Bspin(N) (explicit witness for a mixed generator). In Cl(1,3), where Gamma_T = Omega, there are 2 invariant forms (Einstein-Cartan and Holst)"
+    },
+    {
+      "checkId": "family-unitary-only-unit-insertion-invariant",
+      "passed": true,
+      "detail": "g = W = u (all degrees): tr(theta theta F) is real on the real form and invariant; every member with an insertion (Omega, Gamma_T, Gamma_N at any position) has an explicit non-invariance witness: exactly one invariant member"
+    },
+    {
+      "checkId": "el-expressions-reproduce-quadratic-model-analogue",
+      "passed": true,
+      "detail": "Cl(3,3): Q and c^rho of the builder equal the linearisation of the independently coded Euler-Lagrange expressions for [Cl(3,3)|E\u002BH|spin|V, Cl(3,3)|Om\u002BH|spin|V\u002BVd@dual, Cl(3,3)|H|u|u, Cl(3,3)|Om\u002BH|even|odd@dual] (plain and dual-frame backgrounds): 447520 entries, 0 mismatches; each background solves the equations"
+    },
+    {
+      "checkId": "members-linearised-gauge-invariance-as-classified",
+      "passed": true,
+      "detail": "for every analysed member of the bilinear family (38 cases) the pencil annihilates all gauge vectors of g and the 4 diffeomorphism vectors exactly when the member is classified invariant; the members with Gamma_T and the full spin connection fail only on mixed tangent-normal generators (as expected for a gauge-fixed order parameter). Failures: []"
+    },
+    {
+      "checkId": "residue-independent-of-null-covector",
+      "passed": true,
+      "detail": "residue inertia at the null covectors (1,1,0,0) and (5,3,4,0) agree for every member"
+    },
+    {
+      "checkId": "einstein-reduction-E-members",
+      "passed": true,
+      "detail": "members with the tangent volume element (reduced algebra, or full spin algebra with Gamma_T fixed): on configurations pulled back from a 4D metric the connection equations hold iff the torsion vanishes (rank 24 of 24), all normal/mixed/internal components of the equations vanish identically, and the frame equation equals a non-zero constant times det(e) x Einstein tensor (also for a generic curvature): exactly the vacuum Einstein equation"
+    },
+    {
+      "checkId": "einstein-reduction-H-degree1-is-empty",
+      "passed": true,
+      "detail": "the spin-invariant Holst-type member with theta in degree 1: torsion is still forced to vanish (rank 24), but on torsion-free metric configurations the frame equation vanishes identically (algebraic Bianchi identity): no equation on the metric at all"
+    },
+    {
+      "checkId": "einstein-reduction-unit-insertion-members-empty",
+      "passed": true,
+      "detail": "every member with the unit insertion (W = degree 1 \u002B 3 with spin; g = W = degree 1 \u002B 2; g = W = u): on metric configurations torsion is forced to vanish (rank 24) and then ALL frame equations vanish identically, including the degree-3 component: no equation on the metric. (A mid-run conjecture that the degree-3 component would impose the Einstein equation was wrong: the wedge antisymmetrises, and [gamma_mu, Gamma gamma_a] has degree 4, not 2.)"
+    },
+    {
+      "checkId": "einstein-reduction-Omega-dual-frame-members",
+      "passed": true,
+      "detail": "members tr(Omega theta theta F) with theta in degree 1 \u002B degree (n-3) (spin-invariant; also invariant under the even part of u with theta odd): on configurations theta = (1 \u002B phase Gamma_N) e^a gamma_a pulled back from a 4D metric, torsion is forced to vanish (rank 24), the degree-1 and the dual-frame components of the frame equation each equal a non-zero constant times det(e) x Einstein tensor (also for generic curvature), and every other component vanishes: exactly the vacuum Einstein equation. Without the dual-frame part (plain theta = e) the same action imposes nothing (torsion map rank 0)"
+    },
+    {
+      "checkId": "ff-term-internal-signs",
+      "passed": true,
+      "detail": "internal spin(6,4): 21 compact generators (trace form \u002B) and 24 non-compact (-); the frame-twisted form gives the same signs; tr(Omega/Gamma_T/Gamma_N X Y) vanishes on it; the space of spin(6,4)-invariant symmetric forms on spin(6,4) is 1-dimensional (spin(1,3): 2; spin(7,7): 1; spin(7,7) under spin(1,3)\u002Bspin(6,4): 4), so every invariant F^F term gives the compact and non-compact internal parts opposite signs: Yang-Mills residue (48,42,45) (42 wrong-sign under the best overall sign). With a Cartan-involution twist (extra structure) the residue is (0,90,45): both parts get the same sign, none is removed"
+    },
+    {
+      "checkId": "gu-E-reduced-algebra-is-gravity-plus-nothing",
+      "passed": true,
+      "detail": "Cl(7,7), E term, g = spin(1,3)\u002Bspin(6,4), theta in R^(7,7): 24 spin(1,3) components determined, 180 internal components drop out, 40 tangent-normal frame components absent, residue (2,0,230): linearised gravity and nothing else"
+    },
+    {
+      "checkId": "gu-H-spin-invariant-member-has-no-dynamics",
+      "passed": true,
+      "detail": "Cl(7,7), unique spin(7,7)-invariant member: residue (0,0,336); connection: 84 determined, 280 drop out, 0 multipliers; frame components absent from the quadratic action: 0 of 56; generic kernel 336 of 420"
+    },
+    {
+      "checkId": "gu-Omega-dual-frame-spin77-invariant-member-is-gravity-only",
+      "passed": true,
+      "detail": "Cl(7,7), S = Int eps Re(-i tr(Omega theta theta F)), g = spin(7,7) (91), theta in degree 1 \u002B degree 11 (378), background theta = dx^mu (gamma_mu \u002B f_(N u mu)): all 91 gauge generators (including the 40 mixed ones) and 4 diffeomorphisms annihilated; 24 spin(1,3) \u002B 160 mixed connection components determined, 180 internal spin(6,4) components are Lagrange multipliers (algebraic constraints on degree-11 frame components, no kinetic term); frame components absent from the quadratic action 986 of 1512; residue (0,2,1336): definite, 2 modes (linearised gravity), nothing else propagates"
+    },
+    {
+      "checkId": "gu-even-unitary-extension-is-indefinite",
+      "passed": true,
+      "detail": "Cl(7,7), same term with g = even part of u(64,64) (8192) and theta in the odd part (8192): invariant (0 violations over 8192 generators), residue (2304,2304,31744): wrong-sign simple roots return as soon as the connection leaves spin(7,7)"
+    },
+    {
+      "checkId": "palatini-hand-linearisation-validated-gravity-only",
+      "passed": true,
+      "detail": "hand-linearised non-polynomial Palatini action e E E F with the full spin(7,7) connection: with the one free constant fixed by a single mixed generator the model is annihilated by all 91 gauge generators and the diffeomorphisms; residue (2,0,230): gravity only; the 40 tangent-normal frame components enter the quadratic action but only as pure gauge (generic kernel 230)"
+    }
+  ],
+  "memberVerdicts": [
+    {
+      "id": "Cl(1,3)|E|spin|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        10
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 24,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 16,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 10,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(1,3)|H|spin|V",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        16
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 24,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 16,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 16,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(1,3)|E\u002BH|spin|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        10
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 24,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 16,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 10,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(1,3)|H|spin|V13",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        32
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 24,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 32,
+      "frameComponentsAbsentFromQuadraticAction": 16,
+      "genericKernel": 32,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(1,3)|H|d12|d12",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        32
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 40,
+      "determinedAuxiliary": 30,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 10,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 40,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 32,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(1,3)|H|u|u",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        68
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 64,
+      "determinedAuxiliary": 36,
+      "dropOutEntirely": 14,
+      "lagrangeMultipliers": 14,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 64,
+      "frameComponentsAbsentFromQuadraticAction": 14,
+      "genericKernel": 68,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|E|spinTN|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        22
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 28,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 8,
+      "genericKernel": 22,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|E|spin|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        22
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 8,
+      "genericKernel": 22,
+      "gaugeGeneratorsViolatingInvariance": 8,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(3,3)|H|spinTN|V",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        28
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 28,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 8,
+      "genericKernel": 28,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|H|spin|V",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        48
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 36,
+      "dropOutEntirely": 24,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 48,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|E\u002BH|spinTN|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        22
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 28,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 8,
+      "genericKernel": 22,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|E\u002BH|spin|V",
+      "verdict": "indefinite on shell: residue (2,4), 2 wrong-sign under the best overall sign",
+      "residue": [
+        2,
+        4,
+        16
+      ],
+      "simpleRoots": 6,
+      "wrongSignUnderBestOverallSign": 2,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 16,
+      "gaugeGeneratorsViolatingInvariance": 8,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(3,3)|E\u002B2H|spin|V",
+      "verdict": "indefinite on shell: residue (2,4), 2 wrong-sign under the best overall sign",
+      "residue": [
+        2,
+        4,
+        16
+      ],
+      "simpleRoots": 6,
+      "wrongSignUnderBestOverallSign": 2,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 16,
+      "gaugeGeneratorsViolatingInvariance": 8,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(3,3)|E-H|spin|V",
+      "verdict": "indefinite on shell: residue (2,4), 2 wrong-sign under the best overall sign",
+      "residue": [
+        2,
+        4,
+        16
+      ],
+      "simpleRoots": 6,
+      "wrongSignUnderBestOverallSign": 2,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 16,
+      "gaugeGeneratorsViolatingInvariance": 8,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(3,3)|H|spin|V13",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        128
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 36,
+      "dropOutEntirely": 24,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 104,
+      "frameComponentsAbsentFromQuadraticAction": 80,
+      "genericKernel": 128,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|H|d12|d12",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        96
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 84,
+      "determinedAuxiliary": 42,
+      "dropOutEntirely": 24,
+      "lagrangeMultipliers": 18,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 84,
+      "frameComponentsAbsentFromQuadraticAction": 24,
+      "genericKernel": 96,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|H|u|u",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        272
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 256,
+      "determinedAuxiliary": 144,
+      "dropOutEntirely": 56,
+      "lagrangeMultipliers": 56,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 256,
+      "frameComponentsAbsentFromQuadraticAction": 56,
+      "genericKernel": 272,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|Om|spin|V\u002BVd@plain",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        86
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 0,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 60,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 104,
+      "frameComponentsAbsentFromQuadraticAction": 34,
+      "genericKernel": 86,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|Om|spin|V\u002BVd@dual",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        0,
+        2,
+        80
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 4,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 104,
+      "frameComponentsAbsentFromQuadraticAction": 34,
+      "genericKernel": 80,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|Om\u002BH|spin|V\u002BVd@dual",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        0,
+        2,
+        80
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 4,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 104,
+      "frameComponentsAbsentFromQuadraticAction": 34,
+      "genericKernel": 80,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|Om|even|odd@dual",
+      "verdict": "indefinite on shell: residue (8,10), 8 wrong-sign under the best overall sign",
+      "residue": [
+        8,
+        10,
+        124
+      ],
+      "simpleRoots": 18,
+      "wrongSignUnderBestOverallSign": 8,
+      "connectionComponents": 128,
+      "determinedAuxiliary": 88,
+      "dropOutEntirely": 36,
+      "lagrangeMultipliers": 4,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 128,
+      "frameComponentsAbsentFromQuadraticAction": 42,
+      "genericKernel": 124,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|Om\u002BH|even|odd@dual",
+      "verdict": "indefinite on shell: residue (8,10), 8 wrong-sign under the best overall sign",
+      "residue": [
+        8,
+        10,
+        124
+      ],
+      "simpleRoots": 18,
+      "wrongSignUnderBestOverallSign": 8,
+      "connectionComponents": 128,
+      "determinedAuxiliary": 88,
+      "dropOutEntirely": 36,
+      "lagrangeMultipliers": 4,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 128,
+      "frameComponentsAbsentFromQuadraticAction": 42,
+      "genericKernel": 124,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(3,3)|Pal|spin|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        22
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 60,
+      "determinedAuxiliary": 56,
+      "dropOutEntirely": 4,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 24,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 22,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|E|spinTN|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        230
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 204,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 40,
+      "genericKernel": 230,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|E|spin|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        230
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 40,
+      "genericKernel": 230,
+      "gaugeGeneratorsViolatingInvariance": 40,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(7,7)|H|spinTN|V",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        236
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 204,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 40,
+      "genericKernel": 236,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|H|spin|V",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        336
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 84,
+      "dropOutEntirely": 280,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 336,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|E\u002BH|spinTN|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        230
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 204,
+      "determinedAuxiliary": 24,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 40,
+      "genericKernel": 230,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|E\u002BH|spin|V",
+      "verdict": "indefinite on shell: residue (10,12), 10 wrong-sign under the best overall sign",
+      "residue": [
+        10,
+        12,
+        200
+      ],
+      "simpleRoots": 22,
+      "wrongSignUnderBestOverallSign": 10,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 200,
+      "gaugeGeneratorsViolatingInvariance": 40,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(7,7)|E\u002B2H|spin|V",
+      "verdict": "indefinite on shell: residue (10,12), 10 wrong-sign under the best overall sign",
+      "residue": [
+        10,
+        12,
+        200
+      ],
+      "simpleRoots": 22,
+      "wrongSignUnderBestOverallSign": 10,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 200,
+      "gaugeGeneratorsViolatingInvariance": 40,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(7,7)|E-H|spin|V",
+      "verdict": "indefinite on shell: residue (10,12), 10 wrong-sign under the best overall sign",
+      "residue": [
+        10,
+        12,
+        200
+      ],
+      "simpleRoots": 22,
+      "wrongSignUnderBestOverallSign": 10,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 200,
+      "gaugeGeneratorsViolatingInvariance": 40,
+      "expectedInvariant": false
+    },
+    {
+      "id": "Cl(7,7)|H|spin|V13",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        1792
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 84,
+      "dropOutEntirely": 280,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 1512,
+      "frameComponentsAbsentFromQuadraticAction": 1456,
+      "genericKernel": 1792,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|H|d12|d12",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        672
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 420,
+      "determinedAuxiliary": 90,
+      "dropOutEntirely": 280,
+      "lagrangeMultipliers": 50,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 420,
+      "frameComponentsAbsentFromQuadraticAction": 280,
+      "genericKernel": 672,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|H|u|u",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        69632
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 65536,
+      "determinedAuxiliary": 36864,
+      "dropOutEntirely": 14336,
+      "lagrangeMultipliers": 14336,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 65536,
+      "frameComponentsAbsentFromQuadraticAction": 14336,
+      "genericKernel": 69632,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|Om|spin|V\u002BVd@plain",
+      "verdict": "no simple characteristic root: nothing propagates at quadratic order",
+      "residue": [
+        0,
+        0,
+        1342
+      ],
+      "simpleRoots": 0,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 0,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 364,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 1512,
+      "frameComponentsAbsentFromQuadraticAction": 986,
+      "genericKernel": 1342,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|Om|spin|V\u002BVd@dual",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        0,
+        2,
+        1336
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 180,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 1512,
+      "frameComponentsAbsentFromQuadraticAction": 986,
+      "genericKernel": 1336,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|Om\u002BH|spin|V\u002BVd@dual",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        0,
+        2,
+        1336
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 0,
+      "lagrangeMultipliers": 180,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 1512,
+      "frameComponentsAbsentFromQuadraticAction": 986,
+      "genericKernel": 1336,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|Om|even|odd@dual",
+      "verdict": "indefinite on shell: residue (2304,2304), 2304 wrong-sign under the best overall sign",
+      "residue": [
+        2304,
+        2304,
+        31744
+      ],
+      "simpleRoots": 4608,
+      "wrongSignUnderBestOverallSign": 2304,
+      "connectionComponents": 32768,
+      "determinedAuxiliary": 22528,
+      "dropOutEntirely": 9216,
+      "lagrangeMultipliers": 1024,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 32768,
+      "frameComponentsAbsentFromQuadraticAction": 10752,
+      "genericKernel": 31744,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|Om\u002BH|even|odd@dual",
+      "verdict": "indefinite on shell: residue (2304,2304), 2304 wrong-sign under the best overall sign",
+      "residue": [
+        2304,
+        2304,
+        31744
+      ],
+      "simpleRoots": 4608,
+      "wrongSignUnderBestOverallSign": 2304,
+      "connectionComponents": 32768,
+      "determinedAuxiliary": 22528,
+      "dropOutEntirely": 9216,
+      "lagrangeMultipliers": 1024,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 32768,
+      "frameComponentsAbsentFromQuadraticAction": 10752,
+      "genericKernel": 31744,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    },
+    {
+      "id": "Cl(7,7)|Pal|spin|V",
+      "verdict": "definite on shell: 2 simple roots of one sign",
+      "residue": [
+        2,
+        0,
+        230
+      ],
+      "simpleRoots": 2,
+      "wrongSignUnderBestOverallSign": 0,
+      "connectionComponents": 364,
+      "determinedAuxiliary": 184,
+      "dropOutEntirely": 180,
+      "lagrangeMultipliers": 0,
+      "connectionComponentsWithDerivativeTerms": 0,
+      "frameComponents": 56,
+      "frameComponentsAbsentFromQuadraticAction": 0,
+      "genericKernel": 230,
+      "gaugeGeneratorsViolatingInvariance": 0,
+      "expectedInvariant": true
+    }
+  ],
+  "palatiniHandModel": [
+    {
+      "algebra": "Cl(3,3)",
+      "kappa": "-4",
+      "validatedByFullLinearisedGaugeInvariance": true,
+      "residue": [
+        2,
+        0,
+        22
+      ]
+    },
+    {
+      "algebra": "Cl(7,7)",
+      "kappa": "-4",
+      "validatedByFullLinearisedGaugeInvariance": true,
+      "residue": [
+        2,
+        0,
+        230
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "prediction": "P1 control: Q invertible on 24; eliminated form = Fierz-Pauli; antisymmetric part in the kernel; residue definite rank 2; null kernel 12",
+      "outcome": "held"
+    },
+    {
+      "prediction": "P2 theta in degree 1, g = spin(p,q), p\u002Bq \u003E 4: Omega insertions vanish, the only invariant member is the Holst-type one, E invariant only under spin(T)\u002Bspin(N)",
+      "outcome": "held"
+    },
+    {
+      "prediction": "P3 g = u: W must be the whole algebra; only the unit insertion is invariant; g = degree 1\u002B2 does not preserve degree 1",
+      "outcome": "held"
+    },
+    {
+      "prediction": "P4 H with spin(7,7): 24 TT determined, mixed 60 determined \u002B 100 dropping out, 180 internal dropping out, eliminated form identically zero (residue rank 0)",
+      "outcome": "held: TT determined 24, TN determined 60 / drop 100, NN drop 180, residue (0,0,336)"
+    },
+    {
+      "prediction": "P5 E with reduced algebra = control \u002B nothing; with spin(7,7) and Gamma_T fixed the 160 mixed components are determined and normal theta drops out",
+      "outcome": "held: residue (2,0,230); mixed determined 160; normal frame absent 40"
+    },
+    {
+      "prediction": "P6 (guess) E \u002B beta H with spin(7,7), Gamma_T fixed: tangent-normal frame components become Maxwell-like with signs following the (6,4) normal metric, residue (2\u002B12, 8) or (2\u002B8, 12) up to sign pattern; with the reduced algebra just gravity",
+      "outcome": "held: E\u002BH spin(7,7) residue (10,12,200), E\u002B2H (10,12,200), E-H (10,12,200); reduced algebra (2,0,230)"
+    },
+    {
+      "prediction": "P7 (guess, low) g = W = u(64,64): residue rank 0, many Lagrange multipliers",
+      "outcome": "held: residue (0,0,69632), multipliers 14336, determined 36864, drop out 14336"
+    },
+    {
+      "prediction": "P8 on metric configurations E gives exactly vacuum Einstein, H gives no metric equation; cosmological term only with Gamma_T",
+      "outcome": "held for theta in degree 1 (cosmological table in output). Not covered by the prediction: with theta in degree 1 \u002B degree 11 and the dual-frame background, tr(Omega theta theta F) and tr(Omega theta^4) are spin(7,7)-invariant and non-zero (see notAnticipatedBeforeRun)"
+    },
+    {
+      "prediction": "P9 F^F term: compact 21 / non-compact 24 internal generators get opposite signs under every invariant form (1-dimensional space); a Cartan involution makes both positive",
+      "outcome": "held"
+    }
+  ],
+  "notAnticipatedBeforeRun": [
+    "A spin(7,7)-invariant polynomial member with Einstein reduction exists: tr(Omega theta theta F) with theta in degree 1 \u002B degree 11 and a background whose degree-11 part carries the normal volume element (found only after a wrong mid-run conjecture about the degree-3 component failed its check; no prediction was recorded for it).",
+    "With g enlarged to the even part of u(64,64) that member is still invariant but its residue is indefinite (2304, 2304).",
+    "In the spin-invariant member the 180 internal spin(6,4) connection components are Lagrange multipliers rather than dropping out (P4/P5 expected them to drop out, which holds only for theta in degree 1)."
+  ],
+  "elapsedSeconds": 16.6433874,
+  "peakWorkingSetMb": 374.32421875
+}

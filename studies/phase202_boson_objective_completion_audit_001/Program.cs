@@ -55,6 +55,9 @@ const string Phase633Path = "studies/phase633_draft_standard_model_group_interse
 const string Phase634Path = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635Path = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
+const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
+const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
 const string Phase251Path = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit_summary.json";
 const string Phase252Path = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit_summary.json";
 const string Phase253Path = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan_summary.json";
@@ -477,6 +480,9 @@ using var phase633 = File.Exists(Phase633Path) ? JsonDocument.Parse(File.ReadAll
 using var phase634 = File.Exists(Phase634Path) ? JsonDocument.Parse(File.ReadAllText(Phase634Path)) : null;
 using var phase635 = File.Exists(Phase635Path) ? JsonDocument.Parse(File.ReadAllText(Phase635Path)) : null;
 using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAllText(Phase636Path)) : null;
+using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
+using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
+using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
 using var phase251 = File.Exists(Phase251Path) ? JsonDocument.Parse(File.ReadAllText(Phase251Path)) : null;
 using var phase252 = File.Exists(Phase252Path) ? JsonDocument.Parse(File.ReadAllText(Phase252Path)) : null;
 using var phase253 = File.Exists(Phase253Path) ? JsonDocument.Parse(File.ReadAllText(Phase253Path)) : null;
@@ -1053,6 +1059,24 @@ var indefiniteFormQuadraticActionInertiaAuditPassed = indefiniteFormQuadraticAct
     && JsonInt(phase636.RootElement, "checksPassed") == 15
     && JsonInt(phase636.RootElement, "checksTotal") == 15
     && JsonInt(phase636.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var frameDependentFirstOrderActionCompletionMaterialized = phase637 is not null;
+var frameDependentFirstOrderActionCompletionPassed = frameDependentFirstOrderActionCompletionMaterialized
+    && JsonString(phase637!.RootElement, "terminalStatus") == "completion-study-complete-spin-invariant-frame-completion-gives-gravity-only-no-internal-dynamics"
+    && JsonInt(phase637.RootElement, "checksPassed") == 25
+    && JsonInt(phase637.RootElement, "checksTotal") == 25
+    && JsonInt(phase637.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var fourDimensionalChiralContentCompletionSearchMaterialized = phase638 is not null;
+var fourDimensionalChiralContentCompletionSearchPassed = fourDimensionalChiralContentCompletionSearchMaterialized
+    && JsonString(phase638!.RootElement, "terminalStatus") == "search-completed-every-selection-four-dimensionally-anomaly-free-anomalies-select-nothing-three-families-only-by-splitting-the-832-invariant-kinetic-term-indefinite"
+    && JsonInt(phase638.RootElement, "checksPassed") == 37
+    && JsonInt(phase638.RootElement, "checksTotal") == 37
+    && JsonInt(phase638.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var complexStructureOrderParameterCompletionSearchMaterialized = phase639 is not null;
+var complexStructureOrderParameterCompletionSearchPassed = complexStructureOrderParameterCompletionSearchMaterialized
+    && JsonString(phase639!.RootElement, "terminalStatus") == "completion-search-complete-no-canonical-complex-structure-order-parameters-exist-in-draft-form-degrees-but-adjoint-potential-has-no-minimum-and-is-unbounded-below"
+    && JsonInt(phase639.RootElement, "checksPassed") == 25
+    && JsonInt(phase639.RootElement, "checksTotal") == 25
+    && JsonInt(phase639.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11501,6 +11525,30 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase636!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase636.RootElement, "checksPassed")}; checkCount={JsonInt(phase636.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase636.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase636 artifact not materialized",
         Phase636Path),
+    new ObjectiveChecklistItem(
+        "frame-dependent-first-order-action-completion-materialized",
+        "Completion study (our construction, not the draft's): a first-order action with a dynamical contracting frame, with the gravity control and the recorded verdict on which sectors acquire dynamics; no mass claim.",
+        frameDependentFirstOrderActionCompletionPassed ? "passed" : "failed",
+        frameDependentFirstOrderActionCompletionMaterialized
+            ? $"terminalStatus={JsonString(phase637!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase637.RootElement, "checksPassed")}; checkCount={JsonInt(phase637.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase637.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase637 artifact not materialized",
+        Phase637Path),
+    new ObjectiveChecklistItem(
+        "four-dimensional-chiral-content-completion-search-materialized",
+        "Completion study (our construction, not the draft's): exhaustive search of chiral selections of the fermion pieces under four-dimensional consistency conditions, with the recorded kinetic-form signature result; no mass claim.",
+        fourDimensionalChiralContentCompletionSearchPassed ? "passed" : "failed",
+        fourDimensionalChiralContentCompletionSearchMaterialized
+            ? $"terminalStatus={JsonString(phase638!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase638.RootElement, "checksPassed")}; checkCount={JsonInt(phase638.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase638.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase638 artifact not materialized",
+        Phase638Path),
+    new ObjectiveChecklistItem(
+        "complex-structure-order-parameter-completion-search-materialized",
+        "Completion study (our construction, not the draft's): search for a canonical or order-parameter origin of the three chosen inputs of the internal-symmetry intersection, with the recorded critical-orbit result; no mass claim.",
+        complexStructureOrderParameterCompletionSearchPassed ? "passed" : "failed",
+        complexStructureOrderParameterCompletionSearchMaterialized
+            ? $"terminalStatus={JsonString(phase639!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase639.RootElement, "checksPassed")}; checkCount={JsonInt(phase639.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase639.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase639 artifact not materialized",
+        Phase639Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

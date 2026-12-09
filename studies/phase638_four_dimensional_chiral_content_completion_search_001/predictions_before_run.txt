@@ -1,0 +1,31 @@
+Phase638 - predictions written BEFORE any phase638 code was compiled or run
+(2026-12-09). Each is scored in the program output (checks "prediction-Pn") and in STUDY.md.
+
+Item 1 (kinetic form / positivity)
+P1  For complex psi in S+ (x) C the Spin(7,7)-invariant sesquilinear kinetic form psi^dagger (C gamma^a) d_a psi
+    exists and is non-vanishing; C gamma^a restricted to S+ is real antisymmetric (phase634 K16), so the form is real
+    as it stands and the density form i*C*gamma^t is Hermitian with signature exactly (32,32) on S+ (x) C.
+P2  Restricted to the 4D left-handed part (2,1;16) (complex dimension 32) the time-direction density has
+    signature (16,16); the internal Spin(6,4)-invariant Hermitian form on the 16 has signature (8,8).
+P3  The two definite blocks are exactly the two so(4)-chirality blocks of the 16 under the maximal compact
+    Spin(6) x Spin(4): (4,2,1) and (4bar,1,2), i.e. one su(2) factor's doublets against the other's.
+P4  The Dirac-type form built with gamma_t alone gives a positive-definite density (64,0) on S+ (x) C; its invariance
+    algebra inside so(7,7) has dimension 43 (so(1,7)+so(6)), contains so(1,3), so(6), so(4), and none of the 24
+    non-compact generators of so(6,4).
+
+Items 2-4 (selections)
+P5  Every piece (in every splitting) carries only complete Spin(10)-type internal multiplets (16, 16bar, 144, 144bar),
+    hence EVERY selection is free of all listed 4D anomalies under every spin-3/2 weighting: the 4D anomaly
+    conditions select nothing.
+P6  14D-irreducible pieces (64 selections): "k complete spin-1/2 families plus vector-like matter" occurs only for
+    |k| <= 2; counts k=0:12, |k|=1:16, |k|=2:4; no selection gives exactly three. 52 selections are chiral.
+P7  4D tangent/normal pieces (64 selections): no selection gives three complete spin-1/2 families with the rest
+    vector-like; {nu+, zeta_mu-} gives two spin-1/2 families plus one spin-3/2 CONJUGATE family and nothing else.
+P8  Fully reduced sectors (1024 selections): exactly three spin-1/2 families with everything else vector-like and no
+    net spin-3/2 occurs for exactly 4 selections with k=+3 (nu+, trace(zeta-), F- ; Q pair and Z pair each absent
+    or both present) and 4 with k=-3; none with |k|=4.
+P9  Half A = {nu+, zeta-} reproduces the phase629 index (6,5,4,4,4) and is not "k families + vector-like".
+P10 The cubic weight sums of every piece vanish for the whole Spin(10)-type algebra (hence for the left-right
+    colour-four subgroup too); the weak-index parity (global SU(2) condition) of every piece is even.
+P11 (less certain) The derived weights of a bare (1,1/2) field relative to a Weyl fermion are (5,-19), consistent
+    with vector-spinor (4,-20) and gauge-type spin-3/2 (3,-21).

@@ -29989,3 +29989,45 @@ prediction can be extracted from the draft as it stands. What would change this
 is new input from the theory's side: a specified operator and action, a
 mechanism distinguishing the chiral halves, and a treatment of the indefinite
 form (for instance a constraint structure not present in the printed equations).
+
+### Goal change and completion studies, first round: Phases 637-639 (2026-12-09)
+
+User ruling 2026-12-09: the goal is now to complete the theory in the spirit of
+the draft. Everything from here is our construction and is labelled so; it is
+not the author's theory. Same discipline: exact arithmetic, known-answer
+controls, predictions recorded before runs, negative results kept, no physical
+mass claims.
+
+Three repairs proposed by the main session (unreviewed) were tested in parallel.
+
+Phase637, dynamical contracting frame with a first-order action on 4D: WORKS FOR
+GRAVITY ONLY. The Einstein-Cartan control is reproduced exactly and is
+variational. Inside the full algebra the construction yields exactly the vacuum
+Einstein equation with a healthy on-shell count, either with invariance reduced
+to spin(1,3)+spin(6,4) or, unexpectedly, with full spin(7,7) invariance using a
+frame of degree 1 plus degree 11. But no connection component ever acquires a
+derivative term: the internal gauge fields get no dynamics, and the simplest
+curvature-squared term gives compact and non-compact parts opposite signs.
+
+Phase638, chiral selection with 4D consistency: PARTIAL. Every selection is
+anomaly-free in 4D, so the 14D obstruction of Phase634 is avoided, but anomalies
+then select nothing. Three families occur only by splitting a 14D-irreducible
+piece. NEW NEGATIVE: every internal-group-invariant fermion kinetic form is
+indefinite, (8,8) on the 16; the positive-definite form is invariant only under
+the compact part of the internal group.
+
+Phase639, origin of the internal-symmetry inputs: PARTIAL. Nothing canonical
+supplies the complex structure. A single five-form on the normal fibre supplies
+both the complex structure and the determinant condition and is present among
+the draft's bosonic form degrees. NEGATIVE: the adjoint quartic potential has no
+minimum and is unbounded below for the non-compact algebra, while the compact
+control reproduces the standard stable vacua.
+
+Synthesis (main session, inference): all three failures have one root. The
+non-compact internal group Spin(6,4) cannot be an exact symmetry: its invariant
+forms are indefinite, which makes gauge kinetic terms, fermion kinetic terms and
+scalar potentials all unbounded. The representation content is right and the
+needed order parameters (a four-form for the compact reduction, a five-form for
+the complex structure and determinant condition) are present. The open design
+question is how the reduction to the compact subgroup can be structural, the way
+the frame is in gravity, instead of the outcome of minimising a potential.

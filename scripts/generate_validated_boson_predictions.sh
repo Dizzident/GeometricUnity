@@ -513,6 +513,12 @@ dotnet run --no-build -c Release --project studies/phase634_fourteen_dimensional
 dotnet run --no-build -c Release --project studies/phase635_effective_chirality_coupling_classification_audit_001/Phase635EffectiveChiralityCouplingClassificationAudit.csproj
 # Phase636 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/Phase636IndefiniteFormQuadraticActionInertiaAudit.csproj
+# Phase637 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase637_frame_dependent_first_order_action_completion_001/Phase637FrameDependentFirstOrderActionCompletion.csproj
+# Phase638 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase638_four_dimensional_chiral_content_completion_search_001/Phase638FourDimensionalChiralContentCompletionSearch.csproj
+# Phase639 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase639_complex_structure_order_parameter_completion_search_001/Phase639ComplexStructureOrderParameterCompletionSearch.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj
