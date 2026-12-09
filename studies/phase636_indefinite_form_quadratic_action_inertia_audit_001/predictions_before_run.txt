@@ -1,0 +1,12 @@
+Recorded 2026-12-09 before any phase636 code was written or run.
+P1 (derivable): plain YM symbol in (7,7) with u(64,64): residue form on the 12*16384=196608 on-shell non-gauge modes has inertia (98304,98304).
+P2 (guess): every Shiab reading has an indefinite residue form with n+ = n- exactly.
+P3 (guess): with the ad form replaced by a positive one the residue stays indefinite (form-index source alone suffices); with the form metric replaced by a positive one and the true ad form it also stays indefinite (algebra source alone suffices).
+P4 (guess): restriction of the connection to u(64)+u(64) is NOT a consistent truncation at quadratic order for any Shiab reading (nonzero k-p cross terms), while it is for the YM symbol.
+P5 (guess): restricted to u(64)+u(64) the (7,7) residue is still indefinite.
+P6 (guess): Lorentzian (1,3) analogue with u(2,2): E3A residue indefinite (algebra source alone); restricted to the compact subalgebra it becomes definite.
+P7 (guess): ker sigma(xi) is strictly larger than the gauge directions for every Shiab reading at every nonzero xi.
+Controls (derived by hand before run): YM (1,3) eta=(+,-,-,-), Q=<xi^a,xi^a>: per generator with B=+1: timelike (0,3,1), spacelike (2,1,1), null (0,1,3), residue on ker (dim 3) = (0,2,1).
+ su(2): residue (0,6,3). u(1,1) trace form (2 compact, 2 noncompact): residue (4,4,4): 4 wrong-sign. sl(2,R) (1 compact, 2 noncompact): residue (4,2,3).
+ Fierz-Pauli (1,3): timelike (5,1,4) or (1,5,4); spacelike (3,3,4); null rank 4 with (3,1,6) or (1,3,6); residue (2,0,4+) or (0,2,..): definite rank 2.
+Wed 09 Dec 2026 02:23:13 PM EST

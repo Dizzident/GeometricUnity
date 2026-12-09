@@ -1,0 +1,7010 @@
+{
+  "phaseId": "phase636-indefinite-form-quadratic-action-inertia-audit",
+  "terminalStatus": "inertia-audit-complete-wrong-sign-on-shell-modes-in-every-reading",
+  "checksPassed": 15,
+  "checksTotal": 15,
+  "promotedPhysicalMassClaimCount": 0,
+  "question": "Does the indefinite invariant form on u(64,64) give wrong-sign on-shell modes in the principal part of the draft\u0027s second-order bosonic action ||Upsilon||^2 (eq 9.11), or are they removed by gauge symmetry?",
+  "criterion": "Symbol form M(xi) = sigma(xi)^T G sigma(xi). On-shell space at a null covector xi0: ker M(xi0). Residue form R = d/dt M(xi0 \u002B t n) at t = 0 restricted to ker M(xi0) (n any covector with n.xi0 != 0). R vanishes on gauge directions and on the limit of the generic kernel; its rank counts simple characteristic roots (propagating polarisations) and its inertia their relative signs. Healthy = definite. Off-shell inertia at xi^2 != 0 is reported but is NOT the criterion (linearised gravity is indefinite off shell and definite on shell).",
+  "conventions": {
+    "signature": "(7,7): sigma_a = \u002B1 for a = 0..6, -1 for a = 7..13 (Phase590-632)",
+    "adPairing": "B(X,Y) = -Re Tr(XY)/128 on u(64,64), diagonal \u002B-1 in the f_J basis; \u002B1 exactly on u(64)\u002Bu(64)",
+    "outputPairing": "G = (metric on one-forms) x B on Lambda^1 (x) ad, the Phase632 output convention (star^-1 applied); the Lambda^13 pairing differs by the global factor (-1)^7 = -1, and the draft fixes no overall sign: only the unordered pair {n\u002B, n-} is meaningful",
+    "inertiaOrder": "(n\u002B, n-, n0)",
+    "controlsCompleteBeforeDraftCases": true
+  },
+  "generalStatements": [
+    {
+      "evidence": "proved",
+      "statement": "The Hessian of ||Upsilon||^2 at any configuration with Upsilon = 0 is the pull-back of the pairing G through the linearisation L of Upsilon (draft eq 10.9: L = S d_A \u002B kappa *). Its negative index is the negative index of G on the image of L. Upsilon = 0 gives an absolute minimum only for a definite G; here it gives a critical point whose index per covector is the n- column reported for M(xi) (principal part)."
+    },
+    {
+      "evidence": "proved",
+      "statement": "With kappa != 0 the linearised field is tau = varpi - d eta (the epsilon fluctuation is pure Stueckelberg), the full symbol is i sigma(xi) \u002B kappa, and for every covector xi it is invertible for all but finitely many kappa; there the off-shell Hermitian form has exactly the inertia of G: (114688,114688,0). No gauge direction remains to be divided out. This is an off-shell statement and by the gravity control it is not by itself a pathology."
+    },
+    {
+      "evidence": "proved",
+      "statement": "Conjugation by a constant epsilon replaces M(xi) by a congruent matrix (G is Ad-invariant), so no inertia changes; around epsilon = 1, F = 0 the variation of epsilon^-1 Phi epsilon multiplies F and drops out of the quadratic form."
+    },
+    {
+      "evidence": "proved",
+      "statement": "u(64)\u002Bu(64) does not contain the boost generators gamma_a gamma_b (a \u003C 7 \u003C= b) of spin(7,7): restricting the connection to the maximal compact subalgebra removes the non-compact part of the spin connection and breaks Spin(7,7) (and Spin(1,3)) covariance."
+    },
+    {
+      "evidence": "computed-full",
+      "statement": "All (7,7) inertia values are computed on all 4096 multi-parity groups, i.e. on the whole of Lambda^1 (x) u(64,64) for each listed covector; orbit representatives suffice only for the invariant pairing and for the restrictions marked lorentzInvariantRestriction."
+    },
+    {
+      "evidence": "unresolved",
+      "statement": "The mass-shell structure for kappa != 0, lower-order terms, non-flat backgrounds, the pull-back to X^(1,3), and any quantisation are not addressed. The draft does not say which pairing sign, which Shiab member, or which reduction (if any) it intends."
+    }
+  ],
+  "controls": [
+    {
+      "control": "yang-mills-(1,3)-su(2)",
+      "compactGenerators": 3,
+      "nonCompactGenerators": 0,
+      "timelike": [
+        0,
+        9,
+        3
+      ],
+      "spacelike": [
+        6,
+        3,
+        3
+      ],
+      "nullCovector": [
+        0,
+        3,
+        9
+      ],
+      "residueOnShell": [
+        0,
+        6,
+        3
+      ],
+      "wrongSignPropagating": 0,
+      "offShellTimelikeDefinite": true
+    },
+    {
+      "control": "yang-mills-(1,3)-u(2)",
+      "compactGenerators": 4,
+      "nonCompactGenerators": 0,
+      "timelike": [
+        0,
+        12,
+        4
+      ],
+      "spacelike": [
+        8,
+        4,
+        4
+      ],
+      "nullCovector": [
+        0,
+        4,
+        12
+      ],
+      "residueOnShell": [
+        0,
+        8,
+        4
+      ],
+      "wrongSignPropagating": 0,
+      "offShellTimelikeDefinite": true
+    },
+    {
+      "control": "yang-mills-(1,3)-u(1,1)",
+      "compactGenerators": 2,
+      "nonCompactGenerators": 2,
+      "timelike": [
+        6,
+        6,
+        4
+      ],
+      "spacelike": [
+        6,
+        6,
+        4
+      ],
+      "nullCovector": [
+        2,
+        2,
+        12
+      ],
+      "residueOnShell": [
+        4,
+        4,
+        4
+      ],
+      "wrongSignPropagating": 4,
+      "offShellTimelikeDefinite": false
+    },
+    {
+      "control": "yang-mills-(1,3)-sl(2,R)",
+      "compactGenerators": 1,
+      "nonCompactGenerators": 2,
+      "timelike": [
+        6,
+        3,
+        3
+      ],
+      "spacelike": [
+        4,
+        5,
+        3
+      ],
+      "nullCovector": [
+        2,
+        1,
+        9
+      ],
+      "residueOnShell": [
+        4,
+        2,
+        3
+      ],
+      "wrongSignPropagating": 2,
+      "offShellTimelikeDefinite": false
+    },
+    {
+      "control": "linearized-gravity-(1,3)",
+      "timelike": [
+        5,
+        1,
+        4
+      ],
+      "spacelike": [
+        3,
+        3,
+        4
+      ],
+      "nullCovector": [
+        3,
+        1,
+        6
+      ],
+      "residueOnShell": [
+        2,
+        0,
+        4
+      ],
+      "wrongSignPropagating": 0,
+      "offShellTimelikeDefinite": false
+    }
+  ],
+  "verdicts": [
+    {
+      "reading": "yang-mills",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 212992,
+        "xiSquaredNegative": 212992,
+        "nullCovector": 212992
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 0,
+        "xiSquaredNegative": 0,
+        "nullCovector": 0
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellE7": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            212992
+          ],
+          "offShellTwoE0PlusE7": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            106496,
+            106496,
+            16384
+          ],
+          "kernelOfNullForm": 212992,
+          "simpleRootResidueInertia": [
+            98304,
+            98304,
+            16384
+          ],
+          "simpleRootCount": 196608,
+          "wrongSignSimpleRootsUnderBestOverallSign": 98304,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            0
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            0
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            49152,
+            57344,
+            8192
+          ],
+          "offShellE7": [
+            49152,
+            57344,
+            8192
+          ],
+          "offShellNull": [
+            0,
+            8192,
+            106496
+          ],
+          "offShellTwoE0PlusE7": [
+            49152,
+            57344,
+            8192
+          ],
+          "offShellE0PlusTwoE7": [
+            49152,
+            57344,
+            8192
+          ],
+          "kernelOfNullForm": 106496,
+          "simpleRootResidueInertia": [
+            49152,
+            49152,
+            8192
+          ],
+          "simpleRootCount": 98304,
+          "wrongSignSimpleRootsUnderBestOverallSign": 49152,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            57344,
+            49152,
+            8192
+          ],
+          "offShellE7": [
+            57344,
+            49152,
+            8192
+          ],
+          "offShellNull": [
+            8192,
+            0,
+            106496
+          ],
+          "offShellTwoE0PlusE7": [
+            57344,
+            49152,
+            8192
+          ],
+          "offShellE0PlusTwoE7": [
+            57344,
+            49152,
+            8192
+          ],
+          "kernelOfNullForm": 106496,
+          "simpleRootResidueInertia": [
+            49152,
+            49152,
+            8192
+          ],
+          "simpleRootCount": 98304,
+          "wrongSignSimpleRootsUnderBestOverallSign": 49152,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            53248,
+            53248,
+            8192
+          ],
+          "offShellE7": [
+            53248,
+            53248,
+            8192
+          ],
+          "offShellNull": [
+            4096,
+            4096,
+            106496
+          ],
+          "offShellTwoE0PlusE7": [
+            53248,
+            53248,
+            8192
+          ],
+          "offShellE0PlusTwoE7": [
+            53248,
+            53248,
+            8192
+          ],
+          "kernelOfNullForm": 106496,
+          "simpleRootResidueInertia": [
+            49152,
+            49152,
+            8192
+          ],
+          "simpleRootCount": 98304,
+          "wrongSignSimpleRootsUnderBestOverallSign": 49152,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            81920,
+            81920,
+            0
+          ],
+          "offShellE7": [
+            81920,
+            81920,
+            0
+          ],
+          "offShellNull": [
+            0,
+            0,
+            163840
+          ],
+          "offShellTwoE0PlusE7": [
+            81920,
+            81920,
+            0
+          ],
+          "offShellE0PlusTwoE7": [
+            81920,
+            81920,
+            0
+          ],
+          "kernelOfNullForm": 163840,
+          "simpleRootResidueInertia": [
+            81920,
+            81920,
+            0
+          ],
+          "simpleRootCount": 163840,
+          "wrongSignSimpleRootsUnderBestOverallSign": 81920,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            0
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            0
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            24576,
+            24576,
+            16384
+          ],
+          "offShellE7": [
+            24576,
+            24576,
+            16384
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            49152
+          ],
+          "offShellTwoE0PlusE7": [
+            24576,
+            24576,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            24576,
+            24576,
+            16384
+          ],
+          "kernelOfNullForm": 49152,
+          "simpleRootResidueInertia": [
+            16384,
+            16384,
+            16384
+          ],
+          "simpleRootCount": 32768,
+          "wrongSignSimpleRootsUnderBestOverallSign": 16384,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            0
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            0
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            0,
+            24576,
+            8192
+          ],
+          "offShellE7": [
+            16384,
+            8192,
+            8192
+          ],
+          "offShellNull": [
+            0,
+            8192,
+            24576
+          ],
+          "offShellTwoE0PlusE7": [
+            0,
+            24576,
+            8192
+          ],
+          "offShellE0PlusTwoE7": [
+            16384,
+            8192,
+            8192
+          ],
+          "kernelOfNullForm": 24576,
+          "simpleRootResidueInertia": [
+            0,
+            16384,
+            8192
+          ],
+          "simpleRootCount": 16384,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            12288,
+            12288,
+            8192
+          ],
+          "offShellE7": [
+            12288,
+            12288,
+            8192
+          ],
+          "offShellNull": [
+            4096,
+            4096,
+            24576
+          ],
+          "offShellTwoE0PlusE7": [
+            12288,
+            12288,
+            8192
+          ],
+          "offShellE0PlusTwoE7": [
+            12288,
+            12288,
+            8192
+          ],
+          "kernelOfNullForm": 24576,
+          "simpleRootResidueInertia": [
+            8192,
+            8192,
+            8192
+          ],
+          "simpleRootCount": 16384,
+          "wrongSignSimpleRootsUnderBestOverallSign": 8192,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            0
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            0
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            24576,
+            24576,
+            16384
+          ],
+          "offShellE7": [
+            24576,
+            24576,
+            16384
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            49152
+          ],
+          "offShellTwoE0PlusE7": [
+            24576,
+            24576,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            24576,
+            24576,
+            16384
+          ],
+          "kernelOfNullForm": 49152,
+          "simpleRootResidueInertia": [
+            16384,
+            16384,
+            16384
+          ],
+          "simpleRootCount": 32768,
+          "wrongSignSimpleRootsUnderBestOverallSign": 16384,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            0
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            0
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            16384,
+            8192,
+            8192
+          ],
+          "offShellE7": [
+            0,
+            24576,
+            8192
+          ],
+          "offShellNull": [
+            0,
+            8192,
+            24576
+          ],
+          "offShellTwoE0PlusE7": [
+            16384,
+            8192,
+            8192
+          ],
+          "offShellE0PlusTwoE7": [
+            0,
+            24576,
+            8192
+          ],
+          "kernelOfNullForm": 24576,
+          "simpleRootResidueInertia": [
+            16384,
+            0,
+            8192
+          ],
+          "simpleRootCount": 16384,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            98304,
+            114688,
+            16384
+          ],
+          "offShellE7": [
+            98304,
+            114688,
+            16384
+          ],
+          "offShellNull": [
+            0,
+            16384,
+            212992
+          ],
+          "offShellTwoE0PlusE7": [
+            98304,
+            114688,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            98304,
+            114688,
+            16384
+          ],
+          "kernelOfNullForm": 212992,
+          "simpleRootResidueInertia": [
+            98304,
+            98304,
+            16384
+          ],
+          "simpleRootCount": 196608,
+          "wrongSignSimpleRootsUnderBestOverallSign": 98304,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            0,
+            49152,
+            16384
+          ],
+          "offShellE7": [
+            32768,
+            16384,
+            16384
+          ],
+          "offShellNull": [
+            0,
+            16384,
+            49152
+          ],
+          "offShellTwoE0PlusE7": [
+            0,
+            49152,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            32768,
+            16384,
+            16384
+          ],
+          "kernelOfNullForm": 49152,
+          "simpleRootResidueInertia": [
+            0,
+            32768,
+            16384
+          ],
+          "simpleRootCount": 32768,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            32768,
+            16384,
+            16384
+          ],
+          "offShellE7": [
+            0,
+            49152,
+            16384
+          ],
+          "offShellNull": [
+            0,
+            16384,
+            49152
+          ],
+          "offShellTwoE0PlusE7": [
+            32768,
+            16384,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            0,
+            49152,
+            16384
+          ],
+          "kernelOfNullForm": 49152,
+          "simpleRootResidueInertia": [
+            32768,
+            0,
+            16384
+          ],
+          "simpleRootCount": 32768,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellE7": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellNull": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellTwoE0PlusE7": [
+            106496,
+            106496,
+            16384
+          ],
+          "offShellE0PlusTwoE7": [
+            106496,
+            106496,
+            16384
+          ],
+          "kernelOfNullForm": 16384,
+          "simpleRootResidueInertia": [
+            0,
+            0,
+            16384
+          ],
+          "simpleRootCount": 0,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "canonical-tied-CCA",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 122878,
+        "xiSquaredNegative": 122878,
+        "nullCovector": 118783
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 90114,
+        "xiSquaredNegative": 90114,
+        "nullCovector": 94209
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            61439,
+            61439,
+            106498
+          ],
+          "offShellE7": [
+            61438,
+            61440,
+            106498
+          ],
+          "offShellNull": [
+            32772,
+            32764,
+            163840
+          ],
+          "offShellTwoE0PlusE7": [
+            61439,
+            61439,
+            106498
+          ],
+          "offShellE0PlusTwoE7": [
+            61438,
+            61440,
+            106498
+          ],
+          "kernelOfNullForm": 163840,
+          "simpleRootResidueInertia": [
+            26624,
+            26623,
+            110593
+          ],
+          "simpleRootCount": 53247,
+          "wrongSignSimpleRootsUnderBestOverallSign": 26623,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            2043,
+            2052
+          ],
+          "higherOrderBranchesNegativeSide": [
+            2043,
+            2052
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            36800,
+            32640,
+            45248
+          ],
+          "offShellE7": [
+            36800,
+            32768,
+            45120
+          ],
+          "offShellNull": [
+            30720,
+            30720,
+            53248
+          ],
+          "offShellTwoE0PlusE7": [
+            45030,
+            45018,
+            24640
+          ],
+          "offShellE0PlusTwoE7": [
+            44992,
+            45056,
+            24640
+          ],
+          "kernelOfNullForm": 53248,
+          "simpleRootResidueInertia": [
+            14306,
+            14302,
+            24640
+          ],
+          "simpleRootCount": 28608,
+          "wrongSignSimpleRootsUnderBestOverallSign": 14302,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 4513092,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            32640,
+            36800,
+            45248
+          ],
+          "offShellE7": [
+            32512,
+            36800,
+            45376
+          ],
+          "offShellNull": [
+            30720,
+            30720,
+            53248
+          ],
+          "offShellTwoE0PlusE7": [
+            44895,
+            45025,
+            24768
+          ],
+          "offShellE0PlusTwoE7": [
+            44857,
+            45063,
+            24768
+          ],
+          "kernelOfNullForm": 53248,
+          "simpleRootResidueInertia": [
+            14242,
+            14238,
+            24768
+          ],
+          "simpleRootCount": 28480,
+          "wrongSignSimpleRootsUnderBestOverallSign": 14238,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 4513092,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            34808,
+            34808,
+            45072
+          ],
+          "offShellE7": [
+            34800,
+            34816,
+            45072
+          ],
+          "offShellNull": [
+            16374,
+            16394,
+            81920
+          ],
+          "offShellTwoE0PlusE7": [
+            34808,
+            34808,
+            45072
+          ],
+          "offShellE0PlusTwoE7": [
+            34800,
+            34816,
+            45072
+          ],
+          "kernelOfNullForm": 81920,
+          "simpleRootResidueInertia": [
+            15360,
+            15352,
+            51208
+          ],
+          "simpleRootCount": 30712,
+          "wrongSignSimpleRootsUnderBestOverallSign": 15352,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3744000,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            49144,
+            49144,
+            65552
+          ],
+          "offShellE7": [
+            49144,
+            49144,
+            65552
+          ],
+          "offShellNull": [
+            20480,
+            20480,
+            122880
+          ],
+          "offShellTwoE0PlusE7": [
+            49144,
+            49144,
+            65552
+          ],
+          "offShellE0PlusTwoE7": [
+            49144,
+            49144,
+            65552
+          ],
+          "kernelOfNullForm": 122880,
+          "simpleRootResidueInertia": [
+            24572,
+            24572,
+            73736
+          ],
+          "simpleRootCount": 49144,
+          "wrongSignSimpleRootsUnderBestOverallSign": 24572,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            4092,
+            4092
+          ],
+          "higherOrderBranchesNegativeSide": [
+            4092,
+            4092
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3845280,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            19456,
+            19456,
+            26624
+          ],
+          "offShellE7": [
+            19456,
+            19456,
+            26624
+          ],
+          "offShellNull": [
+            12288,
+            12288,
+            40960
+          ],
+          "offShellTwoE0PlusE7": [
+            19456,
+            19456,
+            26624
+          ],
+          "offShellE0PlusTwoE7": [
+            19456,
+            19456,
+            26624
+          ],
+          "kernelOfNullForm": 40960,
+          "simpleRootResidueInertia": [
+            5632,
+            5632,
+            29696
+          ],
+          "simpleRootCount": 11264,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5632,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1536,
+            1536
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1536,
+            1536
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3845280,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            19456,
+            0,
+            13312
+          ],
+          "offShellE7": [
+            8192,
+            14336,
+            10240
+          ],
+          "offShellNull": [
+            10752,
+            9216,
+            12800
+          ],
+          "offShellTwoE0PlusE7": [
+            16391,
+            7153,
+            9224
+          ],
+          "offShellE0PlusTwoE7": [
+            9216,
+            14336,
+            9216
+          ],
+          "kernelOfNullForm": 12800,
+          "simpleRootResidueInertia": [
+            3584,
+            0,
+            9216
+          ],
+          "simpleRootCount": 3584,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2172490,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            9728,
+            9728,
+            13312
+          ],
+          "offShellE7": [
+            9216,
+            10240,
+            13312
+          ],
+          "offShellNull": [
+            6144,
+            6144,
+            20480
+          ],
+          "offShellTwoE0PlusE7": [
+            9728,
+            9728,
+            13312
+          ],
+          "offShellE0PlusTwoE7": [
+            9216,
+            10240,
+            13312
+          ],
+          "kernelOfNullForm": 20480,
+          "simpleRootResidueInertia": [
+            3072,
+            2560,
+            14848
+          ],
+          "simpleRootCount": 5632,
+          "wrongSignSimpleRootsUnderBestOverallSign": 2560,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            512,
+            1024
+          ],
+          "higherOrderBranchesNegativeSide": [
+            512,
+            1024
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1922720,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            19456,
+            19456,
+            26624
+          ],
+          "offShellE7": [
+            19456,
+            19456,
+            26624
+          ],
+          "offShellNull": [
+            12288,
+            12288,
+            40960
+          ],
+          "offShellTwoE0PlusE7": [
+            19456,
+            19456,
+            26624
+          ],
+          "offShellE0PlusTwoE7": [
+            19456,
+            19456,
+            26624
+          ],
+          "kernelOfNullForm": 40960,
+          "simpleRootResidueInertia": [
+            5632,
+            5632,
+            29696
+          ],
+          "simpleRootCount": 11264,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5632,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1536,
+            1536
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1536,
+            1536
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3845280,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            8192,
+            14336,
+            10240
+          ],
+          "offShellE7": [
+            19456,
+            0,
+            13312
+          ],
+          "offShellNull": [
+            10752,
+            9216,
+            12800
+          ],
+          "offShellTwoE0PlusE7": [
+            9216,
+            14336,
+            9216
+          ],
+          "offShellE0PlusTwoE7": [
+            16391,
+            7153,
+            9224
+          ],
+          "kernelOfNullForm": 12800,
+          "simpleRootResidueInertia": [
+            0,
+            3584,
+            9216
+          ],
+          "simpleRootCount": 3584,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2172490,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            62103,
+            57343,
+            109930
+          ],
+          "offShellE7": [
+            57343,
+            62103,
+            109930
+          ],
+          "offShellNull": [
+            58929,
+            58929,
+            111518
+          ],
+          "offShellTwoE0PlusE7": [
+            62103,
+            58927,
+            108346
+          ],
+          "offShellE0PlusTwoE7": [
+            58927,
+            62103,
+            108346
+          ],
+          "kernelOfNullForm": 111518,
+          "simpleRootResidueInertia": [
+            0,
+            0,
+            111518
+          ],
+          "simpleRootCount": 0,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            14336,
+            22350,
+            28850
+          ],
+          "offShellE7": [
+            11968,
+            24640,
+            28928
+          ],
+          "offShellNull": [
+            13186,
+            24214,
+            28136
+          ],
+          "offShellTwoE0PlusE7": [
+            15050,
+            23442,
+            27044
+          ],
+          "offShellE0PlusTwoE7": [
+            12816,
+            25676,
+            27044
+          ],
+          "kernelOfNullForm": 28136,
+          "simpleRootResidueInertia": [
+            252,
+            0,
+            27884
+          ],
+          "simpleRootCount": 252,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            24640,
+            11968,
+            28928
+          ],
+          "offShellE7": [
+            22350,
+            14336,
+            28850
+          ],
+          "offShellNull": [
+            24214,
+            13186,
+            28136
+          ],
+          "offShellTwoE0PlusE7": [
+            25676,
+            12816,
+            27044
+          ],
+          "offShellE0PlusTwoE7": [
+            23442,
+            15050,
+            27044
+          ],
+          "kernelOfNullForm": 28136,
+          "simpleRootResidueInertia": [
+            252,
+            0,
+            27884
+          ],
+          "simpleRootCount": 252,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            59743,
+            59703,
+            109930
+          ],
+          "offShellE7": [
+            59723,
+            59723,
+            109930
+          ],
+          "offShellNull": [
+            36400,
+            36401,
+            156575
+          ],
+          "offShellTwoE0PlusE7": [
+            60535,
+            60495,
+            108346
+          ],
+          "offShellE0PlusTwoE7": [
+            60515,
+            60515,
+            108346
+          ],
+          "kernelOfNullForm": 156575,
+          "simpleRootResidueInertia": [
+            23653,
+            23653,
+            109269
+          ],
+          "simpleRootCount": 47306,
+          "wrongSignSimpleRootsUnderBestOverallSign": 23653,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "E3A",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 122850,
+        "xiSquaredNegative": 122850,
+        "nullCovector": 122850
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 90142,
+        "xiSquaredNegative": 90142,
+        "nullCovector": 90142
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            61425,
+            61425,
+            106526
+          ],
+          "offShellE7": [
+            61424,
+            61426,
+            106526
+          ],
+          "offShellNull": [
+            32758,
+            32761,
+            163857
+          ],
+          "offShellTwoE0PlusE7": [
+            61425,
+            61425,
+            106526
+          ],
+          "offShellE0PlusTwoE7": [
+            61424,
+            61426,
+            106526
+          ],
+          "kernelOfNullForm": 163857,
+          "simpleRootResidueInertia": [
+            26619,
+            26618,
+            110620
+          ],
+          "simpleRootCount": 53237,
+          "wrongSignSimpleRootsUnderBestOverallSign": 26618,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            2048,
+            2046
+          ],
+          "higherOrderBranchesNegativeSide": [
+            2048,
+            2046
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            36792,
+            32633,
+            45263
+          ],
+          "offShellE7": [
+            36798,
+            32768,
+            45122
+          ],
+          "offShellNull": [
+            30707,
+            30723,
+            53258
+          ],
+          "offShellTwoE0PlusE7": [
+            45006,
+            45033,
+            24649
+          ],
+          "offShellE0PlusTwoE7": [
+            45005,
+            45034,
+            24649
+          ],
+          "kernelOfNullForm": 53258,
+          "simpleRootResidueInertia": [
+            14305,
+            14304,
+            24649
+          ],
+          "simpleRootCount": 28609,
+          "wrongSignSimpleRootsUnderBestOverallSign": 14304,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2397072,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            32633,
+            36792,
+            45263
+          ],
+          "offShellE7": [
+            32498,
+            36786,
+            45404
+          ],
+          "offShellNull": [
+            30699,
+            30730,
+            53259
+          ],
+          "offShellTwoE0PlusE7": [
+            44922,
+            44977,
+            24789
+          ],
+          "offShellE0PlusTwoE7": [
+            44921,
+            44978,
+            24789
+          ],
+          "kernelOfNullForm": 53259,
+          "simpleRootResidueInertia": [
+            14235,
+            14234,
+            24790
+          ],
+          "simpleRootCount": 28469,
+          "wrongSignSimpleRootsUnderBestOverallSign": 14234,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2397072,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            34794,
+            34794,
+            45100
+          ],
+          "offShellE7": [
+            34786,
+            34802,
+            45100
+          ],
+          "offShellNull": [
+            16403,
+            16353,
+            81932
+          ],
+          "offShellTwoE0PlusE7": [
+            34794,
+            34794,
+            45100
+          ],
+          "offShellE0PlusTwoE7": [
+            34786,
+            34802,
+            45100
+          ],
+          "kernelOfNullForm": 81932,
+          "simpleRootResidueInertia": [
+            15354,
+            15346,
+            51232
+          ],
+          "simpleRootCount": 30700,
+          "wrongSignSimpleRootsUnderBestOverallSign": 15346,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1896224,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            49133,
+            49133,
+            65574
+          ],
+          "offShellE7": [
+            49134,
+            49132,
+            65574
+          ],
+          "offShellNull": [
+            20460,
+            20500,
+            122880
+          ],
+          "offShellTwoE0PlusE7": [
+            49133,
+            49133,
+            65574
+          ],
+          "offShellE0PlusTwoE7": [
+            49134,
+            49132,
+            65574
+          ],
+          "kernelOfNullForm": 122880,
+          "simpleRootResidueInertia": [
+            24566,
+            24567,
+            73747
+          ],
+          "simpleRootCount": 49133,
+          "wrongSignSimpleRootsUnderBestOverallSign": 24566,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            4107,
+            4066
+          ],
+          "higherOrderBranchesNegativeSide": [
+            4107,
+            4066
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2044880,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE7": [
+            19450,
+            19454,
+            26632
+          ],
+          "offShellNull": [
+            12283,
+            12287,
+            40966
+          ],
+          "offShellTwoE0PlusE7": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE0PlusTwoE7": [
+            19450,
+            19454,
+            26632
+          ],
+          "kernelOfNullForm": 40966,
+          "simpleRootResidueInertia": [
+            5632,
+            5630,
+            29704
+          ],
+          "simpleRootCount": 11262,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5630,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1537,
+            1535
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1537,
+            1535
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2044880,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            19452,
+            0,
+            13316
+          ],
+          "offShellE7": [
+            8190,
+            14336,
+            10242
+          ],
+          "offShellNull": [
+            10732,
+            8722,
+            13314
+          ],
+          "offShellTwoE0PlusE7": [
+            18079,
+            5471,
+            9218
+          ],
+          "offShellE0PlusTwoE7": [
+            9265,
+            14279,
+            9224
+          ],
+          "kernelOfNullForm": 13314,
+          "simpleRootResidueInertia": [
+            4096,
+            0,
+            9218
+          ],
+          "simpleRootCount": 4096,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1170904,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            9724,
+            9724,
+            13320
+          ],
+          "offShellE7": [
+            9210,
+            10238,
+            13320
+          ],
+          "offShellNull": [
+            5627,
+            6655,
+            20486
+          ],
+          "offShellTwoE0PlusE7": [
+            9724,
+            9724,
+            13320
+          ],
+          "offShellE0PlusTwoE7": [
+            9210,
+            10238,
+            13320
+          ],
+          "kernelOfNullForm": 20486,
+          "simpleRootResidueInertia": [
+            3072,
+            2558,
+            14856
+          ],
+          "simpleRootCount": 5630,
+          "wrongSignSimpleRootsUnderBestOverallSign": 2558,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1025,
+            511
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1025,
+            511
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1021120,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE7": [
+            19454,
+            19450,
+            26632
+          ],
+          "offShellNull": [
+            12285,
+            12285,
+            40966
+          ],
+          "offShellTwoE0PlusE7": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE0PlusTwoE7": [
+            19454,
+            19450,
+            26632
+          ],
+          "kernelOfNullForm": 40966,
+          "simpleRootResidueInertia": [
+            5630,
+            5632,
+            29704
+          ],
+          "simpleRootCount": 11262,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5630,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1537,
+            1535
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1537,
+            1535
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2044880,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            8190,
+            14333,
+            10245
+          ],
+          "offShellE7": [
+            19454,
+            0,
+            13314
+          ],
+          "offShellNull": [
+            10744,
+            8707,
+            13317
+          ],
+          "offShellTwoE0PlusE7": [
+            9267,
+            14276,
+            9225
+          ],
+          "offShellE0PlusTwoE7": [
+            18081,
+            5466,
+            9221
+          ],
+          "kernelOfNullForm": 13317,
+          "simpleRootResidueInertia": [
+            0,
+            4096,
+            9221
+          ],
+          "simpleRootCount": 4096,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1170780,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            53900,
+            65520,
+            109956
+          ],
+          "offShellE7": [
+            65520,
+            53900,
+            109956
+          ],
+          "offShellNull": [
+            53904,
+            53904,
+            121568
+          ],
+          "offShellTwoE0PlusE7": [
+            54698,
+            66306,
+            108372
+          ],
+          "offShellE0PlusTwoE7": [
+            66306,
+            54698,
+            108372
+          ],
+          "kernelOfNullForm": 121568,
+          "simpleRootResidueInertia": [
+            0,
+            13196,
+            108372
+          ],
+          "simpleRootCount": 13196,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            13076,
+            21384,
+            31076
+          ],
+          "offShellE7": [
+            18690,
+            15944,
+            30902
+          ],
+          "offShellNull": [
+            13900,
+            17992,
+            33644
+          ],
+          "offShellTwoE0PlusE7": [
+            13670,
+            22134,
+            29732
+          ],
+          "offShellE0PlusTwoE7": [
+            19000,
+            16804,
+            29732
+          ],
+          "kernelOfNullForm": 33644,
+          "simpleRootResidueInertia": [
+            0,
+            3912,
+            29732
+          ],
+          "simpleRootCount": 3912,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            15944,
+            18690,
+            30902
+          ],
+          "offShellE7": [
+            21384,
+            13076,
+            31076
+          ],
+          "offShellNull": [
+            17992,
+            13900,
+            33644
+          ],
+          "offShellTwoE0PlusE7": [
+            16804,
+            19000,
+            29732
+          ],
+          "offShellE0PlusTwoE7": [
+            22134,
+            13670,
+            29732
+          ],
+          "kernelOfNullForm": 33644,
+          "simpleRootResidueInertia": [
+            0,
+            3912,
+            29732
+          ],
+          "simpleRootCount": 3912,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            59710,
+            59710,
+            109956
+          ],
+          "offShellE7": [
+            59702,
+            59718,
+            109956
+          ],
+          "offShellNull": [
+            38447,
+            38435,
+            152494
+          ],
+          "offShellTwoE0PlusE7": [
+            60502,
+            60502,
+            108372
+          ],
+          "offShellE0PlusTwoE7": [
+            60494,
+            60510,
+            108372
+          ],
+          "kernelOfNullForm": 152494,
+          "simpleRootResidueInertia": [
+            22055,
+            22067,
+            108372
+          ],
+          "simpleRootCount": 44122,
+          "wrongSignSimpleRootsUnderBestOverallSign": 22055,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "chiral-einstein-match-CCA",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 110592,
+        "xiSquaredNegative": 110592,
+        "nullCovector": 87040
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 102400,
+        "xiSquaredNegative": 102400,
+        "nullCovector": 125952
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            26616,
+            26632,
+            176128
+          ],
+          "offShellE7": [
+            26632,
+            26616,
+            176128
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            212992
+          ],
+          "offShellTwoE0PlusE7": [
+            26616,
+            26632,
+            176128
+          ],
+          "offShellE0PlusTwoE7": [
+            26632,
+            26616,
+            176128
+          ],
+          "kernelOfNullForm": 212992,
+          "simpleRootResidueInertia": [
+            12280,
+            12296,
+            188416
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12280,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            6144,
+            6144
+          ],
+          "higherOrderBranchesNegativeSide": [
+            6144,
+            6144
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            26616,
+            26632,
+            61440
+          ],
+          "offShellE7": [
+            26632,
+            26616,
+            61440
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            98304
+          ],
+          "offShellTwoE0PlusE7": [
+            26616,
+            26632,
+            61440
+          ],
+          "offShellE0PlusTwoE7": [
+            26632,
+            26616,
+            61440
+          ],
+          "kernelOfNullForm": 98304,
+          "simpleRootResidueInertia": [
+            12280,
+            12296,
+            73728
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12280,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 4238888,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            26616,
+            26632,
+            61440
+          ],
+          "offShellE7": [
+            26632,
+            26616,
+            61440
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            98304
+          ],
+          "offShellTwoE0PlusE7": [
+            26616,
+            26632,
+            61440
+          ],
+          "offShellE0PlusTwoE7": [
+            26632,
+            26616,
+            61440
+          ],
+          "kernelOfNullForm": 98304,
+          "simpleRootResidueInertia": [
+            12280,
+            12296,
+            73728
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12280,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 4238888,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            13102,
+            13186,
+            88400
+          ],
+          "offShellE7": [
+            13106,
+            13182,
+            88400
+          ],
+          "offShellNull": [
+            4096,
+            4096,
+            106496
+          ],
+          "offShellTwoE0PlusE7": [
+            13102,
+            13186,
+            88400
+          ],
+          "offShellE0PlusTwoE7": [
+            13106,
+            13182,
+            88400
+          ],
+          "kernelOfNullForm": 106496,
+          "simpleRootResidueInertia": [
+            6030,
+            6034,
+            94432
+          ],
+          "simpleRootCount": 12064,
+          "wrongSignSimpleRootsUnderBestOverallSign": 6030,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3490688,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            20470,
+            20490,
+            122880
+          ],
+          "offShellE7": [
+            20490,
+            20470,
+            122880
+          ],
+          "offShellNull": [
+            5120,
+            5120,
+            153600
+          ],
+          "offShellTwoE0PlusE7": [
+            20470,
+            20490,
+            122880
+          ],
+          "offShellE0PlusTwoE7": [
+            20490,
+            20470,
+            122880
+          ],
+          "kernelOfNullForm": 153600,
+          "simpleRootResidueInertia": [
+            10230,
+            10250,
+            133120
+          ],
+          "simpleRootCount": 20480,
+          "wrongSignSimpleRootsUnderBestOverallSign": 10230,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            5120,
+            5120
+          ],
+          "higherOrderBranchesNegativeSide": [
+            5120,
+            5120
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3513920,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            5832,
+            5826,
+            53878
+          ],
+          "offShellE7": [
+            5834,
+            5824,
+            53878
+          ],
+          "offShellNull": [
+            3072,
+            3072,
+            59392
+          ],
+          "offShellTwoE0PlusE7": [
+            5832,
+            5826,
+            53878
+          ],
+          "offShellE0PlusTwoE7": [
+            5834,
+            5824,
+            53878
+          ],
+          "kernelOfNullForm": 59392,
+          "simpleRootResidueInertia": [
+            1942,
+            1944,
+            55506
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1942,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            818,
+            810
+          ],
+          "higherOrderBranchesNegativeSide": [
+            818,
+            810
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3513920,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            5832,
+            5826,
+            21110
+          ],
+          "offShellE7": [
+            5834,
+            5824,
+            21110
+          ],
+          "offShellNull": [
+            3072,
+            3072,
+            26624
+          ],
+          "offShellTwoE0PlusE7": [
+            5832,
+            5826,
+            21110
+          ],
+          "offShellE0PlusTwoE7": [
+            5834,
+            5824,
+            21110
+          ],
+          "kernelOfNullForm": 26624,
+          "simpleRootResidueInertia": [
+            1942,
+            1944,
+            22738
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1942,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2066048,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            3204,
+            2622,
+            26942
+          ],
+          "offShellE7": [
+            2798,
+            3028,
+            26942
+          ],
+          "offShellNull": [
+            1536,
+            1536,
+            29696
+          ],
+          "offShellTwoE0PlusE7": [
+            3204,
+            2622,
+            26942
+          ],
+          "offShellE0PlusTwoE7": [
+            2798,
+            3028,
+            26942
+          ],
+          "kernelOfNullForm": 29696,
+          "simpleRootResidueInertia": [
+            1174,
+            768,
+            27754
+          ],
+          "simpleRootCount": 1942,
+          "wrongSignSimpleRootsUnderBestOverallSign": 768,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            494,
+            318
+          ],
+          "higherOrderBranchesNegativeSide": [
+            494,
+            318
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1749760,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            5824,
+            5834,
+            53878
+          ],
+          "offShellE7": [
+            5826,
+            5832,
+            53878
+          ],
+          "offShellNull": [
+            3072,
+            3072,
+            59392
+          ],
+          "offShellTwoE0PlusE7": [
+            5824,
+            5834,
+            53878
+          ],
+          "offShellE0PlusTwoE7": [
+            5826,
+            5832,
+            53878
+          ],
+          "kernelOfNullForm": 59392,
+          "simpleRootResidueInertia": [
+            1942,
+            1944,
+            55506
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1942,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            810,
+            818
+          ],
+          "higherOrderBranchesNegativeSide": [
+            810,
+            818
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3513920,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            5824,
+            5834,
+            21110
+          ],
+          "offShellE7": [
+            5826,
+            5832,
+            21110
+          ],
+          "offShellNull": [
+            3072,
+            3072,
+            26624
+          ],
+          "offShellTwoE0PlusE7": [
+            5824,
+            5834,
+            21110
+          ],
+          "offShellE0PlusTwoE7": [
+            5826,
+            5832,
+            21110
+          ],
+          "kernelOfNullForm": 26624,
+          "simpleRootResidueInertia": [
+            1942,
+            1944,
+            22738
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1942,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2066048,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            54859,
+            55726,
+            118791
+          ],
+          "offShellE7": [
+            55726,
+            54859,
+            118791
+          ],
+          "offShellNull": [
+            41792,
+            41792,
+            145792
+          ],
+          "offShellTwoE0PlusE7": [
+            54859,
+            55732,
+            118785
+          ],
+          "offShellE0PlusTwoE7": [
+            55732,
+            54859,
+            118785
+          ],
+          "kernelOfNullForm": 145792,
+          "simpleRootResidueInertia": [
+            1958,
+            2432,
+            141402
+          ],
+          "simpleRootCount": 4390,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1958,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            11264,
+            17198,
+            37074
+          ],
+          "offShellE7": [
+            11680,
+            19342,
+            34514
+          ],
+          "offShellNull": [
+            9720,
+            16576,
+            39240
+          ],
+          "offShellTwoE0PlusE7": [
+            11768,
+            19254,
+            34514
+          ],
+          "offShellE0PlusTwoE7": [
+            11933,
+            19089,
+            34514
+          ],
+          "kernelOfNullForm": 39240,
+          "simpleRootResidueInertia": [
+            0,
+            1234,
+            38006
+          ],
+          "simpleRootCount": 1234,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            19342,
+            11680,
+            34514
+          ],
+          "offShellE7": [
+            17198,
+            11264,
+            37074
+          ],
+          "offShellNull": [
+            16576,
+            9720,
+            39240
+          ],
+          "offShellTwoE0PlusE7": [
+            19089,
+            11933,
+            34514
+          ],
+          "offShellE0PlusTwoE7": [
+            19254,
+            11768,
+            34514
+          ],
+          "kernelOfNullForm": 39240,
+          "simpleRootResidueInertia": [
+            0,
+            1234,
+            38006
+          ],
+          "simpleRootCount": 1234,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            26608,
+            26633,
+            176135
+          ],
+          "offShellE7": [
+            26608,
+            26633,
+            176135
+          ],
+          "offShellNull": [
+            11262,
+            11264,
+            206850
+          ],
+          "offShellTwoE0PlusE7": [
+            26635,
+            26612,
+            176129
+          ],
+          "offShellE0PlusTwoE7": [
+            26635,
+            26612,
+            176129
+          ],
+          "kernelOfNullForm": 206850,
+          "simpleRootResidueInertia": [
+            9779,
+            9779,
+            187292
+          ],
+          "simpleRootCount": 19558,
+          "wrongSignSimpleRootsUnderBestOverallSign": 9779,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "first-term-only",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 114687,
+        "xiSquaredNegative": 114687,
+        "nullCovector": 114687
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 98305,
+        "xiSquaredNegative": 98305,
+        "nullCovector": 98305
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            57343,
+            57344,
+            114689
+          ],
+          "offShellE7": [
+            57343,
+            57344,
+            114689
+          ],
+          "offShellNull": [
+            30689,
+            30685,
+            168002
+          ],
+          "offShellTwoE0PlusE7": [
+            57343,
+            57344,
+            114689
+          ],
+          "offShellE0PlusTwoE7": [
+            57343,
+            57344,
+            114689
+          ],
+          "kernelOfNullForm": 168002,
+          "simpleRootResidueInertia": [
+            24642,
+            24642,
+            118718
+          ],
+          "simpleRootCount": 49284,
+          "wrongSignSimpleRootsUnderBestOverallSign": 24642,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            2012,
+            2017
+          ],
+          "higherOrderBranchesNegativeSide": [
+            2012,
+            2017
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            32704,
+            28608,
+            53376
+          ],
+          "offShellE7": [
+            32736,
+            28672,
+            53280
+          ],
+          "offShellNull": [
+            28678,
+            30646,
+            55364
+          ],
+          "offShellTwoE0PlusE7": [
+            42976,
+            40960,
+            30752
+          ],
+          "offShellE0PlusTwoE7": [
+            42976,
+            40960,
+            30752
+          ],
+          "kernelOfNullForm": 55364,
+          "simpleRootResidueInertia": [
+            12288,
+            12288,
+            30788
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12288,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1081344,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            28608,
+            32768,
+            53312
+          ],
+          "offShellE7": [
+            28544,
+            32736,
+            53408
+          ],
+          "offShellNull": [
+            30587,
+            28679,
+            55422
+          ],
+          "offShellTwoE0PlusE7": [
+            40832,
+            43040,
+            30816
+          ],
+          "offShellE0PlusTwoE7": [
+            40832,
+            43040,
+            30816
+          ],
+          "kernelOfNullForm": 55422,
+          "simpleRootResidueInertia": [
+            12303,
+            12303,
+            30816
+          ],
+          "simpleRootCount": 24606,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12303,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1081344,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            30712,
+            30720,
+            53256
+          ],
+          "offShellE7": [
+            30712,
+            30720,
+            53256
+          ],
+          "offShellNull": [
+            15192,
+            15304,
+            84192
+          ],
+          "offShellTwoE0PlusE7": [
+            30712,
+            30720,
+            53256
+          ],
+          "offShellE0PlusTwoE7": [
+            30712,
+            30720,
+            53256
+          ],
+          "kernelOfNullForm": 84192,
+          "simpleRootResidueInertia": [
+            13536,
+            13536,
+            57120
+          ],
+          "simpleRootCount": 27072,
+          "wrongSignSimpleRootsUnderBestOverallSign": 13536,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 753664,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            45052,
+            45052,
+            73736
+          ],
+          "offShellE7": [
+            45052,
+            45052,
+            73736
+          ],
+          "offShellNull": [
+            20480,
+            20480,
+            122880
+          ],
+          "offShellTwoE0PlusE7": [
+            45052,
+            45052,
+            73736
+          ],
+          "offShellE0PlusTwoE7": [
+            45052,
+            45052,
+            73736
+          ],
+          "kernelOfNullForm": 122880,
+          "simpleRootResidueInertia": [
+            22526,
+            22526,
+            77828
+          ],
+          "simpleRootCount": 45052,
+          "wrongSignSimpleRootsUnderBestOverallSign": 22526,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            2046,
+            2046
+          ],
+          "higherOrderBranchesNegativeSide": [
+            2046,
+            2046
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 901120,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            15872,
+            15872,
+            33792
+          ],
+          "offShellE7": [
+            15872,
+            15872,
+            33792
+          ],
+          "offShellNull": [
+            9728,
+            9728,
+            46080
+          ],
+          "offShellTwoE0PlusE7": [
+            15872,
+            15872,
+            33792
+          ],
+          "offShellE0PlusTwoE7": [
+            15872,
+            15872,
+            33792
+          ],
+          "kernelOfNullForm": 46080,
+          "simpleRootResidueInertia": [
+            5120,
+            5120,
+            35840
+          ],
+          "simpleRootCount": 10240,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5120,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1024,
+            1024
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1024,
+            1024
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 901120,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            15872,
+            0,
+            16896
+          ],
+          "offShellE7": [
+            6144,
+            11264,
+            15360
+          ],
+          "offShellNull": [
+            9728,
+            5632,
+            17408
+          ],
+          "offShellTwoE0PlusE7": [
+            15872,
+            4096,
+            12800
+          ],
+          "offShellE0PlusTwoE7": [
+            8704,
+            11264,
+            12800
+          ],
+          "kernelOfNullForm": 17408,
+          "simpleRootResidueInertia": [
+            4608,
+            0,
+            12800
+          ],
+          "simpleRootCount": 4608,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 532480,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            7680,
+            8192,
+            16896
+          ],
+          "offShellE7": [
+            7680,
+            8192,
+            16896
+          ],
+          "offShellNull": [
+            5120,
+            4608,
+            23040
+          ],
+          "offShellTwoE0PlusE7": [
+            7680,
+            8192,
+            16896
+          ],
+          "offShellE0PlusTwoE7": [
+            7680,
+            8192,
+            16896
+          ],
+          "kernelOfNullForm": 23040,
+          "simpleRootResidueInertia": [
+            2560,
+            2560,
+            17920
+          ],
+          "simpleRootCount": 5120,
+          "wrongSignSimpleRootsUnderBestOverallSign": 2560,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            1024
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            1024
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 450560,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            15872,
+            15872,
+            33792
+          ],
+          "offShellE7": [
+            15872,
+            15872,
+            33792
+          ],
+          "offShellNull": [
+            9728,
+            9728,
+            46080
+          ],
+          "offShellTwoE0PlusE7": [
+            15872,
+            15872,
+            33792
+          ],
+          "offShellE0PlusTwoE7": [
+            15872,
+            15872,
+            33792
+          ],
+          "kernelOfNullForm": 46080,
+          "simpleRootResidueInertia": [
+            5120,
+            5120,
+            35840
+          ],
+          "simpleRootCount": 10240,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5120,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1024,
+            1024
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1024,
+            1024
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 901120,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            6144,
+            11264,
+            15360
+          ],
+          "offShellE7": [
+            15872,
+            0,
+            16896
+          ],
+          "offShellNull": [
+            9728,
+            5632,
+            17408
+          ],
+          "offShellTwoE0PlusE7": [
+            8704,
+            11264,
+            12800
+          ],
+          "offShellE0PlusTwoE7": [
+            15872,
+            4096,
+            12800
+          ],
+          "kernelOfNullForm": 17408,
+          "simpleRootResidueInertia": [
+            0,
+            4608,
+            12800
+          ],
+          "simpleRootCount": 4608,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 532480,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            59723,
+            53248,
+            116405
+          ],
+          "offShellE7": [
+            53248,
+            59723,
+            116405
+          ],
+          "offShellNull": [
+            57343,
+            57343,
+            114690
+          ],
+          "offShellTwoE0PlusE7": [
+            58931,
+            55755,
+            114690
+          ],
+          "offShellE0PlusTwoE7": [
+            55755,
+            58931,
+            114690
+          ],
+          "kernelOfNullForm": 114690,
+          "simpleRootResidueInertia": [
+            0,
+            0,
+            114690
+          ],
+          "simpleRootCount": 0,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            11264,
+            17408,
+            36864
+          ],
+          "offShellE7": [
+            7168,
+            23552,
+            34816
+          ],
+          "offShellNull": [
+            7168,
+            23552,
+            34816
+          ],
+          "offShellTwoE0PlusE7": [
+            9216,
+            21504,
+            34816
+          ],
+          "offShellE0PlusTwoE7": [
+            7168,
+            23552,
+            34816
+          ],
+          "kernelOfNullForm": 34816,
+          "simpleRootResidueInertia": [
+            0,
+            0,
+            34816
+          ],
+          "simpleRootCount": 0,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            23552,
+            7168,
+            34816
+          ],
+          "offShellE7": [
+            17408,
+            11264,
+            36864
+          ],
+          "offShellNull": [
+            23552,
+            7168,
+            34816
+          ],
+          "offShellTwoE0PlusE7": [
+            23552,
+            7168,
+            34816
+          ],
+          "offShellE0PlusTwoE7": [
+            21504,
+            9216,
+            34816
+          ],
+          "kernelOfNullForm": 34816,
+          "simpleRootResidueInertia": [
+            0,
+            0,
+            34816
+          ],
+          "simpleRootCount": 0,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            56495,
+            56476,
+            116405
+          ],
+          "offShellE7": [
+            56496,
+            56475,
+            116405
+          ],
+          "offShellNull": [
+            34814,
+            34815,
+            159747
+          ],
+          "offShellTwoE0PlusE7": [
+            57363,
+            57323,
+            114690
+          ],
+          "offShellE0PlusTwoE7": [
+            57343,
+            57343,
+            114690
+          ],
+          "kernelOfNullForm": 159747,
+          "simpleRootResidueInertia": [
+            22067,
+            22067,
+            115613
+          ],
+          "simpleRootCount": 44134,
+          "wrongSignSimpleRootsUnderBestOverallSign": 22067,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "canonical-untied-CAA",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 122864,
+        "xiSquaredNegative": 122864,
+        "nullCovector": 122864
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 90128,
+        "xiSquaredNegative": 90128,
+        "nullCovector": 90128
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            61432,
+            61432,
+            106512
+          ],
+          "offShellE7": [
+            61431,
+            61433,
+            106512
+          ],
+          "offShellNull": [
+            30719,
+            30720,
+            167937
+          ],
+          "offShellTwoE0PlusE7": [
+            61432,
+            61432,
+            106512
+          ],
+          "offShellE0PlusTwoE7": [
+            61431,
+            61433,
+            106512
+          ],
+          "kernelOfNullForm": 167937,
+          "simpleRootResidueInertia": [
+            30713,
+            30712,
+            106512
+          ],
+          "simpleRootCount": 61425,
+          "wrongSignSimpleRootsUnderBestOverallSign": 30712,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            0,
+            0
+          ],
+          "higherOrderBranchesNegativeSide": [
+            0,
+            0
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            36799,
+            32640,
+            45249
+          ],
+          "offShellE7": [
+            36799,
+            32768,
+            45121
+          ],
+          "offShellNull": [
+            28671,
+            30682,
+            55335
+          ],
+          "offShellTwoE0PlusE7": [
+            45022,
+            45025,
+            24641
+          ],
+          "offShellE0PlusTwoE7": [
+            44984,
+            45063,
+            24641
+          ],
+          "kernelOfNullForm": 55335,
+          "simpleRootResidueInertia": [
+            15124,
+            15098,
+            25113
+          ],
+          "simpleRootCount": 30222,
+          "wrongSignSimpleRootsUnderBestOverallSign": 15098,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2128008,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            32633,
+            36793,
+            45262
+          ],
+          "offShellE7": [
+            32505,
+            36793,
+            45390
+          ],
+          "offShellNull": [
+            30616,
+            28674,
+            55398
+          ],
+          "offShellTwoE0PlusE7": [
+            44894,
+            45013,
+            24781
+          ],
+          "offShellE0PlusTwoE7": [
+            44856,
+            45051,
+            24781
+          ],
+          "kernelOfNullForm": 55398,
+          "simpleRootResidueInertia": [
+            15096,
+            15070,
+            25232
+          ],
+          "simpleRootCount": 30166,
+          "wrongSignSimpleRootsUnderBestOverallSign": 15070,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2128008,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            34801,
+            34801,
+            45086
+          ],
+          "offShellE7": [
+            34793,
+            34809,
+            45086
+          ],
+          "offShellNull": [
+            16251,
+            16256,
+            82181
+          ],
+          "offShellTwoE0PlusE7": [
+            34801,
+            34801,
+            45086
+          ],
+          "offShellE0PlusTwoE7": [
+            34793,
+            34809,
+            45086
+          ],
+          "kernelOfNullForm": 82181,
+          "simpleRootResidueInertia": [
+            15613,
+            15605,
+            50963
+          ],
+          "simpleRootCount": 31218,
+          "wrongSignSimpleRootsUnderBestOverallSign": 15605,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1711696,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            49137,
+            49140,
+            65563
+          ],
+          "offShellE7": [
+            49139,
+            49138,
+            65563
+          ],
+          "offShellNull": [
+            20475,
+            20475,
+            122890
+          ],
+          "offShellTwoE0PlusE7": [
+            49137,
+            49140,
+            65563
+          ],
+          "offShellE0PlusTwoE7": [
+            49139,
+            49138,
+            65563
+          ],
+          "kernelOfNullForm": 122890,
+          "simpleRootResidueInertia": [
+            24576,
+            24578,
+            73736
+          ],
+          "simpleRootCount": 49154,
+          "wrongSignSimpleRootsUnderBestOverallSign": 24576,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            4086,
+            4087
+          ],
+          "higherOrderBranchesNegativeSide": [
+            4086,
+            4087
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1714720,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            19455,
+            19453,
+            26628
+          ],
+          "offShellE7": [
+            19453,
+            19455,
+            26628
+          ],
+          "offShellNull": [
+            12285,
+            12286,
+            40965
+          ],
+          "offShellTwoE0PlusE7": [
+            19455,
+            19453,
+            26628
+          ],
+          "offShellE0PlusTwoE7": [
+            19453,
+            19455,
+            26628
+          ],
+          "kernelOfNullForm": 40965,
+          "simpleRootResidueInertia": [
+            5635,
+            5633,
+            29697
+          ],
+          "simpleRootCount": 11268,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5633,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1535,
+            1534
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1535,
+            1534
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1714720,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            19455,
+            0,
+            13313
+          ],
+          "offShellE7": [
+            8191,
+            14336,
+            10241
+          ],
+          "offShellNull": [
+            10749,
+            7166,
+            14853
+          ],
+          "offShellTwoE0PlusE7": [
+            16527,
+            6760,
+            9481
+          ],
+          "offShellE0PlusTwoE7": [
+            9215,
+            14336,
+            9217
+          ],
+          "kernelOfNullForm": 14853,
+          "simpleRootResidueInertia": [
+            5636,
+            0,
+            9217
+          ],
+          "simpleRootCount": 5636,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 980080,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            9727,
+            9725,
+            13316
+          ],
+          "offShellE7": [
+            9213,
+            10239,
+            13316
+          ],
+          "offShellNull": [
+            6141,
+            6142,
+            20485
+          ],
+          "offShellTwoE0PlusE7": [
+            9727,
+            9725,
+            13316
+          ],
+          "offShellE0PlusTwoE7": [
+            9213,
+            10239,
+            13316
+          ],
+          "kernelOfNullForm": 20485,
+          "simpleRootResidueInertia": [
+            3075,
+            2561,
+            14849
+          ],
+          "simpleRootCount": 5636,
+          "wrongSignSimpleRootsUnderBestOverallSign": 2561,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            511,
+            1022
+          ],
+          "higherOrderBranchesNegativeSide": [
+            511,
+            1022
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 857144,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            19453,
+            19455,
+            26628
+          ],
+          "offShellE7": [
+            19455,
+            19453,
+            26628
+          ],
+          "offShellNull": [
+            12287,
+            12284,
+            40965
+          ],
+          "offShellTwoE0PlusE7": [
+            19453,
+            19455,
+            26628
+          ],
+          "offShellE0PlusTwoE7": [
+            19455,
+            19453,
+            26628
+          ],
+          "kernelOfNullForm": 40965,
+          "simpleRootResidueInertia": [
+            5633,
+            5635,
+            29697
+          ],
+          "simpleRootCount": 11268,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5633,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1533,
+            1536
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1533,
+            1536
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1714720,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            8191,
+            14336,
+            10241
+          ],
+          "offShellE7": [
+            19455,
+            0,
+            13313
+          ],
+          "offShellNull": [
+            10751,
+            7166,
+            14851
+          ],
+          "offShellTwoE0PlusE7": [
+            9215,
+            14336,
+            9217
+          ],
+          "offShellE0PlusTwoE7": [
+            16527,
+            6760,
+            9481
+          ],
+          "kernelOfNullForm": 14851,
+          "simpleRootResidueInertia": [
+            0,
+            5634,
+            9217
+          ],
+          "simpleRootCount": 5634,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 980036,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            59717,
+            61432,
+            108227
+          ],
+          "offShellE7": [
+            61432,
+            59717,
+            108227
+          ],
+          "offShellNull": [
+            58929,
+            58929,
+            111518
+          ],
+          "offShellTwoE0PlusE7": [
+            59723,
+            62218,
+            107435
+          ],
+          "offShellE0PlusTwoE7": [
+            62218,
+            59723,
+            107435
+          ],
+          "kernelOfNullForm": 111518,
+          "simpleRootResidueInertia": [
+            0,
+            4083,
+            107435
+          ],
+          "simpleRootCount": 4083,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            13706,
+            22980,
+            28850
+          ],
+          "offShellE7": [
+            13441,
+            23332,
+            28763
+          ],
+          "offShellNull": [
+            12892,
+            23542,
+            29102
+          ],
+          "offShellTwoE0PlusE7": [
+            13628,
+            23730,
+            28178
+          ],
+          "offShellE0PlusTwoE7": [
+            13454,
+            23904,
+            28178
+          ],
+          "kernelOfNullForm": 29102,
+          "simpleRootResidueInertia": [
+            714,
+            210,
+            28178
+          ],
+          "simpleRootCount": 924,
+          "wrongSignSimpleRootsUnderBestOverallSign": 210,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            23332,
+            13441,
+            28763
+          ],
+          "offShellE7": [
+            22980,
+            13706,
+            28850
+          ],
+          "offShellNull": [
+            23542,
+            12892,
+            29102
+          ],
+          "offShellTwoE0PlusE7": [
+            23904,
+            13454,
+            28178
+          ],
+          "offShellE0PlusTwoE7": [
+            23730,
+            13628,
+            28178
+          ],
+          "kernelOfNullForm": 29102,
+          "simpleRootResidueInertia": [
+            714,
+            210,
+            28178
+          ],
+          "simpleRootCount": 924,
+          "wrongSignSimpleRootsUnderBestOverallSign": 210,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            60557,
+            60592,
+            108227
+          ],
+          "offShellE7": [
+            60571,
+            60578,
+            108227
+          ],
+          "offShellNull": [
+            32305,
+            32306,
+            164765
+          ],
+          "offShellTwoE0PlusE7": [
+            60953,
+            60988,
+            107435
+          ],
+          "offShellE0PlusTwoE7": [
+            60967,
+            60974,
+            107435
+          ],
+          "kernelOfNullForm": 164765,
+          "simpleRootResidueInertia": [
+            28658,
+            28672,
+            107435
+          ],
+          "simpleRootCount": 57330,
+          "wrongSignSimpleRootsUnderBestOverallSign": 28658,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "E3A-minus-OmegaE3A",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 106496,
+        "xiSquaredNegative": 106496,
+        "nullCovector": 86016
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 106496,
+        "xiSquaredNegative": 106496,
+        "nullCovector": 126976
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            26645,
+            26603,
+            176128
+          ],
+          "offShellE7": [
+            26603,
+            26645,
+            176128
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            212992
+          ],
+          "offShellTwoE0PlusE7": [
+            26645,
+            26603,
+            176128
+          ],
+          "offShellE0PlusTwoE7": [
+            26603,
+            26645,
+            176128
+          ],
+          "kernelOfNullForm": 212992,
+          "simpleRootResidueInertia": [
+            12309,
+            12267,
+            188416
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12267,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            6144,
+            6144
+          ],
+          "higherOrderBranchesNegativeSide": [
+            6144,
+            6144
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            26645,
+            26603,
+            61440
+          ],
+          "offShellE7": [
+            26603,
+            26645,
+            61440
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            98304
+          ],
+          "offShellTwoE0PlusE7": [
+            26645,
+            26603,
+            61440
+          ],
+          "offShellE0PlusTwoE7": [
+            26603,
+            26645,
+            61440
+          ],
+          "kernelOfNullForm": 98304,
+          "simpleRootResidueInertia": [
+            12309,
+            12267,
+            73728
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12267,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2350088,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            26645,
+            26603,
+            61440
+          ],
+          "offShellE7": [
+            26603,
+            26645,
+            61440
+          ],
+          "offShellNull": [
+            8192,
+            8192,
+            98304
+          ],
+          "offShellTwoE0PlusE7": [
+            26645,
+            26603,
+            61440
+          ],
+          "offShellE0PlusTwoE7": [
+            26603,
+            26645,
+            61440
+          ],
+          "kernelOfNullForm": 98304,
+          "simpleRootResidueInertia": [
+            12309,
+            12267,
+            73728
+          ],
+          "simpleRootCount": 24576,
+          "wrongSignSimpleRootsUnderBestOverallSign": 12267,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2350088,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            13188,
+            13100,
+            88400
+          ],
+          "offShellE7": [
+            13116,
+            13172,
+            88400
+          ],
+          "offShellNull": [
+            4076,
+            4116,
+            106496
+          ],
+          "offShellTwoE0PlusE7": [
+            13188,
+            13100,
+            88400
+          ],
+          "offShellE0PlusTwoE7": [
+            13116,
+            13172,
+            88400
+          ],
+          "kernelOfNullForm": 106496,
+          "simpleRootResidueInertia": [
+            6068,
+            5996,
+            94432
+          ],
+          "simpleRootCount": 12064,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5996,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1773568,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            20508,
+            20452,
+            122880
+          ],
+          "offShellE7": [
+            20460,
+            20500,
+            122880
+          ],
+          "offShellNull": [
+            5122,
+            5118,
+            153600
+          ],
+          "offShellTwoE0PlusE7": [
+            20508,
+            20452,
+            122880
+          ],
+          "offShellE0PlusTwoE7": [
+            20460,
+            20500,
+            122880
+          ],
+          "kernelOfNullForm": 153600,
+          "simpleRootResidueInertia": [
+            10264,
+            10216,
+            133120
+          ],
+          "simpleRootCount": 20480,
+          "wrongSignSimpleRootsUnderBestOverallSign": 10216,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            5122,
+            5118
+          ],
+          "higherOrderBranchesNegativeSide": [
+            5122,
+            5118
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1968640,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            5856,
+            5802,
+            53878
+          ],
+          "offShellE7": [
+            5810,
+            5848,
+            53878
+          ],
+          "offShellNull": [
+            3066,
+            3078,
+            59392
+          ],
+          "offShellTwoE0PlusE7": [
+            5856,
+            5802,
+            53878
+          ],
+          "offShellE0PlusTwoE7": [
+            5810,
+            5848,
+            53878
+          ],
+          "kernelOfNullForm": 59392,
+          "simpleRootResidueInertia": [
+            1966,
+            1920,
+            55506
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1920,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            824,
+            804
+          ],
+          "higherOrderBranchesNegativeSide": [
+            824,
+            804
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1968640,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            5856,
+            5802,
+            21110
+          ],
+          "offShellE7": [
+            5810,
+            5848,
+            21110
+          ],
+          "offShellNull": [
+            3066,
+            3078,
+            26624
+          ],
+          "offShellTwoE0PlusE7": [
+            5856,
+            5802,
+            21110
+          ],
+          "offShellE0PlusTwoE7": [
+            5810,
+            5848,
+            21110
+          ],
+          "kernelOfNullForm": 26624,
+          "simpleRootResidueInertia": [
+            1966,
+            1920,
+            22738
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1920,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1207568,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            3084,
+            2742,
+            26942
+          ],
+          "offShellE7": [
+            2406,
+            3420,
+            26942
+          ],
+          "offShellNull": [
+            1342,
+            1730,
+            29696
+          ],
+          "offShellTwoE0PlusE7": [
+            3084,
+            2742,
+            26942
+          ],
+          "offShellE0PlusTwoE7": [
+            2406,
+            3420,
+            26942
+          ],
+          "kernelOfNullForm": 29696,
+          "simpleRootResidueInertia": [
+            1310,
+            632,
+            27754
+          ],
+          "simpleRootCount": 1942,
+          "wrongSignSimpleRootsUnderBestOverallSign": 632,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            432,
+            380
+          ],
+          "higherOrderBranchesNegativeSide": [
+            432,
+            380
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 982016,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            5848,
+            5810,
+            53878
+          ],
+          "offShellE7": [
+            5802,
+            5856,
+            53878
+          ],
+          "offShellNull": [
+            3078,
+            3066,
+            59392
+          ],
+          "offShellTwoE0PlusE7": [
+            5848,
+            5810,
+            53878
+          ],
+          "offShellE0PlusTwoE7": [
+            5802,
+            5856,
+            53878
+          ],
+          "kernelOfNullForm": 59392,
+          "simpleRootResidueInertia": [
+            1966,
+            1920,
+            55506
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1920,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            804,
+            824
+          ],
+          "higherOrderBranchesNegativeSide": [
+            804,
+            824
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1968640,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            5848,
+            5810,
+            21110
+          ],
+          "offShellE7": [
+            5802,
+            5856,
+            21110
+          ],
+          "offShellNull": [
+            3078,
+            3066,
+            26624
+          ],
+          "offShellTwoE0PlusE7": [
+            5848,
+            5810,
+            21110
+          ],
+          "offShellE0PlusTwoE7": [
+            5802,
+            5856,
+            21110
+          ],
+          "kernelOfNullForm": 26624,
+          "simpleRootResidueInertia": [
+            1966,
+            1920,
+            22738
+          ],
+          "simpleRootCount": 3886,
+          "wrongSignSimpleRootsUnderBestOverallSign": 1920,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1207568,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            49209,
+            57280,
+            122887
+          ],
+          "offShellE7": [
+            57280,
+            49209,
+            122887
+          ],
+          "offShellNull": [
+            38912,
+            38912,
+            151552
+          ],
+          "offShellTwoE0PlusE7": [
+            48814,
+            57661,
+            122901
+          ],
+          "offShellE0PlusTwoE7": [
+            57661,
+            48814,
+            122901
+          ],
+          "kernelOfNullForm": 151552,
+          "simpleRootResidueInertia": [
+            562,
+            7168,
+            143822
+          ],
+          "simpleRootCount": 7730,
+          "wrongSignSimpleRootsUnderBestOverallSign": 562,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            8948,
+            18254,
+            38334
+          ],
+          "offShellE7": [
+            14717,
+            14488,
+            36331
+          ],
+          "offShellNull": [
+            8436,
+            13344,
+            43756
+          ],
+          "offShellTwoE0PlusE7": [
+            8948,
+            20302,
+            36286
+          ],
+          "offShellE0PlusTwoE7": [
+            14324,
+            14414,
+            36798
+          ],
+          "kernelOfNullForm": 43756,
+          "simpleRootResidueInertia": [
+            0,
+            4818,
+            38938
+          ],
+          "simpleRootCount": 4818,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            14488,
+            14717,
+            36331
+          ],
+          "offShellE7": [
+            18254,
+            8948,
+            38334
+          ],
+          "offShellNull": [
+            13344,
+            8436,
+            43756
+          ],
+          "offShellTwoE0PlusE7": [
+            14414,
+            14324,
+            36798
+          ],
+          "offShellE0PlusTwoE7": [
+            20302,
+            8948,
+            36286
+          ],
+          "kernelOfNullForm": 43756,
+          "simpleRootResidueInertia": [
+            0,
+            4818,
+            38938
+          ],
+          "simpleRootCount": 4818,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            26624,
+            26617,
+            176135
+          ],
+          "offShellE7": [
+            26624,
+            26617,
+            176135
+          ],
+          "offShellNull": [
+            11263,
+            11263,
+            206850
+          ],
+          "offShellTwoE0PlusE7": [
+            26630,
+            26617,
+            176129
+          ],
+          "offShellE0PlusTwoE7": [
+            26630,
+            26617,
+            176129
+          ],
+          "kernelOfNullForm": 206850,
+          "simpleRootResidueInertia": [
+            9779,
+            9779,
+            187292
+          ],
+          "simpleRootCount": 19558,
+          "wrongSignSimpleRootsUnderBestOverallSign": 9779,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    },
+    {
+      "reading": "2E3A-plus-OmegaE3A",
+      "dimension": 229376,
+      "gaugeDimension": 16384,
+      "rankSigma": {
+        "xiSquaredPositive": 122850,
+        "xiSquaredNegative": 122850,
+        "nullCovector": 122850
+      },
+      "kernelSigmaExcessOverGauge": {
+        "xiSquaredPositive": 90142,
+        "xiSquaredNegative": 90142,
+        "nullCovector": 90142
+      },
+      "byPairingAndRestriction": {
+        "actual|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            61425,
+            61425,
+            106526
+          ],
+          "offShellE7": [
+            61424,
+            61426,
+            106526
+          ],
+          "offShellNull": [
+            32758,
+            32761,
+            163857
+          ],
+          "offShellTwoE0PlusE7": [
+            61425,
+            61425,
+            106526
+          ],
+          "offShellE0PlusTwoE7": [
+            61424,
+            61426,
+            106526
+          ],
+          "kernelOfNullForm": 163857,
+          "simpleRootResidueInertia": [
+            26619,
+            26618,
+            110620
+          ],
+          "simpleRootCount": 53237,
+          "wrongSignSimpleRootsUnderBestOverallSign": 26618,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            2048,
+            2046
+          ],
+          "higherOrderBranchesNegativeSide": [
+            2048,
+            2046
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 0,
+          "consistentTruncationAtQuadraticOrder": true
+        },
+        "actual|compact": {
+          "dimension": 114688,
+          "offShellE0": [
+            45048,
+            42948,
+            26692
+          ],
+          "offShellE7": [
+            45005,
+            43011,
+            26672
+          ],
+          "offShellNull": [
+            30707,
+            30730,
+            53251
+          ],
+          "offShellTwoE0PlusE7": [
+            47078,
+            47050,
+            20560
+          ],
+          "offShellE0PlusTwoE7": [
+            47068,
+            47124,
+            20496
+          ],
+          "kernelOfNullForm": 53251,
+          "simpleRootResidueInertia": [
+            18436,
+            18415,
+            16400
+          ],
+          "simpleRootCount": 36851,
+          "wrongSignSimpleRootsUnderBestOverallSign": 18415,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3608960,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|noncompact": {
+          "dimension": 114688,
+          "offShellE0": [
+            42876,
+            44999,
+            26813
+          ],
+          "offShellE7": [
+            42813,
+            45042,
+            26833
+          ],
+          "offShellNull": [
+            30706,
+            30730,
+            53252
+          ],
+          "offShellTwoE0PlusE7": [
+            47012,
+            47040,
+            20636
+          ],
+          "offShellE0PlusTwoE7": [
+            46938,
+            47050,
+            20700
+          ],
+          "kernelOfNullForm": 53252,
+          "simpleRootResidueInertia": [
+            18366,
+            18345,
+            16541
+          ],
+          "simpleRootCount": 36711,
+          "wrongSignSimpleRootsUnderBestOverallSign": 18345,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3608960,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalCompactStabiliser": {
+          "dimension": 114688,
+          "offShellE0": [
+            34794,
+            34794,
+            45100
+          ],
+          "offShellE7": [
+            34786,
+            34802,
+            45100
+          ],
+          "offShellNull": [
+            16403,
+            16353,
+            81932
+          ],
+          "offShellTwoE0PlusE7": [
+            34794,
+            34794,
+            45100
+          ],
+          "offShellE0PlusTwoE7": [
+            34786,
+            34802,
+            45100
+          ],
+          "kernelOfNullForm": 81932,
+          "simpleRootResidueInertia": [
+            15354,
+            15346,
+            51232
+          ],
+          "simpleRootCount": 30700,
+          "wrongSignSimpleRootsUnderBestOverallSign": 15346,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 2783376,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|normalIndexA": {
+          "dimension": 163840,
+          "offShellE0": [
+            49133,
+            49133,
+            65574
+          ],
+          "offShellE7": [
+            49134,
+            49132,
+            65574
+          ],
+          "offShellNull": [
+            20460,
+            20500,
+            122880
+          ],
+          "offShellTwoE0PlusE7": [
+            49133,
+            49133,
+            65574
+          ],
+          "offShellE0PlusTwoE7": [
+            49134,
+            49132,
+            65574
+          ],
+          "kernelOfNullForm": 122880,
+          "simpleRootResidueInertia": [
+            24566,
+            24567,
+            73747
+          ],
+          "simpleRootCount": 49133,
+          "wrongSignSimpleRootsUnderBestOverallSign": 24566,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            4107,
+            4066
+          ],
+          "higherOrderBranchesNegativeSide": [
+            4107,
+            4066
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3029640,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE7": [
+            19450,
+            19454,
+            26632
+          ],
+          "offShellNull": [
+            12283,
+            12287,
+            40966
+          ],
+          "offShellTwoE0PlusE7": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE0PlusTwoE7": [
+            19450,
+            19454,
+            26632
+          ],
+          "kernelOfNullForm": 40966,
+          "simpleRootResidueInertia": [
+            5632,
+            5630,
+            29704
+          ],
+          "simpleRootCount": 11262,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5630,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1537,
+            1535
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1537,
+            1535
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3029640,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            19313,
+            2702,
+            10753
+          ],
+          "offShellE7": [
+            9254,
+            14297,
+            9217
+          ],
+          "offShellNull": [
+            10704,
+            8750,
+            13314
+          ],
+          "offShellTwoE0PlusE7": [
+            18210,
+            5597,
+            8961
+          ],
+          "offShellE0PlusTwoE7": [
+            9661,
+            14146,
+            8961
+          ],
+          "kernelOfNullForm": 13314,
+          "simpleRootResidueInertia": [
+            4088,
+            521,
+            8705
+          ],
+          "simpleRootCount": 4609,
+          "wrongSignSimpleRootsUnderBestOverallSign": 521,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1813746,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentA-normalCompactStabiliser": {
+          "dimension": 32768,
+          "offShellE0": [
+            9724,
+            9724,
+            13320
+          ],
+          "offShellE7": [
+            9210,
+            10238,
+            13320
+          ],
+          "offShellNull": [
+            5627,
+            6655,
+            20486
+          ],
+          "offShellTwoE0PlusE7": [
+            9724,
+            9724,
+            13320
+          ],
+          "offShellE0PlusTwoE7": [
+            9210,
+            10238,
+            13320
+          ],
+          "kernelOfNullForm": 20486,
+          "simpleRootResidueInertia": [
+            3072,
+            2558,
+            14856
+          ],
+          "simpleRootCount": 5630,
+          "wrongSignSimpleRootsUnderBestOverallSign": 2558,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1025,
+            511
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1025,
+            511
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1512480,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE7": [
+            19454,
+            19450,
+            26632
+          ],
+          "offShellNull": [
+            12285,
+            12285,
+            40966
+          ],
+          "offShellTwoE0PlusE7": [
+            19452,
+            19452,
+            26632
+          ],
+          "offShellE0PlusTwoE7": [
+            19454,
+            19450,
+            26632
+          ],
+          "kernelOfNullForm": 40966,
+          "simpleRootResidueInertia": [
+            5630,
+            5632,
+            29704
+          ],
+          "simpleRootCount": 11262,
+          "wrongSignSimpleRootsUnderBestOverallSign": 5630,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": true,
+          "higherOrderBranchesPositiveSide": [
+            1537,
+            1535
+          ],
+          "higherOrderBranchesNegativeSide": [
+            1537,
+            1535
+          ],
+          "higherOrderConsistentWithEvenOrder": true,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 3029640,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "actual|xTangentB-compact": {
+          "dimension": 32768,
+          "offShellE0": [
+            9255,
+            14296,
+            9217
+          ],
+          "offShellE7": [
+            19303,
+            2712,
+            10753
+          ],
+          "offShellNull": [
+            10717,
+            8737,
+            13314
+          ],
+          "offShellTwoE0PlusE7": [
+            9660,
+            14147,
+            8961
+          ],
+          "offShellE0PlusTwoE7": [
+            18225,
+            5582,
+            8961
+          ],
+          "kernelOfNullForm": 13314,
+          "simpleRootResidueInertia": [
+            526,
+            4083,
+            8705
+          ],
+          "simpleRootCount": 4609,
+          "wrongSignSimpleRootsUnderBestOverallSign": 526,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": 1813746,
+          "consistentTruncationAtQuadraticOrder": false
+        },
+        "posAd|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            53900,
+            65520,
+            109956
+          ],
+          "offShellE7": [
+            65520,
+            53900,
+            109956
+          ],
+          "offShellNull": [
+            53904,
+            53904,
+            121568
+          ],
+          "offShellTwoE0PlusE7": [
+            54698,
+            66306,
+            108372
+          ],
+          "offShellE0PlusTwoE7": [
+            66306,
+            54698,
+            108372
+          ],
+          "kernelOfNullForm": 121568,
+          "simpleRootResidueInertia": [
+            0,
+            13196,
+            108372
+          ],
+          "simpleRootCount": 13196,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentA": {
+          "dimension": 65536,
+          "offShellE0": [
+            12086,
+            23760,
+            29690
+          ],
+          "offShellE7": [
+            18315,
+            17153,
+            30068
+          ],
+          "offShellNull": [
+            13900,
+            18706,
+            32930
+          ],
+          "offShellTwoE0PlusE7": [
+            13416,
+            23102,
+            29018
+          ],
+          "offShellE0PlusTwoE7": [
+            18952,
+            17566,
+            29018
+          ],
+          "kernelOfNullForm": 32930,
+          "simpleRootResidueInertia": [
+            0,
+            3912,
+            29018
+          ],
+          "simpleRootCount": 3912,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posAd|xTangentB": {
+          "dimension": 65536,
+          "offShellE0": [
+            17153,
+            18315,
+            30068
+          ],
+          "offShellE7": [
+            23760,
+            12086,
+            29690
+          ],
+          "offShellNull": [
+            18706,
+            13900,
+            32930
+          ],
+          "offShellTwoE0PlusE7": [
+            17566,
+            18952,
+            29018
+          ],
+          "offShellE0PlusTwoE7": [
+            23102,
+            13416,
+            29018
+          ],
+          "kernelOfNullForm": 32930,
+          "simpleRootResidueInertia": [
+            0,
+            3912,
+            29018
+          ],
+          "simpleRootCount": 3912,
+          "wrongSignSimpleRootsUnderBestOverallSign": 0,
+          "residueDefinite": true,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        },
+        "posForm|all": {
+          "dimension": 229376,
+          "offShellE0": [
+            59710,
+            59710,
+            109956
+          ],
+          "offShellE7": [
+            59702,
+            59718,
+            109956
+          ],
+          "offShellNull": [
+            38447,
+            38435,
+            152494
+          ],
+          "offShellTwoE0PlusE7": [
+            60502,
+            60502,
+            108372
+          ],
+          "offShellE0PlusTwoE7": [
+            60494,
+            60510,
+            108372
+          ],
+          "kernelOfNullForm": 152494,
+          "simpleRootResidueInertia": [
+            22055,
+            22067,
+            108372
+          ],
+          "simpleRootCount": 44122,
+          "wrongSignSimpleRootsUnderBestOverallSign": 22055,
+          "residueDefinite": false,
+          "lorentzInvariantRestriction": false,
+          "higherOrderBranchesPositiveSide": null,
+          "higherOrderBranchesNegativeSide": null,
+          "higherOrderConsistentWithEvenOrder": null,
+          "crossEntriesWithComplementSummedOverFiveCovectors": null,
+          "consistentTruncationAtQuadraticOrder": null
+        }
+      }
+    }
+  ],
+  "smallSignatureAnalogues": [
+    {
+      "signature": "(1,3)",
+      "member": "canonical-tied-CCA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 38,
+      "rankSigmaNull": 35,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        19,
+        19,
+        26
+      ],
+      "offShellSecondAxis": [
+        18,
+        20,
+        26
+      ],
+      "offShellNull": [
+        12,
+        12,
+        40
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        11,
+        24,
+        29
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        8,
+        27,
+        29
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        19,
+        0,
+        13
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        0,
+        19,
+        13
+      ],
+      "residueActual": [
+        6,
+        5,
+        29
+      ],
+      "wrongSignSimpleRoots": 5,
+      "higherOrderBranchesFirstAxisSide": [
+        1,
+        2
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        1,
+        2
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        31
+      ],
+      "residuePositiveFormControl": [
+        3,
+        5,
+        28
+      ],
+      "residueCompactRestricted": [
+        5,
+        0,
+        8
+      ],
+      "residueNonCompactRestricted": [
+        0,
+        3,
+        10
+      ],
+      "compactTruncationCrossEntries": 238
+    },
+    {
+      "signature": "(1,3)",
+      "member": "E3A",
+      "gaugePerpendicular": true,
+      "sigmaAntisymmetric": true,
+      "rankSigmaGeneric": 30,
+      "rankSigmaNull": 30,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        15,
+        15,
+        34
+      ],
+      "offShellSecondAxis": [
+        12,
+        18,
+        34
+      ],
+      "offShellNull": [
+        6,
+        11,
+        47
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        0,
+        30,
+        34
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        8,
+        18,
+        38
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        15,
+        0,
+        17
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        0,
+        15,
+        17
+      ],
+      "residueActual": [
+        7,
+        4,
+        36
+      ],
+      "wrongSignSimpleRoots": 4,
+      "higherOrderBranchesFirstAxisSide": [
+        2,
+        0
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        2,
+        0
+      ],
+      "residuePositiveAdControl": [
+        0,
+        8,
+        34
+      ],
+      "residuePositiveFormControl": [
+        0,
+        3,
+        34
+      ],
+      "residueCompactRestricted": [
+        5,
+        0,
+        10
+      ],
+      "residueNonCompactRestricted": [
+        0,
+        4,
+        17
+      ],
+      "compactTruncationCrossEntries": 80
+    },
+    {
+      "signature": "(1,3)",
+      "member": "first-term-only",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 31,
+      "rankSigmaNull": 31,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        15,
+        16,
+        33
+      ],
+      "offShellSecondAxis": [
+        15,
+        16,
+        33
+      ],
+      "offShellNull": [
+        10,
+        9,
+        45
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        11,
+        17,
+        36
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        7,
+        23,
+        34
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        15,
+        0,
+        17
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        0,
+        16,
+        16
+      ],
+      "residueActual": [
+        5,
+        5,
+        35
+      ],
+      "wrongSignSimpleRoots": 5,
+      "higherOrderBranchesFirstAxisSide": [
+        0,
+        2
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        0,
+        2
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        34
+      ],
+      "residuePositiveFormControl": [
+        2,
+        3,
+        34
+      ],
+      "residueCompactRestricted": [
+        4,
+        0,
+        12
+      ],
+      "residueNonCompactRestricted": [
+        0,
+        5,
+        13
+      ],
+      "compactTruncationCrossEntries": 80
+    },
+    {
+      "signature": "(1,3)",
+      "member": "canonical-untied-CAA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 34,
+      "rankSigmaNull": 34,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        18,
+        16,
+        30
+      ],
+      "offShellSecondAxis": [
+        15,
+        19,
+        30
+      ],
+      "offShellNull": [
+        9,
+        10,
+        45
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        7,
+        27,
+        30
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        8,
+        24,
+        32
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        18,
+        0,
+        14
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        0,
+        16,
+        16
+      ],
+      "residueActual": [
+        9,
+        6,
+        30
+      ],
+      "wrongSignSimpleRoots": 6,
+      "higherOrderBranchesFirstAxisSide": [
+        0,
+        0
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        0,
+        0
+      ],
+      "residuePositiveAdControl": [
+        0,
+        1,
+        30
+      ],
+      "residuePositiveFormControl": [
+        4,
+        8,
+        30
+      ],
+      "residueCompactRestricted": [
+        10,
+        0,
+        9
+      ],
+      "residueNonCompactRestricted": [
+        0,
+        6,
+        13
+      ],
+      "compactTruncationCrossEntries": 68
+    },
+    {
+      "signature": "(3,1)",
+      "member": "canonical-tied-CCA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 38,
+      "rankSigmaNull": 35,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        19,
+        19,
+        26
+      ],
+      "offShellSecondAxis": [
+        14,
+        24,
+        26
+      ],
+      "offShellNull": [
+        8,
+        16,
+        40
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        27,
+        8,
+        29
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        24,
+        11,
+        29
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        8,
+        14,
+        10
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        14,
+        8,
+        10
+      ],
+      "residueActual": [
+        8,
+        3,
+        29
+      ],
+      "wrongSignSimpleRoots": 3,
+      "higherOrderBranchesFirstAxisSide": [
+        3,
+        0
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        3,
+        0
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        31
+      ],
+      "residuePositiveFormControl": [
+        5,
+        3,
+        28
+      ],
+      "residueCompactRestricted": [
+        0,
+        2,
+        10
+      ],
+      "residueNonCompactRestricted": [
+        6,
+        0,
+        8
+      ],
+      "compactTruncationCrossEntries": 238
+    },
+    {
+      "signature": "(3,1)",
+      "member": "E3A",
+      "gaugePerpendicular": true,
+      "sigmaAntisymmetric": true,
+      "rankSigmaGeneric": 30,
+      "rankSigmaNull": 30,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        15,
+        15,
+        34
+      ],
+      "offShellSecondAxis": [
+        12,
+        18,
+        34
+      ],
+      "offShellNull": [
+        8,
+        9,
+        47
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        18,
+        8,
+        38
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        30,
+        0,
+        34
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        6,
+        11,
+        15
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        11,
+        6,
+        15
+      ],
+      "residueActual": [
+        7,
+        4,
+        36
+      ],
+      "wrongSignSimpleRoots": 4,
+      "higherOrderBranchesFirstAxisSide": [
+        0,
+        2
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        0,
+        2
+      ],
+      "residuePositiveAdControl": [
+        0,
+        8,
+        34
+      ],
+      "residuePositiveFormControl": [
+        3,
+        0,
+        34
+      ],
+      "residueCompactRestricted": [
+        0,
+        3,
+        15
+      ],
+      "residueNonCompactRestricted": [
+        6,
+        0,
+        12
+      ],
+      "compactTruncationCrossEntries": 80
+    },
+    {
+      "signature": "(3,1)",
+      "member": "first-term-only",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 31,
+      "rankSigmaNull": 31,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        15,
+        16,
+        33
+      ],
+      "offShellSecondAxis": [
+        7,
+        24,
+        33
+      ],
+      "offShellNull": [
+        4,
+        15,
+        45
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        23,
+        7,
+        34
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        17,
+        11,
+        36
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        4,
+        11,
+        17
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        11,
+        8,
+        13
+      ],
+      "residueActual": [
+        9,
+        1,
+        35
+      ],
+      "wrongSignSimpleRoots": 1,
+      "higherOrderBranchesFirstAxisSide": [
+        2,
+        0
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        2,
+        0
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        34
+      ],
+      "residuePositiveFormControl": [
+        5,
+        0,
+        34
+      ],
+      "residueCompactRestricted": [
+        0,
+        0,
+        17
+      ],
+      "residueNonCompactRestricted": [
+        9,
+        0,
+        8
+      ],
+      "compactTruncationCrossEntries": 80
+    },
+    {
+      "signature": "(3,1)",
+      "member": "canonical-untied-CAA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 34,
+      "rankSigmaNull": 34,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        16,
+        18,
+        30
+      ],
+      "offShellSecondAxis": [
+        13,
+        21,
+        30
+      ],
+      "offShellNull": [
+        7,
+        12,
+        45
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        24,
+        8,
+        32
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        27,
+        7,
+        30
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        7,
+        14,
+        11
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        11,
+        7,
+        14
+      ],
+      "residueActual": [
+        9,
+        6,
+        30
+      ],
+      "wrongSignSimpleRoots": 6,
+      "higherOrderBranchesFirstAxisSide": [
+        0,
+        0
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        0,
+        0
+      ],
+      "residuePositiveAdControl": [
+        0,
+        1,
+        30
+      ],
+      "residuePositiveFormControl": [
+        12,
+        0,
+        30
+      ],
+      "residueCompactRestricted": [
+        0,
+        5,
+        11
+      ],
+      "residueNonCompactRestricted": [
+        11,
+        0,
+        11
+      ],
+      "compactTruncationCrossEntries": 68
+    },
+    {
+      "signature": "(2,2)",
+      "member": "canonical-tied-CCA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 38,
+      "rankSigmaNull": 35,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        19,
+        19,
+        26
+      ],
+      "offShellSecondAxis": [
+        20,
+        18,
+        26
+      ],
+      "offShellNull": [
+        12,
+        12,
+        40
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        17,
+        15,
+        32
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        15,
+        17,
+        32
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        14,
+        8,
+        10
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        8,
+        14,
+        10
+      ],
+      "residueActual": [
+        5,
+        6,
+        29
+      ],
+      "wrongSignSimpleRoots": 5,
+      "higherOrderBranchesFirstAxisSide": [
+        2,
+        1
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        2,
+        1
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        32
+      ],
+      "residuePositiveFormControl": [
+        3,
+        3,
+        31
+      ],
+      "residueCompactRestricted": [
+        2,
+        2,
+        8
+      ],
+      "residueNonCompactRestricted": [
+        2,
+        2,
+        9
+      ],
+      "compactTruncationCrossEntries": 284
+    },
+    {
+      "signature": "(2,2)",
+      "member": "E3A",
+      "gaugePerpendicular": true,
+      "sigmaAntisymmetric": true,
+      "rankSigmaGeneric": 30,
+      "rankSigmaNull": 30,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        15,
+        15,
+        34
+      ],
+      "offShellSecondAxis": [
+        16,
+        14,
+        34
+      ],
+      "offShellNull": [
+        9,
+        8,
+        47
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        8,
+        18,
+        38
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        18,
+        8,
+        38
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        11,
+        6,
+        15
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        6,
+        11,
+        15
+      ],
+      "residueActual": [
+        5,
+        6,
+        36
+      ],
+      "wrongSignSimpleRoots": 5,
+      "higherOrderBranchesFirstAxisSide": [
+        1,
+        1
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        1,
+        1
+      ],
+      "residuePositiveAdControl": [
+        0,
+        8,
+        36
+      ],
+      "residuePositiveFormControl": [
+        1,
+        1,
+        36
+      ],
+      "residueCompactRestricted": [
+        1,
+        3,
+        14
+      ],
+      "residueNonCompactRestricted": [
+        1,
+        3,
+        13
+      ],
+      "compactTruncationCrossEntries": 96
+    },
+    {
+      "signature": "(2,2)",
+      "member": "first-term-only",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 31,
+      "rankSigmaNull": 31,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        16,
+        15,
+        33
+      ],
+      "offShellSecondAxis": [
+        16,
+        15,
+        33
+      ],
+      "offShellNull": [
+        10,
+        9,
+        45
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        16,
+        12,
+        36
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        12,
+        16,
+        36
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        11,
+        4,
+        17
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        8,
+        11,
+        13
+      ],
+      "residueActual": [
+        5,
+        5,
+        35
+      ],
+      "wrongSignSimpleRoots": 5,
+      "higherOrderBranchesFirstAxisSide": [
+        1,
+        1
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        1,
+        1
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        34
+      ],
+      "residuePositiveFormControl": [
+        3,
+        1,
+        35
+      ],
+      "residueCompactRestricted": [
+        2,
+        2,
+        13
+      ],
+      "residueNonCompactRestricted": [
+        2,
+        2,
+        12
+      ],
+      "compactTruncationCrossEntries": 96
+    },
+    {
+      "signature": "(2,2)",
+      "member": "canonical-untied-CAA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 37,
+      "rankSigmaNull": 35,
+      "gauge": 16,
+      "dimension": 64,
+      "offShellFirstAxis": [
+        19,
+        18,
+        27
+      ],
+      "offShellSecondAxis": [
+        20,
+        17,
+        27
+      ],
+      "offShellNull": [
+        12,
+        11,
+        41
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        16,
+        17,
+        31
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        17,
+        16,
+        31
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        14,
+        7,
+        11
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        8,
+        13,
+        11
+      ],
+      "residueActual": [
+        5,
+        6,
+        30
+      ],
+      "wrongSignSimpleRoots": 5,
+      "higherOrderBranchesFirstAxisSide": [
+        2,
+        1
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        2,
+        1
+      ],
+      "residuePositiveAdControl": [
+        0,
+        1,
+        31
+      ],
+      "residuePositiveFormControl": [
+        3,
+        1,
+        32
+      ],
+      "residueCompactRestricted": [
+        3,
+        5,
+        8
+      ],
+      "residueNonCompactRestricted": [
+        2,
+        4,
+        9
+      ],
+      "compactTruncationCrossEntries": 110
+    },
+    {
+      "signature": "(3,3)",
+      "member": "canonical-tied-CCA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 222,
+      "rankSigmaNull": 207,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        111,
+        111,
+        162
+      ],
+      "offShellSecondAxis": [
+        110,
+        112,
+        162
+      ],
+      "offShellNull": [
+        64,
+        64,
+        256
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        107,
+        95,
+        182
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        95,
+        107,
+        182
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        76,
+        56,
+        60
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        56,
+        76,
+        60
+      ],
+      "residueActual": [
+        40,
+        39,
+        177
+      ],
+      "wrongSignSimpleRoots": 39,
+      "higherOrderBranchesFirstAxisSide": [
+        7,
+        8
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        7,
+        8
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        184
+      ],
+      "residuePositiveFormControl": [
+        27,
+        27,
+        179
+      ],
+      "residueCompactRestricted": [
+        24,
+        20,
+        36
+      ],
+      "residueNonCompactRestricted": [
+        20,
+        16,
+        44
+      ],
+      "compactTruncationCrossEntries": 2988
+    },
+    {
+      "signature": "(3,3)",
+      "member": "E3A",
+      "gaugePerpendicular": true,
+      "sigmaAntisymmetric": true,
+      "rankSigmaGeneric": 210,
+      "rankSigmaNull": 210,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        105,
+        105,
+        174
+      ],
+      "offShellSecondAxis": [
+        104,
+        106,
+        174
+      ],
+      "offShellNull": [
+        58,
+        61,
+        265
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        72,
+        120,
+        192
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        120,
+        72,
+        192
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        72,
+        53,
+        67
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        53,
+        72,
+        67
+      ],
+      "residueActual": [
+        39,
+        38,
+        188
+      ],
+      "wrongSignSimpleRoots": 38,
+      "higherOrderBranchesFirstAxisSide": [
+        8,
+        6
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        8,
+        6
+      ],
+      "residuePositiveAdControl": [
+        0,
+        46,
+        184
+      ],
+      "residuePositiveFormControl": [
+        18,
+        22,
+        184
+      ],
+      "residueCompactRestricted": [
+        23,
+        22,
+        41
+      ],
+      "residueNonCompactRestricted": [
+        17,
+        16,
+        54
+      ],
+      "compactTruncationCrossEntries": 1520
+    },
+    {
+      "signature": "(3,3)",
+      "member": "chiral-einstein-match-CCA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 176,
+      "rankSigmaNull": 148,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        41,
+        39,
+        304
+      ],
+      "offShellSecondAxis": [
+        39,
+        41,
+        304
+      ],
+      "offShellNull": [
+        16,
+        16,
+        352
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        84,
+        89,
+        211
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        89,
+        84,
+        211
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        41,
+        39,
+        112
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        41,
+        39,
+        112
+      ],
+      "residueActual": [
+        17,
+        15,
+        320
+      ],
+      "wrongSignSimpleRoots": 15,
+      "higherOrderBranchesFirstAxisSide": [
+        8,
+        8
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        8,
+        8
+      ],
+      "residuePositiveAdControl": [
+        9,
+        16,
+        231
+      ],
+      "residuePositiveFormControl": [
+        6,
+        6,
+        318
+      ],
+      "residueCompactRestricted": [
+        17,
+        15,
+        128
+      ],
+      "residueNonCompactRestricted": [
+        17,
+        15,
+        128
+      ],
+      "compactTruncationCrossEntries": 2484
+    },
+    {
+      "signature": "(3,3)",
+      "member": "first-term-only",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 191,
+      "rankSigmaNull": 191,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        95,
+        96,
+        193
+      ],
+      "offShellSecondAxis": [
+        95,
+        96,
+        193
+      ],
+      "offShellNull": [
+        53,
+        53,
+        278
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        101,
+        80,
+        203
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        80,
+        101,
+        203
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        60,
+        44,
+        88
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        44,
+        64,
+        84
+      ],
+      "residueActual": [
+        38,
+        38,
+        202
+      ],
+      "wrongSignSimpleRoots": 38,
+      "higherOrderBranchesFirstAxisSide": [
+        4,
+        5
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        4,
+        5
+      ],
+      "residuePositiveAdControl": [
+        0,
+        0,
+        194
+      ],
+      "residuePositiveFormControl": [
+        22,
+        22,
+        199
+      ],
+      "residueCompactRestricted": [
+        16,
+        16,
+        62
+      ],
+      "residueNonCompactRestricted": [
+        17,
+        17,
+        62
+      ],
+      "compactTruncationCrossEntries": 896
+    },
+    {
+      "signature": "(3,3)",
+      "member": "canonical-untied-CAA",
+      "gaugePerpendicular": false,
+      "sigmaAntisymmetric": false,
+      "rankSigmaGeneric": 216,
+      "rankSigmaNull": 216,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        108,
+        108,
+        168
+      ],
+      "offShellSecondAxis": [
+        107,
+        109,
+        168
+      ],
+      "offShellNull": [
+        55,
+        56,
+        273
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        99,
+        108,
+        177
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        108,
+        99,
+        177
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        75,
+        56,
+        61
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        53,
+        73,
+        66
+      ],
+      "residueActual": [
+        53,
+        52,
+        168
+      ],
+      "wrongSignSimpleRoots": 52,
+      "higherOrderBranchesFirstAxisSide": [
+        0,
+        0
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        0,
+        0
+      ],
+      "residuePositiveAdControl": [
+        0,
+        11,
+        173
+      ],
+      "residuePositiveFormControl": [
+        42,
+        48,
+        173
+      ],
+      "residueCompactRestricted": [
+        26,
+        26,
+        41
+      ],
+      "residueNonCompactRestricted": [
+        23,
+        23,
+        50
+      ],
+      "compactTruncationCrossEntries": 1256
+    },
+    {
+      "signature": "(3,3)",
+      "member": "E3A-minus-OmegaE3A",
+      "gaugePerpendicular": true,
+      "sigmaAntisymmetric": true,
+      "rankSigmaGeneric": 160,
+      "rankSigmaNull": 144,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        43,
+        37,
+        304
+      ],
+      "offShellSecondAxis": [
+        37,
+        43,
+        304
+      ],
+      "offShellNull": [
+        16,
+        16,
+        352
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        65,
+        92,
+        227
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        92,
+        65,
+        227
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        43,
+        37,
+        112
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        43,
+        37,
+        112
+      ],
+      "residueActual": [
+        19,
+        13,
+        320
+      ],
+      "wrongSignSimpleRoots": 13,
+      "higherOrderBranchesFirstAxisSide": [
+        8,
+        8
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        8,
+        8
+      ],
+      "residuePositiveAdControl": [
+        1,
+        28,
+        243
+      ],
+      "residuePositiveFormControl": [
+        6,
+        6,
+        318
+      ],
+      "residueCompactRestricted": [
+        19,
+        13,
+        128
+      ],
+      "residueNonCompactRestricted": [
+        19,
+        13,
+        128
+      ],
+      "compactTruncationCrossEntries": 1732
+    },
+    {
+      "signature": "(3,3)",
+      "member": "2E3A-plus-OmegaE3A",
+      "gaugePerpendicular": true,
+      "sigmaAntisymmetric": true,
+      "rankSigmaGeneric": 210,
+      "rankSigmaNull": 210,
+      "gauge": 64,
+      "dimension": 384,
+      "offShellFirstAxis": [
+        105,
+        105,
+        174
+      ],
+      "offShellSecondAxis": [
+        104,
+        106,
+        174
+      ],
+      "offShellNull": [
+        58,
+        61,
+        265
+      ],
+      "offShellFirstAxisPositiveAdControl": [
+        72,
+        120,
+        192
+      ],
+      "offShellSecondAxisPositiveAdControl": [
+        120,
+        72,
+        192
+      ],
+      "offShellFirstAxisCompactRestricted": [
+        80,
+        69,
+        43
+      ],
+      "offShellFirstAxisNonCompactRestricted": [
+        63,
+        73,
+        56
+      ],
+      "residueActual": [
+        39,
+        38,
+        188
+      ],
+      "wrongSignSimpleRoots": 38,
+      "higherOrderBranchesFirstAxisSide": [
+        8,
+        6
+      ],
+      "higherOrderBranchesSecondAxisSide": [
+        8,
+        6
+      ],
+      "residuePositiveAdControl": [
+        0,
+        46,
+        184
+      ],
+      "residuePositiveFormControl": [
+        18,
+        22,
+        184
+      ],
+      "residueCompactRestricted": [
+        27,
+        23,
+        33
+      ],
+      "residueNonCompactRestricted": [
+        21,
+        17,
+        46
+      ],
+      "compactTruncationCrossEntries": 2540
+    }
+  ],
+  "predictionLog": [
+    {
+      "prediction": "P1 plain Yang-Mills in (7,7), u(64,64): residue inertia (98304,98304)",
+      "recordedBeforeFirstRun": true,
+      "outcome": "held"
+    },
+    {
+      "prediction": "P2 every Shiab reading has an indefinite residue form with n\u002B = n- exactly",
+      "recordedBeforeFirstRun": true,
+      "outcome": "partly: indefinite in every reading, but n\u002B != n- in at least one"
+    },
+    {
+      "prediction": "P3 residue stays indefinite with a positive ad form (form-index source alone) and with a positive form metric (algebra source alone)",
+      "recordedBeforeFirstRun": true,
+      "outcome": "positive-form half held in every reading: True; positive-ad half REFUTED for the formal residue: it is semidefinite or zero in 5 of 7 readings (indefinite only in: chiral-einstein-match-CCA, E3A-minus-OmegaE3A); the positive-ad OFF-shell form at e0 is nevertheless indefinite in every reading: True"
+    },
+    {
+      "prediction": "P4 restriction to u(64)\u002Bu(64) is not a consistent quadratic truncation for any Shiab reading, but is for Yang-Mills",
+      "recordedBeforeFirstRun": true,
+      "outcome": "held"
+    },
+    {
+      "prediction": "P5 restricted to u(64)\u002Bu(64) the (7,7) residue is still indefinite",
+      "recordedBeforeFirstRun": true,
+      "outcome": "held"
+    },
+    {
+      "prediction": "P6 Lorentzian (1,3) analogue with u(2,2): E3A residue indefinite; restricted to the compact subalgebra definite",
+      "recordedBeforeFirstRun": true,
+      "outcome": "full (7,4,36), compact-restricted (5,0,10): held"
+    },
+    {
+      "prediction": "P7 ker sigma(xi) strictly larger than gauge for every Shiab reading at every nonzero xi",
+      "recordedBeforeFirstRun": true,
+      "outcome": "held"
+    }
+  ],
+  "bigIntegerFallbacks": 1233,
+  "runtimeSeconds": 19.5,
+  "peakWorkingSetMiB": 228,
+  "checks": [
+    {
+      "checkId": "inertia-routine-self-test",
+      "passed": true,
+      "detail": "7 hand-known matrices (including zero-diagonal and rank-deficient cases) and 400/400 seeded pseudo-random integer symmetric matrices: congruence elimination agrees with the independent Faddeev-LeVerrier/Descartes count"
+    },
+    {
+      "checkId": "control-algebra-forms",
+      "passed": true,
+      "detail": "-Re Tr(XY) on explicit 2x2 bases is diagonal with (compact,non-compact) counts su(2): (3,0), u(2): (4,0), u(1,1): (2,2), sl(2,R): (1,2)"
+    },
+    {
+      "checkId": "control-yang-mills-(1,3)-su(2)",
+      "passed": true,
+      "detail": "timelike (0,9,3), spacelike (6,3,3), null (0,3,9); residue form on ker M(null) (0,6,3) -\u003E 0 wrong-sign transverse directions (healthy as known); kernel of sigma = gauge at every covector; 25 inertia values confirmed by the independent method"
+    },
+    {
+      "checkId": "control-yang-mills-(1,3)-u(2)",
+      "passed": true,
+      "detail": "timelike (0,12,4), spacelike (8,4,4), null (0,4,12); residue form on ker M(null) (0,8,4) -\u003E 0 wrong-sign transverse directions (healthy as known); kernel of sigma = gauge at every covector; 25 inertia values confirmed by the independent method"
+    },
+    {
+      "checkId": "control-yang-mills-(1,3)-u(1,1)",
+      "passed": true,
+      "detail": "timelike (6,6,4), spacelike (6,6,4), null (2,2,12); residue form on ker M(null) (4,4,4) -\u003E 4 wrong-sign transverse directions (unhealthy as known); kernel of sigma = gauge at every covector; 25 inertia values confirmed by the independent method"
+    },
+    {
+      "checkId": "control-yang-mills-(1,3)-sl(2,R)",
+      "passed": true,
+      "detail": "timelike (6,3,3), spacelike (4,5,3), null (2,1,9); residue form on ker M(null) (4,2,3) -\u003E 2 wrong-sign transverse directions (unhealthy as known); kernel of sigma = gauge at every covector; 25 inertia values confirmed by the independent method"
+    },
+    {
+      "checkId": "control-linearized-gravity-(1,3)",
+      "passed": true,
+      "detail": "Fierz-Pauli symbol form on symmetric h (10 components, 4 gauge): timelike (5, 1, 4), spacelike (3, 3, 4), null (3, 1, 6); residue form on ker M(null) (dim 6) = (2,0,4): off shell the timelike form is INDEFINITE (conformal mode) while the on-shell residue is definite of rank 2; gauge invariance verified exactly"
+    },
+    {
+      "checkId": "small-signature-(1,3)",
+      "passed": true,
+      "detail": "ad sign rule B(f_J) = (-1)^|J cap positive axes| holds, compact/non-compact = 8/8; Omega operators real in this signature: False; dense Yang-Mills equals the tensor rule: True; block path equals dense path for every member (all keys): True; Phase632 tables equal the literal chain on 36864 entries: True; unique gauge-perpendicular G-antisymmetric sign combination (-1,1), canonical member not gauge-perpendicular: True. canonical-tied-CCA: simple-root residue (6,5,29), higher-order branches (1,2)/(1,2), compact-restricted (5,0,8), positive-ad control (0,0,31); E3A: simple-root residue (7,4,36), higher-order branches (2,0)/(2,0), compact-restricted (5,0,10), positive-ad control (0,8,34); first-term-only: simple-root residue (5,5,35), higher-order branches (0,2)/(0,2), compact-restricted (4,0,12), positive-ad control (0,0,34); canonical-untied-CAA: simple-root residue (9,6,30), higher-order branches (0,0)/(0,0), compact-restricted (10,0,9), positive-ad control (0,1,30)"
+    },
+    {
+      "checkId": "small-signature-(3,1)",
+      "passed": true,
+      "detail": "ad sign rule B(f_J) = (-1)^|J cap positive axes| holds, compact/non-compact = 8/8; Omega operators real in this signature: False; dense Yang-Mills equals the tensor rule: True; block path equals dense path for every member (all keys): True; Phase632 tables equal the literal chain on 36864 entries: True; unique gauge-perpendicular G-antisymmetric sign combination (-1,1), canonical member not gauge-perpendicular: True. canonical-tied-CCA: simple-root residue (8,3,29), higher-order branches (3,0)/(3,0), compact-restricted (0,2,10), positive-ad control (0,0,31); E3A: simple-root residue (7,4,36), higher-order branches (0,2)/(0,2), compact-restricted (0,3,15), positive-ad control (0,8,34); first-term-only: simple-root residue (9,1,35), higher-order branches (2,0)/(2,0), compact-restricted (0,0,17), positive-ad control (0,0,34); canonical-untied-CAA: simple-root residue (9,6,30), higher-order branches (0,0)/(0,0), compact-restricted (0,5,11), positive-ad control (0,1,30)"
+    },
+    {
+      "checkId": "small-signature-(2,2)",
+      "passed": true,
+      "detail": "ad sign rule B(f_J) = (-1)^|J cap positive axes| holds, compact/non-compact = 8/8; Omega operators real in this signature: False; dense Yang-Mills equals the tensor rule: True; block path equals dense path for every member (all keys): True; Phase632 tables equal the literal chain on 36864 entries: True; unique gauge-perpendicular G-antisymmetric sign combination (1,-1), canonical member not gauge-perpendicular: True. canonical-tied-CCA: simple-root residue (5,6,29), higher-order branches (2,1)/(2,1), compact-restricted (2,2,8), positive-ad control (0,0,32); E3A: simple-root residue (5,6,36), higher-order branches (1,1)/(1,1), compact-restricted (1,3,14), positive-ad control (0,8,36); first-term-only: simple-root residue (5,5,35), higher-order branches (1,1)/(1,1), compact-restricted (2,2,13), positive-ad control (0,0,34); canonical-untied-CAA: simple-root residue (5,6,30), higher-order branches (2,1)/(2,1), compact-restricted (3,5,8), positive-ad control (0,1,31)"
+    },
+    {
+      "checkId": "small-signature-(3,3)",
+      "passed": true,
+      "detail": "ad sign rule B(f_J) = (-1)^|J cap positive axes| holds, compact/non-compact = 32/32; Omega operators real in this signature: True; dense Yang-Mills equals the tensor rule: True; block path equals dense path for every member (all keys): True; Phase632 tables equal the literal chain on 7372800 entries: True; unique gauge-perpendicular G-antisymmetric sign combination (-1,1), canonical member not gauge-perpendicular: True. canonical-tied-CCA: simple-root residue (40,39,177), higher-order branches (7,8)/(7,8), compact-restricted (24,20,36), positive-ad control (0,0,184); E3A: simple-root residue (39,38,188), higher-order branches (8,6)/(8,6), compact-restricted (23,22,41), positive-ad control (0,46,184); chiral-einstein-match-CCA: simple-root residue (17,15,320), higher-order branches (8,8)/(8,8), compact-restricted (17,15,128), positive-ad control (9,16,231); first-term-only: simple-root residue (38,38,202), higher-order branches (4,5)/(4,5), compact-restricted (16,16,62), positive-ad control (0,0,194); canonical-untied-CAA: simple-root residue (53,52,168), higher-order branches (0,0)/(0,0), compact-restricted (26,26,41), positive-ad control (0,11,173); E3A-minus-OmegaE3A: simple-root residue (19,13,320), higher-order branches (8,8)/(8,8), compact-restricted (19,13,128), positive-ad control (1,28,243); 2E3A-plus-OmegaE3A: simple-root residue (39,38,188), higher-order branches (8,6)/(8,6), compact-restricted (27,23,33), positive-ad control (0,46,184)"
+    },
+    {
+      "checkId": "ad-form-(7,7)",
+      "passed": true,
+      "detail": "trace form on the f_J basis of u(64,64) is diagonal with B(f_J) = (-1)^|J cap positive axes| (so the positive part is the fixed algebra of an involutive automorphism, u(64)\u002Bu(64), and the negative part its complement); counts 8192/8192; all Phase632 table coefficients real; stabiliser of the normal-bundle Cartan involution (one reading, see STUDY.md) has 4096 compact and 4096 non-compact generators"
+    },
+    {
+      "checkId": "orbit-independence-(7,7)",
+      "passed": true,
+      "detail": "with the invariant pairing the inertia depends only on the orbit of xi: e0, 2e0\u002Be7, e3, 2e3\u002Be11, e1, e5, e1\u002Be5, 2e1\u002Be5, e1\u002B2e5 agree (xi^2\u003E0); e7, e0\u002B2e7, e11, e3\u002B2e11, e8, e12, e8\u002Be12, ... agree (xi^2\u003C0); e0\u002Be7 and e3\u002Be11 agree (null); on both sides of the cone the inertia jump minus the first-order residue is the same non-negative pair (even-order branches); the same holds at e0/2e0\u002Be7 and e7/e0\u002B2e7 for the Lorentz-invariant restrictions (form index tangent to X, normal form index, normal-compact stabiliser). E3A: xi^2\u003E0 (61425,61425,106526), xi^2\u003C0 (61424,61426,106526), null (32758,32761,163857); canonical-tied-CCA: xi^2\u003E0 (61439,61439,106498), xi^2\u003C0 (61438,61440,106498), null (32772,32764,163840); chiral-einstein-match-CCA: xi^2\u003E0 (26616,26632,176128), xi^2\u003C0 (26632,26616,176128), null (8192,8192,212992)"
+    },
+    {
+      "checkId": "block-decomposition-closed-(7,7)",
+      "passed": true,
+      "detail": "for every member and every covector in span(e0,e7), every output of every basis input lies in the output group of its multi-parity group {K,K^c,K^(07),K^(07)c}; 4096 groups x 56 inputs = 229376; the output pairing is diagonal, so the symbol form is exactly block diagonal"
+    },
+    {
+      "checkId": "gauge-directions-in-kernel-(7,7)",
+      "passed": true,
+      "detail": "sigma(xi)(xi (x) lambda) = 0 exactly for all 16384 lambda, every member and covector"
+    }
+  ]
+}

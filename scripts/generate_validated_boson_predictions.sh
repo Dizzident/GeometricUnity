@@ -509,6 +509,10 @@ dotnet run --no-build -c Release --project studies/phase632_shiab_full_two_form_
 dotnet run --no-build -c Release --project studies/phase633_draft_standard_model_group_intersection_audit_001/Phase633DraftStandardModelGroupIntersectionAudit.csproj
 # Phase634 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/Phase634FourteenDimensionalAnomalyPolynomialAudit.csproj
+# Phase635 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase635_effective_chirality_coupling_classification_audit_001/Phase635EffectiveChiralityCouplingClassificationAudit.csproj
+# Phase636 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/Phase636IndefiniteFormQuadraticActionInertiaAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

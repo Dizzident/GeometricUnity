@@ -53,6 +53,8 @@ const string Phase631Path = "studies/phase631_gauge_anomaly_objection_transfer_a
 const string Phase632Path = "studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/output/shiab_full_two_form_domain_uniqueness_audit_summary.json";
 const string Phase633Path = "studies/phase633_draft_standard_model_group_intersection_audit_001/output/draft_standard_model_group_intersection_audit_summary.json";
 const string Phase634Path = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
+const string Phase635Path = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
+const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
 const string Phase251Path = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit_summary.json";
 const string Phase252Path = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit_summary.json";
 const string Phase253Path = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan_summary.json";
@@ -473,6 +475,8 @@ using var phase631 = File.Exists(Phase631Path) ? JsonDocument.Parse(File.ReadAll
 using var phase632 = File.Exists(Phase632Path) ? JsonDocument.Parse(File.ReadAllText(Phase632Path)) : null;
 using var phase633 = File.Exists(Phase633Path) ? JsonDocument.Parse(File.ReadAllText(Phase633Path)) : null;
 using var phase634 = File.Exists(Phase634Path) ? JsonDocument.Parse(File.ReadAllText(Phase634Path)) : null;
+using var phase635 = File.Exists(Phase635Path) ? JsonDocument.Parse(File.ReadAllText(Phase635Path)) : null;
+using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAllText(Phase636Path)) : null;
 using var phase251 = File.Exists(Phase251Path) ? JsonDocument.Parse(File.ReadAllText(Phase251Path)) : null;
 using var phase252 = File.Exists(Phase252Path) ? JsonDocument.Parse(File.ReadAllText(Phase252Path)) : null;
 using var phase253 = File.Exists(Phase253Path) ? JsonDocument.Parse(File.ReadAllText(Phase253Path)) : null;
@@ -1037,6 +1041,18 @@ var fourteenDimensionalAnomalyPolynomialAuditPassed = fourteenDimensionalAnomaly
     && JsonInt(phase634.RootElement, "passedCheckCount") == 23
     && JsonInt(phase634.RootElement, "checkCount") == 23
     && JsonInt(phase634.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var effectiveChiralityCouplingClassificationAuditMaterialized = phase635 is not null;
+var effectiveChiralityCouplingClassificationAuditPassed = effectiveChiralityCouplingClassificationAuditMaterialized
+    && JsonString(phase635!.RootElement, "terminalStatus") == "audit-completed-decoupling-algebraically-coherent-but-spectrum-vector-like-no-listed-symmetry-protects-families-against-conjugate-partners-chiral-spectrum-requires-unspecified-ingredient"
+    && JsonInt(phase635.RootElement, "checksPassed") == 40
+    && JsonInt(phase635.RootElement, "checksTotal") == 40
+    && JsonInt(phase635.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var indefiniteFormQuadraticActionInertiaAuditMaterialized = phase636 is not null;
+var indefiniteFormQuadraticActionInertiaAuditPassed = indefiniteFormQuadraticActionInertiaAuditMaterialized
+    && JsonString(phase636!.RootElement, "terminalStatus") == "inertia-audit-complete-wrong-sign-on-shell-modes-in-every-reading"
+    && JsonInt(phase636.RootElement, "checksPassed") == 15
+    && JsonInt(phase636.RootElement, "checksTotal") == 15
+    && JsonInt(phase636.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11469,6 +11485,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase634!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase634.RootElement, "passedCheckCount")}; checkCount={JsonInt(phase634.RootElement, "checkCount")}; promotedPhysicalMassClaimCount={JsonInt(phase634.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase634 artifact not materialized",
         Phase634Path),
+    new ObjectiveChecklistItem(
+        "effective-chirality-coupling-classification-audit-materialized",
+        "Classify the invariant pairings between the two chiral halves of the draft's fermion content and record whether any listed symmetry yields a net-chiral unpaired spectrum; structural audit only, no mass claim.",
+        effectiveChiralityCouplingClassificationAuditPassed ? "passed" : "failed",
+        effectiveChiralityCouplingClassificationAuditMaterialized
+            ? $"terminalStatus={JsonString(phase635!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase635.RootElement, "checksPassed")}; checkCount={JsonInt(phase635.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase635.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase635 artifact not materialized",
+        Phase635Path),
+    new ObjectiveChecklistItem(
+        "indefinite-form-quadratic-action-inertia-audit-materialized",
+        "Count exactly the signs of on-shell principal-symbol modes of the draft's second-order bosonic action for each operator reading, with validated controls; structural audit only, no mass claim.",
+        indefiniteFormQuadraticActionInertiaAuditPassed ? "passed" : "failed",
+        indefiniteFormQuadraticActionInertiaAuditMaterialized
+            ? $"terminalStatus={JsonString(phase636!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase636.RootElement, "checksPassed")}; checkCount={JsonInt(phase636.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase636.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase636 artifact not materialized",
+        Phase636Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

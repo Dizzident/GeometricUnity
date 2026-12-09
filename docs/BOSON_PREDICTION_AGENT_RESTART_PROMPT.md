@@ -72,7 +72,9 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 635. (629-634 done 2026-12-09: six exact structural audits of the draft; see the
+NEXT FREE PHASE NUMBER: 637. (635-636 done 2026-12-09: no net-chiral unpaired
+spectrum under any listed symmetry; wrong-sign on-shell modes in every reading
+of the second-order action. 629-634 done 2026-12-09: six exact structural audits of the draft; see the
 journal entries "Structural tests" and IMPLEMENTATION_P629..P634. Open
 follow-ups: does the draft field equation follow from its action; inertia of
 the constrained second variation for the indefinite form; classification of

@@ -98,7 +98,9 @@ back, NO new phase directory may be created outside this table.
 | 632 | Shiab full two-form domain uniqueness audit | DONE 2026-12-09: Einstein-matching member not forced; no two-term member is gauge-perpendicular; no member of the span passes all conditions. |
 | 633 | Draft Standard Model group intersection audit | DONE 2026-12-09: algebra correct; complex structure, compatibility and determinant condition are chosen, not derived. |
 | 634 | Fourteen-dimensional anomaly polynomial audit | DONE 2026-12-09: non-chiral reading vanishes; chiral readings non-zero and not factorizable; formal only in split signature. |
-| 634+ | Unassigned - extend this registry before use | - |
+| 635 | Effective chirality coupling classification audit | DONE 2026-12-09: decoupling of the halves is coherent but the unpaired spectrum is never net-chiral under any listed symmetry. |
+| 636 | Indefinite form quadratic action inertia audit | DONE 2026-12-09: wrong-sign on-shell principal-symbol modes in every reading; compact restriction is not a consistent truncation. |
+| 636+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

@@ -1,0 +1,1798 @@
+{
+  "phaseId": "phase635-effective-chirality-coupling-classification-audit",
+  "generatedAt": "2026-12-09T19:48:47.2435663\u002B00:00",
+  "terminalStatus": "audit-completed-decoupling-algebraically-coherent-but-spectrum-vector-like-no-listed-symmetry-protects-families-against-conjugate-partners-chiral-spectrum-requires-unspecified-ingredient",
+  "promotedPhysicalMassClaimCount": 0,
+  "checksPassed": 40,
+  "checksTotal": 40,
+  "verdicts": {
+    "item3": {
+      "anySubgroupOfStructureGroupForbidsFamilyConjugateFamilyMass": false,
+      "masslessNetChiralityPossibleWithUnbrokenStandardModelGroup": false,
+      "statement": "Computed: for each continuous group in the list (Standard Model group, its rank-5 extension by B-L, SU(3)xSU(2)xSU(2)xU(1), Spin(6)xSpin(4), Spin(6,4)) and at the Spin(7,7) level, the invariant bare mass bilinears pair every multiplet; nothing is protected, zero families stay massless. Proved (elementary): the Hermitian form that defines U(64,64) is itself a pairing of S\u002B with S-, i.e. the family-with-conjugate-family mass term, so no subgroup of U(64,64) can forbid it (likewise the Spin(7,7)-invariant bilinear form); computed: the compact chirality rotations that would forbid it do not lie in U(64,64). Computed: imposing extra discrete or abelian gradings by hand can keep k complete families massless for k = 0..4, but always together with exactly k complete conjugate families: no symmetry in the list, and none of the 2^10 Z2 gradings of the ten sectors, leaves a net-chiral massless spectrum. Clean outcomes (k families \u002B k conjugate families and nothing else) occur for k = 0, 1, 2, 3 (sm: 0\u002B0,1\u002B1,2\u002B2,3\u002B3; smPlusBminusL: 0\u002B0,1\u002B1,2\u002B2,3\u002B3; su3su2su2u1: 0\u002B0,1\u002B1,2\u002B2,3\u002B3; spin6spin4: 0\u002B0,1\u002B1,2\u002B2,3\u002B3; spin64: 0\u002B0,1\u002B1,2\u002B2,3\u002B3); for gradings that respect the 14-dimensional irreducible pieces only k = 0, 1, 2. Exactly three families with every exotic row lifted therefore requires a grading that splits the 14-dimensionally irreducible 832 (F kept, Z and Q lifted), and the three conjugate 16bars then stay massless as well. With weak isospin broken to SU(3) x U(1)_em nothing at all is protected, even with the halves separated: each half is vector-like under SU(3) x U(1)_em by itself.",
+      "orderParameterNeeded": "To remove the conjugate families without pairing them to families, the mass terms must pair conjugate-family members with each other; no Standard-Model-invariant order parameter can do this (15 of 16 states of a lone 16bar are protected). It takes an order parameter with a colour-singlet electrically neutral component and non-zero weak isospin (minimally the colour-singlet weak doublet with Y = \u002B-1/2), i.e. the same representation that gives the families their own masses, coupled differently to the two halves.",
+      "orderParameterPresentInDraftBosonicContent": true,
+      "orderParameterSelectionSpecifiedInDraft": false,
+      "evidenceClass": "computed (classification, representation content); proved (structure-group statement); inferred (that the needed coupling pattern is unspecified: no such term is written in the draft)"
+    },
+    "item4": {
+      "diracTypeOperatorIsChiralityOdd": true,
+      "decouplingAsInsertionsVanishIsAlgebraicallyCoherent": true,
+      "decoupledLimitIsChiralSpectrum": false,
+      "statement": "Computed: the invariant form pairs S\u002B only with S-; Clifford multiplication by a vector is chirality-odd, so the kinetic terms pair each chirality with itself and the bare (zeroth-order, no insertion) terms pair opposite chiralities; the draft\u0027s halves A = {nu\u002B, zeta-} and B = {nu-, zeta\u002B} are each closed under all first-order terms and are linked only by zeroth-order terms: bare ones, ad-valued 0-form insertions of even Clifford degree, and ad-valued 1-form (varpi) insertions of odd Clifford degree. When those vanish the equations for the two halves separate. That is a decoupled non-chiral theory, not a chiral one: half B is the exact conjugate of half A, it is still in the spectrum, still massless, and carries the same colour, weak isospin and hypercharge couplings. Even half A alone is not three families: its net index has unequal multiplicities (6, 5, 4, 4, 4) and exotic colour octets, sextets and weak triplets (phase629).",
+      "additionalIngredientNeeded": "Something that removes or lifts half B without an A-B pairing: either weak-isospin-breaking masses for the conjugate families with couplings that distinguish the halves, or a mechanism outside the fermion operator as printed (a constraint, boundary condition or localisation that keeps half B off X^4). The draft specifies neither.",
+      "evidenceClass": "computed (block structures, classification); inferred (reading of the damaged eq. 9.16 block labels); unresolved (whether an unprinted mechanism exists)"
+    }
+  },
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "statement": "with no symmetry beyond Lorentz x G, for every G in the list, the massless remainder of the full Dirac content is empty",
+      "held": true,
+      "outcome": "sm: 0\u002B0 states, smPlusBminusL: 0\u002B0 states, su3su2su2u1: 0\u002B0 states, spin6spin4: 0\u002B0 states, spin64: 0\u002B0 states, su3u1em: 0\u002B0 states"
+    },
+    {
+      "predictionId": "P2",
+      "statement": "for every (G, extra symmetry) the massless remainder has empty net chiral index",
+      "held": true,
+      "outcome": "named rows: True; exhaustive Z2 scan: True"
+    },
+    {
+      "predictionId": "P3",
+      "statement": "with the Z2 separating the halves and the Standard Model group, the remainder is exactly phase629\u0027s net index of half A plus its conjugate",
+      "held": true,
+      "outcome": "see task4-decoupled-limit-is-not-a-chiral-spectrum"
+    },
+    {
+      "predictionId": "P4",
+      "statement": "the multiplicity of the Standard Model singlet among the Lorentz scalars of complexified ad is 28",
+      "held": true,
+      "outcome": "computed 28"
+    },
+    {
+      "predictionId": "P5",
+      "statement": "the multiplicity of the colour-singlet weak doublet with Y = \u002B1/2 (and of Y = -1/2) among the Lorentz scalars of complexified ad is 20",
+      "held": true,
+      "outcome": "computed 20 and 20"
+    },
+    {
+      "predictionId": "P6",
+      "statement": "in the decoupling-limit row (Standard Model group, Z2 separating halves) there are 4 complete massless family sets and 4 complete conjugate sets, with unequal member multiplicities and exotics left over",
+      "held": true,
+      "outcome": "families 4, conjugate families 4, nothing else: False"
+    },
+    {
+      "predictionId": "P7",
+      "statement": "vanishing of the even-Clifford-degree 0-form insertions separates the S\u002B and S- equations, and the conjugate half remains in the spectrum",
+      "held": true,
+      "outcome": "see task 4 checks"
+    },
+    {
+      "predictionId": "P8",
+      "statement": "(stated as expected, not certain) with weak isospin broken to SU(3) x U(1)_em and the Z2 separating halves, nothing remains massless: each half is vector-like under SU(3) x U(1)_em by itself",
+      "held": true,
+      "outcome": "remaining states: spin 1/2 0, spin 3/2 0"
+    }
+  ],
+  "perSymmetryTable": [
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "none",
+      "extraSymmetryDescription": "no symmetry beyond Lorentz x G",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 214,
+      "maximalMassRankMultiplets": 104,
+      "explicitGenericInstanceRank": 104,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "z2-half",
+      "extraSymmetryDescription": "Z2 distinguishing the draft\u0027s two halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} (the grading respected by all odd-derivative terms; this is the draft\u0027s decoupling limit)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 48,
+      "maximalMassRankMultiplets": 26,
+      "explicitGenericInstanceRank": 26,
+      "masslessMultiplets": 78,
+      "masslessInternalStatesSpinHalf": 310,
+      "masslessInternalStatesSpinThreeHalves": 30,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 4*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "z2-spinor-chirality",
+      "extraSymmetryDescription": "Z2 = 14-dimensional chirality of the spinor factor (S\u002B fields versus S- fields)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 84,
+      "maximalMassRankMultiplets": 46,
+      "explicitGenericInstanceRank": 46,
+      "masslessMultiplets": 58,
+      "masslessInternalStatesSpinHalf": 250,
+      "masslessInternalStatesSpinThreeHalves": 30,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 4*[3bar x 2] n=-1 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 2*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 2*[1 x 1] n=-6 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "z2-form-degree",
+      "extraSymmetryDescription": "Z2 = form degree (nu versus zeta; forbids nu-zeta mixing)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 158,
+      "maximalMassRankMultiplets": 104,
+      "explicitGenericInstanceRank": 104,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "z2-half-and-form-degree",
+      "extraSymmetryDescription": "both Z2 gradings (equivalently spinor chirality and form degree separately)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 38,
+      "maximalMassRankMultiplets": 26,
+      "explicitGenericInstanceRank": 26,
+      "masslessMultiplets": 78,
+      "masslessInternalStatesSpinHalf": 310,
+      "masslessInternalStatesSpinThreeHalves": 30,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 4*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "u1-four-dimensional-axial",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on every left-handed multiplet (the four-dimensional chiral rotation)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 104,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "u1-half-number",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on left-handed multiplets of half A and -1 on those of half B (allows only A-B pairings)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 166,
+      "maximalMassRankMultiplets": 104,
+      "explicitGenericInstanceRank": 104,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "u1-axial-on-nu-and-gamma-trace-only",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on the left-handed multiplets of nu and of the gamma-trace of zeta, 0 on the 832 pieces (covariant in 14 dimensions)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 100,
+      "maximalMassRankMultiplets": 80,
+      "explicitGenericInstanceRank": 80,
+      "masslessMultiplets": 24,
+      "masslessInternalStatesSpinHalf": 64,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "2*[3bar x 2] n=-1 \u002B 2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "sm",
+      "groupName": "SU(3) x SU(2) x U(1)_Y (Standard Model group, rank 4)",
+      "extraSymmetry": "u1-axial-on-nu-gamma-trace-and-F",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on nu, gamma-trace and the F piece, 0 on Q and Z (splits the irreducible 832, so not covariant in 14 dimensions)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 64,
+      "maximalMassRankMultiplets": 68,
+      "explicitGenericInstanceRank": 68,
+      "masslessMultiplets": 36,
+      "masslessInternalStatesSpinHalf": 96,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "3*[3bar x 2] n=-1 \u002B 3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 2] n=3 \u002B 3*[1 x 1] n=-6 \u002B 6*[1 x 1] n=0 \u002B 3*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 3,
+      "masslessCompleteConjugateFamilySets": 3,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "none",
+      "extraSymmetryDescription": "no symmetry beyond Lorentz x G",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 166,
+      "maximalMassRankMultiplets": 104,
+      "explicitGenericInstanceRank": 104,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "z2-half",
+      "extraSymmetryDescription": "Z2 distinguishing the draft\u0027s two halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} (the grading respected by all odd-derivative terms; this is the draft\u0027s decoupling limit)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 104,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "z2-spinor-chirality",
+      "extraSymmetryDescription": "Z2 = 14-dimensional chirality of the spinor factor (S\u002B fields versus S- fields)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 46,
+      "maximalMassRankMultiplets": 24,
+      "explicitGenericInstanceRank": 24,
+      "masslessMultiplets": 80,
+      "masslessInternalStatesSpinHalf": 320,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 4*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 4*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "z2-form-degree",
+      "extraSymmetryDescription": "Z2 = form degree (nu versus zeta; forbids nu-zeta mixing)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 120,
+      "maximalMassRankMultiplets": 104,
+      "explicitGenericInstanceRank": 104,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "z2-half-and-form-degree",
+      "extraSymmetryDescription": "both Z2 gradings (equivalently spinor chirality and form degree separately)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 104,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "u1-four-dimensional-axial",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on every left-handed multiplet (the four-dimensional chiral rotation)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 104,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "u1-half-number",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on left-handed multiplets of half A and -1 on those of half B (allows only A-B pairings)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 166,
+      "maximalMassRankMultiplets": 104,
+      "explicitGenericInstanceRank": 104,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "u1-axial-on-nu-and-gamma-trace-only",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on the left-handed multiplets of nu and of the gamma-trace of zeta, 0 on the 832 pieces (covariant in 14 dimensions)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 74,
+      "maximalMassRankMultiplets": 80,
+      "explicitGenericInstanceRank": 80,
+      "masslessMultiplets": 24,
+      "masslessInternalStatesSpinHalf": 64,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "2*[3bar x 2] n=-1 \u002B 2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "smPlusBminusL",
+      "groupName": "SU(3) x SU(2) x U(1) x U(1) (rank 5: Standard Model group plus B-L)",
+      "extraSymmetry": "u1-axial-on-nu-gamma-trace-and-F",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on nu, gamma-trace and the F piece, 0 on Q and Z (splits the irreducible 832, so not covariant in 14 dimensions)",
+      "leftHandedMultiplets": 104,
+      "invariantMassBilinears": 46,
+      "maximalMassRankMultiplets": 68,
+      "explicitGenericInstanceRank": 68,
+      "masslessMultiplets": 36,
+      "masslessInternalStatesSpinHalf": 96,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "3*[3bar x 2] n=-1 \u002B 3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 2] n=3 \u002B 3*[1 x 1] n=-6 \u002B 6*[1 x 1] n=0 \u002B 3*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 3,
+      "masslessCompleteConjugateFamilySets": 3,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "none",
+      "extraSymmetryDescription": "no symmetry beyond Lorentz x G",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 96,
+      "maximalMassRankMultiplets": 64,
+      "explicitGenericInstanceRank": 64,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "z2-half",
+      "extraSymmetryDescription": "Z2 distinguishing the draft\u0027s two halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} (the grading respected by all odd-derivative terms; this is the draft\u0027s decoupling limit)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 64,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "z2-spinor-chirality",
+      "extraSymmetryDescription": "Z2 = 14-dimensional chirality of the spinor factor (S\u002B fields versus S- fields)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 28,
+      "maximalMassRankMultiplets": 16,
+      "explicitGenericInstanceRank": 16,
+      "masslessMultiplets": 48,
+      "masslessInternalStatesSpinHalf": 320,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 4*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 4*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "z2-form-degree",
+      "extraSymmetryDescription": "Z2 = form degree (nu versus zeta; forbids nu-zeta mixing)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 68,
+      "maximalMassRankMultiplets": 64,
+      "explicitGenericInstanceRank": 64,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "z2-half-and-form-degree",
+      "extraSymmetryDescription": "both Z2 gradings (equivalently spinor chirality and form degree separately)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 64,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "u1-four-dimensional-axial",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on every left-handed multiplet (the four-dimensional chiral rotation)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 64,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "u1-half-number",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on left-handed multiplets of half A and -1 on those of half B (allows only A-B pairings)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 96,
+      "maximalMassRankMultiplets": 64,
+      "explicitGenericInstanceRank": 64,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "u1-axial-on-nu-and-gamma-trace-only",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on the left-handed multiplets of nu and of the gamma-trace of zeta, 0 on the 832 pieces (covariant in 14 dimensions)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 40,
+      "maximalMassRankMultiplets": 48,
+      "explicitGenericInstanceRank": 48,
+      "masslessMultiplets": 16,
+      "masslessInternalStatesSpinHalf": 64,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "2*[3bar x 2] n=-1 \u002B 2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "su3su2su2u1",
+      "groupName": "SU(3) x SU(2) x SU(2) x U(1) (full-rank subgroup with both su(2) factors of so(4))",
+      "extraSymmetry": "u1-axial-on-nu-gamma-trace-and-F",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on nu, gamma-trace and the F piece, 0 on Q and Z (splits the irreducible 832, so not covariant in 14 dimensions)",
+      "leftHandedMultiplets": 64,
+      "invariantMassBilinears": 24,
+      "maximalMassRankMultiplets": 40,
+      "explicitGenericInstanceRank": 40,
+      "masslessMultiplets": 24,
+      "masslessInternalStatesSpinHalf": 96,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "3*[3bar x 2] n=-1 \u002B 3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 2] n=3 \u002B 3*[1 x 1] n=-6 \u002B 6*[1 x 1] n=0 \u002B 3*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 3,
+      "masslessCompleteConjugateFamilySets": 3,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "none",
+      "extraSymmetryDescription": "no symmetry beyond Lorentz x G",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 38,
+      "maximalMassRankMultiplets": 28,
+      "explicitGenericInstanceRank": 28,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "z2-half",
+      "extraSymmetryDescription": "Z2 distinguishing the draft\u0027s two halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} (the grading respected by all odd-derivative terms; this is the draft\u0027s decoupling limit)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 28,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "z2-spinor-chirality",
+      "extraSymmetryDescription": "Z2 = 14-dimensional chirality of the spinor factor (S\u002B fields versus S- fields)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 12,
+      "maximalMassRankMultiplets": 8,
+      "explicitGenericInstanceRank": 8,
+      "masslessMultiplets": 20,
+      "masslessInternalStatesSpinHalf": 320,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 4*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 4*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "z2-form-degree",
+      "extraSymmetryDescription": "Z2 = form degree (nu versus zeta; forbids nu-zeta mixing)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 26,
+      "maximalMassRankMultiplets": 28,
+      "explicitGenericInstanceRank": 28,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "z2-half-and-form-degree",
+      "extraSymmetryDescription": "both Z2 gradings (equivalently spinor chirality and form degree separately)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 28,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "u1-four-dimensional-axial",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on every left-handed multiplet (the four-dimensional chiral rotation)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 28,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "u1-half-number",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on left-handed multiplets of half A and -1 on those of half B (allows only A-B pairings)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 38,
+      "maximalMassRankMultiplets": 28,
+      "explicitGenericInstanceRank": 28,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "u1-axial-on-nu-and-gamma-trace-only",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on the left-handed multiplets of nu and of the gamma-trace of zeta, 0 on the 832 pieces (covariant in 14 dimensions)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 14,
+      "maximalMassRankMultiplets": 20,
+      "explicitGenericInstanceRank": 20,
+      "masslessMultiplets": 8,
+      "masslessInternalStatesSpinHalf": 64,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "2*[3bar x 2] n=-1 \u002B 2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin6spin4",
+      "groupName": "Spin(6) x Spin(4) (maximal compact subgroup of Spin(6,4))",
+      "extraSymmetry": "u1-axial-on-nu-gamma-trace-and-F",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on nu, gamma-trace and the F piece, 0 on Q and Z (splits the irreducible 832, so not covariant in 14 dimensions)",
+      "leftHandedMultiplets": 28,
+      "invariantMassBilinears": 8,
+      "maximalMassRankMultiplets": 16,
+      "explicitGenericInstanceRank": 16,
+      "masslessMultiplets": 12,
+      "masslessInternalStatesSpinHalf": 96,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "3*[3bar x 2] n=-1 \u002B 3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 2] n=3 \u002B 3*[1 x 1] n=-6 \u002B 6*[1 x 1] n=0 \u002B 3*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 3,
+      "masslessCompleteConjugateFamilySets": 3,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "none",
+      "extraSymmetryDescription": "no symmetry beyond Lorentz x G",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 11,
+      "maximalMassRankMultiplets": 10,
+      "explicitGenericInstanceRank": 10,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "z2-half",
+      "extraSymmetryDescription": "Z2 distinguishing the draft\u0027s two halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} (the grading respected by all odd-derivative terms; this is the draft\u0027s decoupling limit)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 10,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "z2-spinor-chirality",
+      "extraSymmetryDescription": "Z2 = 14-dimensional chirality of the spinor factor (S\u002B fields versus S- fields)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 4,
+      "maximalMassRankMultiplets": 4,
+      "explicitGenericInstanceRank": 4,
+      "masslessMultiplets": 6,
+      "masslessInternalStatesSpinHalf": 320,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 4*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 4*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "z2-form-degree",
+      "extraSymmetryDescription": "Z2 = form degree (nu versus zeta; forbids nu-zeta mixing)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 7,
+      "maximalMassRankMultiplets": 10,
+      "explicitGenericInstanceRank": 10,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "z2-half-and-form-degree",
+      "extraSymmetryDescription": "both Z2 gradings (equivalently spinor chirality and form degree separately)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 10,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "u1-four-dimensional-axial",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on every left-handed multiplet (the four-dimensional chiral rotation)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 10,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "[8 x 2] n=-3 \u002B [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B 2*[8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 6*[3bar x 2] n=-1 \u002B 2*[3bar x 2] n=5 \u002B 2*[3 x 2] n=-5 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B [3 x 1] n=-8 \u002B 6*[3 x 1] n=-2 \u002B 5*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B 2*[1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 6*[1 x 2] n=-3 \u002B 6*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B 2*[1 x 1] n=0 \u002B [1 x 1] n=6",
+      "masslessCompleteFamilySets": 4,
+      "masslessCompleteConjugateFamilySets": 4,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": false
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "u1-half-number",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on left-handed multiplets of half A and -1 on those of half B (allows only A-B pairings)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 11,
+      "maximalMassRankMultiplets": 10,
+      "explicitGenericInstanceRank": 10,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 0,
+      "masslessCompleteConjugateFamilySets": 0,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "u1-axial-on-nu-and-gamma-trace-only",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on the left-handed multiplets of nu and of the gamma-trace of zeta, 0 on the 832 pieces (covariant in 14 dimensions)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 3,
+      "maximalMassRankMultiplets": 6,
+      "explicitGenericInstanceRank": 6,
+      "masslessMultiplets": 4,
+      "masslessInternalStatesSpinHalf": 64,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "2*[3bar x 2] n=-1 \u002B 2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 2,
+      "masslessCompleteConjugateFamilySets": 2,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "spin64",
+      "groupName": "Spin(6,4) (complexified so(10); the full normal-bundle structure group)",
+      "extraSymmetry": "u1-axial-on-nu-gamma-trace-and-F",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on nu, gamma-trace and the F piece, 0 on Q and Z (splits the irreducible 832, so not covariant in 14 dimensions)",
+      "leftHandedMultiplets": 10,
+      "invariantMassBilinears": 2,
+      "maximalMassRankMultiplets": 4,
+      "explicitGenericInstanceRank": 4,
+      "masslessMultiplets": 6,
+      "masslessInternalStatesSpinHalf": 96,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "3*[3bar x 2] n=-1 \u002B 3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[3 x 1] n=-2 \u002B 3*[3 x 1] n=4 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 2] n=3 \u002B 3*[1 x 1] n=-6 \u002B 6*[1 x 1] n=0 \u002B 3*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)",
+      "masslessCompleteFamilySets": 3,
+      "masslessCompleteConjugateFamilySets": 3,
+      "remainderIsExactlyFamiliesPlusConjugateFamilies": true
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "none",
+      "extraSymmetryDescription": "no symmetry beyond Lorentz x G",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 1016,
+      "maximalMassRankMultiplets": 160,
+      "explicitGenericInstanceRank": 160,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "z2-half",
+      "extraSymmetryDescription": "Z2 distinguishing the draft\u0027s two halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} (the grading respected by all odd-derivative terms; this is the draft\u0027s decoupling limit)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 516,
+      "maximalMassRankMultiplets": 160,
+      "explicitGenericInstanceRank": 160,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "z2-spinor-chirality",
+      "extraSymmetryDescription": "Z2 = 14-dimensional chirality of the spinor factor (S\u002B fields versus S- fields)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 516,
+      "maximalMassRankMultiplets": 160,
+      "explicitGenericInstanceRank": 160,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "z2-form-degree",
+      "extraSymmetryDescription": "Z2 = form degree (nu versus zeta; forbids nu-zeta mixing)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 784,
+      "maximalMassRankMultiplets": 160,
+      "explicitGenericInstanceRank": 160,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "z2-half-and-form-degree",
+      "extraSymmetryDescription": "both Z2 gradings (equivalently spinor chirality and form degree separately)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 400,
+      "maximalMassRankMultiplets": 160,
+      "explicitGenericInstanceRank": 160,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "u1-four-dimensional-axial",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on every left-handed multiplet (the four-dimensional chiral rotation)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 0,
+      "maximalMassRankMultiplets": 0,
+      "explicitGenericInstanceRank": 0,
+      "masslessMultiplets": 160,
+      "masslessInternalStatesSpinHalf": 384,
+      "masslessInternalStatesSpinThreeHalves": 32,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "2*[8 x 1] n=-6 \u002B 4*[8 x 1] n=0 \u002B 2*[8 x 1] n=6 \u002B 2*[6bar x 1] n=-2 \u002B 2*[6bar x 1] n=4 \u002B 2*[6 x 1] n=-4 \u002B 2*[6 x 1] n=2 \u002B 2*[3bar x 1] n=-10 \u002B 14*[3bar x 1] n=-4 \u002B 16*[3bar x 1] n=2 \u002B 4*[3bar x 1] n=8 \u002B 4*[3 x 1] n=-8 \u002B 16*[3 x 1] n=-2 \u002B 14*[3 x 1] n=4 \u002B 2*[3 x 1] n=10 \u002B 2*[1 x 1] n=-12 \u002B 14*[1 x 1] n=-6 \u002B 24*[1 x 1] n=0 \u002B 14*[1 x 1] n=6 \u002B 2*[1 x 1] n=12",
+      "remainderSpinThreeHalves": "2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B 2*[1 x 1] n=-6 \u002B 4*[1 x 1] n=0 \u002B 2*[1 x 1] n=6"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "u1-half-number",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on left-handed multiplets of half A and -1 on those of half B (allows only A-B pairings)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 500,
+      "maximalMassRankMultiplets": 160,
+      "explicitGenericInstanceRank": 160,
+      "masslessMultiplets": 0,
+      "masslessInternalStatesSpinHalf": 0,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "(empty)",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "u1-axial-on-nu-and-gamma-trace-only",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on the left-handed multiplets of nu and of the gamma-trace of zeta, 0 on the 832 pieces (covariant in 14 dimensions)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 548,
+      "maximalMassRankMultiplets": 128,
+      "explicitGenericInstanceRank": 128,
+      "masslessMultiplets": 32,
+      "masslessInternalStatesSpinHalf": 64,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "4*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B 4*[3 x 1] n=-2 \u002B 4*[3 x 1] n=4 \u002B 4*[1 x 1] n=-6 \u002B 8*[1 x 1] n=0 \u002B 4*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)"
+    },
+    {
+      "group": "su3u1em",
+      "groupName": "SU(3) x U(1)_em (weak isospin broken; abelian label is 6Q)",
+      "extraSymmetry": "u1-axial-on-nu-gamma-trace-and-F",
+      "extraSymmetryDescription": "U(1) with charge \u002B1 on nu, gamma-trace and the F piece, 0 on Q and Z (splits the irreducible 832, so not covariant in 14 dimensions)",
+      "leftHandedMultiplets": 160,
+      "invariantMassBilinears": 374,
+      "maximalMassRankMultiplets": 112,
+      "explicitGenericInstanceRank": 112,
+      "masslessMultiplets": 48,
+      "masslessInternalStatesSpinHalf": 96,
+      "masslessInternalStatesSpinThreeHalves": 0,
+      "netChiralIndexOfRemainderEmpty": true,
+      "remainderSpinHalf": "6*[3bar x 1] n=-4 \u002B 6*[3bar x 1] n=2 \u002B 6*[3 x 1] n=-2 \u002B 6*[3 x 1] n=4 \u002B 6*[1 x 1] n=-6 \u002B 12*[1 x 1] n=0 \u002B 6*[1 x 1] n=6",
+      "remainderSpinThreeHalves": "(empty)"
+    }
+  ],
+  "spin77LevelTable": [
+    {
+      "group": "spin77",
+      "groupName": "Spin(7,7) (complexified so(14)); pieces are the 14-dimensional irreducible fields, no Lorentz split",
+      "extraSymmetry": "none",
+      "irreduciblePieces": 6,
+      "invariantBilinears": 5,
+      "unpairedPieces": 0
+    },
+    {
+      "group": "spin77",
+      "groupName": "Spin(7,7) (complexified so(14)); pieces are the 14-dimensional irreducible fields, no Lorentz split",
+      "extraSymmetry": "z2-spinor-chirality",
+      "irreduciblePieces": 6,
+      "invariantBilinears": 2,
+      "unpairedPieces": 2
+    },
+    {
+      "group": "spin77",
+      "groupName": "Spin(7,7) (complexified so(14)); pieces are the 14-dimensional irreducible fields, no Lorentz split",
+      "extraSymmetry": "z2-half",
+      "irreduciblePieces": 6,
+      "invariantBilinears": 0,
+      "unpairedPieces": 6
+    }
+  ],
+  "exhaustiveZ2SectorGradingScan": {
+    "gradingsPerGroup": 1024,
+    "sectors": [
+      "nu\u002B",
+      "zeta\u002B.gammaTrace",
+      "zeta\u002B.F",
+      "zeta\u002B.Q",
+      "zeta\u002B.Z",
+      "nu-",
+      "zeta-.gammaTrace",
+      "zeta-.F",
+      "zeta-.Q",
+      "zeta-.Z"
+    ],
+    "histogramByGroup": {
+      "sm": {
+        "families=0,conjugateFamilies=0,nothingElse=False": 256,
+        "families=0,conjugateFamilies=0,nothingElse=True": 80,
+        "families=1,conjugateFamilies=1,nothingElse=False": 280,
+        "families=1,conjugateFamilies=1,nothingElse=True": 120,
+        "families=2,conjugateFamilies=2,nothingElse=False": 168,
+        "families=2,conjugateFamilies=2,nothingElse=True": 48,
+        "families=3,conjugateFamilies=3,nothingElse=False": 56,
+        "families=3,conjugateFamilies=3,nothingElse=True": 8,
+        "families=4,conjugateFamilies=4,nothingElse=False": 8
+      },
+      "smPlusBminusL": {
+        "families=0,conjugateFamilies=0,nothingElse=False": 256,
+        "families=0,conjugateFamilies=0,nothingElse=True": 80,
+        "families=1,conjugateFamilies=1,nothingElse=False": 280,
+        "families=1,conjugateFamilies=1,nothingElse=True": 120,
+        "families=2,conjugateFamilies=2,nothingElse=False": 168,
+        "families=2,conjugateFamilies=2,nothingElse=True": 48,
+        "families=3,conjugateFamilies=3,nothingElse=False": 56,
+        "families=3,conjugateFamilies=3,nothingElse=True": 8,
+        "families=4,conjugateFamilies=4,nothingElse=False": 8
+      },
+      "su3su2su2u1": {
+        "families=0,conjugateFamilies=0,nothingElse=False": 248,
+        "families=0,conjugateFamilies=0,nothingElse=True": 80,
+        "families=1,conjugateFamilies=1,nothingElse=False": 288,
+        "families=1,conjugateFamilies=1,nothingElse=True": 120,
+        "families=2,conjugateFamilies=2,nothingElse=False": 168,
+        "families=2,conjugateFamilies=2,nothingElse=True": 48,
+        "families=3,conjugateFamilies=3,nothingElse=False": 56,
+        "families=3,conjugateFamilies=3,nothingElse=True": 8,
+        "families=4,conjugateFamilies=4,nothingElse=False": 8
+      },
+      "spin6spin4": {
+        "families=0,conjugateFamilies=0,nothingElse=False": 200,
+        "families=0,conjugateFamilies=0,nothingElse=True": 80,
+        "families=1,conjugateFamilies=1,nothingElse=False": 328,
+        "families=1,conjugateFamilies=1,nothingElse=True": 120,
+        "families=2,conjugateFamilies=2,nothingElse=False": 176,
+        "families=2,conjugateFamilies=2,nothingElse=True": 48,
+        "families=3,conjugateFamilies=3,nothingElse=False": 56,
+        "families=3,conjugateFamilies=3,nothingElse=True": 8,
+        "families=4,conjugateFamilies=4,nothingElse=False": 8
+      },
+      "spin64": {
+        "families=0,conjugateFamilies=0,nothingElse=False": 80,
+        "families=0,conjugateFamilies=0,nothingElse=True": 80,
+        "families=1,conjugateFamilies=1,nothingElse=False": 280,
+        "families=1,conjugateFamilies=1,nothingElse=True": 120,
+        "families=2,conjugateFamilies=2,nothingElse=False": 288,
+        "families=2,conjugateFamilies=2,nothingElse=True": 48,
+        "families=3,conjugateFamilies=3,nothingElse=False": 104,
+        "families=3,conjugateFamilies=3,nothingElse=True": 8,
+        "families=4,conjugateFamilies=4,nothingElse=False": 16
+      },
+      "su3u1em": {
+        "masslessStatesSpinHalf=0,spinThreeHalves=0": 1024
+      }
+    },
+    "cleanOutcomesByGroup": {
+      "sm": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2",
+        "3\u002B3"
+      ],
+      "smPlusBminusL": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2",
+        "3\u002B3"
+      ],
+      "su3su2su2u1": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2",
+        "3\u002B3"
+      ],
+      "spin6spin4": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2",
+        "3\u002B3"
+      ],
+      "spin64": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2",
+        "3\u002B3"
+      ]
+    },
+    "cleanOutcomesCovariantIn14DimensionsByGroup": {
+      "sm": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2"
+      ],
+      "smPlusBminusL": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2"
+      ],
+      "su3su2su2u1": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2"
+      ],
+      "spin6spin4": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2"
+      ],
+      "spin64": [
+        "0\u002B0",
+        "1\u002B1",
+        "2\u002B2"
+      ]
+    },
+    "netIndexAlwaysEmpty": true,
+    "familiesAlwaysEqualConjugateFamilies": true
+  },
+  "bosonicInsertionContent": {
+    "adLorentzScalarDimension": 2048,
+    "adLorentzScalarsUnderSpin64": [
+      {
+        "so10Dimension": 1,
+        "highestWeightDoubled": "0,0,0,0,0",
+        "multiplicity": 4
+      },
+      {
+        "so10Dimension": 10,
+        "highestWeightDoubled": "2,0,0,0,0",
+        "multiplicity": 4
+      },
+      {
+        "so10Dimension": 45,
+        "highestWeightDoubled": "2,2,0,0,0",
+        "multiplicity": 4
+      },
+      {
+        "so10Dimension": 120,
+        "highestWeightDoubled": "2,2,2,0,0",
+        "multiplicity": 4
+      },
+      {
+        "so10Dimension": 126,
+        "highestWeightDoubled": "2,2,2,2,-2",
+        "multiplicity": 2
+      },
+      {
+        "so10Dimension": 126,
+        "highestWeightDoubled": "2,2,2,2,2",
+        "multiplicity": 2
+      },
+      {
+        "so10Dimension": 210,
+        "highestWeightDoubled": "2,2,2,2,0",
+        "multiplicity": 4
+      }
+    ],
+    "adSinglets": 28,
+    "adWeakDoubletsYPlusHalf": 20,
+    "adWeakDoubletsYMinusHalf": 20,
+    "omega1AdLorentzScalarDimension": 22528,
+    "omega1AdSinglets": 112,
+    "omega1AdWeakDoubletsYPlusHalf": 104,
+    "omega1AdWeakDoubletsYMinusHalf": 104,
+    "adIrrepsWithNeutralColourSingletComponent": [
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": -6,
+        "y": "-1",
+        "multiplicity": 2,
+        "dimEach": 3
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 8,
+        "dimEach": 3
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": 6,
+        "y": "1",
+        "multiplicity": 2,
+        "dimEach": 3
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": -3,
+        "y": "-1/2",
+        "multiplicity": 20,
+        "dimEach": 2
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": 3,
+        "y": "1/2",
+        "multiplicity": 20,
+        "dimEach": 2
+      },
+      {
+        "colour": "1",
+        "weakDim": 1,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 28,
+        "dimEach": 1
+      }
+    ],
+    "omega1AdIrrepsWithNeutralColourSingletComponent": [
+      {
+        "colour": "1",
+        "weakDim": 4,
+        "n": -9,
+        "y": "-3/2",
+        "multiplicity": 2,
+        "dimEach": 4
+      },
+      {
+        "colour": "1",
+        "weakDim": 4,
+        "n": -3,
+        "y": "-1/2",
+        "multiplicity": 10,
+        "dimEach": 4
+      },
+      {
+        "colour": "1",
+        "weakDim": 4,
+        "n": 3,
+        "y": "1/2",
+        "multiplicity": 10,
+        "dimEach": 4
+      },
+      {
+        "colour": "1",
+        "weakDim": 4,
+        "n": 9,
+        "y": "3/2",
+        "multiplicity": 2,
+        "dimEach": 4
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": -6,
+        "y": "-1",
+        "multiplicity": 30,
+        "dimEach": 3
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 60,
+        "dimEach": 3
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": 6,
+        "y": "1",
+        "multiplicity": 30,
+        "dimEach": 3
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": -3,
+        "y": "-1/2",
+        "multiplicity": 104,
+        "dimEach": 2
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": 3,
+        "y": "1/2",
+        "multiplicity": 104,
+        "dimEach": 2
+      },
+      {
+        "colour": "1",
+        "weakDim": 1,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 112,
+        "dimEach": 1
+      }
+    ],
+    "pairCoverage": {
+      "unorderedPairsOfSpinHalfTypes": 703,
+      "withBareInvariant": 20,
+      "withSomeAdScalarInsertion": 567,
+      "withVevCapableAdScalarInsertion": 89,
+      "withVevCapableNonSingletAdScalarInsertion": 80,
+      "withVevCapableOmega1AdScalarInsertion": 97
+    },
+    "conjugateFamilyInternalPairs": [
+      {
+        "first": "[3bar x 2] n=-1",
+        "second": "[3 x 1] n=-2",
+        "insertionsWithNeutralColourSingletComponent": [
+          "[1 x 2] n=3"
+        ]
+      },
+      {
+        "first": "[3bar x 2] n=-1",
+        "second": "[3 x 1] n=4",
+        "insertionsWithNeutralColourSingletComponent": [
+          "[1 x 2] n=-3"
+        ]
+      },
+      {
+        "first": "[1 x 2] n=3",
+        "second": "[1 x 2] n=3",
+        "insertionsWithNeutralColourSingletComponent": [
+          "[1 x 3] n=-6"
+        ]
+      },
+      {
+        "first": "[1 x 2] n=3",
+        "second": "[1 x 1] n=-6",
+        "insertionsWithNeutralColourSingletComponent": [
+          "[1 x 2] n=3"
+        ]
+      },
+      {
+        "first": "[1 x 2] n=3",
+        "second": "[1 x 1] n=0",
+        "insertionsWithNeutralColourSingletComponent": [
+          "[1 x 2] n=-3"
+        ]
+      },
+      {
+        "first": "[1 x 1] n=0",
+        "second": "[1 x 1] n=0",
+        "insertionsWithNeutralColourSingletComponent": [
+          "[1 x 1] n=0"
+        ]
+      }
+    ]
+  },
+  "cliffordBlockStructure": {
+    "invariantForms": [
+      {
+        "form": "C_E = product of the seven positive generators",
+        "gammaTransposeSign": 1,
+        "spin77Invariant": true,
+        "pairsOnlyOppositeChirality": true,
+        "halfSpinorsTotallyNull": true,
+        "symmetry": "antisymmetric",
+        "cliffordDegreesMod4GeneratingRealIsometries": [
+          2,
+          3
+        ],
+        "cliffordDegreesMod4NeedingFactorI": [
+          0,
+          1
+        ]
+      },
+      {
+        "form": "C_F = product of the seven negative generators",
+        "gammaTransposeSign": -1,
+        "spin77Invariant": true,
+        "pairsOnlyOppositeChirality": true,
+        "halfSpinorsTotallyNull": true,
+        "symmetry": "symmetric",
+        "cliffordDegreesMod4GeneratingRealIsometries": [
+          1,
+          2
+        ],
+        "cliffordDegreesMod4NeedingFactorI": [
+          0,
+          3
+        ]
+      }
+    ],
+    "chiralityOperatorIsNonCompactGeneratorOfGaugeAlgebra": true,
+    "compactAxialPhaseInGaugeAlgebra": false,
+    "fourDimensionalChiralRotationInGaugeAlgebra": false,
+    "rule": "a zeroth-order bilinear with an ad-valued r-form insertion of Clifford degree m stays inside one of the halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B} exactly when r \u002B m is odd; first-order terms without insertion stay inside a half; zeroth-order terms without insertion link the halves (general lemma: a covariantly contracted term with d derivatives stays inside a half exactly when m \u002B r \u002B d is odd)"
+  },
+  "fieldsAvailableForFermionBilinears": [
+    {
+      "field": "varpi in Omega^1(Y, ad)",
+      "appearsInPrintedOperator": true,
+      "evidenceClass": "quoted \u002B computed",
+      "note": "explicit in every block of eq. 9.16. Components of even Clifford degree (including the spin(7,7) gauge potential, degree 2) act within a half; components of odd Clifford degree link the halves. Components with the form index along the normal fibre are four-dimensional Lorentz scalars."
+    },
+    {
+      "field": "epsilon in the gauge group H = U(64,64)",
+      "appearsInPrintedOperator": true,
+      "evidenceClass": "quoted \u002B computed",
+      "note": "enters only as the conjugation rho(epsilon) ... rho(epsilon^-1) in eq. 9.16-9.17; as an ad-valued 0-form it has both chirality-preserving (even degree) and chirality-exchanging (odd degree) parts, so the conjugation does not in general respect the split into halves."
+    },
+    {
+      "field": "d_0 (the covariant exterior derivative of the reference connection, i.e. metric / Levi-Civita data) and the operator eth with the Hodge star",
+      "appearsInPrintedOperator": true,
+      "evidenceClass": "quoted",
+      "note": "first-order part; stays within a half (computed for the Dirac, d and Rarita-Schwinger structures)."
+    },
+    {
+      "field": "curvature F_A and torsion T of the bosonic sector",
+      "appearsInPrintedOperator": false,
+      "evidenceClass": "quoted (absence)",
+      "note": "do not appear in eq. 9.16-9.18 as printed; eq. 10.5 has fermion bilinears sourcing the bosonic equation, not the reverse. By the index-parity lemma (proved in STUDY.md, machine-checked only for r = 0 and r = 1) a zeroth-order 2-form insertion behaves like a 0-form insertion: within a half for odd Clifford degree, linking the halves for even Clifford degree."
+    },
+    {
+      "field": "scalar curvature R(y)",
+      "appearsInPrintedOperator": false,
+      "evidenceClass": "quoted",
+      "note": "used as the mass term only in the stylized toy system eq. 12.12; a Spin(7,7)-singlet 0-form of Clifford degree 0, i.e. exactly the bare inter-half pairing."
+    },
+    {
+      "field": "second fundamental form of X in Y / normal-bundle data",
+      "appearsInPrintedOperator": false,
+      "evidenceClass": "unresolved",
+      "note": "not written into any fermion operator in the draft; it would be a pullback-level (Spin(1,3) x Spin(6,4)-covariant only) insertion."
+    }
+  ],
+  "conventions": {
+    "weights": "phase629: so(14,C) weights in doubled units H1..H7; H1..H5 internal so(10), H6,H7 Lorentz so(4); n = 6Y; 16 = even minus-parity",
+    "counting": "one left-handed multiplet per conjugate pair of a real Spin(7,7) carrier; a complex (Dirac) field doubles every multiplicity uniformly and adds a fermion-number U(1) that lies in U(64,64) and forbids only same-number (Majorana-type) pairings",
+    "halves": "A = {nu\u002B, zeta-} (draft: above the dashed line), B = {nu-, zeta\u002B}",
+    "spinThreeHalves": "the Lorentz irreducible (1,1/2) pieces are paired among themselves like spin-1/2 fields; no statement about consistent massive spin-3/2 dynamics is made",
+    "familySet": "(3,2)_1, (3bar,1)_-4, (3bar,1)_2, (1,2)_-3, (1,1)_6 with n = 6Y; the singlet (1,1)_0 is optional"
+  },
+  "checks": [
+    {
+      "checkId": "sector-split-exhausts-field-content",
+      "kind": "control",
+      "passed": true,
+      "detail": "Omega^1 (x) S_s = gamma-trace (64) \u002B F (64) \u002B Q (192) \u002B Z (576) as exact so(14) weight multisets for both s; total complex dimension of nu\u002B, nu-, zeta\u002B, zeta- = 1920 (expected 1920)"
+    },
+    {
+      "checkId": "carriers-self-conjugate-and-reality-resolved",
+      "kind": "control",
+      "passed": true,
+      "detail": "every sector is closed under conjugation as a Lorentz x G representation for all six groups G (so one left-handed multiplet per conjugate pair is well defined; real Spin(7,7)-spinor counting, a complex field doubles every multiplicity uniformly); no self-conjugate internal irrep occurs for the four full-rank groups (their centre acts by a non-real character on every spinorial irrep), and for the Standard Model and SU(3) x U(1)_em groups every self-conjugate irrep\u0027s reality type is decided (colour (p,p), even weak dimension labels, zero abelian charge)"
+    },
+    {
+      "checkId": "left-handed-internal-dimension-totals",
+      "kind": "control",
+      "passed": true,
+      "detail": "for every group: left-handed spin-1/2 internal dimension = 2*(16\u002B16\u002B16\u002B144) = 384 (nu, gamma-trace, F, Z in both halves) and spin-3/2 internal dimension = 2*16 = 32; sm: 104 multiplets; smPlusBminusL: 104 multiplets; su3su2su2u1: 64 multiplets; spin6spin4: 28 multiplets; spin64: 10 multiplets; su3u1em: 160 multiplets"
+    },
+    {
+      "checkId": "sixteen-is-one-family",
+      "kind": "control",
+      "passed": true,
+      "detail": "16 = [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6; 16bar = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0 (n = 6Y)"
+    },
+    {
+      "checkId": "phase629-sector-content-reproduced",
+      "kind": "control",
+      "passed": true,
+      "detail": "half A: nu\u002B = 16, gamma-trace(zeta-) = 16, F- = 16 (spin 1/2), Q- = 16bar (spin 3/2), Z- of internal dimension 144; half B is the conjugate sector by sector (16 = one left-handed family incl. a singlet, as in phase629)"
+    },
+    {
+      "checkId": "full-content-vector-like",
+      "kind": "control",
+      "passed": true,
+      "detail": "full Dirac content (both halves): N(R) = N(Rbar) for every Standard Model irrep at spin 1/2 and at spin 3/2"
+    },
+    {
+      "checkId": "phase629-net-index-reproduced-task-statement",
+      "kind": "control",
+      "passed": true,
+      "detail": "half A spin-1/2 net index contains (3,2)_1 x6, (3bar,1)_-4 x5, (3bar,1)_2 x4, (1,2)_-3 x4, (1,1)_6 x4 (n = 6Y) plus exotics; full net index = [8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6; spin-3/2 net index = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6"
+    },
+    {
+      "checkId": "phase629-recorded-net-index-cross-check",
+      "kind": "crossReference",
+      "passed": true,
+      "detail": "the net index of half A computed here equals the rows recorded in the phase629 summary (spin 1/2 and spin 3/2), row by row"
+    },
+    {
+      "checkId": "bare-mass-selection-rule-by-product-decomposition",
+      "kind": "control",
+      "passed": true,
+      "detail": "37 distinct Standard Model irreps occur at spin 1/2; of the 703 unordered pairs exactly 20 have a group-invariant bilinear, and the count of invariants in R_i (x) R_j (exact product decomposition) is 1 if R_j = conj(R_i) and 0 otherwise in every case"
+    },
+    {
+      "checkId": "toy-one-family-alone",
+      "kind": "control",
+      "passed": true,
+      "detail": "one left-handed 16 alone: massless internal states = 16 under Spin(6,4), 16 under the rank-5 group with B-L, 15 under the bare Standard Model group (the singlet (1,1)_0 has an invariant symmetric self-pairing; the 15 charged states are protected), 0 under SU(3) x U(1)_em (every state has a conjugate partner once weak isospin is broken). Known answers 16 / 16 / 15 / 0."
+    },
+    {
+      "checkId": "toy-family-plus-mirror",
+      "kind": "control",
+      "passed": true,
+      "detail": "one 16 plus one 16bar: massless states = 0 (Standard Model group), 0 (Spin(6,4)); explicit generic mass matrix on the 12 multiplets has exact rank 12. Known answer 0."
+    },
+    {
+      "checkId": "task2a-bare-mass-full-content",
+      "kind": "result",
+      "passed": true,
+      "detail": "full Dirac content, Standard Model group, no insertion: 104 left-handed multiplets, 214 independent invariant mass bilinears, maximal rank 104 (explicit generic instance: exact rank 104), massless remainder 0 multiplets = the net chiral index, which is empty"
+    },
+    {
+      "checkId": "task2a-index-statement-half-A-alone",
+      "kind": "control",
+      "passed": true,
+      "detail": "half A alone: 52 multiplets, 24 invariant bilinears, maximal rank 13 (explicit: 13); the unpaired remainder equals the net chiral index exactly (spin 1/2: 155 internal states, spin 3/2: 15)"
+    },
+    {
+      "checkId": "mass-rank-formula-matches-explicit-instances",
+      "kind": "control",
+      "passed": true,
+      "detail": "for all 54 (group, extra symmetry) rows the exact rank of an explicit pseudo-random integer instance of the most general allowed mass matrix equals (multiplets - remainder) from the class formula"
+    },
+    {
+      "checkId": "task3-net-index-of-massless-remainder-is-empty-in-every-row",
+      "kind": "result",
+      "passed": true,
+      "detail": "in every (group, extra symmetry) row the massless remainder has N(R) = N(Rbar) for every irrep of the unbroken group: the number of massless complete families always equals the number of massless complete conjugate families"
+    },
+    {
+      "checkId": "task3-exhaustive-z2-sector-grading-scan",
+      "kind": "result",
+      "passed": true,
+      "detail": "all 6144 = 6 groups x 2^10 sign assignments on the ten sectors (nu, gamma-trace, F, Q, Z in each half): the massless remainder always has empty net index and (complete families) = (complete conjugate families); clean outcomes \u0027k families \u002B k conjugate families and nothing else\u0027 by group: sm: {0\u002B0, 1\u002B1, 2\u002B2, 3\u002B3} (14-dimensionally covariant gradings: {0\u002B0, 1\u002B1, 2\u002B2}); smPlusBminusL: {0\u002B0, 1\u002B1, 2\u002B2, 3\u002B3} (14-dimensionally covariant gradings: {0\u002B0, 1\u002B1, 2\u002B2}); su3su2su2u1: {0\u002B0, 1\u002B1, 2\u002B2, 3\u002B3} (14-dimensionally covariant gradings: {0\u002B0, 1\u002B1, 2\u002B2}); spin6spin4: {0\u002B0, 1\u002B1, 2\u002B2, 3\u002B3} (14-dimensionally covariant gradings: {0\u002B0, 1\u002B1, 2\u002B2}); spin64: {0\u002B0, 1\u002B1, 2\u002B2, 3\u002B3} (14-dimensionally covariant gradings: {0\u002B0, 1\u002B1, 2\u002B2})"
+    },
+    {
+      "checkId": "task3-spin77-level-invariant-bilinears",
+      "kind": "result",
+      "passed": true,
+      "detail": "14-dimensional irreducible pieces: nu\u002B (64), nu- (64), gamma-trace of zeta\u002B (64, isomorphic to S-), gamma-trace of zeta- (64, isomorphic to S\u002B), 832\u002B, 832-; the dual of S\u002B is S- and the dual of 832\u002B is 832-. Spin(7,7)-invariant zeroth-order bilinears: 2x2 = 4 among the 64s plus 1 for the 832 pair = 5, pairing every piece (nothing protected). Imposing the Z2 that labels fields by the chirality of their spinor factor removes 3 of them (nu\u002B nu-, the two gamma-traces with each other, 832\u002B 832-) but keeps the two pairings of nu with the gamma-trace of the same-label zeta, leaving only the two 832s unpaired. Imposing the Z2 that separates the draft\u0027s halves removes all five and leaves all six pieces unpaired: all five invariants link half A with half B. (The first version of this check expected the spinor-chirality Z2 to remove all five; that expectation was wrong and is recorded as such in STUDY.md.)"
+    },
+    {
+      "checkId": "ad-is-clifford-algebra-as-representation",
+      "kind": "control",
+      "passed": true,
+      "detail": "complexified ad = u(64,64) (x) C = S (x) S with S = S\u002B \u002B S- (128): weight multiset of dimension 16384 equals the exterior algebra of the 14-dimensional vector representation exactly; so(14) decomposition has 16 irreducible summands (9 distinct: Lambda^k for k = 0..6 twice each, Lambda^7 as two halves) and exactly 2 invariants (Lambda^0 and Lambda^14), i.e. exactly two independent Spin(7,7)-invariant bilinear forms on S"
+    },
+    {
+      "checkId": "ad-lorentz-scalars-under-spin64",
+      "kind": "control",
+      "passed": true,
+      "detail": "Lorentz-scalar part of complexified ad = (Lambda^0 \u002B Lambda^4)(R^4) (x) Lambda^*(R^10), dimension 2048: so(10) irreps by dimension 1 x4, 10 x4, 45 x4, 120 x4, 126 x4, 210 x4 (the 126-dimensional entry is 126 x2 \u002B 126bar x2)"
+    },
+    {
+      "checkId": "task2b-insertion-representations-available",
+      "kind": "result",
+      "passed": true,
+      "detail": "Lorentz scalars in complexified ad (dim 2048): 48 distinct Standard Model irreps; singlets (1,1)_0 x28; colour-singlet weak doublets Y=\u002B1/2 x20, Y=-1/2 x20. Lorentz scalars in Omega^1(ad) (dim 22528): 124 distinct irreps; singlets x112; doublets Y=\u002B1/2 x104, Y=-1/2 x104. Irreps able to take a colour- and charge-preserving expectation value: ad: 2*[1 x 3] n=-6 \u002B 8*[1 x 3] n=0 \u002B 2*[1 x 3] n=6 \u002B 20*[1 x 2] n=-3 \u002B 20*[1 x 2] n=3 \u002B 28*[1 x 1] n=0; Omega^1(ad): 2*[1 x 4] n=-9 \u002B 10*[1 x 4] n=-3 \u002B 10*[1 x 4] n=3 \u002B 2*[1 x 4] n=9 \u002B 30*[1 x 3] n=-6 \u002B 60*[1 x 3] n=0 \u002B 30*[1 x 3] n=6 \u002B 104*[1 x 2] n=-3 \u002B 104*[1 x 2] n=3 \u002B 112*[1 x 1] n=0"
+    },
+    {
+      "checkId": "task3-order-parameter-for-conjugate-family-masses",
+      "kind": "result",
+      "passed": true,
+      "detail": "a conjugate family (16bar) on its own: the only pair with a Standard-Model-invariant bilinear is the singlet with itself, so 15 of 16 states stay massless for every choice of Standard-Model-singlet order parameters; with SU(3) x U(1)_em as the unbroken group all 16 are liftable (0 remain). The insertions that do it must have a colour-singlet electrically neutral component and non-zero weak isospin; those occurring in ad for the 16bar x 16bar pairs: [3bar x 2] n=-1 with [3 x 1] n=-2 via [1 x 2] n=3; [3bar x 2] n=-1 with [3 x 1] n=4 via [1 x 2] n=-3; [1 x 2] n=3 with [1 x 2] n=3 via [1 x 3] n=-6; [1 x 2] n=3 with [1 x 1] n=-6 via [1 x 2] n=3; [1 x 2] n=3 with [1 x 1] n=0 via [1 x 2] n=-3; [1 x 1] n=0 with [1 x 1] n=0 via [1 x 1] n=0"
+    },
+    {
+      "checkId": "task2b-pair-coverage-by-available-insertions",
+      "kind": "result",
+      "passed": true,
+      "detail": "of 703 unordered pairs of distinct-type spin-1/2 Standard Model multiplets: 20 have a bare invariant; 567 have a group-invariant coupling to some Lorentz scalar of ad; 89 to one that can take a colour- and charge-preserving expectation value (80 through a non-singlet one); 97 likewise within Omega^1(ad)"
+    },
+    {
+      "checkId": "clifford-relations-signature-7-7",
+      "kind": "control",
+      "passed": true,
+      "detail": "14 signed-permutation generators on R^128: seven square to \u002B1, seven to -1, all anticommute"
+    },
+    {
+      "checkId": "chirality-operator",
+      "kind": "control",
+      "passed": true,
+      "detail": "the volume element is diagonal, squares to \u002B1 and equals -(parity grading): S = S\u002B (64) \u002B S- (64)"
+    },
+    {
+      "checkId": "task4-i-invariant-form-block-structure",
+      "kind": "result",
+      "passed": true,
+      "detail": "both Spin(7,7)-invariant bilinear forms (C_E, and C_F = \u002B-C_E * chirality; by the ad decomposition there are exactly two) have every non-zero entry between S\u002B and S-: each half-spinor space is totally null, the form is a pairing S\u002B x S-. C_E = product of the seven positive generators: gamma^T C = \u002BC gamma, antisymmetric | C_F = product of the seven negative generators: gamma^T C = -C gamma, symmetric"
+    },
+    {
+      "checkId": "draft-eq-3-27-degree-pattern",
+      "kind": "draft",
+      "passed": true,
+      "detail": "draft eq. 3.27 writes u(64,64) = Lambda^(4i\u002B2) \u002B i Lambda^(4i) \u002B Lambda^(4i\u002B1) \u002B i Lambda^(4i\u002B3). Computed for C_F (gamma^T C = -C gamma): real generators in degrees 1,2 mod 4 and i-times generators in degrees 0,3 mod 4: agrees. For C_E the real degrees are 2,3 mod 4. Either way ad contains Clifford elements of every degree, odd ones included."
+    },
+    {
+      "checkId": "task3-chirality-symmetries-are-not-in-the-gauge-algebra",
+      "kind": "result",
+      "passed": true,
+      "detail": "the chirality operator Gamma is itself a real generator of u(64,64) for both forms (exp(t Gamma) rescales S\u002B by e^t and S- by e^-t: non-compact, and it preserves the S\u002B x S- pairing, so it forbids nothing); the compact axial phase exp(i theta Gamma) is not in U(64,64) for either form; the X^4 volume element omega4 (square -1, commutes with the ten normal generators) is not a real generator for either form, so the four-dimensional chiral rotation exp(theta omega4) is not in U(64,64) either. Since the Hermitian form defining U(64,64) is itself the bare nu\u002B nu- pairing, no subgroup of U(64,64) can forbid that pairing."
+    },
+    {
+      "checkId": "task4-ii-iii-insertion-block-structure",
+      "kind": "result",
+      "passed": true,
+      "detail": "for all 16384 Clifford monomials gamma_I and both forms: the bilinear a^T C gamma_I b pairs opposite chirality when |I| is even and equal chirality when |I| is odd; with one more gamma (a vector Clifford-multiplying) the rule flips. Hence Clifford multiplication by a vector is chirality-odd as an operator (S\u002B -\u003E S-) and a Dirac-type kinetic term pairs each chirality with itself. In terms of the draft\u0027s halves A = {nu\u002B, zeta-}, B = {nu-, zeta\u002B}: a zeroth-order bilinear with an ad-valued r-form insertion of Clifford degree m stays inside one half exactly when r \u002B m is odd, in all six nu/zeta term types checked; with no insertion every zeroth-order invariant bilinear (nu nu, zeta zeta, nu with gamma-trace of zeta) links A with B, while the first-order terms (nu Dirac, zeta d nu, zeta Rarita-Schwinger) stay inside a half."
+    },
+    {
+      "checkId": "task4-decoupling-is-algebraically-coherent",
+      "kind": "result",
+      "passed": true,
+      "detail": "as operators on S, the 8192 even-degree monomials preserve chirality and the 8192 odd-degree ones exchange it. For an operator M = (Dirac part and odd-degree 0-form insertions) \u002B (even-degree 0-form insertions) the equation M psi = 0 reads M_odd psi\u002B \u002B M_even psi- = 0 and M_odd psi- \u002B M_even psi\u002B = 0: the S\u002B and S- equations separate exactly when the even-degree part vanishes (for a 1-form insertion contracted with a gamma: when its odd-degree part vanishes). The draft\u0027s statement that the operator \u0027decouples effectively into two separate Dirac like operators\u0027 when the relevant sub-fields vanish is therefore algebraically coherent."
+    },
+    {
+      "checkId": "task4-decoupled-limit-is-not-a-chiral-spectrum",
+      "kind": "result",
+      "passed": true,
+      "detail": "with every inter-half coupling switched off (the decoupling limit) and the Standard Model group unbroken, the massless content is half A\u0027s net index (155 spin-1/2 internal states: [8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6) together with its exact conjugate from half B (155 states), plus the spin-3/2 16bar and 16. Both halves are present and both are charged under the same Spin(6,4) connection (the invariant form pairs S\u002B with S-, so any subgroup acting on S\u002B acts on S- by the conjugate-dual representation and cannot act trivially on it). The total is vector-like: separation of the equations does not remove the conjugate half from the spectrum."
+    },
+    {
+      "checkId": "prediction-P1",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "with no symmetry beyond Lorentz x G, for every G in the list, the massless remainder of the full Dirac content is empty | outcome: sm: 0\u002B0 states, smPlusBminusL: 0\u002B0 states, su3su2su2u1: 0\u002B0 states, spin6spin4: 0\u002B0 states, spin64: 0\u002B0 states, su3u1em: 0\u002B0 states"
+    },
+    {
+      "checkId": "prediction-P2",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "for every (G, extra symmetry) the massless remainder has empty net chiral index | outcome: named rows: True; exhaustive Z2 scan: True"
+    },
+    {
+      "checkId": "prediction-P3",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "with the Z2 separating the halves and the Standard Model group, the remainder is exactly phase629\u0027s net index of half A plus its conjugate | outcome: see task4-decoupled-limit-is-not-a-chiral-spectrum"
+    },
+    {
+      "checkId": "prediction-P4",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "the multiplicity of the Standard Model singlet among the Lorentz scalars of complexified ad is 28 | outcome: computed 28"
+    },
+    {
+      "checkId": "prediction-P5",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "the multiplicity of the colour-singlet weak doublet with Y = \u002B1/2 (and of Y = -1/2) among the Lorentz scalars of complexified ad is 20 | outcome: computed 20 and 20"
+    },
+    {
+      "checkId": "prediction-P6",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "in the decoupling-limit row (Standard Model group, Z2 separating halves) there are 4 complete massless family sets and 4 complete conjugate sets, with unequal member multiplicities and exotics left over | outcome: families 4, conjugate families 4, nothing else: False"
+    },
+    {
+      "checkId": "prediction-P7",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "vanishing of the even-Clifford-degree 0-form insertions separates the S\u002B and S- equations, and the conjugate half remains in the spectrum | outcome: see task 4 checks"
+    },
+    {
+      "checkId": "prediction-P8",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "(stated as expected, not certain) with weak isospin broken to SU(3) x U(1)_em and the Z2 separating halves, nothing remains massless: each half is vector-like under SU(3) x U(1)_em by itself | outcome: remaining states: spin 1/2 0, spin 3/2 0"
+    },
+    {
+      "checkId": "draft-quote-anchors-present-in-mirror",
+      "kind": "crossReference",
+      "passed": true,
+      "detail": "6/6 single-line anchor phrases of the quoted passages found verbatim in the repository mirror of the draft"
+    },
+    {
+      "checkId": "exact-decomposition-validated",
+      "kind": "control",
+      "passed": true,
+      "detail": "every Standard Model decomposition used was validated by rebuilding the weight multiset from independently generated characters; every decomposition under a full-rank group was obtained by exact highest-weight peeling with Freudenthal characters (exhausts the multiset exactly or throws)"
+    }
+  ]
+}
