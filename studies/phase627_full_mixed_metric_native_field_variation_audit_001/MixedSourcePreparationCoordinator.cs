@@ -4,13 +4,26 @@ using FT=System.Collections.Generic.Dictionary<(int Form,int Blade,int K0,int K1
 
 internal sealed record MixedContextPlanValidationLimits(long PlanBytes,long TotalSerializedBytes);
 internal sealed record MixedLeafValidationLimits(long Fingerprints,long TotalSerializedBytes);
+// Cumulative, never reset per context. OperationBytes also sizes one reused buffer.
+// Checks is cumulative. ManagedBytes bounds GC.GetTotalMemory(false) at each
+// boundary: a managed-heap observation, NOT RSS, native, stack or peak memory.
+internal sealed record MixedResourceCheckLimits(long Checks,long ManagedBytes);
+internal sealed record MixedParameterValidationLimits(long Operations,long ZeroOperations,long TotalBytes,int OperationBytes);
 
 // Actual catalog/callback connection for a separately owned producer session.
-// NOT a complete IMixedAuditSinkPrerequisites implementation: geometry,
-// parameter and whole-resource validation remain required.
+// Declares every IMixedAuditSinkPrerequisites member so signature drift is a
+// compile error. That is STRUCTURAL completeness only, not an authorization:
+// CheckResources binds context, scope health and a managed-heap ceiling, then
+// DELEGATES the operator/matrix/dual/height/scratch/lifetime policy to a
+// mandatory reviewed callback that does not exist yet. Parameter validation is
+// a block-granular commitment check. Exclusive producer ownership, the full
+// resource pack and every process/certificate/review gate remain required.
 // No process launcher, scientific entry point or implicit FIRST authorization.
-internal sealed class MixedSourcePreparationCoordinator:IDisposable
+internal sealed class MixedSourcePreparationCoordinator:IMixedAuditSinkPrerequisites,IDisposable
 {
+ readonly MixedResourceCheckLimits resourceLimits;
+ readonly Action<string,MixedProducerAdmission.Report> admitResources;
+ long resourceChecks;int ownerThread=-1;
  readonly MixedSourcePreparationClient client;
  readonly MixedContextTemplateCatalog catalog;
  readonly Action<string> admitConstruction;
@@ -19,6 +32,13 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
  readonly MixedLeafValidationLimits leafLimits;
  readonly Action<string,string,int> admitLeafValidation;
  readonly Action<string> admitDiagnosticMenu;
+ readonly MixedGeometryWire geometryWriter;
+ readonly Action<string,string,int> admitGeometryValidation;
+ internal const int ParameterBlock=256;
+ readonly MixedParameterValidationLimits parameterLimits;
+ readonly Action<string,int> admitParameterSchedule;
+ MixedParameterSchedule? parameters;IncrementalHash? parameterHash;byte[]? parameterBuffer;
+ int parameterAt,parameterZeros,parameterContexts;long parameterBytes,parameterOperations,parameterZeroOperations,parameterTotalBytes;
  readonly object gate=new();
  bool begun,captureAccepted,templatesCompleted,completed,failed,busy,disposed;
  int admitted,validated,secondAdmissions,bound,next;
@@ -30,10 +50,22 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
  MixedTrace.Limits? expectedTrace;
  bool[]? acceptedLeaves;int acceptedLeafCount;long fingerprints,leafSerializedBytes;
  string? acceptedDiagnostic;int diagnosticMenus;
+ int currentGeometry,geometryChecks;string? geometryStage;
+ MixedBackground? parentBackground;string? parentContext,parentSha;long parentBytes;
  public MixedSourcePreparationCoordinator(MixedSourcePreparationClient client,MixedContextTemplateCatalog catalog,Action<string> admitConstruction,
   MixedContextPlanValidationLimits planLimits,Action<string,string> admitPlanValidation,
-  MixedLeafValidationLimits leafLimits,Action<string,string,int> admitLeafValidation,Action<string> admitDiagnosticMenu)
+  MixedLeafValidationLimits leafLimits,Action<string,string,int> admitLeafValidation,Action<string> admitDiagnosticMenu,
+  MixedGeometryWireLimits geometryLimits,Action<string,string,int> admitGeometryValidation,
+  MixedParameterValidationLimits parameterLimits,Action<string,int> admitParameterSchedule,
+  MixedResourceCheckLimits resourceLimits,Action<string,MixedProducerAdmission.Report> admitResources)
  {
+  this.resourceLimits=resourceLimits??throw new ArgumentNullException(nameof(resourceLimits));
+  this.admitResources=admitResources??throw new ArgumentNullException(nameof(admitResources));
+  Need(resourceLimits.Checks>0&&resourceLimits.ManagedBytes>0,"explicit positive resource-check ceilings");
+  this.parameterLimits=parameterLimits??throw new ArgumentNullException(nameof(parameterLimits));
+  this.admitParameterSchedule=admitParameterSchedule??throw new ArgumentNullException(nameof(admitParameterSchedule));
+  Need(parameterLimits.Operations>0&&parameterLimits.ZeroOperations>0&&parameterLimits.TotalBytes>0&&parameterLimits.OperationBytes is >=3 and <=16777216,
+   "explicit positive bounded parameter ceilings");
   this.client=client??throw new ArgumentNullException(nameof(client));
   this.catalog=catalog??throw new ArgumentNullException(nameof(catalog));
   this.admitConstruction=admitConstruction??throw new ArgumentNullException(nameof(admitConstruction));
@@ -44,11 +76,19 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
   this.admitLeafValidation=admitLeafValidation??throw new ArgumentNullException(nameof(admitLeafValidation));
   Need(leafLimits.Fingerprints>0&&leafLimits.TotalSerializedBytes>0,"explicit positive leaf fingerprint ceilings");
   this.admitDiagnosticMenu=admitDiagnosticMenu??throw new ArgumentNullException(nameof(admitDiagnosticMenu));
+  this.admitGeometryValidation=admitGeometryValidation??throw new ArgumentNullException(nameof(admitGeometryValidation));
+  geometryWriter=new(geometryLimits,(kind,count)=>
+  {
+   Need(pendingCheckpoint is not null&&geometryStage is not null&&
+    (geometryStage=="germ"?kind=="germ":kind=="background"),"active geometry capture admission");
+   Healthy();this.admitGeometryValidation(pendingCheckpoint!,geometryStage!,count);Healthy();
+  });
  }
  static void Need(bool ok,string why){if(!ok)throw new InvalidOperationException("A68 source coordinator: "+why);}
  void Healthy()
  {
   Need(!failed&&!disposed&&!client.Failed&&!catalog.Snapshot().Failed,"healthy coordinator client and actual catalog");
+  Need(!geometryWriter.Snapshot().Failed,"healthy geometry snapshot owner");
   if(templatesCompleted)Need(client.TemplatesCompleted,"live full-template phase acceptance");
   if(completed)Need(client.Completed,"live terminal client acceptance");
  }
@@ -61,12 +101,23 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
    await action().ConfigureAwait(false);
    lock(gate)Healthy();
   }
-  catch{lock(gate){failed=true;ClearPlan();}client.Dispose();throw;}
+  catch{lock(gate){failed=true;ClearPlan();ClearParent();}client.Dispose();throw;}
   finally{if(entered)lock(gate)busy=false;}
  }
- void Sync(Action action)=>Guard(()=>{action();return Task.CompletedTask;}).GetAwaiter().GetResult();
+ // Every synchronous producer callback must arrive on ONE managed thread,
+ // fixed by the first of them. This is thread affinity only: it does not stop
+ // another thread from mutating the producer's public raw arrays, so it is
+ // not by itself exclusive ownership of geometry or tensors.
+ void Sync(Action action)=>Guard(()=>
+ {
+  int thread=Environment.CurrentManagedThreadId;
+  lock(gate){if(ownerThread<0)ownerThread=thread;Need(ownerThread==thread,"single producer thread for every synchronous callback");}
+  action();return Task.CompletedTask;
+ }).GetAwaiter().GetResult();
  void ClearPlan()
- {expectedPlan=null;planValidated=false;expectedLeaves=null;expectedRoles=null;expectedTrace=null;acceptedLeaves=null;acceptedLeafCount=0;acceptedDiagnostic=null;}
+ {expectedPlan=null;planValidated=false;expectedLeaves=null;expectedRoles=null;expectedTrace=null;acceptedLeaves=null;acceptedLeafCount=0;acceptedDiagnostic=null;currentGeometry=0;geometryStage=null;ClearParameters();}
+ void ClearParameters(){parameters=null;parameterHash?.Dispose();parameterHash=null;parameterAt=0;parameterZeros=0;parameterBytes=0;}
+ void ClearParent(){parentBackground=null;parentContext=null;parentSha=null;parentBytes=0;}
  static bool AliasRole(string role)=>role=="baseline/GradientPieces[0]";
  void RequireAllLeaves()=>Need(expectedLeaves is not null&&acceptedLeaves is not null&&acceptedLeafCount==expectedLeaves.Count,
   "every independently bound canonical leaf accepted before checkpoint");
@@ -180,7 +231,16 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
    Need(expected.Kind=="diagnostic"?acceptedDiagnostic==expected.Context:acceptedDiagnostic is null,"accepted full diagnostic menu before source binding");
    Frozen(secondAdmissions,bound);catalog.RequireCurrentMaterialization(template!);
    leaves=client.PrepareAsync(template!).GetAwaiter().GetResult();Healthy();Frozen(secondAdmissions,bound);catalog.RequireCurrentMaterialization(template!);
-   Need(expectedPlan is null&&!planValidated,"no previous plan binding retained");
+   Need(expectedPlan is null&&!planValidated&&parameters is null&&parameterHash is null,"no previous plan binding retained");
+   // Independent schedule accepted BEFORE any operation of this context can
+   // be recorded. Cumulative ceilings are reserved prospectively and in full.
+   var schedule=client.TakeParameterSchedule(template!.Id);Healthy();
+   Need(schedule.BlockNodes==ParameterBlock&&schedule.Checkpoints.Count==schedule.Count/ParameterBlock&&
+    schedule.Count<=parameterLimits.Operations-parameterOperations&&schedule.Zeros<=parameterLimits.ZeroOperations-parameterZeroOperations&&
+    schedule.Bytes<=parameterLimits.TotalBytes-parameterTotalBytes&&schedule.Count<=template.Resources.Trace.Nodes&&
+    schedule.Zeros<=template.Resources.Trace.Nodes-schedule.Count,"prospective cumulative parameter schedule ceilings within declared trace nodes");
+   admitParameterSchedule(template.Id,schedule.Count);Healthy();Frozen(secondAdmissions,bound);catalog.RequireCurrentMaterialization(template);
+   parameterOperations+=schedule.Count;parameterZeroOperations+=schedule.Zeros;parameterTotalBytes+=schedule.Bytes;
    admitPlanValidation(template!.Id,"expected-plan");Healthy();Frozen(secondAdmissions,bound);catalog.RequireCurrentMaterialization(template);
    // Template identity is catalog-owned; all four leaf fields come from the
    // client's exact authenticated ACK, never from a caller-submitted plan.
@@ -196,6 +256,7 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
    }
    expectedLeaves=leaves;expectedRoles=template.LeafRoles;expectedTrace=template.Resources.Trace;
    acceptedLeaves=new bool[leaves.Count];acceptedLeafCount=0;
+   parameters=schedule;parameterHash=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);parameterAt=0;parameterZeros=0;parameterBytes=0;
    pendingCheckpoint=template!.Id;bound++;acceptedDiagnostic=null;
   });
   return leaves!;
@@ -239,31 +300,183 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
   }
   catch{admission.Poison();throw;}
  });
+ // Called by the recorder for EVERY explicit Record, before the node exists.
+ // Each operation extends one running SHA-256 over "op LF rawJson LF"; every
+ // 256th must equal the independent prefix digest. A wrong parameter therefore
+ // fails at its block boundary or at the checkpoint, not necessarily at once.
+ // Explicit zeros have no content and only consume an independent ceiling.
+ // Names/parameter text ONLY: operands, degrees and results are bound by the
+ // mandatory late graph replay, which this does not replace.
+ public void ValidateParameter(string context,string operation,JsonElement parameter)=>Sync(()=>
+ {
+  MixedProducerAdmission.Scope? scope=null;
+  try
+  {
+   scope=MixedProducerAdmission.Current;
+   Need(templatesCompleted&&planValidated&&pendingCheckpoint is not null&&context==pendingCheckpoint&&parameters is not null&&parameterHash is not null,
+    "active independently bound plan and parameter schedule");
+   Need(operation is {Length:>=1 and <=32}&&operation!="leaf"&&parameter.ValueKind==JsonValueKind.Object,"closed recorded operation and object parameters");
+   foreach(char c in operation!)Need(c is >= 'A' and <= 'Z' or >= 'a' and <= 'z',"ASCII operation name");
+   if(operation=="zero")
+   {
+    using var none=parameter.EnumerateObject();Need(!none.MoveNext()&&parameterZeros<parameters!.Zeros,"parameterless zero within independent ceiling");
+    parameterZeros++;return;
+   }
+   Need(parameterAt<parameters!.Count,"no recorded operation beyond the independent schedule");
+   string raw=parameter.GetRawText();int length=checked(operation.Length+raw.Length+2);
+   Need(length<=parameterLimits.OperationBytes&&length<=parameters.Bytes-parameterBytes,"prospective per-operation and schedule byte ceilings");
+   var buffer=parameterBuffer??=new byte[parameterLimits.OperationBytes];int at=0;
+   foreach(char c in operation)buffer[at++]=(byte)c;buffer[at++]=10;
+   foreach(char c in raw){Need(c is >= ' ' and <= '~',"printable ASCII canonical parameters");buffer[at++]=(byte)c;}
+   buffer[at++]=10;parameterHash!.AppendData(buffer,0,at);parameterBytes+=at;parameterAt++;
+   if(parameterAt%ParameterBlock==0)
+   {
+    Span<byte> digest=stackalloc byte[32];Need(parameterHash.GetCurrentHash(digest)==32,"prefix digest");
+    Need(Convert.ToHexString(digest).ToLowerInvariant()==parameters.Checkpoints[parameterAt/ParameterBlock-1],
+     "recorded operation parameters match independent schedule prefix");
+    scope.EnsureActive();Frozen(bound,bound);
+   }
+  }
+  catch{scope?.Poison();throw;}
+ });
+ // Sink boundary/prewrite callback for its ACTIVE context. Read against the
+ // sink: every write and boundary happens either while the context is still
+ // pending (germ/diagnostic files and the point checkpoint are written BEFORE
+ // their independent validation) or while the sealed point stays active
+ // around its children up to its own final metadata write. Nothing else is
+ // accepted; an already validated child or a later point is refused.
+ // The live producer scope must be healthy; its logical counters are handed
+ // to the mandatory owner callback, which holds the actual resource policy.
+ public void CheckResources(string context)=>Sync(()=>
+ {
+  MixedProducerAdmission.Scope? scope=null;
+  try
+  {
+   scope=MixedProducerAdmission.Current;
+   Need(templatesCompleted&&!completed&&context is not null&&next<=707,"resource checks only during source traversal");
+   bool openPoint=next<704&&next%352>=1&&context=="point"+(next/352);
+   Need(context==pendingCheckpoint||openPoint,"pending or open-point sink context");
+   Need(resourceChecks<resourceLimits.Checks,"prospective cumulative resource-check ceiling");resourceChecks++;
+   var report=scope.Snapshot();Need(!report.Poisoned,"unpoisoned producer admission");
+   Need(GC.GetTotalMemory(false)<=resourceLimits.ManagedBytes,"managed heap within explicit ceiling");
+   admitResources(context!,report);Healthy();scope.EnsureActive();
+   Need(!scope.Snapshot().Poisoned,"producer admission still healthy after resource policy");
+  }
+  catch{scope?.Poison();throw;}
+ });
+ void RequireAllParameters()
+ {
+  Need(parameters is not null&&parameterHash is not null&&parameterAt==parameters.Count&&parameterBytes==parameters.Bytes&&parameterZeros<=parameters.Zeros,
+   "complete independent parameter schedule consumed before checkpoint");
+  Span<byte> digest=stackalloc byte[32];Need(parameterHash!.GetCurrentHash(digest)==32,"final parameter digest");
+  Need(Convert.ToHexString(digest).ToLowerInvariant()==parameters!.Sha256,"all recorded operation parameters match independent schedule");
+ }
+ int GeometryCount()
+ {
+  var expected=Event();
+  return expected.Kind switch
+  {
+   "background" or "germ"=>1,
+   "diagnostic"=>expected.Context switch{"diagnostic/grade10"=>5,"diagnostic/acceleration"=>2,"diagnostic/secondJets"=>0,_=>throw new InvalidOperationException("A68 unknown diagnostic geometry")},
+   _=>throw new InvalidOperationException("A68 no geometry at point final")
+  };
+ }
+ void RequireAllGeometry()=>Need(currentGeometry==GeometryCount(),"complete live geometry census before checkpoint");
+ (string Kind,string Context) GeometryContext(string context)
+ {
+  var expected=Event();
+  Need(templatesCompleted&&planValidated&&pendingCheckpoint is not null&&context==pendingCheckpoint&&context==expected.Context&&
+   currentGeometry<GeometryCount()&&geometryChecks<709,"active independently bound plan and unconsumed geometry slot");
+  Frozen(bound,bound);return expected;
+ }
+ void GeometryHealthy(MixedProducerAdmission.Scope scope)
+ {Healthy();scope.EnsureActive();Frozen(bound,bound);}
+ MixedGeometryWireValue CaptureBackground(MixedBackground background,string stage)
+ {geometryStage=stage;try{return geometryWriter.Background(background);}finally{geometryStage=null;}}
+ MixedGeometryWireValue CaptureGerm(MixedMetricGerm germ)
+ {geometryStage="germ";try{return geometryWriter.Germ(germ);}finally{geometryStage=null;}}
+ // These methods validate immediate geometry WITHOUT consuming the later
+ // checkpoint source comparison. Diagnostics emit background before future
+ // germ leaves exist, so complete leaf census belongs only at checkpoint.
+ public void ValidateBackground(string context,string name,MixedBackground background)=>Sync(()=>
+ {
+  MixedProducerAdmission.Scope? scope=null;
+  try
+  {
+   scope=MixedProducerAdmission.Current;var expected=GeometryContext(context);
+   int point=expected.Kind=="background"?next/352:expected.Context=="diagnostic/grade10"?0:expected.Context=="diagnostic/acceleration"?1:-1;
+   Need(point>=0&&expected.Kind is "background" or "diagnostic"&&currentGeometry==0&&name=="background"&&
+    background is not null&&background.Point==point&&parentBackground is null&&parentContext is null,"exact next actual background identity");
+   using var value=CaptureBackground(background!,"background");GeometryHealthy(scope);
+   Need(background!.Point==point,"stable expected background point after capture admission");
+   client.ValidateGeometryAsync(context,"background/geometry",value).GetAwaiter().GetResult();GeometryHealthy(scope);
+   Need(background.Point==point,"stable background point after transport");
+   parentBackground=background;parentContext=context;parentBytes=value.Bytes;parentSha=value.Sha256;currentGeometry++;geometryChecks++;
+  }
+  catch{scope?.Poison();throw;}
+ });
+ public void ValidateGeometry(string context,string name,MixedBackground background,MixedMetricGerm germ)=>Sync(()=>
+ {
+  MixedProducerAdmission.Scope? scope=null;
+  try
+  {
+   scope=MixedProducerAdmission.Current;var expected=GeometryContext(context);
+   int point,basis,jet;string expectedName,expectedParent;
+   if(expected.Kind=="germ")
+   {int offset=next%352-1;point=next/352;basis=offset/35;jet=offset%35;expectedName="geometry";expectedParent=context[..6];}
+   else if(expected.Context=="diagnostic/grade10"&&currentGeometry is >=1 and <=4)
+   {point=0;basis=currentGeometry-1;jet=4;expectedName="basis"+basis;expectedParent=context;}
+   else if(expected.Context=="diagnostic/acceleration"&&currentGeometry==1)
+   {point=1;basis=0;jet=10;expectedName="germ";expectedParent=context;}
+   else throw new InvalidOperationException("A68 source coordinator: exact next germ geometry slot");
+   void Identity()
+   {
+    Need(name==expectedName&&background is not null&&ReferenceEquals(background,parentBackground)&&parentContext==expectedParent&&
+     parentSha is not null&&parentBytes>0&&background.Point==point&&germ is not null&&germ.MetricBasis==basis&&germ.JetIndex==jet,
+     "exact germ identity and accepted parent object");
+   }
+   Identity();
+   using var value=CaptureGerm(germ);GeometryHealthy(scope);Identity();
+   // Perform the parent capture LAST: the germ admission callback must not
+   // mutate Matrix.Data after a parent-only check and silently evade it.
+   // Exclusive producer access is still a separate owner obligation; these
+   // sequential snapshots are not an atomic lock over public raw arrays.
+   using var parent=CaptureBackground(background,"parent-fingerprint");GeometryHealthy(scope);Identity();
+   Need(parent.Bytes==parentBytes&&parent.Sha256==parentSha,"full actual parent unchanged since independent acceptance");
+   client.ValidateGeometryAsync(context,expectedName+"/geometry",value).GetAwaiter().GetResult();GeometryHealthy(scope);Identity();
+   currentGeometry++;geometryChecks++;
+  }
+  catch{scope?.Poison();throw;}
+ });
  public void ValidatePointBackground(MixedPointBackgroundCheckpoint checkpoint)=>Sync(()=>
  {
   var expected=Event();Need(templatesCompleted&&planValidated&&expected.Kind=="background"&&pendingCheckpoint==expected.Context&&
    checkpoint is not null&&checkpoint.Context==expected.Context,"prepared exact background before child traversal");
-  Frozen(bound,bound);RequireAllLeaves();client.AcceptBackgroundAsync(checkpoint!).GetAwaiter().GetResult();Healthy();Frozen(bound,bound);
-  pendingCheckpoint=null;ClearPlan();next++;
+  Frozen(bound,bound);RequireAllLeaves();RequireAllGeometry();RequireAllParameters();
+  Need(parentBackground is not null&&parentContext==expected.Context,"accepted live point parent before checkpoint");
+  client.AcceptBackgroundAsync(checkpoint!).GetAwaiter().GetResult();Healthy();Frozen(bound,bound);
+  parameterContexts++;pendingCheckpoint=null;ClearPlan();next++;
  });
  public void ValidateContextEvidence(MixedContextComputationalCheckpoint checkpoint)=>Sync(()=>
  {
   var expected=Event();Need(templatesCompleted&&planValidated&&(expected.Kind is "germ" or "diagnostic")&&pendingCheckpoint==expected.Context&&
    checkpoint is not null&&checkpoint.Context==expected.Context,"prepared exact germ or diagnostic checkpoint");
-  Frozen(bound,bound);RequireAllLeaves();client.AcceptContextAsync(checkpoint!).GetAwaiter().GetResult();Healthy();Frozen(bound,bound);
-  pendingCheckpoint=null;ClearPlan();next++;
+  Frozen(bound,bound);RequireAllLeaves();RequireAllGeometry();RequireAllParameters();client.AcceptContextAsync(checkpoint!).GetAwaiter().GetResult();Healthy();Frozen(bound,bound);
+  parameterContexts++;pendingCheckpoint=null;ClearPlan();if(expected.Kind=="diagnostic")ClearParent();next++;
  });
  public void ValidatePointCompletion(MixedPointCompletionCheckpoint checkpoint)=>Sync(()=>
  {
   var expected=Event();Need(templatesCompleted&&expected.Kind=="final"&&pendingCheckpoint is null&&
-   checkpoint is not null&&checkpoint.Context==expected.Context,"point final after all350 accepted children");
-  Frozen(bound,bound);client.CompletePointAsync(checkpoint!).GetAwaiter().GetResult();Healthy();Frozen(bound,bound);next++;
+   checkpoint is not null&&checkpoint.Context==expected.Context&&parentBackground is not null&&parentContext==expected.Context,
+   "point final after all350 accepted children with same accepted parent");
+  Frozen(bound,bound);client.CompletePointAsync(checkpoint!).GetAwaiter().GetResult();Healthy();Frozen(bound,bound);ClearParent();next++;
  });
  // Sink ownership is thread-affine. Keep BOTH actual sink checks on the
  // original caller thread while the private client's async I/O is awaited.
  public void Complete(MixedAuditSink sink)=>Sync(()=>
  {
-  Need(templatesCompleted&&next==707&&bound==705&&diagnosticMenus==3&&acceptedDiagnostic is null&&pendingCheckpoint is null&&sink is not null,"all evidence and diagnostic menus before actual sink completion");
+  Need(templatesCompleted&&next==707&&bound==705&&diagnosticMenus==3&&geometryChecks==709&&parameterContexts==705&&parentBackground is null&&
+   acceptedDiagnostic is null&&pendingCheckpoint is null&&sink is not null,"all evidence geometry and diagnostic menus before actual sink completion");
   Frozen(705,705);sink!.RequireCompletedCatalog(catalog);
   client.CompleteAsync().GetAwaiter().GetResult();Healthy();Frozen(705,705);sink.RequireCompletedCatalog(catalog);
   Need(client.Completed,"clean final transport completion");completed=true;
@@ -271,5 +484,5 @@ internal sealed class MixedSourcePreparationCoordinator:IDisposable
  public bool TemplatesCompleted{get{lock(gate)return templatesCompleted&&!failed&&!disposed&&!busy&&client.TemplatesCompleted&&!catalog.Snapshot().Failed;}}
  public bool Completed{get{lock(gate)return completed&&!failed&&!disposed&&!busy&&client.Completed&&!catalog.Snapshot().Failed;}}
  public bool Failed{get{lock(gate)return failed||client.Failed||catalog.Snapshot().Failed;}}
- public void Dispose(){lock(gate){if(disposed)return;if(!completed||busy)failed=true;disposed=true;ClearPlan();}client.Dispose();}
+ public void Dispose(){lock(gate){if(disposed)return;if(!completed||busy)failed=true;disposed=true;ClearPlan();ClearParent();}client.Dispose();}
 }

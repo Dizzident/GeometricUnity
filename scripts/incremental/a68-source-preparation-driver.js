@@ -17,6 +17,7 @@ const { bindRetainedGeometry } = require("./a68-geometry-binding");
 const { reconstructRetainedPolynomial } = require("./a68-polynomial-reconstruction");
 const { createSourcePointAdapter, createSourceGermAdapter, sourceAdapterIdentity } = require("./a68-source-orchestration");
 const { createDiagnosticSourceAdapter, diagnosticAdapterIdentity } = require("./a68-diagnostic-source-adapter");
+const { parameterSchedule } = require("./a68-parameter-schedule");
 const need = (ok, why) => { if (!ok) throw new Error("A68 source preparation: " + why); };
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 function fields(value, names) {
@@ -39,6 +40,18 @@ function algebraCaps(value) {
   need(result.maxBits >= 16 && result.maxBits <= 1048576, "bounded arithmetic bit limit"); return result;
 }
 function comparisonCaps(value) { return caps(value, ["coordinateVisits", "sparseRecords", "tensorRecords", "rationalCharacters"]); }
+function liveGeometryCaps(value) {
+  fields(value, ["metadata", "comparison", "wireBytes", "totalWireBytes"]);
+  metadataCaps(value.metadata); comparisonCaps(value.comparison);
+  need([value.wireBytes, value.totalWireBytes].every(n => Number.isSafeInteger(n) && n > 0), "explicit live geometry wire quotas");
+}
+function geometryPaths(event) {
+  if (event.kind === "background") return ["background/geometry"];
+  if (event.kind === "germ") return ["geometry/geometry"];
+  if (event.contextId === "diagnostic/grade10") return ["background/geometry", "basis0/geometry", "basis1/geometry", "basis2/geometry", "basis3/geometry"];
+  if (event.contextId === "diagnostic/acceleration") return ["background/geometry", "germ/geometry"];
+  need(event.contextId === "diagnostic/secondJets", "closed live geometry context"); return [];
+}
 function adapterCaps(value, germ) {
   fields(value, ["leaf", "export", "metadata", "comparison", ...(germ ? ["fields"] : [])]);
   caps(value.leaf, ["leaves", "records", "stringCharacters", "wireBytes", "rationalCharacters", "resolutions"]);
@@ -57,7 +70,7 @@ function createSourcePreparationDriver(preflightResult, policy, limits, admitSta
   limits = fields(limits, ["snapshot", "dispatcher"]);
   const cap = metadataCaps(limits.snapshot), used = { nodes: 0, arraySlots: 0, stringCharacters: 0 };
   let failed = false, busy = false, next = 0, pending = null, active = null, inputs = null, dispatcher = null;
-  let producerBegun = false, matchedTemplates = 0, menusMatched = 0, acceptedMenu = null;
+  let producerBegun = false, matchedTemplates = 0, menusMatched = 0, acceptedMenu = null, geometryChecks = 0;
   function release() { dispatcher?.abort(); pending = null; active = null; inputs = null; acceptedMenu = null; }
   function capture(value) {
     const remaining = Object.fromEntries(Object.keys(used).map(k => [k, cap[k] - used[k]])); remaining.maxDepth = cap.maxDepth;
@@ -74,8 +87,8 @@ function createSourcePreparationDriver(preflightResult, policy, limits, admitSta
   need(Array.isArray(policy.profiles) && policy.profiles.length > 0 && policy.profiles.length <= 705, "bounded preparation profiles");
   for (const profile of policy.profiles) {
     need(profile && ["point", "germ", "diagnostic"].includes(profile.kind), "closed preparation kind");
-    fields(profile, profile.kind === "point" ? ["kind", "algebra", "binding", "polynomialArithmetic", "polynomial", "adapter", "recipe"] :
-      profile.kind === "germ" ? ["kind", "binding", "adapter", "recipe"] : ["kind", "algebra", "binding", "adapter", "recipe"]);
+    fields(profile, profile.kind === "point" ? ["kind", "algebra", "binding", "polynomialArithmetic", "polynomial", "adapter", "recipe", "liveGeometry", "parameters"] :
+      profile.kind === "germ" ? ["kind", "binding", "adapter", "recipe", "liveGeometry", "parameters"] : ["kind", "algebra", "binding", "adapter", "recipe", "liveGeometry", "parameters"]);
     if (profile.kind !== "germ" && profile.algebra !== null) algebraCaps(profile.algebra);
     if (profile.binding !== null) comparisonCaps(profile.binding);
     if (profile.kind !== "diagnostic") need(profile.binding !== null && (profile.kind === "germ" || profile.algebra !== null), "ordinary geometry quotas required");
@@ -85,6 +98,7 @@ function createSourcePreparationDriver(preflightResult, policy, limits, admitSta
       need(profile.polynomial.rationalCharacters <= 16384, "bounded polynomial rational strings");
     }
     adapterCaps(profile.adapter, profile.kind === "germ"); caps(profile.recipe, ["nodeLimit", "markLimit"]);
+    liveGeometryCaps(profile.liveGeometry); caps(profile.parameters, ["nodes", "bytes", "nodeBytes"]);
   }
   const ids = sourceContextIds();
   need(Array.isArray(policy.routes) && policy.routes.length === 705 && ids.length === 705, "complete fixed705 preparation routes");
@@ -245,10 +259,18 @@ function createSourcePreparationDriver(preflightResult, policy, limits, admitSta
         const options = freeze({ retention: policy.retention, ...profile.recipe });
         plan = stage("source-recipe", contextId, { kind: "diagnostic", diagnostic, caps: profile.recipe, retention: options.retention }, () => adapter.buildRecipe(options));
       }
+      const paths = stage("live-geometry-configuration", contextId, { caps: profile.liveGeometry }, () => {
+        adapter.configureLiveGeometry(profile.liveGeometry); return Object.freeze(geometryPaths(event));
+      });
       const identity = event.kind === "diagnostic" ? diagnosticAdapterIdentity(adapter) : sourceAdapterIdentity(adapter);
       need(identity.contextId === contextId && identity.prepared && !identity.replayed && !identity.completed && identity.health()?.failed === false, "fresh genuine prepared adapter");
+      // Derived ONLY from the independent symbolic plan, before any producer
+      // operation of this context exists. Block-granular live commitment; the
+      // complete late graph replay is not replaced.
+      const parameters = stage("parameter-schedule", contextId, { nodes: plan.tensorPlan.nodes.length, caps: profile.parameters },
+        () => parameterSchedule(plan.tensorPlan, profile.parameters));
       const report = stage("leaf-declaration-export", contextId, { leaves: plan.tensorPlan.leaves.length, caps: cap }, () => {
-        const result = capture({ contextId, leaves: plan.tensorPlan.leaves });
+        const result = capture({ contextId, leaves: plan.tensorPlan.leaves, parameters });
         need(result.leaves.length === template.leaves.length, "complete ordered producer leaf bindings");
         for (let i = 0; i < result.leaves.length; i++) {
           const actual = fields(result.leaves[i], ["id", "degree", "source", "sha256"]), expected = template.leaves[i];
@@ -257,10 +279,26 @@ function createSourcePreparationDriver(preflightResult, policy, limits, admitSta
         }
         return result;
       });
-      matchedTemplates++; pending = { kind: event.kind, adapter, declaration: d }; return report;
+      matchedTemplates++; pending = { kind: event.kind, adapter, declaration: d, geometryPaths: paths, geometryAt: 0 }; return report;
+    }),
+    validateGeometry: (contextId, metadataPath, metadata) => run(() => {
+      need(pending !== null && pending.declaration.contextId === contextId && typeof metadataPath === "string" &&
+        pending.geometryAt < pending.geometryPaths.length && pending.geometryPaths[pending.geometryAt] === metadataPath,
+      "exact next pending live geometry path and context");
+      const profile = routes.get(contextId);
+      return stage("live-geometry-precheck", contextId, { metadataPath, caps: profile.liveGeometry }, () => {
+        const observed = capture(metadata), result = fields(pending.adapter.precheckGeometry(metadataPath, observed),
+          ["metadataPath", "bytes", "sha256", "scientificExecutionAuthorized"]);
+        healthy();
+        need(result.metadataPath === metadataPath && Number.isSafeInteger(result.bytes) && result.bytes > 0 && result.bytes <= profile.liveGeometry.wireBytes &&
+          typeof result.sha256 === "string" && /^[a-f0-9]{64}$/.test(result.sha256) && result.scientificExecutionAuthorized === false, "bounded genuine live geometry acknowledgement");
+        pending.geometryAt++; geometryChecks++;
+        return freeze({ contextId, metadataPath, bytes: result.bytes, sha256: result.sha256, scientificExecutionAuthorized: false });
+      });
     }),
     acceptCheckpoint: observed => run(() => {
       need(pending !== null, "one prepared pending checkpoint required");
+      need(pending.geometryAt === pending.geometryPaths.length, "complete immediate geometry census before checkpoint reads");
       const pinned = capture(observed), profile = config.profiles[config.events[next].profile];
       return stage("checkpoint-read-replay", pending.declaration.contextId, { kind: pending.kind, caps: profile }, () => {
         const result = dispatcher.dispatch(pending.adapter, pending.declaration, pinned);
@@ -279,8 +317,8 @@ function createSourcePreparationDriver(preflightResult, policy, limits, admitSta
       if (busy) failed = true;
       try { healthy(); } catch { failed = true; }
       if (failed) release();
-      return freeze({ failed, acceptedEvents: next, completed: !failed && next === 707, pendingContextId: pending?.declaration.contextId ?? null,
-        producerProfileMatched: producerBegun, producerTemplatesMatched: matchedTemplates, menusMatched,
+      return freeze({ failed, acceptedEvents: next, completed: !failed && next === 707 && geometryChecks === 709, pendingContextId: pending?.declaration.contextId ?? null,
+        producerProfileMatched: producerBegun, producerTemplatesMatched: matchedTemplates, menusMatched, geometryChecks,
         retainedActivePoints: active ? 1 : 0, retainedInputReaders: inputs ? 1 : 0, snapshotUsage: { ...used },
         scope: { fullPrerequisitesImplemented: false, upstreamCertificateProofEstablished: false, producerIdentityEstablished: false,
           totalProcessMemoryProved: false, scientificExecutionAuthorized: false } });

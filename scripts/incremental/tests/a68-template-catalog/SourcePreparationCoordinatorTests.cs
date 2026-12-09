@@ -6,6 +6,9 @@ using System.Text.Json;
 
 // Actual catalog/client/coordinator with a MANUFACTURED acknowledgement peer.
 // No scientific sink, source geometry, retained reader or output is executed.
+// Legacy catalog/leaf/menu tests explicitly position geometry counters and a
+// constructor-free parent; they do NOT validate live geometry. Separate bounded
+// tests below invoke the real geometry methods, writer and transport peer.
 static partial class Program
 {
  sealed class SourceCoordinatorFixture:IDisposable
@@ -16,8 +19,15 @@ static partial class Program
   public Action<string>? OnDiagnosticAdmission;public readonly List<string> DiagnosticStages=new();
   public Action<string,string>? OnPlanAdmission;public readonly List<(string Context,string Stage)> PlanStages=new();
   public Action<string,string,int>? OnLeafAdmission;public readonly List<(string Context,string Stage,int Units)> LeafStages=new();
+  public Action<string,string,int>? OnGeometryAdmission;public readonly List<(string Context,string Stage,int Units)> GeometryStages=new();
+  public Action<string,object>? OnResourceAdmission;public readonly List<string> ResourceStages=new();
+  public Action<string,int>? OnParameterAdmission;public readonly List<(string Context,int Operations)> ParameterStages=new();
+  public readonly GeometryWireFixture Geometry=new(Source);
   object? boundPlan;
-  public SourceCoordinatorFixture(long planBytes=2000000,long totalPlanBytes=1000000000,long fingerprints=1000000,long leafBytes=1000000000)
+  public SourceCoordinatorFixture(long planBytes=2000000,long totalPlanBytes=1000000000,long fingerprints=1000000,long leafBytes=1000000000,
+   int geometryBytes=2000000,long geometryTotal=1000000000,long geometrySnapshots=10000,
+   long parameterOperations=100000000,long parameterZeros=100000000,long parameterBytes=1000000000,int parameterOperationBytes=65536,
+   long resourceChecks=100000000,long managedBytes=1L<<40)
   {
    Catalog=Program.Catalog(id=>{Need(Admissions==Factories+1,"source admission before factory");Factories++;return OnFactory?.Invoke(id)??Template(id);});
    Coordinator=New("MixedSourcePreparationCoordinator",Transport.Client,Catalog,(Action<string>)(id=>{OnAdmission?.Invoke(id);Admissions++;}),
@@ -25,7 +35,12 @@ static partial class Program
     {PlanAdmissions++;PlanStages.Add((id,stage));OnPlanAdmission?.Invoke(id,stage);}),
     New("MixedLeafValidationLimits",fingerprints,leafBytes),(Action<string,string,int>)((id,stage,units)=>
     {LeafAdmissions++;LeafStages.Add((id,stage,units));OnLeafAdmission?.Invoke(id,stage,units);}),
-    (Action<string>)(diagnostic=>{DiagnosticAdmissions++;DiagnosticStages.Add(diagnostic);OnDiagnosticAdmission?.Invoke(diagnostic);}));
+    (Action<string>)(diagnostic=>{DiagnosticAdmissions++;DiagnosticStages.Add(diagnostic);OnDiagnosticAdmission?.Invoke(diagnostic);}),
+    New("MixedGeometryWireLimits",128,geometryBytes,geometryTotal,geometrySnapshots),(Action<string,string,int>)((id,stage,units)=>
+    {GeometryStages.Add((id,stage,units));OnGeometryAdmission?.Invoke(id,stage,units);}),
+    New("MixedParameterValidationLimits",parameterOperations,parameterZeros,parameterBytes,parameterOperationBytes),(Action<string,int>)((id,count)=>
+    {ParameterStages.Add((id,count));OnParameterAdmission?.Invoke(id,count);}),
+    New("MixedResourceCheckLimits",resourceChecks,managedBytes),ResourceCallback((id,report)=>{ResourceStages.Add(id);OnResourceAdmission?.Invoke(id,report);}));
   }
   public void Start(){Await(Coordinator,"BeginAsync");Call(Coordinator,"ValidateCaptureDeclaration",CaptureDeclaration());}
   public void Admit(string id)=>Call(Coordinator,"CheckTemplateConstructionResources",id);
@@ -47,10 +62,32 @@ static partial class Program
    foreach(var leaf in ((IEnumerable)Get(boundPlan,"Leaves")).Cast<object>())
    {string role=roles.Single(row=>row.Value==(string)Get(leaf,"Id")&&row.Key!="baseline/GradientPieces[0]").Key;Leaf((string)Get(boundPlan,"Id"),role,leaf,SourceTensor());}
   }
-  public void Background(string id,bool importLeaves=true)
-  {if(importLeaves)ImportEmptyLeaves();Call(Coordinator,"ValidatePointBackground",SourceBackground(id));boundPlan=null;}
-  public void Context(string id,bool importLeaves=true)
-  {if(importLeaves)ImportEmptyLeaves();Call(Coordinator,"ValidateContextEvidence",SourceContextCheckpoint(id));boundPlan=null;}
+  public void Resources(string? id)=>Call(Coordinator,"CheckResources",id);
+  public void Parameter(string? id,string? operation,string json)
+  {using var document=JsonDocument.Parse(json);Call(Coordinator,"ValidateParameter",id,operation,document.RootElement.Clone());}
+  public void LiveBackground(string? id,string? name,object? background)=>Call(Coordinator,"ValidateBackground",id,name,background);
+  public void LiveGerm(string? id,string? name,object? parent,object? germ)=>Call(Coordinator,"ValidateGeometry",id,name,parent,germ);
+  void PositionGeometryForNonGeometryTest(string id)
+  {
+   // TEST-ONLY lifecycle positioning for pre-existing non-geometry tests.
+   // No geometry acceptance, transport exchange or source proof is asserted.
+   if(boundPlan is null||(string)Get(boundPlan,"Id")!=id||!(bool)SourceCoordinatorField(Coordinator,"planValidated")!)return;
+   int count=id=="diagnostic/grade10"?5:id=="diagnostic/acceleration"?2:id=="diagnostic/secondJets"?0:1;
+   int previous=(int)SourceCoordinatorField(Coordinator,"currentGeometry")!;
+   SetSourcePrivate(Coordinator,"currentGeometry",count);SetSourcePrivate(Coordinator,"geometryChecks",(int)SourceCoordinatorField(Coordinator,"geometryChecks")!+count-previous);
+   int clientPrevious=(int)SourceCoordinatorField(Transport.Client,"geometryAt")!;
+   SetSourcePrivate(Transport.Client,"geometryAt",count);SetSourcePrivate(Transport.Client,"geometryAccepted",(int)SourceCoordinatorField(Transport.Client,"geometryAccepted")!+count-clientPrevious);
+   if(count>0&&SourceCoordinatorField(Coordinator,"parentBackground") is null)
+   {
+    object parent=Geometry.Background();if(id.StartsWith("point1",StringComparison.Ordinal)||id=="diagnostic/acceleration")GeometryWireFixture.Set(parent,"Point",1);
+    SetSourcePrivate(Coordinator,"parentBackground",parent);SetSourcePrivate(Coordinator,"parentContext",id.StartsWith("point",StringComparison.Ordinal)?id[..6]:id);
+    SetSourcePrivate(Coordinator,"parentBytes",538292L);SetSourcePrivate(Coordinator,"parentSha",EmptyHash);
+   }
+  }
+  public void Background(string id,bool importLeaves=true,bool positionGeometry=true)
+  {if(importLeaves)ImportEmptyLeaves();if(positionGeometry)PositionGeometryForNonGeometryTest(id);Call(Coordinator,"ValidatePointBackground",SourceBackground(id));boundPlan=null;}
+  public void Context(string id,bool importLeaves=true,bool positionGeometry=true)
+  {if(importLeaves)ImportEmptyLeaves();if(positionGeometry)PositionGeometryForNonGeometryTest(id);Call(Coordinator,"ValidateContextEvidence",SourceContextCheckpoint(id));boundPlan=null;}
   public void Final(string id)=>Call(Coordinator,"ValidatePointCompletion",SourcePointFinal(id));
   public void AllEvidence()
   {
@@ -119,6 +156,7 @@ static partial class Program
   id=Get(plan,"Id"),graphPath=Get(plan,"GraphPath"),metadataPath=Get(plan,"MetadataPath"),resources=Get(plan,"Resources"),
   pointCheckpoint=Get(plan,"PointCheckpoint"),leaves=Get(plan,"Leaves"),leafRoles=Get(plan,"LeafRoles"),marks=Get(plan,"Marks"),callbacks=Get(plan,"Callbacks")},Json).LongLength+1;
  static object? SourceCoordinatorField(object coordinator,string field)=>coordinator.GetType().GetField(field,BindingFlags.Instance|BindingFlags.NonPublic)!.GetValue(coordinator);
+ static void SetSourcePrivate(object target,string field,object? value)=>target.GetType().GetField(field,BindingFlags.Instance|BindingFlags.NonPublic)!.SetValue(target,value);
  static void SourcePlanCleared(object coordinator,bool validated=false)
  {Need(SourceCoordinatorField(coordinator,"expectedPlan") is null&&(bool)SourceCoordinatorField(coordinator,"planValidated")! ==validated,"released pending full-plan digest and expected validation state");}
  static object SourcePlanWithTwoLeaves(string id)
@@ -153,7 +191,7 @@ static partial class Program
    Need(f.Admissions==705&&f.Factories==705&&f.Transport.Requests.Frames==707&&
     (int)Get(state,"BoundContexts")==0&&(bool)Get(f.Coordinator,"TemplatesCompleted")&&!(bool)Get(f.Coordinator,"Completed"),"full metadata prepass not scientific completion");
   });
-  Test("source coordinator routes all707 manufactured checkpoints but cannot finish without actual sink",()=>
+  Test("source coordinator routes all707 manufactured checkpoints with TEST-ONLY geometry positioning but cannot finish without actual sink",()=>
   {
    using var f=new SourceCoordinatorFixture();f.Freeze();f.AllEvidence();var state=Usage(f.Catalog);
    Need(f.Admissions==1410&&f.Factories==1410&&(int)Get(state,"BoundContexts")==705&&f.Transport.Requests.Frames==2122&&
@@ -403,14 +441,17 @@ static partial class Program
   Test("source coordinator diagnostic admission constructor has no optional or null bypass",()=>
   {
    using var transport=new SourceClientFixture();var catalog=Catalog();int callbacks=0;
-   var parameter=T("MixedSourcePreparationCoordinator").GetConstructors().Single().GetParameters().Last();
-   Need(parameter.ParameterType==typeof(Action<string>)&&!parameter.IsOptional,"explicit mandatory final diagnostic admission callback");
+   var parameter=T("MixedSourcePreparationCoordinator").GetConstructors().Single().GetParameters().Single(p=>p.Name=="admitDiagnosticMenu");
+   Need(parameter.ParameterType==typeof(Action<string>)&&!parameter.IsOptional,"explicit mandatory diagnostic admission callback");
    bool refused=false;
    try
    {
     _=New("MixedSourcePreparationCoordinator",transport.Client,catalog,(Action<string>)(_=>callbacks++),
      New("MixedContextPlanValidationLimits",2000000L,1000000000L),(Action<string,string>)((_,_)=>callbacks++),
-     New("MixedLeafValidationLimits",1000000L,1000000000L),(Action<string,string,int>)((_,_,_)=>callbacks++),null);
+     New("MixedLeafValidationLimits",1000000L,1000000000L),(Action<string,string,int>)((_,_,_)=>callbacks++),null,
+     New("MixedGeometryWireLimits",128,2000000,1000000000L,10000L),(Action<string,string,int>)((_,_,_)=>callbacks++),
+     New("MixedParameterValidationLimits",1000L,1000L,100000L,4096),(Action<string,int>)((_,_)=>callbacks++),
+     New("MixedResourceCheckLimits",1000L,1L<<40),ResourceCallback((_,_)=>callbacks++));
    }catch(ArgumentNullException error){refused=error.ParamName=="admitDiagnosticMenu";}
    Need(refused&&callbacks==0&&transport.Requests.Frames==0,"null admission denied without callbacks or transport");
   });
@@ -635,6 +676,128 @@ static partial class Program
    Need(f.Coordinator.GetType().GetFields(BindingFlags.Instance|BindingFlags.NonPublic).All(field=>!ReferenceEquals(field.GetValue(f.Coordinator),tensor)),"coordinator retains no actual tensor field");
    f.Background("point0",false);SourceLeavesCleared(f.Coordinator);f.Bind("point0/m0_j0");f.Dispose();SourceLeavesCleared(f.Coordinator);
   });
+  SourceCoordinatorGeometryTests();
+  SourceCoordinatorParameterTests();
+  SourceCoordinatorResourceTests();
+ }
+ static void SourceGeometryCleared(object coordinator)
+ {
+  foreach(string field in new[]{"parentBackground","parentContext","parentSha"})Need(SourceCoordinatorField(coordinator,field) is null,"retired geometry parent "+field);
+  Need((long)SourceCoordinatorField(coordinator,"parentBytes")! ==0,"retired parent bytes");
+ }
+ static object RealManufacturedPoint(SourceCoordinatorFixture f)
+ {
+  f.Freeze();f.Bind("point0");object parent=f.Geometry.Background();
+  using(var scope=f.Geometry.Scope())f.LiveBackground("point0","background",parent);
+  f.Background("point0",positionGeometry:false);return parent;
+ }
+ static void SourceCoordinatorGeometryTests()
+ {
+  Test("coordinator real manufactured geometry validates point and child without consuming parent lineage",()=>
+  {
+   using var f=new SourceCoordinatorFixture();object parent=RealManufacturedPoint(f);
+   Need(ReferenceEquals(SourceCoordinatorField(f.Coordinator,"parentBackground"),parent)&&(string)SourceCoordinatorField(f.Coordinator,"parentContext")! =="point0","accepted parent survives background checkpoint");
+   Need((int)SourceCoordinatorField(f.Coordinator,"currentGeometry")! ==0,"context count retired but parent retained");
+   f.Bind("point0/m0_j0");using(var scope=f.Geometry.Scope())f.LiveGerm("point0/m0_j0","geometry",parent,f.Geometry.Germ());
+   Need(f.GeometryStages.Select(s=>s.Stage).SequenceEqual(new[]{"background","germ","parent-fingerprint"}),"full parent fingerprint after germ admission and before transport");
+   Need(f.GeometryStages.Select(s=>s.Units).SequenceEqual(new[]{129556,330260,129556}),"complete independently shaped coordinate censuses");
+   f.Context("point0/m0_j0",positionGeometry:false);Need(ReferenceEquals(SourceCoordinatorField(f.Coordinator,"parentBackground"),parent),"child checkpoint retains same point parent");
+   Need((int)SourceCoordinatorField(f.Coordinator,"geometryChecks")! ==2,"two actual geometry messages, parent hash is not third acceptance");
+   f.Dispose();SourceGeometryCleared(f.Coordinator);
+  });
+  Test("coordinator full parent re-fingerprint rejects mutation and equal-looking substitute before child message",()=>
+  {
+   foreach(string mode in new[]{"mutation","substitute","germ-admission-mutation"})
+   {
+    using var f=new SourceCoordinatorFixture();object parent=RealManufacturedPoint(f);f.Bind("point0/m0_j0");int frames=f.Transport.Requests.Frames;
+    if(mode=="substitute")parent=f.Geometry.Background();
+    else if(mode=="mutation")((Array)Get(Get(parent,"Frame"),"Data")).SetValue(f.Geometry.Rational(1,1),13,13);
+    else f.OnGeometryAdmission=(_,stage,_)=>{if(stage=="germ")((Array)Get(Get(parent,"Frame"),"Data")).SetValue(f.Geometry.Rational(1,1),13,13);};
+    using var scope=f.Geometry.Scope();f.Reject(()=>f.LiveGerm("point0/m0_j0","geometry",parent,f.Geometry.Germ()));
+    Need(f.Transport.Requests.Frames==frames,"no child geometry request after rejected parent");SourceGeometryCleared(f.Coordinator);
+   }
+  });
+  Test("coordinator live background rejects missing plan scope wrong context path point null and duplicates",()=>
+  {
+   foreach(string mode in new[]{"plan","scope","context","path","point","null","duplicate"})
+   {
+    using var f=new SourceCoordinatorFixture();f.Freeze();f.Bind("point0",validatePlan:mode!="plan");object? b=f.Geometry.Background();
+    if(mode=="point")GeometryWireFixture.Set(b,"Point",1);if(mode=="null")b=null;
+    if(mode=="scope")f.Reject(()=>f.LiveBackground("point0","background",b));
+    else
+    {
+     using var scope=f.Geometry.Scope();if(mode=="duplicate")f.LiveBackground("point0","background",b);
+     f.Reject(()=>f.LiveBackground(mode=="context"?"point1":"point0",mode=="path"?"geometry":"background",b));
+    }
+    SourceGeometryCleared(f.Coordinator);
+   }
+  });
+  Test("coordinator germ requires next exact source identity and live parent before any transport",()=>
+  {
+   foreach(string mode in new[]{"context","path","basis","jet","null-parent","null-germ","scope"})
+   {
+    using var f=new SourceCoordinatorFixture();object? parent=RealManufacturedPoint(f);f.Bind("point0/m0_j0");object? germ=f.Geometry.Germ();int frames=f.Transport.Requests.Frames;
+    if(mode=="basis")GeometryWireFixture.Set(germ,"MetricBasis",1);
+    if(mode=="jet"){GeometryWireFixture.Set(germ,"JetIndex",4);GeometryWireFixture.Set(germ,"Multiindex",new[]{1,0,0,0});}
+    if(mode=="null-parent")parent=null;if(mode=="null-germ")germ=null;
+    void RejectGerm()=>f.Reject(()=>f.LiveGerm(mode=="context"?"point0/m0_j1":"point0/m0_j0",mode=="path"?"germ":"geometry",parent,germ));
+    if(mode=="scope")RejectGerm();else{using var scope=f.Geometry.Scope();RejectGerm();}
+    Need(f.Transport.Requests.Frames==frames,"identity failure precedes geometry transport");SourceGeometryCleared(f.Coordinator);
+   }
+  });
+  Test("coordinator checkpoints cannot bypass complete real geometry census",()=>
+  {
+   foreach(bool child in new[]{false,true})
+   {
+    using var f=new SourceCoordinatorFixture();if(child){RealManufacturedPoint(f);f.Bind("point0/m0_j0");}else{f.Freeze();f.Bind("point0");}
+    int frames=f.Transport.Requests.Frames;
+    f.Reject(()=>{if(child)f.Context("point0/m0_j0",positionGeometry:false);else f.Background("point0",positionGeometry:false);});
+    Need(f.Transport.Requests.Frames==frames,"no checkpoint before required live geometry");SourceGeometryCleared(f.Coordinator);
+   }
+  });
+  Test("coordinator geometry admissions fail closed on reentry thrown callback changed source and bad acknowledgement",()=>
+  {
+   foreach(string mode in new[]{"reentry","throw","mutation","ack"})
+   {
+    using var f=new SourceCoordinatorFixture();f.Freeze();f.Bind("point0");object b=f.Geometry.Background();int frames=f.Transport.Requests.Frames;
+    f.OnGeometryAdmission=(_,_,_)=>
+    {if(mode=="reentry")f.Reject(()=>f.LiveBackground("point0","background",b));else if(mode=="throw")throw new InvalidOperationException("manufactured geometry admission refusal");else if(mode=="mutation")GeometryWireFixture.Set(b,"Point",1);};
+    if(mode=="ack")f.Transport.Requests.Change=(operation,wire)=>operation=="geometry"?wire.Replace("\"scientificExecutionAuthorized\":false","\"scientificExecutionAuthorized\":true",StringComparison.Ordinal):wire;
+    using var scope=f.Geometry.Scope();f.Reject(()=>f.LiveBackground("point0","background",b));
+    Need(f.Transport.Requests.Frames==frames+(mode=="ack"?1:0),"rejected geometry cannot grant authority");SourceGeometryCleared(f.Coordinator);
+   }
+  });
+  Test("coordinator geometry wire count byte and cumulative parent-fingerprint quotas remain mandatory",()=>
+  {
+   foreach(string mode in new[]{"bytes","snapshots","cumulative"})
+   {
+    using var f=new SourceCoordinatorFixture(geometryBytes:mode=="bytes"?538291:2000000,geometryTotal:mode=="cumulative"?538292:1000000000,geometrySnapshots:mode=="snapshots"?1:10000);
+    if(mode=="bytes")
+    {f.Freeze();f.Bind("point0");using var scope=f.Geometry.Scope();f.Reject(()=>f.LiveBackground("point0","background",f.Geometry.Background()));}
+    else
+    {object parent=RealManufacturedPoint(f);f.Bind("point0/m0_j0");using var scope=f.Geometry.Scope();f.Reject(()=>f.LiveGerm("point0/m0_j0","geometry",parent,f.Geometry.Germ()));}
+    SourceGeometryCleared(f.Coordinator);
+   }
+  });
+  Test("coordinator diagnostic geometry accepts background before future leaves and retires only after full menu",()=>
+  {
+   using var f=new SourceCoordinatorFixture();f.Freeze();f.PointEvidence();f.Bind("diagnostic/grade10");object parent=f.Geometry.Background();
+   using(var scope=f.Geometry.Scope())
+   {
+    f.LiveBackground("diagnostic/grade10","background",parent);
+    Need((int)SourceCoordinatorField(f.Coordinator,"acceptedLeafCount")! ==0,"geometry background does not demand future diagnostic leaves");
+    for(int basis=0;basis<4;basis++)
+    {object germ=f.Geometry.Germ();GeometryWireFixture.Set(germ,"MetricBasis",basis);GeometryWireFixture.Set(germ,"JetIndex",4);GeometryWireFixture.Set(germ,"Multiindex",new[]{1,0,0,0});f.LiveGerm("diagnostic/grade10","basis"+basis,parent,germ);}
+   }
+   Need((int)SourceCoordinatorField(f.Coordinator,"currentGeometry")! ==5,"all five diagnostic slots accepted");
+   f.Context("diagnostic/grade10",positionGeometry:false);SourceGeometryCleared(f.Coordinator);
+   f.Bind("diagnostic/acceleration");object second=f.Geometry.Background();GeometryWireFixture.Set(second,"Point",1);
+   using(var scope=f.Geometry.Scope())
+   {f.LiveBackground("diagnostic/acceleration","background",second);object germ=f.Geometry.Germ();GeometryWireFixture.Set(germ,"JetIndex",10);GeometryWireFixture.Set(germ,"Multiindex",new[]{0,2,0,0});f.LiveGerm("diagnostic/acceleration","germ",second,germ);}
+   f.Context("diagnostic/acceleration",positionGeometry:false);SourceGeometryCleared(f.Coordinator);
+   f.Bind("diagnostic/secondJets");Need((int)SourceCoordinatorField(f.Coordinator,"currentGeometry")! ==0,"secondJets has no geometry placeholder");
+   f.Context("diagnostic/secondJets",positionGeometry:false);SourceGeometryCleared(f.Coordinator);
+  });
  }
  static JsonElement ActualSourceProfile()
  {
@@ -656,7 +819,10 @@ static partial class Program
   {Need(id==SourceIds()[admissions%705],"ordered real producer metadata factory");admissions++;}),
    New("MixedContextPlanValidationLimits",2000000L,1000000000L),(Action<string,string>)((_,_)=>{planAdmissions++;throw new InvalidOperationException("FIRST prefix must never admit a bound source plan");}),
    New("MixedLeafValidationLimits",1000000L,1000000000L),(Action<string,string,int>)((_,_,_)=>{leafAdmissions++;throw new InvalidOperationException("FIRST prefix must never admit source leaf work");}),
-   (Action<string>)(_=>{diagnosticAdmissions++;throw new InvalidOperationException("FIRST prefix must never admit diagnostic menu work");}));
+   (Action<string>)(_=>{diagnosticAdmissions++;throw new InvalidOperationException("FIRST prefix must never admit diagnostic menu work");}),
+   New("MixedGeometryWireLimits",128,2000000,1000000000L,10000L),(Action<string,string,int>)((_,_,_)=>throw new InvalidOperationException("FIRST prefix must never admit geometry work")),
+   New("MixedParameterValidationLimits",100000000L,100000000L,1000000000L,65536),(Action<string,int>)((_,_)=>throw new InvalidOperationException("FIRST prefix must never admit a parameter schedule")),
+   New("MixedResourceCheckLimits",100000000L,1L<<40),ResourceCallback((_,_)=>throw new InvalidOperationException("FIRST prefix must never reach a resource boundary")));
   try
   {
    Await(coordinator,"BeginAsync");Call(coordinator,"ValidateCaptureDeclaration",CaptureDeclaration());

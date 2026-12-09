@@ -12,6 +12,9 @@ const { pointCompletionIdentity } = require("../a68-point-completion");
 const { checkpointEvent } = require("../a68-source-checkpoint-dispatcher");
 const { clone, limits: structureLimits, profile: makeProducerProfile, template: producerTemplate } = require("./a68-source-template-fixture");
 const { snapshotCanonicalMetadata } = require("../a68-canonical-metadata");
+const { parameterSchedule } = require("../a68-parameter-schedule");
+// TEST-ONLY manufactured symbolic operations (not a source recipe). point0 crosses one256 block.
+const planNodes = id => Array.from({ length: id === "point0" ? 300 : 3 }, (_, i) => i === 1 ? { op: "zero", parameters: {} } : { op: "component", parameters: { form: i + id.length } });
 const driverFile = path.resolve(__dirname, "../a68-source-preparation-driver.js"), actualRequire = createRequire(driverFile);
 const wire = value => JSON.stringify(value) + "\n", hash = value => crypto.createHash("sha256").update(value).digest("hex");
 // TEST-ONLY copied metadata quotas, not prospective scientific resource caps.
@@ -26,14 +29,21 @@ function adapterLimits(germ = false) {
 }
 function policy(root) {
   const recipe = { nodeLimit: 10000000, markLimit: 5000 };
+  const liveGeometry = { metadata: quota(), comparison: comparison(), wireBytes: 100000, totalWireBytes: 1000000 };
+  const parameters = { nodes: 10000000, bytes: 100000000, nodeBytes: 100000 };
   return { repositoryRoot: root, profiles: [
     { kind: "point", algebra: algebra(), binding: comparison(), polynomialArithmetic: algebra(),
-      polynomial: { inputRecords: 1, outputRecords: 1, recordVisits: 1, readCharacters: 1, outputCharacters: 1, rationalCharacters: 1 }, adapter: adapterLimits(), recipe },
-    { kind: "germ", binding: comparison(), adapter: adapterLimits(true), recipe },
-    { kind: "diagnostic", algebra: algebra(), binding: comparison(), adapter: adapterLimits(), recipe },
-    { kind: "diagnostic", algebra: null, binding: null, adapter: adapterLimits(), recipe }],
+      polynomial: { inputRecords: 1, outputRecords: 1, recordVisits: 1, readCharacters: 1, outputCharacters: 1, rationalCharacters: 1 }, adapter: adapterLimits(), recipe, liveGeometry, parameters },
+    { kind: "germ", binding: comparison(), adapter: adapterLimits(true), recipe, liveGeometry, parameters },
+    { kind: "diagnostic", algebra: algebra(), binding: comparison(), adapter: adapterLimits(), recipe, liveGeometry, parameters },
+    { kind: "diagnostic", algebra: null, binding: null, adapter: adapterLimits(), recipe, liveGeometry, parameters }],
     routes: sourceContextIds().map(contextId => ({ contextId, profile: /^point[01]$/.test(contextId) ? 0 : contextId.startsWith("point") ? 1 : contextId.endsWith("secondJets") ? 3 : 2 })) };
 }
+const geometryPaths = id => /^point[01]$/.test(id) ? ["background/geometry"] : id.startsWith("point") ? ["geometry/geometry"] :
+  id.endsWith("grade10") ? ["background/geometry", ...Array.from({ length: 4 }, (_, i) => "basis" + i + "/geometry")] :
+  id.endsWith("acceleration") ? ["background/geometry", "germ/geometry"] : [];
+const geometry = (id, metadataPath) => /^point[01]$/.test(id) ? { point: Number(id.slice(-1)), frame: [], inverseFrame: [], metric: {}, connection: {}, frameLift: [], framePartial: [], omega: [] } :
+  { manufactured: true, contextId: id, metadataPath };
 function declaration(index) {
   const { kind, contextId: id } = checkpointEvent(index);
   if (kind === "final") return { contextId: id, graphPath: id + "/graph.json", backgroundPath: id + "/background-checkpoint.json", metadataPath: id + "/metadata.json" };
@@ -54,7 +64,7 @@ function fixture(t) {
   const stageFor = { inputs: "retained-inputs", algebra: "geometry-algebra", "read-baseline": "retained-baseline", baseline: "source-baseline",
     "read-germ": "retained-germ", germ: "source-germ", bind: "geometry-binding", "read-polynomial": "retained-polynomial", "read-certificate": "retained-certificate",
     polynomial: "polynomial-reconstruction", "point-adapter": "source-adapter", "germ-adapter": "source-adapter", "diagnostic-adapter": "source-adapter", recipe: "source-recipe",
-    replay: "checkpoint-read-replay", final: "point-completion" };
+    replay: "checkpoint-read-replay", final: "point-completion", configure: "live-geometry-configuration", precheck: "live-geometry-precheck" };
   const record = (operation, value = null) => {
     if (stageFor[operation]) assert.equal(admissions.at(-1)?.operation, stageFor[operation], "explicit admission precedes " + operation);
     calls.push({ operation, value });if (failure.operation === operation) throw Error("manufactured " + operation + " failure");
@@ -92,15 +102,25 @@ function fixture(t) {
         assert.equal(JSON.stringify(options.wardRetention), JSON.stringify(ward.length ? Object.fromEntries(ward.map(m => [m.name, m.requiredExpanded ?? false])) : null));
       }
       if (leafMutation) leafMutation(leaves, id);
-      assert.equal(state.prepared, false);state.prepared = true;return { tensorPlan: { leaves, nodes: [], marks: [] } };
+      assert.equal(state.prepared, false);state.prepared = true;return { tensorPlan: { leaves, nodes: planNodes(id), marks: [] } };
     };
+    let configured = false, geometryAt = 0;
     const replay = token => {
       record("replay", id);const pinned = kind === "point" ? pointCheckpointIdentity(token) : contextCheckpointIdentity(token);
       assert.equal(pinned.declaration.contextId, id);assert.equal(pinned.root, root);assert.equal(state.prepared, true);
+      assert.equal(configured, true);assert.equal(geometryAt, geometryPaths(id).length);
+      const metadata = kind === "point" ? pinned.checkpoint.metadata : pinned.envelope.metadata;
+      for (const name of geometryPaths(id)) assert.equal(JSON.stringify(metadata[name]), JSON.stringify(geometry(id, name)), "late recorded geometry still checked");
       if (!state.skipReplay) { state.replayed = true;state.prepared = false; }
       if (parent) brands.get(parent).children++;
     };
     const result = Object.freeze({ leaves, geometryLeaves: leaves, buildPointRecipe: build, buildGermRecipe: build, buildRecipe: build,
+      configureLiveGeometry(limits) { record("configure", id);assert.ok(Object.isFrozen(limits));assert.equal(state.prepared, true);assert.equal(configured, false);configured = true; },
+      precheckGeometry(metadataPath, observed) {
+        record("precheck", { id, metadataPath, observed });assert.equal(configured, true);assert.equal(metadataPath, geometryPaths(id)[geometryAt]);
+        assert.ok(Object.isFrozen(observed));assert.equal(JSON.stringify(observed), JSON.stringify(geometry(id, metadataPath)));geometryAt++;
+        return { metadataPath, bytes: Buffer.byteLength(wire(observed)), sha256: hash(wire(observed)), scientificExecutionAuthorized: false };
+      },
       replayPointCheckpoint: replay, replayContextCheckpoint: replay,
       acceptPointCompletion: token => { record("final", id);assert.equal(pointCompletionIdentity(token).declaration.contextId, id);assert.equal(state.children, 350);state.completed = true; },
       snapshot: () => ({ failed: state.failed }) });
@@ -146,14 +166,16 @@ function fixture(t) {
       metadata: artifact(d.metadataPath, { schema: "phase627-point-computational-completion-v1", context: id, status: "producer-complete", independentValidationComplete: false,
         backgroundCheckpoint: b.observed.metadata, metadata: b.metadata }) }; }
     const graph = artifact(d.graphPath, { schemaVersion: "phase627-typed-mixed-dag-v1", leaves: [], nodes: [], marks: [] }), point = id === "point0" ? 0 : 1;
-    const metadata = e.kind === "background" ? { "background/geometry": { point, frame: [], inverseFrame: [], metric: {}, connection: {}, frameLift: [], framePartial: [], omega: [] },
-      ...Object.fromEntries(pointCheckNames(point).map(n => ["check/" + n, true])) } : { "check/manufactured": true };
+    const geometryMetadata = Object.fromEntries(geometryPaths(id).map(name => [name, geometry(id, name)]));
+    const metadata = e.kind === "background" ? { ...geometryMetadata,
+      ...Object.fromEntries(pointCheckNames(point).map(n => ["check/" + n, true])) } : { ...geometryMetadata, "check/manufactured": true };
     const envelope = e.kind === "background" ? { schema: "phase627-point-background-checkpoint-v1", context: id, status: "background-sealed", pointTraversalComplete: false, graph, metadata } :
       { schema: "phase627-context-computational-evidence-v1", context: id, status: "producer-complete", independentValidationComplete: false, graph, metadata };
     const result = { context: id, graph, metadata: artifact(d.metadataPath, envelope) };
     if (e.kind === "background") backgrounds.set(id, { observed: result, metadata });return result;
   }
   return { root, calls, admissions, states, algebras, failure, configurationHealth, suppliedPolicy, suppliedLimits, observed, producerProfile, producerCapture,
+    geometry(driver, i) { const id = checkpointEvent(i).contextId;for (const name of geometryPaths(id)) driver.validateGeometry(id, name, geometry(id, name)); },
     setObserver: f => { observer = f; }, setLeafMutation: f => { leafMutation = f; },
     create: (begin = true) => { const driver = implementation.createSourcePreparationDriver(hostResult, suppliedPolicy, suppliedLimits, admit);
       if (begin) driver.beginProducer(producerProfile, producerCapture);return driver; },
@@ -163,6 +185,10 @@ function fixture(t) {
         driver.validateDiagnosticMenu(name, diagnosticMenu(name));
       }
       const result = driver.prepareNext(declaration(i), fullTemplate(i));assert.equal(result.contextId, checkpointEvent(i).contextId);assert.ok(Object.isFrozen(result.leaves));
+      // Manufactured symbolic nodes only; the report must carry the independent schedule of exactly this context's plan.
+      assert.deepEqual(Object.keys(result), ["contextId", "leaves", "parameters"]);
+      assert.equal(JSON.stringify(result.parameters), JSON.stringify(parameterSchedule({ nodes: planNodes(result.contextId) }, policy(root).profiles[0].parameters)));
+      const id = checkpointEvent(i).contextId;for (const name of geometryPaths(id)) driver.validateGeometry(id, name, geometry(id, name));
       driver.acceptCheckpoint(observed(i));return result; } };
 }
 test("full manufactured preparation feeds real dispatcher/readers with four cumulative algebra sessions", t => {
@@ -174,6 +200,8 @@ test("full manufactured preparation feeds real dispatcher/readers with four cumu
   assert.equal(driver.snapshot().completed, true);assert.equal(f.algebras.length, 4);
   assert.equal(driver.snapshot().producerProfileMatched, true);assert.equal(driver.snapshot().producerTemplatesMatched, 705);
   assert.equal(driver.snapshot().menusMatched, 3);
+  assert.equal(driver.snapshot().geometryChecks, 709);assert.equal(f.calls.filter(c => c.operation === "configure").length, 705);
+  assert.equal(f.calls.filter(c => c.operation === "precheck").length, 709);
   assert.equal(f.admissions.filter(s => s.operation === "diagnostic-menu").length, 3);
   assert.equal(driver.snapshot().retainedInputReaders, 0);assert.equal(driver.snapshot().pendingContextId, null);
   const count = op => f.calls.filter(c => c.operation === op).length;
@@ -241,7 +269,7 @@ test("diagnostic snapshots charge both independent and submitted menus and do no
   const after = driver.snapshot().snapshotUsage;
   for (const key of Object.keys(before)) assert.equal(after[key] - before[key], 2 * usage[key]);
   actual.tensors.length = 0;
-  driver.prepareNext(declaration(704), fullTemplate(704));driver.acceptCheckpoint(f.observed(704));
+  driver.prepareNext(declaration(704), fullTemplate(704));f.geometry(driver, 704);driver.acceptCheckpoint(f.observed(704));
   assert.equal(driver.snapshot().menusMatched, 1);
   const g = fixture(t);g.suppliedLimits.snapshot.stringCharacters = before.stringCharacters + usage.stringCharacters - 1;
   const bounded = g.create();for (let i = 0; i < 704; i++) g.step(bounded, i);
@@ -252,6 +280,97 @@ test("declaration drift fails before source reads construction or admission", t 
   const f = fixture(t), driver = f.create(), d = declaration(0);d.marks[0].expanded = !d.marks[0].expanded;
   assert.throws(() => driver.prepareNext(d, fullTemplate(0)), /commitment|declaration/);assert.equal(f.calls.length, 0);assert.equal(f.admissions.length, 0);
   assert.equal(driver.snapshot().failed, true);assert.throws(() => driver.prepareNext(declaration(0), fullTemplate(0)), /failed|poison/);
+});
+test("live geometry limits are mandatory closed and positive even for empty secondJets", t => {
+  for (const mutate of [f => { delete f.suppliedPolicy.profiles[0].liveGeometry; },
+    f => { f.suppliedPolicy.profiles[3].liveGeometry = null; },
+    f => { f.suppliedPolicy.profiles[1].liveGeometry.wireBytes = 0; },
+    f => { f.suppliedPolicy.profiles[0].liveGeometry.comparison.coordinateVisits = 0; },
+    f => { f.suppliedPolicy.profiles[2].liveGeometry.metadata.maxDepth = 65; },
+    f => { f.suppliedPolicy.profiles[0].liveGeometry.extra = true; }]) {
+    const f = fixture(t);mutate(f);assert.throws(() => f.create());assert.equal(f.calls.length, 0);assert.equal(f.admissions.length, 0);
+  }
+});
+test("parameter schedule limits are mandatory closed and positive and bound the independent plan", t => {
+  for (const mutate of [f => { delete f.suppliedPolicy.profiles[0].parameters; }, f => { f.suppliedPolicy.profiles[3].parameters = null; },
+    f => { f.suppliedPolicy.profiles[1].parameters.nodes = 0; }, f => { f.suppliedPolicy.profiles[2].parameters.extra = 1; },
+    f => { f.suppliedPolicy.profiles[0].parameters = { nodes: 1, bytes: 1 }; }]) {
+    const f = fixture(t);mutate(f);assert.throws(() => f.create());assert.equal(f.calls.length, 0);assert.equal(f.admissions.length, 0);
+  }
+  for (const [field, value, why] of [["nodes", 299, /plan node ceiling/], ["bytes", 100, /cumulative schedule byte ceiling/], ["nodeBytes", 5, /per-operation parameter byte ceiling/]]) {
+    const f = fixture(t);f.suppliedPolicy.profiles[0].parameters[field] = value;const driver = f.create();
+    assert.throws(() => driver.prepareNext(declaration(0), fullTemplate(0)), why);
+    assert.equal(driver.snapshot().failed, true);assert.equal(driver.snapshot().producerTemplatesMatched, 0);assert.equal(driver.snapshot().retainedInputReaders, 0);
+  }
+});
+test("live geometry rejects early wrong duplicate and missing submissions before replay or metadata access", t => {
+  for (const mode of ["early", "context", "path", "duplicate", "missing"]) {
+    const f = fixture(t), driver = f.create();if (mode !== "early") driver.prepareNext(declaration(0), fullTemplate(0));
+    if (mode === "duplicate") f.geometry(driver, 0);
+    const calls = f.calls.length, admissions = f.admissions.length;let reads = 0;
+    const observed = new Proxy({}, { ownKeys(target) { reads++;return Reflect.ownKeys(target); } });
+    assert.throws(() => mode === "missing" ? driver.acceptCheckpoint(observed) :
+      driver.validateGeometry(mode === "context" ? "point1" : "point0", mode === "path" ? "geometry/geometry" : "background/geometry", observed), /geometry/);
+    assert.equal(reads, 0);assert.equal(f.calls.length, calls);assert.equal(f.admissions.length, admissions);
+    assert.equal(driver.snapshot().failed, true);assert.equal(driver.snapshot().retainedInputReaders, 0);
+  }
+});
+test("live geometry admission and adapter failures are sticky and precede accepted progress", t => {
+  for (const mode of ["configuration", "throw", "async", "reentry", "source", "wire"]) {
+    const f = fixture(t);if (mode === "wire") f.suppliedPolicy.profiles[0].liveGeometry.wireBytes = 1;
+    const driver = f.create();
+    if (mode === "configuration") {
+      f.setObserver(s => { if (s.operation === "live-geometry-configuration") throw Error("manufactured configuration refusal"); });
+      assert.throws(() => driver.prepareNext(declaration(0), fullTemplate(0)));assert.equal(f.calls.some(c => c.operation === "configure"), false);
+    } else {
+      driver.prepareNext(declaration(0), fullTemplate(0));
+      f.setObserver(s => { if (s.operation !== "live-geometry-precheck") return;
+        assert.equal(s.details.metadataPath, "background/geometry");assert.ok(Object.isFrozen(s.details.caps));
+        if (mode === "throw") throw Error("manufactured geometry refusal");
+        if (mode === "async") return Promise.resolve();
+        if (mode === "reentry") assert.throws(() => driver.validateGeometry("point0", "background/geometry", {}));
+      });
+      if (mode === "source") f.failure.operation = "precheck";
+      assert.throws(() => f.geometry(driver, 0));
+    }
+    assert.equal(driver.snapshot().geometryChecks, 0);assert.equal(driver.snapshot().failed, true);
+    assert.equal(f.calls.some(c => c.operation === "replay"), false);
+  }
+});
+test("live geometry snapshots reject accessors mutation and cumulative quota exhaustion", t => {
+  for (const mode of ["accessor", "altered", "quota"]) {
+    const f = fixture(t);let reads = 0;
+    if (mode === "quota") {
+      const reference = fixture(t), d = reference.create();d.prepareNext(declaration(0), fullTemplate(0));
+      const usage = snapshotCanonicalMetadata(geometry("point0", "background/geometry"), quota()).usage;
+      f.suppliedLimits.snapshot.nodes = d.snapshot().snapshotUsage.nodes + usage.nodes - 1;
+    }
+    const driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));const value = geometry("point0", "background/geometry");
+    if (mode === "accessor") Object.defineProperty(value, "point", { enumerable: true, get() { reads++;return 0; } });
+    if (mode === "altered") value.frame = [["1"]];
+    assert.throws(() => driver.validateGeometry("point0", "background/geometry", value));assert.equal(reads, 0);
+    assert.equal(driver.snapshot().geometryChecks, 0);assert.equal(driver.snapshot().failed, true);
+    if (mode !== "altered") assert.equal(f.calls.some(c => c.operation === "precheck"), false);
+  }
+});
+test("accepted live geometry does not bypass changed pinned metadata or late full replay", t => {
+  const f = fixture(t), driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));f.geometry(driver, 0);
+  const observed = f.observed(0), file = path.join(f.root, observed.metadata.path), envelope = JSON.parse(fs.readFileSync(file, "utf8"));
+  envelope.metadata["background/geometry"].frame = [["1"]];const bytes = wire(envelope);fs.writeFileSync(file, bytes);
+  observed.metadata.bytes = Buffer.byteLength(bytes);observed.metadata.sha256 = hash(bytes);
+  assert.throws(() => driver.acceptCheckpoint(observed), /late recorded geometry/);assert.equal(driver.snapshot().failed, true);
+  assert.equal(driver.snapshot().acceptedEvents, 0);assert.equal(f.calls.filter(c => c.operation === "replay").length, 1);
+});
+test("diagnostic geometry is sequential partial until checkpoint and secondJets permits no submissions", t => {
+  const { f, driver } = atDiagnostic(t);driver.validateDiagnosticMenu("grade10", diagnosticMenu("grade10"));driver.prepareNext(declaration(704), fullTemplate(704));
+  const id = "diagnostic/grade10", first = "background/geometry";
+  const reply = driver.validateGeometry(id, first, geometry(id, first));assert.equal(reply.sha256, hash(wire(geometry(id, first))));
+  assert.equal(reply.bytes, Buffer.byteLength(wire(geometry(id, first))));assert.equal(driver.snapshot().failed, false);
+  for (const name of geometryPaths(id).slice(1)) driver.validateGeometry(id, name, geometry(id, name));
+  driver.acceptCheckpoint(f.observed(704));f.step(driver, 705);
+  driver.validateDiagnosticMenu("secondJets", diagnosticMenu("secondJets"));driver.prepareNext(declaration(706), fullTemplate(706));
+  assert.throws(() => driver.validateGeometry("diagnostic/secondJets", "background/geometry", {}), /pending live geometry/);
+  assert.equal(driver.snapshot().failed, true);assert.equal(driver.snapshot().geometryChecks, 709);
 });
 test("pending context cannot be replaced skipped or checkpointed before preparation", t => {
   const f = fixture(t), driver = f.create();assert.throws(() => driver.acceptCheckpoint({}));assert.equal(f.calls.length, 0);
@@ -274,7 +393,7 @@ test("frozen preparation caps and declarations survive caller mutation during ad
   f.setObserver(() => { f.suppliedPolicy.profiles[0].recipe.nodeLimit = 1;f.suppliedLimits.snapshot.nodes = 1;d.graphPath = "mutated";
     candidate.resources.trace.nodes = 1;candidate.leaves[0].source = "mutated"; });
   driver.prepareNext(d, candidate);assert.equal(f.calls.find(c => c.operation === "recipe").value.options.nodeLimit, 10000000);
-  driver.acceptCheckpoint(f.observed(0));assert.equal(driver.snapshot().failed, false);
+  f.geometry(driver, 0);driver.acceptCheckpoint(f.observed(0));assert.equal(driver.snapshot().failed, false);
 });
 test("source construction failure is sticky and never healed by retry", t => {
   for (const operation of ["inputs", "algebra", "baseline", "bind", "polynomial", "point-adapter", "recipe"]) {
@@ -285,7 +404,7 @@ test("source construction failure is sticky and never healed by retry", t => {
 });
 test("bad producer checkpoint and false replay reports cannot advance owner", t => {
   for (const mode of ["hash", "transition"]) {
-    const f = fixture(t), driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));const pins = f.observed(0);
+    const f = fixture(t), driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));f.geometry(driver, 0);const pins = f.observed(0);
     if (mode === "hash") pins.graph.sha256 = "0".repeat(64);else f.states[0].skipReplay = true;
     assert.throws(() => driver.acceptCheckpoint(pins));assert.equal(driver.snapshot().failed, true);
   }
@@ -317,7 +436,7 @@ test("early point final cannot skip unprepared or unreplayed children", t => {
 test("checkpoint pins are detached before replay admission can mutate caller input", t => {
   const f = fixture(t), driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));const pins = f.observed(0);
   f.setObserver(s => { if (s.operation === "checkpoint-read-replay") pins.graph.sha256 = "0".repeat(64); });
-  driver.acceptCheckpoint(pins);assert.equal(driver.snapshot().failed, false);assert.equal(driver.snapshot().acceptedEvents, 1);
+  f.geometry(driver, 0);driver.acceptCheckpoint(pins);assert.equal(driver.snapshot().failed, false);assert.equal(driver.snapshot().acceptedEvents, 1);
 });
 test("replay or metadata-export admission refusal prevents that stage and releases active ownership", t => {
   for (const denied of ["retention-policy", "leaf-declaration-export", "checkpoint-read-replay"]) {
@@ -330,7 +449,7 @@ test("replay or metadata-export admission refusal prevents that stage and releas
 });
 test("producer abort releases pending and active sources and cannot be healed", t => {
   for (const accepted of [false, true]) {
-    const f = fixture(t), driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));if (accepted) driver.acceptCheckpoint(f.observed(0));
+    const f = fixture(t), driver = f.create();driver.prepareNext(declaration(0), fullTemplate(0));if (accepted) { f.geometry(driver, 0);driver.acceptCheckpoint(f.observed(0)); }
     driver.abort();driver.abort();const s = driver.snapshot();assert.equal(s.failed, true);assert.equal(s.completed, false);
     assert.equal(s.retainedActivePoints, 0);assert.equal(s.retainedInputReaders, 0);assert.equal(s.pendingContextId, null);
     const n = f.calls.length;assert.throws(() => driver.prepareNext(declaration(0), fullTemplate(0)));assert.equal(f.calls.length, n);
@@ -422,5 +541,5 @@ test("handshake snapshots resist later caller mutation while capturing the sibli
   driver.beginProducer(f.producerProfile, capture);
   assert.equal(driver.snapshot().producerProfileMatched, true);assert.equal(driver.snapshot().failed, false);
   driver.prepareNext(declaration(0), fullTemplate(0));assert.equal(driver.snapshot().producerTemplatesMatched, 1);
-  driver.acceptCheckpoint(f.observed(0));assert.equal(driver.snapshot().failed, false);
+  f.geometry(driver, 0);driver.acceptCheckpoint(f.observed(0));assert.equal(driver.snapshot().failed, false);
 });

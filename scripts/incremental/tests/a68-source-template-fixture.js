@@ -49,11 +49,13 @@ function preparationPolicy(repositoryRoot) {
   const adapter = { leaf: { leaves: 1, records: 1, stringCharacters: 1, wireBytes: 1, rationalCharacters: 1, resolutions: 1 },
     export: { matrixSlots: 1, coordinateVisits: 1, entryRecords: 1 }, metadata: limits, comparison: binding };
   const recipe = { nodeLimit: 1, markLimit: 1 };
+  const liveGeometry = { metadata: limits, comparison: binding, wireBytes: 1, totalWireBytes: 1 };
+  const parameters = { nodes: 1, bytes: 1, nodeBytes: 1 };
   return { repositoryRoot, profiles: [
     { kind: "point", algebra, binding, polynomialArithmetic: algebra,
-      polynomial: { inputRecords: 1, outputRecords: 1, recordVisits: 1, readCharacters: 1, outputCharacters: 1, rationalCharacters: 1 }, adapter, recipe },
-    { kind: "germ", binding, adapter: { ...adapter, fields: { fields: 1, coordinateVisits: 1, arrayObjects: 1, arraySlots: 1, formatCharacters: 1, rationalCharacters: 1 } }, recipe },
-    { kind: "diagnostic", algebra, binding, adapter, recipe }, { kind: "diagnostic", algebra: null, binding: null, adapter, recipe }],
+      polynomial: { inputRecords: 1, outputRecords: 1, recordVisits: 1, readCharacters: 1, outputCharacters: 1, rationalCharacters: 1 }, adapter, recipe, liveGeometry, parameters },
+    { kind: "germ", binding, adapter: { ...adapter, fields: { fields: 1, coordinateVisits: 1, arrayObjects: 1, arraySlots: 1, formatCharacters: 1, rationalCharacters: 1 } }, recipe, liveGeometry, parameters },
+    { kind: "diagnostic", algebra, binding, adapter, recipe, liveGeometry, parameters }, { kind: "diagnostic", algebra: null, binding: null, adapter, recipe, liveGeometry, parameters }],
     routes: sourceContextIds().map(contextId => ({ contextId, profile: /^point[01]$/.test(contextId) ? 0 : contextId.startsWith("point") ? 1 : contextId.endsWith("secondJets") ? 3 : 2 })) };
 }
 module.exports = { clone, limits, profile, template, checkpointPolicy, preparationPolicy };

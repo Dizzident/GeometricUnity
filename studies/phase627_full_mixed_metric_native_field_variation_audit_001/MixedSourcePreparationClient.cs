@@ -1,6 +1,11 @@
 using System.Security.Cryptography;
 using System.Text.Json;
 
+// Independent per-context commitment to the ordered recorded-operation
+// parameters: cumulative SHA-256 prefix digests every BlockNodes operations.
+// Block-granular, names/parameter text only; NOT operand, degree or result proof.
+internal sealed record MixedParameterSchedule(int Count,int Zeros,long Bytes,int BlockNodes,IReadOnlyList<string> Checkpoints,string Sha256);
+
 // Stream-only bridge, not a process owner or scientific prerequisite pack.
 // A reviewed owner supplies authenticated streams, profile and real admissions.
 internal sealed class MixedSourcePreparationClient:IDisposable
@@ -9,8 +14,8 @@ internal sealed class MixedSourcePreparationClient:IDisposable
  readonly Stream requests,replies;readonly JsonElement profile;readonly MixedCaptureDeclaration capture;
  readonly MixedTemplateTransportLimits limits;readonly object gate=new();readonly byte[] inputBuffer=new byte[4096];
  readonly string[] ids=MixedAuditPlan.RunContextIds();
- int inputAt,inputCount,sequence,validated,prepared,nextEvent,diagnosticMenus;long requestBytes,replyBytes;
- string? acceptedDiagnostic;
+ int inputAt,inputCount,sequence,validated,prepared,nextEvent,diagnosticMenus,geometryAt,geometryAccepted;long requestBytes,replyBytes;
+ string? acceptedDiagnostic;MixedParameterSchedule? parameterSchedule;string? parameterContext;
  bool begun,templatesCompleted,pending,finished,failed,busy,disposed;string stage="idle";
  static void Need(bool ok,string why){if(!ok)throw new InvalidOperationException("A68 source client: "+why);}
  public MixedSourcePreparationClient(Stream requests,Stream replies,JsonElement profile,MixedCaptureDeclaration capture,MixedTemplateTransportLimits limits)
@@ -60,12 +65,31 @@ internal sealed class MixedSourcePreparationClient:IDisposable
    frame.Write(inputBuffer.AsSpan(inputAt,end-inputAt));inputAt=end;if(lf>=0)return frame.ToArray();
   }
  }
- async Task Exchange(string operation,object? payload,Func<JsonElement,object?> expectedReport,bool closeRequests,CancellationToken token)
+ async Task Exchange(string operation,object? payload,Func<JsonElement,object?> expectedReport,bool closeRequests,CancellationToken token,
+  Action<Utf8JsonWriter>? writePayload=null,MixedProducerAdmission.Scope? serializationScope=null)
  {
   using var frame=new BoundedBuffer(limits.FrameBytes);
-  JsonSerializer.Serialize(frame,new{schema=RequestSchema,sequence,operation,payload},MixedTrace.JsonOptions);frame.WriteByte(10);
+  if(writePayload is null)JsonSerializer.Serialize(frame,new{schema=RequestSchema,sequence,operation,payload},MixedTrace.JsonOptions);
+  else
+  {
+   // The only caller supplies the admitted owned geometry value. Never hand
+   // that value to reflection serialization (which would expose only its
+   // public byte count/hash rather than the complete canonical geometry).
+   serializationScope!.EnsureActive();
+   using(var writer=new Utf8JsonWriter(frame,new(){Encoder=MixedTrace.JsonOptions.Encoder}))
+   {
+    writer.WriteStartObject();writer.WriteString("schema",RequestSchema);writer.WriteNumber("sequence",sequence);
+    writer.WriteString("operation",operation);writer.WritePropertyName("payload");writePayload(writer);writer.WriteEndObject();
+   }
+   serializationScope.EnsureActive();
+  }
+  frame.WriteByte(10);
   var bytes=frame.ToArray();Need(bytes.Length<=limits.TotalRequestBytes-requestBytes,"cumulative request ceiling before write");
   string hash=Convert.ToHexString(SHA256.HashData(bytes)).ToLowerInvariant();requestBytes=checked(requestBytes+bytes.Length);
+  // All scope-dependent serialization/copy work is synchronous before this
+  // method's FIRST await. Its continuations must not use the thread-local
+  // scope; the synchronous coordinator checks that scope again on its caller.
+  serializationScope?.EnsureActive();
   stage="request-write";await requests.WriteAsync(bytes,token).AsTask().WaitAsync(token).ConfigureAwait(false);await requests.FlushAsync(token).WaitAsync(token).ConfigureAwait(false);
   if(closeRequests)requests.Dispose();
   stage="reply-read";var wire=await ReadFrame(token).ConfigureAwait(false);
@@ -87,6 +111,10 @@ internal sealed class MixedSourcePreparationClient:IDisposable
   int point=nextEvent/352,offset=nextEvent%352;string id="point"+point;
   return offset==0?("background",id):offset==351?("final",id):("germ",id+"/m"+(offset-1)/35+"_j"+(offset-1)%35);
  }
+ static int GeometryCount(string kind,string id)=>kind switch
+ {"background" or "germ"=>1,"diagnostic"=>id switch{"diagnostic/grade10"=>5,"diagnostic/acceleration"=>2,"diagnostic/secondJets"=>0,_=>throw new InvalidOperationException("A68 source client: unknown diagnostic geometry")},_=>0};
+ static string GeometryPath(string kind,string id,int index)=>kind switch
+ {"background"=>"background/geometry","germ"=>"geometry/geometry",_=>index==0?"background/geometry":id=="diagnostic/grade10"?"basis"+(index-1)+"/geometry":"germ/geometry"};
  public Task BeginAsync()=>Guard(async token=>
  {Need(!begun&&sequence==0,"one producer handshake");await Fixed("begin",new{profile,capture},null,token).ConfigureAwait(false);begun=true;});
  public void RequireCaptureDeclaration(MixedCaptureDeclaration actual)
@@ -120,6 +148,7 @@ internal sealed class MixedSourcePreparationClient:IDisposable
   {
    var expected=Event();Need(templatesCompleted&&!pending&&prepared<705&&expected.Kind!="final"&&template is not null&&template.Id==expected.Id&&template.Id==ids[prepared],"one ordered preparation before checkpoint");
    Need(expected.Kind=="diagnostic"?acceptedDiagnostic==expected.Id:acceptedDiagnostic is null,"independently accepted diagnostic menu before prepare");
+   MixedParameterSchedule? schedule=null;parameterSchedule=null;parameterContext=null;
    var actual=template!;await Exchange("prepare",actual.Wire(),report=>
    {
     var leaves=report.GetProperty("leaves");Need(leaves.ValueKind==JsonValueKind.Array&&leaves.GetArrayLength()==actual.Leaves.Count,"complete ordered leaf reply");
@@ -130,16 +159,70 @@ internal sealed class MixedSourcePreparationClient:IDisposable
      Need(sha is {Length:64}&&sha.All(c=>c is >= '0' and <= '9' or >= 'a' and <= 'f'),"canonical independent leaf SHA");
      copy[i]=new(declared.Id,declared.Degree,declared.Source,sha!);
     }
-    result=Array.AsReadOnly(copy);return new{contextId=actual.Id,leaves=copy};
-   },false,token).ConfigureAwait(false);pending=true;prepared++;acceptedDiagnostic=null;
+    // Values are taken from the authenticated reply and then re-serialized
+    // into the exact expected bytes; shape, order and encodings cannot vary.
+    Need(report.TryGetProperty("parameters",out var p)&&p.ValueKind==JsonValueKind.Object,"independent parameter schedule object");
+    int count=p.GetProperty("count").GetInt32(),zeros=p.GetProperty("zeros").GetInt32(),blockNodes=p.GetProperty("blockNodes").GetInt32();
+    long bytes=p.GetProperty("bytes").GetInt64();var marks=p.GetProperty("checkpoints");string? final=p.GetProperty("sha256").GetString();
+    Need(count>=0&&zeros>=0&&bytes>=0&&blockNodes==MixedSourcePreparationCoordinator.ParameterBlock&&marks.ValueKind==JsonValueKind.Array&&
+     marks.GetArrayLength()==count/blockNodes&&Hex(final)&&(count==0)==(bytes==0)&&bytes>=3L*count,"closed consistent parameter schedule census");
+    var checkpoints=new string[count/blockNodes];
+    for(int i=0;i<checkpoints.Length;i++){string? mark=marks[i].GetString();Need(Hex(mark),"canonical parameter prefix digest");checkpoints[i]=mark!;}
+    schedule=new(count,zeros,bytes,blockNodes,Array.AsReadOnly(checkpoints),final!);
+    result=Array.AsReadOnly(copy);return new{contextId=actual.Id,leaves=copy,parameters=new{count,zeros,bytes,blockNodes,checkpoints,sha256=final}};
+   },false,token).ConfigureAwait(false);parameterSchedule=schedule;parameterContext=actual.Id;pending=true;prepared++;acceptedDiagnostic=null;geometryAt=0;
   }).ConfigureAwait(false);
   return result!;
+ }
+ static bool Hex(string? text)
+ {
+  if(text is not {Length:64})return false;
+  foreach(char c in text)if(!(c is >= '0' and <= '9' or >= 'a' and <= 'f'))return false;
+  return true;
+ }
+ // One-shot transfer of the just-acknowledged schedule to the coordinator.
+ public MixedParameterSchedule TakeParameterSchedule(string contextId)
+ {
+  lock(gate)
+  {
+   try
+   {
+    Need(!failed&&!disposed&&!busy&&pending&&parameterSchedule is not null&&contextId is not null&&contextId==parameterContext,"one unconsumed schedule for the pending prepared context");
+    var value=parameterSchedule!;parameterSchedule=null;parameterContext=null;return value;
+   }
+   catch{failed=true;throw;}
+  }
+ }
+ public async Task ValidateGeometryAsync(string contextId,string metadataPath,MixedGeometryWireValue metadata)
+ {
+  MixedProducerAdmission.Scope? scope=null;
+  try
+  {
+   await Guard(async token=>
+   {
+    scope=MixedProducerAdmission.Current;var expected=Event();
+    Need(templatesCompleted&&pending&&contextId is not null&&contextId==expected.Id&&metadata is not null&&
+     geometryAt<GeometryCount(expected.Kind,expected.Id)&&metadataPath==GeometryPath(expected.Kind,expected.Id,geometryAt),
+     "one exact pending geometry slot before checkpoint");
+    long bytes=metadata!.Bytes;string sha256=metadata.Sha256;
+    await Exchange("geometry",null,_=>new{contextId,metadataPath,bytes,sha256,scientificExecutionAuthorized=false},false,token,
+     writer=>
+     {
+      writer.WriteStartObject();writer.WriteString("contextId",contextId);writer.WriteString("metadataPath",metadataPath);
+      writer.WritePropertyName("metadata");metadata.WriteTo(writer);writer.WriteEndObject();
+     },scope).ConfigureAwait(false);
+    geometryAt++;geometryAccepted++;
+   }).ConfigureAwait(false);
+  }
+  // Poison is safe across asynchronous continuations; EnsureActive is NOT.
+  catch{scope?.Poison();throw;}
  }
  Task Checkpoint(object? checkpoint,bool background)=>Guard(async token=>
  {
   string? context=checkpoint switch{MixedPointBackgroundCheckpoint point=>point.Context,MixedContextComputationalCheckpoint child=>child.Context,_=>null};
   string kind=background?"background":context?.StartsWith("diagnostic/",StringComparison.Ordinal)==true?"diagnostic":"germ";
   var expected=Event();Need(checkpoint is not null&&templatesCompleted&&pending&&expected.Kind==kind&&expected.Id==context,"exact pending checkpoint kind and context");
+  Need(geometryAt==GeometryCount(expected.Kind,expected.Id),"complete live geometry census before checkpoint");
   await Fixed("checkpoint",checkpoint,new{@event=nextEvent,kind=expected.Kind,contextId=expected.Id,scientificExecutionAuthorized=false},token).ConfigureAwait(false);pending=false;nextEvent++;
  });
  public Task AcceptBackgroundAsync(MixedPointBackgroundCheckpoint checkpoint)=>Checkpoint(checkpoint,true);
@@ -151,7 +234,7 @@ internal sealed class MixedSourcePreparationClient:IDisposable
  });
  public Task CompleteAsync()=>Guard(async token=>
  {
-  Need(templatesCompleted&&prepared==705&&nextEvent==707&&diagnosticMenus==3&&acceptedDiagnostic is null&&!pending&&sequence==2122,"all preparations, diagnostic menus and checkpoints before terminal finish");
+  Need(templatesCompleted&&prepared==705&&nextEvent==707&&diagnosticMenus==3&&geometryAccepted==709&&acceptedDiagnostic is null&&!pending&&sequence==2831,"all preparations, diagnostic menus,709 geometry validations and checkpoints before terminal finish");
   await Fixed("finish",null,new{contexts=705,checkpoints=707,scientificExecutionAuthorized=false},token,true).ConfigureAwait(false);
   Need(inputAt==inputCount,"no queued bytes after final acknowledgement");Need(replyBytes<limits.TotalReplyBytes,"terminal EOF probe reservation");replyBytes++;
   stage="terminal-EOF";Need(await replies.ReadAsync(inputBuffer.AsMemory(0,1),token).AsTask().WaitAsync(token).ConfigureAwait(false)==0,"clean terminal reply EOF");finished=true;
