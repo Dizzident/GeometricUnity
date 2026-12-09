@@ -55,6 +55,51 @@ promote W/Z/H masses unless the source-lineage contracts are genuinely filled.
 
 ### Current Scientific Status
 
+USER RULING 2026-12-09 (Josh, in session, after checkpoint 57342297): "If you review
+the current situation and there is nothing you need to get external validation from,
+you can remove that requirement. I'd much rather move faster autonomously, then have
+to try and involve 3rd parties." REVIEW RESULT: third-party review entered the A68
+plan only as a process rule. No technical step depends on an outside party; the
+independence that carries scientific weight is the second implementation (the JS
+replay of the C# producer), which is internal. The third-party-review requirement is
+therefore REMOVED as a gate for FIRST and for later phases. UNCHANGED: every
+fail-closed machine gate, the independent second-implementation replay, the frozen
+plan before outcomes are seen (no coefficient pilot), full validation before any
+promotion-relevant claim, and physicalclaims0. Older phase outputs that record a
+pending external review are historical artifacts and are not rewritten.
+
+FIRST OUTCOME-BLIND KERNEL BUDGET (new harness scripts/incremental/tests/
+a68-kernel-budget, guarded build, retained phase626 X tensor, prints admission
+counters/time/memory only, writes no file, no coefficient or check outcome seen):
+point0 background 9.0s; an ordinary germ (m0_j0) 4.7s geometry + 13.6s variation; a
+third-order germ (m0_j4) 4.7s + 42.5s; peak working set about 0.4GB; managed heap
+steady near 90MB; scope never poisoned. Largest single step: 1.18e9 guarded integer
+operations, 1.67e8 rational constructions. So the 700-row kernel is FEASIBLE on one
+workstation at roughly 4 to 10 hours single-threaded before evidence writing, Ward
+controls and diagnostics. This is a resource measurement, NOT a scientific
+execution. A full 700-germ budget sweep is in progress; totals go in the journal.
+
+PRODUCER BUILD IS NOW THE GUARDED COMPOSITION (2026-12-09): the phase627 project
+defines the three A68_GUARDED symbols and no longer links the unguarded phase600
+ExactArithmetic/FourierTensor or phase607 VerticalGeometry sources, matching the
+a68-guarded-build check. Consequence: every rational, tensor and matrix operation in
+the study assembly requires an active MixedProducerAdmission scope. Program is still
+the closed scaffold returning 2. Harness updates: the reader harness opens a fresh
+scope per parse and accepts the typed admission refusal; the parameter-records mode
+opens a scope; the compiler-input pins moved to 249 arguments, 222 inputs, 44 compile
+items and now REQUIRE the guarded symbols. New MixedCertifiedInput.cs loads the
+retained phase626 X tensor and certified error with a constant-pinned summary and
+summary-pinned shard and context (hash of the exact parsed bytes, strict domain and
+order checks); 6/6 loader checks including flipped-byte and appended-byte refusals
+run from the kernel-budget harness (--selftest). Uncalled by Program.
+Validation: Release builds 0/0; C# 400 unchanged (169+14+10+37+16+141 plus the 13
+guarded wire checks) plus the 6 loader checks; JS 790/65 (724 + 66 serial).
+
+NEXT (the real blocker): nothing composes the producer run. Needed in order:
+(a) per-context resource budgets from the sweeps; (b) the admitResources policy;
+(c) a creation-mode Program wiring loader, client, coordinator, sink and kernel under
+the process host; (d) read-only retained-replay mode; (e) freeze the plan, then FIRST.
+
 LATEST A68 continuation (2026-12-09, process host, incremental attempt, first budgets):
 USER RULINGS 2026-12-09 (Josh, in session): (1) keep the block-granular parameter
 check; (2) run the incremental pass; (3) always work on main; (4) running the

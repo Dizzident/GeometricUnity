@@ -23,8 +23,21 @@ internal static class ReaderMetadataTests
     private static object Limits(long graphBytes = 100000, long tensorBytes = 100000, int rationalCharacters = 256) =>
         Activator.CreateInstance(limitsType, 1000, 1000, 1000, rationalCharacters, tensorBytes, graphBytes, 100000L, 100000L, 100000L)
         ?? throw new Exception("Could not construct parser-only resource limits");
+    // The guarded study build parses rational parameters only inside an active
+    // producer admission scope. Each parse gets a fresh generous scope because a
+    // refusal poisons the scope it happened in.
+    private static IDisposable Scope()
+    {
+        var admission = readGraph.DeclaringType!.Assembly.GetType("MixedProducerAdmission", throwOnError: true)!;
+        const long n = 1000000000;
+        object tensors = Activator.CreateInstance(admission.GetNestedType("TensorLimits")!, n, n, n, n, n, n, n, n, n, n)!;
+        object matrices = Activator.CreateInstance(admission.GetNestedType("MatrixLimits")!, n, n, n, n, n, n)!;
+        object all = Activator.CreateInstance(admission.GetNestedType("Limits")!, 65536L, 262144L, n, n, n, n, n, n, n, n, n, tensors, matrices)!;
+        return (IDisposable)admission.GetMethod("Enter")!.Invoke(null, new[] { all })!;
+    }
     private static object Parse(byte[] bytes, object? limits = null, string? expectedHash = null)
     {
+        using var scope = Scope();
         try
         {
             return readGraph.Invoke(null, new object[] { (ReadOnlyMemory<byte>)bytes, limits ?? Limits(), expectedHash ?? Hash(bytes) })
@@ -40,7 +53,7 @@ internal static class ReaderMetadataTests
     private static void Reject(Action action)
     {
         try { action(); }
-        catch (Exception ex) when (ex.GetType().Name == "EvidenceFailure" || ex is JsonException or FormatException or OverflowException or InvalidOperationException)
+        catch (Exception ex) when (ex.GetType().Name == "EvidenceFailure" || ex.GetType().FullName == "MixedProducerAdmission+Refused" || ex is JsonException or FormatException or OverflowException or InvalidOperationException)
         { return; }
         throw new Exception("Malformed synthetic input was accepted (or unexpected exception type escaped)");
     }

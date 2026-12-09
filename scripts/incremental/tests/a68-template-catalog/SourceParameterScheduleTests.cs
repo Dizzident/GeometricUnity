@@ -154,6 +154,7 @@ static partial class Program
  static void ParameterRecords()
  {
   var g=new GeometryWireFixture(Source);var options=(JsonSerializerOptions)T("MixedTrace").GetField("JsonOptions")!.GetValue(null)!;
+  using var scope=g.Scope(); // the guarded build serializes rationals only inside an admission scope
   object matrix=g.Matrix();var data=(Array)Get(matrix,"Data");
   for(int i=0;i<14;i++)for(int j=0;j<14;j++)data.SetValue(g.Rational(0,1),i,j);
   data.SetValue(g.Rational(1,2),0,0);data.SetValue(g.Rational(2,1),0,7);data.SetValue(g.Rational(-3,1),7,0);
