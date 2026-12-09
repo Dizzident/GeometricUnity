@@ -29790,3 +29790,36 @@ count. That count is now stated explicitly together with the exact failed rows.
 
 User ruling the same day removes the O4 physicist sign-off as a gate; in-session
 rulings must be labelled unreviewed, validated and recorded.
+
+### Review of the held lattice experiments after removal of the O4 sign-off (2026-12-09)
+
+Read-only review of the O4 register, Phase457/466/478/479/480/485 and Phases 579/581.
+Nothing was run. Findings, from the record unless marked as inference:
+
+1. Removing the sign-off lifts exactly one conjunct of the portal probe hold (the
+   M-probe scope ruling). Still absent for Phase457 Arm Q: an eligible ensemble, RNG
+   neutrality or fresh provenance, a motivation preregistration, and a Stage B
+   preregistration. Inference from a code search: no (omega, theta, M) sampler exists.
+2. Neither portal outcome can produce a legal dimensionless prediction. Phase466
+   records that the nine lineage rows can never be completed by any such measurement
+   and that without hypercharge the rho parameter and weak mixing angle are not
+   measurable. A pass would give a lattice-unit singlet scale under probe conventions.
+3. The Binder gate (Phase458) stays blocked on scientific grounds: Phase456 is
+   production-analysis-invalid with a structurally non-identifying estimator, and
+   Phase455 remains convention-fragile.
+4. Independently of any sign-off, the Phase450/453/456 collective-coordinate results
+   are defective: Phase579 and Phase581 show the coordinate is not invariant and that
+   no nonzero fixed linear functional is. Phase565/566 record a boundary-order defect
+   in the frozen curvature assembler used by Phases 450 and 452.
+
+In-session ruling (unreviewed, mine): the M-probe scope question is answered
+"labelled probe only, no lineage", because that merely restates the existing Phase466
+bindings. It is recorded here and NOT entered into the Phase480 signed-memo intake,
+which stays in its awaiting state as a record. Decision: do not spend compute on Arm Q
+now; its best case closes one limb and cannot yield a prediction.
+
+Standing conclusion for the goal: no experiment currently held or runnable can produce
+a valid dimensionless prediction. The only route the record leaves open is the
+source-derived local observable line (Phases 600 to 627 and its unallocated
+successors: coupled principal symbol, operator domain, observer reduction, quotient of
+redundant directions, pole extraction).
