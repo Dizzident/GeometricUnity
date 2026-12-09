@@ -105,7 +105,10 @@ back, NO new phase directory may be created outside this table.
 | 639 | Complex structure order-parameter completion search | DONE 2026-12-09 (completion study): a five-form supplies two of three inputs; adjoint potential has no minimum and is unbounded below. |
 | 640 | Coset-dressed positive form completion | DONE 2026-12-09 (completion study): removes wrong-sign gauge and fermion modes at quadratic level if the internal group is frame-independent; breaks boosts if tied to the frame; needs a reference element absent from the draft. |
 | 641 | Compact-reduced five-form vacuum completion | DONE 2026-12-09 (completion study): stable vacuum with the required stabiliser exists on an open coupling region; not forced; no electroweak breaking. |
-| 641+ | Unassigned - extend this registry before use | - |
+| 642 | Internal group frame independence audit | DONE 2026-12-09: exact dichotomy; the draft's gauge setup is frame-independent but its background connection is not; our completion is Lorentz-invariant for an abstract normal bundle. |
+| 643 | Electroweak order parameter and bilinear structure completion | DONE 2026-12-09 (completion study): charge-preserving vacuum stable; vector-only coupling gives no quark mixing; exact coefficient ratios 1 and -3; no physical claim. |
+| 644 | Joined gravity and gauge action consistency completion | DONE 2026-12-09 (completion study): reduced-invariance member joins consistently with positive energy density; fully invariant member blocked. |
+| 644+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

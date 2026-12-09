@@ -1,0 +1,293 @@
+{
+  "phaseId": "phase644-joined-gravity-gauge-action-consistency-completion",
+  "terminalStatus": "construction-complete-reduced-invariance-member-joins-consistently-at-quadratic-and-cubic-vertex-level-full-spin77-member-blocked-by-its-multiplier-structure",
+  "checksPassed": 33,
+  "checksTotal": 33,
+  "checks": [
+    {
+      "checkId": "control/gravity-sign-anchor",
+      "passed": true,
+      "detail": "Cl(1,3) Einstein-Cartan member: eliminated form on a transverse-traceless frame fluctuation: 4 at k=(1,0,0,0), -4 at k=(0,0,0,1), 16 at k=(2,0,0,0); proportional to k^2 with sign 1. A healthy scalar has symbol \u002Bk^2 in the phase640 convention, so the coefficient of S_G is taken with sign 1 in every joined system"
+    },
+    {
+      "checkId": "control/einstein-maxwell-quadratic",
+      "passed": true,
+      "detail": "Einstein-Cartan (Cl(1,3)) \u002B abelian vector through the joined-symbol code: gravity alone (2,0) zero 10 of kernel 12, generic kernel 10, non-simple 0; joined: 0 cross entries, null cone (4,0) zero 11 of kernel 15, generic kernel 11, non-simple 0 = (2,0) \u002B (2,0), nothing at k^2 = 16; 6 Lorentz \u002B 1 abelian \u002B 4 diffeomorphism vectors in the kernel at 4 covectors"
+    },
+    {
+      "checkId": "control/wrong-sign-abelian-vector-detected",
+      "passed": true,
+      "detail": "same code with the abelian kinetic sign reversed: null cone (2,2) zero 11 of kernel 15, generic kernel 11, non-simple 0: the criterion sees the relative sign of the two sectors"
+    },
+    {
+      "checkId": "memberE/internal-connection-and-normal-frame-absent-at-all-orders",
+      "passed": true,
+      "detail": "Re tr(Gamma_T theta theta F) on Cl(7,7): number of non-zero trilinear coefficients with a normal frame component: 0; with an internal (normal-normal) curvature component: 0; tangent-tangent-Lorentz: 12. S_G is exactly the Einstein-Cartan action of (e, omega): B and the 40 normal frame components do not occur in it at any order (computed, full; the action is trilinear so this is all orders)"
+    },
+    {
+      "checkId": "memberE/background-and-connection-status",
+      "passed": true,
+      "detail": "flat background solves the member-E equations (all 260 Euler-Lagrange expressions vanish); eliminated form on a transverse-traceless frame fluctuation: 4 at k=(1,0,0,0), -4 at k=(0,0,0,1), 16 at k=(2,0,0,0); Lorentz connection: algebraic, rank 24 of 24 (auxiliary, no derivative term); internal connection: 0 entries in Q and C of S_G for its 180 components (no term linear in B, hence no constraint from S_G)"
+    },
+    {
+      "checkId": "memberE/gauge-sector-reference-through-linked-code",
+      "passed": true,
+      "detail": "phase640 dressed so(6,4) symbol alone (linked code): null cone (42,0), k^2 = 16: (72,0)"
+    },
+    {
+      "checkId": "memberE/joined-quadratic-action-block-diagonal",
+      "passed": true,
+      "detail": "joined symbol on 284 variables (24 omega \u002B 180 B \u002B 56 frame \u002B 24 coset): 0 non-zero entries between (B, coset) and (omega, frame) at 4 covectors: gravity (\u002B) gauge/coset exactly, no mixing at quadratic order"
+    },
+    {
+      "checkId": "memberE/joined-gauge-and-diffeomorphism-vectors-in-kernel",
+      "passed": true,
+      "detail": "linearised local Lorentz (6), internal so(6,4) (45, compact and non-compact, coset field shifting) and diffeomorphism (4) vectors annihilated by the joined symbol at 4 covectors: violations TT:0, TN:0, NN:0, diffeomorphism 0 (frame sign convention -1; with \u002B1: TT:24, TN:0, NN:0)"
+    },
+    {
+      "checkId": "memberE/joined-residues",
+      "passed": true,
+      "detail": "joined member E \u002B S_Y \u002B S_phi: null cone (44,0) zero 95 of kernel 139, generic kernel 95, non-simple 0 at 3 covectors = 2 (gravity) \u002B 42; shell k^2 = 16: (72,0) zero 95 of kernel 167, generic kernel 95, non-simple 0 at 4 covectors; generic kernel 95 at 3 off-shell covectors; same counts with the gauge sector rescaled by 3. Total 116 on-shell modes of one sign"
+    },
+    {
+      "checkId": "memberE/undressed-join-keeps-the-wrong-sign-modes",
+      "passed": true,
+      "detail": "same join with the undressed invariant form (no coset field): null cone (44,48) zero 95 of kernel 187, generic kernel 95, non-simple 0: 48 wrong-sign modes, as in phase640/636; gravity does not help"
+    },
+    {
+      "checkId": "memberE/holst-type-coefficient-does-not-change-the-counts",
+      "passed": true,
+      "detail": "member E \u002B 2 x unit-insertion term, joined: cross entries 0, null cone (44,0) zero 95 of kernel 139, generic kernel 95, non-simple 0, massive (72,0) zero 95 of kernel 167, generic kernel 95, non-simple 0: the second first-order coefficient is free at this order"
+    },
+    {
+      "checkId": "invariance/local-lorentz",
+      "passed": true,
+      "detail": "S_Y \u002B S_phi at 8 random rational jets with a generic rational frame: L(e Lambda) = L(e) exactly for finite rational Lorentz matrices (the density has no derivative of the frame, so this is local invariance); a non-Lorentz frame change alters L (teeth)"
+    },
+    {
+      "checkId": "invariance/local-internal-so(6,4)-with-phi-transforming",
+      "passed": true,
+      "detail": "finite local internal transformations (group element with first and second derivatives; 4 of the 8 purely non-compact) at non-base coset points and generic frames: F -\u003E h F h^-1, D M -\u003E h^-T D M h^-1, L unchanged exactly; with the form held fixed L changes (teeth)"
+    },
+    {
+      "checkId": "invariance/coordinate-changes-density",
+      "passed": true,
+      "detail": "finite coordinate changes with arbitrary second derivatives of the map: L\u0027 = L det(dx/dx\u0027) exactly at 8 jets (scalar density, hence diffeomorphism invariance of the integral); fails when the frame is not transformed (teeth)"
+    },
+    {
+      "checkId": "background/no-tadpole-from-gauge-and-coset-sector",
+      "passed": true,
+      "detail": "S_Y \u002B S_phi is exactly homogeneous of degree 2 in (F, D M) at 8 generic jets and frames; proved from this: its first variation in every field and its mixed frame-gauge second variation vanish wherever F = 0 = D M, in particular at e = delta, B = 0, phi = base point. Stress tensor of the background: 0"
+    },
+    {
+      "checkId": "stress/frame-response-equals-closed-form-and-is-symmetric",
+      "passed": true,
+      "detail": "T_mn := eta_na dL/dE^m_a (response to a frame fluctuation, exact stencil) = -M_ad(F_ma, F_n^a) \u002B 1/4 eta M_ad(F,F) \u002B (f^2/4) tr(P_m P_n) - eta L_phi at 8 non-linear jets; symmetric (the infinitesimal local-Lorentz statement)"
+    },
+    {
+      "checkId": "stress/curvature-squared-part-traceless-coset-part-not",
+      "passed": true,
+      "detail": "trace of the curvature-squared part vanishes identically at every jet (all 45 generators, any dressed form); the coset part has non-zero trace"
+    },
+    {
+      "checkId": "stress/energy-density-positive-at-nonlinear-jets",
+      "passed": true,
+      "detail": "T_00 \u003E 0 for both parts at all 8 non-linear jets with the dressed form; with the undressed invariant form the curvature-squared T_00 is negative at 5 of the same 8 jets"
+    },
+    {
+      "checkId": "stress/coordinate-model-equals-matrix-model",
+      "passed": true,
+      "detail": "linearised theory in coordinates (Gram matrices and the phase640 coupling matrix C) reproduces the matrix Lagrangian and all 16 components of the frame-response stress tensor at a random jet"
+    },
+    {
+      "checkId": "stress/conserved-on-the-linearised-field-equations",
+      "passed": true,
+      "detail": "d^m T_mn = E_A^b . F_nb \u002B E_pi . V_n exactly at 3 random off-shell second jets of (A, pi) for all 45 generators and 24 coset fields, with E the Euler-Lagrange expressions obtained from the polarised Lagrangian; so d^m T_mn = 0 on the linearised gauge/coset equations. Dropping the coset equation breaks the identity (teeth). This is the cubic-order statement of linearised diffeomorphism invariance of the join"
+    },
+    {
+      "checkId": "stress/energy-density-inertia-dressed",
+      "passed": true,
+      "detail": "T_00 as a quadratic form on the 6 x 45 field-strength components: (1/2) 1_6 (x) M_ad, exact inertia (270,0,0); on the 4 x 24 coset covariant-derivative components: (96,0,0); total (366,0,0), positive definite. Dressed adjoint form at 2 non-base coset points: (45,0,0), (45,0,0) (so T_00 stays positive definite there; Kronecker with a positive diagonal factor, proved). Family member with block coefficients (2,3,4): (270,0,0)"
+    },
+    {
+      "checkId": "stress/energy-density-inertia-undressed-indefinite",
+      "passed": true,
+      "detail": "same T_00 with the undressed invariant form: exact inertia (126,144,0) = 6 x (21,24): the 24 non-compact generators carry negative energy density (the wrong-sign modes of phase636/640 seen at the Hamiltonian level). Dressed family with a negative coefficient on the non-compact block: (126,144,0)"
+    },
+    {
+      "checkId": "stress/trace-form",
+      "passed": true,
+      "detail": "trace of the stress tensor as a quadratic form: identically zero on the field strengths (4D, all generators, any Gram matrix); non-zero on the coset covariant derivative (the massive vectors are not conformal)"
+    },
+    {
+      "checkId": "control/einstein-maxwell-stress-tensor",
+      "passed": true,
+      "detail": "abelian field through the same Lagrangian, frame-response and Noether code: local Lorentz and density invariance, T symmetric and traceless, conserved on the Maxwell equation, T_00 = 1/2 (E^2 \u002B B^2) exactly (matrix = 1/2 identity on 6 components), inertia (6,0,0)"
+    },
+    {
+      "checkId": "control/wrong-sign-abelian-field-negative-energy",
+      "passed": true,
+      "detail": "abelian field with the kinetic sign reversed: T_00 inertia (0,6,0)"
+    },
+    {
+      "checkId": "lorentz/no-positive-invariant-form-on-the-adjoint",
+      "passed": true,
+      "detail": "so(1,3): the space of ad-invariant symmetric forms on the adjoint is 2-dimensional; J = S1^-1 S2 commutes with ad, J^2 = -1, J^T S J = -1 S for both basis forms. Proved from these identities: every non-zero invariant form is non-degenerate with inertia (3,3) (J exchanges its positive and negative cones). Sampled: 1 S1 \u002B 0 S2: (3,3,0); 0 S1 \u002B 1 S2: (3,3,0); 1 S1 \u002B 1 S2: (3,3,0); 1 S1 \u002B -1 S2: (3,3,0); 3 S1 \u002B 1 S2: (3,3,0); 1 S1 \u002B 5 S2: (3,3,0); -2 S1 \u002B 7 S2: (3,3,0); -1 S1 \u002B 0 S2: (3,3,0). So no local-Lorentz-invariant positive curvature-squared form exists for omega, and no coset dressing is available without breaking boosts (phase640)"
+    },
+    {
+      "checkId": "lorentz/curvature-squared-term-for-omega-has-residue-6-6",
+      "passed": true,
+      "detail": "a curvature-squared term for omega as an independent connection, with each of three invariant forms (trace, dual, a combination): null-cone residue (6,6) at 3 covectors: 6 wrong-sign modes whatever the overall sign. In this construction the Lorentz part must stay first order"
+    },
+    {
+      "checkId": "memberOm/multiplier-structure-is-a-bf-term",
+      "passed": true,
+      "detail": "member Om at the dual-frame background (which solves its equations): the 180 internal components B have 0 entries in Q; they couple, with one derivative, to 540 frame components (540 of degree 11: 3 tangent \u002B 8 normal axes) spanning 270 independent combinations; those frame components couple to nothing else (0 other entries). The coupling matrix C_B(k) has rank 135 at a generic covector (135 at a null one) = 3 per internal generator. Read from B: the constraint k ^ H^(ij) = 0 on the frame 2-forms. Read from the frame: 135 equations on the 180 components of B leaving 45 = one per generator: B is forced to be pure gauge (linearised field strength = 0). This is a BF-type term"
+    },
+    {
+      "checkId": "memberOm/sign-and-pure-gravity",
+      "passed": true,
+      "detail": "pure member Om through the joined code: (0,2) zero 1336 of kernel 1338, generic kernel 1336, non-simple 0 (phase637: (0,2)); its coefficient must have sign -1 relative to member E for the transverse-traceless part to be healthy in the joined convention"
+    },
+    {
+      "checkId": "memberOm/join-removes-the-gauge-vector-modes",
+      "passed": true,
+      "detail": "member Om \u002B S_Y \u002B S_phi (1900 variables, 5400 cross entries between (B, coset) and the rest): null cone (26,0) zero 1336 of kernel 1362, generic kernel 1336, non-simple 0 at 3 covectors; shell k^2 = 16: (0,0) zero 1336 of kernel 1336, generic kernel 1336, non-simple 0 at 4 covectors; rescaled by 3: null (26,0) zero 1336 of kernel 1362, generic kernel 1336, non-simple 0, massive (0,0) zero 1336 of kernel 1336, generic kernel 1336, non-simple 0. The 42 massless and 72 massive vector polarisations of the gauge sector are absent: the join is blocked for this member. With the sign of the first-order term reversed the null residue is (24,2): 2 of the 26 are the gravity modes, the other 24 belong to the gauge/coset sector and do not depend on that sign (inferred: one massless scalar per non-compact generator, the gauge-invariant combination of the pure-gauge part of B and the coset field)"
+    },
+    {
+      "checkId": "memberOm/linearised-gauge-vectors-still-in-kernel",
+      "passed": true,
+      "detail": "all 91 linearised spin(7,7) gauge vectors (6 Lorentz, 40 mixed, 45 internal with the coset shift) and 4 diffeomorphism vectors annihilated by the joined symbol at 3 covectors: violations with frame sign -1: TT:0, TN:0, NN:0; with \u002B1: TT:18, TN:120, NN:0; diffeomorphism 0. At quadratic order the mixed generators are not yet broken by S_Y"
+    },
+    {
+      "checkId": "memberOm/removing-the-multiplier-components-restores-the-modes-but-reduces-the-invariance",
+      "passed": true,
+      "detail": "with the 180 frame blades (540 components) that multiply the internal field strength deleted from W (198 blades left): joined null cone (44,0) zero 751 of kernel 795, generic kernel 751, non-simple 0, massive (72,0) zero 751 of kernel 823, generic kernel 751, non-simple 0, cross entries 0. But the reduced W is stable under spin(1,3)\u002Bspin(6,4) (True) and NOT under spin(7,7) (False): the mixed generators map the remaining frame components into the deleted ones, so the truncated frame is not a spin(7,7) multiplet. Observation: at the background itself nothing leaks (0 generators map the background frame out of W) and the linearised gauge vectors are still annihilated (violations TT:0, TN:0, NN:0, diffeomorphism 0); the loss of the mixed invariance is a statement about the field space, visible beyond quadratic order. The repair is a return to the reduced invariance of member E"
+    },
+    {
+      "checkId": "memberOm/mixed-generators-broken-by-the-internal-curvature-squared-term-beyond-quadratic-order",
+      "passed": true,
+      "detail": "so(7,7)-valued curvature at a random jet, S_Y built from its internal 10x10 block with the base-point form: delta L = 11/2 and -1 under two mixed tangent-normal generators (non-zero), 0 under a compact internal and a Lorentz generator. The 40 mixed generators cannot be symmetries of the joined action: the full spin(7,7) invariance of the first-order member is lost in the join (and dressing all of so(7,7) instead breaks boosts: phase640)"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "joined symbol on 284 variables (24 omega \u002B 180 B \u002B 56 frame \u002B 24 coset): 0 non-zero entries between (B, coset) and (omega, frame) at 4 covectors: gravity (\u002B) gauge/coset exactly, no mixing at quadratic order"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "joined member E \u002B S_Y \u002B S_phi: null cone (44,0) zero 95 of kernel 139, generic kernel 95, non-simple 0 at 3 covectors = 2 (gravity) \u002B 42; shell k^2 = 16: (72,0) zero 95 of kernel 167, generic kernel 95, non-simple 0 at 4 covectors; generic kernel 95 at 3 off-shell covectors; same counts with the gauge sector rescaled by 3. Total 116 on-shell modes of one sign"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "all three finite invariances hold exactly at the sampled jets; teeth controls fail as they should"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "S_Y \u002B S_phi is exactly homogeneous of degree 2 in (F, D M) at 8 generic jets and frames; proved from this: its first variation in every field and its mixed frame-gauge second variation vanish wherever F = 0 = D M, in particular at e = delta, B = 0, phi = base point. Stress tensor of the background: 0"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "closed form, symmetry, trace statement and Noether identity as predicted"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "dressed (270,0,0) \u002B (96,0,0); undressed (126,144,0)"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "2 invariant forms, all (3,3); residue (6,6)"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "structural part of P8 (internal components couple only to degree-11 frame components of type 3 tangent \u002B 8 normal through a BF-type term; constraint rank 135; after the join the vector modes are gone; removing those frame components restores them at the price of the invariance)"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "mixed generators: symmetric at quadratic order, broken beyond"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "pure member Om through the joined code: (0,2) zero 1336 of kernel 1338, generic kernel 1336, non-simple 0 (phase637: (0,2)); its coefficient must have sign -1 relative to member E for the transverse-traceless part to be healthy in the joined convention"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "Einstein-Maxwell control: (2,0)\u002B(2,0), T_00 (6,0,0); wrong sign (0,6,0) and residue (2,2)"
+    },
+    {
+      "predictionId": "P12",
+      "held": false,
+      "observed": "sub-claim of P8 in the predictions file: 720 coupled frame components. Observed 540 (the eps tensor excludes mu = nu: 12, not 16, per generator)"
+    },
+    {
+      "predictionId": "P13",
+      "held": true,
+      "observed": "sub-claim of P8 in the predictions file (marked as a guess): joined null residue (2 \u002B 24, 0) and no massive shell. Observed (26,0)"
+    }
+  ],
+  "predictionsHeld": 12,
+  "predictionsTotal": 13,
+  "verdictTable": [
+    {
+      "item": "1 joined action",
+      "verdict": "written",
+      "detail": "member E (reduced invariance spin(1,3)\u002Bspin(6,4)) \u002B frame-built curvature-squared term for the internal connection with the coset-dressed form \u002B coset kinetic term; 7\u002B free coefficients",
+      "evidence": "definition"
+    },
+    {
+      "item": "2 invariance",
+      "verdict": "holds (member E)",
+      "detail": "finite local Lorentz, finite local so(6,4) incl. non-compact with phi transforming, coordinate changes as a density; linearised gauge and diffeomorphism vectors in the kernel of the joined symbol",
+      "evidence": "computed (sampled exact jets; full symbol at sampled covectors); S_G invariance: phase637 (linked) \u002B proved"
+    },
+    {
+      "item": "3 quadratic action",
+      "verdict": "block diagonal, (2,0) \u002B (42,0) \u002B (72,0)",
+      "detail": "no tadpole; no gravity-gauge mixing; omega auxiliary rank 24; B absent from S_G at all orders so no constraint; 116 modes of one sign",
+      "evidence": "computed (full symbol; residues at 3 null and 4 massive covectors); shell-list completeness inherited from phase640 and phase637 block by block (proved from block-diagonality)"
+    },
+    {
+      "item": "3c member Om (full spin(7,7) invariance)",
+      "verdict": "join blocked",
+      "detail": "B multiplies d H of 540 degree-11 frame components (BF term); with S_Y added those frame components (270 independent combinations) force the linearised field strength of B to vanish: no vector modes. Deleting them restores (44,0)\u002B(72,0) but reduces the invariance to member E\u0027s. Beyond quadratic order S_Y breaks the 40 mixed generators anyway",
+      "evidence": "computed (full Cl(7,7) symbol)"
+    },
+    {
+      "item": "4 stress tensor",
+      "verdict": "symmetric, conserved, YM part traceless, T_00 positive definite",
+      "detail": "dressed (270,0,0)\u002B(96,0,0); undressed (126,144,0)",
+      "evidence": "computed (exact inertia, full; Noether identity sampled at off-shell second jets)"
+    },
+    {
+      "item": "5 Lorentz connection",
+      "verdict": "must stay first order",
+      "detail": "every invariant form on so(1,3) has inertia (3,3); curvature-squared residue (6,6); the draft\u0027s second-order norm-square Lagrangian cannot be kept for the Lorentz block",
+      "evidence": "computed \u002B proved; statement about the draft: inferred"
+    },
+    {
+      "item": "6 missing",
+      "verdict": "open",
+      "detail": "see stillMissing table",
+      "evidence": "counted / recalled"
+    },
+    {
+      "item": "7 controls",
+      "verdict": "pass",
+      "detail": "Einstein-Maxwell (2,0)\u002B(2,0), T_00 = 1/2(E^2\u002BB^2), (6,0,0); wrong sign detected both ways",
+      "evidence": "computed"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}

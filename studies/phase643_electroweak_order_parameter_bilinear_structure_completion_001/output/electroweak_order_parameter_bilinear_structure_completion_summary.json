@@ -1,0 +1,173 @@
+{
+  "phaseId": "phase643-electroweak-order-parameter-bilinear-structure-completion",
+  "terminalStatus": "construction-complete-electroweak-vacuum-stable-with-su3-u1em-ten-only-coupling-gives-no-quark-mixing-second-matrix-from-five-form-required-colour-triplet-scalars-violate-baryon-number-no-physical-claim",
+  "checksPassed": 16,
+  "checksTotal": 16,
+  "checks": [
+    {
+      "checkId": "clifford-algebra-charge-conjugation-and-form-equivariance",
+      "passed": true,
+      "detail": "Cl(10) Euclidean, 32x32 monomial matrices: {g_a,g_b} = 2 delta (True); C = g1 g3 g5 g7 g9 satisfies C g_a = -g_a^T C for all a (True), hence rho(X)^T C \u002B C rho(X) = 0; [(1/2) g_a g_b, Gamma_I] = Gamma(L_ab e_I) for all 45 generators and all monomials of degree 1, 3, 5 (17190 cases: True); basis states are weight vectors (True). Together: psi^T C Gamma(phi) chi is so(10)-invariant (COMPUTED)"
+    },
+    {
+      "checkId": "control-electric-charges-of-the-sixteen",
+      "passed": true,
+      "detail": "the 16 weight states of S\u002B with B-L = -(2/3)(w0\u002Bw1\u002Bw2), T3L = (w3\u002Bw4)/2, T3R = (w3-w4)/2, Y = (B-L)/2 \u002B T3R, Q = T3L \u002B Y: u 2/3 (x3), d -1/3 (x3), nu 0, e -1, u^c -2/3 (x3), d^c 1/3 (x3), e^c 1, N 0; hypercharges 1/6, -1/2, -2/3, 1/3, 1, 0; B - L of the sector labels equals the group generator on every state (all left-handed fields; conjugates listed as such)"
+    },
+    {
+      "checkId": "doublet-inventory-under-h",
+      "passed": true,
+      "detail": "colour-singlet su(2)_L doublets with |Y| = 1/2 per form degree k = 0..5 (complex doublets carried by one REAL form field): 0,1,0,2,1,2; dimension sums of the h-decompositions match binomials (True); Y = \u002B1/2 and -1/2 counts agree (True). Locations: Lambda^1: 1 in Lambda^0(R^6)xLambda^1(R^4) = (1;2,2); Lambda^3: 1 in Lambda^0(R^6)xLambda^3(R^4) = (1;2,2); Lambda^3: 1 in Lambda^2(R^6)xLambda^1(R^4) = (15;2,2); Lambda^4: 1 in Lambda^3(R^6)xLambda^1(R^4) = (10;2,2)\u002Bconj; Lambda^5: 1 in Lambda^2(R^6)xLambda^3(R^4) = (15;2,2) [B2]; Lambda^5: 1 in Lambda^4(R^6)xLambda^1(R^4) = (15;2,2) [B4]. Known totals: a real 10 holds ONE complex doublet (its (1;2,2) is 4 real dimensions; the complexified 10 has one of each sign of Y, i.e. \u0027two doublets\u0027 only for a complex 10); the 120 has 2 (one in (1;2,2), one in (15;2,2)); Lambda^5 = 126 \u002B conj has 2 as a real field, i.e. the complex 126 has one of each sign, in (15;2,2)"
+    },
+    {
+      "checkId": "control-phase641-stabiliser-of-the-five-form-vacuum",
+      "passed": true,
+      "detail": "v0 = Re(z0 z1 z2 z3 zbar4), |v0|^2 = 16; stabiliser in k = so(6)\u002Bso(4): dimension 12, equal to {X: [X,J]=0, tr(XJ)=0} (True), derived algebra 11 = su(3)\u002Bsu(2)_L, contains Y, T3L and Q = T3L \u002B Y as explicit 10x10 generators (phase641 reproduced)"
+    },
+    {
+      "checkId": "electroweak-vacuum-stabiliser",
+      "passed": true,
+      "detail": "stabiliser in h = su(3)\u002Bsu(2)_L\u002Bu(1)_Y (on top of v0): real 10, every tested nonzero value: dimension 9 with derived algebra su(3) (8); in the neutral plane span(e8,e9) it is su(3)\u002Bu(1)_em with Q = T3L \u002B Y exactly. Complex 10: neutral family (two magnitudes, relative phase; also one doublet zero, also zero phase): dimension 9 with Q; misaligned and generic values: dimension 8 (su(3) only, charge-breaking); dimension 9 exactly at the points where omega(phi1,phi2) = 0"
+    },
+    {
+      "checkId": "alignment-invariant-g-equals-four-omega-squared",
+      "passed": true,
+      "detail": "the so(10)-invariant quartic G(w;phi1,phi2) = |i_phi1 i_phi2 w|^2 at w = v0 and phi1, phi2 in R^4 equals 4 |omega(phi1,phi2)|^2 \u003E= 0 at 5 rational sample pairs (0=4*0, 4=4*1, 1060=4*265, 196=4*49, 0=4*0); it vanishes exactly on parallel doublets, so a positive coefficient of G selects the charge-preserving alignment (sampled identity; the general identity follows from v0 = Re(Omega_6 ^ omega))"
+    },
+    {
+      "checkId": "control-phase641-hessian-reproduced",
+      "passed": true,
+      "detail": "A(v0) on S\u002B has one nonzero entry [Nbar,N] = 16 with |c|^2 = 256 (True); v0 lies in W (True); for V = -mu2 q \u002B l1 q^2 - l2 F16/256 \u002B m2 (q - q_W) at (32, 2, 1, 64) the gradient at v0 vanishes (True); the 252x252 Hessian, rebuilt here from the closed form of the second derivative of tr((A^dag A)^2) at a rank-one point, has inertia (243,0,9) (phase641: (243,0,9)), annihilates the 9 orbit directions (True), radial curvature 128 (phase641: 128)"
+    },
+    {
+      "checkId": "electroweak-vacuum-is-a-strict-local-minimum-modulo-symmetry",
+      "passed": true,
+      "detail": "exact Hessian inertia at the charge-preserving vacuum (v0; doublet values) for an explicit rational coupling point: real-10 (250,0,12); complex-10-tau-positive (260,0,12); complex-10-tau-zero (258,0,14); complex-10-tau-negative (258,2,12). With one real 10: kernel = the 12 orbit directions of k -\u003E su(3)\u002Bu(1)_em (9 from the five-form stage, 3 from su(2)_L\u002Bu(1)_Y -\u003E u(1)_em), 1 physical scalar in the bidoublet. With a complex 10 and positive alignment coupling: kernel again exactly the 12 orbit directions, 5 physical scalars in the two doublets. With zero alignment coupling: two extra flat charged directions; with negative: two negative directions (charge-breaking preferred)"
+    },
+    {
+      "checkId": "control-sixteen-times-sixteen-decomposition",
+      "passed": true,
+      "detail": "16x16 blocks of C Gamma_I on S\u002B x S\u002B: even degrees vanish (True); degree 1 and 5 symmetric, degree 3 antisymmetric (True); exact ranks of the spans: degree 1: 10, degree 3: 120, degree 5: 126 (from 252 five-forms: only one duality half couples to S\u002B); symmetric part 136 = 10 \u002B 126, total 256 = 10 \u002B 120 \u002B 126 (each block is a unit times a real matrix: True, so rational rank = complex rank)"
+    },
+    {
+      "checkId": "doublet-pairing-matrices-and-clebsch-ratios",
+      "passed": true,
+      "detail": "one colour-singlet neutral doublet vector per sign in each of the pieces 10, 120a = (1;2,2), 120b = (15;2,2), B2, B4 (True); each pairing matrix is nonzero exactly on the four pairs of its type (u-u^c x3 colours, nu-N; or d-d^c x3, e-e^c) (True); ratios relative to the 10 are colour-independent and the lepton/quark ratio is real (True): 10/up: 1, 10/down: 1, 120a/up: 1, 120a/down: 1, 120b/up: -3, 120b/down: -3, B2/up: -3, B2/down: -3, B4/up: -3, B4/down: -3. |M|^2 at the doublet vector zbar4 (up-type) and its conjugate z4 (down-type): u 4, nu-Dirac 4, d 4, e 4 (all equal: True). B2 and B4 give proportional blocks on the 16 (True): one 126-type doublet per sign. 126-type projection: M(B4)/M(B2) = 1 (up-type vectors), -1 (conjugate, down-type vectors); for a real five-form value a D_B2 \u002B b D_B4 \u002B c.c. the up-type amplitude is a m2u \u002B b m4u and the down-type amplitude conj(a) m2d \u002B conj(b) m4d; independence determinant m2u conj(m4d) - m4u conj(m2d) = 128 (nonzero: True)"
+    },
+    {
+      "checkId": "majorana-type-and-triplet-type-pairings",
+      "passed": true,
+      "detail": "phase641 reproduced: C Gamma(v0) on the 16 has 1 nonzero entry, [N,N] = (-16)i (rank 1). The monomial zbar0..zbar4 (su(2)_R singlet: True; lowest component of an su(2)_L triplet: True; T3L = -1, Y = 1, Q = 0) gives 1 nonzero entry, [nu,nu] = (-32)i"
+    },
+    {
+      "checkId": "ten-only-all-four-sector-matrices-proportional-no-quark-mixing",
+      "passed": true,
+      "detail": "family tensor sum_ij H_ij psi_i^T C Gamma(D) psi_j with an explicit rational symmetric H: after rephasing each sector by the 10\u0027s own entry, all four sector matrices at unit doublet value equal H exactly (True), colour-independent (True); with amplitudes v_u, v_d: M_u = M_nuD = v_u H, M_d = M_e = v_d H, span rank 1; [M_u M_u^T, M_d M_d^T] = 0 (True). PROVED consequence: up-type and down-type matrices are diagonalised by the same family rotation, so the quark mixing matrix is the identity; likewise the lepton Dirac sector. A symmetric family matrix contracted with the antisymmetric (three-form) tensor, or an antisymmetric one with a symmetric tensor, gives zero identically (True)"
+    },
+    {
+      "checkId": "second-coupling-matrix-gives-mixing-and-leaves-linear-relations",
+      "passed": true,
+      "detail": "10 (matrix H) plus the five-form doublet (matrix F, lepton/quark = -3): [M_u M_u^T, M_d M_d^T] != 0 at the sample point (True): mixing generically present. The four Dirac-type matrices span only 2 dimensions (H and F): M_e - (-3) M_d and M_nuD - (-3) M_u are multiples of H (joint rank with H: 1); M_d - M_e and M_u - M_nuD are multiples of F (joint rank with F: 1), and F is also the matrix of the Majorana-type pairing. 10 plus the three-form doublets (antisymmetric G): commutator nonzero (True)"
+    },
+    {
+      "checkId": "induced-five-form-doublet",
+      "passed": true,
+      "detail": "derivative with respect to the five-form at (v0, phi): phi = e8: so(10)-invariant quartic: |gradient|^2 = 1572864, content Lambda^2xLambda^3: 786432, Lambda^4xLambda^1: 786432, invariant under the 9-dimensional stabiliser (True), pairing relative to the 10 at the same value: [u[0],uc[0]] -1024, [u[1],uc[1]] -1024, [u[2],uc[2]] -1024, [nu,N] 3072, [d[0],dc[0]] 0, [d[1],dc[1]] 0, [d[2],dc[2]] 0, [e,ec] 0 (up-type lepton/quark = -3: True; down-type entries all zero: True). K-invariant variants with the third factor projected on B2 or on B4: B2: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] 256, [d[1],dc[1]] 256, [d[2],dc[2]] 256, [e,ec] -768; B4: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] -256, [d[1],dc[1]] -256, [d[2],dc[2]] -256, [e,ec] 768 (both types present with lepton/quark = -3: True) | phi = e9: so(10)-invariant quartic: |gradient|^2 = 1572864, content Lambda^2xLambda^3: 786432, Lambda^4xLambda^1: 786432, invariant under the 9-dimensional stabiliser (True), pairing relative to the 10 at the same value: [u[0],uc[0]] -1024, [u[1],uc[1]] -1024, [u[2],uc[2]] -1024, [nu,N] 3072, [d[0],dc[0]] 0, [d[1],dc[1]] 0, [d[2],dc[2]] 0, [e,ec] 0 (up-type lepton/quark = -3: True; down-type entries all zero: True). K-invariant variants with the third factor projected on B2 or on B4: B2: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] 256, [d[1],dc[1]] 256, [d[2],dc[2]] 256, [e,ec] -768; B4: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] -256, [d[1],dc[1]] -256, [d[2],dc[2]] -256, [e,ec] 768 (both types present with lepton/quark = -3: True)"
+    },
+    {
+      "checkId": "seesaw-type-structure-of-the-neutral-sector",
+      "passed": true,
+      "detail": "neutral sector in the basis (nu_i, N_i): [[M_L, M_D],[M_D^T, M_R]] with M_D = v_u H \u002B (lepton/quark = -3) a_u F, M_R = v_R F, M_L = v_L F; exact congruence by [[1,0],[-M_R^-1 M_D^T,1]] gives diag(M_L - M_D M_R^-1 M_D^T, M_R) (True), symmetric (True); sample rational matrices only, no physical values"
+    },
+    {
+      "checkId": "mediators-of-baryon-number-violation",
+      "passed": true,
+      "detail": "vector fields (3 colour-triplet roots of su(4), 1 charged root of su(2)_R): each current carries a single (Delta B, Delta L) and single exchange gives only (0,0) (True): no Delta B = 1 four-fermion term from the broken vector fields. Scalar colour-triplet h-irreducibles examined: 36. Violating (couple to both quark-quark and quark-lepton pairs across T and T*): Lambda^1: (6;1,1) (3,1,-1/3) [1 of 1]; Lambda^1: (6;1,1) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,3,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,-2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,3,1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3bar,1,1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3bar,1,1/3) [1 of 1]. Not violating: Lambda^3: (10;1,1)\u002Bconj (3,1,-1/3) [1]; Lambda^3: (10;1,1)\u002Bconj (3bar,1,1/3) [1]; Lambda^3: (15;2,2) (3,2,1/6) [1]; Lambda^3: (15;2,2) (3,2,7/6) [1]; Lambda^3: (15;2,2) (3bar,2,-1/6) [1]; Lambda^3: (15;2,2) (3bar,2,-7/6) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,3,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,-2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,3,1/3) [1]; Lambda^5: (15;2,2) [B2] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B2] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-7/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-7/6) [1]"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "doublets per degree 0..5: 0,1,0,2,1,2; a real 10 holds one complex doublet"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "real 10: always dimension 9; complex 10: dimension 9 exactly on parallel doublets (neutral family contains Q), generic value dimension 8"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "G(v0;phi1,phi2) = 4 |omega(phi1,phi2)|^2 at all sample pairs"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "inertias: phase641 (243,0,9), real-10 (250,0,12), complex tau\u003E0 (260,0,12), tau=0 (258,0,14), tau\u003C0 (258,2,12)"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "symmetric / antisymmetric / symmetric; ranks 10, 120, 126; total 256"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "lepton/quark relative to the 10: 10/up: 1, 10/down: 1, 120a/up: 1, 120a/down: 1, 120b/up: -3, 120b/down: -3, B2/up: -3, B2/down: -3, B4/up: -3, B4/down: -3"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "v0 -\u003E single entry [N,N]; zbar0..zbar4 -\u003E single entry [nu,nu]"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "10 only: proportional matrices, commutator zero; second matrix: commutator nonzero; wrong-symmetry contractions vanish"
+    },
+    {
+      "predictionId": "P9",
+      "held": false,
+      "observed": "partly: the derivative is nonzero, lies in B2\u002BB4 and its pairing has lepton/quark = -3 as predicted, but the so(10)-invariant quartic sources ONLY the up-type doublet (down-type entries exactly zero; not anticipated). Both types arise from K-invariant variants. Counted as refuted in part."
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "violating: Lambda^1: (6;1,1) (3,1,-1/3) [1 of 1]; Lambda^1: (6;1,1) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,3,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,-2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,3,1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3bar,1,1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3bar,1,1/3) [1 of 1] | not violating: Lambda^3: (10;1,1)\u002Bconj (3,1,-1/3) [1]; Lambda^3: (10;1,1)\u002Bconj (3bar,1,1/3) [1]; Lambda^3: (15;2,2) (3,2,1/6) [1]; Lambda^3: (15;2,2) (3,2,7/6) [1]; Lambda^3: (15;2,2) (3bar,2,-1/6) [1]; Lambda^3: (15;2,2) (3bar,2,-7/6) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,3,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,-2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,3,1/3) [1]; Lambda^5: (15;2,2) [B2] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B2] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-7/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-7/6) [1]"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "charges standard; C and equivariance identities hold"
+    }
+  ],
+  "predictionsHeld": 10,
+  "predictionsTotal": 11,
+  "verdict": {
+    "question": "Does a doublet value in the vector 10 on top of the five-form vacuum give a stable charge-preserving vacuum, and what structure do the fermion bilinears 16x16x(10, 120-type, 126-type) impose on the four sectors?",
+    "electroweakVacuum": "yes: stabiliser su(3)\u002Bu(1)_em with Q = T3L \u002B Y; strict local minimum modulo symmetry at an explicit rational coupling point (exact Hessian, kernel = 12 orbit directions). A real 10 holds one doublet and cannot break charge; a complex 10 holds two and needs a positive alignment coupling.",
+    "tenOnly": "all four Dirac-type sector matrices are multiples of one symmetric family matrix: equal eigenvalue ratios in every sector and NO quark mixing. Structural failure of the minimal coupling.",
+    "secondMatrix": "the five-form (already present, and required for the Majorana-type pairing) has its own doublet in (15;2,2) with lepton/quark = -3, sourced linearly by an invariant quartic; with it mixing is generic and two matrix relations survive.",
+    "neutralSector": "M_L - M_D M_R^-1 M_D^T with M_R = v_R F from the five-form vacuum; structure only.",
+    "mediators": "broken vector fields: no Delta B = 1 four-fermion term by single exchange. Scalar colour triplets (su(2)_L singlets with |Y| = 1/3) of the 10 and of the five-form: Delta B = 1; they must be heavy or decoupled. See table.",
+    "claimBoundary": "dimensionless group-theory relations of a constructed model; no quantity in physical units; nothing compared with measurement; not a prediction"
+  },
+  "ratioTables": {
+    "leptonOverQuarkRelativeToTheTen": {
+      "10/up": "1",
+      "10/down": "1",
+      "120a/up": "1",
+      "120a/down": "1",
+      "120b/up": "-3",
+      "120b/down": "-3",
+      "B2/up": "-3",
+      "B2/down": "-3",
+      "B4/up": "-3",
+      "B4/down": "-3"
+    },
+    "tenMagnitudes": "|M|^2 at the doublet vector zbar4 (up-type) and its conjugate z4 (down-type): u 4, nu-Dirac 4, d 4, e 4",
+    "fiveFormUpDownIndependence": "126-type projection: M(B4)/M(B2) = 1 (up-type vectors), -1 (conjugate, down-type vectors); for a real five-form value a D_B2 \u002B b D_B4 \u002B c.c. the up-type amplitude is a m2u \u002B b m4u and the down-type amplitude conj(a) m2d \u002B conj(b) m4d; independence determinant m2u conj(m4d) - m4u conj(m2d) = 128"
+  },
+  "promotedPhysicalMassClaimCount": 0
+}

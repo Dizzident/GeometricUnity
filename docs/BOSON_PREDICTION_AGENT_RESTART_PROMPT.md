@@ -72,7 +72,13 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 642. Second completion round 640-641 done 2026-12-09:
+NEXT FREE PHASE NUMBER: 645. Third completion round 642-644 done 2026-12-09: a
+joined gravity plus dressed-gauge action is consistent with positive energy
+density at quadratic level (644); the internal group must be treated as
+independent of the tangent frame, which the draft does not consistently do
+(642); electroweak vacuum stable, vector-only coupling gives no quark mixing
+(643). See the journal entry "Completion studies, third round".
+Second completion round 640-641 done 2026-12-09:
 field-dressed positive forms remove the wrong-sign modes at quadratic level
 (conditional on the internal group being independent of the tangent frame); a
 stable five-form vacuum with the required stabiliser exists but is not forced.

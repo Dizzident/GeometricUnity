@@ -1,0 +1,62 @@
+Phase643 predictions, written before any phase643 code was compiled or run (2026-12-09).
+Derived by hand; the program reports which held. Our construction, not the author's theory.
+
+Conventions: R^10 = R^6 + R^4, z_k = e_{2k} + i e_{2k+1}; weights w = (w0..w4);
+B-L = -(2/3)(w0+w1+w2), T3L = (w3+w4)/2, T3R = (w3-w4)/2, Y = (B-L)/2 + T3R,
+Q = T3L + Y. "Doublet" = colour singlet, su(2)_L doublet, |Y| = 1/2. Counts are
+numbers of complex doublets with Y = +1/2 in the complexification of Lambda^k
+(equal to the number with Y = -1/2; a REAL form field of that degree then
+carries that many independent complex doublets).
+
+P1  Doublet inventory: k = 0,1,2,3,4,5 -> 0,1,0,2,1,2. Pieces: Lambda^1: (1;2,2);
+    Lambda^3: (1;2,2) [Lambda^0 x Lambda^3] and (15;2,2) [Lambda^2 x Lambda^1];
+    Lambda^4: [(10;2,2)+conj] [Lambda^3 x Lambda^1]; Lambda^5: B2 and B4, both
+    (15;2,2); none in W, CL, A1, A5. A real 10 holds ONE complex doublet
+    (4 real dims), not two; two doublets need a complex 10 (two real 10s).
+P2  Stabiliser in h of a doublet value. Real 10: EVERY nonzero value in R^4
+    has a 9-dimensional stabiliser su(3)+u(1) (conjugate to Q = T3L + Y); no
+    charge-breaking alignment exists. Complex 10 (two doublets, 8 real dims):
+    the neutral family (two magnitudes, relative phase) has stabiliser exactly
+    su(3)+u(1)_em (dim 9, contains Q); a GENERIC value in the 8-dim space has
+    stabiliser su(3) only (dim 8): charge-breaking. The task's "dimension 9
+    for generic values" holds only inside the aligned family. Condition:
+    omega(phi1,phi2) = 0 with omega = z3 ^ zbar4, i.e. the two doublets parallel.
+P3  The quartic invariant G = |i_phi1 i_phi2 w|^2 at w = v0, phi in R^4, equals
+    4 |omega(phi1,phi2)|^2 >= 0: its sign decides alignment.
+P4  Explicit rational potential (phase641 point + doublet terms):
+    real 10: Hessian inertia (250,0,12) on 262 dims, kernel = orbit (rank 12);
+    bidoublet block (1,0,3): 1 physical scalar.
+    two real 10s with tau > 0: (260,0,12) on 272 dims; bidoublet 8x8 block
+    (5,0,3): 5 physical scalars (1 + 4). tau = 0: (258,0,14) (two flat
+    non-Goldstone charged directions). small tau < 0: (258,2,12).
+    Control: phase641 Hessian alone (243,0,9).
+P5  16x16 blocks of C Gamma_I: degree 1 symmetric, 3 antisymmetric, 5 symmetric,
+    even degrees vanish; exact ranks 10, 120, 126 (from 252); joint rank 256;
+    symmetric part 136.
+P6  Pairings at the doublet values, relative to the 10 (lepton/quark):
+    10: |up| = |nu-Dirac| and |down| = |charged lepton| at unit doublet value,
+    all four equal in magnitude; real 10 => one magnitude only.
+    five-form B2 and B4 (126-type): lepton/quark = -3 in both up- and down-type.
+    B2 and B4 give proportional 16x16 blocks (one 126-type doublet per sign).
+    120, (1;2,2) piece: lepton/quark = +1; 120, (15;2,2) piece: -3. All four
+    sectors nonzero in each.
+P7  v0 gives one nonzero entry [N,N] (phase641 reproduced); the monomial
+    zbar0..zbar4 (in CL, su(2)_L triplet, Y = 1, Q = 0) gives one entry [nu,nu].
+P8  10 only: up and down matrices proportional, commutator of M_u M_u^T and
+    M_d M_d^T zero: no quark mixing. With a second matrix (126-type or 120):
+    commutator generically nonzero. A symmetric family matrix with the 120
+    tensor gives zero (120 needs an antisymmetric family matrix).
+P9  The so(10)-invariant quartic Re tr(A^dag A A^dag gamma(phi)) has a nonzero
+    first derivative at (v0, doublet value) in the B2+B4 directions: the
+    five-form's own doublet gets an INDUCED value; its pairing has ratio -3.
+    So the minimal second ingredient is already inside the five-form.
+P10 Mediators. Vector fields: su(4) colour triplet (|Y| = 2/3, |B-L| = 4/3) and
+    su(2)_R charged pair couple only to bilinears of one (Delta B, Delta L)
+    each: single exchange gives Delta B = 0. Scalar colour triplets
+    (3,1,|Y|=1/3) of the 10 couple to quark-quark AND quark-lepton:
+    Delta B = 1 by single exchange. Same for the (6;1,1) triplets of the
+    five-form (A1, A5). Triplets inside (15;2,2) (su(2)_L doublets, |Y| =
+    1/6, 7/6) do not. Guess for the rest: (3,3,1/3) in CL does not (126-type,
+    symmetric); 120 triplets with |Y| = 1/3 or 4/3 do.
+P11 Controls: charges of the 16 from Q = T3L + Y are the standard set;
+    C gamma_a = -gamma_a^T C; [rho(L_ab), Gamma_I] = Gamma(L_ab e_I).

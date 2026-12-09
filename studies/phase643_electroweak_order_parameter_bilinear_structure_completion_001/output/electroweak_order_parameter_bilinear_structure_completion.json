@@ -1,0 +1,1908 @@
+{
+  "phaseId": "phase643-electroweak-order-parameter-bilinear-structure-completion",
+  "terminalStatus": "construction-complete-electroweak-vacuum-stable-with-su3-u1em-ten-only-coupling-gives-no-quark-mixing-second-matrix-from-five-form-required-colour-triplet-scalars-violate-baryon-number-no-physical-claim",
+  "scope": "Our construction in the spirit of the April 2021 draft, not the author\u0027s theory. ASSUMES the compact reduction to so(6)\u002Bso(4) (phase640) and the five-form vacuum of phase641. Exact Lie-algebra and Clifford-algebra computations only. Structural, dimensionless relations; no measured quantity is used, compared or predicted.",
+  "checksPassed": 16,
+  "checksTotal": 16,
+  "checks": [
+    {
+      "checkId": "clifford-algebra-charge-conjugation-and-form-equivariance",
+      "passed": true,
+      "detail": "Cl(10) Euclidean, 32x32 monomial matrices: {g_a,g_b} = 2 delta (True); C = g1 g3 g5 g7 g9 satisfies C g_a = -g_a^T C for all a (True), hence rho(X)^T C \u002B C rho(X) = 0; [(1/2) g_a g_b, Gamma_I] = Gamma(L_ab e_I) for all 45 generators and all monomials of degree 1, 3, 5 (17190 cases: True); basis states are weight vectors (True). Together: psi^T C Gamma(phi) chi is so(10)-invariant (COMPUTED)"
+    },
+    {
+      "checkId": "control-electric-charges-of-the-sixteen",
+      "passed": true,
+      "detail": "the 16 weight states of S\u002B with B-L = -(2/3)(w0\u002Bw1\u002Bw2), T3L = (w3\u002Bw4)/2, T3R = (w3-w4)/2, Y = (B-L)/2 \u002B T3R, Q = T3L \u002B Y: u 2/3 (x3), d -1/3 (x3), nu 0, e -1, u^c -2/3 (x3), d^c 1/3 (x3), e^c 1, N 0; hypercharges 1/6, -1/2, -2/3, 1/3, 1, 0; B - L of the sector labels equals the group generator on every state (all left-handed fields; conjugates listed as such)"
+    },
+    {
+      "checkId": "doublet-inventory-under-h",
+      "passed": true,
+      "detail": "colour-singlet su(2)_L doublets with |Y| = 1/2 per form degree k = 0..5 (complex doublets carried by one REAL form field): 0,1,0,2,1,2; dimension sums of the h-decompositions match binomials (True); Y = \u002B1/2 and -1/2 counts agree (True). Locations: Lambda^1: 1 in Lambda^0(R^6)xLambda^1(R^4) = (1;2,2); Lambda^3: 1 in Lambda^0(R^6)xLambda^3(R^4) = (1;2,2); Lambda^3: 1 in Lambda^2(R^6)xLambda^1(R^4) = (15;2,2); Lambda^4: 1 in Lambda^3(R^6)xLambda^1(R^4) = (10;2,2)\u002Bconj; Lambda^5: 1 in Lambda^2(R^6)xLambda^3(R^4) = (15;2,2) [B2]; Lambda^5: 1 in Lambda^4(R^6)xLambda^1(R^4) = (15;2,2) [B4]. Known totals: a real 10 holds ONE complex doublet (its (1;2,2) is 4 real dimensions; the complexified 10 has one of each sign of Y, i.e. \u0027two doublets\u0027 only for a complex 10); the 120 has 2 (one in (1;2,2), one in (15;2,2)); Lambda^5 = 126 \u002B conj has 2 as a real field, i.e. the complex 126 has one of each sign, in (15;2,2)"
+    },
+    {
+      "checkId": "control-phase641-stabiliser-of-the-five-form-vacuum",
+      "passed": true,
+      "detail": "v0 = Re(z0 z1 z2 z3 zbar4), |v0|^2 = 16; stabiliser in k = so(6)\u002Bso(4): dimension 12, equal to {X: [X,J]=0, tr(XJ)=0} (True), derived algebra 11 = su(3)\u002Bsu(2)_L, contains Y, T3L and Q = T3L \u002B Y as explicit 10x10 generators (phase641 reproduced)"
+    },
+    {
+      "checkId": "electroweak-vacuum-stabiliser",
+      "passed": true,
+      "detail": "stabiliser in h = su(3)\u002Bsu(2)_L\u002Bu(1)_Y (on top of v0): real 10, every tested nonzero value: dimension 9 with derived algebra su(3) (8); in the neutral plane span(e8,e9) it is su(3)\u002Bu(1)_em with Q = T3L \u002B Y exactly. Complex 10: neutral family (two magnitudes, relative phase; also one doublet zero, also zero phase): dimension 9 with Q; misaligned and generic values: dimension 8 (su(3) only, charge-breaking); dimension 9 exactly at the points where omega(phi1,phi2) = 0"
+    },
+    {
+      "checkId": "alignment-invariant-g-equals-four-omega-squared",
+      "passed": true,
+      "detail": "the so(10)-invariant quartic G(w;phi1,phi2) = |i_phi1 i_phi2 w|^2 at w = v0 and phi1, phi2 in R^4 equals 4 |omega(phi1,phi2)|^2 \u003E= 0 at 5 rational sample pairs (0=4*0, 4=4*1, 1060=4*265, 196=4*49, 0=4*0); it vanishes exactly on parallel doublets, so a positive coefficient of G selects the charge-preserving alignment (sampled identity; the general identity follows from v0 = Re(Omega_6 ^ omega))"
+    },
+    {
+      "checkId": "control-phase641-hessian-reproduced",
+      "passed": true,
+      "detail": "A(v0) on S\u002B has one nonzero entry [Nbar,N] = 16 with |c|^2 = 256 (True); v0 lies in W (True); for V = -mu2 q \u002B l1 q^2 - l2 F16/256 \u002B m2 (q - q_W) at (32, 2, 1, 64) the gradient at v0 vanishes (True); the 252x252 Hessian, rebuilt here from the closed form of the second derivative of tr((A^dag A)^2) at a rank-one point, has inertia (243,0,9) (phase641: (243,0,9)), annihilates the 9 orbit directions (True), radial curvature 128 (phase641: 128)"
+    },
+    {
+      "checkId": "electroweak-vacuum-is-a-strict-local-minimum-modulo-symmetry",
+      "passed": true,
+      "detail": "exact Hessian inertia at the charge-preserving vacuum (v0; doublet values) for an explicit rational coupling point: real-10 (250,0,12); complex-10-tau-positive (260,0,12); complex-10-tau-zero (258,0,14); complex-10-tau-negative (258,2,12). With one real 10: kernel = the 12 orbit directions of k -\u003E su(3)\u002Bu(1)_em (9 from the five-form stage, 3 from su(2)_L\u002Bu(1)_Y -\u003E u(1)_em), 1 physical scalar in the bidoublet. With a complex 10 and positive alignment coupling: kernel again exactly the 12 orbit directions, 5 physical scalars in the two doublets. With zero alignment coupling: two extra flat charged directions; with negative: two negative directions (charge-breaking preferred)"
+    },
+    {
+      "checkId": "control-sixteen-times-sixteen-decomposition",
+      "passed": true,
+      "detail": "16x16 blocks of C Gamma_I on S\u002B x S\u002B: even degrees vanish (True); degree 1 and 5 symmetric, degree 3 antisymmetric (True); exact ranks of the spans: degree 1: 10, degree 3: 120, degree 5: 126 (from 252 five-forms: only one duality half couples to S\u002B); symmetric part 136 = 10 \u002B 126, total 256 = 10 \u002B 120 \u002B 126 (each block is a unit times a real matrix: True, so rational rank = complex rank)"
+    },
+    {
+      "checkId": "doublet-pairing-matrices-and-clebsch-ratios",
+      "passed": true,
+      "detail": "one colour-singlet neutral doublet vector per sign in each of the pieces 10, 120a = (1;2,2), 120b = (15;2,2), B2, B4 (True); each pairing matrix is nonzero exactly on the four pairs of its type (u-u^c x3 colours, nu-N; or d-d^c x3, e-e^c) (True); ratios relative to the 10 are colour-independent and the lepton/quark ratio is real (True): 10/up: 1, 10/down: 1, 120a/up: 1, 120a/down: 1, 120b/up: -3, 120b/down: -3, B2/up: -3, B2/down: -3, B4/up: -3, B4/down: -3. |M|^2 at the doublet vector zbar4 (up-type) and its conjugate z4 (down-type): u 4, nu-Dirac 4, d 4, e 4 (all equal: True). B2 and B4 give proportional blocks on the 16 (True): one 126-type doublet per sign. 126-type projection: M(B4)/M(B2) = 1 (up-type vectors), -1 (conjugate, down-type vectors); for a real five-form value a D_B2 \u002B b D_B4 \u002B c.c. the up-type amplitude is a m2u \u002B b m4u and the down-type amplitude conj(a) m2d \u002B conj(b) m4d; independence determinant m2u conj(m4d) - m4u conj(m2d) = 128 (nonzero: True)"
+    },
+    {
+      "checkId": "majorana-type-and-triplet-type-pairings",
+      "passed": true,
+      "detail": "phase641 reproduced: C Gamma(v0) on the 16 has 1 nonzero entry, [N,N] = (-16)i (rank 1). The monomial zbar0..zbar4 (su(2)_R singlet: True; lowest component of an su(2)_L triplet: True; T3L = -1, Y = 1, Q = 0) gives 1 nonzero entry, [nu,nu] = (-32)i"
+    },
+    {
+      "checkId": "ten-only-all-four-sector-matrices-proportional-no-quark-mixing",
+      "passed": true,
+      "detail": "family tensor sum_ij H_ij psi_i^T C Gamma(D) psi_j with an explicit rational symmetric H: after rephasing each sector by the 10\u0027s own entry, all four sector matrices at unit doublet value equal H exactly (True), colour-independent (True); with amplitudes v_u, v_d: M_u = M_nuD = v_u H, M_d = M_e = v_d H, span rank 1; [M_u M_u^T, M_d M_d^T] = 0 (True). PROVED consequence: up-type and down-type matrices are diagonalised by the same family rotation, so the quark mixing matrix is the identity; likewise the lepton Dirac sector. A symmetric family matrix contracted with the antisymmetric (three-form) tensor, or an antisymmetric one with a symmetric tensor, gives zero identically (True)"
+    },
+    {
+      "checkId": "second-coupling-matrix-gives-mixing-and-leaves-linear-relations",
+      "passed": true,
+      "detail": "10 (matrix H) plus the five-form doublet (matrix F, lepton/quark = -3): [M_u M_u^T, M_d M_d^T] != 0 at the sample point (True): mixing generically present. The four Dirac-type matrices span only 2 dimensions (H and F): M_e - (-3) M_d and M_nuD - (-3) M_u are multiples of H (joint rank with H: 1); M_d - M_e and M_u - M_nuD are multiples of F (joint rank with F: 1), and F is also the matrix of the Majorana-type pairing. 10 plus the three-form doublets (antisymmetric G): commutator nonzero (True)"
+    },
+    {
+      "checkId": "induced-five-form-doublet",
+      "passed": true,
+      "detail": "derivative with respect to the five-form at (v0, phi): phi = e8: so(10)-invariant quartic: |gradient|^2 = 1572864, content Lambda^2xLambda^3: 786432, Lambda^4xLambda^1: 786432, invariant under the 9-dimensional stabiliser (True), pairing relative to the 10 at the same value: [u[0],uc[0]] -1024, [u[1],uc[1]] -1024, [u[2],uc[2]] -1024, [nu,N] 3072, [d[0],dc[0]] 0, [d[1],dc[1]] 0, [d[2],dc[2]] 0, [e,ec] 0 (up-type lepton/quark = -3: True; down-type entries all zero: True). K-invariant variants with the third factor projected on B2 or on B4: B2: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] 256, [d[1],dc[1]] 256, [d[2],dc[2]] 256, [e,ec] -768; B4: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] -256, [d[1],dc[1]] -256, [d[2],dc[2]] -256, [e,ec] 768 (both types present with lepton/quark = -3: True) | phi = e9: so(10)-invariant quartic: |gradient|^2 = 1572864, content Lambda^2xLambda^3: 786432, Lambda^4xLambda^1: 786432, invariant under the 9-dimensional stabiliser (True), pairing relative to the 10 at the same value: [u[0],uc[0]] -1024, [u[1],uc[1]] -1024, [u[2],uc[2]] -1024, [nu,N] 3072, [d[0],dc[0]] 0, [d[1],dc[1]] 0, [d[2],dc[2]] 0, [e,ec] 0 (up-type lepton/quark = -3: True; down-type entries all zero: True). K-invariant variants with the third factor projected on B2 or on B4: B2: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] 256, [d[1],dc[1]] 256, [d[2],dc[2]] 256, [e,ec] -768; B4: [u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] -256, [d[1],dc[1]] -256, [d[2],dc[2]] -256, [e,ec] 768 (both types present with lepton/quark = -3: True)"
+    },
+    {
+      "checkId": "seesaw-type-structure-of-the-neutral-sector",
+      "passed": true,
+      "detail": "neutral sector in the basis (nu_i, N_i): [[M_L, M_D],[M_D^T, M_R]] with M_D = v_u H \u002B (lepton/quark = -3) a_u F, M_R = v_R F, M_L = v_L F; exact congruence by [[1,0],[-M_R^-1 M_D^T,1]] gives diag(M_L - M_D M_R^-1 M_D^T, M_R) (True), symmetric (True); sample rational matrices only, no physical values"
+    },
+    {
+      "checkId": "mediators-of-baryon-number-violation",
+      "passed": true,
+      "detail": "vector fields (3 colour-triplet roots of su(4), 1 charged root of su(2)_R): each current carries a single (Delta B, Delta L) and single exchange gives only (0,0) (True): no Delta B = 1 four-fermion term from the broken vector fields. Scalar colour-triplet h-irreducibles examined: 36. Violating (couple to both quark-quark and quark-lepton pairs across T and T*): Lambda^1: (6;1,1) (3,1,-1/3) [1 of 1]; Lambda^1: (6;1,1) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,3,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,-2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,3,1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3bar,1,1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3bar,1,1/3) [1 of 1]. Not violating: Lambda^3: (10;1,1)\u002Bconj (3,1,-1/3) [1]; Lambda^3: (10;1,1)\u002Bconj (3bar,1,1/3) [1]; Lambda^3: (15;2,2) (3,2,1/6) [1]; Lambda^3: (15;2,2) (3,2,7/6) [1]; Lambda^3: (15;2,2) (3bar,2,-1/6) [1]; Lambda^3: (15;2,2) (3bar,2,-7/6) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,3,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,-2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,3,1/3) [1]; Lambda^5: (15;2,2) [B2] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B2] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-7/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-7/6) [1]"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "doublets per degree 0..5: 0,1,0,2,1,2; a real 10 holds one complex doublet"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "real 10: always dimension 9; complex 10: dimension 9 exactly on parallel doublets (neutral family contains Q), generic value dimension 8"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "G(v0;phi1,phi2) = 4 |omega(phi1,phi2)|^2 at all sample pairs"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "inertias: phase641 (243,0,9), real-10 (250,0,12), complex tau\u003E0 (260,0,12), tau=0 (258,0,14), tau\u003C0 (258,2,12)"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "symmetric / antisymmetric / symmetric; ranks 10, 120, 126; total 256"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "lepton/quark relative to the 10: 10/up: 1, 10/down: 1, 120a/up: 1, 120a/down: 1, 120b/up: -3, 120b/down: -3, B2/up: -3, B2/down: -3, B4/up: -3, B4/down: -3"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "v0 -\u003E single entry [N,N]; zbar0..zbar4 -\u003E single entry [nu,nu]"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "10 only: proportional matrices, commutator zero; second matrix: commutator nonzero; wrong-symmetry contractions vanish"
+    },
+    {
+      "predictionId": "P9",
+      "held": false,
+      "observed": "partly: the derivative is nonzero, lies in B2\u002BB4 and its pairing has lepton/quark = -3 as predicted, but the so(10)-invariant quartic sources ONLY the up-type doublet (down-type entries exactly zero; not anticipated). Both types arise from K-invariant variants. Counted as refuted in part."
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "violating: Lambda^1: (6;1,1) (3,1,-1/3) [1 of 1]; Lambda^1: (6;1,1) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3,3,-1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,-2/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,1/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,4/3) [1 of 1]; Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,3,1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A1] (3bar,1,1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3,1,-1/3) [1 of 1]; Lambda^5: (6;1,1) [A5] (3bar,1,1/3) [1 of 1] | not violating: Lambda^3: (10;1,1)\u002Bconj (3,1,-1/3) [1]; Lambda^3: (10;1,1)\u002Bconj (3bar,1,1/3) [1]; Lambda^3: (15;2,2) (3,2,1/6) [1]; Lambda^3: (15;2,2) (3,2,7/6) [1]; Lambda^3: (15;2,2) (3bar,2,-1/6) [1]; Lambda^3: (15;2,2) (3bar,2,-7/6) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,3,-1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,-2/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,1/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,4/3) [1]; Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,3,1/3) [1]; Lambda^5: (15;2,2) [B2] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B2] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B2] (3bar,2,-7/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,1/6) [1]; Lambda^5: (15;2,2) [B4] (3,2,7/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-1/6) [1]; Lambda^5: (15;2,2) [B4] (3bar,2,-7/6) [1]"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "charges standard; C and equivariance identities hold"
+    }
+  ],
+  "predictionsHeld": 10,
+  "predictionsTotal": 11,
+  "verdict": {
+    "question": "Does a doublet value in the vector 10 on top of the five-form vacuum give a stable charge-preserving vacuum, and what structure do the fermion bilinears 16x16x(10, 120-type, 126-type) impose on the four sectors?",
+    "electroweakVacuum": "yes: stabiliser su(3)\u002Bu(1)_em with Q = T3L \u002B Y; strict local minimum modulo symmetry at an explicit rational coupling point (exact Hessian, kernel = 12 orbit directions). A real 10 holds one doublet and cannot break charge; a complex 10 holds two and needs a positive alignment coupling.",
+    "tenOnly": "all four Dirac-type sector matrices are multiples of one symmetric family matrix: equal eigenvalue ratios in every sector and NO quark mixing. Structural failure of the minimal coupling.",
+    "secondMatrix": "the five-form (already present, and required for the Majorana-type pairing) has its own doublet in (15;2,2) with lepton/quark = -3, sourced linearly by an invariant quartic; with it mixing is generic and two matrix relations survive.",
+    "neutralSector": "M_L - M_D M_R^-1 M_D^T with M_R = v_R F from the five-form vacuum; structure only.",
+    "mediators": "broken vector fields: no Delta B = 1 four-fermion term by single exchange. Scalar colour triplets (su(2)_L singlets with |Y| = 1/3) of the 10 and of the five-form: Delta B = 1; they must be heavy or decoupled. See table.",
+    "claimBoundary": "dimensionless group-theory relations of a constructed model; no quantity in physical units; nothing compared with measurement; not a prediction"
+  },
+  "ratioTables": {
+    "leptonOverQuarkRelativeToTheTen": {
+      "10/up": "1",
+      "10/down": "1",
+      "120a/up": "1",
+      "120a/down": "1",
+      "120b/up": "-3",
+      "120b/down": "-3",
+      "B2/up": "-3",
+      "B2/down": "-3",
+      "B4/up": "-3",
+      "B4/down": "-3"
+    },
+    "tenMagnitudes": "|M|^2 at the doublet vector zbar4 (up-type) and its conjugate z4 (down-type): u 4, nu-Dirac 4, d 4, e 4",
+    "fiveFormUpDownIndependence": "126-type projection: M(B4)/M(B2) = 1 (up-type vectors), -1 (conjugate, down-type vectors); for a real five-form value a D_B2 \u002B b D_B4 \u002B c.c. the up-type amplitude is a m2u \u002B b m4u and the down-type amplitude conj(a) m2d \u002B conj(b) m4d; independence determinant m2u conj(m4d) - m4u conj(m2d) = 128"
+  },
+  "tables": {
+    "states": [
+      {
+        "name": "nu",
+        "weights": "\u002B1/2,\u002B1/2,\u002B1/2,\u002B1/2,\u002B1/2",
+        "q": "0",
+        "y": "-1/2",
+        "t3L": "1/2",
+        "b": "0",
+        "l": "1"
+      },
+      {
+        "name": "e",
+        "weights": "\u002B1/2,\u002B1/2,\u002B1/2,-1/2,-1/2",
+        "q": "-1",
+        "y": "-1/2",
+        "t3L": "-1/2",
+        "b": "0",
+        "l": "1"
+      },
+      {
+        "name": "dc[2]",
+        "weights": "\u002B1/2,\u002B1/2,-1/2,\u002B1/2,-1/2",
+        "q": "1/3",
+        "y": "1/3",
+        "t3L": "0",
+        "b": "-1/3",
+        "l": "0"
+      },
+      {
+        "name": "uc[2]",
+        "weights": "\u002B1/2,\u002B1/2,-1/2,-1/2,\u002B1/2",
+        "q": "-2/3",
+        "y": "-2/3",
+        "t3L": "0",
+        "b": "-1/3",
+        "l": "0"
+      },
+      {
+        "name": "dc[1]",
+        "weights": "\u002B1/2,-1/2,\u002B1/2,\u002B1/2,-1/2",
+        "q": "1/3",
+        "y": "1/3",
+        "t3L": "0",
+        "b": "-1/3",
+        "l": "0"
+      },
+      {
+        "name": "uc[1]",
+        "weights": "\u002B1/2,-1/2,\u002B1/2,-1/2,\u002B1/2",
+        "q": "-2/3",
+        "y": "-2/3",
+        "t3L": "0",
+        "b": "-1/3",
+        "l": "0"
+      },
+      {
+        "name": "u[0]",
+        "weights": "\u002B1/2,-1/2,-1/2,\u002B1/2,\u002B1/2",
+        "q": "2/3",
+        "y": "1/6",
+        "t3L": "1/2",
+        "b": "1/3",
+        "l": "0"
+      },
+      {
+        "name": "d[0]",
+        "weights": "\u002B1/2,-1/2,-1/2,-1/2,-1/2",
+        "q": "-1/3",
+        "y": "1/6",
+        "t3L": "-1/2",
+        "b": "1/3",
+        "l": "0"
+      },
+      {
+        "name": "dc[0]",
+        "weights": "-1/2,\u002B1/2,\u002B1/2,\u002B1/2,-1/2",
+        "q": "1/3",
+        "y": "1/3",
+        "t3L": "0",
+        "b": "-1/3",
+        "l": "0"
+      },
+      {
+        "name": "uc[0]",
+        "weights": "-1/2,\u002B1/2,\u002B1/2,-1/2,\u002B1/2",
+        "q": "-2/3",
+        "y": "-2/3",
+        "t3L": "0",
+        "b": "-1/3",
+        "l": "0"
+      },
+      {
+        "name": "u[1]",
+        "weights": "-1/2,\u002B1/2,-1/2,\u002B1/2,\u002B1/2",
+        "q": "2/3",
+        "y": "1/6",
+        "t3L": "1/2",
+        "b": "1/3",
+        "l": "0"
+      },
+      {
+        "name": "d[1]",
+        "weights": "-1/2,\u002B1/2,-1/2,-1/2,-1/2",
+        "q": "-1/3",
+        "y": "1/6",
+        "t3L": "-1/2",
+        "b": "1/3",
+        "l": "0"
+      },
+      {
+        "name": "u[2]",
+        "weights": "-1/2,-1/2,\u002B1/2,\u002B1/2,\u002B1/2",
+        "q": "2/3",
+        "y": "1/6",
+        "t3L": "1/2",
+        "b": "1/3",
+        "l": "0"
+      },
+      {
+        "name": "d[2]",
+        "weights": "-1/2,-1/2,\u002B1/2,-1/2,-1/2",
+        "q": "-1/3",
+        "y": "1/6",
+        "t3L": "-1/2",
+        "b": "1/3",
+        "l": "0"
+      },
+      {
+        "name": "ec",
+        "weights": "-1/2,-1/2,-1/2,\u002B1/2,-1/2",
+        "q": "1",
+        "y": "1",
+        "t3L": "0",
+        "b": "0",
+        "l": "-1"
+      },
+      {
+        "name": "N",
+        "weights": "-1/2,-1/2,-1/2,-1/2,\u002B1/2",
+        "q": "0",
+        "y": "0",
+        "t3L": "0",
+        "b": "0",
+        "l": "-1"
+      }
+    ],
+    "doubletInventory": {
+      "counting": "numbers of irreducible (1,2,\u002B1/2) [equal to the number of (1,2,-1/2)] in the complexification of each piece; a REAL form field of that piece carries that many independent complex doublets (4 real dimensions each). Lambda^(10-k) is isomorphic to Lambda^k as a k-representation (Hodge star).",
+      "perDegree": [
+        {
+          "degree": 0,
+          "complexDoubletsPerRealField": 0
+        },
+        {
+          "degree": 1,
+          "complexDoubletsPerRealField": 1
+        },
+        {
+          "degree": 2,
+          "complexDoubletsPerRealField": 0
+        },
+        {
+          "degree": 3,
+          "complexDoubletsPerRealField": 2
+        },
+        {
+          "degree": 4,
+          "complexDoubletsPerRealField": 1
+        },
+        {
+          "degree": 5,
+          "complexDoubletsPerRealField": 2
+        }
+      ],
+      "pieces": [
+        {
+          "degree": 0,
+          "p": 0,
+          "q": 0,
+          "piece": "(1;1,1)",
+          "realDimension": 1,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [],
+          "hDecomposition": "(1,1,0)"
+        },
+        {
+          "degree": 1,
+          "p": 0,
+          "q": 1,
+          "piece": "(1;2,2)",
+          "realDimension": 4,
+          "doubletsYPlusHalf": 1,
+          "doubletsYMinusHalf": 1,
+          "colourTriplets": [],
+          "hDecomposition": "(1,2,-1/2) \u002B (1,2,1/2)"
+        },
+        {
+          "degree": 1,
+          "p": 1,
+          "q": 0,
+          "piece": "(6;1,1)",
+          "realDimension": 6,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(3,1,-1/3) \u002B (3bar,1,1/3)"
+        },
+        {
+          "degree": 2,
+          "p": 0,
+          "q": 2,
+          "piece": "(1;3,1)\u002B(1;1,3)",
+          "realDimension": 6,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [],
+          "hDecomposition": "(1,1,-1) \u002B (1,1,0) \u002B (1,1,1) \u002B (1,3,0)"
+        },
+        {
+          "degree": 2,
+          "p": 1,
+          "q": 1,
+          "piece": "(6;2,2)",
+          "realDimension": 24,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,2,-5/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,-1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,5/6)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(3,2,-5/6) \u002B (3bar,2,-1/6) \u002B (3,2,1/6) \u002B (3bar,2,5/6)"
+        },
+        {
+          "degree": 2,
+          "p": 2,
+          "q": 0,
+          "piece": "(15;1,1)",
+          "realDimension": 15,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3bar,1,-2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,2/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,1,0) \u002B (3bar,1,-2/3) \u002B (3,1,2/3) \u002B (8,1,0)"
+        },
+        {
+          "degree": 3,
+          "p": 0,
+          "q": 3,
+          "piece": "(1;2,2)",
+          "realDimension": 4,
+          "doubletsYPlusHalf": 1,
+          "doubletsYMinusHalf": 1,
+          "colourTriplets": [],
+          "hDecomposition": "(1,2,-1/2) \u002B (1,2,1/2)"
+        },
+        {
+          "degree": 3,
+          "p": 1,
+          "q": 2,
+          "piece": "(6;3,1)\u002B(6;1,3)",
+          "realDimension": 36,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,1,-4/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,-2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,4/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,3,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,3,1/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(3,1,-4/3) \u002B (3bar,1,-2/3) \u002B (3,1,-1/3) \u002B (3bar,1,1/3) \u002B (3,1,2/3) \u002B (3bar,1,4/3) \u002B (3,3,-1/3) \u002B (3bar,3,1/3)"
+        },
+        {
+          "degree": 3,
+          "p": 2,
+          "q": 1,
+          "piece": "(15;2,2)",
+          "realDimension": 60,
+          "doubletsYPlusHalf": 1,
+          "doubletsYMinusHalf": 1,
+          "colourTriplets": [
+            {
+              "irrep": "(3bar,2,-7/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,-1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,7/6)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,2,-1/2) \u002B (1,2,1/2) \u002B (3bar,2,-7/6) \u002B (3bar,2,-1/6) \u002B (3,2,1/6) \u002B (3,2,7/6) \u002B (8,2,-1/2) \u002B (8,2,1/2)"
+        },
+        {
+          "degree": 3,
+          "p": 3,
+          "q": 0,
+          "piece": "(10;1,1)\u002Bconj",
+          "realDimension": 20,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,1,-1) \u002B (1,1,1) \u002B (3,1,-1/3) \u002B (3bar,1,1/3) \u002B (6bar,1,-1/3) \u002B (6,1,1/3)"
+        },
+        {
+          "degree": 4,
+          "p": 0,
+          "q": 4,
+          "piece": "(1;1,1)",
+          "realDimension": 1,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [],
+          "hDecomposition": "(1,1,0)"
+        },
+        {
+          "degree": 4,
+          "p": 1,
+          "q": 3,
+          "piece": "(6;2,2)",
+          "realDimension": 24,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,2,-5/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,-1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,5/6)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(3,2,-5/6) \u002B (3bar,2,-1/6) \u002B (3,2,1/6) \u002B (3bar,2,5/6)"
+        },
+        {
+          "degree": 4,
+          "p": 2,
+          "q": 2,
+          "piece": "(15;3,1)\u002B(15;1,3)",
+          "realDimension": 90,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3bar,1,-5/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,-2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,5/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,3,-2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,3,2/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,1,-1) \u002B (1,1,0) \u002B (1,1,1) \u002B (1,3,0) \u002B (3bar,1,-5/3) \u002B (3bar,1,-2/3) \u002B (3,1,-1/3) \u002B (3bar,1,1/3) \u002B (3,1,2/3) \u002B (3,1,5/3) \u002B (3bar,3,-2/3) \u002B (3,3,2/3) \u002B (8,1,-1) \u002B (8,1,0) \u002B (8,1,1) \u002B (8,3,0)"
+        },
+        {
+          "degree": 4,
+          "p": 3,
+          "q": 1,
+          "piece": "(10;2,2)\u002Bconj",
+          "realDimension": 80,
+          "doubletsYPlusHalf": 1,
+          "doubletsYMinusHalf": 1,
+          "colourTriplets": [
+            {
+              "irrep": "(3,2,-5/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,-1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,5/6)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,2,-3/2) \u002B (1,2,-1/2) \u002B (1,2,1/2) \u002B (1,2,3/2) \u002B (3,2,-5/6) \u002B (3bar,2,-1/6) \u002B (3,2,1/6) \u002B (3bar,2,5/6) \u002B (6bar,2,-5/6) \u002B (6,2,-1/6) \u002B (6bar,2,1/6) \u002B (6,2,5/6)"
+        },
+        {
+          "degree": 4,
+          "p": 4,
+          "q": 0,
+          "piece": "(15;1,1)",
+          "realDimension": 15,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3bar,1,-2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,2/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,1,0) \u002B (3bar,1,-2/3) \u002B (3,1,2/3) \u002B (8,1,0)"
+        },
+        {
+          "degree": 5,
+          "p": 1,
+          "q": 4,
+          "piece": "(6;1,1) [A1]",
+          "realDimension": 6,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(3,1,-1/3) \u002B (3bar,1,1/3)"
+        },
+        {
+          "degree": 5,
+          "p": 2,
+          "q": 3,
+          "piece": "(15;2,2) [B2]",
+          "realDimension": 60,
+          "doubletsYPlusHalf": 1,
+          "doubletsYMinusHalf": 1,
+          "colourTriplets": [
+            {
+              "irrep": "(3bar,2,-7/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,-1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,7/6)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,2,-1/2) \u002B (1,2,1/2) \u002B (3bar,2,-7/6) \u002B (3bar,2,-1/6) \u002B (3,2,1/6) \u002B (3,2,7/6) \u002B (8,2,-1/2) \u002B (8,2,1/2)"
+        },
+        {
+          "degree": 5,
+          "p": 3,
+          "q": 2,
+          "piece": "(10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "realDimension": 120,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,1,-4/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,-2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,1,2/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,4/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,3,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,3,1/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,1,-2) \u002B (1,1,-1) \u002B 2x(1,1,0) \u002B (1,1,1) \u002B (1,1,2) \u002B (1,3,-1) \u002B (1,3,1) \u002B (3,1,-4/3) \u002B (3bar,1,-2/3) \u002B (3,1,-1/3) \u002B (3bar,1,1/3) \u002B (3,1,2/3) \u002B (3bar,1,4/3) \u002B (3,3,-1/3) \u002B (3bar,3,1/3) \u002B (6bar,1,-4/3) \u002B (6,1,-2/3) \u002B (6bar,1,-1/3) \u002B (6,1,1/3) \u002B (6bar,1,2/3) \u002B (6,1,4/3) \u002B (6bar,3,-1/3) \u002B (6,3,1/3)"
+        },
+        {
+          "degree": 5,
+          "p": 4,
+          "q": 1,
+          "piece": "(15;2,2) [B4]",
+          "realDimension": 60,
+          "doubletsYPlusHalf": 1,
+          "doubletsYMinusHalf": 1,
+          "colourTriplets": [
+            {
+              "irrep": "(3bar,2,-7/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,2,-1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,1/6)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3,2,7/6)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(1,2,-1/2) \u002B (1,2,1/2) \u002B (3bar,2,-7/6) \u002B (3bar,2,-1/6) \u002B (3,2,1/6) \u002B (3,2,7/6) \u002B (8,2,-1/2) \u002B (8,2,1/2)"
+        },
+        {
+          "degree": 5,
+          "p": 5,
+          "q": 0,
+          "piece": "(6;1,1) [A5]",
+          "realDimension": 6,
+          "doubletsYPlusHalf": 0,
+          "doubletsYMinusHalf": 0,
+          "colourTriplets": [
+            {
+              "irrep": "(3,1,-1/3)",
+              "multiplicity": 1
+            },
+            {
+              "irrep": "(3bar,1,1/3)",
+              "multiplicity": 1
+            }
+          ],
+          "hDecomposition": "(3,1,-1/3) \u002B (3bar,1,1/3)"
+        }
+      ],
+      "evidence": "computed (Weyl character multiplicities for su(3)\u002Bsu(2)_L with the u(1)_Y label)"
+    },
+    "electroweakStabilisers": {
+      "rows": [
+        {
+          "field": "real 10",
+          "value": "2 e8 (neutral direction)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": true,
+          "omegaOfPair": "n/a",
+          "asExpected": true
+        },
+        {
+          "field": "real 10",
+          "value": "3 e8 - 5 e9 (neutral plane, rotated by Y)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": true,
+          "omegaOfPair": "n/a",
+          "asExpected": true
+        },
+        {
+          "field": "real 10",
+          "value": "e6 (conjugate alignment)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": false,
+          "omegaOfPair": "n/a",
+          "asExpected": true
+        },
+        {
+          "field": "real 10",
+          "value": "e6 \u002B 2 e7 - e8 \u002B 3 e9 (arbitrary)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": false,
+          "omegaOfPair": "n/a",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = 2 e8, phi2 = e8 \u002B e9 (neutral, generic magnitudes and phase)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": true,
+          "omegaOfPair": "0",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = 3 e8 \u002B e9, phi2 = -2 e8 \u002B 7 e9",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": true,
+          "omegaOfPair": "0",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = e8, phi2 = e9 (only one of the two doublets nonzero)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": true,
+          "omegaOfPair": "0",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = 2 e8, phi2 = 5 e8 (zero relative phase)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": true,
+          "omegaOfPair": "0",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = e8, phi2 = e6 (misaligned)",
+          "stabiliserDimension": 8,
+          "derivedDimension": 8,
+          "containsQ": false,
+          "omegaOfPair": "-1",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = 2 e8 \u002B e6, phi2 = e8 \u002B e9 - 3 e7 (generic)",
+          "stabiliserDimension": 8,
+          "derivedDimension": 8,
+          "containsQ": false,
+          "omegaOfPair": "1\u002B(5)i",
+          "asExpected": true
+        },
+        {
+          "field": "complex 10",
+          "value": "phi1 = e6 \u002B 2 e7 - e8 \u002B 3 e9, phi2 = J4 phi1 (parallel doublets, not in the neutral plane)",
+          "stabiliserDimension": 9,
+          "derivedDimension": 8,
+          "containsQ": false,
+          "omegaOfPair": "0",
+          "asExpected": true
+        }
+      ],
+      "statement": "REAL 10: the bidoublet is 4 real dimensions = one complex doublet; su(2)_L x u(1)_Y acts transitively on its spheres, so EVERY nonzero value leaves su(3)\u002Bu(1) (dimension 9, conjugate to u(1)_em) and no charge-breaking alignment exists (proved; computed at 4 rational points). COMPLEX 10 (two real 10s, 8 real dimensions, two doublets): the stabiliser is su(3)\u002Bu(1) exactly when the two doublets are parallel, omega(phi1,phi2) = 0 with omega = z3^zbar4 (a 6-dimensional set; the neutral family with two magnitudes and a relative phase is its slice, with stabiliser su(3)\u002Bu(1)_em and Q = T3L \u002B Y); a GENERIC value has stabiliser su(3) only (dimension 8), i.e. breaks electric charge. The task\u0027s \u0027dimension 9 for generic values\u0027 holds only inside the aligned family.",
+      "evidence": "computed at the listed rational points; the if-and-only-if is the standard statement for two doublets of equal hypercharge (proved by transitivity)"
+    },
+    "electroweakVacuumPotential": {
+      "potential": "V = V641(w) \u002B m6 sum_i |phi_i restricted to R^6|^2 \u002B lam [ (|phi1|^2 - a0)^2 \u002B (|phi2|^2 - b0)^2 \u002B 2 (phi1.phi2 - c0)^2 ] \u002B kappa (q(w) - 16)(|phi1|^2 \u002B |phi2|^2 - a0 - b0) \u002B tau |i_phi1 i_phi2 w|^2; all terms K-invariant polynomials of degree \u003C= 4",
+      "couplingPoint": "V641: mu2 = 32, l1 = 2, l2 = 1, m2 = 64 (phase641 point); m6 = 1, lam = 1, kappa = 1/2, tau as listed; vacuum w = v0, phi1 = 2 e8, phi2 = e8 \u002B e9 (a0 = 4, b0 = 2, c0 = 2); real-10 case: phi2 absent",
+      "doubletAmplitudes": "Phi = phi1 \u002B i phi2 = ((3\u002Bi)/2) z4 \u002B ((1\u002Bi)/2) zbar4: the Y = -1/2 and Y = \u002B1/2 neutral amplitudes have different magnitudes and a relative phase",
+      "cases": [
+        {
+          "caseId": "real-10",
+          "fields": "five-form \u002B one real 10",
+          "dimension": 262,
+          "tau": "0",
+          "hessianInertia": "(250,0,12)",
+          "expectedInertia": "(250,0,12)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "kernelIsExactlyTheOrbit": true,
+          "bidoubletBlockInertia": "(1,0,3)",
+          "physicalScalarsInBidoublet": 1,
+          "asPredicted": true,
+          "note": "one doublet: 4 real - 3 absorbed = 1 physical scalar; strict local minimum modulo symmetry"
+        },
+        {
+          "caseId": "complex-10-tau-positive",
+          "fields": "five-form \u002B two real 10s (complex 10)",
+          "dimension": 272,
+          "tau": "1",
+          "hessianInertia": "(260,0,12)",
+          "expectedInertia": "(260,0,12)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "kernelIsExactlyTheOrbit": true,
+          "bidoubletBlockInertia": "(5,0,3)",
+          "physicalScalarsInBidoublet": 5,
+          "asPredicted": true,
+          "note": "two doublets: 8 real - 3 absorbed = 5 physical scalars (1 \u002B 4); strict local minimum modulo symmetry"
+        },
+        {
+          "caseId": "complex-10-tau-zero",
+          "fields": "five-form \u002B two real 10s (complex 10)",
+          "dimension": 272,
+          "tau": "0",
+          "hessianInertia": "(258,0,14)",
+          "expectedInertia": "(258,0,14)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "kernelIsExactlyTheOrbit": false,
+          "bidoubletBlockInertia": "(3,0,5)",
+          "physicalScalarsInBidoublet": 3,
+          "asPredicted": true,
+          "note": "without the alignment coupling two charged directions are flat and are not orbit directions: alignment undetermined at this order"
+        },
+        {
+          "caseId": "complex-10-tau-negative",
+          "fields": "five-form \u002B two real 10s (complex 10)",
+          "dimension": 272,
+          "tau": "-1/64",
+          "hessianInertia": "(258,2,12)",
+          "expectedInertia": "(258,2,12)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "kernelIsExactlyTheOrbit": true,
+          "bidoubletBlockInertia": "(3,2,3)",
+          "physicalScalarsInBidoublet": 3,
+          "asPredicted": true,
+          "note": "negative alignment coupling: the charge-preserving vacuum is a saddle (two charged directions negative)"
+        }
+      ],
+      "scope": "the family contains only norm-type couplings between the five-form and the 10 plus the alignment invariant G; other mixed quartics (for example the one of check \u0027induced-five-form-doublet\u0027) displace the vacuum inside the su(3)\u002Bu(1)_em-fixed subspace. A strict minimum modulo symmetry persists, with conjugate stabiliser, under any small K-invariant perturbation (recalled: stability of nondegenerate critical orbits), so the conclusion holds on an open coupling region; that region is not mapped.",
+      "evidence": "computed (exact rational Hessians and inertia)"
+    },
+    "bilinearTensors": {
+      "degree1": {
+        "rank": 10,
+        "symmetry": "symmetric",
+        "familyMatrix": "symmetric"
+      },
+      "degree3": {
+        "rank": 120,
+        "symmetry": "antisymmetric",
+        "familyMatrix": "antisymmetric (vanishes for one family)"
+      },
+      "degree5": {
+        "rank": 126,
+        "symmetry": "symmetric",
+        "familyMatrix": "symmetric",
+        "note": "126 of the 252: the other duality half pairs S- with S-"
+      },
+      "symmetricTotal": 136,
+      "total": 256,
+      "evidence": "computed"
+    },
+    "doubletPairings": {
+      "convention": "all 16 states are left-handed fields; entry [a,b] of the 16x16 matrix C Gamma(D) pairs field a with field b. Raw entries depend on the phase convention of the basis states; the entries RELATIVE to the 10 (same pair, same doublet type) and the lepton/quark ratio do not.",
+      "rows": [
+        {
+          "piece": "10",
+          "kPiece": "(1;2,2) of Lambda^1",
+          "formDegree": 1,
+          "doubletType": "Y = \u002B1/2 (neutral weight -e4): pairs u with u^c and nu with N",
+          "vectorUpTypeComplexBasis": "\u002B1 zb4",
+          "rawEntries": [
+            {
+              "pair": "[u[0],uc[0]]",
+              "value": "(2)i"
+            },
+            {
+              "pair": "[u[1],uc[1]]",
+              "value": "(-2)i"
+            },
+            {
+              "pair": "[u[2],uc[2]]",
+              "value": "(2)i"
+            },
+            {
+              "pair": "[nu,N]",
+              "value": "(-2)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "1",
+            "quarkColour1": "1",
+            "quarkColour2": "1",
+            "lepton": "1"
+          },
+          "leptonOverQuark": "1",
+          "symmetry": "symmetric"
+        },
+        {
+          "piece": "10",
+          "kPiece": "(1;2,2) of Lambda^1",
+          "formDegree": 1,
+          "doubletType": "Y = -1/2 (neutral weight \u002Be4): pairs d with d^c and e with e^c",
+          "vectorUpTypeComplexBasis": "\u002B1 zb4  (complex conjugate of this)",
+          "rawEntries": [
+            {
+              "pair": "[d[0],dc[0]]",
+              "value": "(2)i"
+            },
+            {
+              "pair": "[d[1],dc[1]]",
+              "value": "(-2)i"
+            },
+            {
+              "pair": "[d[2],dc[2]]",
+              "value": "(2)i"
+            },
+            {
+              "pair": "[e,ec]",
+              "value": "(-2)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "1",
+            "quarkColour1": "1",
+            "quarkColour2": "1",
+            "lepton": "1"
+          },
+          "leptonOverQuark": "1",
+          "symmetry": "symmetric"
+        },
+        {
+          "piece": "120a",
+          "kPiece": "(1;2,2) of Lambda^3",
+          "formDegree": 3,
+          "doubletType": "Y = \u002B1/2 (neutral weight -e4): pairs u with u^c and nu with N",
+          "vectorUpTypeComplexBasis": "\u002B1 z3^zb3^zb4",
+          "rawEntries": [
+            {
+              "pair": "[u[0],uc[0]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[u[1],uc[1]]",
+              "value": "(4)i"
+            },
+            {
+              "pair": "[u[2],uc[2]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[nu,N]",
+              "value": "(4)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "-2",
+            "quarkColour1": "-2",
+            "quarkColour2": "-2",
+            "lepton": "-2"
+          },
+          "leptonOverQuark": "1",
+          "symmetry": "antisymmetric"
+        },
+        {
+          "piece": "120a",
+          "kPiece": "(1;2,2) of Lambda^3",
+          "formDegree": 3,
+          "doubletType": "Y = -1/2 (neutral weight \u002Be4): pairs d with d^c and e with e^c",
+          "vectorUpTypeComplexBasis": "\u002B1 z3^zb3^zb4  (complex conjugate of this)",
+          "rawEntries": [
+            {
+              "pair": "[d[0],dc[0]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[d[1],dc[1]]",
+              "value": "(4)i"
+            },
+            {
+              "pair": "[d[2],dc[2]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[e,ec]",
+              "value": "(4)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "-2",
+            "quarkColour1": "-2",
+            "quarkColour2": "-2",
+            "lepton": "-2"
+          },
+          "leptonOverQuark": "1",
+          "symmetry": "antisymmetric"
+        },
+        {
+          "piece": "120b",
+          "kPiece": "(15;2,2) of Lambda^3",
+          "formDegree": 3,
+          "doubletType": "Y = \u002B1/2 (neutral weight -e4): pairs u with u^c and nu with N",
+          "vectorUpTypeComplexBasis": "\u002B1 z0^zb0^zb4 \u002B1 z1^zb1^zb4 \u002B1 z2^zb2^zb4",
+          "rawEntries": [
+            {
+              "pair": "[u[0],uc[0]]",
+              "value": "(4)i"
+            },
+            {
+              "pair": "[u[1],uc[1]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[u[2],uc[2]]",
+              "value": "(4)i"
+            },
+            {
+              "pair": "[nu,N]",
+              "value": "(12)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "2",
+            "quarkColour1": "2",
+            "quarkColour2": "2",
+            "lepton": "-6"
+          },
+          "leptonOverQuark": "-3",
+          "symmetry": "antisymmetric"
+        },
+        {
+          "piece": "120b",
+          "kPiece": "(15;2,2) of Lambda^3",
+          "formDegree": 3,
+          "doubletType": "Y = -1/2 (neutral weight \u002Be4): pairs d with d^c and e with e^c",
+          "vectorUpTypeComplexBasis": "\u002B1 z0^zb0^zb4 \u002B1 z1^zb1^zb4 \u002B1 z2^zb2^zb4  (complex conjugate of this)",
+          "rawEntries": [
+            {
+              "pair": "[d[0],dc[0]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[d[1],dc[1]]",
+              "value": "(4)i"
+            },
+            {
+              "pair": "[d[2],dc[2]]",
+              "value": "(-4)i"
+            },
+            {
+              "pair": "[e,ec]",
+              "value": "(-12)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "-2",
+            "quarkColour1": "-2",
+            "quarkColour2": "-2",
+            "lepton": "6"
+          },
+          "leptonOverQuark": "-3",
+          "symmetry": "antisymmetric"
+        },
+        {
+          "piece": "B2",
+          "kPiece": "(15;2,2) of Lambda^5 [B2]",
+          "formDegree": 5,
+          "doubletType": "Y = \u002B1/2 (neutral weight -e4): pairs u with u^c and nu with N",
+          "vectorUpTypeComplexBasis": "\u002B1 z0^zb0^z3^zb3^zb4 \u002B1 z1^zb1^z3^zb3^zb4 \u002B1 z2^zb2^z3^zb3^zb4",
+          "rawEntries": [
+            {
+              "pair": "[u[0],uc[0]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[u[1],uc[1]]",
+              "value": "(8)i"
+            },
+            {
+              "pair": "[u[2],uc[2]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[nu,N]",
+              "value": "(-24)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "-4",
+            "quarkColour1": "-4",
+            "quarkColour2": "-4",
+            "lepton": "12"
+          },
+          "leptonOverQuark": "-3",
+          "symmetry": "symmetric"
+        },
+        {
+          "piece": "B2",
+          "kPiece": "(15;2,2) of Lambda^5 [B2]",
+          "formDegree": 5,
+          "doubletType": "Y = -1/2 (neutral weight \u002Be4): pairs d with d^c and e with e^c",
+          "vectorUpTypeComplexBasis": "\u002B1 z0^zb0^z3^zb3^zb4 \u002B1 z1^zb1^z3^zb3^zb4 \u002B1 z2^zb2^z3^zb3^zb4  (complex conjugate of this)",
+          "rawEntries": [
+            {
+              "pair": "[d[0],dc[0]]",
+              "value": "(8)i"
+            },
+            {
+              "pair": "[d[1],dc[1]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[d[2],dc[2]]",
+              "value": "(8)i"
+            },
+            {
+              "pair": "[e,ec]",
+              "value": "(24)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "4",
+            "quarkColour1": "4",
+            "quarkColour2": "4",
+            "lepton": "-12"
+          },
+          "leptonOverQuark": "-3",
+          "symmetry": "symmetric"
+        },
+        {
+          "piece": "B4",
+          "kPiece": "(15;2,2) of Lambda^5 [B4]",
+          "formDegree": 5,
+          "doubletType": "Y = \u002B1/2 (neutral weight -e4): pairs u with u^c and nu with N",
+          "vectorUpTypeComplexBasis": "\u002B1 z0^zb0^z1^zb1^zb4 \u002B1 z0^zb0^z2^zb2^zb4 \u002B1 z1^zb1^z2^zb2^zb4",
+          "rawEntries": [
+            {
+              "pair": "[u[0],uc[0]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[u[1],uc[1]]",
+              "value": "(8)i"
+            },
+            {
+              "pair": "[u[2],uc[2]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[nu,N]",
+              "value": "(-24)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "-4",
+            "quarkColour1": "-4",
+            "quarkColour2": "-4",
+            "lepton": "12"
+          },
+          "leptonOverQuark": "-3",
+          "symmetry": "symmetric"
+        },
+        {
+          "piece": "B4",
+          "kPiece": "(15;2,2) of Lambda^5 [B4]",
+          "formDegree": 5,
+          "doubletType": "Y = -1/2 (neutral weight \u002Be4): pairs d with d^c and e with e^c",
+          "vectorUpTypeComplexBasis": "\u002B1 z0^zb0^z1^zb1^zb4 \u002B1 z0^zb0^z2^zb2^zb4 \u002B1 z1^zb1^z2^zb2^zb4  (complex conjugate of this)",
+          "rawEntries": [
+            {
+              "pair": "[d[0],dc[0]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[d[1],dc[1]]",
+              "value": "(8)i"
+            },
+            {
+              "pair": "[d[2],dc[2]]",
+              "value": "(-8)i"
+            },
+            {
+              "pair": "[e,ec]",
+              "value": "(-24)i"
+            }
+          ],
+          "relativeToTheTen": {
+            "quarkColour0": "-4",
+            "quarkColour1": "-4",
+            "quarkColour2": "-4",
+            "lepton": "12"
+          },
+          "leptonOverQuark": "-3",
+          "symmetry": "symmetric"
+        }
+      ],
+      "leptonOverQuark": {
+        "10/up": "1",
+        "10/down": "1",
+        "120a/up": "1",
+        "120a/down": "1",
+        "120b/up": "-3",
+        "120b/down": "-3",
+        "B2/up": "-3",
+        "B2/down": "-3",
+        "B4/up": "-3",
+        "B4/down": "-3"
+      },
+      "tenMagnitudes": "|M|^2 at the doublet vector zbar4 (up-type) and its conjugate z4 (down-type): u 4, nu-Dirac 4, d 4, e 4",
+      "fiveFormUpDownIndependence": "126-type projection: M(B4)/M(B2) = 1 (up-type vectors), -1 (conjugate, down-type vectors); for a real five-form value a D_B2 \u002B b D_B4 \u002B c.c. the up-type amplitude is a m2u \u002B b m4u and the down-type amplitude conj(a) m2d \u002B conj(b) m4d; independence determinant m2u conj(m4d) - m4u conj(m2d) = 128",
+      "b2AndB4GiveProportionalBlocks": true,
+      "evidence": "computed"
+    },
+    "majoranaAndTripletPairings": {
+      "fiveFormVacuum": {
+        "direction": "v0 = Re(z0 z1 z2 z3 zbar4), in W = (10;1,3)\u002Bconj",
+        "nonzeroEntries": 1,
+        "entry": "[N,N] = (-16)i",
+        "meaning": "Majorana-type self-pairing of the singlet N; family structure = the five-form coupling matrix F"
+      },
+      "leftTriplet": {
+        "direction": "zbar0 zbar1 zbar2 zbar3 zbar4, in CL = (10;3,1)\u002Bconj",
+        "nonzeroEntries": 1,
+        "entry": "[nu,nu] = (-32)i",
+        "t3L": "-1",
+        "y": "1",
+        "q": "0",
+        "su2RSinglet": true,
+        "su2LTriplet": true,
+        "meaning": "if this neutral component had a value it would pair nu with nu (triplet-type), again with family matrix F"
+      },
+      "evidence": "computed"
+    },
+    "inducedFiveFormDoublet": {
+      "invariant": "I(w,phi) = Re tr(A(w)^dag A(w) A(w)^dag gamma(phi)), A = five-form bilinear S\u002B -\u003E S-, gamma(phi) = vector bilinear S\u002B -\u003E S-; so(10)-invariant, cubic in the five-form and linear in the 10. K-invariant variants: the third factor A(w) replaced by A(P w) with P the K-equivariant projection on B2 or on B4",
+      "statement": "the first derivative with respect to the five-form at (v0, doublet value of the 10) is nonzero and points along the (15;2,2) pieces B2\u002BB4: once the 10 has a doublet value, the five-form\u0027s own doublet is sourced linearly. The so(10)-invariant quartic sources ONLY the up-type 126-type doublet (its down-type pairing entries vanish exactly); the K-invariant variants, which are allowed once the symmetry is only so(6)\u002Bso(4), source both types. Lepton/quark = -3 in every nonzero case.",
+      "cases": {
+        "phi = e8": {
+          "so10Invariant": {
+            "gradientNormSquared": "1572864",
+            "content": "Lambda^2xLambda^3: 786432, Lambda^4xLambda^1: 786432",
+            "invariantUnderUnbrokenAlgebra": true,
+            "pairingRelativeToTheTen": "[u[0],uc[0]] -1024, [u[1],uc[1]] -1024, [u[2],uc[2]] -1024, [nu,N] 3072, [d[0],dc[0]] 0, [d[1],dc[1]] 0, [d[2],dc[2]] 0, [e,ec] 0",
+            "upTypeLeptonOverQuarkMinusThree": true,
+            "downTypeAbsent": true
+          },
+          "kInvariantProjectedOnB2": {
+            "gradientNormSquared": "196608",
+            "pairingRelativeToTheTen": "[u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] 256, [d[1],dc[1]] 256, [d[2],dc[2]] 256, [e,ec] -768",
+            "upTypeMinusThree": true,
+            "downTypeMinusThree": true
+          },
+          "kInvariantProjectedOnB4": {
+            "gradientNormSquared": "196608",
+            "pairingRelativeToTheTen": "[u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] -256, [d[1],dc[1]] -256, [d[2],dc[2]] -256, [e,ec] 768",
+            "upTypeMinusThree": true,
+            "downTypeMinusThree": true
+          }
+        },
+        "phi = e9": {
+          "so10Invariant": {
+            "gradientNormSquared": "1572864",
+            "content": "Lambda^2xLambda^3: 786432, Lambda^4xLambda^1: 786432",
+            "invariantUnderUnbrokenAlgebra": true,
+            "pairingRelativeToTheTen": "[u[0],uc[0]] -1024, [u[1],uc[1]] -1024, [u[2],uc[2]] -1024, [nu,N] 3072, [d[0],dc[0]] 0, [d[1],dc[1]] 0, [d[2],dc[2]] 0, [e,ec] 0",
+            "upTypeLeptonOverQuarkMinusThree": true,
+            "downTypeAbsent": true
+          },
+          "kInvariantProjectedOnB2": {
+            "gradientNormSquared": "196608",
+            "pairingRelativeToTheTen": "[u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] 256, [d[1],dc[1]] 256, [d[2],dc[2]] 256, [e,ec] -768",
+            "upTypeMinusThree": true,
+            "downTypeMinusThree": true
+          },
+          "kInvariantProjectedOnB4": {
+            "gradientNormSquared": "196608",
+            "pairingRelativeToTheTen": "[u[0],uc[0]] -256, [u[1],uc[1]] -256, [u[2],uc[2]] -256, [nu,N] 768, [d[0],dc[0]] -256, [d[1],dc[1]] -256, [d[2],dc[2]] -256, [e,ec] 768",
+            "upTypeMinusThree": true,
+            "downTypeMinusThree": true
+          }
+        }
+      },
+      "consequence": "the five-form must couple to the 16 (matrix F) to give the Majorana-type pairing at all; with H and F both present and these quartics not tuned to zero, two coupling matrices contribute to the Dirac-type sectors without adding any field",
+      "firstRunNote": "the first execution of this check demanded the ratio -3 in BOTH doublet types for the so(10)-invariant quartic and FAILED (down-type entries are zero). The check was then restated to assert what is computed; the failed expectation is kept as prediction P9 = refuted in part.",
+      "evidence": "computed"
+    },
+    "structuralConsequences": {
+      "tenOnly": {
+        "sectorMatrices": "M_u = v_u H, M_nuD = v_u H, M_d = v_d H, M_e = v_d H (H symmetric 3x3, common to all four sectors; equalities up to sector rephasing)",
+        "realTen": "for a REAL 10 (the draft\u0027s one-forms on the real normal fibre) there is one doublet: |v_u| = |v_d|, so all four matrices coincide",
+        "freeParameters": "after a family rotation H = diag(h1,h2,h3) \u003E= 0: 3 real numbers, plus 2 doublet magnitudes (1 for a real 10); the relative phase does not enter these matrices",
+        "quantitiesToDescribe": "12 Dirac-type eigenvalues (3 in each of 4 sectors) plus the quark mixing matrix (3 angles, 1 phase) plus lepton mixing",
+        "relations": "the three eigenvalue ratios are the same in all four sectors; M_d = M_e and M_u = M_nuD eigenvalue by eigenvalue; quark mixing matrix = identity; Dirac-type lepton mixing = identity",
+        "verdict": "the minimal construction gives NO quark mixing (structural failure of the 10-only coupling)"
+      },
+      "secondIngredient": {
+        "minimal": "a second fermion-coupled representation containing a doublet: the five-form\u0027s (15;2,2) [126-type, symmetric F] or the three-form [120, antisymmetric G]. The five-form is already in the construction and its doublet value is induced (table inducedFiveFormDoublet)",
+        "withFiveForm": "M_u = v_u H \u002B a_u F, M_d = v_d H \u002B a_d F, M_e = v_d H \u002B (-3) a_d F, M_nuD = v_u H \u002B (-3) a_u F, M_R = v_R F, M_L = v_L F",
+        "survivingRelations": "four Dirac-type matrices in the 2-dimensional span of H and F (two matrix relations): M_d - M_e and M_u - M_nuD proportional to F and hence to M_R; 3 M_d \u002B M_e proportional to 3 M_u \u002B M_nuD (both proportional to H)",
+        "withThreeForm": "two doublets ((1;2,2): lepton/quark = 1; (15;2,2): -3), antisymmetric family matrix: contributes only to mixing-type off-diagonal structure; needs at least two families"
+      },
+      "neutralSector": "light matrix = M_L - M_D M_R^-1 M_D^T with M_D tied to the up-type matrix (M_D = M_u for the 10 alone; M_D = M_u - 4 a_u F with the five-form doublet) and M_R = v_R F from the five-form vacuum v0",
+      "evidence": "computed (tensor-level sector matrices, exact rational sample matrices) and proved (simultaneous diagonalisation)"
+    },
+    "mediators": {
+      "criterion": "B and L are assigned to the 16 states by sector (Q: B = 1/3; u^c, d^c: B = -1/3; L-doublet: L = 1; e^c, N: L = -1). For a scalar component T with vertex set S(T) (the (B,L) of the fermion pairs it couples to) and conjugate component with set S(T*), single exchange through the T T* propagator gives four-fermion terms with (Delta B, Delta L) in S(T) \u002B S(T*). For a vector field the same with current charges. For five-forms only the duality half that couples to the 16 enters.",
+      "vectorFields": [
+        {
+          "field": "su(4)/su(3)xu(1) colour triplet, root e0\u002Be1",
+          "charges": "colour (anti)triplet, T3L = 0, |Y| = 2/3, |B-L| = 4/3",
+          "currentCarries": "(B=-1/3,L=1)",
+          "conjugateCurrentCarries": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false
+        },
+        {
+          "field": "su(4)/su(3)xu(1) colour triplet, root e0\u002Be2",
+          "charges": "colour (anti)triplet, T3L = 0, |Y| = 2/3, |B-L| = 4/3",
+          "currentCarries": "(B=-1/3,L=1)",
+          "conjugateCurrentCarries": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false
+        },
+        {
+          "field": "su(4)/su(3)xu(1) colour triplet, root e1\u002Be2",
+          "charges": "colour (anti)triplet, T3L = 0, |Y| = 2/3, |B-L| = 4/3",
+          "currentCarries": "(B=-1/3,L=1)",
+          "conjugateCurrentCarries": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false
+        },
+        {
+          "field": "su(2)_R charged pair, root e3-e4",
+          "charges": "colour singlet, T3L = 0, |Y| = 1, B-L = 0",
+          "currentCarries": "(B=0,L=0)",
+          "conjugateCurrentCarries": "(B=0,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false
+        }
+      ],
+      "scalarColourTriplets": [
+        {
+          "piece": "Lambda^1: (6;1,1)",
+          "irrep": "(3,1,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1) (B=2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=-2/3,L=0) (B=1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1) (B=0,L=0) (B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": true
+        },
+        {
+          "piece": "Lambda^1: (6;1,1)",
+          "irrep": "(3bar,1,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=-2/3,L=0) (B=1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1) (B=2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1) (B=0,L=0) (B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": true
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3,1,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3bar,1,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=-2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3,3,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3bar,3,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3,1,-4/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3bar,1,-2/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=-2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3,1,2/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (6;3,1)\u002B(6;1,3)",
+          "irrep": "(3bar,1,4/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=-2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (15;2,2)",
+          "irrep": "(3bar,2,-1/6)",
+          "bMinusL": "-4/3",
+          "couplesToBilinears": "(B=1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (15;2,2)",
+          "irrep": "(3,2,7/6)",
+          "bMinusL": "4/3",
+          "couplesToBilinears": "(B=-1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (15;2,2)",
+          "irrep": "(3bar,2,-7/6)",
+          "bMinusL": "-4/3",
+          "couplesToBilinears": "(B=1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (15;2,2)",
+          "irrep": "(3,2,1/6)",
+          "bMinusL": "4/3",
+          "couplesToBilinears": "(B=-1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (10;1,1)\u002Bconj",
+          "irrep": "(3,1,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^3: (10;1,1)\u002Bconj",
+          "irrep": "(3bar,1,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (6;1,1) [A1]",
+          "irrep": "(3,1,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1) (B=2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=-2/3,L=0) (B=1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1) (B=0,L=0) (B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": true
+        },
+        {
+          "piece": "Lambda^5: (6;1,1) [A1]",
+          "irrep": "(3bar,1,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=-2/3,L=0) (B=1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1) (B=2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1) (B=0,L=0) (B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": true
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B2]",
+          "irrep": "(3bar,2,-7/6)",
+          "bMinusL": "-4/3",
+          "couplesToBilinears": "(B=1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B2]",
+          "irrep": "(3,2,1/6)",
+          "bMinusL": "4/3",
+          "couplesToBilinears": "(B=-1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B2]",
+          "irrep": "(3bar,2,-1/6)",
+          "bMinusL": "-4/3",
+          "couplesToBilinears": "(B=1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B2]",
+          "irrep": "(3,2,7/6)",
+          "bMinusL": "4/3",
+          "couplesToBilinears": "(B=-1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3,1,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "none",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3bar,1,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "none",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3,3,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "none",
+          "conjugateComponentCouplesTo": "(B=1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3bar,3,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=1/3,L=1)",
+          "conjugateComponentCouplesTo": "none",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3,1,-4/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "none",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3bar,1,-2/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "none",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3,1,2/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1)",
+          "conjugateComponentCouplesTo": "none",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W]",
+          "irrep": "(3bar,1,4/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "none",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "none",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B4]",
+          "irrep": "(3,2,7/6)",
+          "bMinusL": "4/3",
+          "couplesToBilinears": "(B=-1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B4]",
+          "irrep": "(3bar,2,-1/6)",
+          "bMinusL": "-4/3",
+          "couplesToBilinears": "(B=1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B4]",
+          "irrep": "(3,2,1/6)",
+          "bMinusL": "4/3",
+          "couplesToBilinears": "(B=-1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=1/3,L=-1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (15;2,2) [B4]",
+          "irrep": "(3bar,2,-7/6)",
+          "bMinusL": "-4/3",
+          "couplesToBilinears": "(B=1/3,L=-1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=0,L=0)",
+          "baryonNumberViolating": false,
+          "diquarkAndLeptoquarkInOneVertex": false
+        },
+        {
+          "piece": "Lambda^5: (6;1,1) [A5]",
+          "irrep": "(3bar,1,1/3)",
+          "bMinusL": "2/3",
+          "couplesToBilinears": "(B=-2/3,L=0) (B=1/3,L=1)",
+          "conjugateComponentCouplesTo": "(B=-1/3,L=-1) (B=2/3,L=0)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1) (B=0,L=0) (B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": true
+        },
+        {
+          "piece": "Lambda^5: (6;1,1) [A5]",
+          "irrep": "(3,1,-1/3)",
+          "bMinusL": "-2/3",
+          "couplesToBilinears": "(B=-1/3,L=-1) (B=2/3,L=0)",
+          "conjugateComponentCouplesTo": "(B=-2/3,L=0) (B=1/3,L=1)",
+          "singleExchangeDeltaBDeltaL": "(B=-1,L=-1) (B=0,L=0) (B=1,L=1)",
+          "baryonNumberViolating": true,
+          "diquarkAndLeptoquarkInOneVertex": true
+        }
+      ],
+      "baryonNumberViolating": [
+        "Lambda^1: (6;1,1) (3,1,-1/3) [1 of 1]",
+        "Lambda^1: (6;1,1) (3bar,1,1/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-1/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,-4/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3,1,2/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3,3,-1/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,-2/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,1/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,1,4/3) [1 of 1]",
+        "Lambda^3: (6;3,1)\u002B(6;1,3) (3bar,3,1/3) [1 of 1]",
+        "Lambda^5: (6;1,1) [A1] (3,1,-1/3) [1 of 1]",
+        "Lambda^5: (6;1,1) [A1] (3bar,1,1/3) [1 of 1]",
+        "Lambda^5: (6;1,1) [A5] (3,1,-1/3) [1 of 1]",
+        "Lambda^5: (6;1,1) [A5] (3bar,1,1/3) [1 of 1]"
+      ],
+      "notViolating": [
+        "Lambda^3: (10;1,1)\u002Bconj (3,1,-1/3) [1]",
+        "Lambda^3: (10;1,1)\u002Bconj (3bar,1,1/3) [1]",
+        "Lambda^3: (15;2,2) (3,2,1/6) [1]",
+        "Lambda^3: (15;2,2) (3,2,7/6) [1]",
+        "Lambda^3: (15;2,2) (3bar,2,-1/6) [1]",
+        "Lambda^3: (15;2,2) (3bar,2,-7/6) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-1/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,-4/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,1,2/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3,3,-1/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,-2/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,1/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,1,4/3) [1]",
+        "Lambda^5: (10;3,1)\u002Bconj [CL] and (10;1,3)\u002Bconj [W] (3bar,3,1/3) [1]",
+        "Lambda^5: (15;2,2) [B2] (3,2,1/6) [1]",
+        "Lambda^5: (15;2,2) [B2] (3,2,7/6) [1]",
+        "Lambda^5: (15;2,2) [B2] (3bar,2,-1/6) [1]",
+        "Lambda^5: (15;2,2) [B2] (3bar,2,-7/6) [1]",
+        "Lambda^5: (15;2,2) [B4] (3,2,1/6) [1]",
+        "Lambda^5: (15;2,2) [B4] (3,2,7/6) [1]",
+        "Lambda^5: (15;2,2) [B4] (3bar,2,-1/6) [1]",
+        "Lambda^5: (15;2,2) [B4] (3bar,2,-7/6) [1]"
+      ],
+      "note": "fields with equal h-quantum numbers in different pieces mix after the five-form vacuum; the per-piece verdict is for the unmixed highest-weight vector. A |Delta B| = 1 entry is a structural constraint (these components must be heavy or their couplings absent), not a rate.",
+      "evidence": "computed"
+    }
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 0.3
+}

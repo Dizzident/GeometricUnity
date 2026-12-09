@@ -1,0 +1,50 @@
+Recorded 2026-12-09 before any phase644 code was written, compiled or run. Hand reasoning only, after reading the
+STUDY.md files and sources of phase636, phase637, phase640, phase641.
+"derivable" = expected with high confidence from standard structure; "guess" = lower confidence.
+
+Notation: member E = Re tr(Gamma_T theta theta F), algebra spin(1,3)+spin(6,4), frame in degree 1 (phase637);
+member Om = Re(-i tr(Omega theta theta F)), algebra spin(7,7), frame in degree 1 + 11, dual-frame background;
+S_Y = -1/4 det(e) g g M_ad(phi)(F^B, F^B), S_phi = (f^2/8) det(e) g tr(M^-1 DM M^-1 DM), g^{mu nu} built from the
+tangent frame. Residue convention of phase640: positive = healthy.
+
+P1 (derivable): member E contains neither the internal connection B nor the 40 normal frame components at ANY
+   order (blade-count argument: tr(Gamma_T e_a e_b f_J) needs J = the complementary tangent pair). So the joined
+   quadratic action around e = delta, omega = B = 0, phi = base point is exactly block diagonal:
+   (omega, tangent frame) + (B, coset). Cross entries of the joined symbol: 0.
+P2 (derivable): joined member-E system: residue (44,0) = (2 + 42, 0) at the null cone, (72,0) at the massive
+   shell xi^2 = f^2, no non-simple roots; the 6 + 45 linearised gauge vectors and the 4 linearised diffeomorphism
+   vectors are in the kernel at every covector. Total 116 modes of one sign, provided the sign of the S_G
+   coefficient is chosen so that the transverse-traceless part has the sign of a healthy scalar.
+P3 (derivable): the joined Lagrangian density is exactly invariant at sampled rational jets under finite local
+   Lorentz rotations of the frame, finite local internal transformations including non-compact ones (phi
+   transforming), and coordinate changes including second derivatives of the map (as a density). With the form
+   frozen the internal check fails (teeth).
+P4 (derivable): no tadpoles: S_Y + S_phi is homogeneous of degree 2 in (F, DM), so its first variation and its
+   mixed frame-gauge second variation vanish at the background; the stress tensor vanishes there.
+P5 (derivable): stress tensor from the frame response equals -M_ad(F_ma, F_n^a) + 1/4 eta M_ad(F,F)
+   + (f^2/4) tr(P_m P_n) - eta L_phi; symmetric at every jet; the curvature-squared part is traceless, the
+   coset part is not; the linearised divergence equals E_A . F + E_pi . V identically (so it vanishes on the
+   linearised field equations).
+P6 (derivable): T_00 as a quadratic form on (6 x 45 field-strength components) + (4 x 24 coset covariant
+   derivative components): dressed inertia (366,0,0) = (270,0,0) + (96,0,0); with the undressed invariant form on
+   the field strengths: (126,144,0).
+P7 (derivable): Lorentz algebra so(1,3): the invariant symmetric forms on the adjoint are 2-dimensional and every
+   non-zero member has inertia (3,3); a curvature-squared term for omega as an independent connection has null
+   residue {6,6} for both basis forms. No positive Lorentz-invariant choice exists.
+P8 (derivable from blade counting; the mode count is a guess): member Om: the internal components B^{ij} couple
+   only to degree-11 frame components of blade type (3 tangent + 8 normal axes), 720 components, through
+   eps^{mu nu rho sigma} H^{ij}_{mu nu} d_rho B^{ij}_sigma (a BF-type term). In pure S_G the constraint has rank
+   3 per internal generator (135 in all) at a generic covector. After adding S_Y, B has a kinetic term but those
+   frame components now act as multipliers forcing the linearised field strength of B to vanish: the 42 massless
+   and 72 massive vector modes are NOT present. Guess for what is left of the gauge/coset sector: 24 massless
+   scalars of healthy sign on the null cone (gauge-invariant combination of the pure-gauge part of B and the
+   coset field), no massive shell. So the join is blocked for member Om unless those frame components are
+   removed, which reduces the invariance to the member-E algebra.
+P9 (derivable): at quadratic order the 40 mixed generators remain symmetries of the joined member-Om action
+   (they do not move B or phi at linear order), but S_Y built from the internal block alone is not invariant
+   under them beyond that order (witness: delta of the internal block of the curvature is non-zero).
+P10 (derivable): the sign of member Om must be flipped relative to member E for gravity to have the healthy sign
+   in the joined convention (phase637: residues (2,0) vs (0,2)).
+P11 (derivable, controls): Einstein-Maxwell through the same code: block diagonal, (2,0)+(2,0) on the null cone
+   i.e. (4,0); stress tensor symmetric, conserved, traceless; T_00 inertia (6,0,0); wrong-sign abelian field
+   (0,6,0) and null residue (2,2).

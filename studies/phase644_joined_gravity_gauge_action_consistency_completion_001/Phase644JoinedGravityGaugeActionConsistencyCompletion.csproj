@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../phase632_shiab_full_two_form_domain_uniqueness_audit_001/Core.cs" Link="Phase632Core.cs" />
+    <Compile Include="../phase633_draft_standard_model_group_intersection_audit_001/Exact.cs" Link="Phase633Exact.cs" />
+    <Compile Include="../phase635_effective_chirality_coupling_classification_audit_001/Clifford.cs" Link="Phase635Clifford.cs" />
+    <Compile Include="../phase636_indefinite_form_quadratic_action_inertia_audit_001/Engine.cs" Link="Phase636Engine.cs" />
+    <Compile Include="../phase636_indefinite_form_quadratic_action_inertia_audit_001/Exact.cs" Link="Phase636Exact.cs" />
+    <Compile Include="../phase637_frame_dependent_first_order_action_completion_001/Alg.cs" Link="Phase637Alg.cs" />
+    <Compile Include="../phase637_frame_dependent_first_order_action_completion_001/Jets.cs" Link="Phase637Jets.cs" />
+    <Compile Include="../phase637_frame_dependent_first_order_action_completion_001/Model.cs" Link="Phase637Model.cs" />
+    <Compile Include="../phase637_frame_dependent_first_order_action_completion_001/Family.cs" Link="Phase637Family.cs" />
+    <Compile Include="../phase638_four_dimensional_chiral_content_completion_search_001/Kinetic.cs" Link="Phase638Kinetic.cs" />
+    <Compile Include="../phase639_complex_structure_order_parameter_completion_search_001/Common.cs" Link="Phase639Common.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/Core.cs" Link="Phase640Core.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/Gauge.cs" Link="Phase640Gauge.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/Model.cs" Link="Phase640Model.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/PartFermion.cs" Link="Phase640PartFermion.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/PartGroup.cs" Link="Phase640PartGroup.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/PartLorentz.cs" Link="Phase640PartLorentz.cs" />
+  </ItemGroup>
+</Project>

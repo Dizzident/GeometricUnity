@@ -30067,3 +30067,48 @@ dressed internal gauge and fermion sector (640), and the symmetry-breaking
 vacuum (641). They are not yet one theory, the construction has free couplings
 and new fields, and nothing selects three families or breaks the electroweak
 algebra. No prediction follows yet.
+
+### Completion studies, third round: Phases 642-644 (2026-12-09)
+
+Our constructions, not the author's theory.
+
+Phase642, frame independence: EXACT DICHOTOMY. If the identification of the
+normal fibre with symmetric tensors of the tangent space enters the action, the
+surviving symmetry is the diagonal Lorentz algebra only and there is no room for
+the internal symmetry algebra; if it does not, the internal algebra is
+Lorentz-inert. The draft's gauge setup is of the second kind, its distinguished
+background connection is of the first kind, and the text states the theory has
+no internal symmetry; it does not reconcile these. Our completion uses only the
+tangent/normal split and is Lorentz-invariant for an abstract normal bundle. The
+cost: the link between the internal space and the space of metrics is then
+kinematic only. The verdict on the draft's own derivation of the internal
+symmetry group is an inference from exact results.
+
+Phase644, joined action: WORKS for the reduced-invariance member. One action
+with first-order gravity, the dressed internal gauge sector and the coset field
+is invariant, has flat space as a solution, decouples at quadratic order, and
+has 116 on-shell modes of one sign. The energy density has exact inertia
+(270,0,0) plus (96,0,0); undressed it is (126,144,0), the ghost problem seen as
+negative energy. Gravity must stay first order (no positive invariant form on
+the Lorentz algebra; proved). NEGATIVE: the fully spin(7,7)-invariant member
+cannot be joined. Quadratic level plus one cubic vertex.
+
+Phase643, electroweak order parameter: a charge-preserving vacuum is stable for
+explicit potentials. Exact lepton-to-quark coefficient ratios: 1 for the vector
+and -3 for the adjoint-type doublets. NEGATIVE for the minimal construction: the
+vector alone gives proportional up-type and down-type matrices and therefore no
+quark mixing; a second matrix is needed and the five-form supplies one. Several
+colour-triplet scalars change baryon number by one unit in single exchange; the
+broken vector fields do not. Structural relations only; no physical claim.
+
+Standing of the completion (main session): a classically consistent,
+positive-energy core now exists at quadratic level: first-order gravity plus a
+non-compact internal gauge theory with a coset-dressed form, a symmetry-breaking
+vacuum with the right unbroken algebra, and an electroweak vacuum. It is a
+conventional gravity-plus-unified-gauge construction using the draft's dimension
+count and groups. Most of the draft's distinctive apparatus has no role in it:
+almost all of the large unitary algebra, the spin-3/2 field, the contraction
+operator, and the dynamical link to the space of metrics. The family number, the
+tangent/normal split, the positive reference element and seven or more
+coefficients are put in by hand. No prediction follows: every relation obtained
+is a standard one for constructions of this type.

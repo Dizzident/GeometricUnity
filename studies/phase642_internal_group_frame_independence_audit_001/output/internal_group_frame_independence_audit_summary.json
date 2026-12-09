@@ -1,0 +1,183 @@
+{
+  "phaseId": "phase642-internal-group-frame-independence-audit",
+  "terminalStatus": "audit-complete-draft-gauge-group-is-formally-frame-independent-but-its-distinguished-connection-is-soldered-and-our-completion-uses-only-the-tangent-normal-split",
+  "checksPassed": 20,
+  "checksTotal": 20,
+  "checks": [
+    {
+      "checkId": "control/sym2-of-R11",
+      "passed": true,
+      "detail": "Sym^2(R^(1,1)): trace-reversed form inertia (1,1,1) (degenerate, as expected in two dimensions); Frobenius form (2,1,0); induced so(1,1) has dimension 1 inside so(2,1) (dim 3); its centraliser there has dimension 1 (a non-zero element of a rank-one algebra centralises only its own line); soldering stabiliser in so(1,1)\u002Bso(2,1): 1"
+    },
+    {
+      "checkId": "control/sym2-of-R3",
+      "passed": true,
+      "detail": "Sym^2(R^3), trace-reversed form inertia (5,1,0); induced so(3) dim 3; commutant in gl(6): 2 (Schur: 1 \u002B 5, two distinct real-type irreducibles); centraliser in so(5,1): 0 (the commutant is symmetric for the form, its skew part is zero); so(5,1) under so(3): spin 1: 3, spin 2: 5, spin 3: 7 dimensions (15 = 3\u002B5\u002B7), no invariants; soldering stabiliser in so(3)\u002Bso(5,1): 3; trace-line stabiliser: 13 = so(3)\u002Bso(5)"
+    },
+    {
+      "checkId": "induced/form-preserving-subalgebra-of-gl4",
+      "passed": true,
+      "detail": "N = Sym^2(T*) with the trace-reversed form has inertia (6,4,0). gl(4,R) -\u003E gl(N), iota(L)h = -(L^T h \u002B h L), is injective (rank 16). Elements whose image lies in so(N): dimension 6, equal to so(1,3). Preserving the form up to scale: 7 (the dilation acts as -2 on N). At a fixed fibre point no element of gl(4) outside so(1,3) preserves the (6,4) form"
+    },
+    {
+      "checkId": "induced/lorentz-embedding",
+      "passed": true,
+      "detail": "iota: so(1,3) -\u003E so(N) = so(6,4) (dim 45) is an injective Lie-algebra homomorphism; the image has dimension 6"
+    },
+    {
+      "checkId": "induced/compact-and-non-compact-parts",
+      "passed": true,
+      "detail": "observer Cartan involution sigma_u (M_u = G sigma_u positive, (10,0,0)); dim k_u = 21, dim p_u = 24; iota(so(1,3)) = 3 (rotations, in k_u, tr X^2 \u003C 0) \u002B 3 (boosts, in p_u, tr X^2 \u003E 0): tr X^2 = 12,12,12,-12,-12,-12"
+    },
+    {
+      "checkId": "control/phase640-coset-tangent-decomposition",
+      "passed": true,
+      "detail": "p_u under so(3)_u: spin 0: 1, spin 1: 6, spin 2: 10, spin 3: 7 dimensions = 1\u002B3\u002B3\u002B5\u002B5\u002B7 (phase640 reproduced through this phase\u0027s code); k_u: spin 0: 0, spin 1: 9, spin 2: 5, spin 3: 7"
+    },
+    {
+      "checkId": "induced/centraliser-in-so64-is-zero",
+      "passed": true,
+      "detail": "centraliser of iota(so(1,3)) in so(6,4): dimension 0. Commutant in gl(10): dimension 2, spanned by the identity and the trace projector n (x) tau (P^2 = 4P), so it contains no complex structure. so(6,4) under the induced algebra: Casimir -4: 6, -8: 9, -16: 30, 0: 0 (45 = 6\u002B9\u002B30, no invariant). A 12-dimensional internal algebra commuting with the induced Lorentz action cannot exist: there is no room for even one generator"
+    },
+    {
+      "checkId": "stabiliser/soldering-is-diagonal-lorentz-only",
+      "passed": true,
+      "detail": "stabiliser of the soldering tensor sigma in so(1,3)\u002Bso(6,4) (51 generators): dimension 6; every element is (L, iota(L)) (the diagonal so(1,3)); purely internal elements (0,Y) fixing sigma: 0; purely tangent elements (L,0): 0. If sigma enters the action, no internal gauge symmetry is left"
+    },
+    {
+      "checkId": "stabiliser/forms-alone-keep-everything",
+      "passed": true,
+      "detail": "in gl(4)\u002Bgl(10) (116 generators): stabiliser of the two forms alone: 51 = so(1,3)\u002Bso(6,4), 6\u002B45 (the fibre metric used only as a (6,4) form leaves both algebras intact and independent); of sigma alone: 16 (the graph of gl(4)); of sigma and the forms: 6"
+    },
+    {
+      "checkId": "stabiliser/trace-line",
+      "passed": true,
+      "detail": "trace vector n = g: \u003Cn,n\u003E = -4 (negative), orthogonal complement inertia (6,3,0); the induced Lorentz action is trivial on n. Stabiliser of the line (Lorentz acting trivially on it) in so(1,3)\u002Bso(6,4): 42 = so(1,3)\u002Bso(6,3), 6\u002B36. Using only the trace part of the soldering gives the same algebra (42); using only the traceless part already cuts to the diagonal (6)"
+    },
+    {
+      "checkId": "control/teeth-non-isometric-soldering",
+      "passed": true,
+      "detail": "a soldering precomposed with a non-isometric map (h_00 rescaled by 2) has stabiliser 3 \u003C 6 in so(1,3)\u002Bso(6,4): the stabiliser routine does return smaller answers when the tensor is less symmetric"
+    },
+    {
+      "checkId": "standard-model-algebra/no-invariant-vector",
+      "passed": true,
+      "detail": "abstract R^(6,4): k = so(6)\u002Bso(4) (dim 21); the algebra {X in k: [X,J]=0, tr(JX)=0} has dimension 12, derived algebra 11 (8\u002B3), centre 1 (phase633/639 reproduced). It fixes 0 vectors of the 10 (k fixes 0). An algebra with no invariant vector cannot lie in the stabiliser of any non-null line, whatever the position of the line"
+    },
+    {
+      "checkId": "trace-line-reading/what-survives",
+      "passed": true,
+      "detail": "negative line inside the reference negative 4-plane: stabiliser so(6,3) (dim 36, complement (6,3,0)); compact part so(6)\u002Bso(3) (dim 18); intersection with the 12-dim algebra: 9 with derived algebra 8 (su(3) plus one abelian generator: the su(2) factor does not survive). Positive line: so(5,4) (dim 36, complement (5,4,0)), compact part 16, intersection 7. Negative line tilted out of the reference 4-plane by a rational boost: intersection 4"
+    },
+    {
+      "checkId": "dichotomy/centraliser-of-lorentz-in-so77",
+      "passed": true,
+      "detail": "R^(7,7) = T \u002B N, so(7,7) of dimension 91. Centraliser of the Lorentz algebra acting on T only: 45, equal to the internal so(6,4) block. Centraliser of the Lorentz algebra acting diagonally on T \u002B Sym^2(T*): 0. In the soldered reading no generator of so(7,7) is Lorentz-inert: the 45 \u0027internal\u0027 generators are Lorentz tensors (6\u002B9\u002B30), not internal symmetries"
+    },
+    {
+      "checkId": "completion/phase637-frame-uses-only-the-split",
+      "passed": true,
+      "detail": "frame theta = dx^a (x) e_a (tangent components only): stabiliser in so(1,3)_X \u002B so(7,7) (97 generators) has dimension 51 = diagonal so(1,3) \u002B so(6,4); all 45 internal generators fix it. Tangent projector (equivalently the tangent or normal volume element used in phase637): stabiliser in so(7,7) is 51 = so(1,3)\u002Bso(6,4). No soldering tensor is involved"
+    },
+    {
+      "checkId": "completion/phase640-coset-field",
+      "passed": true,
+      "detail": "coset form M_u on N: stabiliser in so(1,3)\u002Bso(6,4) when the frame Lorentz algebra does not act on N: 27 = so(1,3) \u002B k (6\u002B21), all six Lorentz generators unbroken. With the soldering tensor also present: 3 (= so(3)_u; inside the induced Lorentz algebra alone: 3): all three boosts broken. With only the trace line present: 24 = so(1,3) \u002B so(6)\u002Bso(3) (6\u002B18): Lorentz unbroken, compact part reduced"
+    },
+    {
+      "checkId": "completion/phase641-five-form-on-abstract-fibre",
+      "passed": true,
+      "detail": "v0 = Re(Omega_J) on an abstract R^(6,4) (16 monomials): stabiliser in so(6,4): 24 (commutes with J: su(3,2)); in k = so(6)\u002Bso(4): 12, equal to the 12-dim algebra. Its definition uses J and the form on the fibre, nothing from T. Together with the frame and the coset form the stabiliser in so(1,3)_X \u002B so(7,7) is so(1,3) \u002B this 12-dim algebra (6\u002B12 = 18)"
+    },
+    {
+      "checkId": "soldered-reading/lorentz-invariant-five-forms",
+      "passed": true,
+      "detail": "five-forms on N = Sym^2(T*) invariant under the induced so(1,3): dimension 2; stabiliser dimensions in so(6,4) of the two basis elements and of one combination: 6,6,6. None can be of the Re(Omega_J) type: its stabiliser commutes with J, and the commutant of the induced Lorentz algebra contains no complex structure (check induced/centraliser-in-so64-is-zero). In the soldered reading every phase641-type order parameter breaks Lorentz invariance"
+    },
+    {
+      "checkId": "draft-geometry/fibre-curvature-is-the-induced-lorentz-algebra",
+      "passed": true,
+      "detail": "fibre of Y over X = GL(4)/O(1,3) at the point g: [p,p] (p = g-symmetric matrices) spans so(1,3) (rank 6) and acts on p = Sym^2(T*) exactly through iota. The curvature of the invariant fibre metric therefore takes values in iota(so(1,3)) inside so(6,4), whose centraliser there is 0: no constant so(6,4) rotation commutes with the fibre part of the distinguished connection"
+    },
+    {
+      "checkId": "draft-geometry/section-second-fundamental-form-is-the-soldering",
+      "passed": true,
+      "detail": "reading A (horizontal metric at the point h is h itself), flat base: the T-N block of the Levi-Civita connection along the section is II = -(1/2) G^-1 sigma (the inverse soldering). Its stabiliser in so(1,3)\u002Bso(6,4) is 6 (the diagonal); centraliser in so(7,7) of the four coefficients X_m: 0; they generate a Lie algebra of dimension 91 (intersection with the so(1,3)\u002Bso(6,4) block: 51; contains all of the internal so(6,4): True) with centraliser 0. The commutators [X_m,X_n] (the curvature of the pulled-back connection for constant coefficients) have rank 6 and lie in the so(1,3)\u002Bso(6,4) block: True"
+    }
+  ],
+  "predictionsHeld": 9,
+  "predictionsTotal": 9,
+  "tables": {
+    "dichotomyStatement": {
+      "solderingUsed": "symmetry of the pair (frame, fibre) is the diagonal so(1,3) only (dimension 6); internal algebra commuting with Lorentz has dimension 0; no room for a 12-dimensional internal gauge algebra; any coset or five-form order parameter breaks boosts",
+      "solderingNotUsed": "symmetry is so(1,3) \u002B so(6,4) (dimension 51) with the internal factor Lorentz-inert; the coset form and the five-form are Lorentz scalars; the phase640 mechanism is Lorentz-safe",
+      "traceLineOnly": "symmetry is so(1,3) \u002B so(6,3) (dimension 42); Lorentz-safe; compact part so(6)\u002Bso(3); the 12-dimensional algebra is cut to 9 (su(3) plus one abelian generator)"
+    },
+    "stabilisers": {
+      "ambientAlgebra": "so(1,3)\u002Bso(6,4), dimension 51",
+      "solderingTensor": 6,
+      "solderingTensorInternalPart": 0,
+      "formsAlone": 51,
+      "traceLine": 42,
+      "tracePartOfSoldering": 42,
+      "tracelessPartOfSoldering": 6,
+      "solderingInGl4PlusGl10": 16,
+      "nonIsometricSolderingTeeth": 3,
+      "traceVectorNorm": "-4",
+      "traceComplementInertia": "(6,3,0)"
+    },
+    "centraliser": {
+      "centraliserOfInducedLorentzInSo64": 0,
+      "commutantInGl10": 2,
+      "invariantComplexStructureExists": false,
+      "adjointCasimirMinus4": 6,
+      "adjointCasimirMinus8": 9,
+      "adjointCasimirMinus16": 30,
+      "standardModelAlgebraDimension": 12,
+      "standardModelAlgebraFits": false
+    },
+    "traceLineReading": {
+      "standardModelAlgebraDimension": 12,
+      "standardModelInvariantVectors": 0,
+      "negativeLine": {
+        "stabiliser": "so(6,3)",
+        "stabiliserDimension": 36,
+        "compactPartDimension": 18,
+        "standardModelIntersection": 9,
+        "standardModelIntersectionDerived": 8
+      },
+      "positiveLine": {
+        "stabiliser": "so(5,4)",
+        "stabiliserDimension": 36,
+        "compactPartDimension": 16,
+        "standardModelIntersection": 7
+      },
+      "tiltedNegativeLine": {
+        "stabiliserDimension": 36,
+        "standardModelIntersection": 4
+      },
+      "cosetWithNegativeLineFixed": "SO(6,3)/S(O(6)xO(3)), dimension 36-18 = 18"
+    },
+    "completionStructures": [
+      {
+        "phase": "phase637",
+        "structure": "frame theta in degree 1 (tangent components), tangent/normal volume elements",
+        "usesSoldering": false,
+        "stabiliser": "diagonal so(1,3) \u002B so(6,4), dimension 51"
+      },
+      {
+        "phase": "phase640",
+        "structure": "coset form M on the normal fibre",
+        "usesSoldering": false,
+        "stabiliser": "so(1,3) \u002B so(6)\u002Bso(4), dimension 27"
+      },
+      {
+        "phase": "phase641",
+        "structure": "five-form Re(Omega_J) on the normal fibre",
+        "usesSoldering": false,
+        "stabiliser": "with M: so(1,3) \u002B 12-dimensional algebra, dimension 18"
+      }
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0
+}
