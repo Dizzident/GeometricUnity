@@ -75,7 +75,7 @@ async function runSourcePreparation({ input, output, preflightResult, preparatio
   const driver = createSourcePreparationDriver(preflightResult, preparationPolicy, preparationLimits, admitStage);
   try { checkSetup(); } catch (error) { driver.abort(); throw error; }
   let pending = Buffer.alloc(0), received = 0, emitted = 0, sequence = 0, validated = 0, prepared = 0, eventIndex = 0;
-  let begun = false, frozenCatalog = false, awaitingCheckpoint = false, completion = null, failure = null, menusMatched = 0, acceptedMenu = null;
+  let begun = false, frozenCatalog = false, awaitingCheckpoint = false, completion = null, failure = null, menusMatched = 0, acceptedMenu = null, geometryChecks = 0;
   let signalFailure; const failureSignal = new Promise(resolve => { signalFailure = resolve; });
   function fail(error) { failure ??= error; driver.abort(); signalFailure(); }
   const onError = error => { fail(error); input.destroy(); output.destroy(); };
@@ -88,12 +88,12 @@ async function runSourcePreparation({ input, output, preflightResult, preparatio
     need(!failure && admitted.health()?.failed === false, "healthy authenticated configuration and transport");
     const status = driver.snapshot();
     need(!status.failed && status.acceptedEvents === eventIndex && status.producerTemplatesMatched === prepared &&
-      status.producerProfileMatched === begun && status.menusMatched === menusMatched, "healthy synchronized private preparation driver");
+      status.producerProfileMatched === begun && status.menusMatched === menusMatched && status.geometryChecks === geometryChecks, "healthy synchronized private preparation driver");
     return status;
   }
   function completed() {
     const status = healthy();
-    need(begun && frozenCatalog && validated === 705 && prepared === 705 && menusMatched === 3 && acceptedMenu === null && eventIndex === 707 && !awaitingCheckpoint && status.completed &&
+    need(begun && frozenCatalog && validated === 705 && prepared === 705 && menusMatched === 3 && geometryChecks === 709 && acceptedMenu === null && eventIndex === 707 && !awaitingCheckpoint && status.completed &&
       status.pendingContextId === null && status.retainedActivePoints === 0 && status.retainedInputReaders === 0, "complete healthy source traversal before finish");
   }
   async function reply(request, requestSha256, report) {
@@ -155,18 +155,22 @@ async function runSourcePreparation({ input, output, preflightResult, preparatio
             report = driver.prepareNext({ contextId: template.id, graphPath: template.graphPath,
               metadataPath: event.kind === "background" ? template.pointCheckpoint?.relativePath : template.metadataPath, marks: template.marks }, template);
             prepared++; awaitingCheckpoint = true; acceptedMenu = null;
+          } else if (request.operation === "geometry") {
+            const payload = fields(request.payload, ["contextId", "metadataPath", "metadata"]);
+            need(payload.contextId === event.contextId, "exact pending geometry context");
+            report = driver.validateGeometry(payload.contextId, payload.metadataPath, payload.metadata); geometryChecks++;
           } else {
             need(request.operation === "checkpoint", "checkpoint required after prepared context");
             report = driver.acceptCheckpoint(request.payload); awaitingCheckpoint = false; eventIndex++;
           }
         } else {
-          need(sequence === 2122 && request.operation === "finish" && request.payload === null, "one terminal source traversal request"); completed();
+          need(sequence === 2831 && request.operation === "finish" && request.payload === null, "one terminal source traversal request"); completed();
           completion = { request, requestSha256, report: { contexts: 705, checkpoints: 707, scientificExecutionAuthorized: false } };
         }
         healthy(); if (completion === null) await reply(request, requestSha256, report); sequence++;
       }
     }
-    need(!failure && pending.length === 0 && completion !== null && sequence === 2123, "complete requests and clean EOF before final acknowledgement");
+    need(!failure && pending.length === 0 && completion !== null && sequence === 2832, "complete requests and clean EOF before final acknowledgement");
     completed(); await reply(completion.request, completion.requestSha256, completion.report);
     output.end(); await Promise.race([outputDone, failureSignal]); completed();
     return Object.freeze({ requests: sequence, inputBytes: received, outputBytes: emitted, snapshotUsage: Object.freeze({ ...usage }),

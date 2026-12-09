@@ -14,8 +14,11 @@ static partial class Program
  }
  sealed class SourceAckRequests(AckReplies replies):MemoryStream
  {
-  public int Frames,Events,DiagnosticMenus,LastSequence=-1,MaximumFrameBytes;public long RequestBytes;public bool Closed,TrailingFinish;
+  public int Frames,Events,DiagnosticMenus,GeometryFrames,LastSequence=-1,MaximumFrameBytes;public long RequestBytes;public bool Closed,TrailingFinish;
+  public TaskCompletionSource<bool>? GeometryGate;
   public Func<string,string,string>? Change;public Action<string>? OnWrite;
+  // MANUFACTURED peer schedule; default is the empty schedule (no operations).
+  public Func<string,object>? Schedule;
   public override ValueTask WriteAsync(ReadOnlyMemory<byte> bytes,CancellationToken token=default)
   {
    token.ThrowIfCancellationRequested();Need(!Closed,"request stream still open");using var document=JsonDocument.Parse(bytes);var root=document.RootElement;
@@ -32,7 +35,18 @@ static partial class Program
     DiagnosticMenus++;report=new{contextId="diagnostic/"+diagnostic,scientificExecutionAuthorized=false};
    }
    else if(operation=="prepare")report=new{contextId=payload.GetProperty("id").GetString(),leaves=payload.GetProperty("leaves").EnumerateArray().Select(leaf=>new{
-    id=leaf.GetProperty("id").GetString(),degree=leaf.GetProperty("degree").GetInt32(),source=leaf.GetProperty("source").GetString(),sha256=EmptyHash}).ToArray()};
+    id=leaf.GetProperty("id").GetString(),degree=leaf.GetProperty("degree").GetInt32(),source=leaf.GetProperty("source").GetString(),sha256=EmptyHash}).ToArray(),
+    parameters=Schedule?.Invoke(payload.GetProperty("id").GetString()!)??ParameterSchedule([],0)};
+   else if(operation=="geometry")
+   {
+    Need(payload.EnumerateObject().Select(property=>property.Name).SequenceEqual(new[]{"contextId","metadataPath","metadata"}),"full geometry payload rather than public digest properties");
+    var metadata=payload.GetProperty("metadata");Need(metadata.ValueKind==JsonValueKind.Object&&metadata.TryGetProperty("frame",out _)||metadata.ValueKind==JsonValueKind.Object&&metadata.TryGetProperty("shear",out _),"actual complete geometry body");
+    // Independent bytes from the observed request, never the value's public
+    // properties. This mock checks transport, not scientific identity/data.
+    var body=Encoding.UTF8.GetBytes(metadata.GetRawText()+"\n");GeometryFrames++;
+    report=new{contextId=payload.GetProperty("contextId").GetString(),metadataPath=payload.GetProperty("metadataPath").GetString(),
+     bytes=body.LongLength,sha256=Convert.ToHexString(SHA256.HashData(body)).ToLowerInvariant(),scientificExecutionAuthorized=false};
+   }
    else if(operation is "checkpoint" or "pointfinal")
    {
     string id=payload.GetProperty("context").GetString()!;
@@ -44,7 +58,8 @@ static partial class Program
    string wire=JsonSerializer.Serialize(new{schema="phase627-source-preparation-reply-v1",sequence,operation,requestSha256=hash,status="accepted",report},Json)+"\n";
    if(operation=="finish"&&TrailingFinish)wire+="x";
    if(Change is not null)wire=Change(operation,wire);
-   replies.Queue(Encoding.ASCII.GetBytes(wire));LastSequence=sequence;MaximumFrameBytes=Math.Max(MaximumFrameBytes,bytes.Length);RequestBytes+=bytes.Length;Frames++;return ValueTask.CompletedTask;
+   replies.Queue(Encoding.ASCII.GetBytes(wire));LastSequence=sequence;MaximumFrameBytes=Math.Max(MaximumFrameBytes,bytes.Length);RequestBytes+=bytes.Length;Frames++;
+   return operation=="geometry"&&GeometryGate is not null?new ValueTask(GeometryGate.Task):ValueTask.CompletedTask;
   }
   protected override void Dispose(bool disposing){Closed=true;replies.End=true;base.Dispose(disposing);}
  }
@@ -63,16 +78,33 @@ static partial class Program
    Await(Client,"CompleteTemplateValidationAsync");Need((bool)Get(Client,"TemplatesCompleted")&&!Requests.Closed&&!(bool)Get(Client,"Completed"),"freeze keeps producer stream open");
   }
   public void Menu(string? diagnostic,object? menu)=>Await(Client,"ValidateDiagnosticMenuAsync",diagnostic,menu);
-  public void Prepare(string id,bool validateMenu=true)
+  public void Prepare(string id,bool validateMenu=true,bool validateGeometry=true)
   {
    if(validateMenu&&id.StartsWith("diagnostic/",StringComparison.Ordinal))Menu(id[11..],SourceDiagnosticMenu(id[11..]));
    var task=Call(Client,"PrepareAsync",Template(id))!;((Task)task).GetAwaiter().GetResult();
    var leaves=((IEnumerable)Get(task,"Result")).Cast<object>().ToArray();
    Need(leaves.Length==1&&(string)Get(leaves[0],"Id")=="x"&&(int)Get(leaves[0],"Degree")==1&&
     (string)Get(leaves[0],"Source")=="manufactured-source"&&(string)Get(leaves[0],"Sha256")==EmptyHash,"ordered bounded dynamic leaf response");
+   if(validateGeometry)GeometrySlots(id);
   }
-  public void PointCheckpoints()
+  public void Geometry(string? id,string? path,object? value)=>Await(Client,"ValidateGeometryAsync",id,path,value);
+  public void GeometrySlots(string id)
   {
+   var value=SourceProtocolGeometryValue();using var scope=new GeometryWireFixture(Source).Scope();
+   foreach(string path in SourceGeometryPaths(id))Geometry(id,path,value);
+  }
+  public void PositionAtDiagnostic()
+  {
+   // TEST ONLY: unrelated rejection tests need the diagnostic boundary, not
+   // another~380MB of manufactured full-body traffic. The full2832-exchange
+   // positive below uses real client APIs for EVERY transition instead.
+   void Set(string name,object value)=>Client.GetType().GetField(name,System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.NonPublic)!.SetValue(Client,value);
+   Set("prepared",702);Set("nextEvent",704);Set("sequence",2815);Set("geometryAccepted",702);Set("geometryAt",0);Set("pending",false);
+   Requests.Frames=2815;Requests.LastSequence=2814;Requests.Events=704;Requests.GeometryFrames=702;
+  }
+  public void PointCheckpoints(bool fullTraversal=false)
+  {
+   if(!fullTraversal){PositionAtDiagnostic();return;}
    for(int p=0;p<2;p++)
    {
     string point="point"+p;Prepare(point);Await(Client,"AcceptBackgroundAsync",SourceBackground(point));
@@ -81,13 +113,33 @@ static partial class Program
     Await(Client,"CompletePointAsync",SourcePointFinal(point));
    }
   }
-  public void AllCheckpoints()
+  public void AllCheckpoints(bool fullTraversal=true)
   {
-   PointCheckpoints();foreach(string diagnostic in new[]{"grade10","acceleration","secondJets"})
+   PointCheckpoints(fullTraversal);foreach(string diagnostic in new[]{"grade10","acceleration","secondJets"})
    {string id="diagnostic/"+diagnostic;Prepare(id);Await(Client,"AcceptContextAsync",SourceContextCheckpoint(id));}
   }
   public void Dispose(){((IDisposable)Client).Dispose();Requests.Dispose();Replies.Dispose();}
  }
+ static IDisposable? sourceProtocolGeometryValue;
+ static object SourceProtocolGeometryValue()
+ {
+  // One real, constructor-free manufactured background wire reused to test
+  // client path/transport ONLY. The client deliberately does not certify that
+  // this point0 body describes a germ or point1: that is the coordinator and
+  // independent peer's job. No fake raw-byte value constructor is used.
+  if(sourceProtocolGeometryValue is null)
+  {
+   var fixture=new GeometryWireFixture(Source);using var scope=fixture.Scope();
+   sourceProtocolGeometryValue=(IDisposable)Call(fixture.Writer(),"Background",fixture.Background())!;
+  }
+  return sourceProtocolGeometryValue;
+ }
+ static string[] SourceGeometryPaths(string id)=>id switch
+ {
+  "point0" or "point1"=>["background/geometry"],
+  "diagnostic/grade10"=>["background/geometry","basis0/geometry","basis1/geometry","basis2/geometry","basis3/geometry"],
+  "diagnostic/acceleration"=>["background/geometry","germ/geometry"],"diagnostic/secondJets"=>[],_=>["geometry/geometry"]
+ };
  // Deliberately tiny, non-scientific menus. The mock peer acknowledges protocol
  // identity only; independent full menu validation belongs to the actual peer.
  static object SourceDiagnosticMenu(string id)=>New("DiagnosticMenu",id,new[]{"tiny"},Array.Empty<string>(),Array.Empty<string>(),
@@ -98,10 +150,10 @@ static partial class Program
  static object SourcePointFinal(string id)=>New("MixedPointCompletionCheckpoint",id,SourceBackground(id),SourceArtifact(id+"/metadata.json"));
  static void SourcePreparationClientTests()
  {
-  Test("source client completes exact2123 metadata-only manufactured exchanges and terminal EOF",()=>
+  Test("source client completes exact2832 metadata-only manufactured exchanges and terminal EOF",()=>
   {
-   using var f=new SourceClientFixture();f.Freeze();f.AllCheckpoints();Need(f.Requests.Frames==2122&&f.Requests.Events==707&&f.Requests.DiagnosticMenus==3&&!(bool)Get(f.Client,"Completed"),"full event sequence still needs finish");
-   Await(f.Client,"CompleteAsync");Need(f.Requests.Frames==2123&&f.Requests.LastSequence==2122&&f.Requests.Closed&&(bool)Get(f.Client,"Completed")&&!(bool)Get(f.Client,"Failed"),"clean2123 transaction");
+   using var f=new SourceClientFixture();f.Freeze();f.AllCheckpoints();Need(f.Requests.Frames==2831&&f.Requests.Events==707&&f.Requests.DiagnosticMenus==3&&f.Requests.GeometryFrames==709&&!(bool)Get(f.Client,"Completed"),"full event sequence still needs finish");
+   Await(f.Client,"CompleteAsync");Need(f.Requests.Frames==2832&&f.Requests.LastSequence==2831&&f.Requests.Closed&&(bool)Get(f.Client,"Completed")&&!(bool)Get(f.Client,"Failed"),"clean2832 transaction");
    RejectClient(f.Client,()=>Await(f.Client,"BeginAsync"));
   });
   Test("source client capture mismatch and premature stages poison without retry",()=>
@@ -283,7 +335,101 @@ static partial class Program
    RejectClient(f.Client,()=>f.Menu("grade10",SourceDiagnosticMenu("grade10")));
    Need(f.Requests.DiagnosticMenus==1,"outer acknowledgement cannot recover poisoned transport");
   });
+  Test("source client geometry requires healthy scope exact pending identity and one slot",()=>
+  {
+   object value=SourceProtocolGeometryValue();var geometry=new GeometryWireFixture(Source);
+   foreach(string mode in new[]{"unprepared","missing-scope","context","path","null-context","null-path","null-value","duplicate"})
+   {
+    using var f=new SourceClientFixture();f.Freeze();if(mode!="unprepared")f.Prepare("point0",validateGeometry:false);
+    using var scope=mode=="missing-scope"?null:geometry.Scope();
+    if(mode=="duplicate")f.Geometry("point0","background/geometry",value);
+    int frames=f.Requests.Frames;
+    GeometryRefused(()=>f.Geometry(mode=="null-context"?null:mode=="context"?"point1":"point0",
+     mode=="null-path"?null:mode=="path"?"geometry/geometry":"background/geometry",mode=="null-value"?null:value));
+    Need((bool)Get(f.Client,"Failed")&&f.Requests.Frames==frames,"geometry guard rejects before transport and latches client");
+    if(scope is not null)Need((bool)Get(Call(scope,"Snapshot")!,"Poisoned"),"geometry guard failure poisons captured scope");
+   }
+  });
+  Test("source client checkpoints require the complete geometry census including every diagnostic slot",()=>
+  {
+   using(var f=new SourceClientFixture())
+   {f.Freeze();f.Prepare("point0",validateGeometry:false);int frames=f.Requests.Frames;RejectClient(f.Client,()=>Await(f.Client,"AcceptBackgroundAsync",SourceBackground("point0")));Need(f.Requests.Frames==frames,"missing background geometry prevents checkpoint");}
+   foreach(bool wrongOrder in new[]{false,true})
+   {
+    using var f=new SourceClientFixture();f.Freeze();f.PositionAtDiagnostic();f.Prepare("diagnostic/grade10",validateGeometry:false);
+    object value=SourceProtocolGeometryValue();using var scope=new GeometryWireFixture(Source).Scope();
+    f.Geometry("diagnostic/grade10","background/geometry",value);
+    if(wrongOrder)RejectClient(f.Client,()=>f.Geometry("diagnostic/grade10","basis1/geometry",value));
+    else
+    {
+     for(int i=0;i<3;i++)f.Geometry("diagnostic/grade10","basis"+i+"/geometry",value);
+     int frames=f.Requests.Frames;RejectClient(f.Client,()=>Await(f.Client,"AcceptContextAsync",SourceContextCheckpoint("diagnostic/grade10")));
+     Need(f.Requests.Frames==frames,"all four grade10 germ slots required, not just background");
+    }
+   }
+  });
+  Test("source client geometry ACK binds body LF count hash path context and scope",()=>
+  {
+   object value=SourceProtocolGeometryValue();
+   foreach(string mode in new[]{"bytes","hash","path","context","scope","duplicate"})
+   {
+    using var f=new SourceClientFixture();f.Freeze();f.Prepare("point0",validateGeometry:false);
+    f.Requests.Change=(operation,wire)=>operation!="geometry"?wire:mode switch
+    {
+     "bytes"=>wire.Replace("\"bytes\":538292","\"bytes\":538291",StringComparison.Ordinal),
+     "hash"=>wire.Replace("\"sha256\":\"","\"sha256\":\"0",StringComparison.Ordinal),
+     "path"=>wire.Replace("background/geometry","geometry/geometry",StringComparison.Ordinal),
+     "context"=>wire.Replace("\"contextId\":\"point0\"","\"contextId\":\"point1\"",StringComparison.Ordinal),
+     "scope"=>wire.Replace("\"scientificExecutionAuthorized\":false","\"scientificExecutionAuthorized\":true",StringComparison.Ordinal),
+     _=>wire.Replace("\"bytes\":","\"bytes\":538292,\"bytes\":",StringComparison.Ordinal)
+    };
+    using var scope=new GeometryWireFixture(Source).Scope();int frames=f.Requests.Frames;
+    RejectClient(f.Client,()=>f.Geometry("point0","background/geometry",value));
+    Need(f.Requests.Frames==frames+1&&(bool)Get(Call(scope,"Snapshot")!,"Poisoned"),"bad full-body acknowledgement poisons scope without checkpoint");
+   }
+  });
+  Test("source client geometry quotas and disposed values fail before request write",()=>
+  {
+   long prefixBytes;int prefixFrame;
+   using(var measure=new SourceClientFixture())
+   {measure.Freeze();measure.Prepare("point0",validateGeometry:false);prefixBytes=measure.Requests.RequestBytes;prefixFrame=measure.Requests.MaximumFrameBytes;}
+   foreach(string mode in new[]{"frame","total","disposed"})
+   {
+    using var f=new SourceClientFixture(frame:mode=="frame"?prefixFrame:2000000,total:mode=="total"?prefixBytes+1:536870912);f.Freeze();f.Prepare("point0",validateGeometry:false);
+    var geometry=new GeometryWireFixture(Source);using var scope=geometry.Scope();using var value=(IDisposable)Call(geometry.Writer(),"Background",geometry.Background())!;
+    if(mode=="disposed")value.Dispose();int frames=f.Requests.Frames;
+    RejectClient(f.Client,()=>f.Geometry("point0","background/geometry",value));
+    Need(f.Requests.Frames==frames&&(bool)Get(Call(scope,"Snapshot")!,"Poisoned"),"owned body cannot bypass frame/cumulative limits or disposal");
+   }
+  });
+  Test("source client geometry serializes on caller scope before genuine asynchronous transport continuation",()=>
+  {
+   object value=SourceProtocolGeometryValue();
+   foreach(bool corrupt in new[]{false,true})
+   {
+    using var f=new SourceClientFixture();f.Freeze();f.Prepare("point0",validateGeometry:false);
+    f.Requests.GeometryGate=new(TaskCreationOptions.RunContinuationsAsynchronously);int caller=Environment.CurrentManagedThreadId;
+    f.Requests.OnWrite=operation=>{if(operation=="geometry")Need(Environment.CurrentManagedThreadId==caller,"full admitted serialization before first asynchronous transport await");};
+    if(corrupt)f.Requests.Change=(operation,wire)=>operation=="geometry"?wire.Replace("\"sha256\":\"","\"sha256\":\"0",StringComparison.Ordinal):wire;
+    using var scope=new GeometryWireFixture(Source).Scope();
+    var task=(Task)Call(f.Client,"ValidateGeometryAsync","point0","background/geometry",value)!;
+    Need(!task.IsCompleted,"transport really yielded after synchronous geometry serialization");f.Requests.GeometryGate.SetResult(true);
+    if(corrupt){RejectClient(f.Client,()=>task.GetAwaiter().GetResult());Need((bool)Get(Call(scope,"Snapshot")!,"Poisoned"),"asynchronous failure poisons captured scope without thread-local lookup");}
+    else
+    {
+     task.GetAwaiter().GetResult();Need(!(bool)Get(Call(scope,"Snapshot")!,"Poisoned"),"successful continuation does not invoke wrong-thread EnsureActive");
+     Await(f.Client,"AcceptBackgroundAsync",SourceBackground("point0"));
+    }
+   }
+  });
+  Test("source client geometry swallowed reentry revokes the transport and captured scope",()=>
+  {
+   object value=SourceProtocolGeometryValue();using var f=new SourceClientFixture();f.Freeze();f.Prepare("point0",validateGeometry:false);
+   using var scope=new GeometryWireFixture(Source).Scope();f.Requests.OnWrite=operation=>
+   {if(operation=="geometry")Reject(()=>f.Geometry("point0","background/geometry",value),"nested geometry exchange");};
+   RejectClient(f.Client,()=>f.Geometry("point0","background/geometry",value));Need((bool)Get(Call(scope,"Snapshot")!,"Poisoned"),"swallowed reentry cannot preserve geometry acceptance");
+  });
   Test("source client rejects extra bytes after otherwise complete final acknowledgement",()=>
-  {using var f=new SourceClientFixture();f.Freeze();f.AllCheckpoints();f.Requests.TrailingFinish=true;RejectClient(f.Client,()=>Await(f.Client,"CompleteAsync"));});
+  {using var f=new SourceClientFixture();f.Freeze();f.AllCheckpoints(fullTraversal:false);f.Requests.TrailingFinish=true;RejectClient(f.Client,()=>Await(f.Client,"CompleteAsync"));});
  }
 }

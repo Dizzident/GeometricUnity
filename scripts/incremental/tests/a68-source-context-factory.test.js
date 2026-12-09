@@ -43,6 +43,58 @@ function observed() {
 const expectedMarks = id => sourceContextMenu(id).marks;
 const expectedLeaves = id => { const { leaves, leafRoles } = sourceContextMenu(id); return { leaves, leafRoles }; };
 const expectedCallbacks = id => sourceContextMenu(id).callbacks;
+test("actual C# live geometry frame and request-bound acknowledgement interoperate with an independent manufactured JS peer", async () => {
+  // The peer does NOT authenticate source coefficients. It independently
+  // checks complete zero geometry, framing and ACK hashes across the runtimes.
+  const child = spawn("dotnet", ["exec", path.join(__dirname, "a68-template-catalog/bin/Release/net10.0/A68TemplateCatalog.dll"), "--source-geometry-prefix"],
+    { cwd: path.resolve(__dirname, "../../.."), stdio: ["ignore", "pipe", "pipe", "pipe", "pipe"] });
+  let stdout = "", stderr = "", pending = Buffer.alloc(0), sequence = 0, geometries = 0, failed = null, timedOut = false;
+  const done = new Promise(resolve => { child.once("error", error => { failed ??= error; resolve(null); });child.once("close", resolve); });
+  child.stdio[4].on("error", error => { failed ??= error; });
+  for (const [stream, label] of [[child.stdout, "stdout"], [child.stderr, "stderr"]]) stream.on("data", data => {
+    if (stdout.length + stderr.length + data.length > 8192) { failed ??= Error("bounded diagnostic output");child.kill();return; }
+    if (label === "stdout") stdout += data.toString("utf8");else stderr += data.toString("utf8");
+  });
+  const timer = setTimeout(() => { timedOut = true;child.kill("SIGKILL"); }, 60000);
+  child.stdio[3].on("data", chunk => {
+    try {
+      assert.ok(chunk.length + pending.length <= 4000000, "bounded test-peer input buffer");pending = Buffer.concat([pending, chunk]);
+      for (let lf; (lf = pending.indexOf(10)) >= 0;) {
+        const frame = pending.subarray(0, lf + 1);pending = pending.subarray(lf + 1);
+        const request = parseCanonicalWire(frame, { graphBytes: 2000000 });
+        assert.equal(request.schema, "phase627-source-preparation-request-v1");assert.equal(request.sequence, sequence++);
+        let report = null;
+        if (request.sequence === 0) assert.equal(request.operation, "begin");
+        else if (request.sequence <= 705) {
+          assert.equal(request.operation, "validate");assert.equal(request.payload.id, ids[request.sequence - 1]);report = { contextId: request.payload.id };
+        } else if (request.sequence === 706) {
+          assert.equal(request.operation, "freeze");assert.equal(request.payload, null);report = { contexts: 705, scientificExecutionAuthorized: false };
+        } else if (request.sequence === 707) {
+          assert.equal(request.operation, "prepare");assert.equal(request.payload.id, "point0");
+          report = { contextId: "point0", leaves: request.payload.leaves.map(leaf => ({ ...leaf, sha256: hash([]) })),
+            // MANUFACTURED empty schedule: this peer checks framing, not any recipe.
+            parameters: { count: 0, zeros: 0, bytes: 0, blockNodes: 256, checkpoints: [], sha256: crypto.createHash("sha256").digest("hex") } };
+        } else {
+          assert.equal(request.sequence, 708);assert.equal(request.operation, "geometry");
+          assert.deepEqual(Object.keys(request.payload), ["contextId", "metadataPath", "metadata"]);
+          assert.equal(request.payload.contextId, "point0");assert.equal(request.payload.metadataPath, "background/geometry");
+          const matrix = Array.from({ length: 14 }, () => Array(14).fill("0")), vector = Array(14).fill(matrix), grid = Array(14).fill(vector);
+          const expected = { point: 0, frame: matrix, inverseFrame: matrix, metric: { g: matrix, d: vector, dd: grid },
+            connection: { gamma: vector, dGamma: grid, curvature: grid }, frameLift: vector, framePartial: vector, omega: vector };
+          assert.deepEqual(request.payload.metadata, expected);assert.equal(JSON.stringify(request.payload.metadata), JSON.stringify(expected));
+          const text = JSON.stringify(expected) + "\n";assert.equal(Buffer.byteLength(text), 538292);
+          report = { contextId: "point0", metadataPath: "background/geometry", bytes: 538292,
+            sha256: crypto.createHash("sha256").update(text, "ascii").digest("hex"), scientificExecutionAuthorized: false };geometries++;
+        }
+        child.stdio[4].write(JSON.stringify({ schema: "phase627-source-preparation-reply-v1", sequence: request.sequence, operation: request.operation,
+          requestSha256: crypto.createHash("sha256").update(frame).digest("hex"), status: "accepted", report }) + "\n");
+      }
+    } catch (error) { failed ??= error;child.kill(); }
+  });
+  const code = await done;clearTimeout(timer);child.stdio[4].destroy();
+  assert.equal(timedOut, false);assert.equal(failed, null);assert.equal(code, 0, stderr);assert.equal(stderr, "");
+  assert.equal(stdout, "manufactured-geometry-prefix-ok\n");assert.equal(sequence, 709);assert.equal(geometries, 1);assert.equal(pending.length, 0);
+});
 test("admitted C# geometry writer matches independently assembled full14 manufactured wire and JSON+LF hashes", () => {
   // Constructor-free C# containers hold zero rationals only. This is a wire
   // contract test, not a source reconstruction or a scientific background.

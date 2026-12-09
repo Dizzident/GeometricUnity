@@ -29554,3 +29554,122 @@ at checkpoint preparation. Do not describe the first aggregate as a clean pass.
 Preservation9ce3e5 confirms all6512prior outputs/706541609bytes and the incremental
 manifest unchanged,627output absent; closed Program/project/verifier hashes unchanged.
 The requested checkpoint is explicitly incomplete and NOT scientifically validated.
+
+### A68 continuation: mandatory live geometry protocol wiring (revalidated 2026-12-09)
+
+Session resumed from the uncommitted working tree left after checkpoint b64af60e
+(edits dated 2026-09-27, minutes after that commit). The drafted change wires the
+separate live geometry path through the production protocol: JS driver and service,
+C# client and coordinator, plus manufactured tests. No source edits were needed on
+resume; this entry records an independent rebuild and rerun, not new implementation.
+
+Protocol is now2832requests, finish2831:709 added geometry requests (702 point/germ,
+5 grade10,2 acceleration,0 secondJets). The driver requires an explicit liveGeometry
+quota block per profile, configures the adapter's live route after recipe build,
+accepts only the exact next path for the pending context and refuses checkpoint file
+reads until the context census is complete. The client embeds the admitted writer
+body synchronously under a healthy scope before its first await and checks a
+request-bound bytes/SHA acknowledgement. The coordinator implements ValidateBackground
+and ValidateGeometry with exact point/basis/jet identity, retained parent identity
+plus digest, a full parent re-fingerprint after germ capture and before every child
+message, and parent retirement at point final, diagnostic checkpoint, failure and
+disposal. Tests cover parent mutation, equal-looking substitution, mutation from
+inside the germ admission callback, checkpoint bypass, reentry, forged ACK and
+byte/snapshot/cumulative quotas.
+
+Not established: ValidateParameter, CheckResources, exclusive producer ownership,
+serializer/library/crypto memory, and the wider process/certificate/resource/runtime/
+retained-run/review gates. The coordinator is still not a complete prerequisites
+implementation. Pre-existing non-geometry coordinator tests set geometry counters by
+reflection and prove nothing about geometry. Every geometry container in the tests is
+a manufactured zero fixture.
+
+Validation, one clean run each: phase627 and six harness Release builds0/0;388C#
+(169+14+10+37+16+129+13guarded);775JS/63files as723 parallel +52 serial. The file set
+includes six non-A68 tooling test files and a different parallel/serial split, so do
+not compare it with the earlier716/57 figure. One operator slip: the first JS launch
+passed unsplit file lists under zsh and ran nothing; it was rerun under bash and is
+not counted as a failure or a pass. Generator, incremental pass and phase627 Program
+were NOT run;627 output absent; no staging, commit or push. FIRST CLOSED;626 last
+scientifically validated;physicalclaims0/O4pending.
+
+### A68 continuation: parameter schedule and resource boundary (2026-12-09)
+
+Goal for the round: the two prerequisite members that were still missing after the
+live geometry wiring. Both now exist; neither opens FIRST.
+
+Census first. The recorder calls its parameter validator once per explicit Record,
+never for leaves and never for lazily materialized zero operands, but it DOES call it
+for an explicit Zero(). The independent JS plan cannot tell explicit from lazy zeros.
+Manufactured full plans gave1011 recorded operations for a point context and8569 to
+29556 for germ contexts, so a request per operation (roughly twenty million over the
+traversal) was rejected as a design. Chosen instead: a per-context commitment derived
+from the independent plan and returned in the prepare acknowledgement, with cumulative
+SHA-256 prefix digests every256 recorded operations. Zeros carry no parameter content,
+so they are excluded from the hash and bounded by an independent ceiling.
+
+This is weaker than an exact per-operation live check and is recorded as such: a wrong
+parameter is refused at its block boundary or at the checkpoint, and only names and
+parameter text are bound. A test asserts the lag explicitly rather than hiding it.
+The late graph replay still compares every node and is not replaced.
+
+CheckResources is deliberately thin: context binding, scope health, a cumulative
+count, a managed-heap ceiling and a mandatory owner callback that receives the live
+producer report. The substantive resource policy is NOT written; the callback is the
+place for it. Declaring the interface on the coordinator is compile-time conformance,
+not a claim that the prerequisites are satisfied.
+
+Mistakes made and kept on record: a test first mutated an entry to the value it
+already had, a malformed-reply fixture produced invalid JSON, and a rejection test
+assumed a context retired earlier than the code retired it. The last one exposed a
+real looseness: an already validated context stayed acceptable for resource checks.
+Reading MixedAuditSink showed that allowance was never needed: germ and diagnostic
+files and the point checkpoint are written before their validation, and the sealed
+point stays active around its children. The allowance was removed, so only the
+pending context and the open point are accepted. No test drives the real sink with
+this coordinator yet; that order was established by reading, not by execution. One phase627 build was
+started while a JS pass was running, against the build-scheduling rule; that pass was
+discarded and rerun.
+
+Added afterwards: single-thread affinity for all synchronous coordinator callbacks,
+with a cross-thread refusal test. It is affinity only, not exclusive array ownership.
+
+Final single clean runs: Release builds0/0;400C# (169+14+10+37+16+141+13guarded);
+781JS/64files as724 parallel +57 serial; the57 serial cases were rerun after the last
+C# change, the724 parallel cases were not because no JS file changed after them. Generator, incremental pass and phase627
+Program NOT run;627 output absent; no staging, commit or push. FIRST CLOSED;626 last
+scientifically validated;physicalclaims0/O4pending. No boson prediction exists.
+
+### A68 continuation: process host, aborted incremental pass, first real budgets (2026-12-09)
+
+User rulings in session: keep the block-granular parameter check; run the incremental
+pass; always work on main; measuring budgets on real retained inputs is fully
+authorized. The last ruling was applied to the independent JS side only.
+
+Process host: a68-source-preparation-host.js mirrors the metadata preflight host for
+the source protocol. Nine tests. The accepted path is a manufactured service result,
+so nothing here shows a real preparation completing.
+
+Incremental pass: aborted at phase627. The phase is wired into the generator and the
+traversal, its Program is the closed scaffold returning2, and the driver stops there.
+Everything before it ran or was skipped cleanly, including the whole-repo scanners
+with zero local matches, so the new docs and tooling did not trip a scanner. The tail
+gates and integrity verifier did not run. Recorded as an ABORT, not a pass. Timestamp
+rewrites of33 tracked outputs and the manifest edit were reverted so the committed
+manifest keeps describing the last complete pass.
+
+First execution of the independent preparation modules on real retained inputs.
+point0: baseline rebuild, binding against retained geometry and polynomial
+reconstruction completed without refusal; guarded point recipe1160 nodes,1155
+recorded operations,85465 parameter bytes, largest operation1170 bytes. This is
+larger than the manufactured identity-matrix fixture (1011 operations,42133 bytes),
+as expected for real matrices. Germ recipes: the guarded adapter refused, correctly,
+because verified point exports need the producer's numerical checkpoint. Estimates
+from the public builders with real matrices and placeholder leaves:20231 recorded
+operations and555504 bytes for an ordinary germ,48701 and1480545 for the Ward-control
+germ m0_j4. Three different ordinary germs gave identical counts AND identical byte
+totals; identical bytes across different germ geometry is not yet explained and
+should be checked before these numbers are used as ceilings.
+
+None of this is a replay, a validation or a physical result. FIRST CLOSED;626 last
+scientifically validated;physicalclaims0/O4pending.

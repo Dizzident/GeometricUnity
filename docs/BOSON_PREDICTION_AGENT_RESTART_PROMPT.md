@@ -55,7 +55,148 @@ promote W/Z/H masses unless the source-lineage contracts are genuinely filled.
 
 ### Current Scientific Status
 
-LATEST A68 continuation (2026-09-27, admitted C# geometry writer):
+LATEST A68 continuation (2026-12-09, process host, incremental attempt, first budgets):
+USER RULINGS 2026-12-09 (Josh, in session): (1) keep the block-granular parameter
+check; (2) run the incremental pass; (3) always work on main; (4) running the
+independent preparation on real retained inputs to measure budgets is fully
+authorized. Ruling4 authorizes MEASUREMENT by the independent JS side. It was not
+read as opening FIRST, running the phase627 Program or waiving review.
+
+New a68-source-preparation-host.js owns one producer process group for the source
+preparation protocol: authenticated configured preflight result required before any
+launch, frozen launch snapshot to a synchronous void admission, fd3/fd4 bound to the
+genuine service, bounded stdout/stderr, one whole-process deadline, SIGTERM then
+SIGKILL on the owned group and cleanup evidence. Its tests load the exact host code
+with two declared doubles (authenticator and service) and real adversarial child
+processes; the one accepted path uses a MANUFACTURED service result. It proves
+process ownership behaviour only: no executable closure pin, CPU or memory bound,
+descendant containment or scientific authorization.
+
+INCREMENTAL PASS ABORTED BY DESIGN: pass_2026-12-09T15-40-26-582Z ran the Release
+build,416 skips and every phase up to626 (scanner local match counts0, checks31/31),
+then the driver ran the wired phase627 Program, whose closed gate returns2, and the
+driver aborted. The tail claim-boundary gates and the integrity verifier therefore
+did NOT run. This is the closed gate working, not a pass, and no incremental pass can
+complete while phase627 is wired and closed. Its33 timestamp-only output rewrites and
+its manifest edit were reverted to HEAD so the committed manifest still reflects the
+last COMPLETE pass (2026-09-12). The skip report is kept locally.
+
+FIRST BUDGET MEASUREMENTS on real retained inputs (independent JS side, read-only, no
+artifact written, not a replay or validation): for point0 the source baseline rebuild,
+retained-geometry binding and five-order polynomial reconstruction all completed, and
+the guarded independent point recipe has1160 nodes,2 leaves,74 marks,1155 recorded
+operations,3 zeros,85465 parameter bytes, largest single operation1170 bytes. The
+guarded germ recipe correctly REFUSES without the accepted numerical point-replay
+receipt, which only a producer run can supply, so germ figures are STRUCTURAL
+ESTIMATES from the same public builders with real source matrices and placeholder
+leaves: an ordinary germ20875 nodes/20231 recorded/555504 bytes, a Ward-control germ
+(m0_j4)49613 nodes/48701 recorded/1480545 bytes. A full700-context sweep is recorded
+in the journal when complete.
+
+Validation at this checkpoint: Release builds0/0;400C#;790JS/65files (724 parallel +
+66 serial over eight process-spawning files). Committed on main as an explicitly NOT
+scientifically validated checkpoint. FIRST CLOSED;626 last scientifically validated;
+physicalclaims0/O4pending. No boson prediction exists.
+
+EARLIER A68 continuation (2026-12-09, parameter schedule and resource boundary;
+UNCOMMITTED working tree on top of the live geometry wiring described below):
+All fifteen IMixedAuditSinkPrerequisites members now exist on the coordinator and it
+declares the interface, so signature drift is a compile error. This is STRUCTURAL
+completeness only. It is not an authorization and FIRST stays CLOSED.
+
+ValidateParameter: new a68-parameter-schedule.js derives, from the independent symbolic
+tensor plan only, an ordered commitment over recorded operations: record bytes are
+"op LF canonical-parameter-JSON LF", with cumulative SHA-256 prefix digests every256
+operations plus a final digest, a count, a byte total and a ceiling on zero operations.
+Leaves are skipped. Zero operations are counted but not hashed, because explicit and
+lazily materialized zeros are indistinguishable in the plan and only explicit ones
+reach the recorder callback. The driver requires a per-profile parameters quota
+{nodes,bytes,nodeBytes} and returns the schedule inside the prepare acknowledgement
+(report is now contextId,leaves,parameters). Request count is UNCHANGED at2832.
+The C# client validates and re-serializes the schedule into the exact expected reply;
+the coordinator takes it one-shot before any operation can be recorded, reserves
+cumulative ceilings prospectively, bounds it by the template's declared trace nodes,
+hashes each callback and compares at every block boundary and again at the checkpoint.
+
+LIMITS of ValidateParameter: block-granular, NOT per-operation. A wrong parameter is
+refused at the end of its256 block or at the checkpoint, so up to255 later operations
+may already have been computed and appended. It binds operation names and parameter
+text ONLY, not operands, degrees or results; the complete late graph replay is still
+mandatory and is not replaced. The JS side does not observe live consumption. Measured
+manufactured plan sizes (identity/zero matrices, NOT source data):1011 recorded
+operations for a point,8569 to29556 for a germ, about0.72MB of parameter text at most.
+Real matrices are denser, so real byte totals are unknown and must be budgeted.
+
+CheckResources: binds the sink's active context (the pending context, or the sealed
+point that stays active around its children up to its final metadata write; read
+against MixedAuditSink, every boundary and prewrite falls in one of those two),
+requires a healthy unpoisoned producer scope, enforces a cumulative check count and a
+GC.GetTotalMemory managed-heap ceiling, and hands the live producer Report to a
+MANDATORY owner callback. That callback is where the operator/matrix/dual/height/
+scratch/lifetime policy must live and NO such reviewed policy exists yet. The heap
+ceiling is not RSS, native, stack or peak memory.
+
+Thread affinity: every synchronous coordinator callback must arrive on the one
+managed thread fixed by the first; a second thread poisons the coordinator. This does
+NOT stop another thread mutating the producer's public raw arrays, so exclusive
+ownership of geometry and tensors is still an open owner obligation.
+
+Cross-language: one test proves the C# production MatrixArg/Rational.ToString/
+JsonOptions text equals the JS recipe text byte for byte for all thirteen recorded
+operation kinds, with restated (not actual) MixedAlgebra call-site shapes.
+
+Validation 2026-12-09, single clean final runs: phase627 and harness Release builds
+0warnings/0errors;400C# (169arithmetic+14runmenu+10canonical+37geometryadmission+
+16reader+141catalog+13guardedwire);781JS/64files (724 parallel +57 serial over seven
+process-spawning files, six non-A68 tooling files included). Earlier in the round one
+phase627 build overlapped a running JS pass against the build-scheduling rule; that
+pass is discarded and the figures above come from a later non-overlapping run.
+NOT run: generator, incremental pass, phase627 Program. No Git writes.627 output
+absent. FIRST CLOSED;626 last scientifically validated;physicalclaims0/O4pending.
+
+NEXT: the reviewed resource policy behind admitResources and the full resource pack
+(real parameter byte budgets included); exclusive producer ownership; then the single
+process owner that launches producer and independent service, followed by the
+certificate/runtime/retained-run/review gates. Only after those may FIRST be proposed.
+
+EARLIER A68 continuation (drafted 2026-09-27, revalidated 2026-12-09, mandatory live
+geometry protocol wiring; UNCOMMITTED working-tree change after checkpoint b64af60e):
+The live geometry path is now wired through driver/service/client/coordinator. The
+protocol is2832requests with finish at2831 (was2123/2122):709 new "geometry" requests
+=702 point/germ slots +5 grade10 +2 acceleration +0 secondJets. Driver profiles need
+an explicit liveGeometry quota block; configureLiveGeometry runs after recipe build,
+validateGeometry accepts only the exact next path of the pending context, and
+acceptCheckpoint refuses dispatcher file reads until that context's census is complete.
+Service and driver counters must agree;completion needs geometryChecks709.
+
+C# client ValidateGeometryAsync writes the admitted MixedGeometryWireValue body with
+an imperative Utf8JsonWriter synchronously before the first await (never reflection
+over its public Bytes/Sha256), and requires a request-bound ACK echoing bytes/SHA with
+scientificExecutionAuthorized false. Coordinator ValidateBackground/ValidateGeometry
+exist: exact point/basis/jet identity, accepted parent retained by reference AND
+canonical bytes/SHA, full parent re-fingerprint AFTER germ capture and before each
+child message, retirement at point final, diagnostic checkpoint, failure and disposal.
+Diagnostic background is accepted before future leaves exist; full leaf census stays
+at the checkpoint. Local writer budget is1414 snapshots for709 transmitted messages.
+
+LIMITS: the coordinator is still NOT a complete IMixedAuditSinkPrerequisites.
+ValidateParameter and CheckResources remain, as do exclusive producer ownership (the
+sequential snapshots are not an atomic lock over public raw arrays), the serializer/
+library/crypto memory bound, and the process/certificate/resource/runtime/retained-run/
+review gates. Legacy non-geometry coordinator tests position geometry counters by
+reflection (TEST-ONLY) and assert nothing about geometry. All geometry in tests is
+manufactured zero containers; no source reconstruction or scientific geometry ran.
+
+Validation 2026-12-09 (single clean runs, no retries): Release builds of phase627 and
+all six harness projects0warnings/0errors;388C# (169arithmetic+14runmenu+10canonical+
+37geometryadmission+16reader+129catalog+13guardedwire);775JS/63files (723 parallel +
+52 serial over the six process-spawning files; this split and file set include the
+six non-A68 tooling test files, so it is not comparable to the earlier716/57 count).
+NOT run: generator, incremental pass, phase627 Program. No Git writes this round.
+FIRST CLOSED;626 last scientifically validated;physicalclaims0/O4pending.
+NEXT: ValidateParameter, then CheckResources, then the ownership/resource pack.
+
+EARLIER A68 continuation (2026-09-27, admitted C# geometry writer):
 MixedGeometryWire now captures the full fixed background/germ schema in an admitted
 flat Rational[] and an owned fixed-capacity byte buffer. Mandatory same-thread healthy
 scope and external admission apply in BOTH builds, before full scans/large allocations.

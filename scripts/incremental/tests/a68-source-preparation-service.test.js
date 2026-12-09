@@ -24,6 +24,10 @@ const producerCommitments = { profileSha256: digest(wire(profile)), captureSha25
 const request = (sequence, operation, payload = null) => ({ schema: REQUEST, sequence, operation, payload });
 const begin = () => request(0, "begin", { profile, capture: profile.capture });
 function prepass() { return [begin(), ...ids.map((id, i) => request(i + 1, "validate", template(id))), request(706, "freeze")]; }
+const geometryPaths = id => /^point[01]$/.test(id) ? ["background/geometry"] : id.startsWith("point") ? ["geometry/geometry"] :
+  id.endsWith("grade10") ? ["background/geometry", ...Array.from({ length: 4 }, (_, i) => "basis" + i + "/geometry")] :
+  id.endsWith("acceleration") ? ["background/geometry", "germ/geometry"] : [];
+const geometry = (contextId, metadataPath) => ({ manufactured: true, contextId, metadataPath });
 function allRequests() {
   const requests = prepass();
   for (let i = 0; i < 707; i++) {
@@ -32,14 +36,18 @@ function allRequests() {
       const diagnostic = event.contextId.slice("diagnostic/".length);
       requests.push(request(requests.length, "diagnostic-menu", { diagnostic, menu: diagnosticMenu(diagnostic) }));
     }
-    if (event.kind !== "final") requests.push(request(requests.length, "prepare", template(event.contextId)));
+    if (event.kind !== "final") {
+      requests.push(request(requests.length, "prepare", template(event.contextId)));
+      for (const metadataPath of geometryPaths(event.contextId)) requests.push(request(requests.length, "geometry",
+        { contextId: event.contextId, metadataPath, metadata: geometry(event.contextId, metadataPath) }));
+    }
     requests.push(request(requests.length, event.kind === "final" ? "pointfinal" : "checkpoint", { context: event.contextId }));
   }
-  requests.push(request(requests.length, "finish"));assert.equal(requests.length, 2123);return requests;
+  requests.push(request(requests.length, "finish"));assert.equal(requests.length, 2832);return requests;
 }
 function fixture() {
   const result = Object.freeze({}), configHealth = { failed: false }, calls = [];
-  const state = { failed: false, begun: false, prepared: 0, events: 0, menusMatched: 0, acceptedMenu: null, pending: null, active: null, failOperation: null, failError: null, onConstruct: null };
+  const state = { failed: false, begun: false, prepared: 0, events: 0, menusMatched: 0, geometryChecks: 0, geometryAt: 0, acceptedMenu: null, pending: null, active: null, failOperation: null, failError: null, onConstruct: null };
   const preparationPolicy = { manufactured: true }, preparationLimits = { manufactured: true };
   const record = operation => { calls.push(operation);if (state.failOperation === operation) throw state.failError ?? Error("manufactured driver " + operation + " failure"); };
   const driver = {
@@ -58,11 +66,17 @@ function fixture() {
       assert.equal(digest(wire(value)), producerCommitments.templates[state.prepared].templateSha256);
       assert.equal(JSON.stringify(declaration), JSON.stringify({ contextId: value.id, graphPath: value.graphPath,
         metadataPath: event.kind === "background" ? value.pointCheckpoint.relativePath : value.metadataPath, marks: value.marks }));
-      state.prepared++;state.pending = value.id;if (event.kind === "background") state.active = value.id;
+      state.prepared++;state.pending = value.id;state.geometryAt = 0;if (event.kind === "background") state.active = value.id;
       return { contextId: value.id, leaves: value.leaves.map(l => ({ ...l, sha256: "a".repeat(64) })) };
+    },
+    validateGeometry(contextId, metadataPath, metadata) {
+      record("geometry");assert.equal(state.pending, contextId);assert.equal(metadataPath, geometryPaths(contextId)[state.geometryAt]);
+      assert.equal(JSON.stringify(metadata), JSON.stringify(geometry(contextId, metadataPath)));state.geometryAt++;state.geometryChecks++;
+      return { contextId, metadataPath, bytes: wire(metadata).length, sha256: digest(wire(metadata)), scientificExecutionAuthorized: false };
     },
     acceptCheckpoint(observed) {
       record("checkpoint");const event = checkpointEvent(state.events);assert.equal(observed.context, state.pending);
+      assert.equal(state.geometryAt, geometryPaths(state.pending).length);
       state.pending = null;return { event: state.events++, kind: event.kind, contextId: event.contextId, scientificExecutionAuthorized: false };
     },
     completePoint(declaration, observed) {
@@ -72,7 +86,7 @@ function fixture() {
         backgroundPath: event.contextId + "/background-checkpoint.json", metadataPath: event.contextId + "/metadata.json" }));
       state.active = null;return { event: state.events++, kind: event.kind, contextId: event.contextId, scientificExecutionAuthorized: false };
     },
-    snapshot() { return { failed: state.failed, acceptedEvents: state.events, producerTemplatesMatched: state.prepared, producerProfileMatched: state.begun, menusMatched: state.menusMatched,
+    snapshot() { return { failed: state.failed, acceptedEvents: state.events, producerTemplatesMatched: state.prepared, producerProfileMatched: state.begun, menusMatched: state.menusMatched, geometryChecks: state.geometryChecks,
       completed: !state.failed && state.events === 707, pendingContextId: state.pending, retainedActivePoints: state.active ? 1 : 0,
       retainedInputReaders: state.events > 0 && state.events < 707 ? 1 : 0 }; }
   };
@@ -96,9 +110,9 @@ function fixture() {
   }
   return { run, calls, state, configHealth, preparationPolicy, preparationLimits };
 }
-test("all2123 manufactured requests bind second catalog freeze and private driver traversal", async () => {
+test("all2832 manufactured requests bind second catalog freeze and private driver traversal", async () => {
   const f = fixture(), requests = allRequests(), session = f.run(requests.map(wire)), result = await session.promise;
-  assert.equal(result.requests, 2123);assert.equal(session.replies.length, 2123);assert.equal(f.calls.includes("abort"), false);
+  assert.equal(result.requests, 2832);assert.equal(session.replies.length, 2832);assert.equal(f.calls.includes("abort"), false);
   for (let i = 0; i < requests.length; i++) {
     const reply = JSON.parse(session.replies[i]);assert.equal(reply.schema, REPLY);assert.equal(reply.sequence, i);
     assert.equal(reply.operation, requests[i].operation);assert.equal(reply.requestSha256, digest(wire(requests[i])));assert.equal(reply.status, "accepted");
@@ -106,7 +120,8 @@ test("all2123 manufactured requests bind second catalog freeze and private drive
   assert.deepEqual(JSON.parse(session.replies[1]).report, { contextId: "point0" });
   assert.deepEqual(JSON.parse(session.replies[706]).report, { contexts: 705, scientificExecutionAuthorized: false });
   assert.equal(JSON.parse(session.replies[707]).report.leaves[0].sha256, "a".repeat(64));
-  assert.deepEqual(JSON.parse(session.replies[2122]).report, { contexts: 705, checkpoints: 707, scientificExecutionAuthorized: false });
+  assert.deepEqual(JSON.parse(session.replies[2831]).report, { contexts: 705, checkpoints: 707, scientificExecutionAuthorized: false });
+  assert.equal(f.state.geometryChecks, 709);assert.equal(f.calls.filter(c => c === "geometry").length, 709);
   assert.equal(f.calls.filter(c => c === "diagnostic-menu").length, 3);assert.equal(f.state.menusMatched, 3);
   assert.equal(f.calls.filter(c => c === "prepare").length, 705);assert.equal(f.calls.filter(c => c === "checkpoint").length, 705);
   assert.equal(f.calls.filter(c => c === "pointfinal").length, 2);assert.equal(result.scope.scientificExecutionAuthorized, false);
@@ -128,6 +143,32 @@ test("diagnostic transport requires one matching menu before each prepare and re
     assert.equal(f.state.prepared, mode === "early" ? 0 : 702);assert.equal(f.state.failed, true);
     assert.equal(f.calls.filter(c => c === "diagnostic-menu").length, ["repeated", "altered"].includes(mode) ? 1 : 0);
     assert.equal(session.replies.length, frames.length - 1);
+  }
+});
+test("geometry protocol requires ordered full submissions before checkpoint with exact report hashes", async () => {
+  const all = allRequests(), index = all.findIndex(r => r.operation === "geometry");
+  for (const mode of ["missing", "early", "context", "path", "altered", "fields", "repeat", "partial-diagnostic", "empty-diagnostic"]) {
+    const f = fixture();let at = index;
+    if (mode === "partial-diagnostic") at = all.findIndex(r => r.operation === "geometry" && r.payload.contextId === "diagnostic/grade10") + 1;
+    if (mode === "empty-diagnostic") at = all.findIndex(r => r.operation === "checkpoint" && r.payload.context === "diagnostic/secondJets");
+    let frames = all.slice(0, at), candidate = clone(all[index]);candidate.sequence = at;
+    if (mode === "missing") candidate = { ...all[index + 1], sequence: at };
+    if (mode === "early") { frames = prepass();candidate.sequence = frames.length; }
+    if (mode === "context") candidate.payload.contextId = "point1";
+    if (mode === "path") candidate.payload.metadataPath = "geometry/geometry";
+    if (mode === "altered") candidate.payload.metadata.manufactured = false;
+    if (mode === "fields") candidate.payload = { metadataPath: candidate.payload.metadataPath, contextId: candidate.payload.contextId, metadata: candidate.payload.metadata };
+    if (mode === "partial-diagnostic") candidate = request(at, "checkpoint", { context: "diagnostic/grade10" });
+    if (mode === "empty-diagnostic") candidate.payload.contextId = "diagnostic/secondJets";
+    frames.push(candidate);if (mode === "repeat") frames.push({ ...candidate, sequence: at + 1 });
+    const session = f.run(frames.map(wire));await assert.rejects(session.promise);assert.equal(f.state.failed, true);
+    assert.equal(session.replies.length, frames.length - 1);
+    assert.equal(f.state.events, mode === "partial-diagnostic" ? 704 : mode === "empty-diagnostic" ? 706 : 0);
+    if (mode === "repeat") {
+      const reply = JSON.parse(session.replies.at(-1)).report;
+      assert.deepEqual(reply, { contextId: "point0", metadataPath: "background/geometry", bytes: wire(candidate.payload.metadata).length,
+        sha256: digest(wire(candidate.payload.metadata)), scientificExecutionAuthorized: false });
+    }
   }
 });
 test("second-producer template mismatch and early freeze fail before source preparation", async () => {
@@ -187,8 +228,8 @@ test("second-producer template copies consume cumulative service snapshot quota"
 test("finish ACK is withheld until clean input EOF and output drain", async () => {
   const f = fixture(), input = new PassThrough(), s = f.run([], { input });
   for (const frame of allRequests().map(wire)) input.write(frame);
-  await s.waitForReplies(2122);assert.equal(s.replies.length, 2122);assert.equal(f.state.events, 707);input.end();await s.promise;
-  assert.equal(s.replies.length, 2123);
+  await s.waitForReplies(2831);assert.equal(s.replies.length, 2831);assert.equal(f.state.events, 707);input.end();await s.promise;
+  assert.equal(s.replies.length, 2832);
   const g = fixture();let release, notify;const enteredFinal = new Promise(resolve => { notify = resolve; });
   const output = new Writable({ write(_chunk, _encoding, callback) { callback(); }, final(callback) { release = callback;notify(); } });
   const held = g.run(allRequests().map(wire), { output });let settled = false;held.promise.then(() => { settled = true; }, () => { settled = true; });
@@ -197,15 +238,15 @@ test("finish ACK is withheld until clean input EOF and output drain", async () =
 test("trailing frame partial tail or missing finish forbids terminal acceptance", async () => {
   for (const mode of ["extra", "partial", "missing"]) {
     const f = fixture(), frames = allRequests().map(wire);
-    if (mode === "extra") frames.push(wire(request(2123, "finish")));else if (mode === "partial") frames.push(Buffer.from("{"));else frames.pop();
-    const s = f.run(frames);await assert.rejects(s.promise);assert.equal(s.replies.length, 2122);assert.equal(f.state.failed, true);
+    if (mode === "extra") frames.push(wire(request(2832, "finish")));else if (mode === "partial") frames.push(Buffer.from("{"));else frames.pop();
+    const s = f.run(frames);await assert.rejects(s.promise);assert.equal(s.replies.length, 2831);assert.equal(f.state.failed, true);
   }
 });
 test("driver failure and late authenticated health failure abort without success promotion", async () => {
   const f = fixture();f.state.failOperation = "prepare";
   const frames = prepass();frames.push(request(707, "prepare", template("point0")));
   const s = f.run(frames.map(wire));await assert.rejects(s.promise, /manufactured driver prepare/);assert.equal(s.replies.length, 707);assert.equal(f.state.failed, true);
-  const g = fixture(), late = g.run(allRequests().map(wire), { onReply(n) { if (n === 2123) g.configHealth.failed = true; } });
+  const g = fixture(), late = g.run(allRequests().map(wire), { onReply(n) { if (n === 2832) g.configHealth.failed = true; } });
   await assert.rejects(late.promise, /healthy/);assert.equal(g.state.failed, true);
 });
 test("stream failures and whole-session deadline abort owned preparation", async () => {

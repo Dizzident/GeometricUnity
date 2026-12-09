@@ -15,6 +15,9 @@ static partial class Program
  static readonly Assembly Source=Assembly.Load("Phase627FullMixedMetricNativeFieldVariationAudit");
  static readonly string EmptyHash=Convert.ToHexString(SHA256.HashData(Encoding.ASCII.GetBytes("[]"))).ToLowerInvariant();
  static int tests;
+ // Declared trace node ceiling of manufactured templates; parameter-schedule
+ // tests raise it for a whole fixture lifetime and restore it afterwards.
+ static int TemplateNodes=100;
  static Type T(string name)=>Source.GetType(name,true)!;
  static object New(string name,params object?[] args)
  {try{return Activator.CreateInstance(T(name),args)!;}catch(TargetInvocationException e)when(e.InnerException is not null){ExceptionDispatchInfo.Capture(e.InnerException).Throw();throw;}}
@@ -34,7 +37,7 @@ static partial class Program
  {var p=Expression.Parameter(T("MixedSinkContextTemplate"));var output=typeof(IReadOnlyList<>).MakeGenericType(T("MixedTrace+LeafSpec"));return Expression.Lambda(typeof(Func<,>).MakeGenericType(p.Type,output),Expression.Convert(Expression.Invoke(Expression.Constant(f),Expression.Convert(p,typeof(object))),output),p).Compile();}
  static object Template(string id,string change="")
  {
-  var trace=New("MixedTrace+Limits",100,100,100,128,100000L,100000L,100000L,100000L,100000L);
+  var trace=New("MixedTrace+Limits",TemplateNodes,100,100,128,100000L,100000L,100000L,100000L,100000L);
   var resources=New("MixedSinkResources",trace,100000L,1000000L,100000L,change=="resources"?99999L:100000L);
   var leaves=Items("MixedSinkLeafDeclaration",New("MixedSinkLeafDeclaration","x",change=="degree"?2:1,change=="source"?"changed-source":"manufactured-source"));
   var marks=Items("MixedSinkMark",New("MixedSinkMark",change=="mark"?"changed":"tiny",1,change=="expansion",change=="expansion"?id+"/tiny.json":null));
@@ -272,6 +275,9 @@ static partial class Program
   {try{PreflightClient(args[1]).GetAwaiter().GetResult();}catch(Exception e){Console.Error.WriteLine(e.Message);Environment.ExitCode=1;}return;}
   if(args.Length==1&&args[0]=="--source-preparation")
   {try{SourcePreparationPrefix();}catch(Exception e){Console.Error.WriteLine(e.Message);Environment.ExitCode=1;}return;}
+  if(args.SequenceEqual(new[]{"--parameter-records"})){ParameterRecords();return;}
+  if(args.SequenceEqual(new[]{"--source-geometry-prefix"}))
+  {try{SourceGeometryTransportPrefix();}catch(Exception e){Console.Error.WriteLine(e.Message);Environment.ExitCode=1;}return;}
   if(args.Length==3&&args[0]=="--preflight-client-tail")
   {
    Need(args[2] is "exit7" or "stdout" or "linger","closed metadata-only process-tail fixture");
