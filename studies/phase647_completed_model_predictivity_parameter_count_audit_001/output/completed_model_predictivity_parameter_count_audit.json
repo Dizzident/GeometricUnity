@@ -1,0 +1,3113 @@
+{
+  "phaseId": "phase647-completed-model-predictivity-parameter-count-audit",
+  "terminalStatus": "predictivity-parameter-count-completed",
+  "scope": "Our construction in the spirit of the April 2021 draft, not the author\u0027s theory. Counting study: free parameters against independent flavour quantities, by exact ranks over the rationals. No measured value appears anywhere.",
+  "checksPassed": 27,
+  "checksTotal": 27,
+  "checks": [
+    {
+      "checkId": "control-general-matrices-rank-equals-hand-count",
+      "passed": true,
+      "detail": "invariant coordinates have Jacobian rank equal to the number of physical flavour quantities at every level, 3 rational points, 78 real parameters: Q: 10,10,10 (hand 10); C: 13,13,13 (hand 13); L19: 19,19,19 (hand 19); L20: 20,20,20 (hand 20); L22: 22,22,22 (hand 22); L25: 25,25,25 (hand 25)"
+    },
+    {
+      "checkId": "control-general-real-matrices-rank",
+      "passed": true,
+      "detail": "all entries real: every phase direction is lost (the phase-blind class has fewer independent quantities): Q: 9,9,9 (hand 9); C: 12,12,12 (hand 12); L19: 17,17,17 (hand 17); L20: 18,18,18 (hand 18); L22: 18,18,18 (hand 18); L25: 21,21,21 (hand 21)"
+    },
+    {
+      "checkId": "control-toy-two-couplings-fixed-ratios",
+      "passed": true,
+      "detail": "M1 = H \u002B F, M2 = H - 3F, M3 = H \u002B 2F, real symmetric 2x2; sectors 1 and 2 share a basis (2 \u002B 2 eigenvalues and one angle), sector 3 has 2 eigenvalues. Hand count: 6 - 1 = 5 parameters; two sectors N = 5, generic r = 5 (attained at 3 of 5 points), 0 relations; three sectors N = 7, generic r = 5 (attained at 4 of 5 points), 2 relations (control 5/7, model 4/5, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: M1, [M1^2, M2^2] = 0]; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 4/6, model 4/4, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: [M1^2, M2^2] = 0, [control 1^2, control 2^2] = 0]); the two relations are the stated signed-trace identities, exact at 5 points and violated by independent matrices"
+    },
+    {
+      "checkId": "parameter-count-S1c",
+      "passed": true,
+      "detail": "real dimension 16; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 11,11,11 -\u003E 5 parameters modulo redefinitions (hand 5); with the rephasings invisible at low energy: orbit 12,12,12 -\u003E 4 effective (hand 4); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: H -\u003E 3 real by the family rotation; |v_u/v_d|; arg(v_u/v_d) (not visible at low energy); overall scale absorbed in H"
+    },
+    {
+      "checkId": "parameter-count-S1r",
+      "passed": true,
+      "detail": "real dimension 14; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 11,11,11 -\u003E 3 parameters modulo redefinitions (hand 3); with the rephasings invisible at low energy: orbit 11,11,11 -\u003E 3 effective (hand 3); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: H -\u003E 3 real; the amplitude is absorbed"
+    },
+    {
+      "checkId": "parameter-count-S1b",
+      "passed": true,
+      "detail": "real dimension 30; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 17 parameters modulo redefinitions (hand 17); with the rephasings invisible at low energy: orbit 15,15,15 -\u003E 15 effective (hand 15); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H) \u002B 1 (|v_d/v_u|) \u002B 11 (F complex symmetric up to an overall phase, scale merged with v_R) = 15 modulo the listed redundancies; two further phases of F are invisible to every invariant (accidental rephasings when all Dirac-type matrices are simultaneously diagonal), so the maximal rank is 13"
+    },
+    {
+      "checkId": "parameter-count-S2-I",
+      "passed": true,
+      "detail": "real dimension 34; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 21 parameters modulo redefinitions (hand 21); with the rephasings invisible at low energy: orbit 15,15,15 -\u003E 19 effective (hand 19); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H diagonal real) \u002B 12 (F complex symmetric) \u002B 1 (|r1|) \u002B 2 (r2 complex) \u002B 1 (|r_R|) = 19; two more phases (arg r1, arg r_R) are model parameters that no low-energy quantity sees"
+    },
+    {
+      "checkId": "parameter-count-S2-T",
+      "passed": true,
+      "detail": "real dimension 36; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 23 parameters modulo redefinitions (hand 23); with the rephasings invisible at low energy: orbit 16,16,16 -\u003E 20 effective (hand 20); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 19 as for S2-I with |r_L| in place of |r_R|, plus |v_R| which only sets the heavy singlet scale"
+    },
+    {
+      "checkId": "parameter-count-S2-B",
+      "passed": true,
+      "detail": "real dimension 36; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 23 parameters modulo redefinitions (hand 23); with the rephasings invisible at low energy: orbit 15,15,15 -\u003E 21 effective (hand 21); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 19 \u002B |r_L| \u002B relative phase of the two neutral terms = 21"
+    },
+    {
+      "checkId": "parameter-count-S3-I",
+      "passed": true,
+      "detail": "real dimension 17; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 5,5,5 -\u003E 12 parameters modulo redefinitions (hand 12); with the rephasings invisible at low energy: orbit 5,5,5 -\u003E 12 effective (hand 12); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H diagonal) \u002B 6 (F real symmetric) \u002B r1 \u002B r2 \u002B r_R = 12"
+    },
+    {
+      "checkId": "parameter-count-S3-T",
+      "passed": true,
+      "detail": "real dimension 18; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 5,5,5 -\u003E 13 parameters modulo redefinitions (hand 13); with the rephasings invisible at low energy: orbit 5,5,5 -\u003E 13 effective (hand 13); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 \u002B 6 \u002B r1 \u002B r2 \u002B r_L = 12 at low energy, plus v_R for the heavy scale"
+    },
+    {
+      "checkId": "parameter-count-S3-B",
+      "passed": true,
+      "detail": "real dimension 18; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 5,5,5 -\u003E 13 parameters modulo redefinitions (hand 13); with the rephasings invisible at low energy: orbit 5,5,5 -\u003E 13 effective (hand 13); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 \u002B 6 \u002B r1 \u002B r2 \u002B r_R \u002B r_L = 13"
+    },
+    {
+      "checkId": "parameter-count-S4-I",
+      "passed": true,
+      "detail": "real dimension 48; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 15,15,15 -\u003E 33 parameters modulo redefinitions (hand 33); with the rephasings invisible at low energy: orbit 17,17,17 -\u003E 31 effective (hand 31); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 19 (S2-I) \u002B 6 (G complex antisymmetric) \u002B 2 x 4 (four complex three-form amplitudes) - 2 (rescaling of G) = 31"
+    },
+    {
+      "checkId": "parameter-count-S4r-I",
+      "passed": true,
+      "detail": "real dimension 24; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 6,6,6 -\u003E 18 parameters modulo redefinitions (hand 18); with the rephasings invisible at low energy: orbit 6,6,6 -\u003E 18 effective (hand 18); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 12 (S3-I) \u002B 3 (G real antisymmetric) \u002B 4 - 1 = 18"
+    },
+    {
+      "checkId": "rank-stable-at-three-rational-points",
+      "passed": true,
+      "detail": "every (scenario, level) rank is the same at the 3 independent random rational points"
+    },
+    {
+      "checkId": "rank-within-upper-bounds",
+      "passed": true,
+      "detail": "every rank is at most min(N of the class, effective parameter count)"
+    },
+    {
+      "checkId": "relations-are-scale-free-up-to-l22",
+      "passed": true,
+      "detail": "levels Q, C, L19, L20, L22: appending the overall charged scale and the overall light neutral scale as extra directions changes no rank: every relation there is among dimensionless ratios within a sector class"
+    },
+    {
+      "checkId": "heavy-scale-tie-only-with-type-one-term",
+      "passed": true,
+      "detail": "level L25: the three sector scales (charged, light neutral, heavy) are not independently free in: S1b, S2-I, S2-B, S3-I, S3-B, S4r-I, S2-I\u002BEU, S3-I\u002BEU, S3-I\u002BEHS, S3-I\u002BEHB; all of these contain the type-I-like term, where one relation ties the product of light and heavy scales to the square of the charged scale (still dimensionless overall). First run: this was asserted absent at every level and failed; see STUDY.md"
+    },
+    {
+      "checkId": "effective-parameters-all-visible-at-l25",
+      "passed": true,
+      "detail": "rank at L25 equals the effective parameter count for S2-I, S2-T, S2-B, S3-I, S3-T, S3-B, S4r-I: the invariants see every parameter that is not a redundancy (S4-I has more parameters than quantities; S1b: rank 13 against 15, two phases of F are invisible because all Dirac-type matrices are simultaneously diagonal)"
+    },
+    {
+      "checkId": "s1-trivial-quark-mixing",
+      "passed": true,
+      "detail": "[H_u, H_d] = 0 exactly at every S1 point; quark-sector rank 4 of 10 (complex doublet content: 3 down-type quantities \u002B 1 ratio), 3 of 10 (real 10); level C: 4 and 3 of 13, i.e. 9 and 10 relations"
+    },
+    {
+      "checkId": "s2-s3-s4-non-trivial-quark-mixing",
+      "passed": true,
+      "detail": "[H_u, H_d] != 0 at every point of S2, S3, S4; the phase invariant Im tr[H_u,H_d]^3 is nonzero in S2 and S4 and exactly zero in S3 (real)"
+    },
+    {
+      "checkId": "s1-proportionality-identities",
+      "passed": true,
+      "detail": "11 polynomial identities among the invariants (3 \u002B 2 \u002B 4 \u002B commutator \u002B phase invariant; 9 independent by the rank count) vanish exactly at 3 rational S1 points: True; none of them vanishes at the 3 general control points: True"
+    },
+    {
+      "checkId": "s2-two-linear-matrix-relations",
+      "passed": true,
+      "detail": "S2-I: the four Dirac-type matrices span a two-dimensional space; M_e and M_nuD are the stated combinations of M_u and M_d, and M_R is proportional to M_d - M_e: exact at 3 rational points: True; D != 0: True"
+    },
+    {
+      "checkId": "s3-two-linear-matrix-relations",
+      "passed": true,
+      "detail": "S3-I: the four Dirac-type matrices span a two-dimensional space; M_e and M_nuD are the stated combinations of M_u and M_d, and M_R is proportional to M_d - M_e: exact at 3 rational points: True; D != 0: True"
+    },
+    {
+      "checkId": "s3-explicit-charged-lepton-relation",
+      "passed": true,
+      "detail": "S3: the one relation among charged-lepton, down-type and up-type quantities and quark mixing, as a resultant of signed-trace polynomials: vanishes exactly at 3 rational S3 points: True; nonzero for unrelated real symmetric matrices: True"
+    },
+    {
+      "checkId": "exotic-mixing-common-matrix-changes-nothing",
+      "passed": true,
+      "detail": "a mixing matrix common to all members of a family is absorbed in H and F: ranks unchanged. S2-I: C 13, L19 19, L20 19, L22 19 | S2-I\u002BEU: C 13, L19 19, L20 19, L22 19 | S3-I: C 11, L19 12, L20 12, L22 12 | S3-I\u002BEU: C 11, L19 12, L20 12, L22 12"
+    },
+    {
+      "checkId": "exotic-mixing-member-dependent-recorded",
+      "passed": true,
+      "detail": "member-dependent mixing. S2 (N = 22): S2-I\u002BEHS: C 13, L19 19, L20 20, L22 22 | S2-I\u002BEHB: C 13, L19 19, L20 20, L22 22 | S2-I\u002BELB: C 13, L19 19, L20 20, L22 22 | S2-I\u002BEI: C 13, L19 19, L20 20, L22 22. S3 (phase-blind N: C 12, L19 17, L20 18, L22 18): S3-I\u002BEHS: C 12, L19 17, L20 17, L22 17 | S3-I\u002BEHB: C 12, L19 17, L20 18, L22 18 | S3-I\u002BELB: C 12, L19 17, L20 18, L22 18 | S3-I\u002BEI: C 12, L19 17, L20 18, L22 18. All S2 relations lost in every variant: True; all S3 phase-blind relations lost in every variant: False"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "Q 10, C 13, L19 19, L20 20, L22 22, L25 25"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "Q 9, C 12, L19 17, L20 18, L22 18, L25 21"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "6 - 1 = 5 parameters; two sectors N = 5, generic r = 5 (attained at 3 of 5 points), 0 relations; three sectors N = 7, generic r = 5 (attained at 4 of 5 points), 2 relations (control 5/7, model 4/5, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: M1, [M1^2, M2^2] = 0]; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 4/6, model 4/4, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: [M1^2, M2^2] = 0, [control 1^2, control 2^2] = 0])"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "S1c: 5 / 4 parameters, Q 4, C 4; S1r: 3 parameters, Q 3, C 3"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "S2-I: 21 / 19 parameters, Q 10, C 13, L19 19, L20 19, L22 19, L25 19"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "S2-T: 23 / 20, Q 10, C 13, L19 19, L20 19, L22 19, L25 20; S2-B: 23 / 21, Q 10, C 13, L19 19, L20 20, L22 21, L25 21"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "S3-I: 12 parameters, Q 9, C 11, L19 12, L20 12, L22 12, L25 12; S3-T: Q 9, C 11, L19 12, L20 12, L22 12, L25 13; S3-B: Q 9, C 11, L19 13, L20 13, L22 13, L25 13"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "S4-I: 33 / 31 parameters, Q 10, C 13, L19 19, L20 20, L22 22, L25 25; S4r-I: 18 parameters, Q 9, C 12, L19 17, L20 18, L22 18, L25 18"
+    },
+    {
+      "predictionId": "P9",
+      "held": false,
+      "observed": "common matrix harmless: True; S2 member-dependent L22 ranks: 22,22,22,22 (22 = all lost); S3: 17,18,18,18 (18 = all lost)"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "vanishes at S3 points: True; non-vacuous: True"
+    },
+    {
+      "predictionId": "P11",
+      "held": false,
+      "observed": "levels up to L22: all scale directions tangent (held); level L25: heavy scale tied in S1b, S2-I, S2-B, S3-I, S3-B, S4r-I, S2-I\u002BEU, S3-I\u002BEU, S3-I\u002BEHS, S3-I\u002BEHB (not anticipated: the prediction ignored that the heavy matrix enters the light one)"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "scenarios with non-trivial quark mixing and a relation among charged-fermion quantities beyond the assumed absence of phases: S3-I, S3-T, S3-B; S2 relations only through the neutral sector: True; S4 not predictive: True"
+    }
+  ],
+  "predictionsHeld": 10,
+  "predictionsTotal": 12,
+  "verdict": {
+    "question": "Does the completed construction have fewer free parameters than the independent flavour quantities it must describe, and how many relations does it impose?",
+    "s1": "vector 10 only: 4 effective parameters (complex doublet content) or 3 (real 10) against 13 charged-fermion quantities: 9 / 10 relations, all of the proportionality type, including identically trivial quark mixing. Maximally constraining and not viable as a description of mixing (phase643).",
+    "s2": "H \u002B F complex: 19 effective parameters with one neutral term, 21 with both. Charged fermions and quark mixing: rank 13 of 13, NO relation. Oscillation-type level: rank 19 of 19. L20: 19 of 20. L22: 19 of 22 (3 relations) with one neutral term, 21 of 22 (1) with both. The relations constrain only the absolute light neutral scale and the Majorana-type phases in terms of everything else.",
+    "s3": "H \u002B F real: 12 parameters. Charged fermions and quark mixing: rank 11; against the phase-blind class (12 quantities) that is 1 relation(s); with the neutral sector rank 12 against 18 phase-blind quantities: 6 relations (one neutral term), 5 (both terms). The absence of every phase is an input assumption of this scenario, not a result.",
+    "s4": "H \u002B F \u002B G complex: 31 effective parameters; rank 22 of 22: no relation. Real version: 18 parameters, rank 18 against 18 phase-blind quantities.",
+    "exoticBlock": "mixing with the family-like part of the exotic block: harmless if common to all members of a family; any member-dependent mixing tried here raises the S2 rank at L22 to 22/22/22/22 of 22 and the S3 rank to 17/18/18/18 of 18.",
+    "claimBoundary": "parameter and relation COUNTS of a constructed model at tree level at the symmetry-breaking scale; no measured value is used; no relation is tested against observation; nothing here is a prediction of a physical quantity"
+  },
+  "observableCounts": {
+    "conventions": "tree level, at the symmetry-breaking scale; masses = singular values of the sector matrices; mixing = mismatch of the left-handed (weak-doublet) bases; rotations of the weak singlets are unobservable; light neutral states of Majorana type",
+    "chargedFermionMasses": {
+      "upType": 3,
+      "downType": 3,
+      "chargedLeptons": 3,
+      "total": 9
+    },
+    "quarkMixing": {
+      "angles": 3,
+      "phases": 1,
+      "total": 4
+    },
+    "lightNeutral": {
+      "masses": 3,
+      "angles": 3,
+      "diracTypePhase": 1,
+      "majoranaTypePhases": 2,
+      "total": 9
+    },
+    "heavySinglets": {
+      "masses": 3,
+      "note": "their mixings are not observable at low energy; kept separate"
+    },
+    "levelC": 13,
+    "levelL19": "13 \u002B 6 = 19: neutral sector without the absolute scale and without Majorana-type phases (2 squared-mass splittings, 3 angles, 1 Dirac-type phase)",
+    "levelL20": "13 \u002B 7 = 20: with the absolute neutral scale, without Majorana-type phases",
+    "levelL22": "13 \u002B 9 = 22: all low-energy flavour quantities",
+    "levelL25": "22 \u002B 3 = 25: with the heavy singlet masses",
+    "dimensionless": "one overall scale for the charged sectors and one for the light neutral sector: C 12, L19 17, L20 18, L22 20 dimensionless quantities (L25: 22 if the heavy scale is counted as a third scale). Because the two scale directions are tangent to every model image, N - r is the same for the dimensionless quantities.",
+    "phaseBlindClass": "if all matrices are real every phase is trivial: C 12, L19 17, L20 18, L22 18, L25 21"
+  },
+  "scenarioTable": [
+    {
+      "scenario": "GEN",
+      "description": "control: completely general independent complex matrices (M_u, M_d, M_e general; light and heavy neutral matrices complex symmetric)",
+      "parameterSpaceRealDimension": 78,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 22,
+          "rankAtEachPoint": [
+            22,
+            22,
+            22
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 25,
+          "rankAtEachPoint": [
+            25,
+            25,
+            25
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "GENR",
+      "description": "control: the same with all entries real",
+      "parameterSpaceRealDimension": 39,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 21,
+          "rankAtEachPoint": [
+            21,
+            21,
+            21
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S1c",
+      "description": "S1: vector 10 only, complex doublet content (two complex vacuum values)",
+      "parameterSpaceRealDimension": 16,
+      "parametersModuloRedefinitions": 5,
+      "parametersEffectiveAtLowEnergy": 4,
+      "handCount": "H -\u003E 3 real by the family rotation; |v_u/v_d|; arg(v_u/v_d) (not visible at low energy); overall scale absorbed in H",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 4,
+          "rankAtEachPoint": [
+            4,
+            4,
+            4
+          ],
+          "relationsNMinusR": 6,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 4,
+          "rankAtEachPoint": [
+            4,
+            4,
+            4
+          ],
+          "relationsNMinusR": 9,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S1r",
+      "description": "S1: one real vector 10 (single complex amplitude, |v_u| = |v_d|)",
+      "parameterSpaceRealDimension": 14,
+      "parametersModuloRedefinitions": 3,
+      "parametersEffectiveAtLowEnergy": 3,
+      "handCount": "H -\u003E 3 real; the amplitude is absorbed",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 3,
+          "rankAtEachPoint": [
+            3,
+            3,
+            3
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 3,
+          "rankAtEachPoint": [
+            3,
+            3,
+            3
+          ],
+          "relationsNMinusR": 10,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S1b",
+      "description": "S1 doublets, five-form only through the singlet vacuum value (M_R = v_R F, type-I-like term)",
+      "parameterSpaceRealDimension": 30,
+      "parametersModuloRedefinitions": 17,
+      "parametersEffectiveAtLowEnergy": 15,
+      "handCount": "3 (H) \u002B 1 (|v_d/v_u|) \u002B 11 (F complex symmetric up to an overall phase, scale merged with v_R) = 15 modulo the listed redundancies; two further phases of F are invisible to every invariant (accidental rephasings when all Dirac-type matrices are simultaneously diagonal), so the maximal rank is 13",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 4,
+          "rankAtEachPoint": [
+            4,
+            4,
+            4
+          ],
+          "relationsNMinusR": 6,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 4,
+          "rankAtEachPoint": [
+            4,
+            4,
+            4
+          ],
+          "relationsNMinusR": 9,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 9,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 11,
+          "rankAtEachPoint": [
+            11,
+            11,
+            11
+          ],
+          "relationsNMinusR": 9,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 9,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 12,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I",
+      "description": "S2: H \u002B F, all complex, type-I-like term only (v_L = 0)",
+      "parameterSpaceRealDimension": 34,
+      "parametersModuloRedefinitions": 21,
+      "parametersEffectiveAtLowEnergy": 19,
+      "handCount": "3 (H diagonal real) \u002B 12 (F complex symmetric) \u002B 1 (|r1|) \u002B 2 (r2 complex) \u002B 1 (|r_R|) = 19; two more phases (arg r1, arg r_R) are model parameters that no low-energy quantity sees",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 3,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 6,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S2-T",
+      "description": "S2: H \u002B F, all complex, triplet term only (light neutral matrix = v_L F)",
+      "parameterSpaceRealDimension": 36,
+      "parametersModuloRedefinitions": 23,
+      "parametersEffectiveAtLowEnergy": 20,
+      "handCount": "19 as for S2-I with |r_L| in place of |r_R|, plus |v_R| which only sets the heavy singlet scale",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 3,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 5,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S2-B",
+      "description": "S2: H \u002B F, all complex, both neutral terms",
+      "parameterSpaceRealDimension": 36,
+      "parametersModuloRedefinitions": 23,
+      "parametersEffectiveAtLowEnergy": 21,
+      "handCount": "19 \u002B |r_L| \u002B relative phase of the two neutral terms = 21",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 21,
+          "rankAtEachPoint": [
+            21,
+            21,
+            21
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 21,
+          "rankAtEachPoint": [
+            21,
+            21,
+            21
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I",
+      "description": "S3: real symmetric H, F, real vacuum values, type-I-like term only",
+      "parameterSpaceRealDimension": 17,
+      "parametersModuloRedefinitions": 12,
+      "parametersEffectiveAtLowEnergy": 12,
+      "handCount": "3 (H diagonal) \u002B 6 (F real symmetric) \u002B r1 \u002B r2 \u002B r_R = 12",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 11,
+          "rankAtEachPoint": [
+            11,
+            11,
+            11
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 1,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 5,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 8,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 6,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 10,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 6,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 13,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 9,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S3-T",
+      "description": "S3: real, triplet term only",
+      "parameterSpaceRealDimension": 18,
+      "parametersModuloRedefinitions": 13,
+      "parametersEffectiveAtLowEnergy": 13,
+      "handCount": "3 \u002B 6 \u002B r1 \u002B r2 \u002B r_L = 12 at low energy, plus v_R for the heavy scale",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 11,
+          "rankAtEachPoint": [
+            11,
+            11,
+            11
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 1,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 5,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 8,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 6,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 10,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 6,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 12,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 8,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S3-B",
+      "description": "S3: real, both neutral terms",
+      "parameterSpaceRealDimension": 18,
+      "parametersModuloRedefinitions": 13,
+      "parametersEffectiveAtLowEnergy": 13,
+      "handCount": "3 \u002B 6 \u002B r1 \u002B r2 \u002B r_R \u002B r_L = 13",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 11,
+          "rankAtEachPoint": [
+            11,
+            11,
+            11
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 1,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 6,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 4,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 5,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 9,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 5,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 12,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 8,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S4-I",
+      "description": "S4: H \u002B F \u002B G (three-form, antisymmetric), all complex, type-I-like term only",
+      "parameterSpaceRealDimension": 48,
+      "parametersModuloRedefinitions": 33,
+      "parametersEffectiveAtLowEnergy": 31,
+      "handCount": "19 (S2-I) \u002B 6 (G complex antisymmetric) \u002B 2 x 4 (four complex three-form amplitudes) - 2 (rescaling of G) = 31",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 22,
+          "rankAtEachPoint": [
+            22,
+            22,
+            22
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 25,
+          "rankAtEachPoint": [
+            25,
+            25,
+            25
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S4r-I",
+      "description": "S4 with every coupling and vacuum value real (extra, not in the brief)",
+      "parameterSpaceRealDimension": 24,
+      "parametersModuloRedefinitions": 18,
+      "parametersEffectiveAtLowEnergy": 18,
+      "handCount": "12 (S3-I) \u002B 3 (G real antisymmetric) \u002B 4 - 1 = 18",
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 3,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEU",
+      "description": "S2-I \u002B mixing with the exotic block, one general matrix common to all members of a family",
+      "parameterSpaceRealDimension": 52,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 3,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 6,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEHS",
+      "description": "S2-I \u002B member-dependent mixing: A = 1 (weak doublets), 1 \u002B K (weak singlets), K Hermitian",
+      "parameterSpaceRealDimension": 43,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 22,
+          "rankAtEachPoint": [
+            22,
+            22,
+            22
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 25,
+          "rankAtEachPoint": [
+            25,
+            25,
+            25
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEHB",
+      "description": "S2-I \u002B member-dependent mixing: A = 1 \u002B s K, K Hermitian, s = 1/9 quark members, 1 lepton members",
+      "parameterSpaceRealDimension": 43,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 22,
+          "rankAtEachPoint": [
+            22,
+            22,
+            22
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 25,
+          "rankAtEachPoint": [
+            25,
+            25,
+            25
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BELB",
+      "description": "S2-I \u002B member-dependent mixing: A = 1 \u002B (B-L) E, E general complex",
+      "parameterSpaceRealDimension": 52,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 22,
+          "rankAtEachPoint": [
+            22,
+            22,
+            22
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 25,
+          "rankAtEachPoint": [
+            25,
+            25,
+            25
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEI",
+      "description": "S2-I \u002B six independent general mixing matrices (one per member type)",
+      "parameterSpaceRealDimension": 142,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 10,
+          "rankAtEachPoint": [
+            10,
+            10,
+            10
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 13,
+          "rankAtEachPoint": [
+            13,
+            13,
+            13
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 19,
+          "rankAtEachPoint": [
+            19,
+            19,
+            19
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 20,
+          "rankAtEachPoint": [
+            20,
+            20,
+            20
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 22,
+          "rankAtEachPoint": [
+            22,
+            22,
+            22
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 25,
+          "rankAtEachPoint": [
+            25,
+            25,
+            25
+          ],
+          "relationsNMinusR": 0,
+          "observablesNPhaseBlindClass": null,
+          "relationsWithinPhaseBlindClass": null,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEU",
+      "description": "S3-I \u002B real mixing matrix common to all members",
+      "parameterSpaceRealDimension": 26,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 11,
+          "rankAtEachPoint": [
+            11,
+            11,
+            11
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 1,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 5,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 8,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 6,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 10,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 6,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 13,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 9,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEHS",
+      "description": "S3-I \u002B member-dependent mixing: A = 1 (weak doublets), 1 \u002B K (weak singlets), K real symmetric",
+      "parameterSpaceRealDimension": 23,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 3,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 1,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 5,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 1,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 8,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 4,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEHB",
+      "description": "S3-I \u002B member-dependent mixing: A = 1 \u002B s K, K real symmetric, s = 1/9 quark members, 1 lepton members",
+      "parameterSpaceRealDimension": 23,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 7,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 3,
+          "rankSaturatesUpperBound": false,
+          "genericRankStatus": "computed: equal at 3 independent rational points; a proven lower bound on the generic rank, generic with probability one",
+          "scaleDirectionsTangentToImage": false
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BELB",
+      "description": "S3-I \u002B member-dependent mixing: A = 1 \u002B (B-L) E, E general real",
+      "parameterSpaceRealDimension": 26,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 21,
+          "rankAtEachPoint": [
+            21,
+            21,
+            21
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEI",
+      "description": "S3-I \u002B six independent general real mixing matrices",
+      "parameterSpaceRealDimension": 71,
+      "parametersModuloRedefinitions": null,
+      "parametersEffectiveAtLowEnergy": null,
+      "handCount": null,
+      "levels": [
+        {
+          "level": "Q",
+          "levelMeaning": "quark sector alone: 6 masses, 3 angles, 1 phase",
+          "observablesN": 10,
+          "rankR": 9,
+          "rankAtEachPoint": [
+            9,
+            9,
+            9
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 9,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "C",
+          "levelMeaning": "charged fermions and quark mixing: 9 masses, 3 angles, 1 phase",
+          "observablesN": 13,
+          "rankR": 12,
+          "rankAtEachPoint": [
+            12,
+            12,
+            12
+          ],
+          "relationsNMinusR": 1,
+          "observablesNPhaseBlindClass": 12,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L19",
+          "levelMeaning": "C \u002B oscillation-type neutral subset: 2 squared-mass splittings, 3 angles, 1 Dirac-type phase",
+          "observablesN": 19,
+          "rankR": 17,
+          "rankAtEachPoint": [
+            17,
+            17,
+            17
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 17,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L20",
+          "levelMeaning": "C \u002B 3 light neutral masses, 3 angles, 1 Dirac-type phase",
+          "observablesN": 20,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 2,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L22",
+          "levelMeaning": "L20 \u002B 2 Majorana-type phases",
+          "observablesN": 22,
+          "rankR": 18,
+          "rankAtEachPoint": [
+            18,
+            18,
+            18
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 18,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        },
+        {
+          "level": "L25",
+          "levelMeaning": "L22 \u002B 3 heavy singlet masses",
+          "observablesN": 25,
+          "rankR": 21,
+          "rankAtEachPoint": [
+            21,
+            21,
+            21
+          ],
+          "relationsNMinusR": 4,
+          "observablesNPhaseBlindClass": 21,
+          "relationsWithinPhaseBlindClass": 0,
+          "rankSaturatesUpperBound": true,
+          "genericRankStatus": "proved generic: equals the upper bound min(N of the class, effective parameters), and rank at a point never exceeds the generic rank",
+          "scaleDirectionsTangentToImage": true
+        }
+      ]
+    }
+  ],
+  "neutralSectorContent": [
+    {
+      "scenario": "S1b",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-I",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 3,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-T",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 3,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 1,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 2,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-B",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 8,
+      "neutralQuantitiesDeterminedGivenCharged": 1,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 1,
+      "neutralQuantitiesDeterminedGivenCharged": 5,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 1,
+      "oscillationTypeDeterminedGivenCharged": 4,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-T",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 1,
+      "neutralQuantitiesDeterminedGivenCharged": 5,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 1,
+      "oscillationTypeDeterminedGivenCharged": 4,
+      "heavySingletMassesFreeGivenAllLowEnergy": 1,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 2,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S3-B",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 2,
+      "neutralQuantitiesDeterminedGivenCharged": 4,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 2,
+      "oscillationTypeDeterminedGivenCharged": 3,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S4-I",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S4r-I",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-I\u002BEU",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 3,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-I\u002BEHS",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-I\u002BEHB",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-I\u002BELB",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-I\u002BEI",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S3-I\u002BEU",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 1,
+      "neutralQuantitiesDeterminedGivenCharged": 5,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 1,
+      "oscillationTypeDeterminedGivenCharged": 4,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I\u002BEHS",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 5,
+      "neutralQuantitiesDeterminedGivenCharged": 1,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I\u002BEHB",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I\u002BELB",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S3-I\u002BEI",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    }
+  ],
+  "quarkMixingViability": {
+    "S1c": {
+      "quarkMixingNonTrivial": false,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S1r": {
+      "quarkMixingNonTrivial": false,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S1b": {
+      "quarkMixingNonTrivial": false,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S2-I": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S2-T": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S2-B": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S3-I": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S3-T": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S3-B": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S4-I": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S4r-I": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S2-I\u002BEU": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S2-I\u002BEHS": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S2-I\u002BEHB": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S2-I\u002BELB": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S2-I\u002BEI": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": true
+    },
+    "S3-I\u002BEU": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S3-I\u002BEHS": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S3-I\u002BEHB": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S3-I\u002BELB": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    },
+    "S3-I\u002BEI": {
+      "quarkMixingNonTrivial": true,
+      "quarkPhaseInvariantNonZero": false
+    }
+  },
+  "explicitRelations": {
+    "s1": [
+      "tr Hd^k = tr He^k, k = 1,2,3 (M_d = M_e)",
+      "(tr Hu)^2 tr Hd^2 - tr Hu^2 (tr Hd)^2 = 0",
+      "(tr Hu)^3 tr Hd^3 - tr Hu^3 (tr Hd)^3 = 0",
+      "tr(Hu^a Hd^b) (tr Hd)^a - (tr Hu)^a tr Hd^(a\u002Bb) = 0 for a,b in {1,2}",
+      "[Hu, Hd] = 0 and Im tr(Hu^2 Hd^2 Hu Hd) = 0"
+    ],
+    "s2": [
+      "D = v_u a_d - a_u v_d (nonzero generically)",
+      "M_e   = [ 4 v_d a_d M_u - (v_d a_u \u002B 3 a_d v_u) M_d ] / D",
+      "M_nuD = [ (v_u a_d \u002B 3 a_u v_d) M_u - 4 v_u a_u M_d ] / D",
+      "M_R = (v_R / 4 a_d) (M_d - M_e) = (v_R / 4 a_u) (M_u - M_nuD)",
+      "light neutral matrix (type-I-like term) = -M_nuD M_R^-1 M_nuD^T with both factors given by the lines above: a function of M_u, M_d, three complex ratios and nothing else"
+    ],
+    "s3": [
+      "signed traces of the real symmetric matrices: t_x = tr M_x, s_xy = tr(M_x M_y), c_xyz = tr(M_x M_y M_z)",
+      "beta = (t_e - alpha t_u) / t_d",
+      "q(alpha) = s_uu alpha^2 \u002B 2 s_ud alpha beta \u002B s_dd beta^2 - s_ee",
+      "c(alpha) = c_uuu alpha^3 \u002B 3 c_uud alpha^2 beta \u002B 3 c_udd alpha beta^2 \u002B c_ddd beta^3 - c_eee",
+      "relation: Resultant_alpha(q, c) = 0 (5 x 5 Sylvester determinant)",
+      "the signed traces are fixed by masses and mixing only up to the unobservable signs of the nine eigenvalues: the relation holds for one sign assignment"
+    ],
+    "toy": [
+      "4 tr M3 = 5 tr M1 - tr M2",
+      "16 tr M3^2 = 25 tr M1^2 - 10 tr(M1 M2) \u002B tr M2^2"
+    ]
+  },
+  "caveats": [
+    "(i) exotic-block mixing: see exoticBlock in the verdict and the scenario rows with \u002BE.. suffix; computed by the same rank method. The parametrisations of member-dependent mixing are our modelling choices (inferred), not derived from phase645.",
+    "(ii) all relations hold at tree level at the symmetry-breaking scale; evolution to low scales is not done and depends on undetermined intermediate scales and spectrum (unresolved).",
+    "(iii) which doublet combinations are light is chosen by hand; four independent complex amplitudes (v_u, v_d, a_u, a_d) are assumed for S2, plus four more for S4. Fewer independent amplitudes would mean more relations, more would mean fewer (not computed beyond the scenarios listed).",
+    "(iv) higher-dimensional operators are not included; each adds a family matrix and removes relations (inferred).",
+    "(v) generic-rank statements: proved where the rank meets its upper bound, otherwise computed at 3 random rational points (see genericRankStatus per row).",
+    "(vi) S3\u0027s reality condition is an extra assumption with no origin in the construction; relations counted against N include the trivial-phase statements, which are inputs. The honest count is the phase-blind one."
+  ],
+  "method": {
+    "arithmetic": "exact rationals (BigInteger); forward-mode derivatives; fraction-free elimination with every division checked exact",
+    "points": "3 independent pseudo-random rational points per scenario (numerators 1..6 with sign, denominators 1 or 2), fixed seeds",
+    "genericRank": "the rank of a Jacobian at a point never exceeds the generic rank; a rank equal to the upper bound min(N, effective parameters) is therefore the generic rank (proved); otherwise the common value at 3 points is a proven lower bound and generic with probability one (computed)",
+    "relations": "the model image is an r-dimensional subvariety of the N-dimensional space of observable quantities; N - r independent relations",
+    "invariants": [
+      "q.u1",
+      "q.u2",
+      "q.u3",
+      "q.d1",
+      "q.d2",
+      "q.d3",
+      "q.m11",
+      "q.m21",
+      "q.m12",
+      "q.m22",
+      "q.cp",
+      "e.1",
+      "e.2",
+      "e.3",
+      "n.1",
+      "n.2",
+      "n.3",
+      "n.m11",
+      "n.m21",
+      "n.m12",
+      "n.m22",
+      "n.cp",
+      "o.2",
+      "o.3",
+      "o.m11",
+      "o.m21",
+      "o.m12",
+      "o.m22",
+      "o.cp",
+      "j.1",
+      "j.2",
+      "j.3",
+      "j.4",
+      "j.5",
+      "j.6",
+      "j.7",
+      "j.8",
+      "j.9",
+      "r.1",
+      "r.2",
+      "r.3"
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 6.1
+}

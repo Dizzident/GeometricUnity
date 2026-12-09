@@ -1,0 +1,1579 @@
+{
+  "phaseId": "phase647-completed-model-predictivity-parameter-count-audit",
+  "terminalStatus": "predictivity-parameter-count-completed",
+  "checksPassed": 27,
+  "checksTotal": 27,
+  "checks": [
+    {
+      "checkId": "control-general-matrices-rank-equals-hand-count",
+      "passed": true,
+      "detail": "invariant coordinates have Jacobian rank equal to the number of physical flavour quantities at every level, 3 rational points, 78 real parameters: Q: 10,10,10 (hand 10); C: 13,13,13 (hand 13); L19: 19,19,19 (hand 19); L20: 20,20,20 (hand 20); L22: 22,22,22 (hand 22); L25: 25,25,25 (hand 25)"
+    },
+    {
+      "checkId": "control-general-real-matrices-rank",
+      "passed": true,
+      "detail": "all entries real: every phase direction is lost (the phase-blind class has fewer independent quantities): Q: 9,9,9 (hand 9); C: 12,12,12 (hand 12); L19: 17,17,17 (hand 17); L20: 18,18,18 (hand 18); L22: 18,18,18 (hand 18); L25: 21,21,21 (hand 21)"
+    },
+    {
+      "checkId": "control-toy-two-couplings-fixed-ratios",
+      "passed": true,
+      "detail": "M1 = H \u002B F, M2 = H - 3F, M3 = H \u002B 2F, real symmetric 2x2; sectors 1 and 2 share a basis (2 \u002B 2 eigenvalues and one angle), sector 3 has 2 eigenvalues. Hand count: 6 - 1 = 5 parameters; two sectors N = 5, generic r = 5 (attained at 3 of 5 points), 0 relations; three sectors N = 7, generic r = 5 (attained at 4 of 5 points), 2 relations (control 5/7, model 4/5, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: M1, [M1^2, M2^2] = 0]; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 4/6, model 4/4, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: [M1^2, M2^2] = 0, [control 1^2, control 2^2] = 0]); the two relations are the stated signed-trace identities, exact at 5 points and violated by independent matrices"
+    },
+    {
+      "checkId": "parameter-count-S1c",
+      "passed": true,
+      "detail": "real dimension 16; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 11,11,11 -\u003E 5 parameters modulo redefinitions (hand 5); with the rephasings invisible at low energy: orbit 12,12,12 -\u003E 4 effective (hand 4); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: H -\u003E 3 real by the family rotation; |v_u/v_d|; arg(v_u/v_d) (not visible at low energy); overall scale absorbed in H"
+    },
+    {
+      "checkId": "parameter-count-S1r",
+      "passed": true,
+      "detail": "real dimension 14; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 11,11,11 -\u003E 3 parameters modulo redefinitions (hand 3); with the rephasings invisible at low energy: orbit 11,11,11 -\u003E 3 effective (hand 3); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: H -\u003E 3 real; the amplitude is absorbed"
+    },
+    {
+      "checkId": "parameter-count-S1b",
+      "passed": true,
+      "detail": "real dimension 30; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 17 parameters modulo redefinitions (hand 17); with the rephasings invisible at low energy: orbit 15,15,15 -\u003E 15 effective (hand 15); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H) \u002B 1 (|v_d/v_u|) \u002B 11 (F complex symmetric up to an overall phase, scale merged with v_R) = 15 modulo the listed redundancies; two further phases of F are invisible to every invariant (accidental rephasings when all Dirac-type matrices are simultaneously diagonal), so the maximal rank is 13"
+    },
+    {
+      "checkId": "parameter-count-S2-I",
+      "passed": true,
+      "detail": "real dimension 34; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 21 parameters modulo redefinitions (hand 21); with the rephasings invisible at low energy: orbit 15,15,15 -\u003E 19 effective (hand 19); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H diagonal real) \u002B 12 (F complex symmetric) \u002B 1 (|r1|) \u002B 2 (r2 complex) \u002B 1 (|r_R|) = 19; two more phases (arg r1, arg r_R) are model parameters that no low-energy quantity sees"
+    },
+    {
+      "checkId": "parameter-count-S2-T",
+      "passed": true,
+      "detail": "real dimension 36; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 23 parameters modulo redefinitions (hand 23); with the rephasings invisible at low energy: orbit 16,16,16 -\u003E 20 effective (hand 20); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 19 as for S2-I with |r_L| in place of |r_R|, plus |v_R| which only sets the heavy singlet scale"
+    },
+    {
+      "checkId": "parameter-count-S2-B",
+      "passed": true,
+      "detail": "real dimension 36; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 13,13,13 -\u003E 23 parameters modulo redefinitions (hand 23); with the rephasings invisible at low energy: orbit 15,15,15 -\u003E 21 effective (hand 21); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 19 \u002B |r_L| \u002B relative phase of the two neutral terms = 21"
+    },
+    {
+      "checkId": "parameter-count-S3-I",
+      "passed": true,
+      "detail": "real dimension 17; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 5,5,5 -\u003E 12 parameters modulo redefinitions (hand 12); with the rephasings invisible at low energy: orbit 5,5,5 -\u003E 12 effective (hand 12); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H diagonal) \u002B 6 (F real symmetric) \u002B r1 \u002B r2 \u002B r_R = 12"
+    },
+    {
+      "checkId": "parameter-count-S3-T",
+      "passed": true,
+      "detail": "real dimension 18; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 5,5,5 -\u003E 13 parameters modulo redefinitions (hand 13); with the rephasings invisible at low energy: orbit 5,5,5 -\u003E 13 effective (hand 13); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 \u002B 6 \u002B r1 \u002B r2 \u002B r_L = 12 at low energy, plus v_R for the heavy scale"
+    },
+    {
+      "checkId": "parameter-count-S3-B",
+      "passed": true,
+      "detail": "real dimension 18; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 5,5,5 -\u003E 13 parameters modulo redefinitions (hand 13); with the rephasings invisible at low energy: orbit 5,5,5 -\u003E 13 effective (hand 13); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 \u002B 6 \u002B r1 \u002B r2 \u002B r_R \u002B r_L = 13"
+    },
+    {
+      "checkId": "parameter-count-S4-I",
+      "passed": true,
+      "detail": "real dimension 48; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 15,15,15 -\u003E 33 parameters modulo redefinitions (hand 33); with the rephasings invisible at low energy: orbit 17,17,17 -\u003E 31 effective (hand 31); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 19 (S2-I) \u002B 6 (G complex antisymmetric) \u002B 2 x 4 (four complex three-form amplitudes) - 2 (rescaling of G) = 31"
+    },
+    {
+      "checkId": "parameter-count-S4r-I",
+      "passed": true,
+      "detail": "real dimension 24; orbit of the redundancy group (exact rank of the infinitesimal action, 3 points): 6,6,6 -\u003E 18 parameters modulo redefinitions (hand 18); with the rephasings invisible at low energy: orbit 6,6,6 -\u003E 18 effective (hand 18); every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 12 (S3-I) \u002B 3 (G real antisymmetric) \u002B 4 - 1 = 18"
+    },
+    {
+      "checkId": "rank-stable-at-three-rational-points",
+      "passed": true,
+      "detail": "every (scenario, level) rank is the same at the 3 independent random rational points"
+    },
+    {
+      "checkId": "rank-within-upper-bounds",
+      "passed": true,
+      "detail": "every rank is at most min(N of the class, effective parameter count)"
+    },
+    {
+      "checkId": "relations-are-scale-free-up-to-l22",
+      "passed": true,
+      "detail": "levels Q, C, L19, L20, L22: appending the overall charged scale and the overall light neutral scale as extra directions changes no rank: every relation there is among dimensionless ratios within a sector class"
+    },
+    {
+      "checkId": "heavy-scale-tie-only-with-type-one-term",
+      "passed": true,
+      "detail": "level L25: the three sector scales (charged, light neutral, heavy) are not independently free in: S1b, S2-I, S2-B, S3-I, S3-B, S4r-I, S2-I\u002BEU, S3-I\u002BEU, S3-I\u002BEHS, S3-I\u002BEHB; all of these contain the type-I-like term, where one relation ties the product of light and heavy scales to the square of the charged scale (still dimensionless overall). First run: this was asserted absent at every level and failed; see STUDY.md"
+    },
+    {
+      "checkId": "effective-parameters-all-visible-at-l25",
+      "passed": true,
+      "detail": "rank at L25 equals the effective parameter count for S2-I, S2-T, S2-B, S3-I, S3-T, S3-B, S4r-I: the invariants see every parameter that is not a redundancy (S4-I has more parameters than quantities; S1b: rank 13 against 15, two phases of F are invisible because all Dirac-type matrices are simultaneously diagonal)"
+    },
+    {
+      "checkId": "s1-trivial-quark-mixing",
+      "passed": true,
+      "detail": "[H_u, H_d] = 0 exactly at every S1 point; quark-sector rank 4 of 10 (complex doublet content: 3 down-type quantities \u002B 1 ratio), 3 of 10 (real 10); level C: 4 and 3 of 13, i.e. 9 and 10 relations"
+    },
+    {
+      "checkId": "s2-s3-s4-non-trivial-quark-mixing",
+      "passed": true,
+      "detail": "[H_u, H_d] != 0 at every point of S2, S3, S4; the phase invariant Im tr[H_u,H_d]^3 is nonzero in S2 and S4 and exactly zero in S3 (real)"
+    },
+    {
+      "checkId": "s1-proportionality-identities",
+      "passed": true,
+      "detail": "11 polynomial identities among the invariants (3 \u002B 2 \u002B 4 \u002B commutator \u002B phase invariant; 9 independent by the rank count) vanish exactly at 3 rational S1 points: True; none of them vanishes at the 3 general control points: True"
+    },
+    {
+      "checkId": "s2-two-linear-matrix-relations",
+      "passed": true,
+      "detail": "S2-I: the four Dirac-type matrices span a two-dimensional space; M_e and M_nuD are the stated combinations of M_u and M_d, and M_R is proportional to M_d - M_e: exact at 3 rational points: True; D != 0: True"
+    },
+    {
+      "checkId": "s3-two-linear-matrix-relations",
+      "passed": true,
+      "detail": "S3-I: the four Dirac-type matrices span a two-dimensional space; M_e and M_nuD are the stated combinations of M_u and M_d, and M_R is proportional to M_d - M_e: exact at 3 rational points: True; D != 0: True"
+    },
+    {
+      "checkId": "s3-explicit-charged-lepton-relation",
+      "passed": true,
+      "detail": "S3: the one relation among charged-lepton, down-type and up-type quantities and quark mixing, as a resultant of signed-trace polynomials: vanishes exactly at 3 rational S3 points: True; nonzero for unrelated real symmetric matrices: True"
+    },
+    {
+      "checkId": "exotic-mixing-common-matrix-changes-nothing",
+      "passed": true,
+      "detail": "a mixing matrix common to all members of a family is absorbed in H and F: ranks unchanged. S2-I: C 13, L19 19, L20 19, L22 19 | S2-I\u002BEU: C 13, L19 19, L20 19, L22 19 | S3-I: C 11, L19 12, L20 12, L22 12 | S3-I\u002BEU: C 11, L19 12, L20 12, L22 12"
+    },
+    {
+      "checkId": "exotic-mixing-member-dependent-recorded",
+      "passed": true,
+      "detail": "member-dependent mixing. S2 (N = 22): S2-I\u002BEHS: C 13, L19 19, L20 20, L22 22 | S2-I\u002BEHB: C 13, L19 19, L20 20, L22 22 | S2-I\u002BELB: C 13, L19 19, L20 20, L22 22 | S2-I\u002BEI: C 13, L19 19, L20 20, L22 22. S3 (phase-blind N: C 12, L19 17, L20 18, L22 18): S3-I\u002BEHS: C 12, L19 17, L20 17, L22 17 | S3-I\u002BEHB: C 12, L19 17, L20 18, L22 18 | S3-I\u002BELB: C 12, L19 17, L20 18, L22 18 | S3-I\u002BEI: C 12, L19 17, L20 18, L22 18. All S2 relations lost in every variant: True; all S3 phase-blind relations lost in every variant: False"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "Q 10, C 13, L19 19, L20 20, L22 22, L25 25"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "Q 9, C 12, L19 17, L20 18, L22 18, L25 21"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "6 - 1 = 5 parameters; two sectors N = 5, generic r = 5 (attained at 3 of 5 points), 0 relations; three sectors N = 7, generic r = 5 (attained at 4 of 5 points), 2 relations (control 5/7, model 4/5, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: M1, [M1^2, M2^2] = 0]; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 5/7, model 5/5, orbit 1; control 4/6, model 4/4, orbit 1 [special point of the squared-matrix coordinates: traceless or commuting squares: [M1^2, M2^2] = 0, [control 1^2, control 2^2] = 0])"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "S1c: 5 / 4 parameters, Q 4, C 4; S1r: 3 parameters, Q 3, C 3"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "S2-I: 21 / 19 parameters, Q 10, C 13, L19 19, L20 19, L22 19, L25 19"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "S2-T: 23 / 20, Q 10, C 13, L19 19, L20 19, L22 19, L25 20; S2-B: 23 / 21, Q 10, C 13, L19 19, L20 20, L22 21, L25 21"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "S3-I: 12 parameters, Q 9, C 11, L19 12, L20 12, L22 12, L25 12; S3-T: Q 9, C 11, L19 12, L20 12, L22 12, L25 13; S3-B: Q 9, C 11, L19 13, L20 13, L22 13, L25 13"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "S4-I: 33 / 31 parameters, Q 10, C 13, L19 19, L20 20, L22 22, L25 25; S4r-I: 18 parameters, Q 9, C 12, L19 17, L20 18, L22 18, L25 18"
+    },
+    {
+      "predictionId": "P9",
+      "held": false,
+      "observed": "common matrix harmless: True; S2 member-dependent L22 ranks: 22,22,22,22 (22 = all lost); S3: 17,18,18,18 (18 = all lost)"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "vanishes at S3 points: True; non-vacuous: True"
+    },
+    {
+      "predictionId": "P11",
+      "held": false,
+      "observed": "levels up to L22: all scale directions tangent (held); level L25: heavy scale tied in S1b, S2-I, S2-B, S3-I, S3-B, S4r-I, S2-I\u002BEU, S3-I\u002BEU, S3-I\u002BEHS, S3-I\u002BEHB (not anticipated: the prediction ignored that the heavy matrix enters the light one)"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "scenarios with non-trivial quark mixing and a relation among charged-fermion quantities beyond the assumed absence of phases: S3-I, S3-T, S3-B; S2 relations only through the neutral sector: True; S4 not predictive: True"
+    }
+  ],
+  "predictionsHeld": 10,
+  "predictionsTotal": 12,
+  "verdict": {
+    "question": "Does the completed construction have fewer free parameters than the independent flavour quantities it must describe, and how many relations does it impose?",
+    "s1": "vector 10 only: 4 effective parameters (complex doublet content) or 3 (real 10) against 13 charged-fermion quantities: 9 / 10 relations, all of the proportionality type, including identically trivial quark mixing. Maximally constraining and not viable as a description of mixing (phase643).",
+    "s2": "H \u002B F complex: 19 effective parameters with one neutral term, 21 with both. Charged fermions and quark mixing: rank 13 of 13, NO relation. Oscillation-type level: rank 19 of 19. L20: 19 of 20. L22: 19 of 22 (3 relations) with one neutral term, 21 of 22 (1) with both. The relations constrain only the absolute light neutral scale and the Majorana-type phases in terms of everything else.",
+    "s3": "H \u002B F real: 12 parameters. Charged fermions and quark mixing: rank 11; against the phase-blind class (12 quantities) that is 1 relation(s); with the neutral sector rank 12 against 18 phase-blind quantities: 6 relations (one neutral term), 5 (both terms). The absence of every phase is an input assumption of this scenario, not a result.",
+    "s4": "H \u002B F \u002B G complex: 31 effective parameters; rank 22 of 22: no relation. Real version: 18 parameters, rank 18 against 18 phase-blind quantities.",
+    "exoticBlock": "mixing with the family-like part of the exotic block: harmless if common to all members of a family; any member-dependent mixing tried here raises the S2 rank at L22 to 22/22/22/22 of 22 and the S3 rank to 17/18/18/18 of 18.",
+    "claimBoundary": "parameter and relation COUNTS of a constructed model at tree level at the symmetry-breaking scale; no measured value is used; no relation is tested against observation; nothing here is a prediction of a physical quantity"
+  },
+  "observableCounts": {
+    "conventions": "tree level, at the symmetry-breaking scale; masses = singular values of the sector matrices; mixing = mismatch of the left-handed (weak-doublet) bases; rotations of the weak singlets are unobservable; light neutral states of Majorana type",
+    "chargedFermionMasses": {
+      "upType": 3,
+      "downType": 3,
+      "chargedLeptons": 3,
+      "total": 9
+    },
+    "quarkMixing": {
+      "angles": 3,
+      "phases": 1,
+      "total": 4
+    },
+    "lightNeutral": {
+      "masses": 3,
+      "angles": 3,
+      "diracTypePhase": 1,
+      "majoranaTypePhases": 2,
+      "total": 9
+    },
+    "heavySinglets": {
+      "masses": 3,
+      "note": "their mixings are not observable at low energy; kept separate"
+    },
+    "levelC": 13,
+    "levelL19": "13 \u002B 6 = 19: neutral sector without the absolute scale and without Majorana-type phases (2 squared-mass splittings, 3 angles, 1 Dirac-type phase)",
+    "levelL20": "13 \u002B 7 = 20: with the absolute neutral scale, without Majorana-type phases",
+    "levelL22": "13 \u002B 9 = 22: all low-energy flavour quantities",
+    "levelL25": "22 \u002B 3 = 25: with the heavy singlet masses",
+    "dimensionless": "one overall scale for the charged sectors and one for the light neutral sector: C 12, L19 17, L20 18, L22 20 dimensionless quantities (L25: 22 if the heavy scale is counted as a third scale). Because the two scale directions are tangent to every model image, N - r is the same for the dimensionless quantities.",
+    "phaseBlindClass": "if all matrices are real every phase is trivial: C 12, L19 17, L20 18, L22 18, L25 21"
+  },
+  "scenarioTable": [
+    {
+      "scenario": "GEN",
+      "parameters": 78,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "GENR",
+      "parameters": 39,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 21,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        }
+      ]
+    },
+    {
+      "scenario": "S1c",
+      "parameters": 4,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 4,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 4,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S1r",
+      "parameters": 3,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 3,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 3,
+          "relationsNMinusR": 10,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S1b",
+      "parameters": 15,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 4,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 4,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 10,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 11,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 13,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 13,
+          "relationsNMinusR": 12,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I",
+      "parameters": 19,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 19,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 19,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 19,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-T",
+      "parameters": 20,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 19,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 19,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 20,
+          "relationsNMinusR": 5,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-B",
+      "parameters": 21,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 21,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 21,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I",
+      "parameters": 12,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 11,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 12,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 5
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 12,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 12,
+          "relationsNMinusR": 10,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 12,
+          "relationsNMinusR": 13,
+          "relationsWithinPhaseBlindClass": 9
+        }
+      ]
+    },
+    {
+      "scenario": "S3-T",
+      "parameters": 13,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 11,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 12,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 5
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 12,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 12,
+          "relationsNMinusR": 10,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 13,
+          "relationsNMinusR": 12,
+          "relationsWithinPhaseBlindClass": 8
+        }
+      ]
+    },
+    {
+      "scenario": "S3-B",
+      "parameters": 13,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 11,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 13,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": 4
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 13,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 5
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 13,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": 5
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 13,
+          "relationsNMinusR": 12,
+          "relationsWithinPhaseBlindClass": 8
+        }
+      ]
+    },
+    {
+      "scenario": "S4-I",
+      "parameters": 31,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S4r-I",
+      "parameters": 18,
+      "parametersAreRawDimension": false,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 18,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 3
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEU",
+      "parameters": 52,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 19,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 19,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 19,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEHS",
+      "parameters": 43,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEHB",
+      "parameters": 43,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BELB",
+      "parameters": 52,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S2-I\u002BEI",
+      "parameters": 142,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 10,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEU",
+      "parameters": 26,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 11,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 12,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 5
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 12,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 12,
+          "relationsNMinusR": 10,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 12,
+          "relationsNMinusR": 13,
+          "relationsWithinPhaseBlindClass": 9
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEHS",
+      "parameters": 23,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 17,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 17,
+          "relationsNMinusR": 5,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 17,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 4
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEHB",
+      "parameters": 23,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 18,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 3
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BELB",
+      "parameters": 26,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 21,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        }
+      ]
+    },
+    {
+      "scenario": "S3-I\u002BEI",
+      "parameters": 71,
+      "parametersAreRawDimension": true,
+      "levels": [
+        {
+          "level": "Q",
+          "observablesN": 10,
+          "rankR": 9,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 21,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        }
+      ]
+    }
+  ],
+  "neutralSectorContent": [
+    {
+      "scenario": "S1b",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-I",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 3,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-T",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 3,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 1,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 2,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-B",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 8,
+      "neutralQuantitiesDeterminedGivenCharged": 1,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 1,
+      "neutralQuantitiesDeterminedGivenCharged": 5,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 1,
+      "oscillationTypeDeterminedGivenCharged": 4,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-T",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 1,
+      "neutralQuantitiesDeterminedGivenCharged": 5,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 1,
+      "oscillationTypeDeterminedGivenCharged": 4,
+      "heavySingletMassesFreeGivenAllLowEnergy": 1,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 2,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S3-B",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 2,
+      "neutralQuantitiesDeterminedGivenCharged": 4,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 2,
+      "oscillationTypeDeterminedGivenCharged": 3,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S4-I",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S4r-I",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-I\u002BEU",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 3,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S2-I\u002BEHS",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-I\u002BEHB",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-I\u002BELB",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S2-I\u002BEI",
+      "note": "9 light neutral quantities: 3 masses, 3 angles, 1 Dirac-type and 2 Majorana-type phases",
+      "neutralQuantitiesTotal": 9,
+      "neutralQuantitiesFreeGivenCharged": 9,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 6,
+      "oscillationTypeFreeGivenCharged": 6,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S3-I\u002BEU",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 1,
+      "neutralQuantitiesDeterminedGivenCharged": 5,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 1,
+      "oscillationTypeDeterminedGivenCharged": 4,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I\u002BEHS",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 5,
+      "neutralQuantitiesDeterminedGivenCharged": 1,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I\u002BEHB",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 0,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 3,
+      "heavyScaleIndependentOfLightAndChargedScales": false
+    },
+    {
+      "scenario": "S3-I\u002BELB",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    },
+    {
+      "scenario": "S3-I\u002BEI",
+      "note": "phase-blind class: the 3 neutral phases are trivial by assumption; 6 neutral quantities (3 masses, 3 angles) remain",
+      "neutralQuantitiesTotal": 6,
+      "neutralQuantitiesFreeGivenCharged": 6,
+      "neutralQuantitiesDeterminedGivenCharged": 0,
+      "oscillationTypeSubsetTotal": 5,
+      "oscillationTypeFreeGivenCharged": 5,
+      "oscillationTypeDeterminedGivenCharged": 0,
+      "heavySingletMassesFreeGivenAllLowEnergy": 3,
+      "heavySingletMassesDeterminedGivenAllLowEnergy": 0,
+      "heavyScaleIndependentOfLightAndChargedScales": true
+    }
+  ],
+  "caveats": [
+    "(i) exotic-block mixing: see exoticBlock in the verdict and the scenario rows with \u002BE.. suffix; computed by the same rank method. The parametrisations of member-dependent mixing are our modelling choices (inferred), not derived from phase645.",
+    "(ii) all relations hold at tree level at the symmetry-breaking scale; evolution to low scales is not done and depends on undetermined intermediate scales and spectrum (unresolved).",
+    "(iii) which doublet combinations are light is chosen by hand; four independent complex amplitudes (v_u, v_d, a_u, a_d) are assumed for S2, plus four more for S4. Fewer independent amplitudes would mean more relations, more would mean fewer (not computed beyond the scenarios listed).",
+    "(iv) higher-dimensional operators are not included; each adds a family matrix and removes relations (inferred).",
+    "(v) generic-rank statements: proved where the rank meets its upper bound, otherwise computed at 3 random rational points (see genericRankStatus per row).",
+    "(vi) S3\u0027s reality condition is an extra assumption with no origin in the construction; relations counted against N include the trivial-phase statements, which are inputs. The honest count is the phase-blind one."
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}

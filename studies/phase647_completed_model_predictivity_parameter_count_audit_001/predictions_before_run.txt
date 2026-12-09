@@ -1,0 +1,52 @@
+Phase647 predictions, written before any code of this study was compiled or run.
+Hand reasoning only. "r" = generic rank of the Jacobian (model parameters ->
+observable invariants); "N" = number of independent observable quantities at
+the level named; relations = N - r.
+
+Levels (hand counts of N):
+  C    charged fermions + quark mixing: 9 + 4                         = 13
+  L19  C + light neutral, oscillation-type subset
+       (2 splittings of squared masses, 3 angles, 1 Dirac-type phase) = 19
+  L20  C + 3 light neutral masses, 3 angles, 1 Dirac-type phase       = 20
+  L22  L20 + 2 Majorana-type phases                                   = 22
+  L25  L22 + 3 heavy singlet masses                                   = 25
+
+P1  Control, completely general independent matrices: ranks 10 (quark sector
+    alone), 13, 19, 20, 22, 25 at the five levels.
+P2  Control, general REAL matrices: quark sector 9 (the phase direction is
+    lost), C 12, L19 17, L20 18, L22 18, L25 21.
+P3  Toy (two real symmetric 2x2 couplings, fixed ratios): 5 parameters; two
+    sectors: N = 5, r = 5, 0 relations; three sectors: N = 7, r = 5, 2
+    relations, both explicit.
+P4  S1 (vector 10 only). Complex doublet content: 5 parameters modulo
+    redefinitions, 4 effective at low energy; level C: r = 4, 9 relations
+    (3: down-type = charged-lepton; 2: up-type proportional; 4: no mixing).
+    Real 10: 3 parameters, r = 3, 10 relations.
+P5  S2 (H + F, everything complex), type-I-like term only: 21 parameters
+    modulo redefinitions, 19 effective at low energy. r = 13 at C (NO
+    relation among charged-fermion quantities and quark mixing), r = 19 at
+    L19 (no relation), r = 19 at L20 (1 relation), r = 19 at L22 (3
+    relations), r = 19 at L25 (6 relations: heavy masses fixed too).
+P6  S2 triplet term only: same low-energy ranks as P5 (19 effective + one
+    decoupled heavy scale). Both terms: 21 effective, r = 21 at L22 (1
+    relation), r = 19 at L19 and 20 at L20 (0 relations).
+P7  S3 (real H, F, real vacuum values), type-I-like: 12 parameters; C: r = 11
+    (2 relations, one of them "no quark phase"); L22: r = 12 (10 relations
+    against N = 22; 6 against the real-class N = 18 of P2).
+P8  S4 (H + F + G, complex): 31 effective parameters; r = N at every level
+    (13, 19, 20, 22): NOT predictive. L25: 25.
+P9  Mixing with the family-like part of the exotic block: a mixing matrix
+    common to all members of a family changes no rank (absorbed in H, F);
+    any member-dependent mixing matrix raises r for S2 to N = 22 (all
+    relations lost) and for S3 to the real-class maximum 18.
+P10 S3 explicit relation: with signed invariants of the real symmetric
+    matrices, the resultant in alpha of the quadratic and cubic trace
+    equations for M_e = alpha M_u + beta M_d vanishes at every model point
+    and not at independent real symmetric matrices.
+P11 All relations are homogeneous (hold among dimensionless ratios): the
+    overall charged scale and the overall neutral scale are tangent to the
+    model image in every scenario that has the corresponding free scale.
+P12 Overall verdict expected: the only scenario with non-trivial quark mixing
+    and N - r > 0 at the charged-fermion level is S3; S2 is predictive only
+    through the neutral sector (absolute neutral scale and the two
+    Majorana-type phases); S4 is not predictive.
