@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../phase629_draft_generation_charge_table_branching_audit_001/Algebra.cs" Link="Phase629Algebra.cs" />
+    <Compile Include="../phase635_effective_chirality_coupling_classification_audit_001/Clifford.cs" Link="Phase635Clifford.cs" />
+  </ItemGroup>
+</Project>

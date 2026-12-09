@@ -1,0 +1,48 @@
+Phase645 - predictions written BEFORE any phase645 code was compiled or run (2026-12-09).
+Each is scored in the program output (checks "prediction-Pn") and in STUDY.md.
+Derived by hand from representation theory; agreement tests the code against the reasoning.
+
+Conventions (phase629/638): so(14,C) weights, indices 0..4 internal, 5,6 Lorentz. S+ = (L;16) + (R;16bar),
+S- = (L;16bar) + (R;16), "16" = internal half-spinor with an even number of minus signs. Real-carrier counting:
+one left-handed multiplet per conjugate pair. Half A = {nu in S+, zeta in Omega^1 (x) S-}.
+
+Family count
+P1  Half A contains exactly 3 left-handed spin-1/2 multiplets (L;16) and 0 of (L;16bar): 3 = 1 + 1 + 1 from
+    nu+, the 4D gamma-trace of the tangent components zeta_mu, and the internal gamma-trace of the normal
+    components zeta_n. In addition exactly one (1,1/2;16bar) (spin 3/2, conjugate internal representation) and
+    one (L;144bar-type) [the 144-dimensional irreducible inside 10 (x) 16bar]. Dimensions 64 + 896 = 960.
+P2  The count 3 is the same for internal dimension n = 2, 6, 10, 14 (odd internal rank, complex internal spinor).
+    It is a property of the field content (0-form + 1-form spinor), not of the number 14. For n = 8 (even rank)
+    the multiplicity of (L;Delta+) is also 3 but the internal spinor is self-conjugate, so "family" has no
+    chiral meaning there.
+P3  A spinor-valued k-form (chirality alternating with k) contributes min(k,4)+1 such multiplets: 1, 2, 3, 4 for
+    k = 0, 1, 2, 3. So 0-form + 1-form + 2-form content would give 6, not 3.
+P4  14D gamma-trace sector G = T + N (same spinor in tangent-trace and normal-trace embeddings);
+    F = 5 T - 2 N (n T - 4 N in general) is the 14D-gamma-traceless combination; trace(T) = 4, trace(N) = 10;
+    G and F are orthogonal for the invariant pairing (weights 4 and 10) and for the positive form.
+    T and N are each preserved by exactly the 51 generators of so(1,3)+so(6,4); G by all 91.
+P5  The three families are images of ONE module S+ under equivariant injections: identical handedness and
+    identical signed Standard Model content (3,2)_1 + (3bar,1)_-4 + (3bar,1)_2 + (1,2)_-3 + (1,1)_6 + (1,1)_0
+    (n = 6Y). Half B is the exact conjugate (three mirror families).
+
+Accompanying states
+P6  Z- (the 144bar-type block): family-type net index (3,2,1,1,1); vector-like inside itself: real (8,1)_0,
+    (1,3)_0, (1,1)_0 and the pairs (3,2)_-5/(3bar,2)_5, (3bar,1)_2/(3,1)_-2, (1,2)_-3/(1,2)_3: 34 states;
+    110 states chiral. Under k = so(6)+so(4): (4,2,1)+(4bar,1,2)+(20,2,1)+(20bar,1,2)+(4bar,3,2)+(4,2,3),
+    i.e. it contains a k-level copy of the family representation.
+P7  Half A alone: k-invariant bare terms pair nothing (no conjugate pair of k-irreducibles at spin 1/2 or 3/2).
+    Standard-Model-invariant (v0-level) terms leave the family-type index (6,5,4,4,4) plus exotics unpaired at
+    spin 1/2, and 15 of the 16 states of the spin-3/2 16bar unpaired. Half A alone cannot be reduced to three
+    families by electroweak-preserving terms.
+P8  Among the 32 subsets of half-B sectors {nu-, tangentTrace+, normalTrace+, Z+, Q+} added to half A, exactly
+    one, {Z+, Q+}, leaves exactly three families (45 chiral states) and nothing else light after generic
+    Standard-Model-invariant terms; the three neutral singlets are paired through the v0 channel (16 x 16 has
+    exactly one h-singlet, [N,N], reached linearly in v0).
+P9  The three origin sectors are NOT protected: 16 (x) Z+ contains exactly 2 k-singlets (and no singlet of the
+    full internal algebra), so k-invariant bare terms pair the origin families with Z+; the light three are
+    then mixtures with the family-like k-submultiplet of Z-. Only the number 3 (an index) is protected.
+P10 No texture: all six symmetric entries of the 3x3 family matrix are free for the vector (10) and five-form
+    order parameters, three antisymmetric entries for the three-form, both by Schur (reduced symmetry) and when
+    the couplings are required to descend from 14D-covariant bilinears (rank of the reduction map is full).
+P11 (less certain) For a normal five-form Phi, Gamma^n Phi Gamma_n = 0 on the ten normal directions, so one of
+    the two nu-zeta structures does not reach the normal-trace family; the map is still of full rank.

@@ -1,0 +1,2687 @@
+{
+  "phaseId": "phase645-reduced-symmetry-fermion-content-family-count-completion",
+  "generatedAt": "2026-12-09T22:42:28.3450996Z",
+  "terminalStatus": "construction-complete-three-left-handed-families-forced-by-zero-form-plus-one-form-content-independent-of-dimension-partners-lifted-only-with-hand-picked-conjugate-sectors-no-forced-family-texture-no-physical-claim",
+  "promotedPhysicalMassClaimCount": 0,
+  "scope": "our construction in the spirit of the April 2021 draft, not the author\u0027s theory; exact representation bookkeeping; no dynamics, no quantity in physical units, no comparison with measurement, no validated prediction",
+  "conventions": "phase629/638: so(14,C) weights, indices 0..4 internal, 5,6 Lorentz; S\u002B = (L;16)\u002B(R;16bar); left-handed = j1 \u003E j2; n = 6Y; real-carrier counting (one left-handed multiplet per conjugate pair); k = so(6)\u002Bso(4), h = su(3)\u002Bsu(2)\u002Bu(1); v0 = Re(z0 z1 z2 z3 zbar4)",
+  "answers": {
+    "q1FamilyCount": "proved \u002B computed: for a spinor (0-form) plus a spinor-valued one-form in D = 4 \u002B n reduced to Spin(1,3) x Spin(internal), one chiral half contains exactly 3 left-handed spin-1/2 copies of the basic internal spinor: 1 (0-form) \u002B 1 (4D gamma-trace of the tangent components) \u002B 1 (internal gamma-trace of the normal components). Independent of n (tested n = 2, 6, 10, 14). It follows from the field content, not from the dimension 14; a k-form spinor contributes min(k,4)\u002B1.",
+    "q2Partners": "computed: half A also carries a spin-3/2 conjugate family and a 144-dimensional block that is chiral under the Standard Model algebra (110 of 144 states). Within half A no electroweak-preserving term removes them. Adding the conjugate block Z\u002B and the conjugate spin-3/2 sector Q\u002B from half B (and nothing else from half B) pairs everything except exactly three families; this is the unique such subset and it is chosen by hand (it splits the field zeta\u002B). The three surviving families are protected as an index only: k-invariant bare terms mix the origin sectors with Z\u002B.",
+    "familyTexture": "computed: none forced. All entries allowed by the symmetry of the internal form are free, both by Schur and from 14D-covariant structures.",
+    "byHand": [
+      "the reduction of the symmetry to Spin(1,3) x internal and the compact dressing (phases 637-640)",
+      "keeping half A and, from half B, only Z\u002B and Q\u002B (splits zeta\u002B; no principle offered by the draft or by this study)",
+      "the scales of the bare terms and of v0",
+      "treating the gamma-trace components of zeta as independent propagating spin-1/2 fields (no kinetic analysis here)"
+    ]
+  },
+  "predictions": [
+    {
+      "predictionId": "P2",
+      "statement": "the count 3 is the same for n = 2, 6, 10, 14; for n = 8 the multiplicity is 3 but the internal spinor is self-conjugate",
+      "held": true,
+      "observed": "odd ranks all 3; n=8: (L;Delta\u002B) x 3, carrier closed under the L\u003C-\u003ER, weight-negating conjugation: False (Delta\u002B and Delta- are each self-conjugate there, so the half carries L(3 Delta\u002B) \u002B R(3 Delta-) with no complex internal representation)"
+    },
+    {
+      "predictionId": "P3",
+      "statement": "a spinor-valued k-form contributes min(k,4)\u002B1: 1, 2, 3, 4 for k = 0..3; 0\u002B1\u002B2-form content gives 6",
+      "held": true,
+      "observed": "n=10: 1,2,3,4; 0\u002B1\u002B2 total 6"
+    },
+    {
+      "predictionId": "P1",
+      "statement": "half A: exactly 3 (L;16) = 1\u002B1\u002B1, no (L;16bar) at spin 1/2, one (1,1/2;16bar), one (L;144bar); 64 \u002B 896 = 960",
+      "held": true,
+      "observed": "(L;16) x 3, (L;16bar) x 0"
+    },
+    {
+      "predictionId": "P6",
+      "statement": "Z-: family-type index (3,2,1,1,1); 34 states vector-like inside it, 110 chiral; k-content (4,2,1)\u002B(4bar,1,2)\u002B(20,2,1)\u002B(20bar,1,2)\u002B(4bar,3,2)\u002B(4,2,3)",
+      "held": true,
+      "observed": "index (3,2,1,1,1); vector-like 34, chiral 110; k: (4bar;3,2) \u002B (4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B (4bar;1,2)"
+    },
+    {
+      "predictionId": "P9",
+      "statement": "16 (x) Z\u002B contains exactly 2 k-singlets and no singlet of the full internal algebra: the origin families are not protected, only the number 3",
+      "held": true,
+      "observed": "k-singlets 2, full-algebra singlets 0, h-singlets 11; 16 (x) Z-: k 0, h 3, v0-linear 3"
+    },
+    {
+      "predictionId": "P7",
+      "statement": "half A alone: k-invariant terms pair nothing; h-invariant terms leave index (6,5,4,4,4) plus exotics at spin 1/2 and 15 states at spin 3/2",
+      "held": true,
+      "observed": "k paired 0/0; index (6,5,4,4,4); spin-3/2 unpaired states 15"
+    },
+    {
+      "predictionId": "P8",
+      "statement": "exactly one subset, {Z\u002B, Q\u002B}, leaves exactly three families (45 chiral states) and nothing else",
+      "held": true,
+      "observed": "1 subset(s): zeta\u002B.Z \u002B zeta\u002B.Q"
+    },
+    {
+      "predictionId": "P4",
+      "statement": "G = T \u002B N; F = 5T - 2N is 14D-gamma-traceless; trace(T) = 4, trace(N) = 10; G orthogonal to F; T and N preserved by exactly the 51 reduced generators, G by all 91",
+      "held": true,
+      "observed": "traces 4,10,14,0; Gram GF 0/0; equivariant generators T 51\u002B0, N 51\u002B0, G 91"
+    },
+    {
+      "predictionId": "P5",
+      "statement": "the three families are images of one module S\u002B under equivariant injections; identical signed Standard Model content; half B is the conjugate",
+      "held": true,
+      "observed": "see checks three-families-identical-signed-content, half-b-is-the-exact-conjugate and the equivariance counts"
+    },
+    {
+      "predictionId": "P10",
+      "statement": "no texture: six free symmetric entries for the vector and the five-form, three antisymmetric for the three-form, also from 14D-covariant structures",
+      "held": true,
+      "observed": "degree 1: symmetric (6 entries), rank 6; degree 3: antisymmetric (3 entries), rank 3; degree 5: symmetric (6 entries), rank 6"
+    },
+    {
+      "predictionId": "P11",
+      "statement": "for a normal five-form, Gamma^n Phi Gamma_n = 0, so structure B2 does not reach the normal-trace family; the map is still of full rank",
+      "held": true,
+      "observed": "B2 entry (0-form x normal-trace) vanishes and (0-form x tangent-trace) does not: True"
+    }
+  ],
+  "predictionsHeld": 11,
+  "predictionsTotal": 11,
+  "checks": [
+    {
+      "checkId": "family-count-three-independent-of-internal-dimension",
+      "kind": "computed",
+      "passed": true,
+      "detail": "half A = {spinor in S\u002B, spinor-valued one-form in S-}, exact Weyl-formula decomposition under so(1,3) x so(n): n=2 (D=6): (L;Delta\u002B) x 3 = 1 [0-form] \u002B 1 [tangent trace] \u002B 1 [normal trace], (L;Delta-) x 0, carrier self-conjugate: True; n=6 (D=10): (L;Delta\u002B) x 3 = 1 [0-form] \u002B 1 [tangent trace] \u002B 1 [normal trace], (L;Delta-) x 0, carrier self-conjugate: True; n=10 (D=14): (L;Delta\u002B) x 3 = 1 [0-form] \u002B 1 [tangent trace] \u002B 1 [normal trace], (L;Delta-) x 0, carrier self-conjugate: True; n=14 (D=18): (L;Delta\u002B) x 3 = 1 [0-form] \u002B 1 [tangent trace] \u002B 1 [normal trace], (L;Delta-) x 0, carrier self-conjugate: True. The count 3 = 1 \u002B 1 \u002B 1 is the same for every internal dimension tested; it is fixed by the field content (form degrees 0 and 1), not by the number 14"
+    },
+    {
+      "checkId": "prediction-P2",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: the count 3 is the same for n = 2, 6, 10, 14; for n = 8 the multiplicity is 3 but the internal spinor is self-conjugate | observed: odd ranks all 3; n=8: (L;Delta\u002B) x 3, carrier closed under the L\u003C-\u003ER, weight-negating conjugation: False (Delta\u002B and Delta- are each self-conjugate there, so the half carries L(3 Delta\u002B) \u002B R(3 Delta-) with no complex internal representation)"
+    },
+    {
+      "checkId": "family-count-per-form-degree",
+      "kind": "computed",
+      "passed": true,
+      "detail": "multiplicity of (L;Delta\u002B) in a spinor-valued k-form with chirality alternating in k (one per pair of tangent degree j \u003C= min(k,4) and normal degree k-j): n=2,k=0: 1, n=2,k=1: 2, n=2,k=2: 3, n=6,k=0: 1, n=6,k=1: 2, n=6,k=2: 3, n=10,k=0: 1, n=10,k=1: 2, n=10,k=2: 3, n=10,k=3: 4, n=14,k=0: 1, n=14,k=1: 2, n=14,k=2: 3. A 0\u002B1\u002B2-form content would give 6 for n=10; 0\u002B1\u002B2\u002B3 gives 10"
+    },
+    {
+      "checkId": "prediction-P3",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: a spinor-valued k-form contributes min(k,4)\u002B1: 1, 2, 3, 4 for k = 0..3; 0\u002B1\u002B2-form content gives 6 | observed: n=10: 1,2,3,4; 0\u002B1\u002B2 total 6"
+    },
+    {
+      "checkId": "control-dimension-totals-all-form-degrees",
+      "kind": "control",
+      "passed": true,
+      "detail": "every Omega^k (x) S half has dimension binom(D,k) * 2^(D/2-1) in the weight model, for all (n,k) run"
+    },
+    {
+      "checkId": "half-a-sector-list-three-left-handed-16",
+      "kind": "computed",
+      "passed": true,
+      "detail": "half A = nu\u002B (64) \u002B zeta- (896) = 960. Left-handed rows: (1/2,0;16) x 3 = 1 [nu\u002B] \u002B 1 [4D gamma-trace of zeta_mu] \u002B 1 [internal gamma-trace of zeta_n]; (1/2,0;16bar) x 0; (1,1/2;16bar) x 1 [spin 3/2, from zeta_mu]; (1/2,0;144bar) x 1 [from zeta_n]. Each right-handed row is the conjugate of a left-handed row (real carrier). The main session\u0027s reading is confirmed"
+    },
+    {
+      "checkId": "prediction-P1",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: half A: exactly 3 (L;16) = 1\u002B1\u002B1, no (L;16bar) at spin 1/2, one (1,1/2;16bar), one (L;144bar); 64 \u002B 896 = 960 | observed: (L;16) x 3, (L;16bar) x 0"
+    },
+    {
+      "checkId": "half-b-is-the-exact-conjugate",
+      "kind": "computed",
+      "passed": true,
+      "detail": "half B = nu- \u002B zeta\u002B: three (1/2,0;16bar) [mirror families], one (1,1/2;16) and one (1/2,0;144); no (1/2,0;16)"
+    },
+    {
+      "checkId": "three-families-identical-signed-content",
+      "kind": "computed",
+      "passed": true,
+      "detail": "the left-handed internal weight multisets of nu\u002B, tangentTrace(zeta-), normalTrace(zeta-) are identical (= the 16 with an even number of minus signs): True; identical signed Standard Model content in all 8 phase629 naming conventions: True; standard convention: [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6 (n = 6Y). Three families of one handedness, not two plus a mirror"
+    },
+    {
+      "checkId": "spin-three-halves-sector-is-a-conjugate-family",
+      "kind": "computed",
+      "passed": true,
+      "detail": "Q- = the (1,1/2) part of zeta_mu: internal multiset = 16bar: True; content [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0 = the conjugate of a family: True. Relative to the three families it is an ANTI-family at spin 3/2"
+    },
+    {
+      "checkId": "z-sector-is-one-irreducible-144bar",
+      "kind": "computed",
+      "passed": true,
+      "detail": "Z- = normal components minus their internal gamma-trace: a single irreducible of so(10) with highest weight (3,1,1,1,-1)/2, dimension 144, the traceless part of 10 (x) 16bar"
+    },
+    {
+      "checkId": "z-sector-standard-model-content",
+      "kind": "computed",
+      "passed": true,
+      "detail": "Z- (144bar): [8 x 2] n=-3 \u002B [8 x 1] n=0 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B [3bar x 2] n=5 \u002B [3 x 2] n=-5 \u002B 3*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [3 x 1] n=-2 \u002B [1 x 3] n=0 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B [1 x 2] n=3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6. Net index [8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 3*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 2*[3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6. Family-type index (3,2,1,1,1) for (3,2)_1, (3bar,1)_-4, (3bar,1)_2, (1,2)_-3, (1,1)_6. Vector-like inside itself: 34 states; chiral under the Standard Model algebra: 110 states. Under k = so(6)\u002Bso(4): (4bar;3,2) \u002B (4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B (4bar;1,2); the family is (4;2,1) \u002B (4bar;1,2); Z- contains a k-level copy of the family representation: True"
+    },
+    {
+      "checkId": "prediction-P6",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: Z-: family-type index (3,2,1,1,1); 34 states vector-like inside it, 110 chiral; k-content (4,2,1)\u002B(4bar,1,2)\u002B(20,2,1)\u002B(20bar,1,2)\u002B(4bar,3,2)\u002B(4,2,3) | observed: index (3,2,1,1,1); vector-like 34, chiral 110; k: (4bar;3,2) \u002B (4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B (4bar;1,2)"
+    },
+    {
+      "checkId": "control-v0-channel",
+      "kind": "control",
+      "passed": true,
+      "detail": "the five-form (252) contains the k-irreducibles (10;1,3) and (10bar;1,3) once each; the weights \u002B-(1,1,1,1,-1) of v0 = Re(z0 z1 z2 z3 zbar4) (phase641) are their extreme weights, multiplicity 1, and the five-form has exactly 2 h-singlets (Re and Im): True. In Sym^2(16) the product [N,N] has weight (-1,-1,-1,-1,1), multiplicity 1, and is the extreme weight of the single (10bar;1,3) there: the Majorana-type entry is reached linearly in v0 and is the only h-singlet (phase641/643 reproduced at weight level): True"
+    },
+    {
+      "checkId": "lorentz-scalar-bilinears-are-diagonal-in-spin",
+      "kind": "computed",
+      "passed": true,
+      "detail": "weight count: (1/2,0)x(1/2,0) and (1,1/2)x(1,1/2) contain the Lorentz scalar exactly once, (1,1/2)x(1/2,0) does not. The spin-3/2 sector can pair only with a spin-3/2 sector"
+    },
+    {
+      "checkId": "bilinear-pairing-table",
+      "kind": "computed",
+      "passed": true,
+      "detail": "family 16 (A) x family 16 (A) [symmetric square (symmetric family matrix)]: full-algebra singlets 0, k-singlets 0, h-singlets 1, v0-linear channels 1, doublets 2\u002B2 | family 16 (A) x family 16 (A) [exterior square (antisymmetric family matrix)]: full-algebra singlets 0, k-singlets 0, h-singlets 0, v0-linear channels 0, doublets 2\u002B2 | family 16 (A) x Z- 144bar (A) [full product]: full-algebra singlets 0, k-singlets 0, h-singlets 3, v0-linear channels 3, doublets 12\u002B12 | family 16 (A) x mirror family 16bar (B) [full product]: full-algebra singlets 1, k-singlets 2, h-singlets 6, v0-linear channels 0, doublets 1\u002B1 | family 16 (A) x Z\u002B 144 (B) [full product]: full-algebra singlets 0, k-singlets 2, h-singlets 11, v0-linear channels 0, doublets 4\u002B4 | Z- 144bar (A) x Z- 144bar (A) [symmetric square (single sector)]: full-algebra singlets 0, k-singlets 0, h-singlets 8, v0-linear channels 8, doublets 21\u002B21 | Z- 144bar (A) x mirror family 16bar (B) [full product]: full-algebra singlets 0, k-singlets 2, h-singlets 11, v0-linear channels 0, doublets 4\u002B4 | Z- 144bar (A) x Z\u002B 144 (B) [full product]: full-algebra singlets 1, k-singlets 6, h-singlets 40, v0-linear channels 0, doublets 17\u002B17 | Q- 16bar (A) x Q- 16bar (A) [symmetric square (single sector)]: full-algebra singlets 0, k-singlets 0, h-singlets 1, v0-linear channels 1, doublets 2\u002B2 | Q- 16bar (A) x Q\u002B 16 (B) [full product]: full-algebra singlets 1, k-singlets 2, h-singlets 6, v0-linear channels 0, doublets 1\u002B1"
+    },
+    {
+      "checkId": "prediction-P9",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: 16 (x) Z\u002B contains exactly 2 k-singlets and no singlet of the full internal algebra: the origin families are not protected, only the number 3 | observed: k-singlets 2, full-algebra singlets 0, h-singlets 11; 16 (x) Z-: k 0, h 3, v0-linear 3"
+    },
+    {
+      "checkId": "control-invariant-term-counts-agree-with-symmetric-square",
+      "kind": "control",
+      "passed": true,
+      "detail": "for every selection and each of the three algebras (full internal, k, h) the number of independent invariant mass terms predicted by the pairing rule (complex pairs m*mbar, real m(m\u002B1)/2, pseudoreal m(m-1)/2) equals the exact number of singlets in the symmetric square of the whole field space: the reality assignments and the generic-rank rule are consistent"
+    },
+    {
+      "checkId": "half-a-alone-cannot-be-reduced-to-three-families",
+      "kind": "computed",
+      "passed": true,
+      "detail": "half A alone. k-invariant bare terms: paired states spin 1/2 = 0, spin 3/2 = 0 (no conjugate pair of k-irreducibles exists). Standard-Model-invariant terms (generic, any order in v0): spin 1/2 paired 37 of 192, unpaired 155 states = [8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6, family-type index (6,5,4,4,4); spin 3/2 paired 1 of 16, unpaired [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6. Z- by itself: paired 34, unpaired 110. The unpaired states are chiral under the Standard Model algebra and can only be paired by electroweak-breaking terms"
+    },
+    {
+      "checkId": "prediction-P7",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: half A alone: k-invariant terms pair nothing; h-invariant terms leave index (6,5,4,4,4) plus exotics at spin 1/2 and 15 states at spin 3/2 | observed: k paired 0/0; index (6,5,4,4,4); spin-3/2 unpaired states 15"
+    },
+    {
+      "checkId": "control-phase638-half-a-index-reproduced",
+      "kind": "control",
+      "passed": true,
+      "detail": "half A spin-1/2 family-type index (6,5,4,4,4) as in phase629/638"
+    },
+    {
+      "checkId": "minimal-half-b-sectors-for-three-light-families",
+      "kind": "computed",
+      "passed": true,
+      "detail": "of the 32 subsets of half-B sectors added to all of half A, exactly 1 leave(s) exactly three families and nothing else after generic Standard-Model-invariant terms: {zeta\u002B.Z \u002B zeta\u002B.Q}. With Z\u002B and Q\u002B: terms invariant under the full internal algebra already pair 288 spin-1/2 states (Z- with Z\u002B) and 32 spin-3/2 states (Q- with Q\u002B), leaving 3*16; k-invariant terms leave 3*(4;2,1) \u002B 3*(4bar;1,2); h-invariant terms leave 3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6 = 45 states; the three neutral singlets are paired through the v0 channel. Spin 3/2: nothing unpaired"
+    },
+    {
+      "checkId": "prediction-P8",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: exactly one subset, {Z\u002B, Q\u002B}, leaves exactly three families (45 chiral states) and nothing else | observed: 1 subset(s): zeta\u002B.Z \u002B zeta\u002B.Q"
+    },
+    {
+      "checkId": "origin-families-are-not-protected-only-the-index-is",
+      "kind": "computed",
+      "passed": true,
+      "detail": "bilinears that touch a family once Z\u002B and Q\u002B are present: 16 x 16 has 1 h-singlet ([N,N], v0-linear) and no k-singlet; 16 x Z\u002B has 2 k-singlets and 11 h-singlets (none under the full internal algebra); 16 x Z- has 0 k-singlets, 3 h-singlets, 3 v0-linear channel(s). So the task\u0027s hoped-for statement \u0027no electroweak-preserving bilinear pairs any of the three families\u0027 is FALSE once the symmetry is only k: each origin family can be paired with Z\u002B by a k-invariant bare term. What survives is the index: exactly three families stay unpaired, as mixtures of the three origin sectors with the family-like k-submultiplet (4;2,1)\u002B(4bar;1,2) of Z-. With the full internal algebra unbroken in the bare terms the three origin sectors themselves stay unpaired"
+    },
+    {
+      "checkId": "control-clifford-model",
+      "kind": "control",
+      "passed": true,
+      "detail": "Cl(7,7) Fock model (phase635): {Gamma_a,Gamma_b} = 2 eta_ab with signature (7,7); C = e0...e6 satisfies C Gamma_a = Gamma_a^T C; every Gamma_a exchanges S\u002B and S- (so chi in S\u002B gives zeta_a = Gamma_a chi in S-)"
+    },
+    {
+      "checkId": "gamma-trace-relation-between-the-four-spin-half-sectors",
+      "kind": "computed",
+      "passed": true,
+      "detail": "embeddings chi -\u003E zeta: T (zeta_mu = gamma_mu chi), N (zeta_n = Gamma_n chi), G = T \u002B N (zeta_a = Gamma_a chi), F = 5T - 2N. 14D gamma-trace: T -\u003E 4 chi, N -\u003E 10 chi, G -\u003E 14 chi, F -\u003E 0: G is the 14D gamma-trace sector and F is the 14D-gamma-traceless combination (the spin-1/2 16 inside the 832, which has multiplicity 1 there). 4D trace of T = 4, internal trace of N = 10. Gram coefficients, invariant pairing: TT 4, NN 10, TN 0, GF 0; positive form: TT 4, NN 10, GF 0: G and F are orthogonal for both. Equivariance: T, N and F intertwine 51/51/51 of the 51 generators of so(1,3)\u002Bso(6,4) and 0/0/0 of the 40 mixed ones; G intertwines all 91 of 91. So T, N (and nu) are three equivariant copies of ONE module S\u002B: same handedness, same internal representation"
+    },
+    {
+      "checkId": "prediction-P4",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: G = T \u002B N; F = 5T - 2N is 14D-gamma-traceless; trace(T) = 4, trace(N) = 10; G orthogonal to F; T and N preserved by exactly the 51 reduced generators, G by all 91 | observed: traces 4,10,14,0; Gram GF 0/0; equivariant generators T 51\u002B0, N 51\u002B0, G 91"
+    },
+    {
+      "checkId": "prediction-P5",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: the three families are images of one module S\u002B under equivariant injections; identical signed Standard Model content; half B is the conjugate | observed: see checks three-families-identical-signed-content, half-b-is-the-exact-conjugate and the equivariance counts"
+    },
+    {
+      "checkId": "family-space-no-forced-texture",
+      "kind": "computed",
+      "passed": true,
+      "detail": "Schur: nu\u002B, tangentTrace(zeta-), normalTrace(zeta-) are isomorphic irreducible modules of Spin(1,3) x Spin(6,4) (and of its compact part), so every invariant bilinear 16_i 16_j Phi exists for all nine (i,j) with free coefficients, subject only to the symmetry of the internal form. Stronger test: couplings required to descend from 14D-covariant bilinears of nu and zeta (8 structures: 1 nu-nu, 2 nu-zeta, 5 zeta-zeta) with Phi a normal form: vector (10): doublet of phase643: base form antisymmetric, family matrix symmetric (6 entries), reduction rank 6 of 6; three-form (120): base form symmetric, family matrix antisymmetric (3 entries), reduction rank 3 of 3; five-form (126 \u002B conjugate): doublet and the singlet direction v0: base form antisymmetric, family matrix symmetric (6 entries), reduction rank 6 of 6. Full rank in every case: no zero and no fixed ratio is forced. The origin labelling (0-form / tangent trace / normal trace) is not a symmetry label"
+    },
+    {
+      "checkId": "control-texture-test-detects-a-restricted-coupling",
+      "kind": "control",
+      "passed": true,
+      "detail": "synthetic control: if zeta is allowed to couple only through its 14D gamma-trace (structures A1, B1, C2) the same rank test reports a deficient family matrix (degree 1: 3 of 6; degree 3: 1 of 3; degree 5: 3 of 6): only nu and the combination G = T \u002B N couple, i.e. two families, the third (F) decoupled. The test does distinguish a texture from none; the 14D-irreducible reading \u0027nu and gamma-trace(zeta) are the families, F sits in the 832\u0027 is exactly this restricted case"
+    },
+    {
+      "checkId": "prediction-P10",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: no texture: six free symmetric entries for the vector and the five-form, three antisymmetric for the three-form, also from 14D-covariant structures | observed: degree 1: symmetric (6 entries), rank 6; degree 3: antisymmetric (3 entries), rank 3; degree 5: symmetric (6 entries), rank 6"
+    },
+    {
+      "checkId": "prediction-P11",
+      "kind": "prediction",
+      "passed": true,
+      "detail": "HELD: for a normal five-form, Gamma^n Phi Gamma_n = 0, so structure B2 does not reach the normal-trace family; the map is still of full rank | observed: B2 entry (0-form x normal-trace) vanishes and (0-form x tangent-trace) does not: True"
+    },
+    {
+      "checkId": "control-phase638-sector-tables-reproduced",
+      "kind": "control",
+      "passed": true,
+      "detail": "10 sector tables (nu, tangentTrace, normalTrace, Z, Q of both halves) agree string-for-string with the phase638 summary"
+    }
+  ],
+  "checksPassed": 33,
+  "checksTotal": 33,
+  "tables": {
+    "familyCountByDimensionAndFormDegree": [
+      {
+        "internalDimension": 2,
+        "totalDimension": 6,
+        "formDegree": 0,
+        "tangentDegree": 0,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 4,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 2]",
+          "1 x (0,1/2) (x) Delta- [dim 2]"
+        ]
+      },
+      {
+        "internalDimension": 2,
+        "totalDimension": 6,
+        "formDegree": 1,
+        "tangentDegree": 0,
+        "normalDegree": 1,
+        "spinorChirality": "S-",
+        "complexDimension": 8,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 2]",
+          "1 x (1/2,0) (x) R- [dim 2]",
+          "1 x (0,1/2) (x) R\u002B [dim 2]",
+          "1 x (0,1/2) (x) Delta- [dim 2]"
+        ]
+      },
+      {
+        "internalDimension": 2,
+        "totalDimension": 6,
+        "formDegree": 1,
+        "tangentDegree": 1,
+        "normalDegree": 0,
+        "spinorChirality": "S-",
+        "complexDimension": 16,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) Delta- [dim 6]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 2]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 6]",
+          "1 x (0,1/2) (x) Delta- [dim 2]"
+        ]
+      },
+      {
+        "internalDimension": 2,
+        "totalDimension": 6,
+        "formDegree": 2,
+        "tangentDegree": 0,
+        "normalDegree": 2,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 4,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 2]",
+          "1 x (0,1/2) (x) Delta- [dim 2]"
+        ]
+      },
+      {
+        "internalDimension": 2,
+        "totalDimension": 6,
+        "formDegree": 2,
+        "tangentDegree": 1,
+        "normalDegree": 1,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 32,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) R\u002B [dim 6]",
+          "1 x (1,1/2) (x) Delta- [dim 6]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 2]",
+          "1 x (1/2,0) (x) R- [dim 2]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 6]",
+          "1 x (1/2,1) (x) R- [dim 6]",
+          "1 x (0,1/2) (x) R\u002B [dim 2]",
+          "1 x (0,1/2) (x) Delta- [dim 2]"
+        ]
+      },
+      {
+        "internalDimension": 2,
+        "totalDimension": 6,
+        "formDegree": 2,
+        "tangentDegree": 2,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 24,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (3/2,0) (x) Delta\u002B [dim 4]",
+          "1 x (1,1/2) (x) Delta- [dim 6]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 2]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 6]",
+          "1 x (0,1/2) (x) Delta- [dim 2]",
+          "1 x (0,3/2) (x) Delta- [dim 4]"
+        ]
+      },
+      {
+        "internalDimension": 6,
+        "totalDimension": 10,
+        "formDegree": 0,
+        "tangentDegree": 0,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 16,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 8]",
+          "1 x (0,1/2) (x) Delta- [dim 8]"
+        ]
+      },
+      {
+        "internalDimension": 6,
+        "totalDimension": 10,
+        "formDegree": 1,
+        "tangentDegree": 0,
+        "normalDegree": 1,
+        "spinorChirality": "S-",
+        "complexDimension": 96,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 8]",
+          "1 x (1/2,0) (x) R- [dim 40]",
+          "1 x (0,1/2) (x) R\u002B [dim 40]",
+          "1 x (0,1/2) (x) Delta- [dim 8]"
+        ]
+      },
+      {
+        "internalDimension": 6,
+        "totalDimension": 10,
+        "formDegree": 1,
+        "tangentDegree": 1,
+        "normalDegree": 0,
+        "spinorChirality": "S-",
+        "complexDimension": 64,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) Delta- [dim 24]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 8]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 24]",
+          "1 x (0,1/2) (x) Delta- [dim 8]"
+        ]
+      },
+      {
+        "internalDimension": 6,
+        "totalDimension": 10,
+        "formDegree": 2,
+        "tangentDegree": 0,
+        "normalDegree": 2,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 240,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) hw[3,3,1]/2 [dim 72]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 8]",
+          "1 x (1/2,0) (x) R- [dim 40]",
+          "1 x (0,1/2) (x) R\u002B [dim 40]",
+          "1 x (0,1/2) (x) hw[3,3,-1]/2 [dim 72]",
+          "1 x (0,1/2) (x) Delta- [dim 8]"
+        ]
+      },
+      {
+        "internalDimension": 6,
+        "totalDimension": 10,
+        "formDegree": 2,
+        "tangentDegree": 1,
+        "normalDegree": 1,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 384,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) R\u002B [dim 120]",
+          "1 x (1,1/2) (x) Delta- [dim 24]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 8]",
+          "1 x (1/2,0) (x) R- [dim 40]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 24]",
+          "1 x (1/2,1) (x) R- [dim 120]",
+          "1 x (0,1/2) (x) R\u002B [dim 40]",
+          "1 x (0,1/2) (x) Delta- [dim 8]"
+        ]
+      },
+      {
+        "internalDimension": 6,
+        "totalDimension": 10,
+        "formDegree": 2,
+        "tangentDegree": 2,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 96,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (3/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (1,1/2) (x) Delta- [dim 24]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 8]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 24]",
+          "1 x (0,1/2) (x) Delta- [dim 8]",
+          "1 x (0,3/2) (x) Delta- [dim 16]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 0,
+        "tangentDegree": 0,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 64,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 1,
+        "tangentDegree": 0,
+        "normalDegree": 1,
+        "spinorChirality": "S-",
+        "complexDimension": 640,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,0) (x) 144bar [dim 288]",
+          "1 x (0,1/2) (x) 144 [dim 288]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 1,
+        "tangentDegree": 1,
+        "normalDegree": 0,
+        "spinorChirality": "S-",
+        "complexDimension": 256,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) 16bar [dim 96]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,1) (x) 16 [dim 96]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 2,
+        "tangentDegree": 0,
+        "normalDegree": 2,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 2880,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) hw[3,3,1,1,1]/2 [dim 1120]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,0) (x) 144bar [dim 288]",
+          "1 x (0,1/2) (x) 144 [dim 288]",
+          "1 x (0,1/2) (x) hw[3,3,1,1,-1]/2 [dim 1120]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 2,
+        "tangentDegree": 1,
+        "normalDegree": 1,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 2560,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) 144 [dim 864]",
+          "1 x (1,1/2) (x) 16bar [dim 96]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,0) (x) 144bar [dim 288]",
+          "1 x (1/2,1) (x) 16 [dim 96]",
+          "1 x (1/2,1) (x) 144bar [dim 864]",
+          "1 x (0,1/2) (x) 144 [dim 288]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 2,
+        "tangentDegree": 2,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 384,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (3/2,0) (x) 16 [dim 64]",
+          "1 x (1,1/2) (x) 16bar [dim 96]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,1) (x) 16 [dim 96]",
+          "1 x (0,1/2) (x) 16bar [dim 32]",
+          "1 x (0,3/2) (x) 16bar [dim 64]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 3,
+        "tangentDegree": 0,
+        "normalDegree": 3,
+        "spinorChirality": "S-",
+        "complexDimension": 7680,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) hw[3,3,1,1,1]/2 [dim 1120]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,0) (x) hw[3,3,3,1,-1]/2 [dim 2400]",
+          "1 x (1/2,0) (x) 144bar [dim 288]",
+          "1 x (0,1/2) (x) hw[3,3,3,1,1]/2 [dim 2400]",
+          "1 x (0,1/2) (x) 144 [dim 288]",
+          "1 x (0,1/2) (x) hw[3,3,1,1,-1]/2 [dim 1120]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 3,
+        "tangentDegree": 1,
+        "normalDegree": 2,
+        "spinorChirality": "S-",
+        "complexDimension": 11520,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) 144 [dim 864]",
+          "1 x (1,1/2) (x) hw[3,3,1,1,-1]/2 [dim 3360]",
+          "1 x (1,1/2) (x) 16bar [dim 96]",
+          "1 x (1/2,0) (x) hw[3,3,1,1,1]/2 [dim 1120]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,0) (x) 144bar [dim 288]",
+          "1 x (1/2,1) (x) hw[3,3,1,1,1]/2 [dim 3360]",
+          "1 x (1/2,1) (x) 16 [dim 96]",
+          "1 x (1/2,1) (x) 144bar [dim 864]",
+          "1 x (0,1/2) (x) 144 [dim 288]",
+          "1 x (0,1/2) (x) hw[3,3,1,1,-1]/2 [dim 1120]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 3,
+        "tangentDegree": 2,
+        "normalDegree": 1,
+        "spinorChirality": "S-",
+        "complexDimension": 3840,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (3/2,0) (x) 16 [dim 64]",
+          "1 x (3/2,0) (x) 144bar [dim 576]",
+          "1 x (1,1/2) (x) 144 [dim 864]",
+          "1 x (1,1/2) (x) 16bar [dim 96]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,0) (x) 144bar [dim 288]",
+          "1 x (1/2,1) (x) 16 [dim 96]",
+          "1 x (1/2,1) (x) 144bar [dim 864]",
+          "1 x (0,1/2) (x) 144 [dim 288]",
+          "1 x (0,1/2) (x) 16bar [dim 32]",
+          "1 x (0,3/2) (x) 144 [dim 576]",
+          "1 x (0,3/2) (x) 16bar [dim 64]"
+        ]
+      },
+      {
+        "internalDimension": 10,
+        "totalDimension": 14,
+        "formDegree": 3,
+        "tangentDegree": 3,
+        "normalDegree": 0,
+        "spinorChirality": "S-",
+        "complexDimension": 256,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) 16bar [dim 96]",
+          "1 x (1/2,0) (x) 16 [dim 32]",
+          "1 x (1/2,1) (x) 16 [dim 96]",
+          "1 x (0,1/2) (x) 16bar [dim 32]"
+        ]
+      },
+      {
+        "internalDimension": 14,
+        "totalDimension": 18,
+        "formDegree": 0,
+        "tangentDegree": 0,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 256,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 128]",
+          "1 x (0,1/2) (x) Delta- [dim 128]"
+        ]
+      },
+      {
+        "internalDimension": 14,
+        "totalDimension": 18,
+        "formDegree": 1,
+        "tangentDegree": 0,
+        "normalDegree": 1,
+        "spinorChirality": "S-",
+        "complexDimension": 3584,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 128]",
+          "1 x (1/2,0) (x) R- [dim 1664]",
+          "1 x (0,1/2) (x) R\u002B [dim 1664]",
+          "1 x (0,1/2) (x) Delta- [dim 128]"
+        ]
+      },
+      {
+        "internalDimension": 14,
+        "totalDimension": 18,
+        "formDegree": 1,
+        "tangentDegree": 1,
+        "normalDegree": 0,
+        "spinorChirality": "S-",
+        "complexDimension": 1024,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) Delta- [dim 384]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 128]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 384]",
+          "1 x (0,1/2) (x) Delta- [dim 128]"
+        ]
+      },
+      {
+        "internalDimension": 14,
+        "totalDimension": 18,
+        "formDegree": 2,
+        "tangentDegree": 0,
+        "normalDegree": 2,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 23296,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) hw[3,3,1,1,1,1,1]/2 [dim 9856]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 128]",
+          "1 x (1/2,0) (x) R- [dim 1664]",
+          "1 x (0,1/2) (x) R\u002B [dim 1664]",
+          "1 x (0,1/2) (x) hw[3,3,1,1,1,1,-1]/2 [dim 9856]",
+          "1 x (0,1/2) (x) Delta- [dim 128]"
+        ]
+      },
+      {
+        "internalDimension": 14,
+        "totalDimension": 18,
+        "formDegree": 2,
+        "tangentDegree": 1,
+        "normalDegree": 1,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 14336,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) R\u002B [dim 4992]",
+          "1 x (1,1/2) (x) Delta- [dim 384]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 128]",
+          "1 x (1/2,0) (x) R- [dim 1664]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 384]",
+          "1 x (1/2,1) (x) R- [dim 4992]",
+          "1 x (0,1/2) (x) R\u002B [dim 1664]",
+          "1 x (0,1/2) (x) Delta- [dim 128]"
+        ]
+      },
+      {
+        "internalDimension": 14,
+        "totalDimension": 18,
+        "formDegree": 2,
+        "tangentDegree": 2,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 1536,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (3/2,0) (x) Delta\u002B [dim 256]",
+          "1 x (1,1/2) (x) Delta- [dim 384]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 128]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 384]",
+          "1 x (0,1/2) (x) Delta- [dim 128]",
+          "1 x (0,3/2) (x) Delta- [dim 256]"
+        ]
+      },
+      {
+        "internalDimension": 8,
+        "totalDimension": 12,
+        "formDegree": 0,
+        "tangentDegree": 0,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 32,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (0,1/2) (x) Delta- [dim 16]"
+        ]
+      },
+      {
+        "internalDimension": 8,
+        "totalDimension": 12,
+        "formDegree": 1,
+        "tangentDegree": 0,
+        "normalDegree": 1,
+        "spinorChirality": "S-",
+        "complexDimension": 256,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (1/2,0) (x) R- [dim 112]",
+          "1 x (0,1/2) (x) R\u002B [dim 112]",
+          "1 x (0,1/2) (x) Delta- [dim 16]"
+        ]
+      },
+      {
+        "internalDimension": 8,
+        "totalDimension": 12,
+        "formDegree": 1,
+        "tangentDegree": 1,
+        "normalDegree": 0,
+        "spinorChirality": "S-",
+        "complexDimension": 128,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) Delta- [dim 48]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 48]",
+          "1 x (0,1/2) (x) Delta- [dim 16]"
+        ]
+      },
+      {
+        "internalDimension": 8,
+        "totalDimension": 12,
+        "formDegree": 2,
+        "tangentDegree": 0,
+        "normalDegree": 2,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 896,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1/2,0) (x) hw[3,3,1,1]/2 [dim 320]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (1/2,0) (x) R- [dim 112]",
+          "1 x (0,1/2) (x) R\u002B [dim 112]",
+          "1 x (0,1/2) (x) hw[3,3,1,-1]/2 [dim 320]",
+          "1 x (0,1/2) (x) Delta- [dim 16]"
+        ]
+      },
+      {
+        "internalDimension": 8,
+        "totalDimension": 12,
+        "formDegree": 2,
+        "tangentDegree": 1,
+        "normalDegree": 1,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 1024,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (1,1/2) (x) R\u002B [dim 336]",
+          "1 x (1,1/2) (x) Delta- [dim 48]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (1/2,0) (x) R- [dim 112]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 48]",
+          "1 x (1/2,1) (x) R- [dim 336]",
+          "1 x (0,1/2) (x) R\u002B [dim 112]",
+          "1 x (0,1/2) (x) Delta- [dim 16]"
+        ]
+      },
+      {
+        "internalDimension": 8,
+        "totalDimension": 12,
+        "formDegree": 2,
+        "tangentDegree": 2,
+        "normalDegree": 0,
+        "spinorChirality": "S\u002B",
+        "complexDimension": 192,
+        "leftHandedBasicSpinorPlus": 1,
+        "leftHandedBasicSpinorMinus": 0,
+        "irreducibleContent": [
+          "1 x (3/2,0) (x) Delta\u002B [dim 32]",
+          "1 x (1,1/2) (x) Delta- [dim 48]",
+          "1 x (1/2,0) (x) Delta\u002B [dim 16]",
+          "1 x (1/2,1) (x) Delta\u002B [dim 48]",
+          "1 x (0,1/2) (x) Delta- [dim 16]",
+          "1 x (0,3/2) (x) Delta- [dim 32]"
+        ]
+      }
+    ],
+    "sectorTableLorentzTimesInternal": [
+      {
+        "piece": "nu\u002B",
+        "half": "A",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "nu\u002B",
+        "half": "A",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta\u002B.tangent",
+        "half": "B",
+        "lorentz": "(1,1/2)",
+        "spin": "3/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "96"
+      },
+      {
+        "piece": "zeta\u002B.tangent",
+        "half": "B",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta\u002B.tangent",
+        "half": "B",
+        "lorentz": "(1/2,1)",
+        "spin": "3/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "96"
+      },
+      {
+        "piece": "zeta\u002B.tangent",
+        "half": "B",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta\u002B.normal",
+        "half": "B",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "144",
+        "multiplicity": 1,
+        "complexDimension": "288"
+      },
+      {
+        "piece": "zeta\u002B.normal",
+        "half": "B",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta\u002B.normal",
+        "half": "B",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta\u002B.normal",
+        "half": "B",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "144bar",
+        "multiplicity": 1,
+        "complexDimension": "288"
+      },
+      {
+        "piece": "nu-",
+        "half": "B",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "nu-",
+        "half": "B",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta-.tangent",
+        "half": "A",
+        "lorentz": "(1,1/2)",
+        "spin": "3/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "96"
+      },
+      {
+        "piece": "zeta-.tangent",
+        "half": "A",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta-.tangent",
+        "half": "A",
+        "lorentz": "(1/2,1)",
+        "spin": "3/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "96"
+      },
+      {
+        "piece": "zeta-.tangent",
+        "half": "A",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta-.normal",
+        "half": "A",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "16",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      },
+      {
+        "piece": "zeta-.normal",
+        "half": "A",
+        "lorentz": "(1/2,0)",
+        "spin": "1/2",
+        "handedness": "left (j1 \u003E j2)",
+        "internal": "144bar",
+        "multiplicity": 1,
+        "complexDimension": "288"
+      },
+      {
+        "piece": "zeta-.normal",
+        "half": "A",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "144",
+        "multiplicity": 1,
+        "complexDimension": "288"
+      },
+      {
+        "piece": "zeta-.normal",
+        "half": "A",
+        "lorentz": "(0,1/2)",
+        "spin": "1/2",
+        "handedness": "right (j1 \u003C j2); the conjugate of a left-handed row of the same piece",
+        "internal": "16bar",
+        "multiplicity": 1,
+        "complexDimension": "32"
+      }
+    ],
+    "familyContent": [
+      {
+        "colour": "3",
+        "weakDim": 2,
+        "n": 1,
+        "y": "1/6",
+        "multiplicity": 1
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 1,
+        "n": -4,
+        "y": "-2/3",
+        "multiplicity": 1
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 1,
+        "n": 2,
+        "y": "1/3",
+        "multiplicity": 1
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": -3,
+        "y": "-1/2",
+        "multiplicity": 1
+      },
+      {
+        "colour": "1",
+        "weakDim": 1,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 1
+      },
+      {
+        "colour": "1",
+        "weakDim": 1,
+        "n": 6,
+        "y": "1",
+        "multiplicity": 1
+      }
+    ],
+    "zSectorStandardModelContent": [
+      {
+        "colour": "8",
+        "weakDim": 2,
+        "n": -3,
+        "y": "-1/2",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "8",
+        "weakDim": 1,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "self-conjugate",
+        "netIndex": 0,
+        "status": "self-conjugate (real): can be paired with itself",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "8",
+        "weakDim": 1,
+        "n": 6,
+        "y": "1",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "6bar",
+        "weakDim": 2,
+        "n": 1,
+        "y": "1/6",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "6",
+        "weakDim": 1,
+        "n": -4,
+        "y": "-2/3",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "6",
+        "weakDim": 1,
+        "n": 2,
+        "y": "1/3",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 3,
+        "n": -4,
+        "y": "-2/3",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 3,
+        "n": 2,
+        "y": "1/3",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 2,
+        "n": 5,
+        "y": "5/6",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "1",
+        "netIndex": 0,
+        "status": "vector-like inside the 144bar",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3",
+        "weakDim": 2,
+        "n": -5,
+        "y": "-5/6",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "1",
+        "netIndex": 0,
+        "status": "vector-like inside the 144bar",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3",
+        "weakDim": 2,
+        "n": 1,
+        "y": "1/6",
+        "multiplicity": 3,
+        "conjugateMultiplicity": "0",
+        "netIndex": 3,
+        "status": "chiral",
+        "familyType": "family-type"
+      },
+      {
+        "colour": "3",
+        "weakDim": 2,
+        "n": 7,
+        "y": "7/6",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 1,
+        "n": -4,
+        "y": "-2/3",
+        "multiplicity": 2,
+        "conjugateMultiplicity": "0",
+        "netIndex": 2,
+        "status": "chiral",
+        "familyType": "family-type"
+      },
+      {
+        "colour": "3bar",
+        "weakDim": 1,
+        "n": 2,
+        "y": "1/3",
+        "multiplicity": 2,
+        "conjugateMultiplicity": "1",
+        "netIndex": 1,
+        "status": "1 vector-like pair(s) inside the 144bar, net 1 chiral",
+        "familyType": "family-type"
+      },
+      {
+        "colour": "3",
+        "weakDim": 1,
+        "n": -8,
+        "y": "-4/3",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "3",
+        "weakDim": 1,
+        "n": -2,
+        "y": "-1/3",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "2",
+        "netIndex": -1,
+        "status": "1 vector-like pair(s) inside the 144bar, net -1 chiral",
+        "familyType": "conjugate-family-type"
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "self-conjugate",
+        "netIndex": 0,
+        "status": "self-conjugate (real): can be paired with itself",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "1",
+        "weakDim": 3,
+        "n": 6,
+        "y": "1",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": -9,
+        "y": "-3/2",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": -3,
+        "y": "-1/2",
+        "multiplicity": 2,
+        "conjugateMultiplicity": "1",
+        "netIndex": 1,
+        "status": "1 vector-like pair(s) inside the 144bar, net 1 chiral",
+        "familyType": "family-type"
+      },
+      {
+        "colour": "1",
+        "weakDim": 2,
+        "n": 3,
+        "y": "1/2",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "2",
+        "netIndex": -1,
+        "status": "1 vector-like pair(s) inside the 144bar, net -1 chiral",
+        "familyType": "conjugate-family-type"
+      },
+      {
+        "colour": "1",
+        "weakDim": 1,
+        "n": 0,
+        "y": "0",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "self-conjugate",
+        "netIndex": 0,
+        "status": "self-conjugate (real): can be paired with itself",
+        "familyType": "exotic"
+      },
+      {
+        "colour": "1",
+        "weakDim": 1,
+        "n": 6,
+        "y": "1",
+        "multiplicity": 1,
+        "conjugateMultiplicity": "0",
+        "netIndex": 1,
+        "status": "chiral",
+        "familyType": "family-type"
+      }
+    ],
+    "zSectorCompactContent": "(4bar;3,2) \u002B (4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B (4bar;1,2)",
+    "familyCompactContent": "(4;2,1) \u002B (4bar;1,2)",
+    "bilinearPairings": [
+      {
+        "x": "family 16 (A)",
+        "y": "family 16 (A)",
+        "spin": "1/2",
+        "part": "symmetric square (symmetric family matrix)",
+        "dimension": 136,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 0,
+        "singletsOfH": 1,
+        "v0LinearChannels": 1,
+        "doubletsYPlusHalf": 2,
+        "doubletsYMinusHalf": 2,
+        "singletsOfColourTimesElectromagnetism": 6,
+        "lowestLevel": "electroweak-preserving, induced by v0 (reached linearly in the five-form)"
+      },
+      {
+        "x": "family 16 (A)",
+        "y": "family 16 (A)",
+        "spin": "1/2",
+        "part": "exterior square (antisymmetric family matrix)",
+        "dimension": 120,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 0,
+        "singletsOfH": 0,
+        "v0LinearChannels": 0,
+        "doubletsYPlusHalf": 2,
+        "doubletsYMinusHalf": 2,
+        "singletsOfColourTimesElectromagnetism": 4,
+        "lowestLevel": "electroweak doublet only"
+      },
+      {
+        "x": "family 16 (A)",
+        "y": "Z- 144bar (A)",
+        "spin": "1/2",
+        "part": "full product",
+        "dimension": 2304,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 0,
+        "singletsOfH": 3,
+        "v0LinearChannels": 3,
+        "doubletsYPlusHalf": 12,
+        "doubletsYMinusHalf": 12,
+        "singletsOfColourTimesElectromagnetism": 38,
+        "lowestLevel": "electroweak-preserving, induced by v0 (reached linearly in the five-form)"
+      },
+      {
+        "x": "family 16 (A)",
+        "y": "mirror family 16bar (B)",
+        "spin": "1/2",
+        "part": "full product",
+        "dimension": 256,
+        "singletsOfFullInternalAlgebra": 1,
+        "singletsOfK": 2,
+        "singletsOfH": 6,
+        "v0LinearChannels": 0,
+        "doubletsYPlusHalf": 1,
+        "doubletsYMinusHalf": 1,
+        "singletsOfColourTimesElectromagnetism": 10,
+        "lowestLevel": "bare term invariant under the full internal algebra"
+      },
+      {
+        "x": "family 16 (A)",
+        "y": "Z\u002B 144 (B)",
+        "spin": "1/2",
+        "part": "full product",
+        "dimension": 2304,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 2,
+        "singletsOfH": 11,
+        "v0LinearChannels": 0,
+        "doubletsYPlusHalf": 4,
+        "doubletsYMinusHalf": 4,
+        "singletsOfColourTimesElectromagnetism": 38,
+        "lowestLevel": "bare term invariant under k only (needs the compact dressing)"
+      },
+      {
+        "x": "Z- 144bar (A)",
+        "y": "Z- 144bar (A)",
+        "spin": "1/2",
+        "part": "symmetric square (single sector)",
+        "dimension": 10440,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 0,
+        "singletsOfH": 8,
+        "v0LinearChannels": 8,
+        "doubletsYPlusHalf": 21,
+        "doubletsYMinusHalf": 21,
+        "singletsOfColourTimesElectromagnetism": 90,
+        "lowestLevel": "electroweak-preserving, induced by v0 (reached linearly in the five-form)"
+      },
+      {
+        "x": "Z- 144bar (A)",
+        "y": "mirror family 16bar (B)",
+        "spin": "1/2",
+        "part": "full product",
+        "dimension": 2304,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 2,
+        "singletsOfH": 11,
+        "v0LinearChannels": 0,
+        "doubletsYPlusHalf": 4,
+        "doubletsYMinusHalf": 4,
+        "singletsOfColourTimesElectromagnetism": 38,
+        "lowestLevel": "bare term invariant under k only (needs the compact dressing)"
+      },
+      {
+        "x": "Z- 144bar (A)",
+        "y": "Z\u002B 144 (B)",
+        "spin": "1/2",
+        "part": "full product",
+        "dimension": 20736,
+        "singletsOfFullInternalAlgebra": 1,
+        "singletsOfK": 6,
+        "singletsOfH": 40,
+        "v0LinearChannels": 0,
+        "doubletsYPlusHalf": 17,
+        "doubletsYMinusHalf": 17,
+        "singletsOfColourTimesElectromagnetism": 172,
+        "lowestLevel": "bare term invariant under the full internal algebra"
+      },
+      {
+        "x": "Q- 16bar (A)",
+        "y": "Q- 16bar (A)",
+        "spin": "3/2",
+        "part": "symmetric square (single sector)",
+        "dimension": 136,
+        "singletsOfFullInternalAlgebra": 0,
+        "singletsOfK": 0,
+        "singletsOfH": 1,
+        "v0LinearChannels": 1,
+        "doubletsYPlusHalf": 2,
+        "doubletsYMinusHalf": 2,
+        "singletsOfColourTimesElectromagnetism": 6,
+        "lowestLevel": "electroweak-preserving, induced by v0 (reached linearly in the five-form)"
+      },
+      {
+        "x": "Q- 16bar (A)",
+        "y": "Q\u002B 16 (B)",
+        "spin": "3/2",
+        "part": "full product",
+        "dimension": 256,
+        "singletsOfFullInternalAlgebra": 1,
+        "singletsOfK": 2,
+        "singletsOfH": 6,
+        "v0LinearChannels": 0,
+        "doubletsYPlusHalf": 1,
+        "doubletsYMinusHalf": 1,
+        "singletsOfColourTimesElectromagnetism": 10,
+        "lowestLevel": "bare term invariant under the full internal algebra"
+      }
+    ],
+    "maximalPairingByLevel": [
+      {
+        "selection": "half A",
+        "sectors": [
+          "nu\u002B",
+          "zeta-.tangentTrace",
+          "zeta-.normalTrace",
+          "zeta-.Z",
+          "zeta-.Q"
+        ],
+        "statesSpinHalf": 192,
+        "fullInternalAlgebraPairedSpinHalf": 0,
+        "fullInternalAlgebraUnpairedSpinHalf": "3*16 \u002B 144bar",
+        "fullInternalAlgebraInvariantTermsSpinHalf": 0,
+        "kPairedSpinHalf": 0,
+        "kUnpairedSpinHalf": "(4bar;3,2) \u002B 4*(4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B 4*(4bar;1,2)",
+        "kInvariantTermsSpinHalf": 0,
+        "hPairedSpinHalf": 37,
+        "hUnpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6",
+        "hInvariantTermsSpinHalf": 23,
+        "hUnpairedStatesSpinHalf": 155,
+        "hUnpairedFamilyIndexSpinHalf": [
+          6,
+          5,
+          4,
+          4,
+          4
+        ],
+        "statesSpinThreeHalves": 16,
+        "fullInternalAlgebraPairedSpinThreeHalves": 0,
+        "fullInternalAlgebraUnpairedSpinThreeHalves": "16bar",
+        "fullInternalAlgebraInvariantTermsSpinThreeHalves": 0,
+        "kPairedSpinThreeHalves": 0,
+        "kUnpairedSpinThreeHalves": "(4bar;2,1) \u002B (4;1,2)",
+        "kInvariantTermsSpinThreeHalves": 0,
+        "hPairedSpinThreeHalves": 1,
+        "hUnpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "hInvariantTermsSpinThreeHalves": 1,
+        "hUnpairedStatesSpinThreeHalves": 15,
+        "hUnpairedFamilyIndexSpinThreeHalves": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "selection": "Z- alone",
+        "sectors": [
+          "zeta-.Z"
+        ],
+        "statesSpinHalf": 144,
+        "fullInternalAlgebraPairedSpinHalf": 0,
+        "fullInternalAlgebraUnpairedSpinHalf": "144bar",
+        "fullInternalAlgebraInvariantTermsSpinHalf": 0,
+        "kPairedSpinHalf": 0,
+        "kUnpairedSpinHalf": "(4bar;3,2) \u002B (4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B (4bar;1,2)",
+        "kInvariantTermsSpinHalf": 0,
+        "hPairedSpinHalf": 34,
+        "hUnpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 3*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 2*[3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "hInvariantTermsSpinHalf": 8,
+        "hUnpairedStatesSpinHalf": 110,
+        "hUnpairedFamilyIndexSpinHalf": [
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "statesSpinThreeHalves": 0,
+        "fullInternalAlgebraPairedSpinThreeHalves": 0,
+        "fullInternalAlgebraUnpairedSpinThreeHalves": "(empty)",
+        "fullInternalAlgebraInvariantTermsSpinThreeHalves": 0,
+        "kPairedSpinThreeHalves": 0,
+        "kUnpairedSpinThreeHalves": "(empty)",
+        "kInvariantTermsSpinThreeHalves": 0,
+        "hPairedSpinThreeHalves": 0,
+        "hUnpairedSpinThreeHalves": "(empty)",
+        "hInvariantTermsSpinThreeHalves": 0,
+        "hUnpairedStatesSpinThreeHalves": 0,
+        "hUnpairedFamilyIndexSpinThreeHalves": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selection": "half A \u002B Z\u002B",
+        "sectors": [
+          "nu\u002B",
+          "zeta-.tangentTrace",
+          "zeta-.normalTrace",
+          "zeta-.Z",
+          "zeta-.Q",
+          "zeta\u002B.Z"
+        ],
+        "statesSpinHalf": 336,
+        "fullInternalAlgebraPairedSpinHalf": 288,
+        "fullInternalAlgebraUnpairedSpinHalf": "3*16",
+        "fullInternalAlgebraInvariantTermsSpinHalf": 1,
+        "kPairedSpinHalf": 288,
+        "kUnpairedSpinHalf": "3*(4;2,1) \u002B 3*(4bar;1,2)",
+        "kInvariantTermsSpinHalf": 12,
+        "hPairedSpinHalf": 291,
+        "hUnpairedSpinHalf": "3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "hInvariantTermsSpinHalf": 104,
+        "hUnpairedStatesSpinHalf": 45,
+        "hUnpairedFamilyIndexSpinHalf": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "statesSpinThreeHalves": 16,
+        "fullInternalAlgebraPairedSpinThreeHalves": 0,
+        "fullInternalAlgebraUnpairedSpinThreeHalves": "16bar",
+        "fullInternalAlgebraInvariantTermsSpinThreeHalves": 0,
+        "kPairedSpinThreeHalves": 0,
+        "kUnpairedSpinThreeHalves": "(4bar;2,1) \u002B (4;1,2)",
+        "kInvariantTermsSpinThreeHalves": 0,
+        "hPairedSpinThreeHalves": 1,
+        "hUnpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "hInvariantTermsSpinThreeHalves": 1,
+        "hUnpairedStatesSpinThreeHalves": 15,
+        "hUnpairedFamilyIndexSpinThreeHalves": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "selection": "half A \u002B Q\u002B",
+        "sectors": [
+          "nu\u002B",
+          "zeta-.tangentTrace",
+          "zeta-.normalTrace",
+          "zeta-.Z",
+          "zeta-.Q",
+          "zeta\u002B.Q"
+        ],
+        "statesSpinHalf": 192,
+        "fullInternalAlgebraPairedSpinHalf": 0,
+        "fullInternalAlgebraUnpairedSpinHalf": "3*16 \u002B 144bar",
+        "fullInternalAlgebraInvariantTermsSpinHalf": 0,
+        "kPairedSpinHalf": 0,
+        "kUnpairedSpinHalf": "(4bar;3,2) \u002B 4*(4;2,1) \u002B (20bar;2,1) \u002B (4;2,3) \u002B (20;1,2) \u002B 4*(4bar;1,2)",
+        "kInvariantTermsSpinHalf": 0,
+        "hPairedSpinHalf": 37,
+        "hUnpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6",
+        "hInvariantTermsSpinHalf": 23,
+        "hUnpairedStatesSpinHalf": 155,
+        "hUnpairedFamilyIndexSpinHalf": [
+          6,
+          5,
+          4,
+          4,
+          4
+        ],
+        "statesSpinThreeHalves": 32,
+        "fullInternalAlgebraPairedSpinThreeHalves": 32,
+        "fullInternalAlgebraUnpairedSpinThreeHalves": "(empty)",
+        "fullInternalAlgebraInvariantTermsSpinThreeHalves": 1,
+        "kPairedSpinThreeHalves": 32,
+        "kUnpairedSpinThreeHalves": "(empty)",
+        "kInvariantTermsSpinThreeHalves": 2,
+        "hPairedSpinThreeHalves": 32,
+        "hUnpairedSpinThreeHalves": "(empty)",
+        "hInvariantTermsSpinThreeHalves": 8,
+        "hUnpairedStatesSpinThreeHalves": 0,
+        "hUnpairedFamilyIndexSpinThreeHalves": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selection": "half A \u002B Z\u002B \u002B Q\u002B",
+        "sectors": [
+          "nu\u002B",
+          "zeta-.tangentTrace",
+          "zeta-.normalTrace",
+          "zeta-.Z",
+          "zeta-.Q",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "statesSpinHalf": 336,
+        "fullInternalAlgebraPairedSpinHalf": 288,
+        "fullInternalAlgebraUnpairedSpinHalf": "3*16",
+        "fullInternalAlgebraInvariantTermsSpinHalf": 1,
+        "kPairedSpinHalf": 288,
+        "kUnpairedSpinHalf": "3*(4;2,1) \u002B 3*(4bar;1,2)",
+        "kInvariantTermsSpinHalf": 12,
+        "hPairedSpinHalf": 291,
+        "hUnpairedSpinHalf": "3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "hInvariantTermsSpinHalf": 104,
+        "hUnpairedStatesSpinHalf": 45,
+        "hUnpairedFamilyIndexSpinHalf": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "statesSpinThreeHalves": 32,
+        "fullInternalAlgebraPairedSpinThreeHalves": 32,
+        "fullInternalAlgebraUnpairedSpinThreeHalves": "(empty)",
+        "fullInternalAlgebraInvariantTermsSpinThreeHalves": 1,
+        "kPairedSpinThreeHalves": 32,
+        "kUnpairedSpinThreeHalves": "(empty)",
+        "kInvariantTermsSpinThreeHalves": 2,
+        "hPairedSpinThreeHalves": 32,
+        "hUnpairedSpinThreeHalves": "(empty)",
+        "hInvariantTermsSpinThreeHalves": 8,
+        "hUnpairedStatesSpinThreeHalves": 0,
+        "hUnpairedFamilyIndexSpinThreeHalves": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "halfBSubsetsAddedToHalfA": [
+      {
+        "addedFromHalfB": [],
+        "unpairedSpinHalfStates": 155,
+        "unpairedSpinHalfFamilyIndex": [
+          6,
+          5,
+          4,
+          4,
+          4
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-"
+        ],
+        "unpairedSpinHalfStates": 140,
+        "unpairedSpinHalfFamilyIndex": [
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 5*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 4*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace"
+        ],
+        "unpairedSpinHalfStates": 140,
+        "unpairedSpinHalfFamilyIndex": [
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 5*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 4*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace"
+        ],
+        "unpairedSpinHalfStates": 125,
+        "unpairedSpinHalfFamilyIndex": [
+          4,
+          3,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.normalTrace"
+        ],
+        "unpairedSpinHalfStates": 140,
+        "unpairedSpinHalfFamilyIndex": [
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 5*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 4*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.normalTrace"
+        ],
+        "unpairedSpinHalfStates": 125,
+        "unpairedSpinHalfFamilyIndex": [
+          4,
+          3,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace"
+        ],
+        "unpairedSpinHalfStates": 125,
+        "unpairedSpinHalfFamilyIndex": [
+          4,
+          3,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace"
+        ],
+        "unpairedSpinHalfStates": 110,
+        "unpairedSpinHalfFamilyIndex": [
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 3*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 2*[3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 45,
+        "unpairedSpinHalfFamilyIndex": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 30,
+        "unpairedSpinHalfFamilyIndex": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 30,
+        "unpairedSpinHalfFamilyIndex": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 15,
+        "unpairedSpinHalfFamilyIndex": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 30,
+        "unpairedSpinHalfFamilyIndex": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 15,
+        "unpairedSpinHalfFamilyIndex": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 15,
+        "unpairedSpinHalfFamilyIndex": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z"
+        ],
+        "unpairedSpinHalfStates": 0,
+        "unpairedSpinHalfFamilyIndex": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "unpairedSpinHalf": "(empty)",
+        "unpairedSpinThreeHalves": "[3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 155,
+        "unpairedSpinHalfFamilyIndex": [
+          6,
+          5,
+          4,
+          4,
+          4
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 140,
+        "unpairedSpinHalfFamilyIndex": [
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 5*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 4*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 140,
+        "unpairedSpinHalfFamilyIndex": [
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 5*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 4*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 125,
+        "unpairedSpinHalfFamilyIndex": [
+          4,
+          3,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 140,
+        "unpairedSpinHalfFamilyIndex": [
+          5,
+          4,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 5*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 4*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 125,
+        "unpairedSpinHalfFamilyIndex": [
+          4,
+          3,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 125,
+        "unpairedSpinHalfFamilyIndex": [
+          4,
+          3,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 4*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 3*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 110,
+        "unpairedSpinHalfFamilyIndex": [
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 3*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 2*[3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 45,
+        "unpairedSpinHalfFamilyIndex": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "unpairedSpinHalf": "3*[3 x 2] n=1 \u002B 3*[3bar x 1] n=-4 \u002B 3*[3bar x 1] n=2 \u002B 3*[1 x 2] n=-3 \u002B 3*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": true
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 30,
+        "unpairedSpinHalfFamilyIndex": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 30,
+        "unpairedSpinHalfFamilyIndex": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 15,
+        "unpairedSpinHalfFamilyIndex": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 30,
+        "unpairedSpinHalfFamilyIndex": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "unpairedSpinHalf": "2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B 2*[1 x 2] n=-3 \u002B 2*[1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 15,
+        "unpairedSpinHalfFamilyIndex": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 15,
+        "unpairedSpinHalfFamilyIndex": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "unpairedSpinHalf": "[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=6",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      },
+      {
+        "addedFromHalfB": [
+          "nu-",
+          "zeta\u002B.tangentTrace",
+          "zeta\u002B.normalTrace",
+          "zeta\u002B.Z",
+          "zeta\u002B.Q"
+        ],
+        "unpairedSpinHalfStates": 0,
+        "unpairedSpinHalfFamilyIndex": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "unpairedSpinHalf": "(empty)",
+        "unpairedSpinThreeHalves": "(empty)",
+        "exactlyThreeFamiliesAndNothingElse": false
+      }
+    ],
+    "explicitTraceAndGram": {
+      "traceT": 4,
+      "traceN": 10,
+      "traceG": 14,
+      "traceF": 0,
+      "fCombination": "F = n*T - 4*N in D = 4 \u002B n; here 10T - 4N = 2(5T - 2N)",
+      "gramInvariant": {
+        "tt": 4,
+        "nn": 10,
+        "tn": 0,
+        "gf": 0
+      },
+      "equivariantGenerators": {
+        "tReduced": 51,
+        "nReduced": 51,
+        "fReduced": 51,
+        "tMixed": 0,
+        "nMixed": 0,
+        "gAll": 91
+      }
+    },
+    "familySpaceStructure": [
+      {
+        "orderParameter": "vector (10): doublet of phase643",
+        "degree": 1,
+        "baseFormSymmetryOnSpinors": "antisymmetric",
+        "familyMatrixSymmetry": "symmetric (6 entries)",
+        "independentEntries": 6,
+        "rankOfReductionFromFourteenDimensionalStructures": 6,
+        "textureForced": false,
+        "entryOrder": [
+          "0-form x 0-form",
+          "0-form x tangent-trace",
+          "0-form x normal-trace",
+          "tangent-trace x tangent-trace",
+          "tangent-trace x normal-trace",
+          "normal-trace x normal-trace"
+        ],
+        "structures": [
+          {
+            "structure": "A1: nu^T C Phi nu",
+            "effectiveEntries": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "B1: nu^T C Phi Gamma^a zeta_a",
+            "effectiveEntries": [
+              0,
+              4,
+              10,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "B2: nu^T C Gamma^a Phi zeta_a",
+            "effectiveEntries": [
+              0,
+              -4,
+              -8,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "C1: zeta_a^T C Phi zeta^a",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -8,
+              0,
+              -16
+            ]
+          },
+          {
+            "structure": "C2: zeta_a^T C Gamma^a Phi Gamma^b zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              32,
+              80,
+              200
+            ]
+          },
+          {
+            "structure": "C3: zeta_a^T C Gamma^b Phi Gamma^a zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -16,
+              -64,
+              -88
+            ]
+          },
+          {
+            "structure": "C5a: zeta_a^T C Gamma^a Gamma^b Phi zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -32,
+              -72,
+              -160
+            ]
+          },
+          {
+            "structure": "C5b: zeta_a^T C Phi Gamma^a Gamma^b zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -32,
+              -72,
+              -160
+            ]
+          }
+        ],
+        "sameForAllSampledMonomials": true
+      },
+      {
+        "orderParameter": "three-form (120)",
+        "degree": 3,
+        "baseFormSymmetryOnSpinors": "symmetric",
+        "familyMatrixSymmetry": "antisymmetric (3 entries)",
+        "independentEntries": 3,
+        "rankOfReductionFromFourteenDimensionalStructures": 3,
+        "textureForced": false,
+        "entryOrder": [
+          "0-form x tangent-trace",
+          "0-form x normal-trace",
+          "tangent-trace x normal-trace"
+        ],
+        "structures": [
+          {
+            "structure": "A1: nu^T C Phi nu",
+            "effectiveEntries": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "B1: nu^T C Phi Gamma^a zeta_a",
+            "effectiveEntries": [
+              4,
+              10,
+              0
+            ]
+          },
+          {
+            "structure": "B2: nu^T C Gamma^a Phi zeta_a",
+            "effectiveEntries": [
+              -4,
+              -4,
+              0
+            ]
+          },
+          {
+            "structure": "C1: zeta_a^T C Phi zeta^a",
+            "effectiveEntries": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "C2: zeta_a^T C Gamma^a Phi Gamma^b zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "C3: zeta_a^T C Gamma^b Phi Gamma^a zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "C5a: zeta_a^T C Gamma^a Gamma^b Phi zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              24
+            ]
+          },
+          {
+            "structure": "C5b: zeta_a^T C Phi Gamma^a Gamma^b zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              -24
+            ]
+          }
+        ],
+        "sameForAllSampledMonomials": true
+      },
+      {
+        "orderParameter": "five-form (126 \u002B conjugate): doublet and the singlet direction v0",
+        "degree": 5,
+        "baseFormSymmetryOnSpinors": "antisymmetric",
+        "familyMatrixSymmetry": "symmetric (6 entries)",
+        "independentEntries": 6,
+        "rankOfReductionFromFourteenDimensionalStructures": 6,
+        "textureForced": false,
+        "entryOrder": [
+          "0-form x 0-form",
+          "0-form x tangent-trace",
+          "0-form x normal-trace",
+          "tangent-trace x tangent-trace",
+          "tangent-trace x normal-trace",
+          "normal-trace x normal-trace"
+        ],
+        "structures": [
+          {
+            "structure": "A1: nu^T C Phi nu",
+            "effectiveEntries": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "B1: nu^T C Phi Gamma^a zeta_a",
+            "effectiveEntries": [
+              0,
+              4,
+              10,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "B2: nu^T C Gamma^a Phi zeta_a",
+            "effectiveEntries": [
+              0,
+              -4,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "C1: zeta_a^T C Phi zeta^a",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -8,
+              0,
+              0
+            ]
+          },
+          {
+            "structure": "C2: zeta_a^T C Gamma^a Phi Gamma^b zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              32,
+              80,
+              200
+            ]
+          },
+          {
+            "structure": "C3: zeta_a^T C Gamma^b Phi Gamma^a zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -16,
+              0,
+              40
+            ]
+          },
+          {
+            "structure": "C5a: zeta_a^T C Gamma^a Gamma^b Phi zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -32,
+              -40,
+              0
+            ]
+          },
+          {
+            "structure": "C5b: zeta_a^T C Phi Gamma^a Gamma^b zeta_b",
+            "effectiveEntries": [
+              0,
+              0,
+              0,
+              -32,
+              -40,
+              0
+            ]
+          }
+        ],
+        "sameForAllSampledMonomials": true
+      }
+    ]
+  }
+}

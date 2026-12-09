@@ -499,6 +499,8 @@
     <PhaseProject Include="../studies/phase642_internal_group_frame_independence_audit_001/Phase642InternalGroupFrameIndependenceAudit.csproj" />
     <PhaseProject Include="../studies/phase643_electroweak_order_parameter_bilinear_structure_completion_001/Phase643ElectroweakOrderParameterBilinearStructureCompletion.csproj" />
     <PhaseProject Include="../studies/phase644_joined_gravity_gauge_action_consistency_completion_001/Phase644JoinedGravityGaugeActionConsistencyCompletion.csproj" />
+    <PhaseProject Include="../studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/Phase645ReducedSymmetryFermionContentFamilyCountCompletion.csproj" />
+    <PhaseProject Include="../studies/phase646_large_unitary_algebra_role_completion_001/Phase646LargeUnitaryAlgebraRoleCompletion.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

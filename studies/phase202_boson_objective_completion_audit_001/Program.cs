@@ -58,6 +58,8 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase646Path = "studies/phase646_large_unitary_algebra_role_completion_001/output/large_unitary_algebra_role_completion_summary.json";
+const string Phase645Path = "studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/output/reduced_symmetry_fermion_content_family_count_completion_summary.json";
 const string Phase644Path = "studies/phase644_joined_gravity_gauge_action_consistency_completion_001/output/joined_gravity_gauge_action_consistency_completion_summary.json";
 const string Phase643Path = "studies/phase643_electroweak_order_parameter_bilinear_structure_completion_001/output/electroweak_order_parameter_bilinear_structure_completion_summary.json";
 const string Phase642Path = "studies/phase642_internal_group_frame_independence_audit_001/output/internal_group_frame_independence_audit_summary.json";
@@ -488,6 +490,8 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase646 = File.Exists(Phase646Path) ? JsonDocument.Parse(File.ReadAllText(Phase646Path)) : null;
+using var phase645 = File.Exists(Phase645Path) ? JsonDocument.Parse(File.ReadAllText(Phase645Path)) : null;
 using var phase644 = File.Exists(Phase644Path) ? JsonDocument.Parse(File.ReadAllText(Phase644Path)) : null;
 using var phase643 = File.Exists(Phase643Path) ? JsonDocument.Parse(File.ReadAllText(Phase643Path)) : null;
 using var phase642 = File.Exists(Phase642Path) ? JsonDocument.Parse(File.ReadAllText(Phase642Path)) : null;
@@ -1117,6 +1121,18 @@ var joinedGravityGaugeActionConsistencyCompletionPassed = joinedGravityGaugeActi
     && JsonInt(phase644.RootElement, "checksPassed") == 33
     && JsonInt(phase644.RootElement, "checksTotal") == 33
     && JsonInt(phase644.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var reducedSymmetryFermionContentFamilyCountCompletionMaterialized = phase645 is not null;
+var reducedSymmetryFermionContentFamilyCountCompletionPassed = reducedSymmetryFermionContentFamilyCountCompletionMaterialized
+    && JsonString(phase645!.RootElement, "terminalStatus") == "construction-complete-three-left-handed-families-forced-by-zero-form-plus-one-form-content-independent-of-dimension-partners-lifted-only-with-hand-picked-conjugate-sectors-no-forced-family-texture-no-physical-claim"
+    && JsonInt(phase645.RootElement, "checksPassed") == 33
+    && JsonInt(phase645.RootElement, "checksTotal") == 33
+    && JsonInt(phase645.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var largeUnitaryAlgebraRoleCompletionMaterialized = phase646 is not null;
+var largeUnitaryAlgebraRoleCompletionPassed = largeUnitaryAlgebraRoleCompletionMaterialized
+    && JsonString(phase646!.RootElement, "terminalStatus") == "lorentz-centraliser-is-gl32c-of-which-only-so64-or-its-complexification-so10c-is-anomaly-free-on-a-chiral-family-all-mixed-blocks-without-positive-form"
+    && JsonInt(phase646.RootElement, "checksPassed") == 64
+    && JsonInt(phase646.RootElement, "checksTotal") == 64
+    && JsonInt(phase646.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11629,6 +11645,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase644!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase644.RootElement, "checksPassed")}; checkCount={JsonInt(phase644.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase644.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase644 artifact not materialized",
         Phase644Path),
+    new ObjectiveChecklistItem(
+        "reduced-symmetry-fermion-content-family-count-completion-materialized",
+        "Completion study (our construction, not the draft's): the family multiplicity forced by the zero-form plus one-form fermion content under the reduced symmetry, its dimension independence, the accompanying sectors and the recorded lifting result; no physical claim.",
+        reducedSymmetryFermionContentFamilyCountCompletionPassed ? "passed" : "failed",
+        reducedSymmetryFermionContentFamilyCountCompletionMaterialized
+            ? $"terminalStatus={JsonString(phase645!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase645.RootElement, "checksPassed")}; checkCount={JsonInt(phase645.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase645.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase645 artifact not materialized",
+        Phase645Path),
+    new ObjectiveChecklistItem(
+        "large-unitary-algebra-role-completion-materialized",
+        "Completion study (our construction, not the draft's): exact partition of the large unitary algebra into the parts that can and cannot serve as symmetry of the joined four-dimensional construction with chiral content; no mass claim.",
+        largeUnitaryAlgebraRoleCompletionPassed ? "passed" : "failed",
+        largeUnitaryAlgebraRoleCompletionMaterialized
+            ? $"terminalStatus={JsonString(phase646!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase646.RootElement, "checksPassed")}; checkCount={JsonInt(phase646.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase646.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase646 artifact not materialized",
+        Phase646Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",
