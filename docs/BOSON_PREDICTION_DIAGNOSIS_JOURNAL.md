@@ -30031,3 +30031,39 @@ needed order parameters (a four-form for the compact reduction, a five-form for
 the complex structure and determinant condition) are present. The open design
 question is how the reduction to the compact subgroup can be structural, the way
 the frame is in gravity, instead of the outcome of minimising a potential.
+
+### Completion studies, second round: Phases 640-641 (2026-12-09)
+
+Our constructions, not the author's theory. Proposed by the main session
+(unreviewed) after the first round located the common root in the non-compact
+internal group with a fixed invariant form.
+
+Phase640, field-dressed positive forms: FIRST REPAIR THAT WORKS, conditionally.
+With the invariant form replaced by a positive form depending on a field valued
+in the coset by the maximal compact subgroup, the internal gauge sector has 114
+modes and none is wrong-sign (21 massless compact vectors, 24 massive
+non-compact ones), the fermion time density becomes (32,0), and invariance under
+the whole non-compact algebra holds because the dressing field transforms. The
+same code reproduces the undressed wrong-sign count. CONDITIONS: (1) the
+internal group must be independent of the tangent frame; if the internal fibre
+is literally the symmetric square of the tangent space, all three boosts are
+broken. Which holds for the draft's action is unresolved and is now the key
+question. (2) A reference element absent from the draft is needed: the positive
+form is in effect a new 24-component field. Quadratic level; sampled group
+elements; the massive-shell criterion is new and validated on two controls.
+
+Phase641, five-form vacuum under the compact algebra: WORKS, NOT FORCED. A
+stable vacuum whose stabiliser is exactly the internal symmetry algebra with the
+correct abelian generator exists and is the global minimum on an open coupling
+region; it is automatically critical. Other coupling signs give a saddle, and a
+mirror vacuum is excluded only by a coefficient choice. It gives the neutral
+singlet a self-pairing and breaks nine generators; it does not break the
+electroweak algebra. The agent corrected an error in the brief (compact algebra
+dimension 21, not 45).
+
+Standing of the completion (main session): three sectors now have exact
+quadratic-level constructions that are individually healthy: gravity (637), the
+dressed internal gauge and fermion sector (640), and the symmetry-breaking
+vacuum (641). They are not yet one theory, the construction has free couplings
+and new fields, and nothing selects three families or breaks the electroweak
+algebra. No prediction follows yet.

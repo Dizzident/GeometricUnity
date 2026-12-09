@@ -519,6 +519,10 @@ dotnet run --no-build -c Release --project studies/phase637_frame_dependent_firs
 dotnet run --no-build -c Release --project studies/phase638_four_dimensional_chiral_content_completion_search_001/Phase638FourDimensionalChiralContentCompletionSearch.csproj
 # Phase639 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase639_complex_structure_order_parameter_completion_search_001/Phase639ComplexStructureOrderParameterCompletionSearch.csproj
+# Phase640 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase640_coset_dressed_positive_form_completion_001/Phase640CosetDressedPositiveFormCompletion.csproj
+# Phase641 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase641_compact_reduced_five_form_vacuum_completion_001/Phase641CompactReducedFiveFormVacuumCompletion.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

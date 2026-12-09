@@ -58,6 +58,8 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase641Path = "studies/phase641_compact_reduced_five_form_vacuum_completion_001/output/compact_reduced_five_form_vacuum_completion_summary.json";
+const string Phase640Path = "studies/phase640_coset_dressed_positive_form_completion_001/output/coset_dressed_positive_form_completion_summary.json";
 const string Phase251Path = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit_summary.json";
 const string Phase252Path = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit_summary.json";
 const string Phase253Path = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan_summary.json";
@@ -483,6 +485,8 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase641 = File.Exists(Phase641Path) ? JsonDocument.Parse(File.ReadAllText(Phase641Path)) : null;
+using var phase640 = File.Exists(Phase640Path) ? JsonDocument.Parse(File.ReadAllText(Phase640Path)) : null;
 using var phase251 = File.Exists(Phase251Path) ? JsonDocument.Parse(File.ReadAllText(Phase251Path)) : null;
 using var phase252 = File.Exists(Phase252Path) ? JsonDocument.Parse(File.ReadAllText(Phase252Path)) : null;
 using var phase253 = File.Exists(Phase253Path) ? JsonDocument.Parse(File.ReadAllText(Phase253Path)) : null;
@@ -1077,6 +1081,18 @@ var complexStructureOrderParameterCompletionSearchPassed = complexStructureOrder
     && JsonInt(phase639.RootElement, "checksPassed") == 25
     && JsonInt(phase639.RootElement, "checksTotal") == 25
     && JsonInt(phase639.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var cosetDressedPositiveFormCompletionMaterialized = phase640 is not null;
+var cosetDressedPositiveFormCompletionPassed = cosetDressedPositiveFormCompletionMaterialized
+    && JsonString(phase640!.RootElement, "terminalStatus") == "construction-complete-coset-dressing-removes-wrong-sign-modes-for-frame-independent-internal-group-but-breaks-lorentz-boosts-if-tied-to-the-frame-and-needs-a-reference-element-absent-from-the-draft"
+    && JsonInt(phase640.RootElement, "checksPassed") == 150
+    && JsonInt(phase640.RootElement, "checksTotal") == 150
+    && JsonInt(phase640.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var compactReducedFiveFormVacuumCompletionMaterialized = phase641 is not null;
+var compactReducedFiveFormVacuumCompletionPassed = compactReducedFiveFormVacuumCompletionMaterialized
+    && JsonString(phase641!.RootElement, "terminalStatus") == "construction-complete-stable-five-form-vacuum-with-standard-model-stabiliser-exists-as-global-minimum-on-an-open-coupling-region-not-forced-electroweak-breaking-not-supplied"
+    && JsonInt(phase641.RootElement, "checksPassed") == 19
+    && JsonInt(phase641.RootElement, "checksTotal") == 19
+    && JsonInt(phase641.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11549,6 +11565,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase639!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase639.RootElement, "checksPassed")}; checkCount={JsonInt(phase639.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase639.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase639 artifact not materialized",
         Phase639Path),
+    new ObjectiveChecklistItem(
+        "coset-dressed-positive-form-completion-materialized",
+        "Completion study (our construction, not the draft's): field-dependent positive forms for the non-compact internal group, with validated mode counts and the recorded frame-dependence verdict; no mass claim.",
+        cosetDressedPositiveFormCompletionPassed ? "passed" : "failed",
+        cosetDressedPositiveFormCompletionMaterialized
+            ? $"terminalStatus={JsonString(phase640!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase640.RootElement, "checksPassed")}; checkCount={JsonInt(phase640.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase640.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase640 artifact not materialized",
+        Phase640Path),
+    new ObjectiveChecklistItem(
+        "compact-reduced-five-form-vacuum-completion-materialized",
+        "Completion study (our construction, not the draft's): stability of the five-form order parameter under the compact internal algebra, with the recorded stabiliser and competing-strata results; no mass claim.",
+        compactReducedFiveFormVacuumCompletionPassed ? "passed" : "failed",
+        compactReducedFiveFormVacuumCompletionMaterialized
+            ? $"terminalStatus={JsonString(phase641!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase641.RootElement, "checksPassed")}; checkCount={JsonInt(phase641.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase641.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase641 artifact not materialized",
+        Phase641Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

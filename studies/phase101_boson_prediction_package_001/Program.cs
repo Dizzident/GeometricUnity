@@ -147,6 +147,8 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase641CompactReducedFiveFormVacuumCompletionPath = "studies/phase641_compact_reduced_five_form_vacuum_completion_001/output/compact_reduced_five_form_vacuum_completion_summary.json";
+const string Phase640CosetDressedPositiveFormCompletionPath = "studies/phase640_coset_dressed_positive_form_completion_001/output/coset_dressed_positive_form_completion_summary.json";
 const string Phase639ComplexStructureOrderParameterCompletionSearchPath = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
 const string Phase638FourDimensionalChiralContentCompletionSearchPath = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase637FrameDependentFirstOrderActionCompletionPath = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
@@ -654,6 +656,8 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase641 = TryParseJson(Phase641CompactReducedFiveFormVacuumCompletionPath);
+using var phase640 = TryParseJson(Phase640CosetDressedPositiveFormCompletionPath);
 using var phase251 = TryParseJson(Phase251UpstreamWzIdentityRuleSourceChainAuditPath);
 using var phase252 = TryParseJson(Phase252WzNormalizationClosureSourceContractAuditPath);
 using var phase253 = TryParseJson(Phase253GlobalObservedSectorVacuumScanPath);
@@ -2070,6 +2074,24 @@ var package = new
             passedCheckCount = JsonInt(phase639.RootElement, "checksPassed"),
             checkCount = JsonInt(phase639.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase639.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    cosetDressedPositiveFormCompletion = phase640 is not null
+        ? new
+        {
+            status = JsonString(phase640.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase640.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase640.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase640.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    compactReducedFiveFormVacuumCompletion = phase641 is not null
+        ? new
+        {
+            status = JsonString(phase641.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase641.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase641.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase641.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

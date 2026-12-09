@@ -1,0 +1,50 @@
+Recorded 2026-12-09 before any phase640 code was written, compiled or run. Hand reasoning only.
+"derivable" = I expect this with high confidence from standard structure theory; "guess" = lower confidence.
+
+Notation: G = SO(6,4) / Spin(6,4), K = maximal compact, g = k + p (21 + 24), eta = diag(+6,-4),
+sigma_phi = the involution in O(6,4) labelling a coset point, M(phi) = eta sigma_phi on the vector,
+M_S(phi) = B_S Theta_phi on the 16, M_ad(X,Y) = -tr(X sigma Y sigma) on the adjoint.
+Lagrangian sign convention: signature (+,-,-,-); a healthy scalar is +1/2 (d phi)^2; "residue positive" = healthy.
+
+P1 (derivable): base-point forms have exact inertia (10,0), (16,0), (45,0); the undressed invariant forms have
+   (6,4), (8,8), and {21,24}. Exactly the 21 compact generators preserve the base-point forms. The transformation
+   law M(g phi) = g^-T M(phi) g^-1 and positivity hold at every sampled rational group element, boosts included.
+P2 (derivable): K-invariant symmetric forms: 2 on the 10, 2 (Hermitian) on the 16, 4 on the adjoint
+   (so(6), two su(2) ideals of so(4), and p), 1 on p. So the dressed gauge kinetic form is a 4-parameter family,
+   not unique; positivity is an open cone (all four coefficients positive); the undressed invariant form is the
+   member with signs (+,+,+,-). The coset kinetic coefficient is a fifth independent coefficient.
+P3 (derivable, controls): through the same residue code: massless abelian vector (2,0) at the null cone; abelian
+   vector with a compensating scalar (3,0) at the massive shell and nothing at the null cone; undressed so(6,4)
+   Yang-Mills {42,48} at the null cone (wrong-sign count 42, as phase636/637); undressed so(1,3) {6,6}.
+P4 (derivable): dressed so(6,4): residue (42,0) at the null cone, (72,0) at the massive shell, gauge radical 45
+   at both, no non-simple roots, no other shells; 114 propagating modes, all one sign; one common mass for the 24
+   non-compact vectors (p is K-irreducible); the 24 coset scalars are pure gauge.
+P5 (derivable): the gauge-kinetic and coset-kinetic coefficients are independent G-invariant terms; both must be
+   positive; no inconsistency. With the coset coefficient negative the massive shell moves to spacelike momenta
+   (tachyonic) and/or a wrong-sign mode appears.
+P6 (derivable): fermions (2,1;16): undressed time density (16,16); dressed (32,0) at the base point and at sampled
+   points; with phi transforming the term is invariant under all 6 + 45 generators; with the form frozen only
+   under 6 + 21. No positive Lorentz-invariant Hermitian form exists on the 4D Weyl spinor (dimension 0), so the
+   dressing can only sit on the internal factor.
+P7 (derivable): R-indep reading: the 24 coset components are Lorentz scalars; nothing breaks.
+   R-tied reading: induced rotations lie in k_u, induced boosts lie in p_u and are hyperbolic (tr B^2 > 0);
+   the so(1,3)-invariant symmetric forms on N are 2-dimensional (the form and trace x trace) and none is
+   positive, so NO coset point is invariant; the stabiliser of the base point in the induced so(1,3) is so(3)_u
+   (3 broken boosts); p decomposes under so(3)_u as 1 + 3 + 3 + 5 + 5 + 7; the 45 decomposes under the induced
+   so(1,3) as 9 + 6 + 30. For so(7,7) with the tangent 4 inside: no invariant positive form either.
+P8 (derivable): M(eps) = eps^dagger P eps equals B (eps^-1 Theta0 eps); it is covariant under right
+   multiplication (the draft's gauge action on eps), unchanged by left multiplication by K, changed by left
+   boosts; its differential at eps = 1 has rank 24 with kernel k. So eps modulo K carries exactly the coset
+   field, but P (equivalently Theta0, a K-invariant non-G-invariant element) is structure the draft does not
+   contain.
+P9 (derivable): the stabiliser of the negative-plane four-form is exactly k (21); the involution on the vector
+   is a quadratic polynomial in the four-form, the spinor involution is linear in it (its Clifford image).
+P10 (derivable): analogues: SO(2,2): null cone (4,0), massive shell (12,0); SO(2,1): (2,0) and (6,0);
+   undressed {4,8} and {2,4}.
+P11 (guess, medium): full so(7,7) dressing run through the same code is healthy at the quadratic level
+   ((84,0) null, (147,0) massive) - so the failure of the full dressing is ONLY the Lorentz breaking, not the
+   mode signs.
+P12 (guess, medium): no failure of the mechanism appears at the quadratic level in the frame-independent
+   reading; the places it breaks are (i) Lorentz invariance in the tied reading, (ii) non-uniqueness (extra free
+   coefficients), (iii) the reference form is extra structure. If the computation finds a wrong-sign mode or a
+   failed invariance in the frame-independent reading, this prediction is refuted.

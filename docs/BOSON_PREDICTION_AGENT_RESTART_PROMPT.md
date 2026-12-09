@@ -72,7 +72,13 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 640. GOAL CHANGED BY USER 2026-12-09: complete the
+NEXT FREE PHASE NUMBER: 642. Second completion round 640-641 done 2026-12-09:
+field-dressed positive forms remove the wrong-sign modes at quadratic level
+(conditional on the internal group being independent of the tangent frame); a
+stable five-form vacuum with the required stabiliser exists but is not forced.
+Open: the frame-independence question, joining the gravity sector (637) to the
+dressed gauge sector (640), electroweak breaking, three families.
+GOAL CHANGED BY USER 2026-12-09: complete the
 theory in the spirit of the draft (our construction, labelled as such). First
 three completion studies 637-639 done; common root of every failure is the
 non-compact internal group Spin(6,4) as an exact symmetry; see the journal entry

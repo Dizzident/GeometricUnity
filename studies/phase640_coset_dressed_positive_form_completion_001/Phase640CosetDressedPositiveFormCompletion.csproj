@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../phase632_shiab_full_two_form_domain_uniqueness_audit_001/Core.cs" Link="Phase632Core.cs" />
+    <Compile Include="../phase633_draft_standard_model_group_intersection_audit_001/Exact.cs" Link="Phase633Exact.cs" />
+    <Compile Include="../phase635_effective_chirality_coupling_classification_audit_001/Clifford.cs" Link="Phase635Clifford.cs" />
+    <Compile Include="../phase636_indefinite_form_quadratic_action_inertia_audit_001/Exact.cs" Link="Phase636Exact.cs" />
+    <Compile Include="../phase638_four_dimensional_chiral_content_completion_search_001/Kinetic.cs" Link="Phase638Kinetic.cs" />
+    <Compile Include="../phase639_complex_structure_order_parameter_completion_search_001/Common.cs" Link="Phase639Common.cs" />
+  </ItemGroup>
+</Project>

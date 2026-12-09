@@ -1,0 +1,873 @@
+{
+  "phaseId": "phase640-coset-dressed-positive-form-completion",
+  "terminalStatus": "construction-complete-coset-dressing-removes-wrong-sign-modes-for-frame-independent-internal-group-but-breaks-lorentz-boosts-if-tied-to-the-frame-and-needs-a-reference-element-absent-from-the-draft",
+  "checksPassed": 150,
+  "checksTotal": 150,
+  "checks": [
+    {
+      "checkId": "control/massless-scalar",
+      "passed": true,
+      "detail": "healthy massless scalar: residue (1,0) at the null cone; wrong-sign scalar: (0,1). Fixes the sign convention: positive = healthy"
+    },
+    {
+      "checkId": "control/abelian-massless-vector",
+      "passed": true,
+      "detail": "massless abelian vector: residue (2,0) \u002B 1 gauge zero at the null cone, nothing at xi^2 = 16; wrong overall sign: (0,2); gauge-reduced determinant: 1 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2"
+    },
+    {
+      "checkId": "control/abelian-vector-with-compensator-has-three-healthy-polarisations",
+      "passed": true,
+      "detail": "abelian vector \u002B compensating scalar (5 components, 1 gauge direction): residue (3,0) \u002B 1 gauge zero at xi^2 = m^2 = 16 (rest frame and three moving frames), nothing at the null cone; gauge-reduced determinant: 1 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3. The massive-shell extension of the phase636 criterion reproduces the known count"
+    },
+    {
+      "checkId": "so(2,1)/algebra-and-cartan-involution",
+      "passed": true,
+      "detail": "3 generators X_ij = E_ij eta in so(2,1); theta0(X) = eta X eta = -X^T is \u002B1 on 1 compact and -1 on 2 non-compact generators"
+    },
+    {
+      "checkId": "so(2,1)/base-forms-positive",
+      "passed": true,
+      "detail": "vector: M0 (3,0,0), invariant eta (2,1,0); adjoint: M0 = -tr(X theta0 Y) (3,0,0), invariant -tr(XY) (1,2,0)"
+    },
+    {
+      "checkId": "so(2,1)/base-forms-invariant-under-exactly-k",
+      "passed": true,
+      "detail": "the map X -\u003E X.M0 has rank 2 on the vector and 2 on the adjoint: stabiliser algebra of dimension 1 = k; all 1 compact generators preserve both forms"
+    },
+    {
+      "checkId": "so(2,1)/sampled-elements-in-group",
+      "passed": true,
+      "detail": "5 exact rational elements (Cayley transforms incl. pure non-compact ones) satisfy g^T eta g = eta"
+    },
+    {
+      "checkId": "so(2,1)/vector-form-transformation-law",
+      "passed": true,
+      "detail": "M(g.phi0) = eta g eta g^-1 is symmetric and equals g^-T M0 g^-1; M(h g.phi0) = h^-T M(g.phi0) h^-1 on 4 consecutive pairs (sampled, exact)"
+    },
+    {
+      "checkId": "so(2,1)/vector-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (3,0,0) at all 5 sampled points"
+    },
+    {
+      "checkId": "so(2,1)/adjoint-form-transformation-law",
+      "passed": true,
+      "detail": "-tr(X sigma Y sigma) at sigma = g eta g^-1 equals Ad(g)^-T M0 Ad(g)^-1 at all sampled points"
+    },
+    {
+      "checkId": "so(2,1)/adjoint-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (3,0,0) at all 5 sampled points"
+    },
+    {
+      "checkId": "so(2,1)/involution-is-quadratic-in-negative-plane-form",
+      "passed": true,
+      "detail": "sigma_phi = 1 - 2 (-1)^q T(omega_phi), T^a_b = omega^(a J) omega_(b J), omega_phi = g.(e_2 ^ ... ^ e_2), at all sampled points"
+    },
+    {
+      "checkId": "so(2,1)/negative-plane-form-stabiliser-is-k",
+      "passed": true,
+      "detail": "X -\u003E X.omega0 has rank 2 (orbit dimension = coset dimension 2); kernel = the 1 compact generators exactly"
+    },
+    {
+      "checkId": "so(2,1)/k-invariant-form-counts",
+      "passed": true,
+      "detail": "K-invariant symmetric forms: vector 2; adjoint 2 (so(p) x so(p): 1, so(p) x p: 0, p x p: 1); coset tangent space p: 1; half-spinor (real symmetric on the realification): -1 (not computed)"
+    },
+    {
+      "checkId": "so(2,1)/dressed-lagrangian-local-gauge-invariance",
+      "passed": true,
+      "detail": "at 4 random rational jets (A, dA, M, dM at non-base coset points; gauge parameter with first and second derivatives): delta F = [lambda,F], delta(DM) = -lambda^T DM - DM lambda, and delta L = 0 exactly for L = -1/4 M_ad(F,F) \u002B (f^2/8) tr(M^-1 DM M^-1 DM)"
+    },
+    {
+      "checkId": "so(2,1)/dressed-lagrangian-global-invariance-finite",
+      "passed": true,
+      "detail": "L(h.fields) = L(fields) exactly for finite rational h in the group, including non-compact h, at 4 jets"
+    },
+    {
+      "checkId": "so(2,1)/control-jet-test-detects-a-non-transforming-form",
+      "passed": true,
+      "detail": "same jet code with the form held fixed while A transforms: delta L != 0 and D M is not covariant (F still is). The invariance checks above can fail"
+    },
+    {
+      "checkId": "so(2,1)/dressed-form-positive-on-field-strengths",
+      "passed": true,
+      "detail": "M_ad(F_mn, F_mn) \u003E 0 for every nonzero component at the sampled non-base points"
+    },
+    {
+      "checkId": "so(2,1)/quadratic-form-structure",
+      "passed": true,
+      "detail": "at the base point the dressed gauge form is diagonal and positive on all 3 generators; D M = -2 (A_p \u002B d pi): the 1 compact components have no non-derivative term, the 2 non-compact ones have one of a single common mass^2 = 16 (f^2 = 16, unit gauge coupling), entering only through (A_p \u002B d pi)"
+    },
+    {
+      "checkId": "so(2,1)/quadratic-form-gauge-invariance",
+      "passed": true,
+      "detail": "all 3 linearised gauge directions (delta A = xi lambda, delta pi = -lambda_p: the coset scalars are pure gauge under the non-compact transformations) are in the kernel at generic covectors, and the kernel is exactly 3-dimensional off shell"
+    },
+    {
+      "checkId": "so(2,1)/dressed-null-cone-residue",
+      "passed": true,
+      "detail": "residue inertia at 3 null covectors: (2,0) with 3 zeros = gauge radical 3: 2 = 2 x 1 healthy massless polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(2,1)/dressed-massive-shell-residue",
+      "passed": true,
+      "detail": "residue inertia at 4 covectors with xi^2 = 16 (incl. the rest frame): (6,0) with 3 zeros = gauge radical 3: 6 = 3 x 2 healthy massive polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(2,1)/dressed-shell-list-complete",
+      "passed": true,
+      "detail": "gauge-reduced determinant in omega at k = (2,1,2), 3 blocks: 1 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 (w^2-k^2-(16))^0; 2 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3; total exponents null 2, massive 6: no other characteristic roots (in particular none at spacelike xi)"
+    },
+    {
+      "checkId": "so(2,1)/control-undressed-invariant-form-has-wrong-sign-modes",
+      "passed": true,
+      "detail": "same code, fixed invariant form -tr(XY), no coset field: residue (2,4) at the null cone: 2 wrong-sign polarisations whichever overall sign is chosen"
+    },
+    {
+      "checkId": "so(2,1)/negative-coset-coefficient-is-tachyonic",
+      "passed": true,
+      "detail": "with f^2 -\u003E -16 there is no root at xi^2 = \u002B16; the 6 massive roots sit at spacelike xi^2 = -16 (residue split there (4,2,0 non-simple) at xi = (3,5,0,0)): exponential growth at small spatial momentum. The coset coefficient must be positive"
+    },
+    {
+      "checkId": "so(2,2)/algebra-and-cartan-involution",
+      "passed": true,
+      "detail": "6 generators X_ij = E_ij eta in so(2,2); theta0(X) = eta X eta = -X^T is \u002B1 on 2 compact and -1 on 4 non-compact generators"
+    },
+    {
+      "checkId": "so(2,2)/base-forms-positive",
+      "passed": true,
+      "detail": "vector: M0 (4,0,0), invariant eta (2,2,0); adjoint: M0 = -tr(X theta0 Y) (6,0,0), invariant -tr(XY) (2,4,0)"
+    },
+    {
+      "checkId": "so(2,2)/base-forms-invariant-under-exactly-k",
+      "passed": true,
+      "detail": "the map X -\u003E X.M0 has rank 4 on the vector and 4 on the adjoint: stabiliser algebra of dimension 2 = k; all 2 compact generators preserve both forms"
+    },
+    {
+      "checkId": "so(2,2)/spin-elements-cover-rational-group-elements",
+      "passed": true,
+      "detail": "2 products of rational plane rotations/boosts S satisfy S gamma_i S^-1 = sum_j g_ji gamma_j with g in SO(2,2) exactly"
+    },
+    {
+      "checkId": "so(2,2)/sampled-elements-in-group",
+      "passed": true,
+      "detail": "7 exact rational elements (Cayley transforms incl. pure non-compact ones, and images of spin-group products) satisfy g^T eta g = eta"
+    },
+    {
+      "checkId": "so(2,2)/vector-form-transformation-law",
+      "passed": true,
+      "detail": "M(g.phi0) = eta g eta g^-1 is symmetric and equals g^-T M0 g^-1; M(h g.phi0) = h^-T M(g.phi0) h^-1 on 6 consecutive pairs (sampled, exact)"
+    },
+    {
+      "checkId": "so(2,2)/vector-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (4,0,0) at all 7 sampled points"
+    },
+    {
+      "checkId": "so(2,2)/adjoint-form-transformation-law",
+      "passed": true,
+      "detail": "-tr(X sigma Y sigma) at sigma = g eta g^-1 equals Ad(g)^-T M0 Ad(g)^-1 at all sampled points"
+    },
+    {
+      "checkId": "so(2,2)/adjoint-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (6,0,0) at all 7 sampled points"
+    },
+    {
+      "checkId": "so(2,2)/involution-is-quadratic-in-negative-plane-form",
+      "passed": true,
+      "detail": "sigma_phi = 1 - 2 (-1)^q T(omega_phi), T^a_b = omega^(a J) omega_(b J), omega_phi = g.(e_2 ^ ... ^ e_3), at all sampled points"
+    },
+    {
+      "checkId": "so(2,2)/negative-plane-form-stabiliser-is-k",
+      "passed": true,
+      "detail": "X -\u003E X.omega0 has rank 4 (orbit dimension = coset dimension 4); kernel = the 2 compact generators exactly"
+    },
+    {
+      "checkId": "so(2,2)/spinor-invariant-form",
+      "passed": true,
+      "detail": "B_S = i gamma_2...gamma_3 is Hermitian, squares to 1, is preserved by all 6 generators, preserves chirality; inertia on the half-spinor (1,1,0) (phase638 routine: (1,1,0))"
+    },
+    {
+      "checkId": "so(2,2)/spinor-dressed-form-base-point",
+      "passed": true,
+      "detail": "Theta0 = Clifford image of the negative-plane form = B_S; M_S0 = B_S Theta0 = 1, inertia (2,0,0) on the half-spinor; preserved by exactly 2 generators (the compact ones)"
+    },
+    {
+      "checkId": "so(2,2)/spinor-form-transformation-law",
+      "passed": true,
+      "detail": "Theta_phi (linear in the negative-plane form) = S Theta0 S^-1 and M_S(phi) = B_S Theta_phi = S^-dagger S^-1 at 2 sampled spin elements"
+    },
+    {
+      "checkId": "so(2,2)/spinor-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "Hermitian with inertia (2,0,0) on the half-spinor at every sampled point"
+    },
+    {
+      "checkId": "so(2,2)/spinor-form-infinitesimal-covariance",
+      "passed": true,
+      "detail": "rho(X)^dagger M_S \u002B M_S rho(X) \u002B B_S Theta(X.omega) = 0 for all 6 generators at 2 non-base points (the form transforms with the coset field)"
+    },
+    {
+      "checkId": "so(2,2)/group-valued-field-gives-the-dressed-form",
+      "passed": true,
+      "detail": "M(eps) = eps^dagger P eps = B_S (eps^-1 Theta0 eps); eps -\u003E eps h gives h^dagger M h; eps -\u003E k eps (k compact) leaves M unchanged; eps -\u003E b eps (b a boost) changes M"
+    },
+    {
+      "checkId": "so(2,2)/group-valued-field-modulo-k-is-the-coset-field",
+      "passed": true,
+      "detail": "d(eps^dagger P eps) at eps = 1 has rank 4 on the 6 internal directions; its kernel is k (2)"
+    },
+    {
+      "checkId": "so(2,2)/k-invariant-form-counts",
+      "passed": true,
+      "detail": "K-invariant symmetric forms: vector 2; adjoint 5 (so(p) x so(p): 1, so(p) x so(q): 1, so(p) x p: 0, so(q) x so(q): 1, so(q) x p: 0, p x p: 2); coset tangent space p: 2; half-spinor (real symmetric on the realification): 4 (B_S-positive block (1 complex): 1; B_S-negative block (1 complex): 1; cross: 2; blocks K-invariant: True)"
+    },
+    {
+      "checkId": "so(2,2)/dressed-lagrangian-local-gauge-invariance",
+      "passed": true,
+      "detail": "at 4 random rational jets (A, dA, M, dM at non-base coset points; gauge parameter with first and second derivatives): delta F = [lambda,F], delta(DM) = -lambda^T DM - DM lambda, and delta L = 0 exactly for L = -1/4 M_ad(F,F) \u002B (f^2/8) tr(M^-1 DM M^-1 DM)"
+    },
+    {
+      "checkId": "so(2,2)/dressed-lagrangian-global-invariance-finite",
+      "passed": true,
+      "detail": "L(h.fields) = L(fields) exactly for finite rational h in the group, including non-compact h, at 4 jets"
+    },
+    {
+      "checkId": "so(2,2)/control-jet-test-detects-a-non-transforming-form",
+      "passed": true,
+      "detail": "same jet code with the form held fixed while A transforms: delta L != 0 and D M is not covariant (F still is). The invariance checks above can fail"
+    },
+    {
+      "checkId": "so(2,2)/dressed-form-positive-on-field-strengths",
+      "passed": true,
+      "detail": "M_ad(F_mn, F_mn) \u003E 0 for every nonzero component at the sampled non-base points"
+    },
+    {
+      "checkId": "so(2,2)/quadratic-form-structure",
+      "passed": true,
+      "detail": "at the base point the dressed gauge form is diagonal and positive on all 6 generators; D M = -2 (A_p \u002B d pi): the 2 compact components have no non-derivative term, the 4 non-compact ones have one of a single common mass^2 = 16 (f^2 = 16, unit gauge coupling), entering only through (A_p \u002B d pi)"
+    },
+    {
+      "checkId": "so(2,2)/quadratic-form-gauge-invariance",
+      "passed": true,
+      "detail": "all 6 linearised gauge directions (delta A = xi lambda, delta pi = -lambda_p: the coset scalars are pure gauge under the non-compact transformations) are in the kernel at generic covectors, and the kernel is exactly 6-dimensional off shell"
+    },
+    {
+      "checkId": "so(2,2)/dressed-null-cone-residue",
+      "passed": true,
+      "detail": "residue inertia at 3 null covectors: (4,0) with 6 zeros = gauge radical 6: 4 = 2 x 2 healthy massless polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(2,2)/dressed-massive-shell-residue",
+      "passed": true,
+      "detail": "residue inertia at 4 covectors with xi^2 = 16 (incl. the rest frame): (12,0) with 6 zeros = gauge radical 6: 12 = 3 x 4 healthy massive polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(2,2)/dressed-shell-list-complete",
+      "passed": true,
+      "detail": "gauge-reduced determinant in omega at k = (2,1,2), 6 blocks: 2 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 (w^2-k^2-(16))^0; 4 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3; total exponents null 4, massive 12: no other characteristic roots (in particular none at spacelike xi)"
+    },
+    {
+      "checkId": "so(2,2)/control-undressed-invariant-form-has-wrong-sign-modes",
+      "passed": true,
+      "detail": "same code, fixed invariant form -tr(XY), no coset field: residue (4,8) at the null cone: 4 wrong-sign polarisations whichever overall sign is chosen"
+    },
+    {
+      "checkId": "so(2,2)/negative-coset-coefficient-is-tachyonic",
+      "passed": true,
+      "detail": "with f^2 -\u003E -16 there is no root at xi^2 = \u002B16; the 12 massive roots sit at spacelike xi^2 = -16 (residue split there (8,4,0 non-simple) at xi = (3,5,0,0)): exponential growth at small spatial momentum. The coset coefficient must be positive"
+    },
+    {
+      "checkId": "so(2,2)/fermion-undressed-density-indefinite",
+      "passed": true,
+      "detail": "psi^dagger (1 (x) B_S) psi on (2,1; 2): inertia (2,2,0) (phase638: (8,8) per spin state for so(6,4))"
+    },
+    {
+      "checkId": "so(2,2)/fermion-dressed-density-positive",
+      "passed": true,
+      "detail": "psi^dagger (sigma-bar^0 (x) M_S(phi)) psi has inertia (4,0,0) at the base point and at a boosted coset point; all four sigma-bar^mu (x) M_S are Hermitian"
+    },
+    {
+      "checkId": "so(2,2)/fermion-dressed-term-lorentz-invariant",
+      "passed": true,
+      "detail": "(L (x) 1)^dagger K^mu \u002B K^mu (L (x) 1) = c^mu_nu K^nu for the 6 Lorentz generators at both points: the dressing sits on the internal factor only and the 4D bilinear is the undressed Lorentz vector"
+    },
+    {
+      "checkId": "so(2,2)/fermion-dressed-term-internal-invariant-with-phi-transforming",
+      "passed": true,
+      "detail": "(1 (x) rho(X))^dagger K^mu \u002B K^mu (1 (x) rho(X)) \u002B sigma-bar^mu (x) delta_X M_S = 0 for all 6 internal generators and mu = 0..3 at both points (48 identities); internal and Lorentz generators commute"
+    },
+    {
+      "checkId": "so(2,2)/fermion-frozen-form-keeps-only-k",
+      "passed": true,
+      "detail": "with phi frozen at the base point only 2 of 6 internal generators preserve the term (phase638 item 5): the non-compact invariance exists only because phi transforms"
+    },
+    {
+      "checkId": "lorentz/weyl-bilinear-is-a-four-vector",
+      "passed": true,
+      "detail": "L^dagger sigma-bar^mu \u002B sigma-bar^mu L = c^mu_nu sigma-bar^nu with eta c antisymmetric for the 6 generators of sl(2,C); the six c are independent (rank 6)"
+    },
+    {
+      "checkId": "lorentz/no-invariant-hermitian-form-on-weyl-spinor",
+      "passed": true,
+      "detail": "Hermitian forms on the 4D Weyl spinor invariant under Spin(1,3): dimension 0. psi^dagger psi is the time component of a vector; a positive form on the spacetime spinor factor cannot be Lorentz invariant"
+    },
+    {
+      "checkId": "lorentz/dirac-invariant-forms-are-split",
+      "passed": true,
+      "detail": "Spin(1,3)-invariant Hermitian forms on the Dirac spinor (2,1)\u002B(1,2): dimension 2, all with vanishing diagonal blocks, inertia (2,2,0). Hence every Lorentz-invariant Hermitian form on a spinor of any group containing Spin(1,3) has signature (n,n): no positive one exists"
+    },
+    {
+      "checkId": "so(6,4)/algebra-and-cartan-involution",
+      "passed": true,
+      "detail": "45 generators X_ij = E_ij eta in so(6,4); theta0(X) = eta X eta = -X^T is \u002B1 on 21 compact and -1 on 24 non-compact generators"
+    },
+    {
+      "checkId": "so(6,4)/base-forms-positive",
+      "passed": true,
+      "detail": "vector: M0 (10,0,0), invariant eta (6,4,0); adjoint: M0 = -tr(X theta0 Y) (45,0,0), invariant -tr(XY) (21,24,0)"
+    },
+    {
+      "checkId": "so(6,4)/base-forms-invariant-under-exactly-k",
+      "passed": true,
+      "detail": "the map X -\u003E X.M0 has rank 24 on the vector and 24 on the adjoint: stabiliser algebra of dimension 21 = k; all 21 compact generators preserve both forms"
+    },
+    {
+      "checkId": "so(6,4)/spin-elements-cover-rational-group-elements",
+      "passed": true,
+      "detail": "2 products of rational plane rotations/boosts S satisfy S gamma_i S^-1 = sum_j g_ji gamma_j with g in SO(6,4) exactly"
+    },
+    {
+      "checkId": "so(6,4)/sampled-elements-in-group",
+      "passed": true,
+      "detail": "7 exact rational elements (Cayley transforms incl. pure non-compact ones, and images of spin-group products) satisfy g^T eta g = eta"
+    },
+    {
+      "checkId": "so(6,4)/vector-form-transformation-law",
+      "passed": true,
+      "detail": "M(g.phi0) = eta g eta g^-1 is symmetric and equals g^-T M0 g^-1; M(h g.phi0) = h^-T M(g.phi0) h^-1 on 6 consecutive pairs (sampled, exact)"
+    },
+    {
+      "checkId": "so(6,4)/vector-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (10,0,0) at all 7 sampled points"
+    },
+    {
+      "checkId": "so(6,4)/adjoint-form-transformation-law",
+      "passed": true,
+      "detail": "-tr(X sigma Y sigma) at sigma = g eta g^-1 equals Ad(g)^-T M0 Ad(g)^-1 at all sampled points"
+    },
+    {
+      "checkId": "so(6,4)/adjoint-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (45,0,0) at all 7 sampled points"
+    },
+    {
+      "checkId": "so(6,4)/involution-is-quadratic-in-negative-plane-form",
+      "passed": true,
+      "detail": "sigma_phi = 1 - 2 (-1)^q T(omega_phi), T^a_b = omega^(a J) omega_(b J), omega_phi = g.(e_6 ^ ... ^ e_9), at all sampled points"
+    },
+    {
+      "checkId": "so(6,4)/negative-plane-form-stabiliser-is-k",
+      "passed": true,
+      "detail": "X -\u003E X.omega0 has rank 24 (orbit dimension = coset dimension 24); kernel = the 21 compact generators exactly"
+    },
+    {
+      "checkId": "so(6,4)/spinor-invariant-form",
+      "passed": true,
+      "detail": "B_S = gamma_6...gamma_9 is Hermitian, squares to 1, is preserved by all 45 generators, preserves chirality; inertia on the half-spinor (8,8,0) (phase638 routine: (8,8,0))"
+    },
+    {
+      "checkId": "so(6,4)/spinor-dressed-form-base-point",
+      "passed": true,
+      "detail": "Theta0 = Clifford image of the negative-plane form = B_S; M_S0 = B_S Theta0 = 1, inertia (16,0,0) on the half-spinor; preserved by exactly 21 generators (the compact ones)"
+    },
+    {
+      "checkId": "so(6,4)/spinor-form-transformation-law",
+      "passed": true,
+      "detail": "Theta_phi (linear in the negative-plane form) = S Theta0 S^-1 and M_S(phi) = B_S Theta_phi = S^-dagger S^-1 at 2 sampled spin elements"
+    },
+    {
+      "checkId": "so(6,4)/spinor-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "Hermitian with inertia (16,0,0) on the half-spinor at every sampled point"
+    },
+    {
+      "checkId": "so(6,4)/spinor-form-infinitesimal-covariance",
+      "passed": true,
+      "detail": "rho(X)^dagger M_S \u002B M_S rho(X) \u002B B_S Theta(X.omega) = 0 for all 45 generators at 2 non-base points (the form transforms with the coset field)"
+    },
+    {
+      "checkId": "so(6,4)/group-valued-field-gives-the-dressed-form",
+      "passed": true,
+      "detail": "M(eps) = eps^dagger P eps = B_S (eps^-1 Theta0 eps); eps -\u003E eps h gives h^dagger M h; eps -\u003E k eps (k compact) leaves M unchanged; eps -\u003E b eps (b a boost) changes M"
+    },
+    {
+      "checkId": "so(6,4)/group-valued-field-modulo-k-is-the-coset-field",
+      "passed": true,
+      "detail": "d(eps^dagger P eps) at eps = 1 has rank 24 on the 45 internal directions; its kernel is k (21)"
+    },
+    {
+      "checkId": "so(6,4)/k-invariant-form-counts",
+      "passed": true,
+      "detail": "K-invariant symmetric forms: vector 2; adjoint 4 (so(p) x so(p): 1, so(p) x so(q): 0, so(p) x p: 0, so(q) x so(q): 2, so(q) x p: 0, p x p: 1); coset tangent space p: 1; half-spinor (real symmetric on the realification): 2 (B_S-positive block (8 complex): 1; B_S-negative block (8 complex): 1; cross: 0; blocks K-invariant: True)"
+    },
+    {
+      "checkId": "so(6,4)/dressed-lagrangian-local-gauge-invariance",
+      "passed": true,
+      "detail": "at 4 random rational jets (A, dA, M, dM at non-base coset points; gauge parameter with first and second derivatives): delta F = [lambda,F], delta(DM) = -lambda^T DM - DM lambda, and delta L = 0 exactly for L = -1/4 M_ad(F,F) \u002B (f^2/8) tr(M^-1 DM M^-1 DM)"
+    },
+    {
+      "checkId": "so(6,4)/dressed-lagrangian-global-invariance-finite",
+      "passed": true,
+      "detail": "L(h.fields) = L(fields) exactly for finite rational h in the group, including non-compact h, at 4 jets"
+    },
+    {
+      "checkId": "so(6,4)/control-jet-test-detects-a-non-transforming-form",
+      "passed": true,
+      "detail": "same jet code with the form held fixed while A transforms: delta L != 0 and D M is not covariant (F still is). The invariance checks above can fail"
+    },
+    {
+      "checkId": "so(6,4)/dressed-form-positive-on-field-strengths",
+      "passed": true,
+      "detail": "M_ad(F_mn, F_mn) \u003E 0 for every nonzero component at the sampled non-base points"
+    },
+    {
+      "checkId": "so(6,4)/quadratic-form-structure",
+      "passed": true,
+      "detail": "at the base point the dressed gauge form is diagonal and positive on all 45 generators; D M = -2 (A_p \u002B d pi): the 21 compact components have no non-derivative term, the 24 non-compact ones have one of a single common mass^2 = 16 (f^2 = 16, unit gauge coupling), entering only through (A_p \u002B d pi)"
+    },
+    {
+      "checkId": "so(6,4)/quadratic-form-gauge-invariance",
+      "passed": true,
+      "detail": "all 45 linearised gauge directions (delta A = xi lambda, delta pi = -lambda_p: the coset scalars are pure gauge under the non-compact transformations) are in the kernel at generic covectors, and the kernel is exactly 45-dimensional off shell"
+    },
+    {
+      "checkId": "so(6,4)/dressed-null-cone-residue",
+      "passed": true,
+      "detail": "residue inertia at 3 null covectors: (42,0) with 45 zeros = gauge radical 45: 42 = 2 x 21 healthy massless polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(6,4)/dressed-massive-shell-residue",
+      "passed": true,
+      "detail": "residue inertia at 4 covectors with xi^2 = 16 (incl. the rest frame): (72,0) with 45 zeros = gauge radical 45: 72 = 3 x 24 healthy massive polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(6,4)/dressed-shell-list-complete",
+      "passed": true,
+      "detail": "gauge-reduced determinant in omega at k = (2,1,2), 45 blocks: 21 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 (w^2-k^2-(16))^0; 24 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3; total exponents null 42, massive 72: no other characteristic roots (in particular none at spacelike xi)"
+    },
+    {
+      "checkId": "so(6,4)/control-undressed-invariant-form-has-wrong-sign-modes",
+      "passed": true,
+      "detail": "same code, fixed invariant form -tr(XY), no coset field: residue (42,48) at the null cone: 42 wrong-sign polarisations whichever overall sign is chosen"
+    },
+    {
+      "checkId": "so(6,4)/negative-coset-coefficient-is-tachyonic",
+      "passed": true,
+      "detail": "with f^2 -\u003E -16 there is no root at xi^2 = \u002B16; the 72 massive roots sit at spacelike xi^2 = -16 (residue split there (48,24,0 non-simple) at xi = (3,5,0,0)): exponential growth at small spatial momentum. The coset coefficient must be positive"
+    },
+    {
+      "checkId": "so(6,4)/dressed-form-family-positive-cone",
+      "passed": true,
+      "detail": "independent coefficients (so(6), so(4), p) = (2,3,4): still (42,0) massless and (72,0) massive, now at xi^2 = f^2/a_p = 4; with the p coefficient negative (2,3,-1), which is the sign pattern of the undressed invariant form: no timelike massive shell, the 72 roots sit at spacelike xi^2 = -16 with residue split (24,48). The gauge coefficients must each be positive; they are not tied to each other or to the coset coefficient"
+    },
+    {
+      "checkId": "so(6,4)/fermion-undressed-density-indefinite",
+      "passed": true,
+      "detail": "psi^dagger (1 (x) B_S) psi on (2,1; 16): inertia (16,16,0) (phase638: (8,8) per spin state for so(6,4))"
+    },
+    {
+      "checkId": "so(6,4)/fermion-dressed-density-positive",
+      "passed": true,
+      "detail": "psi^dagger (sigma-bar^0 (x) M_S(phi)) psi has inertia (32,0,0) at the base point and at a boosted coset point; all four sigma-bar^mu (x) M_S are Hermitian"
+    },
+    {
+      "checkId": "so(6,4)/fermion-dressed-term-lorentz-invariant",
+      "passed": true,
+      "detail": "(L (x) 1)^dagger K^mu \u002B K^mu (L (x) 1) = c^mu_nu K^nu for the 6 Lorentz generators at both points: the dressing sits on the internal factor only and the 4D bilinear is the undressed Lorentz vector"
+    },
+    {
+      "checkId": "so(6,4)/fermion-dressed-term-internal-invariant-with-phi-transforming",
+      "passed": true,
+      "detail": "(1 (x) rho(X))^dagger K^mu \u002B K^mu (1 (x) rho(X)) \u002B sigma-bar^mu (x) delta_X M_S = 0 for all 45 internal generators and mu = 0..3 at both points (360 identities); internal and Lorentz generators commute"
+    },
+    {
+      "checkId": "so(6,4)/fermion-frozen-form-keeps-only-k",
+      "passed": true,
+      "detail": "with phi frozen at the base point only 21 of 45 internal generators preserve the term (phase638 item 5): the non-compact invariance exists only because phi transforms"
+    },
+    {
+      "checkId": "so(6,4)/control-positive-form-without-coset-field",
+      "passed": true,
+      "detail": "formal control (phase636 \u0027posAd\u0027): the fixed positive form with no coset field gives residue (90,0), but that action is invariant only under the 21 compact generators (see base-forms-invariant-under-exactly-k); the coset field is what restores the other 24"
+    },
+    {
+      "checkId": "so(1,3)/algebra-and-cartan-involution",
+      "passed": true,
+      "detail": "6 generators X_ij = E_ij eta in so(1,3); theta0(X) = eta X eta = -X^T is \u002B1 on 3 compact and -1 on 3 non-compact generators"
+    },
+    {
+      "checkId": "so(1,3)/base-forms-positive",
+      "passed": true,
+      "detail": "vector: M0 (4,0,0), invariant eta (1,3,0); adjoint: M0 = -tr(X theta0 Y) (6,0,0), invariant -tr(XY) (3,3,0)"
+    },
+    {
+      "checkId": "so(1,3)/base-forms-invariant-under-exactly-k",
+      "passed": true,
+      "detail": "the map X -\u003E X.M0 has rank 3 on the vector and 3 on the adjoint: stabiliser algebra of dimension 3 = k; all 3 compact generators preserve both forms"
+    },
+    {
+      "checkId": "so(1,3)/sampled-elements-in-group",
+      "passed": true,
+      "detail": "5 exact rational elements (Cayley transforms incl. pure non-compact ones) satisfy g^T eta g = eta"
+    },
+    {
+      "checkId": "so(1,3)/vector-form-transformation-law",
+      "passed": true,
+      "detail": "M(g.phi0) = eta g eta g^-1 is symmetric and equals g^-T M0 g^-1; M(h g.phi0) = h^-T M(g.phi0) h^-1 on 4 consecutive pairs (sampled, exact)"
+    },
+    {
+      "checkId": "so(1,3)/vector-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (4,0,0) at all 5 sampled points"
+    },
+    {
+      "checkId": "so(1,3)/adjoint-form-transformation-law",
+      "passed": true,
+      "detail": "-tr(X sigma Y sigma) at sigma = g eta g^-1 equals Ad(g)^-T M0 Ad(g)^-1 at all sampled points"
+    },
+    {
+      "checkId": "so(1,3)/adjoint-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (6,0,0) at all 5 sampled points"
+    },
+    {
+      "checkId": "so(1,3)/involution-is-quadratic-in-negative-plane-form",
+      "passed": true,
+      "detail": "sigma_phi = 1 - 2 (-1)^q T(omega_phi), T^a_b = omega^(a J) omega_(b J), omega_phi = g.(e_1 ^ ... ^ e_3), at all sampled points"
+    },
+    {
+      "checkId": "so(1,3)/negative-plane-form-stabiliser-is-k",
+      "passed": true,
+      "detail": "X -\u003E X.omega0 has rank 3 (orbit dimension = coset dimension 3); kernel = the 3 compact generators exactly"
+    },
+    {
+      "checkId": "so(1,3)/dressed-lagrangian-local-gauge-invariance",
+      "passed": true,
+      "detail": "at 4 random rational jets (A, dA, M, dM at non-base coset points; gauge parameter with first and second derivatives): delta F = [lambda,F], delta(DM) = -lambda^T DM - DM lambda, and delta L = 0 exactly for L = -1/4 M_ad(F,F) \u002B (f^2/8) tr(M^-1 DM M^-1 DM)"
+    },
+    {
+      "checkId": "so(1,3)/dressed-lagrangian-global-invariance-finite",
+      "passed": true,
+      "detail": "L(h.fields) = L(fields) exactly for finite rational h in the group, including non-compact h, at 4 jets"
+    },
+    {
+      "checkId": "so(1,3)/control-jet-test-detects-a-non-transforming-form",
+      "passed": true,
+      "detail": "same jet code with the form held fixed while A transforms: delta L != 0 and D M is not covariant (F still is). The invariance checks above can fail"
+    },
+    {
+      "checkId": "so(1,3)/dressed-form-positive-on-field-strengths",
+      "passed": true,
+      "detail": "M_ad(F_mn, F_mn) \u003E 0 for every nonzero component at the sampled non-base points"
+    },
+    {
+      "checkId": "so(1,3)/quadratic-form-structure",
+      "passed": true,
+      "detail": "at the base point the dressed gauge form is diagonal and positive on all 6 generators; D M = -2 (A_p \u002B d pi): the 3 compact components have no non-derivative term, the 3 non-compact ones have one of a single common mass^2 = 16 (f^2 = 16, unit gauge coupling), entering only through (A_p \u002B d pi)"
+    },
+    {
+      "checkId": "so(1,3)/quadratic-form-gauge-invariance",
+      "passed": true,
+      "detail": "all 6 linearised gauge directions (delta A = xi lambda, delta pi = -lambda_p: the coset scalars are pure gauge under the non-compact transformations) are in the kernel at generic covectors, and the kernel is exactly 6-dimensional off shell"
+    },
+    {
+      "checkId": "so(1,3)/dressed-null-cone-residue",
+      "passed": true,
+      "detail": "residue inertia at 3 null covectors: (6,0) with 6 zeros = gauge radical 6: 6 = 2 x 3 healthy massless polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(1,3)/dressed-massive-shell-residue",
+      "passed": true,
+      "detail": "residue inertia at 4 covectors with xi^2 = 16 (incl. the rest frame): (9,0) with 6 zeros = gauge radical 6: 9 = 3 x 3 healthy massive polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(1,3)/dressed-shell-list-complete",
+      "passed": true,
+      "detail": "gauge-reduced determinant in omega at k = (2,1,2), 6 blocks: 3 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 (w^2-k^2-(16))^0; 3 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3; total exponents null 6, massive 9: no other characteristic roots (in particular none at spacelike xi)"
+    },
+    {
+      "checkId": "so(1,3)/control-undressed-invariant-form-has-wrong-sign-modes",
+      "passed": true,
+      "detail": "same code, fixed invariant form -tr(XY), no coset field: residue (6,6) at the null cone: 6 wrong-sign polarisations whichever overall sign is chosen"
+    },
+    {
+      "checkId": "so(1,3)/negative-coset-coefficient-is-tachyonic",
+      "passed": true,
+      "detail": "with f^2 -\u003E -16 there is no root at xi^2 = \u002B16; the 9 massive roots sit at spacelike xi^2 = -16 (residue split there (6,3,0 non-simple) at xi = (3,5,0,0)): exponential growth at small spatial momentum. The coset coefficient must be positive"
+    },
+    {
+      "checkId": "so(7,7)/algebra-and-cartan-involution",
+      "passed": true,
+      "detail": "91 generators X_ij = E_ij eta in so(7,7); theta0(X) = eta X eta = -X^T is \u002B1 on 42 compact and -1 on 49 non-compact generators"
+    },
+    {
+      "checkId": "so(7,7)/base-forms-positive",
+      "passed": true,
+      "detail": "vector: M0 (14,0,0), invariant eta (7,7,0); adjoint: M0 = -tr(X theta0 Y) (91,0,0), invariant -tr(XY) (42,49,0)"
+    },
+    {
+      "checkId": "so(7,7)/base-forms-invariant-under-exactly-k",
+      "passed": true,
+      "detail": "the map X -\u003E X.M0 has rank 49 on the vector and 49 on the adjoint: stabiliser algebra of dimension 42 = k; all 42 compact generators preserve both forms"
+    },
+    {
+      "checkId": "so(7,7)/sampled-elements-in-group",
+      "passed": true,
+      "detail": "5 exact rational elements (Cayley transforms incl. pure non-compact ones) satisfy g^T eta g = eta"
+    },
+    {
+      "checkId": "so(7,7)/vector-form-transformation-law",
+      "passed": true,
+      "detail": "M(g.phi0) = eta g eta g^-1 is symmetric and equals g^-T M0 g^-1; M(h g.phi0) = h^-T M(g.phi0) h^-1 on 4 consecutive pairs (sampled, exact)"
+    },
+    {
+      "checkId": "so(7,7)/vector-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (14,0,0) at all 5 sampled points"
+    },
+    {
+      "checkId": "so(7,7)/adjoint-form-transformation-law",
+      "passed": true,
+      "detail": "-tr(X sigma Y sigma) at sigma = g eta g^-1 equals Ad(g)^-T M0 Ad(g)^-1 at all sampled points"
+    },
+    {
+      "checkId": "so(7,7)/adjoint-form-positive-at-sampled-points",
+      "passed": true,
+      "detail": "inertia (91,0,0) at all 5 sampled points"
+    },
+    {
+      "checkId": "so(7,7)/involution-is-quadratic-in-negative-plane-form",
+      "passed": true,
+      "detail": "sigma_phi = 1 - 2 (-1)^q T(omega_phi), T^a_b = omega^(a J) omega_(b J), omega_phi = g.(e_7 ^ ... ^ e_13), at all sampled points"
+    },
+    {
+      "checkId": "so(7,7)/negative-plane-form-stabiliser-is-k",
+      "passed": true,
+      "detail": "X -\u003E X.omega0 has rank 49 (orbit dimension = coset dimension 49); kernel = the 42 compact generators exactly"
+    },
+    {
+      "checkId": "so(7,7)/dressed-lagrangian-local-gauge-invariance",
+      "passed": true,
+      "detail": "at 4 random rational jets (A, dA, M, dM at non-base coset points; gauge parameter with first and second derivatives): delta F = [lambda,F], delta(DM) = -lambda^T DM - DM lambda, and delta L = 0 exactly for L = -1/4 M_ad(F,F) \u002B (f^2/8) tr(M^-1 DM M^-1 DM)"
+    },
+    {
+      "checkId": "so(7,7)/dressed-lagrangian-global-invariance-finite",
+      "passed": true,
+      "detail": "L(h.fields) = L(fields) exactly for finite rational h in the group, including non-compact h, at 4 jets"
+    },
+    {
+      "checkId": "so(7,7)/control-jet-test-detects-a-non-transforming-form",
+      "passed": true,
+      "detail": "same jet code with the form held fixed while A transforms: delta L != 0 and D M is not covariant (F still is). The invariance checks above can fail"
+    },
+    {
+      "checkId": "so(7,7)/dressed-form-positive-on-field-strengths",
+      "passed": true,
+      "detail": "M_ad(F_mn, F_mn) \u003E 0 for every nonzero component at the sampled non-base points"
+    },
+    {
+      "checkId": "so(7,7)/quadratic-form-structure",
+      "passed": true,
+      "detail": "at the base point the dressed gauge form is diagonal and positive on all 91 generators; D M = -2 (A_p \u002B d pi): the 42 compact components have no non-derivative term, the 49 non-compact ones have one of a single common mass^2 = 16 (f^2 = 16, unit gauge coupling), entering only through (A_p \u002B d pi)"
+    },
+    {
+      "checkId": "so(7,7)/quadratic-form-gauge-invariance",
+      "passed": true,
+      "detail": "all 91 linearised gauge directions (delta A = xi lambda, delta pi = -lambda_p: the coset scalars are pure gauge under the non-compact transformations) are in the kernel at generic covectors, and the kernel is exactly 91-dimensional off shell"
+    },
+    {
+      "checkId": "so(7,7)/dressed-null-cone-residue",
+      "passed": true,
+      "detail": "residue inertia at 3 null covectors: (84,0) with 91 zeros = gauge radical 91: 84 = 2 x 42 healthy massless polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(7,7)/dressed-massive-shell-residue",
+      "passed": true,
+      "detail": "residue inertia at 4 covectors with xi^2 = 16 (incl. the rest frame): (147,0) with 91 zeros = gauge radical 91: 147 = 3 x 49 healthy massive polarisations, no wrong-sign and no non-simple roots"
+    },
+    {
+      "checkId": "so(7,7)/dressed-shell-list-complete",
+      "passed": true,
+      "detail": "gauge-reduced determinant in omega at k = (2,1,2), 91 blocks: 42 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 (w^2-k^2-(16))^0; 49 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3; total exponents null 84, massive 147: no other characteristic roots (in particular none at spacelike xi)"
+    },
+    {
+      "checkId": "so(7,7)/control-undressed-invariant-form-has-wrong-sign-modes",
+      "passed": true,
+      "detail": "same code, fixed invariant form -tr(XY), no coset field: residue (84,98) at the null cone: 84 wrong-sign polarisations whichever overall sign is chosen"
+    },
+    {
+      "checkId": "so(7,7)/negative-coset-coefficient-is-tachyonic",
+      "passed": true,
+      "detail": "with f^2 -\u003E -16 there is no root at xi^2 = \u002B16; the 147 massive roots sit at spacelike xi^2 = -16 (residue split there (98,49,0 non-simple) at xi = (3,5,0,0)): exponential growth at small spatial momentum. The coset coefficient must be positive"
+    },
+    {
+      "checkId": "tied/induced-embedding",
+      "passed": true,
+      "detail": "N = Sym^2(T*) with the trace-reversed form has inertia (6,4,0); so(1,3) -\u003E so(N) = so(6,4), h -\u003E -(L^T h \u002B h L), is an injective Lie-algebra homomorphism (rank 6). Consequently the stabiliser of the soldering Sym^2(T*) = N in so(1,3) \u002B so(6,4) is the diagonal so(1,3)"
+    },
+    {
+      "checkId": "tied/observer-cartan-involution",
+      "passed": true,
+      "detail": "sigma_u = \u002B1 on span(s, five spatial traceless), -1 on span(g, u.e_i) is an isometric involution; M_u = G sigma_u is positive-definite (10,0,0): the base point of the coset selected by the observer u and the trace line (phase639 A1)"
+    },
+    {
+      "checkId": "tied/induced-boosts-lie-in-p",
+      "passed": true,
+      "detail": "dim k_u = 21, dim p_u = 24; the three induced rotations commute with sigma_u (in k_u), the three induced boosts anticommute with it (in p_u); tr X^2 = -12,-12,-12,12,12,12: boosts are hyperbolic (tr X^2 \u003E 0) and cannot lie in any compact subalgebra"
+    },
+    {
+      "checkId": "tied/coset-tangent-space-under-observer-rotations",
+      "passed": true,
+      "detail": "Casimir multiplicities on p_u: spin 0: 1, spin 1: 6, spin 2: 10, spin 3: 7 dimensions, i.e. p_u = 1 \u002B 3 \u002B 3 \u002B 5 \u002B 5 \u002B 7 under so(3)_u (24 = 1\u002B6\u002B10\u002B7). p_u is NOT a representation of the induced so(1,3): the induced boosts map p_u out of itself (they lie in p_u, and [p,p] is in k)"
+    },
+    {
+      "checkId": "tied/adjoint-under-induced-lorentz",
+      "passed": true,
+      "detail": "quadratic Casimir (R^2 - B^2) eigenspaces on so(N): value -4: 6 [(1,0)\u002B(0,1)], -8: 9 [(1,1)], -16: 30 [(2,1)\u002B(1,2)], 0: 0; the centraliser of the induced so(1,3) in so(6,4) has dimension 0"
+    },
+    {
+      "checkId": "tied/no-lorentz-invariant-coset-point",
+      "passed": true,
+      "detail": "so(1,3)-invariant symmetric forms on N: dimension 2, spanned by the form itself and trace (x) trace; on the 9-dimensional traceless subspace every one of them is a multiple of a form of inertia (6,3,0). None is positive-definite, so NO point of SO(6,4)/(SO(6)xSO(4)) is invariant under the induced Lorentz algebra (a coset point is a positive form M with M G^-1 M = G)"
+    },
+    {
+      "checkId": "tied/unbroken-subalgebra-is-observer-rotations",
+      "passed": true,
+      "detail": "stabiliser of the base point M_u in the induced so(1,3): dimension 3 (= so(3)_u); all 3 boosts broken (rank 3); at the boosted observer\u0027s point: 3 (the conjugate so(3)); at 3 generic coset points: 0,0,0. The largest possible unbroken subalgebra is a rotation algebra so(3)"
+    },
+    {
+      "checkId": "chimeric/no-lorentz-invariant-compact-reduction-of-so(7,7)",
+      "passed": true,
+      "detail": "R^(7,7) = T(1,3) \u002B N(6,4). Lorentz-invariant symmetric forms: 56 when Lorentz acts on T only (1 \u002B 55), 3 when it acts on T \u002B Sym^2(T*); in every one the T block is a multiple of the indefinite metric and the T-N block vanishes. No positive-definite invariant form: every point of SO(7,7)/(SO(7)xSO(7)) breaks boosts whenever the tangent 4 of the 14 is the tangent space"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "base inertias (10,0), (16,0), (45,0); invariant (6,4), (8,8), (21,24); stabiliser exactly k; law and positivity at all sampled elements"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "K-invariant symmetric forms: vector 2, adjoint 4, coset tangent 1, half-spinor 2"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "controls: (2,0); (3,0) at the massive shell; undressed so(6,4) (42,48); undressed so(1,3) (6,6)"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "dressed so(6,4): (42,0) null, (72,0) massive, gauge radical 45, no non-simple roots, no other shells, one common mass"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "negative coset coefficient moves the massive shell to spacelike momenta"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "undressed (16,16); dressed (32,0); invariant under 6 \u002B 45 with phi transforming, 6 \u002B 21 frozen; no invariant Hermitian form on the Weyl spinor"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "tied reading: boosts in p, hyperbolic; invariant forms 2-dimensional, none positive; stabiliser so(3)_u; p = 1\u002B3\u002B3\u002B5\u002B5\u002B7; 45 = 6\u002B9\u002B30; so(7,7): none"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "eps^dagger P eps = B (eps^-1 Theta0 eps); right-covariant; left-K invariant; differential rank 24"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "four-form stabiliser exactly k; sigma quadratic in the form; spinor involution linear in it"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "so(2,2): (4,0) and (12,0); so(2,1): (2,0) and (6,0); undressed (4,8) and (2,4)"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "full so(7,7) dressing: (84,0) null, (147,0) massive"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "no wrong-sign mode and no failed invariance in the frame-independent reading at quadratic level"
+    }
+  ],
+  "predictionsHeld": 12,
+  "predictionsTotal": 12,
+  "verdictTable": [
+    {
+      "item": "1 forms",
+      "verdict": "holds",
+      "detail": "positive-definite dressed forms on the 10, 16 and 45; invariant under all of the group when phi transforms; positive at every sampled point",
+      "evidence": "computed (base point: full; transformation law and positivity: sampled exact rational elements); inertia invariance under congruence is Sylvester\u0027s law (recalled)"
+    },
+    {
+      "item": "2 gauge sector",
+      "verdict": "holds at quadratic level",
+      "detail": "42 healthy massless polarisations (21 compact vectors) \u002B 72 healthy massive ones (24 non-compact vectors that absorbed the 24 coset scalars); 0 wrong-sign; undressed control 42/48. Required signs: gauge form coefficient(s) \u003E 0 and coset coefficient \u003E 0; they are independent couplings and mutually consistent. The dressed adjoint form is NOT unique: 4 independent K-invariant coefficients (so(6), two su(2), p)",
+      "evidence": "computed (full quadratic form; residue at sampled covectors on each shell; shell-list completeness by exact determinant factorisation at one spatial momentum; Lorentz invariance of the symbol is used to extend to all covectors: proved)"
+    },
+    {
+      "item": "3 fermions",
+      "verdict": "holds",
+      "detail": "time density (32,0) on (2,1;16); invariant under Spin(1,3) x Spin(6,4) with phi transforming; dressing only on the internal factor",
+      "evidence": "computed (6 \u002B 45 generators, base point and one boosted point)"
+    },
+    {
+      "item": "4 Lorentz, frame-independent reading",
+      "verdict": "no conflict",
+      "detail": "the internal generators commute with the Lorentz generators, phi is 24 Lorentz scalars, the vacuum value is Lorentz invariant",
+      "evidence": "computed (commutation) \u002B definitional"
+    },
+    {
+      "item": "4 Lorentz, tied reading",
+      "verdict": "conflict",
+      "detail": "if the action uses the identification N = Sym^2(T*) (so that only the diagonal so(1,3) is a symmetry), no coset point is Lorentz invariant; any vacuum value breaks all three boosts and keeps at most so(3) of an observer. If the action does not use that identification, internal so(6,4) is a separate symmetry and the tied reading reduces to the frame-independent one (compensated Lorentz transformations)",
+      "evidence": "computed \u002B proved"
+    },
+    {
+      "item": "4 full so(7,7) and u(64,64) dressing",
+      "verdict": "healthy modes, but breaks boosts",
+      "detail": "(84,0) massless \u002B (147,0) massive for so(7,7); no Lorentz-invariant positive form on the 14 or on the spinor; U(64,64)/(U(64)xU(64)) has 8192 coset scalars",
+      "evidence": "computed (so(7,7) residues, invariant-form spaces); proved (spinor statement from the Dirac check)"
+    },
+    {
+      "item": "5 is the dressing field in the draft",
+      "verdict": "half",
+      "detail": "the draft\u0027s eps transforms by right multiplication under the (tilted) gauge group and is inert under the translation part; eps^dagger P eps = B (eps^-1 Theta0 eps) is exactly the dressed form and depends on eps modulo K (24 of the 45 internal directions). But the reference element Theta0 / P (K-invariant, not G-invariant) is NOT in the draft: every Phi_i that the draft conjugates by eps is Spin(7,7)-invariant. P is a choice of base point; (eps,P) modulo K is the same data as the field M alone. On a background whose base connection has non-compact holonomy no parallel P exists, so M is then a genuinely new field. Alternative: a normal-fibre four-form on the orbit of the negative-plane volume form determines the involution (quadratically on the vector, linearly on spinors); a general four-form has 210 components against 24 on the orbit",
+      "evidence": "computed (algebra); quoted (draft eq 5.9, 5.10, 6.13, 9.x, footnote 5); inferred (holonomy remark)"
+    },
+    {
+      "item": "6 not fixed",
+      "verdict": "open",
+      "detail": "(a) u(64,64) beyond the spin algebra: same dressing exists (8192 scalars) but breaks boosts unless restricted to directions commuting with Spin(1,3); (b) the dressed kinetic term is a curvature-squared term that must be added; it is not produced by the first-order action of phase637, and the Lorentz part of any curvature-squared term keeps residue {6,6} (undressed so(1,3) control) because it cannot be dressed without breaking boosts; (c) hypercharge / complex structure still needs the five-form, now inside the compact K; (d) nothing selects three families; (e) the coset scalar action is non-polynomial (recalled: not power-counting renormalisable in 4D); (f) 5\u002B free coefficients instead of one",
+      "evidence": "computed where numbers are given; otherwise inferred/recalled"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}
