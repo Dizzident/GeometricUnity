@@ -147,6 +147,9 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase644JoinedGravityGaugeActionConsistencyCompletionPath = "studies/phase644_joined_gravity_gauge_action_consistency_completion_001/output/joined_gravity_gauge_action_consistency_completion_summary.json";
+const string Phase643ElectroweakOrderParameterBilinearStructureCompletionPath = "studies/phase643_electroweak_order_parameter_bilinear_structure_completion_001/output/electroweak_order_parameter_bilinear_structure_completion_summary.json";
+const string Phase642InternalGroupFrameIndependenceAuditPath = "studies/phase642_internal_group_frame_independence_audit_001/output/internal_group_frame_independence_audit_summary.json";
 const string Phase641CompactReducedFiveFormVacuumCompletionPath = "studies/phase641_compact_reduced_five_form_vacuum_completion_001/output/compact_reduced_five_form_vacuum_completion_summary.json";
 const string Phase640CosetDressedPositiveFormCompletionPath = "studies/phase640_coset_dressed_positive_form_completion_001/output/coset_dressed_positive_form_completion_summary.json";
 const string Phase639ComplexStructureOrderParameterCompletionSearchPath = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
@@ -656,6 +659,9 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase644 = TryParseJson(Phase644JoinedGravityGaugeActionConsistencyCompletionPath);
+using var phase643 = TryParseJson(Phase643ElectroweakOrderParameterBilinearStructureCompletionPath);
+using var phase642 = TryParseJson(Phase642InternalGroupFrameIndependenceAuditPath);
 using var phase641 = TryParseJson(Phase641CompactReducedFiveFormVacuumCompletionPath);
 using var phase640 = TryParseJson(Phase640CosetDressedPositiveFormCompletionPath);
 using var phase251 = TryParseJson(Phase251UpstreamWzIdentityRuleSourceChainAuditPath);
@@ -2092,6 +2098,33 @@ var package = new
             passedCheckCount = JsonInt(phase641.RootElement, "checksPassed"),
             checkCount = JsonInt(phase641.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase641.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    internalGroupFrameIndependenceAudit = phase642 is not null
+        ? new
+        {
+            status = JsonString(phase642.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase642.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase642.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase642.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    electroweakOrderParameterBilinearStructureCompletion = phase643 is not null
+        ? new
+        {
+            status = JsonString(phase643.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase643.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase643.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase643.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    joinedGravityGaugeActionConsistencyCompletion = phase644 is not null
+        ? new
+        {
+            status = JsonString(phase644.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase644.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase644.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase644.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null
