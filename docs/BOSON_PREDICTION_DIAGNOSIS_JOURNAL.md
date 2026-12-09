@@ -30112,3 +30112,36 @@ operator, and the dynamical link to the space of metrics. The family number, the
 tangent/normal split, the positive reference element and seven or more
 coefficients are put in by hand. No prediction follows: every relation obtained
 is a standard one for constructions of this type.
+
+### Completion studies, fourth round, and standing: Phases 645-646 (2026-12-09)
+
+Our constructions, not the author's theory.
+
+Phase645, family count: the multiplicity three is a theorem for a spinor plus a
+spinor-valued one-form reduced to four dimensions, with identical signed charges
+for all three. NOT DISTINCTIVE: it holds for every internal dimension tested and
+comes from the form degrees of the fields. The accompanying spin-3/2 conjugate
+multiplet and 144-type block are lifted only by a hand-picked selection of
+sectors from the other half. A main-session expectation was refuted: the
+families are not protected from mixing with the family-like part of the exotic
+block. No texture is forced in family space.
+
+Phase646, the large unitary algebra: of its 16384 dimensions only the Lorentz
+algebra (6, first-order) and so(6,4) (45, or 90 with pseudoscalar generators)
+can be symmetry of the joined construction with chiral content. The Lorentz
+centraliser is a 2048-dimensional algebra that could be gauged bosonically but
+is anomalous on a chiral family; 14330 dimensions admit no positive
+Lorentz-invariant form at all (proved).
+
+STANDING AFTER FOUR ROUNDS (main session). Achieved, exact at quadratic level:
+one positive-energy action for first-order gravity plus a non-compact internal
+gauge theory with a coset-dressed form; a stable vacuum with the right unbroken
+algebra; a stable charge-preserving electroweak vacuum; Lorentz invariance for
+an abstract normal bundle. Not achieved: nothing distinctive to the framework
+survives into the consistent core. The large unitary group, the contraction
+operator, the second-order Lagrangian for gravity, the dynamical link to the
+space of metrics and the 14-dimensional invariance are each excluded by an
+exact result (646, 632, 644, 642, 644). The family count restates the field
+content (645). Every relation obtained is a standard one for constructions of
+this type, and the construction has free couplings and hand-made selections at
+each step. No prediction follows.

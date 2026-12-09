@@ -72,7 +72,12 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 645. Third completion round 642-644 done 2026-12-09: a
+NEXT FREE PHASE NUMBER: 647. Fourth completion round 645-646 done 2026-12-09:
+the family multiplicity three follows from the zero-form plus one-form content
+in any dimension and is not distinctive (645); only 51 (or 96) of the 16384
+dimensions of the large unitary algebra can be symmetry with chiral content
+(646). See the journal entry "Completion studies, fourth round, and standing".
+Third completion round 642-644 done 2026-12-09: a
 joined gravity plus dressed-gauge action is consistent with positive energy
 density at quadratic level (644); the internal group must be treated as
 independent of the tangent frame, which the draft does not consistently do

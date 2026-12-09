@@ -108,7 +108,9 @@ back, NO new phase directory may be created outside this table.
 | 642 | Internal group frame independence audit | DONE 2026-12-09: exact dichotomy; the draft's gauge setup is frame-independent but its background connection is not; our completion is Lorentz-invariant for an abstract normal bundle. |
 | 643 | Electroweak order parameter and bilinear structure completion | DONE 2026-12-09 (completion study): charge-preserving vacuum stable; vector-only coupling gives no quark mixing; exact coefficient ratios 1 and -3; no physical claim. |
 | 644 | Joined gravity and gauge action consistency completion | DONE 2026-12-09 (completion study): reduced-invariance member joins consistently with positive energy density; fully invariant member blocked. |
-| 644+ | Unassigned - extend this registry before use | - |
+| 645 | Reduced-symmetry fermion content and family count completion | DONE 2026-12-09 (completion study): three families forced by the zero-form plus one-form content in any dimension; partners lifted only by a hand-picked selection; no forced texture. |
+| 646 | Large unitary algebra role completion | DONE 2026-12-09 (completion study): only the Lorentz algebra plus so(6,4) (or its complexification) survives as symmetry with chiral content; 14330 dimensions admit no positive form. |
+| 646+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

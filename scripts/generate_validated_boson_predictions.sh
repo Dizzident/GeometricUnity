@@ -529,6 +529,10 @@ dotnet run --no-build -c Release --project studies/phase642_internal_group_frame
 dotnet run --no-build -c Release --project studies/phase643_electroweak_order_parameter_bilinear_structure_completion_001/Phase643ElectroweakOrderParameterBilinearStructureCompletion.csproj
 # Phase644 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase644_joined_gravity_gauge_action_consistency_completion_001/Phase644JoinedGravityGaugeActionConsistencyCompletion.csproj
+# Phase645 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/Phase645ReducedSymmetryFermionContentFamilyCountCompletion.csproj
+# Phase646 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase646_large_unitary_algebra_role_completion_001/Phase646LargeUnitaryAlgebraRoleCompletion.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

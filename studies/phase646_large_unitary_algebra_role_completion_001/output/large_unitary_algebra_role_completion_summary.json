@@ -1,0 +1,377 @@
+{
+  "phaseId": "phase646-large-unitary-algebra-role-completion",
+  "terminalStatus": "lorentz-centraliser-is-gl32c-of-which-only-so64-or-its-complexification-so10c-is-anomaly-free-on-a-chiral-family-all-mixed-blocks-without-positive-form",
+  "checksPassed": 64,
+  "checksTotal": 64,
+  "promotedPhysicalMassClaimCount": 0,
+  "ourConstructionNotTheDraft": true,
+  "conclusion": {
+    "centraliserOfLorentz": "g_int = blocks p = 0 and p = 4 = gl(32,C) as a real Lie algebra, dimension 2048 (parity-even part u(16,16), 1024)",
+    "maximalCompact": "u(32), 1024; coset 1024 Lorentz scalars; dressed form positive; no wrong-sign modes at the quadratic level",
+    "actionOnFamily": "even internal degree part (1024) acts on (2,1) x S_int\u002B as gl(16,C) (512); compact part u(16); parity-even part u(8,8)",
+    "anomaly": "cubic invariant non-zero on u(16) and on every extension of so(6,4) other than so(10,C) = (0,2)\u002B(4,2); trace non-zero on the abelian factors",
+    "maximalConsistentChiralGaugeAlgebra": "so(6,4) (45) if generators must be even under spatial reflection; so(10,C) regarded as a real Lie algebra (90) otherwise. Together with Lorentz: 51 or 96 of 16384",
+    "mixedBlocks": "14330 dimensions: no positive Lorentz-invariant form, no Lorentz-commuting Cartan involution; first-order member: algebraic auxiliaries or absent",
+    "evidence": "computed (full) for all blade-level statements; proved where marked in the check text; the classification of anomaly-free subalgebras uses the standard complete reducibility and the computed irreducibility of 1, 45, 210"
+  },
+  "partition": [
+    {
+      "part": "Lorentz, block (2,0)",
+      "dimension": 6,
+      "role": "first-order gravity (phase637/644); no positive curvature-squared form"
+    },
+    {
+      "part": "internal spin algebra so(6,4), block (0,2)",
+      "dimension": 45,
+      "role": "dressed gauge fields (phase640/644); anomaly-free with one chiral family"
+    },
+    {
+      "part": "pseudoscalar partner omega4 x so(6,4), block (4,2)",
+      "dimension": 45,
+      "role": "may be gauged together with (0,2): so(10,C) as a real algebra, anomaly-free with one chiral family, dressed form positive; generators odd under spatial reflection"
+    },
+    {
+      "part": "blocks (0,8) and (4,8)",
+      "dimension": 90,
+      "role": "act on one family exactly as (0,2) and (4,2); independent only on the opposite internal chirality (anomaly-free together with them on the 14D chiral half)"
+    },
+    {
+      "part": "remaining even internal blocks (0,q),(4,q), q = 0,4,6,10",
+      "dimension": 844,
+      "role": "anomalous with chiral content (non-zero cubic invariant or trace); gaugeable only with the full, non-chiral spinor"
+    },
+    {
+      "part": "odd internal degree, (0,q),(4,q), q odd",
+      "dimension": 1024,
+      "role": "exchange the two internal chiralities: do not act on a chiral multiplet; gaugeable only with the full, non-chiral spinor"
+    },
+    {
+      "part": "mixed blocks, p = 1,2,3 except (2,0)",
+      "dimension": 14330,
+      "role": "no Lorentz-invariant positive form: no curvature-squared term; in the first-order member they are algebraic auxiliaries or absent (see firstOrder)"
+    }
+  ],
+  "checks": [
+    {
+      "checkId": "control/cubic-invariant-dense",
+      "passed": true,
+      "detail": "tr(T{T,T}) through the dense routine: non-zero for su(3), su(4), su(5) fundamental and the spin(6) half-spinor; identically zero for su(2), spin(4), spin(7), spin(8), spin(10) spinors; all traceless"
+    },
+    {
+      "checkId": "control-3-3/representation-and-form",
+      "passed": true,
+      "detail": "explicit 8-dimensional representation agrees with the signed multiplication law on all 64 x 6 blade-generator products; H = blade 56 is Hermitian, H^2 = 1, tr H = 0 (signature (4,4)); all 64 elements f_J are H-anti-self-adjoint; Hermiticity of every f_J matches the combinatorial rule"
+    },
+    {
+      "checkId": "control-3-3/block-table",
+      "passed": true,
+      "detail": "blocks (p,q): dimensions C(4,p) C(2,q), total 64; compact (anti-Hermitian) directions 32 = dim u(4)\u002Bu(4) = 32; factor i exactly for total degree 0,3 mod 4 (phase630 rule)"
+    },
+    {
+      "checkId": "control-3-3/centraliser-of-lorentz",
+      "passed": true,
+      "detail": "blades commuting with all 6 tangent bivectors: 8 = exactly the blocks p = 0 and p = 4 (2 x 2^2). Since ad(f_L) maps each blade to 0 or to \u002B-2 times a different blade, injectively, the centraliser is spanned by these blades (proved from that; computed blade by blade)"
+    },
+    {
+      "checkId": "control-3-3/centraliser-is-gl-m-C",
+      "passed": true,
+      "detail": "left multiplication by omega4 maps g_int to itself with real coefficients, squares to -1 and omega4 is central in g_int (so g_int is a complex Lie algebra of complex dimension 4); centre = span{f_0 = i, f_T = i omega4} with f_0 compact and f_T non-compact; compact dimension 4; derived algebra = all 6 non-central blades; f_T is Hermitian and H-anti-self-adjoint, so H exchanges the two 4D chiralities and X -\u003E X restricted to one chirality is injective on g_int with image all of the complexified internal Clifford algebra = M(2,C). Hence g_int = gl(2,C) as a real Lie algebra (proved from these computed facts and blade independence); it is not u(a,b)\u002Bu(a,b), whose centre is compact"
+    },
+    {
+      "checkId": "control-3-3/parity-even-part",
+      "passed": true,
+      "detail": "p = 0 part (even under a spatial reflection; the p = 4 half is odd): dimension 4, compact 2, centre 1; a unitary algebra u(a,b) with a \u002B b = 2 and a^2 \u002B b^2 = 2 has (a-b)^2 = 0"
+    },
+    {
+      "checkId": "control-3-3/cartan-involution-and-dressed-form",
+      "passed": true,
+      "detail": "theta0 = -dagger maps every f_J to \u002B-f_J; on g_int: k = 4, p = 4, [k,k] in k, [k,p] in p, [p,p] in k on all 64 ordered pairs (violations 0); every non-scalar blade is traceless, so tr(XY) and the Killing form are diagonal in the blade basis; trace form on g_int: inertia (4,4,0), negative exactly on k; dressed form -tr(X theta0 Y): (8,0,0); Killing form: (3,3,2), positive on p, negative on k, zero on the centre; internal bivectors (block (0,2)) lie in g_int: 1, of which 1 compact (in k_int) and 0 non-compact. Lorentz acts trivially on g_int (it is the centraliser), so theta0 restricted to g_int commutes with the Lorentz action and the coset field is a set of Lorentz scalars (proved)"
+    },
+    {
+      "checkId": "control-3-3/brute-force-centraliser",
+      "passed": true,
+      "detail": "dense linear algebra, no blade argument: centraliser of the six Lorentz generators in the unitary algebra has real dimension 8 (blade count 8; contains the blade span, so equal); commutant in the full matrix algebra has complex dimension 8 = 2 m^2 with m = 2 (Schur: gl(m,C)\u002Bgl(m,C)); restriction of the unitary centraliser to one chirality has real rank 8 = dim_R gl(2,C): the H-anti-self-adjoint real form of gl(m,C)\u002Bgl(m,C) is gl(m,C)"
+    },
+    {
+      "checkId": "control-3-3/action-on-family",
+      "passed": true,
+      "detail": "family = (2,1) x S_int\u002B (2 complex components, internal multiplicity 1); elements of g_int with even internal degree (4) commute with the internal volume element and preserve it, odd ones (4) exchange S_int\u002B and S_int-; image of the even part on the family: real dimension 2 = dim gl(1,C); image of its compact part: 1 = dim u(1); image of the parity-even (p = 0) part: 1, compact 1 (u(a,b) with a \u002B b = 1: (a-b)^2 = 1)"
+    },
+    {
+      "checkId": "control-3-3/full-spinor-is-vectorlike",
+      "passed": true,
+      "detail": "full spinor (both 4D chiralities, all internal components): the anomaly polynomial vanishes identically on all of g_int (144 basis triples, 8 linear traces): the opposite half cancels everything; the content is then non-chiral"
+    },
+    {
+      "checkId": "control-3-3/internal-spin-cubic",
+      "passed": true,
+      "detail": "monomial trace path: internal spin algebra on the family: 1 non-zero cubic values and 1 non-zero traces (expected non-zero: so(2) is abelian and acts by a charge); full compact part: cubic 6, linear 2"
+    },
+    {
+      "checkId": "control-4-4/representation-and-form",
+      "passed": true,
+      "detail": "explicit 16-dimensional representation agrees with the signed multiplication law on all 256 x 8 blade-generator products; H = blade 15 is Hermitian, H^2 = 1, tr H = 0 (signature (8,8)); all 256 elements f_J are H-anti-self-adjoint; Hermiticity of every f_J matches the combinatorial rule"
+    },
+    {
+      "checkId": "control-4-4/block-table",
+      "passed": true,
+      "detail": "blocks (p,q): dimensions C(4,p) C(4,q), total 256; compact (anti-Hermitian) directions 128 = dim u(8)\u002Bu(8) = 128; factor i exactly for total degree 0,3 mod 4 (phase630 rule)"
+    },
+    {
+      "checkId": "control-4-4/centraliser-of-lorentz",
+      "passed": true,
+      "detail": "blades commuting with all 6 tangent bivectors: 32 = exactly the blocks p = 0 and p = 4 (2 x 2^4). Since ad(f_L) maps each blade to 0 or to \u002B-2 times a different blade, injectively, the centraliser is spanned by these blades (proved from that; computed blade by blade)"
+    },
+    {
+      "checkId": "control-4-4/centraliser-is-gl-m-C",
+      "passed": true,
+      "detail": "left multiplication by omega4 maps g_int to itself with real coefficients, squares to -1 and omega4 is central in g_int (so g_int is a complex Lie algebra of complex dimension 16); centre = span{f_0 = i, f_T = i omega4} with f_0 compact and f_T non-compact; compact dimension 16; derived algebra = all 30 non-central blades; f_T is Hermitian and H-anti-self-adjoint, so H exchanges the two 4D chiralities and X -\u003E X restricted to one chirality is injective on g_int with image all of the complexified internal Clifford algebra = M(4,C). Hence g_int = gl(4,C) as a real Lie algebra (proved from these computed facts and blade independence); it is not u(a,b)\u002Bu(a,b), whose centre is compact"
+    },
+    {
+      "checkId": "control-4-4/parity-even-part",
+      "passed": true,
+      "detail": "p = 0 part (even under a spatial reflection; the p = 4 half is odd): dimension 16, compact 8, centre 1; a unitary algebra u(a,b) with a \u002B b = 4 and a^2 \u002B b^2 = 8 has (a-b)^2 = 0"
+    },
+    {
+      "checkId": "control-4-4/cartan-involution-and-dressed-form",
+      "passed": true,
+      "detail": "theta0 = -dagger maps every f_J to \u002B-f_J; on g_int: k = 16, p = 16, [k,k] in k, [k,p] in p, [p,p] in k on all 1024 ordered pairs (violations 0); every non-scalar blade is traceless, so tr(XY) and the Killing form are diagonal in the blade basis; trace form on g_int: inertia (16,16,0), negative exactly on k; dressed form -tr(X theta0 Y): (32,0,0); Killing form: (15,15,2), positive on p, negative on k, zero on the centre; internal bivectors (block (0,2)) lie in g_int: 6, of which 3 compact (in k_int) and 3 non-compact. Lorentz acts trivially on g_int (it is the centraliser), so theta0 restricted to g_int commutes with the Lorentz action and the coset field is a set of Lorentz scalars (proved)"
+    },
+    {
+      "checkId": "control-4-4/brute-force-centraliser",
+      "passed": true,
+      "detail": "dense linear algebra, no blade argument: centraliser of the six Lorentz generators in the unitary algebra has real dimension 32 (blade count 32; contains the blade span, so equal); commutant in the full matrix algebra has complex dimension 32 = 2 m^2 with m = 4 (Schur: gl(m,C)\u002Bgl(m,C)); restriction of the unitary centraliser to one chirality has real rank 32 = dim_R gl(4,C): the H-anti-self-adjoint real form of gl(m,C)\u002Bgl(m,C) is gl(m,C)"
+    },
+    {
+      "checkId": "control-4-4/action-on-family",
+      "passed": true,
+      "detail": "family = (2,1) x S_int\u002B (4 complex components, internal multiplicity 2); elements of g_int with even internal degree (16) commute with the internal volume element and preserve it, odd ones (16) exchange S_int\u002B and S_int-; image of the even part on the family: real dimension 8 = dim gl(2,C); image of its compact part: 4 = dim u(2); image of the parity-even (p = 0) part: 8, compact 4 (u(a,b) with a \u002B b = 2: (a-b)^2 = 4)"
+    },
+    {
+      "checkId": "control-4-4/full-spinor-is-vectorlike",
+      "passed": true,
+      "detail": "full spinor (both 4D chiralities, all internal components): the anomaly polynomial vanishes identically on all of g_int (2112 basis triples, 32 linear traces): the opposite half cancels everything; the content is then non-chiral"
+    },
+    {
+      "checkId": "control-4-4/internal-spin-cubic",
+      "passed": true,
+      "detail": "monomial trace path: internal spin algebra on the family: 0 non-zero cubic values and 0 non-zero traces (expected zero); full compact part: cubic 48, linear 2"
+    },
+    {
+      "checkId": "control-5-5/representation-and-form",
+      "passed": true,
+      "detail": "explicit 32-dimensional representation agrees with the signed multiplication law on all 1024 x 10 blade-generator products; H = blade 992 is Hermitian, H^2 = 1, tr H = 0 (signature (16,16)); all 1024 elements f_J are H-anti-self-adjoint; Hermiticity of every f_J matches the combinatorial rule"
+    },
+    {
+      "checkId": "control-5-5/block-table",
+      "passed": true,
+      "detail": "blocks (p,q): dimensions C(4,p) C(6,q), total 1024; compact (anti-Hermitian) directions 512 = dim u(16)\u002Bu(16) = 512; factor i exactly for total degree 0,3 mod 4 (phase630 rule)"
+    },
+    {
+      "checkId": "control-5-5/centraliser-of-lorentz",
+      "passed": true,
+      "detail": "blades commuting with all 6 tangent bivectors: 128 = exactly the blocks p = 0 and p = 4 (2 x 2^6). Since ad(f_L) maps each blade to 0 or to \u002B-2 times a different blade, injectively, the centraliser is spanned by these blades (proved from that; computed blade by blade)"
+    },
+    {
+      "checkId": "control-5-5/centraliser-is-gl-m-C",
+      "passed": true,
+      "detail": "left multiplication by omega4 maps g_int to itself with real coefficients, squares to -1 and omega4 is central in g_int (so g_int is a complex Lie algebra of complex dimension 64); centre = span{f_0 = i, f_T = i omega4} with f_0 compact and f_T non-compact; compact dimension 64; derived algebra = all 126 non-central blades; f_T is Hermitian and H-anti-self-adjoint, so H exchanges the two 4D chiralities and X -\u003E X restricted to one chirality is injective on g_int with image all of the complexified internal Clifford algebra = M(8,C). Hence g_int = gl(8,C) as a real Lie algebra (proved from these computed facts and blade independence); it is not u(a,b)\u002Bu(a,b), whose centre is compact"
+    },
+    {
+      "checkId": "control-5-5/parity-even-part",
+      "passed": true,
+      "detail": "p = 0 part (even under a spatial reflection; the p = 4 half is odd): dimension 64, compact 32, centre 1; a unitary algebra u(a,b) with a \u002B b = 8 and a^2 \u002B b^2 = 32 has (a-b)^2 = 0"
+    },
+    {
+      "checkId": "control-5-5/cartan-involution-and-dressed-form",
+      "passed": true,
+      "detail": "theta0 = -dagger maps every f_J to \u002B-f_J; on g_int: k = 64, p = 64, [k,k] in k, [k,p] in p, [p,p] in k on all 16384 ordered pairs (violations 0); every non-scalar blade is traceless, so tr(XY) and the Killing form are diagonal in the blade basis; trace form on g_int: inertia (64,64,0), negative exactly on k; dressed form -tr(X theta0 Y): (128,0,0); Killing form: (63,63,2), positive on p, negative on k, zero on the centre; internal bivectors (block (0,2)) lie in g_int: 15, of which 7 compact (in k_int) and 8 non-compact. Lorentz acts trivially on g_int (it is the centraliser), so theta0 restricted to g_int commutes with the Lorentz action and the coset field is a set of Lorentz scalars (proved)"
+    },
+    {
+      "checkId": "control-5-5/action-on-family",
+      "passed": true,
+      "detail": "family = (2,1) x S_int\u002B (8 complex components, internal multiplicity 4); elements of g_int with even internal degree (64) commute with the internal volume element and preserve it, odd ones (64) exchange S_int\u002B and S_int-; image of the even part on the family: real dimension 32 = dim gl(4,C); image of its compact part: 16 = dim u(4); image of the parity-even (p = 0) part: 16, compact 8 (u(a,b) with a \u002B b = 4: (a-b)^2 = 0)"
+    },
+    {
+      "checkId": "control-5-5/full-spinor-is-vectorlike",
+      "passed": true,
+      "detail": "full spinor (both 4D chiralities, all internal components): the anomaly polynomial vanishes identically on all of g_int (33024 basis triples, 128 linear traces): the opposite half cancels everything; the content is then non-chiral"
+    },
+    {
+      "checkId": "control-5-5/internal-spin-cubic",
+      "passed": true,
+      "detail": "monomial trace path: internal spin algebra on the family: 45 non-zero cubic values and 0 non-zero traces (expected non-zero cubic, zero trace: the so(6)-type half-spinor is the su(4)-type fundamental); full compact part: cubic 576, linear 2"
+    },
+    {
+      "checkId": "control-7-3/representation-and-form",
+      "passed": true,
+      "detail": "explicit 32-dimensional representation agrees with the signed multiplication law on all 1024 x 10 blade-generator products; H = blade 896 is Hermitian, H^2 = 1, tr H = 0 (signature (16,16)); all 1024 elements f_J are H-anti-self-adjoint; Hermiticity of every f_J matches the combinatorial rule"
+    },
+    {
+      "checkId": "control-7-3/block-table",
+      "passed": true,
+      "detail": "blocks (p,q): dimensions C(4,p) C(6,q), total 1024; compact (anti-Hermitian) directions 512 = dim u(16)\u002Bu(16) = 512; factor i exactly for total degree 0,3 mod 4 (phase630 rule)"
+    },
+    {
+      "checkId": "control-7-3/centraliser-of-lorentz",
+      "passed": true,
+      "detail": "blades commuting with all 6 tangent bivectors: 128 = exactly the blocks p = 0 and p = 4 (2 x 2^6). Since ad(f_L) maps each blade to 0 or to \u002B-2 times a different blade, injectively, the centraliser is spanned by these blades (proved from that; computed blade by blade)"
+    },
+    {
+      "checkId": "control-7-3/centraliser-is-gl-m-C",
+      "passed": true,
+      "detail": "left multiplication by omega4 maps g_int to itself with real coefficients, squares to -1 and omega4 is central in g_int (so g_int is a complex Lie algebra of complex dimension 64); centre = span{f_0 = i, f_T = i omega4} with f_0 compact and f_T non-compact; compact dimension 64; derived algebra = all 126 non-central blades; f_T is Hermitian and H-anti-self-adjoint, so H exchanges the two 4D chiralities and X -\u003E X restricted to one chirality is injective on g_int with image all of the complexified internal Clifford algebra = M(8,C). Hence g_int = gl(8,C) as a real Lie algebra (proved from these computed facts and blade independence); it is not u(a,b)\u002Bu(a,b), whose centre is compact"
+    },
+    {
+      "checkId": "control-7-3/parity-even-part",
+      "passed": true,
+      "detail": "p = 0 part (even under a spatial reflection; the p = 4 half is odd): dimension 64, compact 32, centre 1; a unitary algebra u(a,b) with a \u002B b = 8 and a^2 \u002B b^2 = 32 has (a-b)^2 = 0"
+    },
+    {
+      "checkId": "control-7-3/cartan-involution-and-dressed-form",
+      "passed": true,
+      "detail": "theta0 = -dagger maps every f_J to \u002B-f_J; on g_int: k = 64, p = 64, [k,k] in k, [k,p] in p, [p,p] in k on all 16384 ordered pairs (violations 0); every non-scalar blade is traceless, so tr(XY) and the Killing form are diagonal in the blade basis; trace form on g_int: inertia (64,64,0), negative exactly on k; dressed form -tr(X theta0 Y): (128,0,0); Killing form: (63,63,2), positive on p, negative on k, zero on the centre; internal bivectors (block (0,2)) lie in g_int: 15, of which 15 compact (in k_int) and 0 non-compact. Lorentz acts trivially on g_int (it is the centraliser), so theta0 restricted to g_int commutes with the Lorentz action and the coset field is a set of Lorentz scalars (proved)"
+    },
+    {
+      "checkId": "control-7-3/action-on-family",
+      "passed": true,
+      "detail": "family = (2,1) x S_int\u002B (8 complex components, internal multiplicity 4); elements of g_int with even internal degree (64) commute with the internal volume element and preserve it, odd ones (64) exchange S_int\u002B and S_int-; image of the even part on the family: real dimension 32 = dim gl(4,C); image of its compact part: 16 = dim u(4); image of the parity-even (p = 0) part: 16, compact 16 (u(a,b) with a \u002B b = 4: (a-b)^2 = 16)"
+    },
+    {
+      "checkId": "control-7-3/full-spinor-is-vectorlike",
+      "passed": true,
+      "detail": "full spinor (both 4D chiralities, all internal components): the anomaly polynomial vanishes identically on all of g_int (33024 basis triples, 128 linear traces): the opposite half cancels everything; the content is then non-chiral"
+    },
+    {
+      "checkId": "control-7-3/internal-spin-cubic",
+      "passed": true,
+      "detail": "monomial trace path: internal spin algebra on the family: 45 non-zero cubic values and 0 non-zero traces (expected non-zero cubic, zero trace: the so(6)-type half-spinor is the su(4)-type fundamental); full compact part: cubic 576, linear 2"
+    },
+    {
+      "checkId": "main/representation-and-form",
+      "passed": true,
+      "detail": "explicit 128-dimensional representation agrees with the signed multiplication law on all 16384 x 14 blade-generator products; H = blade 16256 is Hermitian, H^2 = 1, tr H = 0 (signature (64,64)); all 16384 elements f_J are H-anti-self-adjoint; Hermiticity of every f_J matches the combinatorial rule"
+    },
+    {
+      "checkId": "main/block-table",
+      "passed": true,
+      "detail": "blocks (p,q): dimensions C(4,p) C(10,q), total 16384; compact (anti-Hermitian) directions 8192 = dim u(64)\u002Bu(64) = 8192; factor i exactly for total degree 0,3 mod 4 (phase630 rule)"
+    },
+    {
+      "checkId": "main/centraliser-of-lorentz",
+      "passed": true,
+      "detail": "blades commuting with all 6 tangent bivectors: 2048 = exactly the blocks p = 0 and p = 4 (2 x 2^10). Since ad(f_L) maps each blade to 0 or to \u002B-2 times a different blade, injectively, the centraliser is spanned by these blades (proved from that; computed blade by blade)"
+    },
+    {
+      "checkId": "main/centraliser-is-gl-m-C",
+      "passed": true,
+      "detail": "left multiplication by omega4 maps g_int to itself with real coefficients, squares to -1 and omega4 is central in g_int (so g_int is a complex Lie algebra of complex dimension 1024); centre = span{f_0 = i, f_T = i omega4} with f_0 compact and f_T non-compact; compact dimension 1024; derived algebra = all 2046 non-central blades; f_T is Hermitian and H-anti-self-adjoint, so H exchanges the two 4D chiralities and X -\u003E X restricted to one chirality is injective on g_int with image all of the complexified internal Clifford algebra = M(32,C). Hence g_int = gl(32,C) as a real Lie algebra (proved from these computed facts and blade independence); it is not u(a,b)\u002Bu(a,b), whose centre is compact"
+    },
+    {
+      "checkId": "main/parity-even-part",
+      "passed": true,
+      "detail": "p = 0 part (even under a spatial reflection; the p = 4 half is odd): dimension 1024, compact 512, centre 1; a unitary algebra u(a,b) with a \u002B b = 32 and a^2 \u002B b^2 = 512 has (a-b)^2 = 0"
+    },
+    {
+      "checkId": "main/cartan-involution-and-dressed-form",
+      "passed": true,
+      "detail": "theta0 = -dagger maps every f_J to \u002B-f_J; on g_int: k = 1024, p = 1024, [k,k] in k, [k,p] in p, [p,p] in k on all 4194304 ordered pairs (violations 0; on the whole algebra, 268435456 pairs: 0); every non-scalar blade is traceless, so tr(XY) and the Killing form are diagonal in the blade basis; trace form on g_int: inertia (1024,1024,0), negative exactly on k; dressed form -tr(X theta0 Y): (2048,0,0); Killing form: (1023,1023,2), positive on p, negative on k, zero on the centre; internal bivectors (block (0,2)) lie in g_int: 45, of which 21 compact (in k_int) and 24 non-compact. Lorentz acts trivially on g_int (it is the centraliser), so theta0 restricted to g_int commutes with the Lorentz action and the coset field is a set of Lorentz scalars (proved)"
+    },
+    {
+      "checkId": "main/gauge-engine-per-generator",
+      "passed": true,
+      "detail": "phase640 gauge engine on single-generator blocks (the dressed form and the coset form are diagonal in the blade basis, so the symbol of g_int is the direct sum of 1024 compact and 1024 non-compact blocks: proved from the computed diagonality): compact (2,0) at 3 null covectors, nothing at the massive shell; non-compact with its coset scalar (3,0) at 4 covectors of xi^2 = 16, nothing at the null cone; undressed non-compact (0,2); determinants: 1 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 | 1 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3. Totals for g_int: 2048 massless \u002B 3072 massive polarisations of one sign; undressed: (2048,2048) at the null cone"
+    },
+    {
+      "checkId": "main/gauge-engine-complexified-spin",
+      "passed": true,
+      "detail": "full engine on blocks (0,2)\u002B(4,2) (90 generators, 45 coset scalars, 405 variables): null cone (90,0) with 90 gauge zeros at 3 covectors; massive shell (135,0) at 4 covectors; undressed (90,90); 45 block(s) size 4 -\u003E reduced 3: det = c (w^2-k^2)^2 (w^2-k^2-(16))^0; 45 block(s) size 5 -\u003E reduced 4: det = c (w^2-k^2)^0 (w^2-k^2-(16))^3"
+    },
+    {
+      "checkId": "main/action-on-family",
+      "passed": true,
+      "detail": "family = (2,1) x S_int\u002B (32 complex components, internal multiplicity 16); elements of g_int with even internal degree (1024) commute with the internal volume element and preserve it, odd ones (1024) exchange S_int\u002B and S_int-; image of the even part on the family: real dimension 512 = dim gl(16,C); image of its compact part: 256 = dim u(16); image of the parity-even (p = 0) part: 256, compact 128 (u(a,b) with a \u002B b = 16: (a-b)^2 = 0)"
+    },
+    {
+      "checkId": "main/full-spinor-is-vectorlike",
+      "passed": true,
+      "detail": "full spinor (both 4D chiralities, all internal components): the anomaly polynomial vanishes identically on all of g_int (8392704 basis triples, 2048 linear traces): the opposite half cancels everything; the content is then non-chiral"
+    },
+    {
+      "checkId": "main/unitary-gauging-is-anomalous",
+      "passed": true,
+      "detail": "one family: cubic invariant on the compact part u(16): 132096 non-zero basis values of 262656 (e.g. D(f_9091, f_9091, f_0) = -64i); linear trace non-zero on 2 compact generators; scalars and volume elements: 4 of 4 have non-zero trace; spin algebra plus centre: 636 non-zero cubic values (mixed abelian-spin-spin)"
+    },
+    {
+      "checkId": "main/spin-and-pseudoscalar-partner-anomaly-free",
+      "passed": true,
+      "detail": "one family: cubic invariant and linear trace vanish identically on block (0,2) (45 generators, 360 triples) and on (0,2)\u002B(4,2) (90 generators, closed under the bracket, faithful on the family, 45 compact; 2880 triples)"
+    },
+    {
+      "checkId": "main/chiral-half",
+      "passed": true,
+      "detail": "14D chiral half (two left-handed multiplets): even part of g_int anomalous (527360 non-zero); blocks (0,2),(4,2),(0,8),(4,8) (180 generators): identically zero; (0,2)\u002B(4,2)\u002Bcentre (92): identically zero (the central pair is vectorlike here)"
+    },
+    {
+      "checkId": "main/dense-cross-check",
+      "passed": true,
+      "detail": "dense 32x32 matrices: all 368550 triples of the 90-dimensional algebra agree with the monomial path and vanish; 20000 random selection-rule-allowed triples of the even part agree, 10060 of them non-zero"
+    },
+    {
+      "checkId": "main/maximality-ingredients",
+      "passed": true,
+      "detail": "End(S_int\u002B) has the complex basis of 256 even internal blade classes (blade ~ complement): 1 \u002B 45 \u002B 210 by degree; the sign characters of the 45 bivector conjugations separate all 256 classes and coincide on a blade and its complement, and bracketing with bivectors connects each degree class into one orbit (1:1, 45:45, 210:210); hence 1, 45, 210 are irreducible and pairwise inequivalent under the complexified spin algebra (proved from these computed facts), and the complex subalgebras containing it are exactly so(10,C), so(10,C)\u002BC, sl(16,C), gl(16,C). Cubic invariant on bivectors \u002B four-vectors: 16065 non-zero values (e.g. D(f_6, f_24, f_30) = 64i)"
+    },
+    {
+      "checkId": "main/lorentz-invariant-forms",
+      "passed": true,
+      "detail": "invariant symmetric forms on Lambda^p(R^(1,3)) under the six Lorentz generators (exact nullspace): 1, 2, 1 for p = 1, 2, 3; none definite (vector and axial vector: one form of inertia {1,3}; bivectors: J = omega4 commutes with the action, J^2 = -1, J^T S J = -S for every invariant S, so every non-zero member has inertia (3,3)); on all 16 tangent blades: 8 symmetric, 2 antisymmetric invariants; on vector \u002B axial vector: 3 (= eta (x) symmetric 2x2). Every block (p,S\u0027) is the same Lorentz representation as (p, empty): [f_L, f_P e_S\u0027] = [f_L, f_P] e_S\u0027 on 98304 cases, failures 0, with a block-constant phase (failures 0). Consequence (proved): a positive-semidefinite Lorentz-invariant symmetric form on u(64,64) has every block with p = 1, 2, 3 in its radical"
+    },
+    {
+      "checkId": "main/no-lorentz-commuting-cartan-involution",
+      "passed": true,
+      "detail": "theta0 fixes 3 of the 6 Lorentz generators (the rotations) and reverses the 3 boosts; ad(boost)^2 = \u002B4 and ad(rotation)^2 = -4 on the Lorentz generators they do not commute with. Proved from this: if an involutive automorphism theta of a subalgebra containing spin(1,3) commuted with ad(boost), theta(boost) - boost would be central, so ad(boost) = ad(its compact part) would have imaginary spectrum, contradicting the eigenvalues \u002B-2; hence no Cartan involution, and no dressed positive form, is Lorentz invariant on any subalgebra containing spin(1,3)"
+    },
+    {
+      "checkId": "main/extension-table",
+      "passed": true,
+      "detail": "algebra generated by so(6,4) and one further even block of g_int, one family: (0,0): dim 46, image 46, cubic 91, linear 1; (0,4): dim 510, image 255, cubic 128520, linear 0; (0,6): dim 255, image 255, cubic 16065, linear 0; (0,8): dim 90, image 45, cubic 0, linear 0; (0,10): dim 46, image 46, cubic 91, linear 1; (4,0): dim 46, image 46, cubic 91, linear 1; (4,2): dim 90, image 90, cubic 0, linear 0; (4,4): dim 510, image 510, cubic 128520, linear 0; (4,6): dim 510, image 510, cubic 128520, linear 0; (4,8): dim 90, image 90, cubic 0, linear 0; (4,10): dim 46, image 46, cubic 91, linear 1. Only (4,2) enlarges the anomaly-free image (to 90); (0,8) and (4,8) act on the family as (0,2) and (4,2) do; every other block is anomalous"
+    },
+    {
+      "checkId": "main/first-order-centraliser-absent",
+      "passed": true,
+      "detail": "in all 18 first-order runs (member E, and E \u002B 2 x unit-insertion term; connection in the core algebra, the core plus one mixed block, or all of u(64,64); frame tangent or tangent \u002B normal) the rows of the p = 0 and p = 4 components have 0 entries in Q and 0 derivative couplings: g_int drops out of the first-order term at quadratic order, so nothing in it constrains the internal gauge sector"
+    },
+    {
+      "checkId": "main/first-order-core-baseline",
+      "passed": true,
+      "detail": "baseline (phase644 member E): rank Q 24, residue (2,0) and (2,0) at two null covectors"
+    },
+    {
+      "checkId": "main/first-order-mixed-blocks-are-auxiliary",
+      "passed": true,
+      "detail": "member E with the connection in all of u(64,64): rank Q = 57344 = 4 x 14336 (every component of every block with p = 1, 2, 3 is algebraically determined: kernel of Q supported on such a block = 0), 8192 = 4 x 2048 components (g_int) drop out, 0 multipliers, no block other than (2,0) has a derivative coupling to the frame, the 40 normal frame components drop out, residue (2,0) at two null covectors. Values observed on the first run and then asserted"
+    },
+    {
+      "checkId": "main/first-order-lowest-blocks",
+      "passed": true,
+      "detail": "core plus one of (1,0), (1,1), (2,2), (3,1), (3,0), (1,0)\u002B(3,0), each with tangent and with tangent \u002B normal frame: the added components are all algebraically determined (rank Q = all but the 180 internal components), 0 multipliers, residue {2,0}: E | core \u002B (1,0) | tangent frame: rank 40/220; E | core \u002B (1,0) | tangent \u002B normal frame: rank 40/220; E | core \u002B (1,1) | tangent frame: rank 184/364; E | core \u002B (1,1) | tangent \u002B normal frame: rank 184/364; E | core \u002B (2,2) | tangent frame: rank 1104/1284; E | core \u002B (2,2) | tangent \u002B normal frame: rank 1104/1284; E | core \u002B (3,1) | tangent frame: rank 184/364; E | core \u002B (3,1) | tangent \u002B normal frame: rank 184/364; E | core \u002B (3,0) | tangent frame: rank 40/220; E | core \u002B (3,0) | tangent \u002B normal frame: rank 40/220; E | core \u002B (1,0) \u002B (3,0) | tangent frame: rank 56/236; E | core \u002B (1,0) \u002B (3,0) | tangent \u002B normal frame: rank 56/236"
+    },
+    {
+      "checkId": "main/first-order-unit-insertion-variant",
+      "passed": true,
+      "detail": "E \u002B 2 x unit-insertion (Holst-type) term: tangent frame: same classification, residue (2,0). With the 40 normal frame components kept, block (1,1) (the mixed spin(7,7) generators) acquires a derivative coupling to them (120 components) and the residue becomes (10,12) / (10,12): modes of both signs. Observed, then asserted"
+    },
+    {
+      "checkId": "main/closures",
+      "passed": true,
+      "detail": "algebra generated with spin(1,3)\u002Bso(6,4): block (1,0): 55 = 45 \u002B 10 with 6 compact of the 10 (so(1,4) type); (3,0): 45 \u002B 10 with 4 compact (so(2,3) type); (1,1): 91 = so(7,7); other blocks: (1,2):4095, (1,3):4095, (1,4):4095, (1,5):4095, (1,6):4095, (1,7):4095, (1,8):4095, (1,9):91, (1,10):55, (2,1):156, (2,2):4092, (2,3):4032, (2,4):2046, (2,5):4160, (2,6):4092, (2,7):4032, (2,8):2046, (2,9):156, (2,10):57, (3,1):91, (3,2):4095, (3,3):4095, (3,4):4095, (3,5):4095, (3,6):4095, (3,7):4095, (3,8):4095, (3,9):91, (3,10):55. With spin(1,3)\u002Bg_int every mixed block with odd p generates all 16384, every block with p = 2 the 8192 of even tangent degree. All are finite-dimensional fibrewise algebras; none admits a Lorentz-invariant positive form"
+    },
+    {
+      "checkId": "main/partition",
+      "passed": true,
+      "detail": "16384 = 6 \u002B 45 \u002B 45 \u002B 90 \u002B 844 \u002B 1024 \u002B 14330"
+    }
+  ],
+  "elapsedSeconds": 5
+}
