@@ -29673,3 +29673,53 @@ should be checked before these numbers are used as ceilings.
 
 None of this is a replay, a validation or a physical result. FIRST CLOSED;626 last
 scientifically validated;physicalclaims0/O4pending.
+
+### A68: third-party review gate removed by user ruling; first outcome-blind kernel budget (2026-12-09)
+
+User ruling: remove the external-validation requirement if a review finds nothing that
+needs it. Review found that outside review was a process rule only; the scientifically
+meaningful independence is the internal second implementation. The requirement is
+removed as a gate. Machine gates, the frozen-plan-before-outcomes rule and the zero
+physical-claim boundary are unchanged.
+
+Kernel feasibility, measured outcome-blind for the first time: the guarded kernel
+constructors ran on the retained phase626 X tensor for point0 and two germs. Only
+admission counters, elapsed time and memory were printed. Background 9.0s; ordinary
+germ about 18s total; third-order germ about 47s total; peak working set about 0.4GB.
+The run is therefore feasible on one workstation. No coefficient, check outcome or
+artifact was produced, so this is neither a pilot of results nor evidence for any
+identity. FIRST remains closed until the producer composition exists and the plan is
+frozen; phase626 remains the last scientifically validated phase.
+
+### A68: complete independent recipe-budget sweep, structural estimates (2026-12-09)
+
+The independent JS builders were driven over all 700 germ contexts with the real
+exported source matrices and placeholder leaves (the guarded germ recipe still needs
+the producer's accepted point receipt, so these remain STRUCTURAL ESTIMATES, read-only,
+no artifact written, not a replay or validation).
+
+Per point, 350 germs: nodes 20875 to 49613; recorded operations 20231 to 48701; marks
+376 to 3976; parameter text 0.55 to 1.48 MB per germ; largest single operation 1170
+bytes (point0) and 1182 bytes (point1). Totals: 7397303 nodes and 198632186 parameter
+bytes for point0; 7402017 and 198767342 for point1. Whole run: about 14.8 million
+nodes and 0.40 GB of parameter text, about 28450 block checkpoints. Three germs per
+point carry the Ward retention and are the largest. Guarded point recipes: 1160
+nodes, 1155 recorded operations, 85465 (point0) and 85730 (point1) parameter bytes.
+Wall time about 33 minutes per point.
+
+The earlier worry that different ordinary germs gave identical byte totals is
+resolved: point0 has 72 distinct (operations, bytes) pairs and point1 has 238, so the
+text does depend on the germ; coincidences at point0 reflect its symmetric fibre
+point. These figures are inputs for parameter and trace ceilings only.
+
+### A68: study project switched to the guarded build; pinned certified-input loader (2026-12-09)
+
+The phase627 project now compiles the guarded arithmetic, tensor and vertical-geometry
+sources in place of the unguarded links. Three tests failed first and were updated
+deliberately rather than loosened: the reader harness and the parameter-records mode
+had never opened an admission scope, and the compiler-input test had asserted that
+guarded integration was still pending. The updated test now requires the guarded
+symbols and the absence of the unguarded links. A producer-side loader for the
+retained phase626 polynomial and its certified error was added with hash pins and
+refusal checks. Nothing calls it from Program, which remains the closed scaffold.
+No scientific execution occurred.

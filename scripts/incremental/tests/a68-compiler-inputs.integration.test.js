@@ -31,16 +31,23 @@ function capture() {
 test("actual nonshared Release rebuild preserves DLL/PDB and matches all reported compiler input categories", () => {
   const evidence = capture(), inventory = auditCompilerInputs(project, evidence.report, cap);
   assert.deepEqual(evidence.after, evidence.before, "local byte reproducibility, not complete toolchain/source provenance");
-  assert.equal(inventory.arguments.length, 251); assert.equal(inventory.inputs.length, 224);
+  assert.equal(inventory.arguments.length, 249); assert.equal(inventory.inputs.length, 222);
   assert.deepEqual(Object.fromEntries(Object.entries(inventory.categories).map(([k, values]) => [k, values.length])),
-    { Compile: 46, ReferencePath: 167, Analyzer: 8, AdditionalFiles: 0, EditorConfigFiles: 2, EmbeddedFiles: 3, SourceLink: 1 });
+    { Compile: 44, ReferencePath: 167, Analyzer: 8, AdditionalFiles: 0, EditorConfigFiles: 2, EmbeddedFiles: 3, SourceLink: 1 });
   assert.ok(inventory.categories.Compile.includes(path.join(project, "MixedTemplatePreflightCoordinator.cs")), "actual new metadata coordinator is compiled");
   assert.ok(inventory.categories.Compile.includes(path.join(project, "MixedPointEvidenceSeal.cs")), "actual point-final seal is compiled");
   assert.ok(inventory.categories.Compile.includes(path.join(project, "MixedSourcePreparationClient.cs")), "actual source protocol client is compiled");
   assert.ok(inventory.categories.Compile.includes(path.join(project, "MixedSourcePreparationCoordinator.cs")), "actual catalog source coordinator is compiled");
   assert.ok(inventory.categories.Compile.includes(path.join(project, "MixedGeometryWire.cs")), "actual bounded live geometry wire writer is compiled");
   assert.equal(inventory.categories.Compile.filter(file => file.startsWith(path.join(project, "obj") + path.sep)).length, 3);
-  assert.ok(inventory.definitions.every(symbol => !symbol.startsWith("A68_GUARDED_")), "production guarded integration remains deliberately pending");
+  // 2026-12-09: the study project now compiles the guarded arithmetic, tensor
+  // and vertical-geometry sources instead of the unguarded phase600/607 links.
+  // This is a build composition fact, not an execution authorization.
+  assert.deepEqual(inventory.definitions.filter(symbol => symbol.startsWith("A68_GUARDED_")).sort(),
+    ["A68_GUARDED_EXACT_ARITHMETIC", "A68_GUARDED_FOURIER_TENSOR", "A68_GUARDED_VERTICAL_GEOMETRY"], "production build is the guarded composition");
+  for (const unguarded of ["ExactArithmetic.cs", "FourierTensor.cs", "VerticalGeometry.cs"])
+    assert.ok(!inventory.categories.Compile.some(file => path.basename(file) === unguarded), "no unguarded " + unguarded + " link");
+  assert.ok(inventory.categories.Compile.includes(path.join(project, "MixedCertifiedInput.cs")), "pinned certified-input loader is compiled");
   assert.equal(inventory.scope.sourceToBinaryCorrespondenceProved, false); assert.equal(inventory.scope.scientificExecutionAuthorized, false);
   assert.equal(fs.existsSync(path.join(project, "output")), false);
 });
@@ -82,7 +89,7 @@ test("reviewed source bytes bind to actual captured Release input declarations b
   const validator = createSourceTemplateValidator(profile, fixture.limits, () => {}, admission.admitTopology);
   validator.validateCaptureDeclaration(profile.capture);
   const result = admission.snapshot();
-  assert.equal(result.reportedCompilerInputs, 224); assert.equal(result.reviewedCompile, 11); assert.equal(result.reviewedReplay, 12);
+  assert.equal(result.reportedCompilerInputs, 222); assert.equal(result.reviewedCompile, 11); assert.equal(result.reviewedReplay, 12);
   assert.equal(result.files.checkedFiles, pins.length); assert.equal(result.files.readBytes, pins.reduce((sum, p) => sum + p.bytes + 1, 0));
   assert.equal(result.topologyAdmitted, true); assert.equal(planned, 1); assert.equal(validator.snapshot().topologyChecked, true);
   assert.equal(result.scope.compilerConsumptionProved, false); assert.equal(result.scope.loadedReplayModuleIdentityProved, false);

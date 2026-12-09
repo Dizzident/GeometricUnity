@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- OUTCOME-BLIND resource measurement of the guarded kernel on retained inputs.
+       It prints admission counters, elapsed time and managed memory ONLY: no coefficient,
+       check outcome or tensor support. Not a scientific execution, replay or validation. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>$(DefineConstants);A68_GUARDED_EXACT_ARITHMETIC;A68_GUARDED_FOURIER_TENSOR;A68_GUARDED_VERTICAL_GEOMETRY</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../../../../studies/phase627_full_mixed_metric_native_field_variation_audit_001/*.cs" Exclude="../../../../studies/phase627_full_mixed_metric_native_field_variation_audit_001/Program.cs" />
+    <Compile Include="../../../../studies/phase600_full_trace_adjoint_periodic_gradient_norm_audit_001/TraceAdjoint.cs" />
+    <Compile Include="../../../../studies/phase608_source_induced_ambient_ricci_audit_001/AmbientGeometry.cs" />
+    <Compile Include="../../../../studies/phase610_induced_spin_curvature_contraction_audit_001/SpinGeometry.cs" />
+    <Compile Include="../../../../studies/phase611_untied_caa_response_joint_gauge_audit_001/CaaOperator.cs" />
+    <Compile Include="../../../../studies/phase615_source_induced_splitting_volume_scope_audit_001/SplittingControls.cs" />
+    <Compile Include="../../../../studies/phase618_homogeneous_covariant_connection_audit_001/HomogeneousConnection.cs" />
+    <Compile Include="../../../../studies/phase619_invariant_bivector_nonlinear_feedback_audit_001/BivectorFeedback.cs" />
+    <Compile Include="../../../../studies/phase621_induced_metric_full_variation_scope_audit_001/MetricVariation.cs" />
+    <Compile Include="../../../../studies/phase623_full_inverse_kappa_fifth_order_feedback_audit_001/InverseFeedback.cs" />
+  </ItemGroup>
+</Project>
