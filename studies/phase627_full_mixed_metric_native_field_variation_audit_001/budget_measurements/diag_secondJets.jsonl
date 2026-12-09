@@ -1,0 +1,1 @@
+{"label":"diagnostic secondJets","seconds":0.06,"managedBytes":3698680,"allocatedBytes":3687904,"workingSet":37838848,"integerOperations":347228,"integerWorkBits":5324180,"rationalConstructions":50244,"gcdCalls":50244,"tensorInsertions":4230,"tensorPairVisits":1512,"tensorDictionaries":4342,"matrixObjects":0,"matrixCells":0,"poisoned":false,"sizes":{"callbacks":842}}

@@ -1101,6 +1101,12 @@ static bool IsExcluded(string normalizedPath) =>
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P625.md"
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P626.md"
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P628.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P629.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P630.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P631.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P632.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P633.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P634.md"
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P627.md"
     || normalizedPath == "docs/Reference/ExperimentReferences/COLLECTIVE-COORDINATE-ASSUMPTIONS-20260908.md"
     || normalizedPath == "docs/Reference/ExperimentReferences/RELATIVE-TRANSPORT-OBSERVABLE-20260908.md"
@@ -1164,6 +1170,12 @@ static bool IsExcluded(string normalizedPath) =>
     || normalizedPath.StartsWith("studies/phase625_full_algebraic_kappa_jet_obstruction_audit_001/", StringComparison.Ordinal)
     || normalizedPath.StartsWith("studies/phase626_fixed_cubic_full_stationary_residual_certificate_001/", StringComparison.Ordinal)
     || normalizedPath.StartsWith("studies/phase628_legacy_defensible_value_lineage_demotion_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase629_draft_generation_charge_table_branching_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase630_draft_unitary_form_degree_decomposition_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase631_gauge_anomaly_objection_transfer_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase633_draft_standard_model_group_intersection_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/", StringComparison.Ordinal)
     || normalizedPath.StartsWith("studies/phase627_full_mixed_metric_native_field_variation_audit_001/", StringComparison.Ordinal)
     || normalizedPath == "docs/Phases/Adjudication/O4_INTERNAL_ASSESSMENT_2026-09-02.md"
     || normalizedPath == "docs/Phases/EXPLORATORY_SELF_AUDIT_PLAN_2026-07-15.md"

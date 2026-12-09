@@ -497,6 +497,18 @@ dotnet run --no-build -c Release --project studies/phase625_full_algebraic_kappa
 dotnet run --no-build -c Release --project studies/phase626_fixed_cubic_full_stationary_residual_certificate_001/Phase626FixedCubicFullStationaryResidualCertificate.csproj
 # Phase628 has no dependency on Phase627 and runs before its closed gate.
 dotnet run --no-build -c Release --project studies/phase628_legacy_defensible_value_lineage_demotion_audit_001/Phase628LegacyDefensibleValueLineageDemotionAudit.csproj
+# Phase629 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase629_draft_generation_charge_table_branching_audit_001/Phase629DraftGenerationChargeTableBranchingAudit.csproj
+# Phase630 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase630_draft_unitary_form_degree_decomposition_audit_001/Phase630DraftUnitaryFormDegreeDecompositionAudit.csproj
+# Phase631 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase631_gauge_anomaly_objection_transfer_audit_001/Phase631GaugeAnomalyObjectionTransferAudit.csproj
+# Phase632 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/Phase632ShiabFullTwoFormDomainUniquenessAudit.csproj
+# Phase633 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase633_draft_standard_model_group_intersection_audit_001/Phase633DraftStandardModelGroupIntersectionAudit.csproj
+# Phase634 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/Phase634FourteenDimensionalAnomalyPolynomialAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

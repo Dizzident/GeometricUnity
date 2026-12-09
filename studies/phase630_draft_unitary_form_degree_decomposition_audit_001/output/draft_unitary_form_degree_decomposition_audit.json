@@ -1,0 +1,2898 @@
+{
+  "schemaVersion": 1,
+  "phase": 630,
+  "phaseId": "phase630-draft-unitary-form-degree-decomposition-audit",
+  "terminalStatus": "draft-eq-3.26-3.27-confirmed-all-degrees-real-spin-equivariant-identification-with-exterior-algebra-exists",
+  "arithmetic": "exact: monomial matrices with entries in {0, \u002B-1, \u002B-i}; integer mask and phase-exponent arithmetic only",
+  "draftEq326": {
+    "draftDegrees": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ],
+    "computedDegrees": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      13,
+      14
+    ],
+    "mismatchDegrees": [],
+    "draftDimension": 8128,
+    "computedDimension": 8128,
+    "expectedDimension": 8128,
+    "invariantFormSignature": [
+      64,
+      64
+    ],
+    "verdict": "correct-at-every-degree"
+  },
+  "draftEq327": {
+    "readingR1": "four direct sums with upper limits 3,3,3,2 as typeset; adjoint = canonical automorphism composed with reversal (the draft\u0027s words)",
+    "readingR1MismatchDegrees": [],
+    "readingR1Verdict": "correct-at-every-degree",
+    "readingR2": "same sums, adjoint read as reversal alone (other invariant Hermitian form, also signature (64,64))",
+    "readingR2MismatchDegrees": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+    ],
+    "readingR2Verdict": "draft pattern wrong at every odd degree under this reading; reading not supported by the draft\u0027s wording",
+    "readingR3": "fourth sum upper limit 3 instead of 2: adds only degree 15, which is empty; identical to R1",
+    "draftDimension": 16384,
+    "expectedDimension": 16384,
+    "hermitianForm": "H = 1 * blade of degree 7 (product of the seven negative generators), signature (64,64)"
+  },
+  "perDegreeTable": [
+    {
+      "degree": 0,
+      "bladeCount": 1,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 1,
+      "bladeCount": 14,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 2,
+      "bladeCount": 91,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 3,
+      "bladeCount": 364,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 4,
+      "bladeCount": 1001,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 5,
+      "bladeCount": 2002,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 6,
+      "bladeCount": 3003,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 7,
+      "bladeCount": 3432,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 8,
+      "bladeCount": 3003,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 9,
+      "bladeCount": 2002,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 10,
+      "bladeCount": 1001,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 11,
+      "bladeCount": 364,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 12,
+      "bladeCount": 91,
+      "adjointSignCliffordConjugation": 1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": false,
+      "draftEq326InSo6464": false,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "i",
+      "draftEq327Factor": "i",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": true
+    },
+    {
+      "degree": 13,
+      "bladeCount": 14,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": 1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": false,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "i",
+      "eq327MatchUnderReversalOnlyReading": false
+    },
+    {
+      "degree": 14,
+      "bladeCount": 1,
+      "adjointSignCliffordConjugation": -1,
+      "adjointSignReversalOnly": -1,
+      "computedInSo6464": true,
+      "draftEq326InSo6464": true,
+      "eq326Match": true,
+      "computedInSp128R": true,
+      "computedU6464Factor": "1",
+      "draftEq327Factor": "1",
+      "eq327Match": true,
+      "alternativeReversalOnlyU6464Factor": "1",
+      "eq327MatchUnderReversalOnlyReading": true
+    }
+  ],
+  "naturalRealLieAlgebras": {
+    "allRealBlades": "gl(128,R), dim 16384",
+    "skewForSymmetricForm": "so(64,64), dim 8128, degrees 1,2 mod 4",
+    "skewForAntisymmetricForm": "sp(128,R), dim 8256, degrees 2,3 mod 4",
+    "evenPartOfEither": "gl(64,R), dim 4096, degrees 2 mod 4",
+    "bivectors": "so(7,7), dim 91",
+    "unitary": "u(64,64) is not a subalgebra of R(128); it is a real form of the complexified algebra, realized as anti-Hermitian elements for either invariant Hermitian form (two distinct copies, both containing so(7,7))"
+  },
+  "objection": {
+    "source": "published response, section 3.1 (definite signature, gauge group U(128))",
+    "statementA": "fibers of the adjoint bundle and of the real exterior algebra both have real dimension 2^14",
+    "statementAVerdict": "true in every 14-dimensional signature (computed: 16384 phase-adjusted blades form a real basis)",
+    "statementB": "after complexifying both sides they are isomorphic (both are the complex 128x128 endomorphisms)",
+    "statementBVerdict": "true (computed: blades are a complex basis of the 128x128 complex matrices)",
+    "statementC": "without complexification the adjoint bundle is in general not isomorphic to the real exterior algebra bundle",
+    "statementCVerdict": "fails as a statement about real vector bundles associated to the spin frame bundle: an explicit real-linear, spin-equivariant bijection exists in (7,7), (0,14) and (14,0) (computed exactly; proof in STUDY.md). The draft\u0027s bundle is induced from the spin frame bundle (eq 3.32), so this is the relevant sense for identifying sections of ad with real differential forms",
+    "statementD": "reason given: there is no natural vector space isomorphism between u(128) and the real Clifford algebra in dimension 14, which is the 128x128 real matrices",
+    "statementDVerdict": "fails as literally worded: X -\u003E (anti-self-adjoint part of X) \u002B i (self-adjoint part of X) is a basis-free real-linear bijection from the real Clifford algebra onto the unitary Lie algebra, equivariant for the whole Pin group. It holds only under stronger readings: no isomorphism of Lie algebras or associative algebras (computed Killing signatures differ), and no identification equivariant for the full unitary adjoint action that preserves form degree (exact witness)",
+    "statementE": "therefore the operator of the draft\u0027s section 8 cannot be defined without complexification",
+    "statementEVerdict": "not settled here. This audit removes the stated premise (non-isomorphism) but does not test whether any particular contraction used to build that operator maps the real form u(64,64) to itself. That is a separate computation",
+    "signatureDependence": "none for statements A-D: the equivariant real bijection and the failure of Lie-algebra isomorphism occur identically in split and definite signature. Only the name of the unitary algebra changes: u(64,64) in (7,7), u(128) in the definite cases"
+  },
+  "cases": [
+    {
+      "label": "cl-1-1",
+      "p": 1,
+      "q": 1,
+      "spinorDimension": 2,
+      "bladeCount": 4,
+      "representationIsLiterallyReal": true,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(2)",
+      "expectedRealAlgebra": "R(2)",
+      "spinCommutantBladeMasks": [
+        0,
+        3
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 2,
+        "bladeDegree": 1,
+        "unitFactor": "i",
+        "signaturePlus": 1,
+        "signatureMinus": 1,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 3,
+        "realLieAlgebra": "sp(2,R)",
+        "realLieAlgebraExpectedDimension": 3,
+        "unitaryLieAlgebra": "u(1,1)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 3,
+        "unitaryImaginaryPhaseBladeCount": 1,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 1,
+        "bladeDegree": 1,
+        "unitFactor": "1",
+        "signaturePlus": 1,
+        "signatureMinus": 1,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "symmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 1,
+        "realLieAlgebra": "so(1,1)",
+        "realLieAlgebraExpectedDimension": 1,
+        "unitaryLieAlgebra": "u(1,1)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 1,
+        "unitaryImaginaryPhaseBladeCount": 3,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": true,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "anti-Hermitian elements of H_minus: u(1,1)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "anti-Hermitian elements of H_plus: u(1,1)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {
+        "bMinus": "real blade mask 2 (degree 1), e_a^T B = -B e_a, antisymmetric, B^2 = -1, skew blades 3, algebra sp(2,R)",
+        "bPlus": "real blade mask 1 (degree 1), e_a^T B = \u002BB e_a, symmetric, B^2 = \u002B1, skew blades 1, algebra so(1,1)"
+      }
+    },
+    {
+      "label": "cl-2-2",
+      "p": 2,
+      "q": 2,
+      "spinorDimension": 4,
+      "bladeCount": 16,
+      "representationIsLiterallyReal": true,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(4)",
+      "expectedRealAlgebra": "R(4)",
+      "spinCommutantBladeMasks": [
+        0,
+        15
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 3,
+        "bladeDegree": 2,
+        "unitFactor": "i",
+        "signaturePlus": 2,
+        "signatureMinus": 2,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "realSkewBladeCount": 10,
+        "realLieAlgebra": "sp(4,R)",
+        "realLieAlgebraExpectedDimension": 10,
+        "unitaryLieAlgebra": "u(2,2)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i"
+        ],
+        "unitaryRealPhaseBladeCount": 10,
+        "unitaryImaginaryPhaseBladeCount": 6,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 12,
+        "bladeDegree": 2,
+        "unitFactor": "i",
+        "signaturePlus": 2,
+        "signatureMinus": 2,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "realSkewBladeCount": 10,
+        "realLieAlgebra": "sp(4,R)",
+        "realLieAlgebraExpectedDimension": 10,
+        "unitaryLieAlgebra": "u(2,2)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i"
+        ],
+        "unitaryRealPhaseBladeCount": 10,
+        "unitaryImaginaryPhaseBladeCount": 6,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 9,
+          "tracelessTraceFormNegative": 6,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8,
+          "tracelessTraceFormNegative": 7,
+          "identification": "anti-Hermitian elements of H_plus: u(2,2)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8,
+          "tracelessTraceFormNegative": 7,
+          "identification": "anti-Hermitian elements of H_minus: u(2,2)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 9,
+          "tracelessTraceFormNegative": 6,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {
+        "bMinus": "real blade mask 3 (degree 2), e_a^T B = -B e_a, antisymmetric, B^2 = -1, skew blades 10, algebra sp(4,R)",
+        "bPlus": "real blade mask 12 (degree 2), e_a^T B = \u002BB e_a, antisymmetric, B^2 = -1, skew blades 10, algebra sp(4,R)"
+      }
+    },
+    {
+      "label": "cl-3-3",
+      "p": 3,
+      "q": 3,
+      "spinorDimension": 8,
+      "bladeCount": 64,
+      "representationIsLiterallyReal": true,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(8)",
+      "expectedRealAlgebra": "R(8)",
+      "spinCommutantBladeMasks": [
+        0,
+        63
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 56,
+        "bladeDegree": 3,
+        "unitFactor": "1",
+        "signaturePlus": 4,
+        "signatureMinus": 4,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "symmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 28,
+        "realLieAlgebra": "so(4,4)",
+        "realLieAlgebraExpectedDimension": 28,
+        "unitaryLieAlgebra": "u(4,4)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 28,
+        "unitaryImaginaryPhaseBladeCount": 36,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 7,
+        "bladeDegree": 3,
+        "unitFactor": "i",
+        "signaturePlus": 4,
+        "signatureMinus": 4,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 36,
+        "realLieAlgebra": "sp(8,R)",
+        "realLieAlgebraExpectedDimension": 36,
+        "unitaryLieAlgebra": "u(4,4)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 36,
+        "unitaryImaginaryPhaseBladeCount": 28,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": true,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 35,
+          "tracelessTraceFormNegative": 28,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 32,
+          "tracelessTraceFormNegative": 31,
+          "identification": "anti-Hermitian elements of H_plus: u(4,4)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 32,
+          "tracelessTraceFormNegative": 31,
+          "identification": "anti-Hermitian elements of H_minus: u(4,4)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 35,
+          "tracelessTraceFormNegative": 28,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {
+        "bMinus": "real blade mask 56 (degree 3), e_a^T B = -B e_a, symmetric, B^2 = \u002B1, skew blades 28, algebra so(4,4)",
+        "bPlus": "real blade mask 7 (degree 3), e_a^T B = \u002BB e_a, antisymmetric, B^2 = -1, skew blades 36, algebra sp(8,R)"
+      }
+    },
+    {
+      "label": "cl-2-0",
+      "p": 2,
+      "q": 0,
+      "spinorDimension": 2,
+      "bladeCount": 4,
+      "representationIsLiterallyReal": false,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(2)",
+      "expectedRealAlgebra": "R(2)",
+      "spinCommutantBladeMasks": [
+        0,
+        3
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 3,
+        "bladeDegree": 2,
+        "unitFactor": "i",
+        "signaturePlus": 1,
+        "signatureMinus": 1,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 3,
+        "realLieAlgebra": "sp(2,R)",
+        "realLieAlgebraExpectedDimension": 3,
+        "unitaryLieAlgebra": "u(1,1)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 3,
+        "unitaryImaginaryPhaseBladeCount": 1,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 0,
+        "bladeDegree": 0,
+        "unitFactor": "1",
+        "signaturePlus": 2,
+        "signatureMinus": 0,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "symmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 1,
+        "realLieAlgebra": "so(2,0)",
+        "realLieAlgebraExpectedDimension": 1,
+        "unitaryLieAlgebra": "u(2,0)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 1,
+        "unitaryImaginaryPhaseBladeCount": 3,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "anti-Hermitian elements of H_minus: u(1,1)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 3,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 3,
+          "identification": "anti-Hermitian elements of H_plus: u(2,0)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {}
+    },
+    {
+      "label": "cl-0-2",
+      "p": 0,
+      "q": 2,
+      "spinorDimension": 2,
+      "bladeCount": 4,
+      "representationIsLiterallyReal": false,
+      "realAlgebraType": "H",
+      "realAlgebra": "H(1)",
+      "expectedRealAlgebra": "H(1)",
+      "spinCommutantBladeMasks": [
+        0,
+        3
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 0,
+        "bladeDegree": 0,
+        "unitFactor": "1",
+        "signaturePlus": 2,
+        "signatureMinus": 0,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "quaternionic-hermitian",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 3,
+        "realLieAlgebra": "sp(1,0)",
+        "realLieAlgebraExpectedDimension": 3,
+        "unitaryLieAlgebra": "u(2,0)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 3,
+        "unitaryImaginaryPhaseBladeCount": 1,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 3,
+        "bladeDegree": 2,
+        "unitFactor": "i",
+        "signaturePlus": 1,
+        "signatureMinus": 1,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "quaternionic-skew-hermitian",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 1,
+        "realLieAlgebra": "so*(2)",
+        "realLieAlgebraExpectedDimension": 1,
+        "unitaryLieAlgebra": "u(1,1)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 1,
+        "unitaryImaginaryPhaseBladeCount": 3,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 3,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 3,
+          "identification": "anti-Hermitian elements of H_minus: u(2,0)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 2,
+          "tracelessTraceFormNegative": 1,
+          "identification": "anti-Hermitian elements of H_plus: u(1,1)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {}
+    },
+    {
+      "label": "cl-0-6",
+      "p": 0,
+      "q": 6,
+      "spinorDimension": 8,
+      "bladeCount": 64,
+      "representationIsLiterallyReal": false,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(8)",
+      "expectedRealAlgebra": "R(8)",
+      "spinCommutantBladeMasks": [
+        0,
+        63
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 0,
+        "bladeDegree": 0,
+        "unitFactor": "1",
+        "signaturePlus": 8,
+        "signatureMinus": 0,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "symmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 28,
+        "realLieAlgebra": "so(8,0)",
+        "realLieAlgebraExpectedDimension": 28,
+        "unitaryLieAlgebra": "u(8,0)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 28,
+        "unitaryImaginaryPhaseBladeCount": 36,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 63,
+        "bladeDegree": 6,
+        "unitFactor": "i",
+        "signaturePlus": 4,
+        "signatureMinus": 4,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 36,
+        "realLieAlgebra": "sp(8,R)",
+        "realLieAlgebraExpectedDimension": 36,
+        "unitaryLieAlgebra": "u(4,4)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 36,
+        "unitaryImaginaryPhaseBladeCount": 28,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 35,
+          "tracelessTraceFormNegative": 28,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 32,
+          "tracelessTraceFormNegative": 31,
+          "identification": "anti-Hermitian elements of H_plus: u(4,4)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 63,
+          "identification": "anti-Hermitian elements of H_minus: u(8,0)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 27,
+          "tracelessTraceFormNegative": 36,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {}
+    },
+    {
+      "label": "cl-6-0",
+      "p": 6,
+      "q": 0,
+      "spinorDimension": 8,
+      "bladeCount": 64,
+      "representationIsLiterallyReal": false,
+      "realAlgebraType": "H",
+      "realAlgebra": "H(4)",
+      "expectedRealAlgebra": "H(4)",
+      "spinCommutantBladeMasks": [
+        0,
+        63
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 63,
+        "bladeDegree": 6,
+        "unitFactor": "i",
+        "signaturePlus": 4,
+        "signatureMinus": 4,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "quaternionic-skew-hermitian",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 28,
+        "realLieAlgebra": "so*(8)",
+        "realLieAlgebraExpectedDimension": 28,
+        "unitaryLieAlgebra": "u(4,4)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 28,
+        "unitaryImaginaryPhaseBladeCount": 36,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 0,
+        "bladeDegree": 0,
+        "unitFactor": "1",
+        "signaturePlus": 8,
+        "signatureMinus": 0,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "quaternionic-hermitian",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 36,
+        "realLieAlgebra": "sp(4,0)",
+        "realLieAlgebraExpectedDimension": 36,
+        "unitaryLieAlgebra": "u(8,0)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 36,
+        "unitaryImaginaryPhaseBladeCount": 28,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 27,
+          "tracelessTraceFormNegative": 36,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 63,
+          "identification": "anti-Hermitian elements of H_plus: u(8,0)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 32,
+          "tracelessTraceFormNegative": 31,
+          "identification": "anti-Hermitian elements of H_minus: u(4,4)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 35,
+          "tracelessTraceFormNegative": 28,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {}
+    },
+    {
+      "label": "cl-7-7",
+      "p": 7,
+      "q": 7,
+      "spinorDimension": 128,
+      "bladeCount": 16384,
+      "representationIsLiterallyReal": true,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(128)",
+      "expectedRealAlgebra": "R(128)",
+      "spinCommutantBladeMasks": [
+        0,
+        16383
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 16256,
+        "bladeDegree": 7,
+        "unitFactor": "1",
+        "signaturePlus": 64,
+        "signatureMinus": 64,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "symmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 8128,
+        "realLieAlgebra": "so(64,64)",
+        "realLieAlgebraExpectedDimension": 8128,
+        "unitaryLieAlgebra": "u(64,64)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 8128,
+        "unitaryImaginaryPhaseBladeCount": 8256,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 127,
+        "bladeDegree": 7,
+        "unitFactor": "i",
+        "signaturePlus": 64,
+        "signatureMinus": 64,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 8256,
+        "realLieAlgebra": "sp(128,R)",
+        "realLieAlgebraExpectedDimension": 8256,
+        "unitaryLieAlgebra": "u(64,64)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 8256,
+        "unitaryImaginaryPhaseBladeCount": 8128,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": true,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8255,
+          "tracelessTraceFormNegative": 8128,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8192,
+          "tracelessTraceFormNegative": 8191,
+          "identification": "anti-Hermitian elements of H_plus: u(64,64)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8192,
+          "tracelessTraceFormNegative": 8191,
+          "identification": "anti-Hermitian elements of H_minus: u(64,64)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8255,
+          "tracelessTraceFormNegative": 8128,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {
+        "bMinus": "real blade mask 16256 (degree 7), e_a^T B = -B e_a, symmetric, B^2 = \u002B1, skew blades 8128, algebra so(64,64)",
+        "bPlus": "real blade mask 127 (degree 7), e_a^T B = \u002BB e_a, antisymmetric, B^2 = -1, skew blades 8256, algebra sp(128,R)"
+      }
+    },
+    {
+      "label": "cl-0-14",
+      "p": 0,
+      "q": 14,
+      "spinorDimension": 128,
+      "bladeCount": 16384,
+      "representationIsLiterallyReal": false,
+      "realAlgebraType": "R",
+      "realAlgebra": "R(128)",
+      "expectedRealAlgebra": "R(128)",
+      "spinCommutantBladeMasks": [
+        0,
+        16383
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 0,
+        "bladeDegree": 0,
+        "unitFactor": "1",
+        "signaturePlus": 128,
+        "signatureMinus": 0,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "symmetric",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 8128,
+        "realLieAlgebra": "so(128,0)",
+        "realLieAlgebraExpectedDimension": 8128,
+        "unitaryLieAlgebra": "u(128,0)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 8128,
+        "unitaryImaginaryPhaseBladeCount": 8256,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 16383,
+        "bladeDegree": 14,
+        "unitFactor": "i",
+        "signaturePlus": 64,
+        "signatureMinus": 64,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "antisymmetric",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 8256,
+        "realLieAlgebra": "sp(128,R)",
+        "realLieAlgebraExpectedDimension": 8256,
+        "unitaryLieAlgebra": "u(64,64)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 8256,
+        "unitaryImaginaryPhaseBladeCount": 8128,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8255,
+          "tracelessTraceFormNegative": 8128,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8192,
+          "tracelessTraceFormNegative": 8191,
+          "identification": "anti-Hermitian elements of H_plus: u(64,64)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 16383,
+          "identification": "anti-Hermitian elements of H_minus: u(128,0)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8127,
+          "tracelessTraceFormNegative": 8256,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {}
+    },
+    {
+      "label": "cl-14-0",
+      "p": 14,
+      "q": 0,
+      "spinorDimension": 128,
+      "bladeCount": 16384,
+      "representationIsLiterallyReal": false,
+      "realAlgebraType": "H",
+      "realAlgebra": "H(64)",
+      "expectedRealAlgebra": "H(64)",
+      "spinCommutantBladeMasks": [
+        0,
+        16383
+      ],
+      "formMinus": {
+        "label": "h-minus",
+        "vectorSign": -1,
+        "bladeMask": 16383,
+        "bladeDegree": 14,
+        "unitFactor": "i",
+        "signaturePlus": 64,
+        "signatureMinus": 64,
+        "realStructureCompatibilitySign": -1,
+        "realBilinearSymmetry": "quaternionic-skew-hermitian",
+        "adjointSignByDegree": [
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "realSkewBladeCount": 8128,
+        "realLieAlgebra": "so*(128)",
+        "realLieAlgebraExpectedDimension": 8128,
+        "unitaryLieAlgebra": "u(64,64)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 8128,
+        "unitaryImaginaryPhaseBladeCount": 8256,
+        "adjointMatchesNamedOperation": "canonical automorphism composed with reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formPlus": {
+        "label": "h-plus",
+        "vectorSign": 1,
+        "bladeMask": 0,
+        "bladeDegree": 0,
+        "unitFactor": "1",
+        "signaturePlus": 128,
+        "signatureMinus": 0,
+        "realStructureCompatibilitySign": 1,
+        "realBilinearSymmetry": "quaternionic-hermitian",
+        "adjointSignByDegree": [
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "realSkewBladeCount": 8256,
+        "realLieAlgebra": "sp(64,0)",
+        "realLieAlgebraExpectedDimension": 8256,
+        "unitaryLieAlgebra": "u(128,0)",
+        "unitaryPhaseByDegree": [
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1",
+          "1",
+          "i",
+          "i",
+          "1"
+        ],
+        "unitaryRealPhaseBladeCount": 8256,
+        "unitaryImaginaryPhaseBladeCount": 8128,
+        "adjointMatchesNamedOperation": "reversal",
+        "exteriorToUnitaryEquivariantUnderBivectors": true,
+        "exteriorToUnitaryEquivariantUnderVectorTwistedConjugation": true
+      },
+      "formsAnticommute": false,
+      "closedPhasePatterns": [
+        {
+          "imaginaryDegreeClassesMod4": "{}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8127,
+          "tracelessTraceFormNegative": 8256,
+          "identification": "real span of blades (the real Clifford algebra under commutator)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,1}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 0,
+          "tracelessTraceFormNegative": 16383,
+          "identification": "anti-Hermitian elements of H_plus: u(128,0)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{0,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8192,
+          "tracelessTraceFormNegative": 8191,
+          "identification": "anti-Hermitian elements of H_minus: u(64,64)"
+        },
+        {
+          "imaginaryDegreeClassesMod4": "{1,3}",
+          "closedUnderCommutator": true,
+          "tracelessTraceFormPositive": 8255,
+          "tracelessTraceFormNegative": 8128,
+          "identification": "even blades real, odd blades times i (real form fixed by conjugation composed with the grade involution)"
+        }
+      ],
+      "closedPhasePatternCount": 4,
+      "directRealBilinear": {}
+    }
+  ],
+  "notes": [
+    "Proof (not only computation): the H-adjoint is an antilinear anti-involution of the complex Clifford algebra preserving the real span of blades and each form degree; every real blade is an eigenvector with eigenvalue \u002B-1; so u(H) = (real anti-self-adjoint blades) \u002B i (real self-adjoint blades). Multiplication by i commutes with the adjoint action of spin, and the blade basis identifies degree-k Clifford elements with k-forms equivariantly (Chevalley map). Hence the map is a real equivariant bijection.",
+    "Inference (not computed): the invariant Hermitian forms are the real span of H_minus and H_plus; all nonzero members have signature (64,64) and are conjugate to H_minus by the chiral phase rotation exp(i theta omega / 2), which commutes with spin. For forms strictly between the two endpoints the unitary algebra is not a sum of pure degree pieces (odd degree k mixes with 14-k).",
+    "Draft wording slip (inference): eq 3.26 is followed by \u0027the non-compact real group Spin(64,64) inside Cl_R(7,7)\u0027. The group inside R(128) with Lie algebra so(64,64) is the identity component of O(64,64); Spin(64,64) is its double cover and has no faithful 128-dimensional representation.",
+    "The underbrace identifications in eq 3.26 are checked by dimension only (4096 and 4032).",
+    "No physical claim is made or implied; this is algebra about the draft\u0027s own statements."
+  ],
+  "checks": [
+    {
+      "checkId": "cl-1-1:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 2x2 matrices, signature (1,1)"
+    },
+    {
+      "checkId": "cl-1-1:blade-generator-law",
+      "passed": true,
+      "detail": "8 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-1-1:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 3 non-empty I, tr(1)=2"
+    },
+    {
+      "checkId": "cl-1-1:blade-independence-hadamard",
+      "passed": true,
+      "detail": "2 flip masks x 2 blades each; 2 same-mask pairs have exactly orthogonal phase vectors, so the 4 blades are linearly independent and span all 2x2 matrices"
+    },
+    {
+      "checkId": "cl-1-1:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-1-1:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 0, J^2 = \u002B1; real algebra R(2); textbook R(2); representation literally real: True"
+    },
+    {
+      "checkId": "cl-1-1:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,3]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-1-1:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-1-1:h-minus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 2, degree 1) is Hermitian, H^2 = 1, tr H = 0, signature (1,1); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-1-1:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 4 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-1-1:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 3; dim sp(2,R) = 3; textbook sp(2,R)"
+    },
+    {
+      "checkId": "cl-1-1:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "3 real-phase and 1 i-phase blades are all H-anti-Hermitian (full matrices); total 4 = 2^2 = dim_R u(1,1); blades are C-independent so this is a real basis of u(1,1)"
+    },
+    {
+      "checkId": "cl-1-1:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "4 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-1-1:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-1-1:h-plus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 1, degree 1) is Hermitian, H^2 = 1, tr H = 0, signature (1,1); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-1-1:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 4 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-1-1:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is symmetric; H-skew real blades = 1; dim so(1,1) = 1; textbook so(1,1)"
+    },
+    {
+      "checkId": "cl-1-1:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "1 real-phase and 3 i-phase blades are all H-anti-Hermitian (full matrices); total 4 = 2^2 = dim_R u(1,1); blades are C-independent so this is a real basis of u(1,1)"
+    },
+    {
+      "checkId": "cl-1-1:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "4 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-1-1:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-1-1:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are odd blades (they exchange the two chirality halves) and they anticommute, so (a H_minus \u002B b H_plus)^2 = a^2\u002Bb^2 and every nonzero real combination is a balanced invariant Hermitian form"
+    },
+    {
+      "checkId": "cl-1-1:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 16 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-1-1:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B2,-1); i on {0} -\u003E trace-form signature on traceless part (\u002B2,-1); i on {1} -\u003E trace-form signature on traceless part (\u002B2,-1); i on {0,1} -\u003E trace-form signature on traceless part (\u002B2,-1)"
+    },
+    {
+      "checkId": "cl-1-1:direct-real-bilinear-bMinus",
+      "passed": true,
+      "detail": "real blade mask 2 (degree 1), e_a^T B = -B e_a, antisymmetric, B^2 = -1, skew blades 3, algebra sp(2,R); all 1 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-1-1:direct-real-bilinear-bPlus",
+      "passed": true,
+      "detail": "real blade mask 1 (degree 1), e_a^T B = \u002BB e_a, symmetric, B^2 = \u002B1, skew blades 1, algebra so(1,1); all 1 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-2-2:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 4x4 matrices, signature (2,2)"
+    },
+    {
+      "checkId": "cl-2-2:blade-generator-law",
+      "passed": true,
+      "detail": "64 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-2-2:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 15 non-empty I, tr(1)=4"
+    },
+    {
+      "checkId": "cl-2-2:blade-independence-hadamard",
+      "passed": true,
+      "detail": "4 flip masks x 4 blades each; 24 same-mask pairs have exactly orthogonal phase vectors, so the 16 blades are linearly independent and span all 4x4 matrices"
+    },
+    {
+      "checkId": "cl-2-2:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-2-2:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 0, J^2 = \u002B1; real algebra R(4); textbook R(4); representation literally real: True"
+    },
+    {
+      "checkId": "cl-2-2:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,15]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-2-2:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-2-2:h-minus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 3, degree 2) is Hermitian, H^2 = 1, tr H = 0, signature (2,2); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-2-2:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 16 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-2-2:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 10; dim sp(4,R) = 10; textbook sp(4,R)"
+    },
+    {
+      "checkId": "cl-2-2:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "10 real-phase and 6 i-phase blades are all H-anti-Hermitian (full matrices); total 16 = 4^2 = dim_R u(2,2); blades are C-independent so this is a real basis of u(2,2)"
+    },
+    {
+      "checkId": "cl-2-2:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "96 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-2-2:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-2-2:h-plus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 12, degree 2) is Hermitian, H^2 = 1, tr H = 0, signature (2,2); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-2-2:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 16 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-2-2:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 10; dim sp(4,R) = 10; textbook sp(4,R)"
+    },
+    {
+      "checkId": "cl-2-2:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "10 real-phase and 6 i-phase blades are all H-anti-Hermitian (full matrices); total 16 = 4^2 = dim_R u(2,2); blades are C-independent so this is a real basis of u(2,2)"
+    },
+    {
+      "checkId": "cl-2-2:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "96 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-2-2:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-2-2:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-2-2:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 256 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-2-2:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B9,-6); i on {0,1} -\u003E trace-form signature on traceless part (\u002B8,-7); i on {0,3} -\u003E trace-form signature on traceless part (\u002B8,-7); i on {1,3} -\u003E trace-form signature on traceless part (\u002B9,-6)"
+    },
+    {
+      "checkId": "cl-2-2:direct-real-bilinear-bMinus",
+      "passed": true,
+      "detail": "real blade mask 3 (degree 2), e_a^T B = -B e_a, antisymmetric, B^2 = -1, skew blades 10, algebra sp(4,R); all 6 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-2-2:direct-real-bilinear-bPlus",
+      "passed": true,
+      "detail": "real blade mask 12 (degree 2), e_a^T B = \u002BB e_a, antisymmetric, B^2 = -1, skew blades 10, algebra sp(4,R); all 6 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-3-3:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 8x8 matrices, signature (3,3)"
+    },
+    {
+      "checkId": "cl-3-3:blade-generator-law",
+      "passed": true,
+      "detail": "384 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-3-3:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 63 non-empty I, tr(1)=8"
+    },
+    {
+      "checkId": "cl-3-3:blade-independence-hadamard",
+      "passed": true,
+      "detail": "8 flip masks x 8 blades each; 224 same-mask pairs have exactly orthogonal phase vectors, so the 64 blades are linearly independent and span all 8x8 matrices"
+    },
+    {
+      "checkId": "cl-3-3:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-3-3:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 0, J^2 = \u002B1; real algebra R(8); textbook R(8); representation literally real: True"
+    },
+    {
+      "checkId": "cl-3-3:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,63]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-3-3:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-3-3:h-minus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 56, degree 3) is Hermitian, H^2 = 1, tr H = 0, signature (4,4); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-3-3:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 64 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-3-3:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is symmetric; H-skew real blades = 28; dim so(4,4) = 28; textbook so(4,4)"
+    },
+    {
+      "checkId": "cl-3-3:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "28 real-phase and 36 i-phase blades are all H-anti-Hermitian (full matrices); total 64 = 8^2 = dim_R u(4,4); blades are C-independent so this is a real basis of u(4,4)"
+    },
+    {
+      "checkId": "cl-3-3:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "960 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-3-3:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-3-3:h-plus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 7, degree 3) is Hermitian, H^2 = 1, tr H = 0, signature (4,4); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-3-3:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 64 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-3-3:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 36; dim sp(8,R) = 36; textbook sp(8,R)"
+    },
+    {
+      "checkId": "cl-3-3:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "36 real-phase and 28 i-phase blades are all H-anti-Hermitian (full matrices); total 64 = 8^2 = dim_R u(4,4); blades are C-independent so this is a real basis of u(4,4)"
+    },
+    {
+      "checkId": "cl-3-3:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "960 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-3-3:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-3-3:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are odd blades (they exchange the two chirality halves) and they anticommute, so (a H_minus \u002B b H_plus)^2 = a^2\u002Bb^2 and every nonzero real combination is a balanced invariant Hermitian form"
+    },
+    {
+      "checkId": "cl-3-3:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 4096 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-3-3:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B35,-28); i on {0,1} -\u003E trace-form signature on traceless part (\u002B32,-31); i on {0,3} -\u003E trace-form signature on traceless part (\u002B32,-31); i on {1,3} -\u003E trace-form signature on traceless part (\u002B35,-28)"
+    },
+    {
+      "checkId": "cl-3-3:direct-real-bilinear-bMinus",
+      "passed": true,
+      "detail": "real blade mask 56 (degree 3), e_a^T B = -B e_a, symmetric, B^2 = \u002B1, skew blades 28, algebra so(4,4); all 15 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-3-3:direct-real-bilinear-bPlus",
+      "passed": true,
+      "detail": "real blade mask 7 (degree 3), e_a^T B = \u002BB e_a, antisymmetric, B^2 = -1, skew blades 36, algebra sp(8,R); all 15 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-2-0:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 2x2 matrices, signature (2,0)"
+    },
+    {
+      "checkId": "cl-2-0:blade-generator-law",
+      "passed": true,
+      "detail": "8 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-2-0:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 3 non-empty I, tr(1)=2"
+    },
+    {
+      "checkId": "cl-2-0:blade-independence-hadamard",
+      "passed": true,
+      "detail": "2 flip masks x 2 blades each; 2 same-mask pairs have exactly orthogonal phase vectors, so the 4 blades are linearly independent and span all 2x2 matrices"
+    },
+    {
+      "checkId": "cl-2-0:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-2-0:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 1, J^2 = \u002B1; real algebra R(2); textbook R(2); representation literally real: False"
+    },
+    {
+      "checkId": "cl-2-0:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,3]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-2-0:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-2-0:h-minus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 3, degree 2) is Hermitian, H^2 = 1, tr H = 0, signature (1,1); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-2-0:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 4 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-2-0:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 3; dim sp(2,R) = 3; textbook sp(2,R)"
+    },
+    {
+      "checkId": "cl-2-0:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "3 real-phase and 1 i-phase blades are all H-anti-Hermitian (full matrices); total 4 = 2^2 = dim_R u(1,1); blades are C-independent so this is a real basis of u(1,1)"
+    },
+    {
+      "checkId": "cl-2-0:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "4 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-2-0:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-2-0:h-plus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 0, degree 0) is Hermitian, H^2 = 1, tr H = 2, signature (2,0); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-2-0:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 4 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-2-0:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is symmetric; H-skew real blades = 1; dim so(2,0) = 1; textbook so(2,0)"
+    },
+    {
+      "checkId": "cl-2-0:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "1 real-phase and 3 i-phase blades are all H-anti-Hermitian (full matrices); total 4 = 2^2 = dim_R u(2,0); blades are C-independent so this is a real basis of u(2,0)"
+    },
+    {
+      "checkId": "cl-2-0:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "4 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-2-0:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-2-0:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-2-0:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 16 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-2-0:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B2,-1); i on {0} -\u003E trace-form signature on traceless part (\u002B2,-1); i on {1} -\u003E trace-form signature on traceless part (\u002B0,-3); i on {0,1} -\u003E trace-form signature on traceless part (\u002B0,-3)"
+    },
+    {
+      "checkId": "cl-0-2:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 2x2 matrices, signature (0,2)"
+    },
+    {
+      "checkId": "cl-0-2:blade-generator-law",
+      "passed": true,
+      "detail": "8 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-0-2:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 3 non-empty I, tr(1)=2"
+    },
+    {
+      "checkId": "cl-0-2:blade-independence-hadamard",
+      "passed": true,
+      "detail": "2 flip masks x 2 blades each; 2 same-mask pairs have exactly orthogonal phase vectors, so the 4 blades are linearly independent and span all 2x2 matrices"
+    },
+    {
+      "checkId": "cl-0-2:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-0-2:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 2, J^2 = -1; real algebra H(1); textbook H(1); representation literally real: False"
+    },
+    {
+      "checkId": "cl-0-2:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,3]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-0-2:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-0-2:h-minus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 0, degree 0) is Hermitian, H^2 = 1, tr H = 2, signature (2,0); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-0-2:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 4 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-0-2:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is quaternionic-hermitian; H-skew real blades = 3; dim sp(1,0) = 3; textbook sp(1,0)"
+    },
+    {
+      "checkId": "cl-0-2:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "3 real-phase and 1 i-phase blades are all H-anti-Hermitian (full matrices); total 4 = 2^2 = dim_R u(2,0); blades are C-independent so this is a real basis of u(2,0)"
+    },
+    {
+      "checkId": "cl-0-2:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "4 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-0-2:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-0-2:h-plus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 3, degree 2) is Hermitian, H^2 = 1, tr H = 0, signature (1,1); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-0-2:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 4 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-0-2:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is quaternionic-skew-hermitian; H-skew real blades = 1; dim so*(2) = 1; textbook so*(2)"
+    },
+    {
+      "checkId": "cl-0-2:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "1 real-phase and 3 i-phase blades are all H-anti-Hermitian (full matrices); total 4 = 2^2 = dim_R u(1,1); blades are C-independent so this is a real basis of u(1,1)"
+    },
+    {
+      "checkId": "cl-0-2:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "4 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-0-2:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-0-2:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-0-2:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 16 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-0-2:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B0,-3); i on {0} -\u003E trace-form signature on traceless part (\u002B0,-3); i on {1} -\u003E trace-form signature on traceless part (\u002B2,-1); i on {0,1} -\u003E trace-form signature on traceless part (\u002B2,-1)"
+    },
+    {
+      "checkId": "cl-0-6:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 8x8 matrices, signature (0,6)"
+    },
+    {
+      "checkId": "cl-0-6:blade-generator-law",
+      "passed": true,
+      "detail": "384 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-0-6:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 63 non-empty I, tr(1)=8"
+    },
+    {
+      "checkId": "cl-0-6:blade-independence-hadamard",
+      "passed": true,
+      "detail": "8 flip masks x 8 blades each; 224 same-mask pairs have exactly orthogonal phase vectors, so the 64 blades are linearly independent and span all 8x8 matrices"
+    },
+    {
+      "checkId": "cl-0-6:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-0-6:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 42, J^2 = \u002B1; real algebra R(8); textbook R(8); representation literally real: False"
+    },
+    {
+      "checkId": "cl-0-6:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,63]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-0-6:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-0-6:h-minus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 0, degree 0) is Hermitian, H^2 = 1, tr H = 8, signature (8,0); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-0-6:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 64 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-0-6:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is symmetric; H-skew real blades = 28; dim so(8,0) = 28; textbook so(8,0)"
+    },
+    {
+      "checkId": "cl-0-6:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "28 real-phase and 36 i-phase blades are all H-anti-Hermitian (full matrices); total 64 = 8^2 = dim_R u(8,0); blades are C-independent so this is a real basis of u(8,0)"
+    },
+    {
+      "checkId": "cl-0-6:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "960 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-0-6:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-0-6:h-plus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 63, degree 6) is Hermitian, H^2 = 1, tr H = 0, signature (4,4); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-0-6:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 64 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-0-6:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 36; dim sp(8,R) = 36; textbook sp(8,R)"
+    },
+    {
+      "checkId": "cl-0-6:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "36 real-phase and 28 i-phase blades are all H-anti-Hermitian (full matrices); total 64 = 8^2 = dim_R u(4,4); blades are C-independent so this is a real basis of u(4,4)"
+    },
+    {
+      "checkId": "cl-0-6:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "960 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-0-6:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-0-6:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-0-6:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 4096 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-0-6:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B35,-28); i on {0,1} -\u003E trace-form signature on traceless part (\u002B32,-31); i on {0,3} -\u003E trace-form signature on traceless part (\u002B0,-63); i on {1,3} -\u003E trace-form signature on traceless part (\u002B27,-36)"
+    },
+    {
+      "checkId": "cl-6-0:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 8x8 matrices, signature (6,0)"
+    },
+    {
+      "checkId": "cl-6-0:blade-generator-law",
+      "passed": true,
+      "detail": "384 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-6-0:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 63 non-empty I, tr(1)=8"
+    },
+    {
+      "checkId": "cl-6-0:blade-independence-hadamard",
+      "passed": true,
+      "detail": "8 flip masks x 8 blades each; 224 same-mask pairs have exactly orthogonal phase vectors, so the 64 blades are linearly independent and span all 8x8 matrices"
+    },
+    {
+      "checkId": "cl-6-0:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-6-0:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 21, J^2 = -1; real algebra H(4); textbook H(4); representation literally real: False"
+    },
+    {
+      "checkId": "cl-6-0:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,63]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-6-0:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-6-0:h-minus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 63, degree 6) is Hermitian, H^2 = 1, tr H = 0, signature (4,4); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-6-0:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 64 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-6-0:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is quaternionic-skew-hermitian; H-skew real blades = 28; dim so*(8) = 28; textbook so*(8)"
+    },
+    {
+      "checkId": "cl-6-0:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "28 real-phase and 36 i-phase blades are all H-anti-Hermitian (full matrices); total 64 = 8^2 = dim_R u(4,4); blades are C-independent so this is a real basis of u(4,4)"
+    },
+    {
+      "checkId": "cl-6-0:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "960 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-6-0:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-6-0:h-plus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 0, degree 0) is Hermitian, H^2 = 1, tr H = 8, signature (8,0); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-6-0:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 64 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-6-0:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is quaternionic-hermitian; H-skew real blades = 36; dim sp(4,0) = 36; textbook sp(4,0)"
+    },
+    {
+      "checkId": "cl-6-0:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "36 real-phase and 28 i-phase blades are all H-anti-Hermitian (full matrices); total 64 = 8^2 = dim_R u(8,0); blades are C-independent so this is a real basis of u(8,0)"
+    },
+    {
+      "checkId": "cl-6-0:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "960 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-6-0:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-6-0:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-6-0:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 4096 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-6-0:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B27,-36); i on {0,1} -\u003E trace-form signature on traceless part (\u002B0,-63); i on {0,3} -\u003E trace-form signature on traceless part (\u002B32,-31); i on {1,3} -\u003E trace-form signature on traceless part (\u002B35,-28)"
+    },
+    {
+      "checkId": "cl-7-7:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 128x128 matrices, signature (7,7)"
+    },
+    {
+      "checkId": "cl-7-7:blade-generator-law",
+      "passed": true,
+      "detail": "229376 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-7-7:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 16383 non-empty I, tr(1)=128"
+    },
+    {
+      "checkId": "cl-7-7:blade-independence-hadamard",
+      "passed": true,
+      "detail": "128 flip masks x 128 blades each; 1040384 same-mask pairs have exactly orthogonal phase vectors, so the 16384 blades are linearly independent and span all 128x128 matrices"
+    },
+    {
+      "checkId": "cl-7-7:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-7-7:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 0, J^2 = \u002B1; real algebra R(128); textbook R(128); representation literally real: True"
+    },
+    {
+      "checkId": "cl-7-7:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,16383]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-7-7:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-7-7:h-minus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 16256, degree 7) is Hermitian, H^2 = 1, tr H = 0, signature (64,64); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-7-7:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 16384 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-7-7:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is symmetric; H-skew real blades = 8128; dim so(64,64) = 8128; textbook so(64,64)"
+    },
+    {
+      "checkId": "cl-7-7:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "8128 real-phase and 8256 i-phase blades are all H-anti-Hermitian (full matrices); total 16384 = 128^2 = dim_R u(64,64); blades are C-independent so this is a real basis of u(64,64)"
+    },
+    {
+      "checkId": "cl-7-7:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "1490944 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-7-7:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-7-7:h-plus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 127, degree 7) is Hermitian, H^2 = 1, tr H = 0, signature (64,64); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-7-7:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 16384 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-7-7:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 8256; dim sp(128,R) = 8256; textbook sp(128,R)"
+    },
+    {
+      "checkId": "cl-7-7:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "8256 real-phase and 8128 i-phase blades are all H-anti-Hermitian (full matrices); total 16384 = 128^2 = dim_R u(64,64); blades are C-independent so this is a real basis of u(64,64)"
+    },
+    {
+      "checkId": "cl-7-7:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "1490944 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-7-7:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-7-7:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are odd blades (they exchange the two chirality halves) and they anticommute, so (a H_minus \u002B b H_plus)^2 = a^2\u002Bb^2 and every nonzero real combination is a balanced invariant Hermitian form"
+    },
+    {
+      "checkId": "cl-7-7:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 268435456 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-7-7:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B8255,-8128); i on {0,1} -\u003E trace-form signature on traceless part (\u002B8192,-8191); i on {0,3} -\u003E trace-form signature on traceless part (\u002B8192,-8191); i on {1,3} -\u003E trace-form signature on traceless part (\u002B8255,-8128)"
+    },
+    {
+      "checkId": "cl-7-7:direct-real-bilinear-bMinus",
+      "passed": true,
+      "detail": "real blade mask 16256 (degree 7), e_a^T B = -B e_a, symmetric, B^2 = \u002B1, skew blades 8128, algebra so(64,64); all 91 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-7-7:direct-real-bilinear-bPlus",
+      "passed": true,
+      "detail": "real blade mask 127 (degree 7), e_a^T B = \u002BB e_a, antisymmetric, B^2 = -1, skew blades 8256, algebra sp(128,R); all 91 bivectors B-skew; agrees with Hermitian-route result: True"
+    },
+    {
+      "checkId": "cl-0-14:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 128x128 matrices, signature (0,14)"
+    },
+    {
+      "checkId": "cl-0-14:blade-generator-law",
+      "passed": true,
+      "detail": "229376 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-0-14:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 16383 non-empty I, tr(1)=128"
+    },
+    {
+      "checkId": "cl-0-14:blade-independence-hadamard",
+      "passed": true,
+      "detail": "128 flip masks x 128 blades each; 1040384 same-mask pairs have exactly orthogonal phase vectors, so the 16384 blades are linearly independent and span all 128x128 matrices"
+    },
+    {
+      "checkId": "cl-0-14:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-0-14:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 10922, J^2 = \u002B1; real algebra R(128); textbook R(128); representation literally real: False"
+    },
+    {
+      "checkId": "cl-0-14:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,16383]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-0-14:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-0-14:h-minus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 0, degree 0) is Hermitian, H^2 = 1, tr H = 128, signature (128,0); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-0-14:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 16384 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-0-14:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is symmetric; H-skew real blades = 8128; dim so(128,0) = 8128; textbook so(128,0)"
+    },
+    {
+      "checkId": "cl-0-14:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "8128 real-phase and 8256 i-phase blades are all H-anti-Hermitian (full matrices); total 16384 = 128^2 = dim_R u(128,0); blades are C-independent so this is a real basis of u(128,0)"
+    },
+    {
+      "checkId": "cl-0-14:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "1490944 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-0-14:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-0-14:h-plus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 16383, degree 14) is Hermitian, H^2 = 1, tr H = 0, signature (64,64); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-0-14:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 16384 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-0-14:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is antisymmetric; H-skew real blades = 8256; dim sp(128,R) = 8256; textbook sp(128,R)"
+    },
+    {
+      "checkId": "cl-0-14:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "8256 real-phase and 8128 i-phase blades are all H-anti-Hermitian (full matrices); total 16384 = 128^2 = dim_R u(64,64); blades are C-independent so this is a real basis of u(64,64)"
+    },
+    {
+      "checkId": "cl-0-14:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "1490944 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-0-14:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-0-14:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-0-14:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 268435456 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-0-14:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B8255,-8128); i on {0,1} -\u003E trace-form signature on traceless part (\u002B8192,-8191); i on {0,3} -\u003E trace-form signature on traceless part (\u002B0,-16383); i on {1,3} -\u003E trace-form signature on traceless part (\u002B8127,-8256)"
+    },
+    {
+      "checkId": "cl-14-0:clifford-relations",
+      "passed": true,
+      "detail": "e_a e_b \u002B e_b e_a = 2 eta_ab on full 128x128 matrices, signature (14,0)"
+    },
+    {
+      "checkId": "cl-14-0:blade-generator-law",
+      "passed": true,
+      "detail": "229376 blade*generator products equal the predicted signed blade (full matrices)"
+    },
+    {
+      "checkId": "cl-14-0:blade-traces",
+      "passed": true,
+      "detail": "tr(e_I)=0 for all 16383 non-empty I, tr(1)=128"
+    },
+    {
+      "checkId": "cl-14-0:blade-independence-hadamard",
+      "passed": true,
+      "detail": "128 flip masks x 128 blades each; 1040384 same-mask pairs have exactly orthogonal phase vectors, so the 16384 blades are linearly independent and span all 128x128 matrices"
+    },
+    {
+      "checkId": "cl-14-0:commutation-pattern-bijection",
+      "passed": true,
+      "detail": "every blade commutes or anticommutes with each generator, and each of the 2^n sign patterns is realized by exactly one blade"
+    },
+    {
+      "checkId": "cl-14-0:real-structure-type",
+      "passed": true,
+      "detail": "antilinear commuting structure J = C*conj with C = blade mask 5461, J^2 = -1; real algebra H(64); textbook H(64); representation literally real: False"
+    },
+    {
+      "checkId": "cl-14-0:spin-commutant",
+      "passed": true,
+      "detail": "blades commuting with all bivectors: masks [0,16383]; conjugation by a bivector sends each blade to \u002B-itself, so the commutant of spin in the matrix algebra is span{1, omega}"
+    },
+    {
+      "checkId": "cl-14-0:generator-hermiticity",
+      "passed": true,
+      "detail": "positive generators are Hermitian, negative generators anti-Hermitian (unitary representation)"
+    },
+    {
+      "checkId": "cl-14-0:h-minus-form",
+      "passed": true,
+      "detail": "H = i^1 * blade(mask 16383, degree 14) is Hermitian, H^2 = 1, tr H = 0, signature (64,64); e_a^dagger H = -H e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-14-0:h-minus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027canonical automorphism composed with reversal\u0027 of e_I on all 16384 blades; sign depends only on degree k and equals (-1)^(k(k\u002B1)/2)"
+    },
+    {
+      "checkId": "cl-14-0:h-minus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = -conj(H): form on the real algebra\u0027s module is quaternionic-skew-hermitian; H-skew real blades = 8128; dim so*(128) = 8128; textbook so*(128)"
+    },
+    {
+      "checkId": "cl-14-0:h-minus-unitary-basis",
+      "passed": true,
+      "detail": "8128 real-phase and 8256 i-phase blades are all H-anti-Hermitian (full matrices); total 16384 = 128^2 = dim_R u(64,64); blades are C-independent so this is a real basis of u(64,64)"
+    },
+    {
+      "checkId": "cl-14-0:h-minus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "1490944 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-14-0:h-minus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-14-0:h-plus-form",
+      "passed": true,
+      "detail": "H = i^0 * blade(mask 0, degree 0) is Hermitian, H^2 = 1, tr H = 128, signature (128,0); e_a^dagger H = \u002BH e_a for all generators; all bivectors H-anti-Hermitian; unique blade with this pattern"
+    },
+    {
+      "checkId": "cl-14-0:h-plus-degree-table",
+      "passed": true,
+      "detail": "H-adjoint of e_I equals the literal \u0027reversal\u0027 of e_I on all 16384 blades; sign depends only on degree k and equals (-1)^(k(k-1)/2)"
+    },
+    {
+      "checkId": "cl-14-0:h-plus-real-lie-algebra",
+      "passed": true,
+      "detail": "real structure compatibility C^dagger H C = \u002Bconj(H): form on the real algebra\u0027s module is quaternionic-hermitian; H-skew real blades = 8256; dim sp(64,0) = 8256; textbook sp(64,0)"
+    },
+    {
+      "checkId": "cl-14-0:h-plus-unitary-basis",
+      "passed": true,
+      "detail": "8256 real-phase and 8128 i-phase blades are all H-anti-Hermitian (full matrices); total 16384 = 128^2 = dim_R u(128,0); blades are C-independent so this is a real basis of u(128,0)"
+    },
+    {
+      "checkId": "cl-14-0:h-plus-exterior-equivariance-bivectors",
+      "passed": true,
+      "detail": "1490944 (bivector, blade) pairs: (1/2)[e_a e_b, phase(k) e_I] equals phase(k) times the image of the exterior-algebra derivation M_ab(e_I), with M_ab e_c = eta_bc e_a - eta_ac e_b; the action preserves degree and phase(k) depends only on degree"
+    },
+    {
+      "checkId": "cl-14-0:h-plus-exterior-equivariance-vectors",
+      "passed": true,
+      "detail": "e_c X e_c^-1 on blades equals the exterior power of minus the reflection in e_c; products of such conjugations give all of Pin, so the map is equivariant for every component of the spin group, not only the identity component"
+    },
+    {
+      "checkId": "cl-14-0:forms-related-by-omega",
+      "passed": true,
+      "detail": "H_plus is a unit multiple of H_minus*omega; both are even blades (they preserve each chirality half) and they commute, so real combinations restrict independently to the two halves and their signature depends on the combination"
+    },
+    {
+      "checkId": "cl-14-0:pairwise-commutation-consistency",
+      "passed": true,
+      "detail": "all 268435456 ordered blade pairs commute or anticommute, agree with the generator-level commutation law, and their product is a real multiple of e_(I xor J)"
+    },
+    {
+      "checkId": "cl-14-0:phase-pattern-closure",
+      "passed": true,
+      "detail": "of the period-4 assignments degree -\u003E {1,i}, exactly these close under the commutator: i on {} -\u003E trace-form signature on traceless part (\u002B8127,-8256); i on {0,1} -\u003E trace-form signature on traceless part (\u002B0,-16383); i on {0,3} -\u003E trace-form signature on traceless part (\u002B8192,-8191); i on {1,3} -\u003E trace-form signature on traceless part (\u002B8255,-8128)"
+    },
+    {
+      "checkId": "draft:eq-3.18-real-matrix-algebra",
+      "passed": true,
+      "detail": "the 16384 blades of the explicit real 128x128 representation of signature (7,7) are linearly independent (two independent exact arguments), so the real Clifford algebra is all of R(128); draft eq 3.18 holds"
+    },
+    {
+      "checkId": "draft:eq-3.26-degree-pattern",
+      "passed": true,
+      "detail": "computed so(64,64) (real blades skew for the symmetric invariant form) = degrees 1,2,5,6,9,10,13,14 = draft\u0027s list; all 15 degrees agree"
+    },
+    {
+      "checkId": "draft:eq-3.26-dimension",
+      "passed": true,
+      "detail": "draft degrees sum to 8128; computed 8128; dim so(64,64) = 8128; invariant symmetric form has signature (64,64)"
+    },
+    {
+      "checkId": "draft:eq-3.26-underbrace-dimensions",
+      "passed": true,
+      "detail": "even part (degrees 2,6,10,14) has dim 4096 = 64^2 (draft: S_L tensor S_L^*); odd part (1,5,9,13) has dim 4032 = 2*C(64,2) (draft: Lambda^2 S_L \u002B Lambda^2 S_R); dimension agreement only"
+    },
+    {
+      "checkId": "draft:eq-3.27-coverage",
+      "passed": true,
+      "detail": "the four sums with upper limits 3,3,3,2 cover each degree 0..14 exactly once; total 16384 = 128^2 = dim u(64,64)"
+    },
+    {
+      "checkId": "draft:eq-3.27-factor-pattern",
+      "passed": true,
+      "detail": "computed u(64,64) for the Hermitian form whose adjoint is \u0027canonical automorphism composed with reversal\u0027 = real degrees 1,2 mod 4 plus i times degrees 0,3 mod 4 = draft eq 3.27; all 15 degrees agree"
+    },
+    {
+      "checkId": "draft:eq-3.27-alternative-reading-recorded",
+      "passed": true,
+      "detail": "if \u0027adjoint\u0027 were read as reversal alone, the unitary algebra is the other u(64,64) (real degrees 2,3 mod 4); draft eq 3.27 would then be wrong at degrees [1,3,5,7,9,11,13]; the draft\u0027s own words select the first reading"
+    },
+    {
+      "checkId": "draft:eq-3.21-bivectors",
+      "passed": true,
+      "detail": "degree-2 blades close under the commutator; 91 = dim so(7,7)"
+    },
+    {
+      "checkId": "draft:eq-3.22-even-part",
+      "passed": true,
+      "detail": "degrees 2,6,10,14 close under the commutator; 4096 = dim gl(64,R); they are the even elements of both so(64,64) and sp(128,R)"
+    },
+    {
+      "checkId": "draft:eq-3.26-closed",
+      "passed": true,
+      "detail": "the draft\u0027s eq 3.26 degree set closes under the commutator"
+    },
+    {
+      "checkId": "control:non-algebra-degree-set",
+      "passed": true,
+      "detail": "negative control: degrees {1,3} do not close under the commutator"
+    },
+    {
+      "checkId": "draft:eq-3.24-weyl-halves-null",
+      "passed": true,
+      "detail": "both invariant bilinear forms are odd blades (degrees 7, 7) so they pair opposite chiralities and each Weyl half is null; exactly one (up to scale) is symmetric, matching the draft\u0027s split metric 3.24"
+    },
+    {
+      "checkId": "target:u6464-not-inside-real-algebra",
+      "passed": true,
+      "detail": "tr(XY) on traceless parts: real algebra (\u002B8255,-8128) = sl(128,R); draft\u0027s algebra (\u002B8192,-8191) = su(64,64); a 16384-dim real subalgebra of R(128) is R(128) itself, whose derived algebra has a different Killing signature, so u(64,64) is not a subalgebra of the real Clifford algebra; it lives only in the complexification"
+    },
+    {
+      "checkId": "target:grade-twisted-real-form",
+      "passed": true,
+      "detail": "the fourth closed pattern (i on odd degrees) has trace-form signature (\u002B8255,-8128), the same as gl(128,R)"
+    },
+    {
+      "checkId": "objection:real-equivariant-bijection-7-7",
+      "passed": true,
+      "detail": "e_I (as a k-form) -\u003E phase(k) e_I is a real-linear bijection from the real exterior algebra of R^(7,7) (dim 16384) onto u(64,64) (dim 16384), exactly equivariant for so(7,7) and for vector conjugations; no complexification of the exterior algebra is used"
+    },
+    {
+      "checkId": "objection:real-equivariant-bijection-definite",
+      "passed": true,
+      "detail": "the same map is an exact equivariant real-linear bijection from the real exterior algebra of R^14 onto u(128) in both definite sign conventions (0,14) and (14,0)"
+    },
+    {
+      "checkId": "objection:not-a-lie-algebra-isomorphism",
+      "passed": true,
+      "detail": "what does fail in every signature: the bijection is not a Lie-algebra (or associative-algebra) map onto the real Clifford algebra. Definite case: su(128) trace form (\u002B0,-16383) versus sl(128,R) (\u002B8255,-8128); split case: see target:u6464-not-inside-real-algebra"
+    },
+    {
+      "checkId": "objection:real-clifford-algebra-identification",
+      "passed": true,
+      "detail": "the objection\u0027s parenthesis \u0027real Clifford algebra in dimension 14 is the 128x128 real matrices\u0027 holds for signatures (7,7) and (0,14) and fails for (14,0), where it is H(64)"
+    },
+    {
+      "checkId": "objection:unitary-adjoint-does-not-preserve-degree",
+      "passed": true,
+      "detail": "T = mask 131 (degree 3, e_T^2 = \u002B1, i e_T in u(64,64)); U = exp(i pi/4 e_T) is in U(64,64) and U e_2 U^-1 = i e_T e_2, a degree-4 generator: the full unitary adjoint action moves the degree-1 image into the degree-4 image, so the identification with forms is equivariant for the spin group only"
+    }
+  ],
+  "checkCount": 257,
+  "passedCheckCount": 257,
+  "promotedPhysicalMassClaimCount": 0
+}

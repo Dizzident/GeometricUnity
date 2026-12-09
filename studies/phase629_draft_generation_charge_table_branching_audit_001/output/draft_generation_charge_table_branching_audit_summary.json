@@ -1,0 +1,1259 @@
+{
+  "phaseId": "phase629-draft-generation-charge-table-branching-audit",
+  "generatedAt": "2026-12-09T18:56:38.5282907\u002B00:00",
+  "terminalStatus": "draft-charge-tables-reproduced-by-exact-branching-under-sum-reading-imposter-labelling-not-a-single-family-chirality-vector-like-only-in-full-dirac-content",
+  "promotedPhysicalMassClaimCount": 0,
+  "rowMatchCountPrimaryReading": 23,
+  "rowCount": 23,
+  "starReadings": [
+    {
+      "reading": "A-sum-printed-multiplicities-star-ignored",
+      "totalDimension": 144,
+      "multiplicityRowMatches": 23,
+      "equalsComputed144": true
+    },
+    {
+      "reading": "B-each-starred-line-is-one-copy",
+      "totalDimension": 138,
+      "multiplicityRowMatches": 22,
+      "equalsComputed144": false
+    },
+    {
+      "reading": "C-repeated-row-number-is-duplicate-print-take-max",
+      "totalDimension": 136,
+      "multiplicityRowMatches": 21,
+      "equalsComputed144": false
+    },
+    {
+      "reading": "D-first-printed-line-only",
+      "totalDimension": 130,
+      "multiplicityRowMatches": 21,
+      "equalsComputed144": false
+    }
+  ],
+  "rowComparisons": [
+    {
+      "draftRowNumber": 1,
+      "draftStructure": "[8 x 2] n=-3 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 2,
+      "draftStructure": "[8 x 1] n=0 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 3,
+      "draftStructure": "[8 x 1] n=6 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 4,
+      "draftStructure": "[6 x 1] n=-4 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 5,
+      "draftStructure": "[6 x 1] n=2 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 6,
+      "draftStructure": "[6bar x 2] n=1 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 7,
+      "draftStructure": "[3 x 2] n=-5 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 8,
+      "draftStructure": "[3 x 2] n=7 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 9,
+      "draftStructure": "[3 x 1] n=-8 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 10,
+      "draftStructure": "[3 x 1] n=-2 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 11,
+      "draftStructure": "[3bar x 3] n=-4 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 12,
+      "draftStructure": "[3bar x 3] n=2 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 13,
+      "draftStructure": "[3bar x 2] n=5 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 14,
+      "draftStructure": "[1 x 3] n=0 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 15,
+      "draftStructure": "[1 x 3] n=6 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 16,
+      "draftStructure": "[1 x 2] n=-9 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 17,
+      "draftStructure": "[1 x 2] n=3 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "none (unlabelled / exotic row)",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 18,
+      "draftStructure": "[3bar x 1] n=2 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "2"
+      ],
+      "computedMultiplicity": 2,
+      "draftGenerationLabel": "Imposter Anti-Quarks",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 19,
+      "draftStructure": "[3bar x 1] n=-4 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "2"
+      ],
+      "computedMultiplicity": 2,
+      "draftGenerationLabel": "Imposter Anti-Quarks",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 20,
+      "draftStructure": "[3 x 2] n=1 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "*1",
+        "*2"
+      ],
+      "computedMultiplicity": 3,
+      "draftGenerationLabel": "Imposter Quarks [only on some printed lines]",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 21,
+      "draftStructure": "[1 x 2] n=-3 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "*1",
+        "*1"
+      ],
+      "computedMultiplicity": 2,
+      "draftGenerationLabel": "Imposter Leptons [only on some printed lines]",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 22,
+      "draftStructure": "[1 x 1] n=6 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "Imposter Anti-Electron",
+      "matchPrimaryReading": true
+    },
+    {
+      "draftRowNumber": 23,
+      "draftStructure": "[1 x 1] n=0 (left-handed)",
+      "draftPrintedMultiplicities": [
+        "1"
+      ],
+      "computedMultiplicity": 1,
+      "draftGenerationLabel": "Imposter Anti-Neutrino",
+      "matchPrimaryReading": true
+    }
+  ],
+  "claimVerdicts": {
+    "i": {
+      "nuSectorIsExactlyOneFamilyWithRightHandedNeutrino": true,
+      "gammaTraceSectorIsExactlyOneFamily": true,
+      "gammaTraceSameChiralityAsNuUnderPairingP1": true,
+      "gammaTraceMirrorOfNuUnderPairingP2": true,
+      "statement": "Both sectors are exactly one family. Whether they are same-chirality or mirror is fixed entirely by which chiral half-spinor zeta is valued in; the draft\u0027s text after eq. 12.22 selects P1 (same chirality), and only P1 reproduces the second and third tables."
+    },
+    "ii": {
+      "eq1222ImposterPieceIsFamilyIdenticalToNu": true,
+      "spinThreeHalvesPieceIsConjugateFamily": true,
+      "spinThreeHalvesPieceEqualsFamilyWithSu2FactorsExchanged": true,
+      "completeFamilySetsInside144": 1,
+      "completeConjugateFamilySetsInside144": 0,
+      "labelledImposterLinesFormOneFamily": false,
+      "labelledImposterLines": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 2,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 2,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 2,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 1,
+          "n": 0,
+          "multiplicity": 1,
+          "dimEach": 1
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 1
+        }
+      ],
+      "labelledImposterExcessOverOneFamily": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 3
+        }
+      ],
+      "statement": "Two different objects are called \u0027imposter\u0027 in the draft. Eq. 12.22 labels the spin-1/2 S(TX)xS(N) term (64 = one family, indistinguishable from nu by Lorentz x SM labels). The third table labels lines of the 144. The spin-3/2 piece is the conjugate family (second table); \u0027reversed weak isospin\u0027 is exact."
+    },
+    "iii": {
+      "exoticNonFamilyTypesMatchDraft": true,
+      "exoticNonFamilyMultiplets": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 16
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 1,
+          "n": 0,
+          "multiplicity": 1,
+          "dimEach": 8
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 8
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6bar",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 1,
+          "dimEach": 12
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 2,
+          "n": 5,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": -5,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 7,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -8,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -2,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 3,
+          "n": 0,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 3,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -9,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": 3,
+          "multiplicity": 1,
+          "dimEach": 2
+        }
+      ],
+      "remainderAfterOneFamilySet": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 16
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 1,
+          "n": 0,
+          "multiplicity": 1,
+          "dimEach": 8
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 8
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6bar",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 1,
+          "dimEach": 12
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 2,
+          "n": 5,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": -5,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 2,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 7,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -8,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -2,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 3,
+          "n": 0,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 3,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -9,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": 3,
+          "multiplicity": 1,
+          "dimEach": 2
+        }
+      ]
+    },
+    "iv": {
+      "fullDiracContentVectorLike": true,
+      "oneChiralHalfSpinHalfNetIndex": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 16
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 8
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6bar",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 1,
+          "dimEach": 12
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 6,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 7,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 5,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 4,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -8,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 3,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -9,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 4,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 4,
+          "dimEach": 1
+        }
+      ],
+      "oneChiralHalfSpinThreeHalvesNetIndex": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 2,
+          "n": -1,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -2,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": 4,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": 3,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 1,
+          "n": -6,
+          "multiplicity": 1,
+          "dimEach": 1
+        }
+      ],
+      "netIndexOf144Alone": [
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 16
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "8",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 8
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6bar",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 1,
+          "dimEach": 12
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "6",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": -4,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 3,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 9
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 1,
+          "multiplicity": 3,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 2,
+          "n": 7,
+          "multiplicity": 1,
+          "dimEach": 6
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": -4,
+          "multiplicity": 2,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3bar",
+          "weakDim": 1,
+          "n": 2,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "3",
+          "weakDim": 1,
+          "n": -8,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 3,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 3
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -9,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 2,
+          "n": -3,
+          "multiplicity": 1,
+          "dimEach": 2
+        },
+        {
+          "lorentz": "(0,0)",
+          "colour": "1",
+          "weakDim": 1,
+          "n": 6,
+          "multiplicity": 1,
+          "dimEach": 1
+        }
+      ],
+      "statement": "Established: with nu and zeta valued in full (S\u002B \u002B S-) spinors the Lorentz x SM content is exactly vector-like. Established: one chiral half (P1) is chiral, with non-uniform net index across family members. Not established: any dynamical decoupling of the halves; no operator, action or mass term is examined here."
+    }
+  },
+  "checks": [
+    {
+      "checkId": "clifford-trace-rank-4x2-\u003E2-parity0",
+      "kind": "control",
+      "passed": true,
+      "detail": "exact integer rank 2 of the 2x8 Clifford contraction (expected 2); weight-preserving=True; so the kernel has dimension 6 and its weights are the multiset difference"
+    },
+    {
+      "checkId": "clifford-trace-rank-4x2-\u003E2-parity1",
+      "kind": "control",
+      "passed": true,
+      "detail": "exact integer rank 2 of the 2x8 Clifford contraction (expected 2); weight-preserving=True; so the kernel has dimension 6 and its weights are the multiset difference"
+    },
+    {
+      "checkId": "clifford-trace-rank-10x16-\u003E16-parity0",
+      "kind": "control",
+      "passed": true,
+      "detail": "exact integer rank 16 of the 16x160 Clifford contraction (expected 16); weight-preserving=True; so the kernel has dimension 144 and its weights are the multiset difference"
+    },
+    {
+      "checkId": "clifford-trace-rank-10x16-\u003E16-parity1",
+      "kind": "control",
+      "passed": true,
+      "detail": "exact integer rank 16 of the 16x160 Clifford contraction (expected 16); weight-preserving=True; so the kernel has dimension 144 and its weights are the multiset difference"
+    },
+    {
+      "checkId": "clifford-trace-rank-14x64-\u003E64-parity0",
+      "kind": "control",
+      "passed": true,
+      "detail": "exact integer rank 64 of the 64x896 Clifford contraction (expected 64); weight-preserving=True; so the kernel has dimension 832 and its weights are the multiset difference"
+    },
+    {
+      "checkId": "clifford-trace-rank-14x64-\u003E64-parity1",
+      "kind": "control",
+      "passed": true,
+      "detail": "exact integer rank 64 of the 64x896 Clifford contraction (expected 64); weight-preserving=True; so the kernel has dimension 832 and its weights are the multiset difference"
+    },
+    {
+      "checkId": "dimension-totals",
+      "kind": "control",
+      "passed": true,
+      "detail": "16=16, 10x16=160, 144=144, 64=64, 14x64=896, 832=832, F=64, Q=192, Z=576; 64\u002B192\u002B576=832"
+    },
+    {
+      "checkId": "weyl-dimension-irreducibility",
+      "kind": "control",
+      "passed": true,
+      "detail": "Weyl dimension formula: D7 (3/2,1/2^6)=832,832; D5 (3/2,1/2^4)=144,144; D2 (3/2,1/2)=6; equal to the kernel dimensions, so each gamma-traceless kernel is the single irreducible \u0027sum of highest weights\u0027 representation of eq. 11.1"
+    },
+    {
+      "checkId": "spinor-product-rule-eq-11-2",
+      "kind": "control",
+      "passed": true,
+      "detail": "64_s = (1/2,0)x16_s \u002B (0,1/2)x16_(1-s) as exact so(14) weight multisets, both parities"
+    },
+    {
+      "checkId": "rarita-schwinger-sum-rule-eq-11-3",
+      "kind": "control",
+      "passed": true,
+      "detail": "832_s = [R(4)xS(10)] \u002B [S(4)xR(10)] \u002B [S(4)xS(10)] = Q(192) \u002B Z(576) \u002B F(64) as exact so(14) weight multisets, both parities; the draft\u0027s eq. 11.3 holds with these chirality assignments"
+    },
+    {
+      "checkId": "draft-eq-11-6-grouping-realised-by-some-naming",
+      "kind": "draft",
+      "passed": true,
+      "detail": "namings (of 8) under which the draft\u0027s groupings Z(-)\u002BQ(\u002B)\u002BF(-) and Z(\u002B)\u002BQ(-)\u002BF(\u002B) are exactly the two irreducible 832s: 2: 2(-)=(1/2,0), 6(-)=traceless part of 4 x (1/2,0), 144(\u002B) inside 10 x 16(-) | 2(-)=(0,1/2), 6(-)=traceless part of 4 x (0,1/2), 144(\u002B) inside 10 x 16(-)"
+    },
+    {
+      "checkId": "sixteen-is-one-family-standard-convention",
+      "kind": "control",
+      "passed": true,
+      "detail": "16 (even minus-parity) = [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6"
+    },
+    {
+      "checkId": "sixteen-bar-is-conjugate",
+      "kind": "control",
+      "passed": true,
+      "detail": "16bar (odd minus-parity) = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0"
+    },
+    {
+      "checkId": "vector-ten-branching",
+      "kind": "control",
+      "passed": true,
+      "detail": "10 = [3bar x 1] n=2 \u002B [3 x 1] n=-2 \u002B [1 x 2] n=-3 \u002B [1 x 2] n=3"
+    },
+    {
+      "checkId": "product-160-split",
+      "kind": "control",
+      "passed": true,
+      "detail": "10x16 = 16bar \u002B 144\u0027 with 144\u0027 = [8 x 2] n=3 \u002B [8 x 1] n=-6 \u002B [8 x 1] n=0 \u002B [6 x 2] n=-1 \u002B [6bar x 1] n=-2 \u002B [6bar x 1] n=4 \u002B [3 x 3] n=-2 \u002B [3 x 3] n=4 \u002B [3bar x 2] n=-7 \u002B 3*[3bar x 2] n=-1 \u002B [3bar x 2] n=5 \u002B [3 x 2] n=-5 \u002B [3bar x 1] n=2 \u002B [3bar x 1] n=8 \u002B 2*[3 x 1] n=-2 \u002B 2*[3 x 1] n=4 \u002B [1 x 3] n=-6 \u002B [1 x 3] n=0 \u002B [1 x 2] n=-3 \u002B 2*[1 x 2] n=3 \u002B [1 x 2] n=9 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0; the 144 inside 10x16bar is its conjugate"
+    },
+    {
+      "checkId": "anomaly-sum-rules-one-family",
+      "kind": "control",
+      "passed": true,
+      "detail": "from the computed 16: sumN=0, sumNCubed=0, weakSquaredN=0, colourSquaredN=0, colourCubed=0, weakIndexTotalMod2=0 (n = 6Y; sum Y, sum Y^3, SU(2)^2 U(1), SU(3)^2 U(1), SU(3)^3, weak index mod 2)"
+    },
+    {
+      "checkId": "anomaly-sum-rules-144",
+      "kind": "control",
+      "passed": true,
+      "detail": "from the computed 144: sumN=0, sumNCubed=0, weakSquaredN=0, colourSquaredN=0, colourCubed=0, weakIndexTotalMod2=0"
+    },
+    {
+      "checkId": "phase417-block-cross-check",
+      "kind": "crossReference",
+      "passed": true,
+      "detail": "phase417 records 20 blocks keyed by (colour Casimir, weak Casimir, Y^2) with real dimensions totalling 288; this phase\u0027s signed-Y 144 collapses to 20 such blocks totalling 288; blockwise equal=True"
+    },
+    {
+      "checkId": "carriers-self-conjugate",
+      "kind": "control",
+      "passed": true,
+      "detail": "every carrier (64, F, Q, Z, 832) is closed under conjugation as a Lorentz x SM representation, so the left-handed inventory (keep j1\u003Ej2, conjugate j1\u003Cj2) is well defined; one left-handed multiplet is counted per conjugate pair (real Spin(7,7) spinor counting; a complex field doubles every multiplicity uniformly)"
+    },
+    {
+      "checkId": "remainder-equals-pieces-lh",
+      "kind": "control",
+      "passed": true,
+      "detail": "left-handed content of the 832: spin-1/2 internal dimension 160 = 16 (F) \u002B 144 (Z); spin-3/2 internal dimension 16 (Q)"
+    },
+    {
+      "checkId": "draft-table1-equals-computed-16",
+      "kind": "draft",
+      "passed": true,
+      "detail": "draft first table = [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6; computed 16 = [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6"
+    },
+    {
+      "checkId": "draft-table2-equals-computed-16bar",
+      "kind": "draft",
+      "passed": true,
+      "detail": "draft second table = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0; computed 16bar = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0"
+    },
+    {
+      "checkId": "draft-table3-row-numbers-are-1-to-23",
+      "kind": "draft",
+      "passed": true,
+      "detail": "draft prints 25 lines carrying 23 distinct row numbers; the computed 144 has 23 distinct (colour, isospin, signed Y) types"
+    },
+    {
+      "checkId": "draft-table3-dimension-total-by-reading",
+      "kind": "draft",
+      "passed": true,
+      "detail": "total dimension under each reading of the starred rows: A-sum-printed-multiplicities-star-ignored=144, B-each-starred-line-is-one-copy=138, C-repeated-row-number-is-duplicate-print-take-max=136, D-first-printed-line-only=130; only a reading totalling 144 can be a decomposition of the 144"
+    },
+    {
+      "checkId": "draft-table3-matches-144-in-10x16bar-reading-A",
+      "kind": "draft",
+      "passed": true,
+      "detail": "rows fully matched (structure, signed n, multiplicity under reading A, dimension, electric charges): 23/23"
+    },
+    {
+      "checkId": "draft-table3-multiplicities-reading-B-each-starred-line-is-one-copy",
+      "kind": "draft",
+      "passed": false,
+      "detail": "multiplicity matches 22/23, total dimension 138; mismatching rows: row 20 draft 2 vs computed 3"
+    },
+    {
+      "checkId": "draft-table3-multiplicities-reading-C-repeated-row-number-is-duplicate-print-take-max",
+      "kind": "draft",
+      "passed": false,
+      "detail": "multiplicity matches 21/23, total dimension 136; mismatching rows: row 20 draft 2 vs computed 3, row 21 draft 1 vs computed 2"
+    },
+    {
+      "checkId": "draft-table3-multiplicities-reading-D-first-printed-line-only",
+      "kind": "draft",
+      "passed": false,
+      "detail": "multiplicity matches 21/23, total dimension 130; mismatching rows: row 20 draft 1 vs computed 3, row 21 draft 1 vs computed 2"
+    },
+    {
+      "checkId": "draft-table3-is-not-the-144-in-10x16",
+      "kind": "draft",
+      "passed": true,
+      "detail": "the third table is the conjugate of the 144 inside 10 x 16; relative to the first table it is the 144 inside 10 x 16bar, i.e. the left-handed Z content when zeta is valued in the spinor of chirality opposite to nu (pairing P1)"
+    },
+    {
+      "checkId": "draft-table3-charges",
+      "kind": "draft",
+      "passed": true,
+      "detail": "electric charge column Q = T3 \u002B n/6 matches on 23/23 rows; printed per-copy dimension matches on 23/23 rows"
+    },
+    {
+      "checkId": "claim-i-nu-is-one-family",
+      "kind": "draft",
+      "passed": true,
+      "detail": "nu sector, (1/2,0): [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6"
+    },
+    {
+      "checkId": "claim-i-gamma-trace-same-chirality-pairing-P1",
+      "kind": "draft",
+      "passed": true,
+      "detail": "zeta in Omega^1(S of chirality opposite to nu): 14-dimensional gamma trace at (1/2,0) = [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6 - identical to the nu family, same chirality"
+    },
+    {
+      "checkId": "claim-i-gamma-trace-mirror-pairing-P2",
+      "kind": "draft",
+      "passed": true,
+      "detail": "zeta in Omega^1(S of the same chirality as nu): gamma trace at (1/2,0) = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0 - the conjugate (mirror) family"
+    },
+    {
+      "checkId": "claim-ii-eq-12-22-imposter-F-piece",
+      "kind": "draft",
+      "passed": true,
+      "detail": "the S(TX) x S(N) term of the 832 (eq. 12.22 \u0027Imposter Third Generation\u0027), pairing P1, at (1/2,0): [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6 - identical to the nu family in every Lorentz x SM label; it differs only by sitting inside the irreducible 832 of Spin(7,7)"
+    },
+    {
+      "checkId": "claim-ii-spin-three-halves-cousin-is-conjugate-family",
+      "kind": "draft",
+      "passed": true,
+      "detail": "Q, pairing P1, at (1,1/2): [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6 \u002B [1 x 1] n=0 - the conjugate family; equals the draft\u0027s second table"
+    },
+    {
+      "checkId": "claim-ii-cousin-equals-family-with-the-two-su2-factors-exchanged",
+      "kind": "draft",
+      "passed": true,
+      "detail": "the Q content equals the nu family recomputed with the roles of the two su(2) factors of so(4) exchanged (weak isospin read off H4-H5 instead of H4\u002BH5): \u0027reversed weak isospin\u0027 is exact at the SU(4)xSU(2)xSU(2) stage"
+    },
+    {
+      "checkId": "claim-ii-144-contains-exactly-one-complete-family-set",
+      "kind": "draft",
+      "passed": true,
+      "detail": "complete family sets inside the 144 (pairing P1, left-handed): 1; complete conjugate-family sets: 0"
+    },
+    {
+      "checkId": "claim-ii-labelled-imposter-lines-form-one-family",
+      "kind": "draft",
+      "passed": false,
+      "detail": "lines labelled \u0027Imposter\u0027 (reading A multiplicities): 2*[3 x 2] n=1 \u002B 2*[3bar x 1] n=-4 \u002B 2*[3bar x 1] n=2 \u002B [1 x 2] n=-3 \u002B [1 x 1] n=0 \u002B [1 x 1] n=6; internal dimension 28 (one family is 16); all present in the computed 144: True; excess over one family: [3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2"
+    },
+    {
+      "checkId": "claim-iii-exotic-rows-match",
+      "kind": "draft",
+      "passed": true,
+      "detail": "multiplets in the 144 whose quantum numbers are not those of a family member: computed 17 types, internal dimension 108; draft 17 types, dimension 108; identical=True"
+    },
+    {
+      "checkId": "claim-iii-remainder-after-one-family-set",
+      "kind": "draft",
+      "passed": true,
+      "detail": "144 minus one complete family set (dimension 128) still holds family-type multiplets: 2*[3 x 2] n=1 \u002B [3bar x 1] n=-4 \u002B [3bar x 1] n=2 \u002B [1 x 2] n=-3; the draft\u0027s unlabelled lines hold: [3 x 2] n=1 \u002B [1 x 2] n=-3"
+    },
+    {
+      "checkId": "claim-iv-full-dirac-content-is-vector-like",
+      "kind": "draft",
+      "passed": true,
+      "detail": "nu in Omega^0(S\u002B \u002B S-), zeta in Omega^1(S\u002B \u002B S-): left-handed inventory internal dimension spin-1/2 384, spin-3/2 32; net index N(r)-N(conj r) vanishes for every SM irrep at each Lorentz type: True"
+    },
+    {
+      "checkId": "claim-iv-one-chiral-half-is-chiral",
+      "kind": "draft",
+      "passed": true,
+      "detail": "pairing P1 half (nu in S_p, zeta in Omega^1(S_(1-p))): spin-1/2 net index = [8 x 2] n=-3 \u002B [8 x 1] n=6 \u002B [6bar x 2] n=1 \u002B [6 x 1] n=-4 \u002B [6 x 1] n=2 \u002B [3bar x 3] n=-4 \u002B [3bar x 3] n=2 \u002B 6*[3 x 2] n=1 \u002B [3 x 2] n=7 \u002B 5*[3bar x 1] n=-4 \u002B 4*[3bar x 1] n=2 \u002B [3 x 1] n=-8 \u002B [1 x 3] n=6 \u002B [1 x 2] n=-9 \u002B 4*[1 x 2] n=-3 \u002B 4*[1 x 1] n=6; spin-3/2 net index = [3bar x 2] n=-1 \u002B [3 x 1] n=-2 \u002B [3 x 1] n=4 \u002B [1 x 2] n=3 \u002B [1 x 1] n=-6"
+    },
+    {
+      "checkId": "chiral-half-spin-half-anomaly-sums",
+      "kind": "control",
+      "passed": true,
+      "detail": "spin-1/2 content of the P1 half: sumN=0, sumNCubed=0, weakSquaredN=0, colourSquaredN=0, colourCubed=0, weakIndexTotalMod2=0"
+    },
+    {
+      "checkId": "convention-sweep-relational-invariance",
+      "kind": "control",
+      "passed": true,
+      "detail": "in all 16 conventions (spinor parity x which su(2) is weak x sign of Y x colour naming): P1 gives trace = F = nu family, Q = conjugate, 144 holds exactly one complete nu-type set and no conjugate set; P2 gives the conjugate of every zeta piece"
+    },
+    {
+      "checkId": "convention-sweep-table-consistency",
+      "kind": "draft",
+      "passed": true,
+      "detail": "conventions in which nu reproduces the first table: 4; the second table: 4; neither literally: 8. In every convention where nu is the first table, pairing P1 reproduces the second table (Q) and third table (Z) and pairing P2 reproduces neither"
+    },
+    {
+      "checkId": "weyl-decomposition-validated-by-character-reconstruction",
+      "kind": "control",
+      "passed": true,
+      "detail": "every irrep decomposition produced by the Weyl alternating-sum formula was rebuilt from independently generated su(2) and su(3) characters (Sym^p x Sym^q - Sym^(p-1) x Sym^(q-1)) and compared exactly with the input weight multiset"
+    }
+  ],
+  "checksPassed": 42,
+  "checksTotal": 46
+}

@@ -92,7 +92,13 @@ back, NO new phase directory may be created outside this table.
 | 626 | Fixed-cubic full stationary-residual certificate (A67) | Frozen FIRST, independent full retained replay and final incremental validation passed; checkpoint1400b5dd pushed and remote-matched. Complete original G0..10/direct residual at conditional gamma1/lambda1/907712, auxiliary-l1 error about1.797679e-29, checklist406/3. No physical coupling, vacuum, pole or unit selected. |
 | 627 | Full mixed metric-native-field variation audit (A68) | Prospective: complete700 metric germs, all real-Clifford U/dU duals, actual dP5, full density/Green/Euler conversion, nonzero kappa, off-shell Ward acceleration and explicit error transfer. No scientific execution or physical-spectrum selection. |
 | 628 | Legacy defensible-value lineage demotion audit | DONE 2026-12-09 (`legacy-defensible-value-lineage-demotion-audit-complete-no-valid-prediction`): the three Phase192/203 promoted rows are not valid predictions; effective valid prediction count 0; legacy gates not edited. |
-| 628+ | Unassigned - extend this registry before use | - |
+| 629 | Draft generation and charge table branching audit | DONE 2026-12-09: draft section 11 tables reproduced 23/23 under the sum reading; third-family labelling is not a single family. Structural audit, no mass claim. |
+| 630 | Draft unitary form-degree decomposition audit | DONE 2026-12-09: draft eqs 3.26-3.27 correct at every degree; spin-equivariant real identification exists, unitary-equivariant one does not. |
+| 631 | Gauge anomaly objection transfer audit | DONE 2026-12-09: chiral-anomaly component does not transfer as stated (inference-dependent); indefinite-form positivity component transfers. |
+| 632 | Shiab full two-form domain uniqueness audit | DONE 2026-12-09: Einstein-matching member not forced; no two-term member is gauge-perpendicular; no member of the span passes all conditions. |
+| 633 | Draft Standard Model group intersection audit | DONE 2026-12-09: algebra correct; complex structure, compatibility and determinant condition are chosen, not derived. |
+| 634 | Fourteen-dimensional anomaly polynomial audit | DONE 2026-12-09: non-chiral reading vanishes; chiral readings non-zero and not factorizable; formal only in split signature. |
+| 634+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

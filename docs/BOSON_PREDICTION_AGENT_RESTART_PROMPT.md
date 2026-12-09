@@ -55,12 +55,28 @@ promote W/Z/H masses unless the source-lineage contracts are genuinely filled.
 
 ### Current Scientific Status
 
+STRATEGIC REDIRECT 2026-12-09 (user-requested general review; see the journal entry of
+the same date). The 2021 draft has no numerical prediction; its checkable content is
+structural. PRIMARY WORK IS NOW exact structural tests of the draft's own claims, in
+this order: (a) section 11.3 generation/charge table with signed hypercharge and
+chirality, including the imposter rows (reuse Phases 417, 425, 590); (b) the draft's
+own request to check equations 3.26-3.27; (c) whether the published anomaly and
+complexification objections transfer to the (7,7), U(64,64) version; (d) Shiab
+uniqueness on the whole two-form space (extend Phases 591/592). The Phase627 line is
+PAUSED with its budgets retained. Text extracts of the draft and the published
+response were fetched to the session scratchpad only; the repository mirror is
+docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt.
+
 PHASE628 DONE 2026-12-09 (legacy defensible-value lineage demotion audit, 9/9 checks):
 all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 629.
+NEXT FREE PHASE NUMBER: 635. (629-634 done 2026-12-09: six exact structural audits of the draft; see the
+journal entries "Structural tests" and IMPLEMENTATION_P629..P634. Open
+follow-ups: does the draft field equation follow from its action; inertia of
+the constrained second variation for the indefinite form; classification of
+couplings between the two chiral halves; reduction to the Einstein equation.)
 
 USER RULING 2026-12-09 (Josh, in session): "Remove the sign off, proceed as you see fit,
 so long as you feel it's defensible, then I'm fine with moving forward. You are free to
