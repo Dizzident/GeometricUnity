@@ -1,0 +1,227 @@
+{
+  "phaseId": "phase639-complex-structure-order-parameter-completion-search",
+  "terminalStatus": "completion-search-complete-no-canonical-complex-structure-order-parameters-exist-in-draft-form-degrees-but-adjoint-potential-has-no-minimum-and-is-unbounded-below",
+  "checksPassed": 25,
+  "checksTotal": 25,
+  "checks": [
+    {
+      "checkId": "a1-fibre-form-and-lorentz-action",
+      "passed": true,
+      "detail": "trace-reversed form on Sym^2(R^(1,3)) has inertia (6,4,0); induced so(1,3) action is a Lie homomorphism: True; preserves the form: True"
+    },
+    {
+      "checkId": "a1-u-adapted-orthogonal-basis",
+      "passed": true,
+      "detail": "so(N,G) has 45 generators: True; adapted basis g:-4, u.z:-2, s:3/4, q0:6, u.x:-2, u.y:-2, x.z:2, y.z:2, xx-yy:2, x.y:2 is G-orthogonal: True; negative 4 = span(g, u.x, u.y, u.z), positive 6 = span(s, q0, x.z, y.z, xx-yy, x.y): True"
+    },
+    {
+      "checkId": "a1-compact-reduction-from-trace-line-and-u",
+      "passed": true,
+      "detail": "theta_u = \u002B1 on positive 6, -1 on span(g, u.e_i): isometry True, G*theta inertia (10,0,0) (Cartan involution), commutes with so(3)_u: True, moved by every boost: True; fixed subalgebra dimension 21 (so(6)\u002Bso(4))"
+    },
+    {
+      "checkId": "a1-so3-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "so(3)_u Casimir eigenspaces have dimensions 2,3,5 (l=0,1,2); any commuting J preserves the odd-dimensional ones, so J^2=-1 is impossible; commutant dimension 6; so(3)-scalars form a plane of inertia (1,1,0); centraliser of so(3)_u in so(N) has dimension 1"
+    },
+    {
+      "checkId": "a1-so13-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "so(1,3) Casimir has a 1-dimensional kernel (the trace line); commutant dimension 2 = span(1, trace projector); centraliser in so(N) has dimension 0"
+    },
+    {
+      "checkId": "a1-maximal-torus-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "boost along the axis has real eigenvalues \u002B2 and -2 with eigenspaces of dimension 1 and 1 (the squares of the two null covectors); a commuting J would preserve a real line; commutant dimension 12, centraliser in so(N) 5"
+    },
+    {
+      "checkId": "a1-null-stabilisers-no-invariant-complex-structure",
+      "passed": true,
+      "detail": "stabiliser of a null vector: dimension 3, invariant vectors in N: 2 (span of g and l.l) with form inertia (0,1,1): the radical is a line preserved by any orthogonal commuting J; stabiliser of a null line: dimension 4, invariant vectors: 1 (odd)"
+    },
+    {
+      "checkId": "a1-so2-split-torus",
+      "passed": true,
+      "detail": "K = so(2) about the axis: commutant dimension 26 (gl(4,R)\u002Bgl(2,C)\u002Bgl(1,C)), centraliser in so(N) 11 (so(2,2)\u002Bu(1,1)\u002Bu(1)); elements also commuting with theta_u form a 5-dimensional abelian algebra spanned by plane rotations R_i with R_i^2 = -c_i P_i, c = (8, 9/2, 4, 4, 4), sum P_i = 1: True; rho(R_z) lies in it: True"
+    },
+    {
+      "checkId": "a1-so2-invariant-complex-structures",
+      "passed": true,
+      "detail": "the theta_u-split, so(2)-invariant compatible J are exactly J = sum_i (\u002B/-) R_i/sqrt(c_i): 2^5 = 32 (16 up to sign), exact in Q(sqrt 2) (2 of the 5 coefficients are irrational); all satisfy J^2 = -1: True; dropping the split condition, the family through each has dimension dim z(K) - dim z(K) cap u(J) = Zariski tangent dimension: histogram dim 2: 16, dim 4: 16"
+    },
+    {
+      "checkId": "a2-unique-canonical-generator-is-a-boost",
+      "passed": true,
+      "detail": "the centraliser of so(3)_u in so(N) is 1-dimensional and spanned by the generator of the (g, s) plane, s = u.u - g/4: True; tr(G^2) = 6 \u003E 0 and theta_u(G) = -G (hyperbolic, a boost, not a rotation); its centraliser in so(N) has dimension 29 (so(5,3)\u002Bso(1,1)) with theta-fixed part 13 (so(5)\u002Bso(3)) of rank \u003C= 3 \u003C 4: it cannot contain su(3)\u002Bsu(2)\u002Bu(1) (rank 4, dimension 12); for comparison rho(R_z) has centraliser dimension 11 \u003C 12"
+    },
+    {
+      "checkId": "a3-hodge-star-induces-nothing-on-the-fibre",
+      "passed": true,
+      "detail": "on Lambda^2 in signature (1,3): star^2 = -1: True, commutes with so(1,3): True, natural form inertia (3,3,0) and star is an ANTI-isometry of it: True; Hom_so(1,3)(Lambda^2, N) = 0, Hom(N, Lambda^2) = 0, Hom(T*, N) = 0, Hom(Lambda^0, N) = 1 (trace line only); End(T*) = 1 (real type: no J on the 4), End(Lambda^2) = 2 (span of 1 and star)"
+    },
+    {
+      "checkId": "b1-gradient-and-hessian-formulas-exact",
+      "passed": true,
+      "detail": "dV = tr(((2 mu2 \u002B 4a tr Phi^2) Phi \u002B 4b Phi^3) X) and (1/2)Hess/s = b Q1 \u002B a Q2 reproduce the exact polynomial V(Phi \u002B/- X) on random integer elements at critical and non-critical points (so(6,4) and so(10))"
+    },
+    {
+      "checkId": "b1-control-so10-cartan-classes-and-critical-patterns",
+      "passed": true,
+      "detail": "so(10): 1 Cartan classes (a,b,c,d) = (5,0,0,0), each an abelian self-centralising subalgebra of dimension 5: True; 31 support patterns, 0 of mixed/non-real type (cannot satisfy Phi(c \u002B 4b Phi^2) = 0), the pure ones give 5 elliptic and 0 hyperbolic orbit types (expected 5 and 0); the same type reached from different Cartan classes has the same stabiliser dimension: True"
+    },
+    {
+      "checkId": "b1-control-so10-stabilisers-and-hessians",
+      "passed": true,
+      "detail": "so(10): stabiliser dimensions and compact parts match u(r,s)\u002Bso(p-2r,q-2s) / gl(k,R)\u002Bso(p-k,q-k) for all 5 orbit types: True; orbit tangent in the Hessian kernel: True; Hessian block-diagonal across compact/non-compact directions: True; inertia uniform over the sampled a-grid within each sign region: True"
+    },
+    {
+      "checkId": "b1-control-so10-textbook-pattern",
+      "passed": true,
+      "detail": "so(10): critical orbit stabilisers u(1)\u002Bso(8), u(2)\u002Bso(6), u(3)\u002Bso(4), u(4)\u002Bso(2), u(5) with dimensions 29,19,15,17,25; u(5) strict local minimum for b\u003E0: True and saddle for b\u003C0: True; so(8)\u002Bso(2) strict local minimum for b\u003C0: True and saddle for b\u003E0: True; k=2,3,4 never minima: True; lowest critical value in the bounded region is u(5) for b\u003E0 and so(8)\u002Bso(2) for b\u003C0: True"
+    },
+    {
+      "checkId": "b1-so64-cartan-classes-and-critical-patterns",
+      "passed": true,
+      "detail": "so(6,4): 6 Cartan classes (a,b,c,d) = (3,2,0,0) (2,1,2,0) (1,0,4,0) (2,1,0,1) (1,0,2,1) (1,0,0,2), each an abelian self-centralising subalgebra of dimension 5: True; 186 support patterns, 93 of mixed/non-real type (cannot satisfy Phi(c \u002B 4b Phi^2) = 0), the pure ones give 11 elliptic and 4 hyperbolic orbit types (expected 11 and 4); the same type reached from different Cartan classes has the same stabiliser dimension: True"
+    },
+    {
+      "checkId": "b1-so64-stabilisers-and-hessians",
+      "passed": true,
+      "detail": "so(6,4): stabiliser dimensions and compact parts match u(r,s)\u002Bso(p-2r,q-2s) / gl(k,R)\u002Bso(p-k,q-k) for all 15 orbit types: True; orbit tangent in the Hessian kernel: True; Hessian block-diagonal across compact/non-compact directions: True; inertia uniform over the sampled a-grid within each sign region: True"
+    },
+    {
+      "checkId": "b2-potential-unbounded-below-on-so64",
+      "passed": true,
+      "detail": "so(6,4) contains A (rotation\u002Bboost quadruple, eigenvalues \u002B-1\u002B-i) with tr A^2 = 0, tr A^4 = -16 and B (one rotation plane \u002B one boost plane) with tr B^2 = 0, tr B^4 = 4: V(tA) = -16 b t^4 and V(tB) = 4 b t^4, so V is unbounded below for every a, every mu2 and every b != 0 (b\u003E0 along A, b\u003C0 along B); a nonzero nilpotent N (N^3 = 0) has V(tN) = 0 for all t, so V is never proper. For b = 0, V depends on tr Phi^2 only: bounded below iff a \u003E 0, with critical set the 44-dimensional level set tr Phi^2 = -mu2/(2a), which selects no orbit"
+    },
+    {
+      "checkId": "b2-compatible-complex-structure-orbit-is-a-saddle",
+      "passed": true,
+      "detail": "E(3,2) (Phi = theta J, stabiliser u(3,2), orbit dimension 20) is critical iff mu2/(10a\u002Bb) \u003E 0; transverse Hessian inertias by region: b\u003E0,mu2\u003E0: (13,12,20) [compact dirs (13,0,8), non-compact (0,12,12)]; b\u003E0,mu2\u003C0: (12,13,20) [compact dirs (12,1,8), non-compact (0,12,12)]; b\u003C0,mu2\u003E0: (13,12,20) [compact dirs (1,12,8), non-compact (12,0,12)]; b\u003C0,mu2\u003C0: (12,13,20) [compact dirs (0,13,8), non-compact (12,0,12)]; never a local minimum: True"
+    },
+    {
+      "checkId": "b2-compact-compatibility-not-automatic",
+      "passed": true,
+      "detail": "V is constant on the 20-dimensional orbit of J, which contains non-split J (explicit boost conjugate: J^2 = -1, in so(6,4), theta(J) != J, centraliser in so(6)\u002Bso(4) of dimension 6 instead of 13); the cross-invariant f(J) = tr(J theta(J)) equals -10 at split J and -29/2 at the boosted J; at split J its first variation vanishes: True and its second variation on the 20 orbit directions has inertia (0,12,8): split J are exactly the non-degenerate maxima of f (12 = 20 - 8 transverse directions)"
+    },
+    {
+      "checkId": "b3-algebras",
+      "passed": true,
+      "detail": "J = J6 \u002B J4 (J4 = E67 - E89, split); u(3,2) 25, su(3,2) 24, (so(6)\u002Bso(4)) cap u(3,2) 13 = su(3) 8 \u002B su(2)_L 3 \u002B span(J6, J4); Y = 2 J6 - 3 J4 is central there with tr(J Y) = 0; SM algebra dimension 12; 3Q = (3/2)(E67\u002BE89) \u002B Y/2 = J6 \u002B 3 E89; the centraliser of su(3,2) in so(6,4) is the line of J: True"
+    },
+    {
+      "checkId": "b3-spinor-singlet-charges",
+      "passed": true,
+      "detail": "16: electric charges -i rho(Q) = {-1, -1/3, -2/3, 0, 1, 1/3, 2/3}; the SM singlet (right-handed-neutrino direction) has charges J6 = -3/2, J4 = -1, J = -5/2, Y = 0, Q = 0; its stabiliser in so(6,4) has dimension 24 and equals su(3,2): True"
+    },
+    {
+      "checkId": "b3-five-form-singlet-is-the-complex-volume-form",
+      "passed": true,
+      "detail": "Lambda^5 of the 10: SM-invariant vectors form a real plane (2), equal to the su(3,2)-invariant plane (2) = span(Re Omega, Im Omega) of the complex volume form; rho(J)^2 = -25 on it (J-charge 5); the stabiliser of one of them in so(6,4) has dimension 24 and equals su(3,2): True; inside so(6)\u002Bso(4) it has dimension 12 and equals su(3)\u002Bsu(2)\u002Bu(1)_Y: True; induced norm = 16 (non-null)"
+    },
+    {
+      "checkId": "b4-compact-reduction-order-parameters",
+      "passed": true,
+      "detail": "so(6)\u002Bso(4)-invariant vectors: Lambda^4: 1 (the volume form of the negative 4-plane; stabiliser in so(6,4) of dimension 21 = so(6)\u002Bso(4)), Sym^2: 2 (eta^-1 and one traceless element; joint stabiliser 21); none in 10, 16, 45, 120, Lambda^5"
+    },
+    {
+      "checkId": "b4-electroweak-type-vectors",
+      "passed": true,
+      "detail": "10: vectors invariant under su(3)\u002Bu(1)_Q: 2 real (none SM-invariant); stabiliser of one inside the SM algebra has dimension 9 = su(3)\u002Bu(1)_Q: True; its stabiliser in so(6,4) has dimension 36; it lies in the negative 4 (norm -1)"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "no invariant compatible J for so(3)_u, so(1,3), maximal torus, null-vector stabiliser, null-line stabiliser"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "32 split J in Q(sqrt2); family dimensions 2:16, 4:16"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "unique so(3)_u-invariant generator is a boost; centraliser 29, compact part 13, rank bound 3"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "no equivariant map carries the Hodge star to N; star is an anti-isometry on Lambda^2"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "so(10) control reproduces the textbook pattern"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "so(6,4): 11 elliptic and 4 hyperbolic critical orbit types"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "V unbounded below on so(6,4) for all b != 0"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "E(3,2) always has 12 or 13 negative transverse directions; critical orbits of so(6,4) that are local minima in some region: none"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "E(3,2) tachyon-free relative to the invariant kinetic form in regions: b\u003E0,mu2\u003E0"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "alignment functional inertia (0,12,8), f(split) = -10, f(boosted) = -29/2"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "SM-singlet counts (SM / SM\u002BJ): 10 0/0, 16 1/0, 45 2/2, 54 1/1, 120 0/0, 210 3/3, Lambda^5 2/0; 16 singlet charges J6 -3/2, J4 -1, J -5/2"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "so(6)\u002Bso(4) invariants: 10 0, 16 0, 45 0, 54 1, 120 0, 210 1, Lambda^5 0; electroweak-type: 10 2, 16 1"
+    }
+  ],
+  "predictionsHeld": 12,
+  "predictionsTotal": 12,
+  "verdictTable": [
+    {
+      "input": "1: a metric-compatible complex structure J on the normal fibre R^(6,4)",
+      "suppliedCanonically": "no",
+      "canonicalEvidence": "computed\u002Bproved: no compatible J is invariant under so(1,3), so(3)_u, the maximal torus, or either null stabiliser; (u, spatial axis) leaves 32 split J and continuous non-split families; the Hodge star does not transfer to the fibre; the only canonical generator from (trace line, u) is a boost",
+      "orderParameter": "candidates exist in the draft\u0027s bosonic form degrees: an adjoint (Lambda^2 of the normal 10) scalar with vacuum value theta*J, or a five-form (Lambda^5) on the orbit of Re Omega, whose stabiliser is su(3,2) and which fixes J up to sign",
+      "potentialProperty": "for the adjoint with V = mu2 tr Phi^2 \u002B a (tr Phi^2)^2 \u002B b tr Phi^4: the J orbit is a critical orbit iff mu2/(10a\u002Bb) \u003E 0 but is NEVER a local minimum (12 or 13 negative transverse directions), and V is unbounded below for every b != 0; relative to the indefinite invariant kinetic form it is tachyon-free iff b\u003E0, mu2\u003E0, with 12 ghost-like transverse directions. No potential for the five-form was analysed (unresolved)",
+      "verdict": "can be supplied by an order parameter present in the draft\u0027s field content (Lambda^2 or Lambda^5 of the normal 10) only as a saddle of an unbounded potential with ghost-like directions; not supplied canonically",
+      "evidenceClass": "computed (critical orbits, Hessians, stabilisers); proved (completeness of the critical-orbit list); recalled (form degrees present in ad, phase630); unresolved (dynamics that would make the saddle acceptable)"
+    },
+    {
+      "input": "2: compatibility of J with the maximal compact reduction",
+      "suppliedCanonically": "partly: the compact reduction itself is canonical given the trace line and an observer u (theta_u); J is not, so the compatibility is not",
+      "canonicalEvidence": "computed: theta_u is a Cartan involution commuting with so(3)_u and moved by every boost",
+      "orderParameter": "the compact reduction as an order parameter needs a four-form (Lambda^4, present) or a 54 (absent); alignment of J with it is not automatic: V is constant on the 20-dimensional J orbit, of which split J are an 8-dimensional subfamily",
+      "potentialProperty": "a cross-coupling of the type -c tr(Phi theta(Phi)) with c \u003E 0 makes split J the non-degenerate extremum (second-variation inertia (0,12,8) of tr(J theta(J))); the sign of c is an input and the opposite sign is a runaway",
+      "verdict": "not automatic; can be arranged by a cross-coupling of one sign between two order parameters that are both present as form degrees; the sign is chosen, not derived",
+      "evidenceClass": "computed (inertia, explicit non-split J); proved (f \u003C= -10 with equality iff split); inferred (that a four-form/two-form invariant of this type exists in a full action)"
+    },
+    {
+      "input": "3: the determinant condition (removal of the u(1) generated by J)",
+      "suppliedCanonically": "no",
+      "canonicalEvidence": "nothing canonical distinguishes su(3,2) from u(3,2) once J is given (recalled from phase633; the draft says \u0027may be removed or not\u0027)",
+      "orderParameter": "smallest representations with a vector invariant under su(3)\u002Bsu(2)\u002Bu(1)_Y but not under J: the 16 (one complex direction, J-charge 5/2) and Lambda^5 = 126 \u002B conjugate (one complex direction, J-charge 5 = the complex volume form). None in 10, 45, 54, 120, 210",
+      "potentialProperty": "the five-form must take a value on the non-null orbit of Re Omega; whether an invariant potential prefers that orbit was not analysed",
+      "verdict": "can be supplied by an order parameter present in the draft\u0027s bosonic field content (Lambda^5 of the normal 10 = 126 \u002B conjugate): the draft\u0027s own \u0027complex volume form\u0027; the 16 route needs a fermion bilinear. The same five-form also supplies input 1",
+      "evidenceClass": "computed (invariant-vector table, stabilisers, charges); recalled (Lambda^5 occurs in ad); unresolved (potential)"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}

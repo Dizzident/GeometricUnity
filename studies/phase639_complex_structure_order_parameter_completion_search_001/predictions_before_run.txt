@@ -1,0 +1,43 @@
+Phase639 predictions, written before any phase639 code was run (2026-12-09).
+Derived by hand; the program reports which held.
+
+Conventions: V = mu2*tr(Phi^2) + a*(tr Phi^2)^2 + b*tr(Phi^4) on so(p,q) matrices
+(mu2 > 0 is the symmetry-breaking sign in the compact case, where tr Phi^2 < 0).
+E(r,s) = orbit of theta*J_W, J_W an orthogonal complex structure on a subspace W of
+signature (2r,2s). H(k) = orbit of lambda*K_W, K_W^2 = +1 on W of signature (k,k).
+
+P1  [A1] On N = Sym^2 with the trace-reversed (6,4) form: no compatible J commutes
+    with so(3)_u, with so(1,3), with the maximal torus (rotation + boost), with the
+    stabiliser of a null vector, or with the stabiliser of a null line.
+P2  [A1] For K = so(2) (rotation about a spatial axis): the K-invariant compatible J
+    form continuous families: 32 components, 16 of dimension 2 and 16 of dimension 4.
+    Requiring in addition that J preserve the u-split gives exactly 32 J (16 up to
+    sign), all with entries in Q(sqrt 2). So (u, axis) gives a finite set, not one J.
+P3  [A2] The only so(3)_u-invariant element of so(N) is one generator, and it is a
+    BOOST in the (trace, u(x)u) plane, not a rotation. Its centraliser has dimension
+    29 (so(5,3)+so(1,1)), compact part 13 of rank 3, so it cannot contain
+    su(3)+su(2)+u(1) (rank 4).
+P4  [A3] Hom_{so(1,3)}(Lambda^2, N) = 0 and Hom(T*, N) = 0; the Hodge star is an
+    anti-isometry of the (3,3) form on Lambda^2. No induced J.
+P5  [B1 control] so(10): nonzero critical orbits are exactly E(k), k=1..5, stabiliser
+    dimensions 29,19,15,17,25; for b>0 (bounded region, mu2>0) the u(5) orbit is the
+    minimum and a strict local minimum modulo the group; for b<0 the so(8)+so(2)
+    orbit is; k=2,3,4 are saddles for both signs.
+P6  [B1/B2] so(6,4): nonzero critical orbit types are 11 elliptic E(r,s) and 4
+    hyperbolic H(k); no others (including non-semisimple).
+P7  [B2] V is unbounded below on so(6,4) for every (a, b != 0, mu2).
+P8  [B2] The compatible-J orbit E(3,2) is critical whenever mu2/(10a+b) > 0 and is
+    never a local minimum: transverse Hessian has 12 negative directions (13/12 or
+    12/13 split). No critical orbit of so(6,4) is a local minimum modulo the group.
+P9  [B2] Relative to the invariant (indefinite) kinetic form, E(3,2) has no
+    tachyonic transverse direction iff b>0 and mu2>0 (12 directions are ghost-like).
+P10 [B2] Input 2 is not automatic: the function tr(J theta(J)) on the J-orbit has
+    its maximum -10 exactly at split J, transverse Hessian inertia (0,12,8).
+P11 [B3] SM-invariant vectors not invariant under the J-u(1): 10: none; 16: one
+    complex (charges J6 = 3/2, J4 = 1, J = 5/2 in magnitude, Y = 0); 45: none (2
+    singlets, both J-neutral); 54: none (1 singlet, J-neutral); 120: none (0);
+    Lambda^4 (210): none (3 singlets, J-neutral); Lambda^5 = 126+conj: yes (2 real =
+    1 complex, J-charge 5). Stabiliser in so(6,4) of that five-form = su(3,2), dim 24.
+P12 [B4] Invariant under so(6)+so(4): 54 (one) and Lambda^4 (one); none in 10, 16,
+    45, 120, Lambda^5. Electroweak-type vectors (invariant under su(3)+u(1)_Q, not
+    under the SM algebra) exist in the 10 (2 real) and in the 16 (1 complex).
