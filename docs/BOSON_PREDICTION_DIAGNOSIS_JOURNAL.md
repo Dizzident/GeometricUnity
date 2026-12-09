@@ -30145,3 +30145,37 @@ exact result (646, 632, 644, 642, 644). The family count restates the field
 content (645). Every relation obtained is a standard one for constructions of
 this type, and the construction has free couplings and hand-made selections at
 each step. No prediction follows.
+
+### Predictivity count and conclusion of the completion line: Phase647 (2026-12-09)
+
+Phase647 counted, exactly and with no measured values, the free parameters of
+the completed construction's flavour sector against the quantities it must
+describe. One coupling matrix is maximally constrained but has no quark mixing.
+Two complex matrices, the minimal viable case, impose no relation among
+charged-fermion quantities or quark mixing and none at the oscillation-type
+level; their only relations concern the absolute light neutral scale and
+Majorana-type phases. Two real matrices give one charged-fermion relation, but
+the reality condition is put in by hand. Three matrices give nothing. Mixing
+with the exotic block that Phase645 found is not forbidden, and in every
+member-dependent variant tried it removes the relations of the minimal viable
+case.
+
+CONCLUSION (main session). The line "complete the theory in the spirit of the
+draft" has reached a definite result in nineteen exact studies (629-647):
+
+1. The draft's kinematics are correct (629, 630, 633 algebra).
+2. The draft's dynamics as written are not a determined, consistent theory
+   (632, 635, 636), and its derivation of the internal symmetry group conflicts
+   with its own background geometry (642).
+3. A consistent, positive-energy completion exists at quadratic level (637,
+   640, 641, 643, 644), with three families (645).
+4. That completion retains none of the draft's distinctive ingredients (646 and
+   the list in the fourth-round entry), needs fields, selections and couplings
+   put in by hand, and is not predictive in any viable scenario without further
+   hand-imposed conditions (647).
+
+No valid numerical prediction exists or can be extracted on this path.
+effective valid prediction count remains 0. What would change this is outside
+the reach of further exact audits of the same kind: a new principle that fixes
+the hand-made choices (the sector selection, the reality condition, the
+positive reference element, the scales), or new input from the theory's author.

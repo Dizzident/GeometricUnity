@@ -501,6 +501,7 @@
     <PhaseProject Include="../studies/phase644_joined_gravity_gauge_action_consistency_completion_001/Phase644JoinedGravityGaugeActionConsistencyCompletion.csproj" />
     <PhaseProject Include="../studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/Phase645ReducedSymmetryFermionContentFamilyCountCompletion.csproj" />
     <PhaseProject Include="../studies/phase646_large_unitary_algebra_role_completion_001/Phase646LargeUnitaryAlgebraRoleCompletion.csproj" />
+    <PhaseProject Include="../studies/phase647_completed_model_predictivity_parameter_count_audit_001/Phase647CompletedModelPredictivityParameterCountAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

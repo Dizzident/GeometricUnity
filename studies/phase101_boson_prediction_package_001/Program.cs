@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase647CompletedModelPredictivityParameterCountAuditPath = "studies/phase647_completed_model_predictivity_parameter_count_audit_001/output/completed_model_predictivity_parameter_count_audit_summary.json";
 const string Phase646LargeUnitaryAlgebraRoleCompletionPath = "studies/phase646_large_unitary_algebra_role_completion_001/output/large_unitary_algebra_role_completion_summary.json";
 const string Phase645ReducedSymmetryFermionContentFamilyCountCompletionPath = "studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/output/reduced_symmetry_fermion_content_family_count_completion_summary.json";
 const string Phase644JoinedGravityGaugeActionConsistencyCompletionPath = "studies/phase644_joined_gravity_gauge_action_consistency_completion_001/output/joined_gravity_gauge_action_consistency_completion_summary.json";
@@ -661,6 +662,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase647 = TryParseJson(Phase647CompletedModelPredictivityParameterCountAuditPath);
 using var phase646 = TryParseJson(Phase646LargeUnitaryAlgebraRoleCompletionPath);
 using var phase645 = TryParseJson(Phase645ReducedSymmetryFermionContentFamilyCountCompletionPath);
 using var phase644 = TryParseJson(Phase644JoinedGravityGaugeActionConsistencyCompletionPath);
@@ -2147,6 +2149,15 @@ var package = new
             passedCheckCount = JsonInt(phase646.RootElement, "checksPassed"),
             checkCount = JsonInt(phase646.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase646.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    completedModelPredictivityParameterCountAudit = phase647 is not null
+        ? new
+        {
+            status = JsonString(phase647.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase647.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase647.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase647.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

@@ -72,7 +72,12 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 647. Fourth completion round 645-646 done 2026-12-09:
+NEXT FREE PHASE NUMBER: 648. Phase647 done 2026-12-09: exact parameter count
+of the completed construction's flavour sector; not predictive in any viable
+scenario without a hand-imposed reality condition, and not robust to mixing
+with the exotic block. CONCLUSION OF THE COMPLETION LINE recorded in the journal
+entry "Predictivity count and conclusion of the completion line".
+Fourth completion round 645-646 done 2026-12-09:
 the family multiplicity three follows from the zero-form plus one-form content
 in any dimension and is not distinctive (645); only 51 (or 96) of the 16384
 dimensions of the large unitary algebra can be symmetry with chiral content
