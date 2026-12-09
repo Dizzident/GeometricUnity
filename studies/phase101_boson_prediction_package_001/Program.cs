@@ -145,6 +145,8 @@ const string Phase631GaugeAnomalyObjectionTransferAuditPath = "studies/phase631_
 const string Phase632ShiabFullTwoFormDomainUniquenessAuditPath = "studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/output/shiab_full_two_form_domain_uniqueness_audit_summary.json";
 const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/phase633_draft_standard_model_group_intersection_audit_001/output/draft_standard_model_group_intersection_audit_summary.json";
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
+const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
+const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
 const string Phase251UpstreamWzIdentityRuleSourceChainAuditPath = "studies/phase251_upstream_wz_identity_rule_source_chain_audit_001/output/upstream_wz_identity_rule_source_chain_audit.json";
 const string Phase252WzNormalizationClosureSourceContractAuditPath = "studies/phase252_wz_normalization_closure_source_contract_audit_001/output/wz_normalization_closure_source_contract_audit.json";
 const string Phase253GlobalObservedSectorVacuumScanPath = "studies/phase253_global_observed_sector_vacuum_scan_001/output/global_observed_sector_vacuum_scan.json";
@@ -644,6 +646,8 @@ using var phase631 = TryParseJson(Phase631GaugeAnomalyObjectionTransferAuditPath
 using var phase632 = TryParseJson(Phase632ShiabFullTwoFormDomainUniquenessAuditPath);
 using var phase633 = TryParseJson(Phase633DraftStandardModelGroupIntersectionAuditPath);
 using var phase634 = TryParseJson(Phase634FourteenDimensionalAnomalyPolynomialAuditPath);
+using var phase635 = TryParseJson(Phase635EffectiveChiralityCouplingClassificationAuditPath);
+using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAuditPath);
 using var phase251 = TryParseJson(Phase251UpstreamWzIdentityRuleSourceChainAuditPath);
 using var phase252 = TryParseJson(Phase252WzNormalizationClosureSourceContractAuditPath);
 using var phase253 = TryParseJson(Phase253GlobalObservedSectorVacuumScanPath);
@@ -2015,6 +2019,24 @@ var package = new
             passedCheckCount = JsonInt(phase634.RootElement, "passedCheckCount"),
             checkCount = JsonInt(phase634.RootElement, "checkCount"),
             promotedPhysicalMassClaimCount = JsonInt(phase634.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    effectiveChiralityCouplingClassificationAudit = phase635 is not null
+        ? new
+        {
+            status = JsonString(phase635.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase635.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase635.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase635.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    indefiniteFormQuadraticActionInertiaAudit = phase636 is not null
+        ? new
+        {
+            status = JsonString(phase636.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase636.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase636.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase636.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

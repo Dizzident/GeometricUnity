@@ -29958,3 +29958,34 @@ and fatal otherwise; positivity with the indefinite form open and serious;
 contraction operator not determined, and no member of the tested span is
 consistent at cubic order. Next exact tests: whether the field equation follows
 from the action; the inertia of the constrained second variation.
+
+### Structural tests, results seven and eight: the two open problems (2026-12-09)
+
+Phase635 (can a chiral spectrum emerge): NEGATIVE as written. The form defining
+the structure group is itself the pairing between each family and its conjugate
+partner, so no subgroup protects the families. Under every symmetry tried the
+unpaired families come with equally many unpaired conjugate families. The
+draft's decoupling of the two halves is algebraically coherent, but both halves
+remain present. An ingredient that distinguishes the halves is missing from the
+draft. No dynamics examined.
+
+Phase636 (signs of on-shell modes of the second-order action): NEGATIVE. With a
+criterion validated on compact and non-compact Yang-Mills and on linearized
+gravity, every reading of the contraction operator has on-shell principal-symbol
+modes of both signs on the full space, and gauge symmetry removes none. The
+split form-index signature alone already produces this; in the (1,3)/u(2,2)
+analogue the algebra form alone produces it. Restricting to the maximal compact
+subalgebra is not a consistent truncation and does not cure it. Limits:
+principal symbol at the trivial background; no full constraint analysis.
+
+Combined standing after eight audits: the draft's kinematics (sections 3, 4.2
+algebra, 11 tables) are correct and are largely standard facts in another real
+form. Its dynamics are not a well-defined testable theory as written: the
+contraction operator is not determined and no tested member is variational at
+cubic order; the second-order action has wrong-sign on-shell modes in every
+reading; the content must be non-chiral and no supplied mechanism yields a
+net-chiral spectrum; hypercharge depends on unsupplied choices. No numerical
+prediction can be extracted from the draft as it stands. What would change this
+is new input from the theory's side: a specified operator and action, a
+mechanism distinguishing the chiral halves, and a treatment of the indefinite
+form (for instance a constraint structure not present in the printed equations).

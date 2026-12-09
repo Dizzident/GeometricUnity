@@ -489,6 +489,8 @@
     <PhaseProject Include="../studies/phase632_shiab_full_two_form_domain_uniqueness_audit_001/Phase632ShiabFullTwoFormDomainUniquenessAudit.csproj" />
     <PhaseProject Include="../studies/phase633_draft_standard_model_group_intersection_audit_001/Phase633DraftStandardModelGroupIntersectionAudit.csproj" />
     <PhaseProject Include="../studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/Phase634FourteenDimensionalAnomalyPolynomialAudit.csproj" />
+    <PhaseProject Include="../studies/phase635_effective_chirality_coupling_classification_audit_001/Phase635EffectiveChiralityCouplingClassificationAudit.csproj" />
+    <PhaseProject Include="../studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/Phase636IndefiniteFormQuadraticActionInertiaAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />
