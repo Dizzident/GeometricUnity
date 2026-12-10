@@ -1,0 +1,56 @@
+Phase662 - predictions and health criteria, written BEFORE any code of this phase was compiled or run.
+OUR construction (one handedness per field, added positive structure). Not the author's theory. No prediction,
+no comparison with observation. promotedPhysicalMassClaimCount = 0.
+
+HEALTH CRITERIA (fixed here; not to be changed)
+Momentum along one axis, p = (E, 0, 0, k); the Hermitian symbol is K = E*A - k*B and commutes with the rotation
+about the axis, so it splits into helicity blocks. Per block, after (i) removing the common kernel of A and B
+(field combinations absent from the action) and (ii) removing each first-order gauge direction v = E*v0 + k*v1
+together with its constraint (reduced space = {u : v0^dagger B u = 0} / span(v0, v1)):
+ H1 the reduced pencil is regular (otherwise: "unclassified singular", counted as NOT healthy);
+ H2 every finite root E/k is exactly +1 or -1 (light cone);
+ H3 every root is semisimple (geometric = algebraic multiplicity; no non-diagonalisable multiple root);
+ H4 the form A restricted to each root space is positive definite (no wrong-sign mode), with the sign convention
+    in which the single Weyl control L = phi-bar p-slash phi is positive.
+A member is HEALTHY when every block satisfies H1-H4. It is STRICTLY healthy when in addition no block has a
+common kernel (every field combination is present in the action). Healthy but not strict = "degenerate healthy".
+Counts: N3/2 = number of positive roots in the helicity +3/2 block; N1/2 = number of positive roots in the
+helicity +1/2 block (the -h blocks must mirror them). Signed counts use the phase660 convention (left-handed 16
+counts +1).
+
+PREDICTIONS
+P1  Bookkeeping: zeta- restricted = 2 (L;16) + (L;144bar) + ((1,1/2);16bar) plus conjugates, as in the phase660
+    table; nu+ = (L;16). In four-dimensional terms zeta_mu is a right-handed vector-spinor valued in the 16.
+P2  No zeroth-order (mass-type) invariant exists on the set {nu+, zeta-} under base Lorentz x Spin(6)xSpin(4):
+    0 holomorphic, 0 sesquilinear. For equal handedness (nu+, zeta+) at least one exists.
+P3  A WEYL vector-spinor has FOUR real first-order invariants, not three: the three words of the task plus the
+    imaginary part of the mixed coefficient. Modulo algebraic field redefinitions one real invariant remains.
+P4  With n Weyl fields of the same internal type the family has (n+2)^2 real parameters. "Label" family
+    (16 and 144 treated as labels): 16 + 1 = 17. Full residual-group family: 25 + 25 + 4 = 54.
+P5  Under Spin(6)xSpin(4) the 144bar contains one further copy of (4,2,1)+(4bar,1,2); so each of these two
+    classes holds three Weyl fields (nu, fibre gamma-trace, the 144-borne piece) and one vector-spinor.
+P6  Dressed internal form: positive on the gamma-trace part (16,0) and on the gamma-traceless part (144,0).
+    Index undressed: (96,64) on the 160; gamma-trace part still positive; gamma-traceless part (80,64).
+P7  The gauge-invariant vector-spinor word (c1,c2,c3) = (1,-1,1) is singular with one gauge direction in each
+    helicity +-1/2 block; for one overall sign it is healthy with exactly one root in each of h = +-3/2 and
+    none in h = +-1/2.
+P8  In the irreducible parametrisation (a; b; A) the singular (gauge) locus is the hypersurface
+    2 a det(A) = 3 b adj(A) b^dagger (codimension one).
+P9  The gamma-traceless vector-spinor alone (b = 0, a != 0) is unhealthy. Every member with a != 0 off the
+    gauge hypersurface is unhealthy (expected: non-diagonalisable double root, from box(lambda) = 0). The
+    "hyperbolic" cores (a Weyl field entering only through a mixed kinetic term) are unhealthy. Hence a
+    gauge-type symmetry is FORCED whenever the gamma-traceless part has a kinetic term.
+P10 Strictly healthy set: N3/2 = 1 and N1/2 = n at every point (rigid). Label reading: N1/2(16) = 2,
+    signed +2; N3/2(16) = 1, signed -1; N1/2(144) = 1, signed -1. Residual-group reading: 3 in each of
+    (4,2,1) and (4bar,1,2). Degenerate healthy loci: N1/2 drops below n when the reduced Weyl kinetic form
+    acquires a null direction; and on a = b = 0 the content is N3/2 = 0, N1/2 up to n+1.
+P11 a = 0, b != 0: unhealthy (uncertain).
+P12 Of the two complex nu-zeta cross words exactly one combination is invariant under delta zeta = d epsilon
+    with nu inert; cross terms are allowed on the healthy set and removable by a field redefinition; nu need
+    not take part; the parameter has the handedness of zeta. Which of the three naive units is removed is NOT
+    invariant: it is the combination the gamma-traceless part couples to.
+P13 SU(4) cubic coefficient of the strictly healthy content: 0 (each full multiplet cancels by itself); on
+    degenerate loci it is 2 (n1 - n2) in units of the 4, n1 and n2 the counts in (4,2,1) and (4bar,1,2).
+P14 A generic random member of the family is regular and unhealthy.
+P15 The constants s, b of phase661 enter no count.
+LEAST CERTAIN: P11; the kind of unhealthiness in P9 (wrong sign versus non-diagonalisable); the (80,64) of P6.

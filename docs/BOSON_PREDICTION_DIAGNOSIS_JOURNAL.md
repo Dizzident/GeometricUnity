@@ -30519,3 +30519,26 @@ indefinite before gauge reduction, with the handedness tension unresolved. And
 the protection of the chiral families from mass-type terms holds only in the
 abstract-bundle reading; in the draft's soldered reading eight such invariants
 exist. Not promoted; no prediction.
+
+### Healthy content: Phase662 (2026-12-10)
+
+In our single-handedness construction with the added positive structure, at
+free level and with base dependence only, health forces a gauge-type symmetry
+on the vector-spinor part of the one-form field. The propagating content is
+then rigid on the strictly healthy set: one helicity-three-halves multiplet
+in the 16 and two spin-half 16-families if the internal representation is
+read as a label, or three per class under the actual residual compact group
+(the extra one coming from the 144-type part). One of Phase660's three naive
+units is the gauge part and does not propagate.
+
+Corrections to earlier records: the cross-coupling of the two fields is
+removable by a field redefinition, so it does not select their relative
+handedness (the Phase660 addendum said it did).
+
+The shape "two ordinary families plus a third tied to the vector-spinor" is
+what the draft's text describes; in the healthy free theory the third is a
+helicity-three-halves multiplet, not a spin-half family. This is a comparison
+with a document. It is not a prediction: the construction departs from the
+draft in three listed ways, the two readings give different integers, and a
+charged massless vector-spinor is recalled to be inconsistent once
+interactions are switched on, which has not been analysed.
