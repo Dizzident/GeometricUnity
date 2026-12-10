@@ -86,7 +86,17 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 665. Phase664 done 2026-12-10: with chirality
+NEXT FREE PHASE NUMBER: 666. Phase665 done 2026-12-10 after an independent
+review of the program's framing. IMPORTANT REFRAMING: Phases 654-656 did not
+use the draft's distinguished connection, so "the draft's own branch" and
+"soldered branch closed" are withdrawn as labels. On the draft-literal
+background the tautological metric has a unique Einstein point (lambda = 1/5,
+fibre signature (7,3), the sector the draft sets aside) where the displacement
+equation has an exact solution on the tautological ansatz. What propagates
+there is the open next question. Four further reviewer claims are recorded as
+unverified in IMPLEMENTATION_P665.md. See the journal entry "Reframing:
+Phase665".
+Phase664 done 2026-12-10: with chirality
 confined to spin-half fields the content is consistent at free level, but two
 families arise only by choice on a tuned locus, the draft-type operator gives
 one, and no mechanism examined forces two. The forced two-plus-one reading of

@@ -1,0 +1,528 @@
+{
+  "phaseId": "phase665-total-space-einstein-point-and-literal-vacuum-audit",
+  "terminalStatus": "total-space-einstein-point-and-literal-vacuum-audit-complete-exploration-reproduced-unique-einstein-point-in-the-signature-sector-the-draft-sets-aside-displacement-equation-solved-on-the-ansatz-reality-convention-dependent",
+  "scope": "OUR analysis of the draft-literal background (Levi-Civita connection of the tautological metric on the bundle of Lorentzian metrics over flat R^4). Not the author\u0027s theory. No prediction. No comparison with observation. The solution of the displacement equation on the invariant ansatz is not claimed to be healthy or meaningful; no fluctuation spectrum is computed.",
+  "checks": [
+    {
+      "checkId": "A1-hypersurface-model-n2-symbolic",
+      "passed": true,
+      "detail": "n = 2, symbolic in x, g, s, mu (polynomial identities): Q = P^T diag(g,s) P has blocks (g, -g x, x g x \u002B s): True; explicit inverse verified: True; (Q^-1)_33 = 1/s: True; det Q = s det g: True; induced form of tr(Q^-1 dQ Q^-1 dQ) - mu tr(Q^-1 dQ)^2 equals (2/s) g(dx,dx) \u002B G_mu(dg,dg) on all 25 components: True"
+    },
+    {
+      "checkId": "A2-hypersurface-model-n4-rational-points",
+      "passed": true,
+      "detail": "n = 4: at 6 random rational points (x, Lorentzian g = A^T eta A), s in {1, -2, 3/5, -7/4, 5, -1/3}: tr(W_a W_b) = (2/s) g(dx,dx) (\u002B) tr(g^-1 h g^-1 k) and tr W_a tr W_b = 0 (\u002B) tr(g^-1 h) tr(g^-1 k) on all 196 components (so the identity holds for every mu, L = s/2); (Q^-1)_55 = 1/s; det Q = s det g: True. [sampled in the point; the general-point statement at n = 4 rests on the exploration\u0027s hand derivation]"
+    },
+    {
+      "checkId": "B0-nomizu-gram-equals-tautological-metric-on-orbit-fields",
+      "passed": true,
+      "detail": "n = 2, 3, 4, 15 rational (lambda, L, h): the metric h g(dx,dx) \u002B L G_lambda(dg,dg) evaluated on the fundamental fields (b, dg = -(M^T eta \u002B eta M)) of the basis of aff(n) at (x = 0, g = eta) is diagonal with the Gram entries used below (h eta; 8 L eta_i eta_j; 4 L |d|^2; 4 L n (1 - n lambda)), the so(1,n-1) generators give the zero tangent vector, and [h,m] in m: True"
+    },
+    {
+      "checkId": "B1-nomizu-symbolic-ricci-blocks-n2",
+      "passed": true,
+      "detail": "n = 2, dim 5, symbolic in L, w = 1 - 2 lambda, h (Laurent polynomial identities): Lambda(X) skew: True; torsion-free: True; R(X,Y) skew: True; first Bianchi: True; pair symmetry: True; Ricci diagonal in the adapted basis (mixed block 0): True; Ric/g = -1/(4 L w) on the 2 horizontal directions and the fibre trace direction, = -3/(4 L) on the 2 traceless fibre directions, h drops out: True"
+    },
+    {
+      "checkId": "B2-einstein-iff-lambda-one-over-n-plus-one-n2",
+      "passed": true,
+      "detail": "n = 2: (r_H - r_S) * 4 L w = 3 w - 1 identically: True, so Einstein iff w = 1/3, i.e. lambda = 1/3, for every L != 0 of either sign; w \u003C 0 (lambda \u003E 1/2) gives r_H / r_S = 1/(3 w) \u003C 0, so no Einstein point there for any L. At lambda = 1/3: Ric = -3/4/L g, R = -15/4/L; scalar curvature in general = -3/(4 L w) - 6/(4 L): True"
+    },
+    {
+      "checkId": "B1-nomizu-symbolic-ricci-blocks-n3",
+      "passed": true,
+      "detail": "n = 3, dim 9, symbolic in L, w = 1 - 3 lambda, h (Laurent polynomial identities): Lambda(X) skew: True; torsion-free: True; R(X,Y) skew: True; first Bianchi: True; pair symmetry: True; Ricci diagonal in the adapted basis (mixed block 0): True; Ric/g = -1/(4 L w) on the 3 horizontal directions and the fibre trace direction, = -4/(4 L) on the 5 traceless fibre directions, h drops out: True"
+    },
+    {
+      "checkId": "B2-einstein-iff-lambda-one-over-n-plus-one-n3",
+      "passed": true,
+      "detail": "n = 3: (r_H - r_S) * 4 L w = 4 w - 1 identically: True, so Einstein iff w = 1/4, i.e. lambda = 1/4, for every L != 0 of either sign; w \u003C 0 (lambda \u003E 1/3) gives r_H / r_S = 1/(4 w) \u003C 0, so no Einstein point there for any L. At lambda = 1/4: Ric = -1/L g, R = -9/L; scalar curvature in general = -4/(4 L w) - 20/(4 L): True"
+    },
+    {
+      "checkId": "B1-nomizu-symbolic-ricci-blocks-n4",
+      "passed": true,
+      "detail": "n = 4, dim 14, symbolic in L, w = 1 - 4 lambda, h (Laurent polynomial identities): Lambda(X) skew: True; torsion-free: True; R(X,Y) skew: True; first Bianchi: True; pair symmetry: True; Ricci diagonal in the adapted basis (mixed block 0): True; Ric/g = -1/(4 L w) on the 4 horizontal directions and the fibre trace direction, = -5/(4 L) on the 9 traceless fibre directions, h drops out: True"
+    },
+    {
+      "checkId": "B2-einstein-iff-lambda-one-over-n-plus-one-n4",
+      "passed": true,
+      "detail": "n = 4: (r_H - r_S) * 4 L w = 5 w - 1 identically: True, so Einstein iff w = 1/5, i.e. lambda = 1/5, for every L != 0 of either sign; w \u003C 0 (lambda \u003E 1/4) gives r_H / r_S = 1/(5 w) \u003C 0, so no Einstein point there for any L. At lambda = 1/5: Ric = -5/4/L g, R = -35/2/L; scalar curvature in general = -5/(4 L w) - 45/(4 L): True"
+    },
+    {
+      "checkId": "B3-scalar-curvature-equals-phase652-constant",
+      "passed": true,
+      "detail": "n = 4: scalar curvature of the Nomizu computation equals C(lambda)/L with phase652\u0027s C = -(25 - 90 lambda)/(2(1 - 4 lambda)) at 14 rational lambda and L = 1, -3/2 (two Moebius functions of lambda agreeing at more than 3 points are equal): True; phase652 STUDY.md contains that formula verbatim: True; the exploration\u0027s general-n form of the same pieces agrees for n = 2, 3, 4: True; R L = -35/2 at lambda = 1/5 (n = 4), -15/4 at lambda = 1/3 (n = 2), 0 at lambda = 5/18 (n = 4, Ricci-scalar-flat but not Einstein): True"
+    },
+    {
+      "checkId": "B4-symbolic-curvature-evaluates-to-direct-rational-curvature",
+      "passed": true,
+      "detail": "n = 4: all 115248 Riemann components of the symbolic computation evaluated at 3 rational (lambda, L) equal the direct rational computation: True"
+    },
+    {
+      "checkId": "C1-signatures",
+      "passed": true,
+      "detail": "all 30 members: lambda \u003C 1/4: fibre (7,3), total (8,6) for L \u003E 0 and (3,7), (4,10) for L \u003C 0; lambda \u003E 1/4: fibre (6,4), total (7,7) for L \u003E 0 and (4,6), (5,9) for L \u003C 0: True. At lambda = 1/5, L = 1: fibre (7,3), total (8,6)"
+    },
+    {
+      "checkId": "C2-locally-symmetric-at-lambda-one-fifth",
+      "passed": true,
+      "detail": "lambda = 1/5, L in {1, -1, 3/2, -2/7}: Einstein: True; nabla Riem = Lambda(Z).Riem = 0 for all 14 Z (exact): True; span of the 91 curvature operators has dimension 10/10/10/10, is closed under brackets and under ad Lambda(Z) (holonomy algebra, exact rational closure): True; Killing form inertia L=1:(6,4,0) L=-1:(4,6,0) L=3/2:(6,4,0) L=-2/7:(4,6,0) [(6,4): so(2,3); (4,6): so(1,4)]; trace form of the 14-dim representation (6,4,0) (4,6,0) (6,4,0) (4,6,0); commutant in gl(14): dimension 1/1/1/1 (upper bound 196 - rank mod p, lower bound the identity) so the action is irreducible; stabiliser of Riem in so(T): dimension 10/10/10/10 (upper bound 91 - rank mod p; lower bound: the 10 holonomy elements annihilate Riem exactly: True); the isotropy so(1,3) lies inside the holonomy algebra: True; modulus 2147483629 prime: True"
+    },
+    {
+      "checkId": "C3-other-members-sampled-not-locally-symmetric",
+      "passed": true,
+      "detail": "SAMPLED: 26 members (13 rational lambda != 1/5, L = \u002B1 and -1): none Einstein; nabla Riem != 0 (nonzero components in the adapted basis: 688); span of curvature operators of dimension 16; the Lie algebra they generate has rank 91 mod p, hence is all of so(T) (dimension 91, holonomy algebra 91); stabiliser of Riem in so(T): dimension 6 exactly (the isotropy so(1,3) annihilates Riem exactly; rank mod p of A -\u003E A.Riem is 85): True"
+    },
+    {
+      "checkId": "D1-algebra-generated-by-the-four-connection-matrices",
+      "passed": true,
+      "detail": "X_m = Lambda(e_m), m = 0..3, has only tangent-normal blocks at all 30 members: True; generated Lie algebra: dimension 10 at lambda = 1/5 (exact closure; equal to the holonomy algebra: True); dimension 91 at the 26 SAMPLED other members (rank 91 mod p = full): True"
+    },
+    {
+      "checkId": "C5-n2-killing-fields-of-sl3-symbolic",
+      "passed": true,
+      "detail": "n = 2, symbolic in (x, g, s, lambda), L = s/2: the 9 generators of gl(3) acting on Q (compensated to stay on the hypersurface) give vector fields tangent to it: True; the identity generator gives the zero field: True; span of the 9 fields has rank 8 (at 8 rational points; at most 8 by the previous statement); Lie derivative of g_tot vanishes identically in lambda for 7 of 9 (the affine ones and the dilation); at lambda = 1/3 for 9 of 9 (8 independent Killing fields, sl(3)); at lambda = 0 it fails for exactly 2: (2,0) (2,1) (the two projective ones); their Lie derivative is divisible by (1 - 3 lambda): True"
+    },
+    {
+      "checkId": "E1-covariance-and-closed-ansatz",
+      "passed": true,
+      "detail": "lambda = 1/5, L in {1, 2, 1/3, -1}, both Clifford signs, in the non-normalised Nomizu frame (Clifford algebra of the rational Gram form, no square roots): [sigma(A), Gamma_c] = Gamma_d A^d_c for all 91 generators of so(T), sigma(A) = (1/(4 eps)) A_de Gamma^d Gamma^e: True; hence F_ab = (1/(4 eps)) R_cdab Gamma^c Gamma^d is the curvature of the spin lift; (nabla_Z T)_b = [sigma(Lambda(Z)), T_b] - T_c Lambda(Z)^c_b = 0 for T = Gamma_a e^a and all 14 Z, so d_B T = 0: True; (T^T)_ab = [T_a, T_b] = 2 x^2 Gamma_a Gamma_b: True"
+    },
+    {
+      "checkId": "E2-e3a-of-background-curvature-and-of-the-quadratic-term",
+      "passed": true,
+      "detail": "convention {Gamma_a,Gamma_b} = 2 g_ab: E3A(F_B)_j = -(15/(2L)) Gamma_j and E3A(T^T)_j = 312 x^2 Gamma_j at L = 1, 2, 1/3, -1: True (values L=1:-15/2 L=2:-15/4 L=1/3:-45/2 L=-1:15/2; the 1/L law for every L follows from the symbolic Ricci tensor of B1 and the identity of E3)"
+    },
+    {
+      "checkId": "E2b-opposite-clifford-sign-literal-formulas",
+      "passed": true,
+      "detail": "convention {Gamma_a,Gamma_b} = -2 g_ab (COMPUTED here; the exploration only argued it), same literal formulas: E3A(F_B)_j = c Gamma_j with c: L=1:15/2 L=2:15/4 L=1/3:45/2 L=-1:-15/2; E3A(T^T)_j = c x^2 Gamma_j with c: L=1:312 L=2:312 L=1/3:312 L=-1:312; i.e. n_E(312 x^2 \u002B 15/(2L)) \u002B kappa x = 0, which is the exploration\u0027s printed form -312 x^2 - 15/(2L) \u002B kappa x/n_E = 0 after an overall sign and kappa -\u003E -kappa (a normalisation of the operator): True"
+    },
+    {
+      "checkId": "E4-true-cubic-gradient-on-the-ansatz-and-adjoint-term",
+      "passed": true,
+      "detail": "V3(T) = sum_j g^jj Sc(T_j E3A(T^T)_j): its gradient on T = x Gamma is 3 x E3A(T^T) (936 = 3 * 312 for both Clifford signs): True; adjoint E3A^*(T0)_ab = -24 eps x Gamma_a Gamma_b: True; that two-form is parallel (explicitly, all Z, a, b): True, so the d_B term contributes nothing to the equation on the ansatz (d_B T = 0 and the divergence of a parallel form vanishes)"
+    },
+    {
+      "checkId": "E3-e3a-equals-minus-einstein-tensor-on-a-spanning-set",
+      "passed": true,
+      "detail": "E3A(F)_j = -(Ric_jc - R g_jc/2) Gamma^c for F_ab = (1/4) R_cdab Gamma^c Gamma^d, verified exactly on all 5565 Kulkarni-Nomizu products of elementary symmetric tensors in the Gram frame of lambda = 1/5, L = 1 (failures: 0; products with a nonzero Einstein tensor: 2366). These products span the algebraic curvature tensors [recalled], so by linearity the identity holds for every algebraic curvature tensor of this metric signature"
+    },
+    {
+      "checkId": "E5-cubic-gradient-not-three-times-naive-at-a-generic-point",
+      "passed": true,
+      "detail": "orthonormal-frame algebra of signature (8,6): at T = Gamma the exact derivative of t -\u003E V3(T \u002B t dT) (cubic polynomial, 4 evaluations) equals the gradient formula and 3 x naive in 4 directions: True; for 12 of 12 perturbations T = Gamma \u002B (three random monomials of degree 1 to 3) the one-forms \u0027true gradient\u0027 and \u00273 x naive\u0027 differ; at one explicit such T the exact derivative equals the gradient formula but NOT 3 x naive: T = Gamma_a e^a plus: [5] (1)*G[2,4,6]; [8] (1)*G[0,9]; [12] (1)*G[13]; direction [0] (1)*G[8,9]; [4] (-1)*G[0,7]; [5] (-1)*G[1,2]; [8] (-1)*G[10]; [13] (1)*G[1,3]; derivative 56, gradient formula 56, 3 x naive 12"
+    },
+    {
+      "checkId": "E6-quadratic-equation-roots-and-on-shell-density",
+      "passed": true,
+      "detail": "convention \u002B: n_E(312 x^2 - 15/(2L)) \u002B kappa x = 0; discriminant kappa^2 \u002B 9360 n_E^2/L (coefficient -4 alpha beta = 9360/L at L = 1, 2, 1/3) and product of roots alpha/beta = -5/(208 L) \u003C 0, so two real roots of opposite sign for L \u003E 0 and every real kappa: True; exact instance L = 1, n_E = 1, kappa = 48: roots 5/52, -1/4: True; on-shell density from the computed pairings equals 7 n_E x (208 L x^2 \u002B 15)/(2L) != 0 at 18 rational (x, n_E): True. Convention -: discriminant kappa^2 - 9360 n_E^2/L, real roots only if kappa^2 \u003E= 9360 n_E^2/L: True. Convention \u002B with L = -1 (signature (4,10)): discriminant kappa^2 - 9360 n_E^2: True. Reality of the solution depends on the real-form convention."
+    },
+    {
+      "checkId": "E7-curvature-at-the-solution-neither-flat-nor-constant-curvature-type",
+      "passed": true,
+      "detail": "F_A = F_B \u002B T^T on the ansatz; T^T is the spin lift of the constant-curvature-type tensor 4 x^2 (g_ca g_db - g_cb g_da): True; the curvature operator of the background has rank 10 on the 91-dimensional space of two-forms (exact), neither 0 nor 91, and has components off the diagonal pairing: True; so background \u002B c * identity is never zero and never a multiple of the identity: F_A is neither flat nor of constant-curvature type for any real x"
+    },
+    {
+      "checkId": "E8-other-lambda-invariant-degree-one-ansatz-does-not-close",
+      "passed": true,
+      "detail": "SAMPLED lambda = 0, 1/2, 13/50, 1 (L = 1): T = x Gamma_a e^a is still d_B-closed, but E3A(F_B)_j = c_j Gamma_j takes two distinct values (c = -(r - R/2) on the two Ricci blocks) while E3A(T^T) = 312 x^2 Gamma_j is uniform, so no x solves the equation; on the three-parameter invariant ansatz T = sum_blocks x_k P_k Gamma, d_B T has rank 2 in (x_e, x_0, x_I) and E3A(d_B T) (Clifford degree 2 only, so it cannot cancel against the degree-1 terms) also has rank 2: it vanishes only for the uniform ansatz. Hence the draft-form equation E3A(F_A) \u002B kappa T = 0 has no solution on the invariant degree-one ansatz at these lambda: True. [The true Euler-Lagrange equation on the non-uniform block ansatz was not analysed.]"
+    },
+    {
+      "checkId": "E9-real-128-matrix-route",
+      "passed": true,
+      "detail": "real integer 128 x 128 signed-permutation gammas of signature (8,6) (orthonormal frame of lambda = 1/5, L = 1): Clifford relations: True; nonempty ordered monomials with nonzero trace: 0 of 16383 (so the 2^14 monomials are trace-orthogonal: the representation is faithful, Cl(8,6) = M(128,R), and tr/128 is the scalar part); abstract product rule equals the matrix product on 20000 random monomial pairs: True; covariance on the 91 generators: True; [Gamma_a,Gamma_b] = 2 Gamma_a Gamma_b: True; E3A(T^T)_j = 312 Gamma_j: True; E3A(F_B) by square classes of the frame normalisations {1,2,3,6,10,15,30}: class 1 gives -15/2 Gamma_j, the irrational classes give 0 exactly: True; E3A = -(Ric - R g/2).Gamma on 2 random integer algebraic curvature tensors: True; true cubic gradient at the ansatz = 936 Gamma_a: True; generic counterexample re-evaluated with matrices (gradient formula 56, 3 x naive 12) agrees with the abstract computation: True"
+    },
+    {
+      "checkId": "F1-draft-text-quotes",
+      "passed": true,
+      "detail": "all 25 quoted fragments found at the stated 1-based line numbers of the draft text mirror (trace sign 913-917; signature discussion 1074-1089; Levi-Civita connection of the metric on TY 1764-1767; eq 9.8, eq 9.10 and its annotation 2236-2253; eq 12.4 with denominators 2 and 3, 2994-3000): True"
+    }
+  ],
+  "checksPassed": 27,
+  "checksTotal": 27,
+  "tables": {
+    "nomizuSymbolic": [
+      {
+        "n": 2,
+        "dimM": 5,
+        "lambdaInSo": true,
+        "torsionFree": true,
+        "curvatureInSo": true,
+        "firstBianchi": true,
+        "pairSymmetry": true,
+        "ricciOffDiagonalZero": true,
+        "ricciOverMetricByBlock": {
+          "e": "(-1/4)*L^-1*w^-1",
+          "S": "(-3/4)*L^-1",
+          "D": "(-3/4)*L^-1",
+          "I": "(-1/4)*L^-1*w^-1"
+        },
+        "scalarCurvature": "(-3/4)*L^-1*w^-1 \u002B (-3/2)*L^-1",
+        "einsteinConditionTimes4Lw": "(-1) \u002B (3)*w",
+        "einsteinLambda": "1/3",
+        "einsteinConstantTimesL": "-3/4",
+        "scalarCurvatureTimesLAtEinsteinPoint": "-15/4"
+      },
+      {
+        "n": 3,
+        "dimM": 9,
+        "lambdaInSo": true,
+        "torsionFree": true,
+        "curvatureInSo": true,
+        "firstBianchi": true,
+        "pairSymmetry": true,
+        "ricciOffDiagonalZero": true,
+        "ricciOverMetricByBlock": {
+          "e": "(-1/4)*L^-1*w^-1",
+          "S": "(-1)*L^-1",
+          "D": "(-1)*L^-1",
+          "I": "(-1/4)*L^-1*w^-1"
+        },
+        "scalarCurvature": "(-1)*L^-1*w^-1 \u002B (-5)*L^-1",
+        "einsteinConditionTimes4Lw": "(-1) \u002B (4)*w",
+        "einsteinLambda": "1/4",
+        "einsteinConstantTimesL": "-1",
+        "scalarCurvatureTimesLAtEinsteinPoint": "-9"
+      },
+      {
+        "n": 4,
+        "dimM": 14,
+        "lambdaInSo": true,
+        "torsionFree": true,
+        "curvatureInSo": true,
+        "firstBianchi": true,
+        "pairSymmetry": true,
+        "ricciOffDiagonalZero": true,
+        "ricciOverMetricByBlock": {
+          "e": "(-1/4)*L^-1*w^-1",
+          "S": "(-5/4)*L^-1",
+          "D": "(-5/4)*L^-1",
+          "I": "(-1/4)*L^-1*w^-1"
+        },
+        "scalarCurvature": "(-5/4)*L^-1*w^-1 \u002B (-45/4)*L^-1",
+        "einsteinConditionTimes4Lw": "(-1) \u002B (5)*w",
+        "einsteinLambda": "1/5",
+        "einsteinConstantTimesL": "-5/4",
+        "scalarCurvatureTimesLAtEinsteinPoint": "-35/2"
+      }
+    ],
+    "displacementEquationIngredients": [
+      {
+        "L": "1",
+        "cliffordSign": 1,
+        "signature": "(8,6)",
+        "e3aOfBackgroundCurvatureCoefficient": "-15/2",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "-24",
+        "pairingTWithE3aF": "105",
+        "pairingTWithE3aTT": "-4368",
+        "pairingTT": "-14"
+      },
+      {
+        "L": "1",
+        "cliffordSign": -1,
+        "signature": "(8,6)",
+        "e3aOfBackgroundCurvatureCoefficient": "15/2",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "24",
+        "pairingTWithE3aF": "105",
+        "pairingTWithE3aTT": "4368",
+        "pairingTT": "14"
+      },
+      {
+        "L": "2",
+        "cliffordSign": 1,
+        "signature": "(8,6)",
+        "e3aOfBackgroundCurvatureCoefficient": "-15/4",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "-24",
+        "pairingTWithE3aF": "105/2",
+        "pairingTWithE3aTT": "-4368",
+        "pairingTT": "-14"
+      },
+      {
+        "L": "2",
+        "cliffordSign": -1,
+        "signature": "(8,6)",
+        "e3aOfBackgroundCurvatureCoefficient": "15/4",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "24",
+        "pairingTWithE3aF": "105/2",
+        "pairingTWithE3aTT": "4368",
+        "pairingTT": "14"
+      },
+      {
+        "L": "1/3",
+        "cliffordSign": 1,
+        "signature": "(8,6)",
+        "e3aOfBackgroundCurvatureCoefficient": "-45/2",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "-24",
+        "pairingTWithE3aF": "315",
+        "pairingTWithE3aTT": "-4368",
+        "pairingTT": "-14"
+      },
+      {
+        "L": "1/3",
+        "cliffordSign": -1,
+        "signature": "(8,6)",
+        "e3aOfBackgroundCurvatureCoefficient": "45/2",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "24",
+        "pairingTWithE3aF": "315",
+        "pairingTWithE3aTT": "4368",
+        "pairingTT": "14"
+      },
+      {
+        "L": "-1",
+        "cliffordSign": 1,
+        "signature": "(4,10)",
+        "e3aOfBackgroundCurvatureCoefficient": "15/2",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "-24",
+        "pairingTWithE3aF": "-105",
+        "pairingTWithE3aTT": "-4368",
+        "pairingTT": "-14"
+      },
+      {
+        "L": "-1",
+        "cliffordSign": -1,
+        "signature": "(4,10)",
+        "e3aOfBackgroundCurvatureCoefficient": "-15/2",
+        "e3aOfTWedgeTCoefficient": "312",
+        "trueCubicGradientCoefficient": "936",
+        "adjointCoefficient": "24",
+        "pairingTWithE3aF": "-105",
+        "pairingTWithE3aTT": "4368",
+        "pairingTT": "14"
+      }
+    ],
+    "displacementEquation": {
+      "conventionPlus": "n_E (312 x^2 - 15/(2L)) \u002B kappa x = 0; x = (-kappa \u002B- sqrt(kappa^2 \u002B 9360 n_E^2/L)) / (624 n_E); L \u003E 0: two real roots of opposite sign for every real kappa",
+      "conventionMinus": "n_E (312 x^2 \u002B 15/(2L)) \u002B kappa x = 0 (literal); equivalently -312 x^2 - 15/(2L) \u002B kappa x/n_E = 0 after an overall sign and kappa -\u003E -kappa; real roots iff kappa^2 \u003E= 9360 n_E^2/L",
+      "statement": "whether the displacement equation on the invariant ansatz has real solutions for every kappa depends on the real-form (Clifford sign) convention",
+      "rows": [
+        {
+          "L": "1",
+          "alpha": "-15/2",
+          "beta": "312",
+          "discriminantCoefficientOfNESquared": "9360",
+          "productOfRoots": "-5/208"
+        },
+        {
+          "L": "2",
+          "alpha": "-15/4",
+          "beta": "312",
+          "discriminantCoefficientOfNESquared": "4680",
+          "productOfRoots": "-5/416"
+        },
+        {
+          "L": "1/3",
+          "alpha": "-45/2",
+          "beta": "312",
+          "discriminantCoefficientOfNESquared": "28080",
+          "productOfRoots": "-15/208"
+        }
+      ],
+      "exactInstance": "L = 1, n_E = 1, kappa = 48: roots 5/52 and -1/4",
+      "onShellActionDensity": "7 n_E x (208 L x^2 \u002B 15) / (2 L), nonzero for L \u003E 0 and real x != 0 (x = 0 is not a root)"
+    },
+    "otherLambdaAnsatz": [
+      {
+        "lambda": "0",
+        "uniformAnsatzClosed": true,
+        "e3aOfBackgroundCurvatureCoefficients": [
+          "-6",
+          "-5"
+        ],
+        "e3aOfTWedgeTCoefficient": "312",
+        "rankOfDBOnThreeBlockAnsatz": 2,
+        "rankOfE3aOfDBOnThreeBlockAnsatz": 2,
+        "e3aOfDBHasCliffordDegreeTwoOnly": true
+      },
+      {
+        "lambda": "1/2",
+        "uniformAnsatzClosed": true,
+        "e3aOfBackgroundCurvatureCoefficients": [
+          "-21/4",
+          "-15/4"
+        ],
+        "e3aOfTWedgeTCoefficient": "312",
+        "rankOfDBOnThreeBlockAnsatz": 2,
+        "rankOfE3aOfDBOnThreeBlockAnsatz": 2,
+        "e3aOfDBHasCliffordDegreeTwoOnly": true
+      },
+      {
+        "lambda": "13/50",
+        "uniformAnsatzClosed": true,
+        "e3aOfBackgroundCurvatureCoefficients": [
+          "15/4",
+          "45/4"
+        ],
+        "e3aOfTWedgeTCoefficient": "312",
+        "rankOfDBOnThreeBlockAnsatz": 2,
+        "rankOfE3aOfDBOnThreeBlockAnsatz": 2,
+        "e3aOfDBHasCliffordDegreeTwoOnly": true
+      },
+      {
+        "lambda": "1",
+        "uniformAnsatzClosed": true,
+        "e3aOfBackgroundCurvatureCoefficients": [
+          "-11/2",
+          "-25/6"
+        ],
+        "e3aOfTWedgeTCoefficient": "312",
+        "rankOfDBOnThreeBlockAnsatz": 2,
+        "rankOfE3aOfDBOnThreeBlockAnsatz": 2,
+        "e3aOfDBHasCliffordDegreeTwoOnly": true
+      }
+    ],
+    "structuralConclusion": "Statement about OUR computation and the draft\u0027s text: writing the draft\u0027s freedom in the sign of the trace direction as the one-parameter family G_lambda, the tautological total-space metric over flat X is Einstein for exactly one value, lambda = 1/5 (either sign of L). That value has lambda \u003C 1/4, i.e. fibre signature (7,3) or (3,7) and total signature (8,6) or (4,10): the trace-sign sector that the draft\u0027s text sets aside (lines 1084-1085). In the sector the draft adopts (lambda \u003E 1/4: fibre (6,4)/(4,6), total (7,7) or (5,9)) the family has no Einstein point. In our parametrisation the Frobenius form as printed in eq 3.8 is lambda = 0 and the same form with the sign of the trace component reversed at unchanged size is lambda = 1/2 [our reading]; both are among the sampled members and neither is Einstein.",
+    "inferredNotComputed": [
+      "Killing algebra of dimension 24 at lambda = 1/5 (n = 4): INFERRED from nabla Riem = 0 (computed) and the 10-dimensional stabiliser of Riem (computed) through the recalled theorem that on a locally symmetric space every skew endomorphism preserving the curvature integrates to a local isometry fixing the point (14 \u002B 10 = 24 = dim sl(5)). Not computed at n = 4. At n = 2 the 8 Killing fields are exhibited symbolically (check C5).",
+      "Identification of the 10-dimensional holonomy algebra with so(2,3) (L \u003E 0) or so(1,4) (L \u003C 0): from the computed Killing-form inertia and the recalled classification of real forms of the unique 10-dimensional simple type.",
+      "Irreducibility from the one-dimensional commutant uses complete reducibility of representations of a semisimple algebra [recalled].",
+      "At the sampled lambda != 1/5 the Killing algebra has dimension exactly 20 = dim aff(4): the isotropy of any Killing algebra embeds in the stabiliser of Riem (dimension 6, computed) [recalled standard fact]; aff(4) realises 20.",
+      "Local isometry of the lambda = 1/5 member with an open subset of a symmetric space of sl(5) type: follows from the hypersurface model (check A) by the exploration\u0027s hand argument; not computed here beyond A, B, C.",
+      "The 1/L law for L \u003E 0 also follows from the dilation x -\u003E c x, which maps (h, L) to (c^2 h, L); h was kept symbolic in B and drops out of Ric/g."
+    ],
+    "notPorted": [
+      "The exploration\u0027s n = 2 coordinate (Christoffel) curvature computation: replaced by the symbolic Nomizu computation at n = 2, 3, 4, the Gram check B0, the phase652 cross-check and the symbolic Killing computation at n = 2.",
+      "The exploration\u0027s scalar-mode fluctuation side note (item 5): omitted. It is not a consistent truncation and no spectrum is claimed.",
+      "The exploration\u0027s floating-point singular-value rank of the span of F_B: replaced by the exact rank 10 of the curvature operator."
+    ],
+    "disagreementsWithExploration": [],
+    "explorationRecordNotes": [],
+    "membersEinsteinPoint": [
+      {
+        "lambda": "1/5",
+        "L": "1",
+        "signature": "(8,6)",
+        "fibreSignature": "(7,3)",
+        "ricciOverMetric": {
+          "e": "-5/4",
+          "S": "-5/4",
+          "D": "-5/4",
+          "I": "-5/4"
+        },
+        "einstein": true,
+        "connectionMatricesTangentNormalOnly": true,
+        "nablaRiemNonzeroComponents": 0,
+        "dimSpanCurvatureOperators": 10,
+        "dimAlgebraGeneratedByFourConnectionMatrices": 10,
+        "dimAlgebraGeneratedByCurvatureOperators": 10,
+        "dimHolonomyAlgebra": 10,
+        "dimensionCertificate": "exact rational closure",
+        "stabiliserOfRiemDimension": 10,
+        "isotropyStabilisesRiem": true,
+        "killingFormInertia": "(6,4,0)",
+        "traceFormInertia": "(6,4,0)",
+        "commutantDimension": 1,
+        "holonomyStabilisesRiem": true,
+        "holonomyClosed": true,
+        "dimSumWithConnectionAlgebra": 10,
+        "dimHolonomyPlusIsotropy": 10,
+        "spanOfCurvatureOperatorsIsTheHolonomyAlgebra": true
+      },
+      {
+        "lambda": "1/5",
+        "L": "-1",
+        "signature": "(4,10)",
+        "fibreSignature": "(3,7)",
+        "ricciOverMetric": {
+          "e": "5/4",
+          "S": "5/4",
+          "D": "5/4",
+          "I": "5/4"
+        },
+        "einstein": true,
+        "connectionMatricesTangentNormalOnly": true,
+        "nablaRiemNonzeroComponents": 0,
+        "dimSpanCurvatureOperators": 10,
+        "dimAlgebraGeneratedByFourConnectionMatrices": 10,
+        "dimAlgebraGeneratedByCurvatureOperators": 10,
+        "dimHolonomyAlgebra": 10,
+        "dimensionCertificate": "exact rational closure",
+        "stabiliserOfRiemDimension": 10,
+        "isotropyStabilisesRiem": true,
+        "killingFormInertia": "(4,6,0)",
+        "traceFormInertia": "(4,6,0)",
+        "commutantDimension": 1,
+        "holonomyStabilisesRiem": true,
+        "holonomyClosed": true,
+        "dimSumWithConnectionAlgebra": 10,
+        "dimHolonomyPlusIsotropy": 10,
+        "spanOfCurvatureOperatorsIsTheHolonomyAlgebra": true
+      },
+      {
+        "lambda": "1/5",
+        "L": "3/2",
+        "signature": "(8,6)",
+        "fibreSignature": "(7,3)",
+        "ricciOverMetric": {
+          "e": "-5/6",
+          "S": "-5/6",
+          "D": "-5/6",
+          "I": "-5/6"
+        },
+        "einstein": true,
+        "connectionMatricesTangentNormalOnly": true,
+        "nablaRiemNonzeroComponents": 0,
+        "dimSpanCurvatureOperators": 10,
+        "dimAlgebraGeneratedByFourConnectionMatrices": 10,
+        "dimAlgebraGeneratedByCurvatureOperators": 10,
+        "dimHolonomyAlgebra": 10,
+        "dimensionCertificate": "exact rational closure",
+        "stabiliserOfRiemDimension": 10,
+        "isotropyStabilisesRiem": true,
+        "killingFormInertia": "(6,4,0)",
+        "traceFormInertia": "(6,4,0)",
+        "commutantDimension": 1,
+        "holonomyStabilisesRiem": true,
+        "holonomyClosed": true,
+        "dimSumWithConnectionAlgebra": 10,
+        "dimHolonomyPlusIsotropy": 10,
+        "spanOfCurvatureOperatorsIsTheHolonomyAlgebra": true
+      },
+      {
+        "lambda": "1/5",
+        "L": "-2/7",
+        "signature": "(4,10)",
+        "fibreSignature": "(3,7)",
+        "ricciOverMetric": {
+          "e": "35/8",
+          "S": "35/8",
+          "D": "35/8",
+          "I": "35/8"
+        },
+        "einstein": true,
+        "connectionMatricesTangentNormalOnly": true,
+        "nablaRiemNonzeroComponents": 0,
+        "dimSpanCurvatureOperators": 10,
+        "dimAlgebraGeneratedByFourConnectionMatrices": 10,
+        "dimAlgebraGeneratedByCurvatureOperators": 10,
+        "dimHolonomyAlgebra": 10,
+        "dimensionCertificate": "exact rational closure",
+        "stabiliserOfRiemDimension": 10,
+        "isotropyStabilisesRiem": true,
+        "killingFormInertia": "(4,6,0)",
+        "traceFormInertia": "(4,6,0)",
+        "commutantDimension": 1,
+        "holonomyStabilisesRiem": true,
+        "holonomyClosed": true,
+        "dimSumWithConnectionAlgebra": 10,
+        "dimHolonomyPlusIsotropy": 10,
+        "spanOfCurvatureOperatorsIsTheHolonomyAlgebra": true
+      }
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0
+}
