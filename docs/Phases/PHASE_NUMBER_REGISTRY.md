@@ -111,7 +111,9 @@ back, NO new phase directory may be created outside this table.
 | 645 | Reduced-symmetry fermion content and family count completion | DONE 2026-12-09 (completion study): three families forced by the zero-form plus one-form content in any dimension; partners lifted only by a hand-picked selection; no forced texture. |
 | 646 | Large unitary algebra role completion | DONE 2026-12-09 (completion study): only the Lorentz algebra plus so(6,4) (or its complexification) survives as symmetry with chiral content; 14330 dimensions admit no positive form. |
 | 647 | Completed-model predictivity parameter count audit | DONE 2026-12-09: the viable scenarios impose no relation among charged-fermion quantities without a hand-imposed reality condition, and exotic-block mixing removes the rest. |
-| 647+ | Unassigned - extend this registry before use | - |
+| 648 | Real Clifford structure coupling reality audit | DONE 2026-12-09: NEGATIVE - the real structure does not force real couplings; an added reflection symmetry would. |
+| 649 | Derived exotic mixing protection audit | DONE 2026-12-09: NEGATIVE - derived mixing is member-dependent at first order in the vacuum; no natural protecting symmetry. |
+| 649+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

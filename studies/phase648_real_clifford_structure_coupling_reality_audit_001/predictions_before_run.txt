@@ -1,0 +1,89 @@
+Phase648 predictions, written before any code of this study was compiled or
+run. Hand reasoning only (representation theory of the real Clifford algebra;
+no computation).
+
+Notation: S+ = real 64-dimensional half-spinor of Cl(7,7); reduced algebra
+g = so(1,3) + so(6,4) (51 generators); J = tangent volume element
+e6 f4 f5 f6; B_I = C Gamma_I restricted to S+ for a normal monomial of odd
+degree; R = Gamma_t Gamma_n (one tangent, one normal vector).
+
+P1  J^2 = -1; J commutes with the 51 reduced generators and anticommutes
+    with the 40 mixed ones; on S+ it equals +/- the normal volume element.
+    Commutant on S+: so(7,7): 1; g: 2 (span of 1 and J); so(1,3) alone: 512;
+    so(6,4) alone: 8.  So (S+, J) = (2,1) (x) 16 as a complex space, 32
+    complex dimensions, and a real field is an unconstrained complex
+    left-handed 16: reality of the FIELD imposes nothing.
+P2  No g-invariant bilinear form on S+ (no bare mass term): 0.
+    so(6,4)-invariant bilinears: 8 = two Lorentz vectors: C gamma^mu
+    (antisymmetric as a matrix: no kinetic term for one real field) and
+    C gamma^mu J (symmetric: the kinetic term).  The kinetic term itself
+    needs J, i.e. the tangent orientation.
+P3  Lorentz-scalar bilinears on S+: 512, basis B_I over all odd normal
+    monomials.  Real trilinear invariants (spinor, spinor, real k-form) under
+    g: exactly 2 for each of k = 1, 3, 5: B_I and B_I J, and B_I J = +/- the
+    coupling through the Hodge-dual (10-k)-form.  So the complex coupling y
+    is an ARBITRARY complex number per form degree: the real structure does
+    not fix its phase.
+P4  End_{so(6,4)}(Lambda^k) has dimension 1, 1, 2 for k = 1, 3, 5: only the
+    five-form can absorb a coupling phase by a covariant field redefinition
+    (Hodge rotation).
+P5  Family space (nu, T, N).  The eight 14D-covariant structures of phase645
+    (no volume element) give REAL coefficients only: rank 6 / 3 / 6 on the
+    B-type entries and 0 on the B J-type entries.  Their eight duals (Phi
+    replaced by Phi wedge tangent volume) give rank 6 / 3 / 6 on the B J
+    entries.  Under the reduced symmetry each entry is therefore a free
+    COMPLEX number (12 / 6 / 12 real invariants); it is real only if the
+    orientation is not used.
+P6  The orientation-free 14D-covariant first-order (kinetic) structures all
+    reduce to family-ANTISYMMETRIC multiples of C gamma^mu: rank at most 2,
+    never three healthy families.  An orientation-free action is therefore
+    not available; "no volume element" cannot be the principle.
+P7  The elements R with eta_t eta_n = -1 (22 of the 40) square to +1,
+    anticommute with J, normalise g, leave the kinetic form C gamma^mu J
+    covariant and flip C gamma^mu.  Under R every B_I goes to -(reflection
+    sign) B_I and every B_I J to +(reflection sign) B_I J: imposing R as a
+    symmetry (with each form field of definite reflection type) allows
+    exactly one of the two real invariants per form degree.  Then H, F and G
+    are each real up to one overall factor i per form degree.  G is NOT
+    forced imaginary relative to its own type and not forced absent.
+    So: reality of the couplings is equivalent to an added reflection (CP
+    type) symmetry; the real structure alone does not force it.
+P8  Vacuum.  Phases removable by the Cartan rotations acting on the neutral
+    order parameters: rank 2.  Physical phases: 3 of 5 for (v_u, v_d, a_u,
+    a_d, v_R) with two real one-forms, 2 of 4 with a single real one-form.
+    At the phase643 stable point the five-form's neutral doublet directions
+    have a positive definite Hessian block (4,0,0), so the five-form doublet
+    value is induced and unique.  For the quartic of phase643 (real part of
+    the Clifford trace) the induced ratio to the one-form's pairing is real;
+    for the imaginary part of the same trace it is purely imaginary.  With
+    the reflection symmetry only one of the two is allowed and the vacuum is
+    real (no spontaneous phase at this order); without it the phase is free.
+P9  S-real (real structure only, field content of phase643/647) coincides
+    with S2-I exactly: 21 / 19 parameters, ranks 13, 19, 19, 19, 19.
+    With a single real one-form (|v_u| = |v_d|): 20 / 18 parameters, ranks
+    C 13 (no charged-fermion relation), L19 18, L20 18, L22 18, L25 18
+    (relations 0, 1, 2, 4, 7).
+P10 S-CP (reflection symmetry imposed, real vacuum) coincides with S3-I:
+    12 parameters, 11 at C, 12 above.  With a single real one-form: 11
+    parameters, rank 10 at C (2 relations in the phase-blind class), 11
+    above.
+P11 Reflection-symmetric couplings with complex vacuum phases: 14 effective
+    parameters (two real one-forms), rank 13 at C (no charged-fermion
+    relation), 14 above; 13 with a single real one-form, rank 13 at C.
+P12 With the three-form: S-real+G = S4-I (31 effective, no relation).
+    S-CP+G = S4r-I (18; rank 12 at C, no relation in the phase-blind class).
+    Hermitian pattern (H, F real, G imaginary, real amplitudes; NOT derived
+    from anything here): 18 parameters, rank 13 at C, 18 at L22 (4
+    relations among 22).
+P13 Real h, f with a general kinetic mixing (complex Hermitian K), an
+    illustrative mixed case: 16 effective parameters, rank 13 at C, 16 at
+    L22.
+P14 Toy: quaternion units acting on R^4 = C^2.  su(2) alone: commutant 4,
+    invariant bilinear forms 4 (1 symmetric + 3 antisymmetric).  With the
+    commuting complex structure (u(2)): commutant 2, invariant bilinear
+    forms 2 (1 symmetric + 1 antisymmetric), none of them complex-bilinear.
+    Union-find count = dense rational linear algebra count.
+P15 The phase647 resultant relation vanishes identically on S-CP points and
+    on the single-one-form version (which satisfies two further explicit
+    signed-trace relations, alpha + beta = 1 type); it does not vanish for
+    unrelated real symmetric matrices.

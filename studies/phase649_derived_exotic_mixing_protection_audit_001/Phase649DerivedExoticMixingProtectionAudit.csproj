@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../phase629_draft_generation_charge_table_branching_audit_001/Algebra.cs" Link="Linked/Phase629Algebra.cs" />
+    <Compile Include="../phase633_draft_standard_model_group_intersection_audit_001/Exact.cs" Link="Linked/Phase633Exact.cs" />
+    <Compile Include="../phase635_effective_chirality_coupling_classification_audit_001/Clifford.cs" Link="Linked/Phase635Clifford.cs" />
+    <Compile Include="../phase643_electroweak_order_parameter_bilinear_structure_completion_001/Alg.cs" Link="Linked/Phase643Alg.cs" />
+    <Compile Include="../phase645_reduced_symmetry_fermion_content_family_count_completion_001/Weights.cs" Link="Linked/Phase645Weights.cs" />
+    <Compile Include="../phase645_reduced_symmetry_fermion_content_family_count_completion_001/Explicit.cs" Link="Linked/Phase645Explicit.cs" />
+    <Compile Include="../phase647_completed_model_predictivity_parameter_count_audit_001/Engine.cs" Link="Linked/Phase647Engine.cs" />
+    <Compile Include="../phase647_completed_model_predictivity_parameter_count_audit_001/Model.cs" Link="Linked/Phase647Model.cs" />
+    <Compile Include="../phase647_completed_model_predictivity_parameter_count_audit_001/Relations.cs" Link="Linked/Phase647Relations.cs" />
+  </ItemGroup>
+</Project>

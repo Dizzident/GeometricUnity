@@ -1,0 +1,1194 @@
+{
+  "phaseId": "phase648-real-clifford-structure-coupling-reality-audit",
+  "terminalStatus": "real-structure-does-not-force-real-couplings-s-real-equals-s2-reality-requires-added-reflection-symmetry-no-physical-claim",
+  "checksPassed": 44,
+  "checksTotal": 44,
+  "checks": [
+    {
+      "checkId": "control-clifford-relations-and-invariant-form",
+      "passed": true,
+      "detail": "Cl(7,7) on R^128 (phase635 Fock model, 14 real signed-permutation matrices): {G_a,G_b} = 2 eta_ab and C G_a = G_a^T C for C = e0...e6, all 14 directions. Split as in phase638: time e6, space f4 f5 f6, normal e0..e5 (\u002B) and f0..f3 (-)"
+    },
+    {
+      "checkId": "complex-structure-is-the-tangent-volume-element",
+      "passed": true,
+      "detail": "J = e6 f4 f5 f6 (the four-dimensional volume element, a real signed permutation): J^2 = -1 (True); preserves S\u002B (True); commutes with all 51 generators of so(1,3)\u002Bso(6,4) (True); anticommutes with all 40 mixed generators (True), so it is not a Spin(7,7) invariant; on S\u002B it equals \u002B the normal volume element e0..e5 f0..f3. Boosts are J times rotations as exact identities (e6 f4 = - J f5 f6; e6 f5 = - J f6 f4; e6 f6 = - J f4 f5): so(1,3) acts J-linearly through one chirality"
+    },
+    {
+      "checkId": "commutant-dimensions-on-real-half-spinor",
+      "passed": true,
+      "detail": "real dimension of the commutant on S\u002B = R^64, by exact solution of X g = g X: so(7,7): 1 (real type); so(1,3)\u002Bso(6,4): 2 (= span of 1 and J: complex type); so(1,3) alone: 512 (= M_16(C): 16 copies of one complex two-component spinor); so(6,4) alone: 8 (= M_2(C): 2 copies of one complex 16). Hence (S\u002B, J) = (2,1) (x) 16 with 2 x 16 = 32 complex = 64 real dimensions. Equivariant J-antilinear maps: 0: there is no invariant real structure on the complex 32, i.e. no Majorana-type condition and nothing further to impose: one real S\u002B field IS one unconstrained complex left-handed 16"
+    },
+    {
+      "checkId": "invariant-bilinear-forms-on-real-half-spinor",
+      "passed": true,
+      "detail": "exact solution of g^T B \u002B B g = 0 on S\u002B: invariant under so(1,3)\u002Bso(6,4): 0 (no bare mass term); under so(7,7): 0; under so(6,4) alone: 8 = two Lorentz vectors, 4 antisymmetric \u002B 4 symmetric as matrices. Explicitly C gamma^mu is antisymmetric on S\u002B (True) and so(6,4)-invariant (True): for one anticommuting real field it is a total derivative (phase638 item 1); C gamma^mu J is symmetric (True): the kinetic term of a real half-spinor contains J, i.e. the tangent orientation"
+    },
+    {
+      "checkId": "lorentz-scalar-bilinears-count",
+      "passed": true,
+      "detail": "so(1,3)-invariant bilinear forms on S\u002B: 512 = 2 x 256 (hand: (2,1)x(2,1) contains one scalar, times 16 x 16, real and imaginary parts); symmetric 240, antisymmetric 272; J-bilinear (J^T B = B J, \u0027psi psi\u0027 type) 512, J-Hermitian type 0: every Lorentz-scalar bilinear is the real part of a complex-bilinear form on the complex 32"
+    },
+    {
+      "checkId": "lorentz-scalar-bilinears-are-the-odd-normal-monomials",
+      "passed": true,
+      "detail": "the 512 forms B_A = C Gamma_A (A an odd subset of the ten normal directions: 10 \u002B 120 \u002B 252 \u002B 120 \u002B 10) preserve S\u002B, are so(1,3)-invariant (True) and mutually orthogonal with norm 64 for the trace form on S\u002B (True): they are a basis of the 512-dimensional space of Lorentz-scalar bilinears. Matrix symmetry by degree (\u002B1 symmetric, -1 antisymmetric): 1: -1, 3: 1, 5: -1, 7: 1, 9: -1; for anticommuting fields the family matrix has the opposite symmetry (symmetric for degrees 1, 5, antisymmetric for degree 3)"
+    },
+    {
+      "checkId": "j-twist-equals-hodge-dual-coupling",
+      "passed": true,
+      "detail": "on S\u002B: C Gamma_A J = \u002B/- C Gamma_{complement of A} for all 512 odd normal subsets A: the second real invariant of a k-form is its coupling through the Hodge-dual (10-k)-form; the \u0027phase\u0027 of a coupling is the mixing angle between the two"
+    },
+    {
+      "checkId": "control-form-action-from-clifford-commutators",
+      "passed": true,
+      "detail": "for all 45 normal pairs and all 1024 normal monomials: G_a G_b commutes with Gamma_A when it does not split A and anticommutes otherwise, and then G_a G_b Gamma_A = \u002B/- Gamma_{A xor ab}: the so(6,4) action on the bilinears B_A = C Gamma_A (C[g, Gamma_A]) is the form action, with exact signs taken from the matrices"
+    },
+    {
+      "checkId": "two-real-trilinear-invariants-per-form-degree",
+      "passed": true,
+      "detail": "so(1,3)\u002Bso(6,4)-invariant real trilinears (real spinor) x (real spinor) x (real normal k-form): k = 1: 2, k = 3: 2, k = 5: 2. In each case the solution space is spanned by the direct coupling B_I and the J-twisted (Hodge-dual) coupling B_I J, in distinct components. TWO real dimensions per form degree: the complex coupling is an arbitrary complex number. The real structure does NOT fix its phase"
+    },
+    {
+      "checkId": "form-field-endomorphisms",
+      "passed": true,
+      "detail": "so(6,4)-equivariant endomorphisms of the real form field: Lambda^1: 1, Lambda^3: 1, Lambda^5: 2 (identity and Hodge star, which squares to -1 in signature (6,4)). Only the five-form can absorb the phase of its coupling by a covariant field redefinition; that redefinition is a symmetry only if the bosonic action allows it. With only the compact algebra so(6)\u002Bso(4) required the invariant counts rise to k = 1: 8, k = 3: 16, k = 5: 20 (the form field splits into several irreducibles, each with its own pair)"
+    },
+    {
+      "checkId": "reflection-elements-are-antilinear-and-select-one-invariant",
+      "passed": true,
+      "detail": "R = G_t G_n (one tangent, one normal direction; even, preserves S\u002B): anticommutes with J (J-antilinear), normalises so(1,3)\u002Bso(6,4), R^2 = -eta_t eta_n: 22 of the 40 square to \u002B1 (time with a negative normal direction, or space with a positive one) and 18 to -1. For the 22: R^T C R = -C; the kinetic form C gamma^mu J transforms as a true vector under the tangent reflection and C gamma^mu with the opposite sign (True); every B_I goes to -(reflection sign of I) B_I and every B_I J to \u002B(reflection sign) B_I J, for all 512 I (True). In complex language R is a CP-type map (antilinear, spatial reflection, twisted by an internal reflection). Requiring R-invariance, with each form field of definite reflection type, allows exactly ONE of the two real invariants per form degree and forbids the family-antisymmetric kinetic mixing"
+    },
+    {
+      "checkId": "family-entries-real-or-complex",
+      "passed": true,
+      "detail": "three families (nu, tangent trace, normal trace), entries of the family matrix per form degree 1 / 3 / 5: 6 / 3 / 6. The eight 14D-covariant structures of phase645 reduce to exact multiples of the direct form C Gamma_I only: rank 6 / 3 / 6 on h, 0 on h\u0027. Their eight duals (Phi -\u003E Phi wedge tangent volume; base form exactly C Gamma_I J) give rank 6 / 3 / 6 on h\u0027. So: real coefficients if the orientation is not used, free complex coefficients (twice as many real invariants) under the reduced symmetry"
+    },
+    {
+      "checkId": "orientation-free-kinetic-structures-cannot-carry-three-families",
+      "passed": true,
+      "detail": "eight 14D-covariant first-order structures built with C and G^a only: every block is an exact multiple of C gamma^mu (True), identical for the four tangent directions (True); only the family-antisymmetric part survives (span rank 3 of 3). A 3 x 3 antisymmetric kinetic matrix has rank at most 2 and indefinite sign: the positive kinetic term requires C gamma^mu J"
+    },
+    {
+      "checkId": "control-toy-real-four-dimensional-representation",
+      "passed": true,
+      "detail": "R^4 = C^2 with the quaternion units (relations verified: True). su(2): commutant 4, real invariant bilinear forms 4 (1 symmetric \u002B 3 antisymmetric), complex-bilinear type 2, Hermitian type 2. With the commuting complex structure: commutant 2, invariant bilinears 2 (1 \u002B 1), complex-bilinear 0. All equal the known answers, and the union-find solver agrees with dense rational elimination on every count (True)"
+    },
+    {
+      "checkId": "control-linked-phase643-parts-reproduced",
+      "passed": true,
+      "detail": "phase643 parts 0-4 executed through the linked sources: 15/15 of their checks pass; Hessian inertia at the electroweak vacuum: one real one-form (250,0,12), two real one-forms with positive alignment coupling (260,0,12) (kernel = the 12 orbit directions: no flat direction, in particular no flat phase direction)"
+    },
+    {
+      "checkId": "vacuum-phases-removable-and-physical",
+      "passed": true,
+      "detail": "neutral order parameters: all have electric charge 0 and trivial colour (True); v0 is the real part of the weight vector z0 z1 z2 z3 zbar4 (True). Rank of the charge matrix under the three Cartan directions: 2. Two real one-forms: 5 phases, 2 removable, 3 gauge-invariant (arg a_u/v_u, arg a_d/v_d, arg v_u v_d). Single real one-form (v_d = conj v_u): 4 phases, 2 removable, 2 gauge-invariant (the two relative phases between the one-form\u0027s doublet and the five-form\u0027s doublets). The phase of v_R is always removable (B-L)"
+    },
+    {
+      "checkId": "five-form-neutral-doublet-directions-are-massive-at-the-stable-point",
+      "passed": true,
+      "detail": "the neutral components of the five-form\u0027s two doublets (B2, B4: real and imaginary parts of the weight -e4 vectors) span 4 real directions; the Hessian of the phase641/643 potential restricted to them has inertia (4,0,0); the mixed terms of the phase643 family do not touch them (orthogonal to v0: True; no e8^e9 component: True). So at the phase643 stable point a_u = a_d = 0 exactly, no relative phase exists there, and any five-form doublet value is INDUCED by terms linear in it: unique, with the phase of its source"
+    },
+    {
+      "checkId": "induced-doublet-phase-follows-the-orientation-type-of-the-source",
+      "passed": true,
+      "detail": "first derivative of the two real quartic invariants Re z, Im z at (v0, phi), phi = e8 and e9: Re z sources a five-form doublet whose pairing ratio to the one-form\u0027s is real in every entry (True); Im z sources one whose ratio is purely imaginary (True), equal to a fixed (\u002B/- i) multiple of the former (True); lepton/quark = -3 throughout (True); the so(10)-invariant sources only the up-type entries (True; as phase643), the K-invariant projected variants source both types, again real for the real part (True) and imaginary for the imaginary part (True; both types present: True)"
+    },
+    {
+      "checkId": "quartic-source-invariants-have-opposite-reflection-type",
+      "passed": true,
+      "detail": "at 3 integer points (w, phi) with both Re z and Im z nonzero (True): reflecting one internal direction (e0 or e8) in both arguments sends z to its complex conjugate (True). Re z is reflection-even and Im z reflection-odd when both form fields transform as tensors; if the two form fields have reflection types eps1, eps5 the allowed source is Re z for eps1 eps5 = \u002B1 and Im z for eps1 eps5 = -1. In the first case H and F are relatively real and the induced ratio is real; in the second F is i times real relative to H and the induced ratio is imaginary: in both the induced sector matrices are relatively real"
+    },
+    {
+      "checkId": "two-one-form-relative-phase-is-a-free-potential-parameter",
+      "passed": true,
+      "detail": "phase643 stable point with two real one-forms: v_u = 1/2\u002B(1/2)i, v_d = 3/2\u002B(1/2)i, Im(v_u v_d) = 1 (nonzero), cos^2 of the relative angle = 1/2: a complex-phase minimum, with the phase set by the free parameter c0 and no flat direction (inertia (260,0,12)). This particular phase is invisible in the flavour quantities (see the S-real rows: it lies in the redundancy orbit)"
+    },
+    {
+      "checkId": "control-phase647-rows-reproduced-through-linked-engine",
+      "passed": true,
+      "detail": "phase647\u0027s scenarios run through the linked Engine/Model at its own points (3 rational points each); expected from phase647: S2-I 21/19, 13,19,19,19,19; S3-I 12/12, 11,12,12,12,12; S4-I 33/31, 13,19,20,22,25; S4r-I 18/18, 12,17,18,18,18. Obtained: S2-I: 21 / 19 parameters, ranks 13,19,19,19,19; S3-I: 12 / 12 parameters, ranks 11,12,12,12,12; S4-I: 33 / 31 parameters, ranks 13,19,20,22,25; S4r-I: 18 / 18 parameters, ranks 12,17,18,18,18"
+    },
+    {
+      "checkId": "control-generalised-runner-equals-linked-runner",
+      "passed": true,
+      "detail": "this study\u0027s scenario runner (needed for the constrained variants) against phase647\u0027s own runner at identical points: same sector matrices, same parameter dimension, same orbit ranks, same Jacobian ranks at all six levels and all 3 points: S-real = S2-I: True; S-CP = S3-I: True; S-real\u002BG = S4-I: True; S-CP\u002BG = S4r-I: True"
+    },
+    {
+      "checkId": "parameter-count-S-real",
+      "passed": true,
+      "detail": "real dimension 34; orbit rank of family rotation \u002B rescalings (5 points): 13,13,13,13,13 -\u003E 21 parameters modulo redefinitions (hand 21); with the invisible rephasings: orbit 15,15,15,15,15 -\u003E 19 effective (hand 19); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: identical to S2-I: 3 \u002B 12 \u002B 1 \u002B 2 \u002B 1"
+    },
+    {
+      "checkId": "parameter-count-S-real-1",
+      "passed": true,
+      "detail": "real dimension 32; orbit rank of family rotation \u002B rescalings (5 points): 12,12,12,12,12 -\u003E 20 parameters modulo redefinitions (hand 20); with the invisible rephasings: orbit 14,14,14,14,14 -\u003E 18 effective (hand 18); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: S2-I minus |v_d / v_u|: 32 - 9 (family) - 1 (real rescaling of H) - 2 (rescaling of F) = 20; gauge phase and phase of v_R invisible: 18"
+    },
+    {
+      "checkId": "parameter-count-S-real-2",
+      "passed": true,
+      "detail": "real dimension 46; orbit rank of family rotation \u002B rescalings (5 points): 15,15,15,15,15 -\u003E 31 parameters modulo redefinitions (hand 31); with the invisible rephasings: orbit 17,17,17,17,17 -\u003E 29 effective (hand 29); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 36 (H1, H2, F) \u002B 4 (w1, w2) \u002B 4 (a_u, a_d) \u002B 2 (v_R) = 46; - 9 (family) - 4 (real mixing of the two one-forms) - 2 (rescaling of F) = 31; gauge phase and phase of v_R: 29"
+    },
+    {
+      "checkId": "parameter-count-S-CP",
+      "passed": true,
+      "detail": "real dimension 17; orbit rank of family rotation \u002B rescalings (5 points): 5,5,5,5,5 -\u003E 12 parameters modulo redefinitions (hand 12); with the invisible rephasings: orbit 5,5,5,5,5 -\u003E 12 effective (hand 12); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: identical to S3-I"
+    },
+    {
+      "checkId": "parameter-count-S-CP-1",
+      "passed": true,
+      "detail": "real dimension 16; orbit rank of family rotation \u002B rescalings (5 points): 5,5,5,5,5 -\u003E 11 parameters modulo redefinitions (hand 11); with the invisible rephasings: orbit 5,5,5,5,5 -\u003E 11 effective (hand 11); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 (H diagonal) \u002B 6 (F) \u002B a_u/w \u002B a_d/w \u002B r_R = 11"
+    },
+    {
+      "checkId": "parameter-count-S-CP-2",
+      "passed": true,
+      "detail": "real dimension 23; orbit rank of family rotation \u002B rescalings (5 points): 6,6,6,6,6 -\u003E 17 parameters modulo redefinitions (hand 17); with the invisible rephasings: orbit 6,6,6,6,6 -\u003E 17 effective (hand 17); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 18 (three real symmetric matrices) \u002B 5 amplitudes - 3 (family) - 3 (rescalings) = 17"
+    },
+    {
+      "checkId": "parameter-count-S-CPv",
+      "passed": true,
+      "detail": "real dimension 22; orbit rank of family rotation \u002B rescalings (5 points): 5,5,5,5,5 -\u003E 17 parameters modulo redefinitions (hand 17); with the invisible rephasings: orbit 8,8,8,8,8 -\u003E 14 effective (hand 14); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 \u002B 6 \u002B |v_d/v_u| \u002B a_u/v_u (2) \u002B a_d/v_d (2) \u002B |r_R| - 1 (F rescaling) = 14"
+    },
+    {
+      "checkId": "parameter-count-S-CPv-1",
+      "passed": true,
+      "detail": "real dimension 20; orbit rank of family rotation \u002B rescalings (5 points): 5,5,5,5,5 -\u003E 15 parameters modulo redefinitions (hand 15); with the invisible rephasings: orbit 7,7,7,7,7 -\u003E 13 effective (hand 13); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 3 \u002B 6 \u002B a_u/w (2) \u002B a_d w (2) \u002B |r_R| - 1 = 13"
+    },
+    {
+      "checkId": "parameter-count-S-K",
+      "passed": true,
+      "detail": "real dimension 31; orbit rank of family rotation \u002B rescalings (5 points): 12,12,12,12,12 -\u003E 19 parameters modulo redefinitions (hand 19); with the invisible rephasings: orbit 14,14,14,14,14 -\u003E 17 effective (hand 17); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: S2-I (34 raw, orbit 15) with three real conditions on (H, F) (real generalised eigenvalues) and with the rescaling of F reduced from complex to real: 31 raw, orbit 14: 17. (The value 16 written before the run forgot the lost phase of the F rescaling.)"
+    },
+    {
+      "checkId": "parameter-count-S-real\u002BG",
+      "passed": true,
+      "detail": "real dimension 48; orbit rank of family rotation \u002B rescalings (5 points): 15,15,15,15,15 -\u003E 33 parameters modulo redefinitions (hand 33); with the invisible rephasings: orbit 17,17,17,17,17 -\u003E 31 effective (hand 31); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: identical to S4-I"
+    },
+    {
+      "checkId": "parameter-count-S-real-1\u002BG",
+      "passed": true,
+      "detail": "real dimension 46; orbit rank of family rotation \u002B rescalings (5 points): 14,14,14,14,14 -\u003E 32 parameters modulo redefinitions (hand 32); with the invisible rephasings: orbit 16,16,16,16,16 -\u003E 30 effective (hand 30); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: S4-I minus |v_d / v_u|"
+    },
+    {
+      "checkId": "parameter-count-S-CP\u002BG",
+      "passed": true,
+      "detail": "real dimension 24; orbit rank of family rotation \u002B rescalings (5 points): 6,6,6,6,6 -\u003E 18 parameters modulo redefinitions (hand 18); with the invisible rephasings: orbit 6,6,6,6,6 -\u003E 18 effective (hand 18); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: identical to S4r-I"
+    },
+    {
+      "checkId": "parameter-count-S-CP-1\u002BG",
+      "passed": true,
+      "detail": "real dimension 23; orbit rank of family rotation \u002B rescalings (5 points): 6,6,6,6,6 -\u003E 17 parameters modulo redefinitions (hand 17); with the invisible rephasings: orbit 6,6,6,6,6 -\u003E 17 effective (hand 17); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: S4r-I minus v_d / v_u"
+    },
+    {
+      "checkId": "parameter-count-S-CPv\u002BG",
+      "passed": true,
+      "detail": "real dimension 33; orbit rank of family rotation \u002B rescalings (5 points): 6,6,6,6,6 -\u003E 27 parameters modulo redefinitions (hand 27); with the invisible rephasings: orbit 9,9,9,9,9 -\u003E 24 effective (hand 24); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 12 \u002B 3 \u002B 18 - 3 (family) - 3 (rescalings) = 27; three invisible phases: 24"
+    },
+    {
+      "checkId": "parameter-count-S-H\u002BG",
+      "passed": true,
+      "detail": "real dimension 24; orbit rank of family rotation \u002B rescalings (5 points): 6,6,6,6,6 -\u003E 18 parameters modulo redefinitions (hand 18); with the invisible rephasings: orbit 6,6,6,6,6 -\u003E 18 effective (hand 18); redundancy stays inside the scenario: True; every orbit direction annihilated by the Jacobian of all invariants: True. Hand count: 12 \u002B 3 \u002B 9 - 3 - 3 = 18"
+    },
+    {
+      "checkId": "special-points-recorded",
+      "passed": true,
+      "detail": "a random rational point where the heavy matrix v_R F is exactly singular has no type-I-like term (the first execution of this study stopped there with a division by zero); such a point is replaced by the next one of the same generator and listed, not silently dropped: S-H\u002BG seed 1 (salt shifted 1 time(s))"
+    },
+    {
+      "checkId": "generic-rank-attained-at-three-or-more-points",
+      "passed": true,
+      "detail": "5 independent random rational points per scenario; the generic rank is the maximum, attained at \u003E= 3 points in every (scenario, level); every deficient point is listed and must be an identified special point: S-CP-1/C: ranks 7,10,10,10,10; deficient seed(s) 1: special point, [H_u, H_d] = 0 exactly there (M_u proportional to M_d)"
+    },
+    {
+      "checkId": "rank-within-upper-bounds",
+      "passed": true,
+      "detail": "every rank is at most min(N of the class, effective parameter count)"
+    },
+    {
+      "checkId": "relations-are-scale-free-up-to-l22",
+      "passed": true,
+      "detail": "appending the overall charged scale and the overall light neutral scale as extra directions changes no rank at C, L19, L20, L22: every relation counted there is among dimensionless ratios"
+    },
+    {
+      "checkId": "s-real-coincides-with-s2",
+      "passed": true,
+      "detail": "the real structure leaves two real invariants per family entry and per form degree (True), i.e. free complex symmetric H and F: with the field content of phase643/647 the parameter set of S-real IS that of S2. 21 / 19 parameters; ranks C 13 of 13, L19 19, L20 19, L22 19, L25 19: no relation among charged-fermion quantities; 3 relations at L22, all in the neutral sector. S3\u0027s reality condition is NOT a consequence of the real structure"
+    },
+    {
+      "checkId": "s-cp-coincides-with-s3",
+      "passed": true,
+      "detail": "with the reflection symmetry imposed and unbroken: 12 parameters; ranks C 11 (phase-blind N = 12: 1 relation), L22 12 (phase-blind N = 18: 6 relations) = S3 exactly. The condition that S3 put in by hand is equivalent to this added discrete symmetry together with a vacuum that respects it"
+    },
+    {
+      "checkId": "explicit-charged-fermion-relation-on-s-cp",
+      "passed": true,
+      "detail": "phase647\u0027s resultant relation (signed traces; Resultant_alpha(q, c) = 0): vanishes exactly at the 5 rational S-CP points (True) and at the 5 S-CP-1 points (True); is nonzero for unrelated real symmetric matrices (True); phase647\u0027s own check through the linked code: True. With a single real one-form the two sharper relations q(alpha) = c(alpha) = 0 at alpha = (t_e - t_d)/(t_u - t_d) hold exactly (True, at 4 of 5 points where alpha is defined) and are nonzero at the 4 S-CP points with v_u != v_d (True). Special points, listed not dropped: S-CP-1 seed 1: t_u = t_d, alpha not fixed by the traces (a_u = a_d at this point, i.e. M_u = M_d: True); S-CP seed 3: v_u = v_d at this point, so it lies on S-CP-1 (single-form relations vanish: True). On S-real and S-CPv the sector matrices are complex (True) and no charged-fermion relation exists (rank 13 of 13)"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "J = tangent volume element; commutants 1 / 2 / 512 / 8; no equivariant antilinear map"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "no invariant bilinear; so(6,4)-invariant: 8 = antisymmetric C gamma^mu \u002B symmetric C gamma^mu J"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "Lorentz-scalar bilinears 512; real trilinear invariants k = 1, 3, 5: 2, 2, 2"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "End = 1, 1, 2"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "direct ranks 6/3/6, dual ranks 6/3/6"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "all blocks are exact multiples of C gamma^mu, so every orientation-free kinetic family matrix is real antisymmetric 3x3: matrix rank at most 2, as predicted. (The SPAN of the eight structures in the space of antisymmetric matrices has dimension 3: all three antisymmetric entries are reachable.)"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "22 reflections square to \u002B1; B_I odd / B_I J even (relative to the tensor reflection)"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "physical phases 3 (two one-forms) / 2 (one); doublet block positive: True; Re-source real: True; Im-source imaginary: True"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "S-real: 21/19, C 13, L19 19, L20 19, L22 19, L25 19; S-real-1: 20/18, C 13, L19 18, L20 18, L22 18, L25 18"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "S-CP: 12, C 11, L19 12, L20 12, L22 12, L25 12; S-CP-1: 11, C 10, L19 11, L20 11, L22 11, L25 11"
+    },
+    {
+      "predictionId": "P11",
+      "held": false,
+      "observed": "S-CPv: 17/14, C 13, L19 14, L20 14, L22 14, L25 14; S-CPv-1: 15/13, C 12, L19 13, L20 13, L22 13, L25 13"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "S-real\u002BG: 31, C 13, L19 19, L20 20, L22 22, L25 25; S-CP\u002BG: 18, C 12, L19 17, L20 18, L22 18, L25 18; S-H\u002BG: 18, C 13, L19 18, L20 18, L22 18, L25 18"
+    },
+    {
+      "predictionId": "P13",
+      "held": false,
+      "observed": "S-K: 19/17, C 13, L19 17, L20 17, L22 17, L25 17"
+    },
+    {
+      "predictionId": "P14",
+      "held": true,
+      "observed": "toy counts 4 / 4 (1\u002B3) and 2 / 2 (1\u002B1) / 0; union-find = dense elimination"
+    },
+    {
+      "predictionId": "P15",
+      "held": true,
+      "observed": "resultant vanishes on S-CP and S-CP-1, two sharper relations on S-CP-1, non-vacuous"
+    }
+  ],
+  "predictionsHeld": 13,
+  "predictionsTotal": 15,
+  "verdict": {
+    "question": "If the fundamental fields are real spinors and real form fields and the action is a real polynomial built with the real Clifford structure, are the family coupling matrices forced real (turning S3\u0027s assumption into a consequence)?",
+    "answer": "No. The real structure does not force the condition.",
+    "realField": "one real S\u002B (64 real dimensions) is exactly one unconstrained complex left-handed (2,1;16) (32 complex dimensions): commutant = span(1, J) with J the tangent volume element; no equivariant antilinear map exists. Reality of the field imposes nothing.",
+    "realCouplings": "real trilinear invariants per form degree: 2 (k=1), 2 (k=3), 2 (k=5): the direct coupling and its J-twist (the coupling through the Hodge-dual form). The complex coupling is an arbitrary complex number; per family entry a free complex number.",
+    "whatWouldForceReality": "invariance under a reflection element R = G_t G_n (antilinear, CP type), with each form field of definite reflection type: exactly one of the two invariants per form degree survives, H, F, G become real up to one factor i per form degree, and the family-antisymmetric kinetic mixing is forbidden. This is an ADDED discrete symmetry. \u0027Do not use the orientation\u0027 is not available as a principle because the kinetic term of a real half-spinor itself contains the tangent volume element.",
+    "threeForm": "G is neither forced imaginary nor absent: free complex antisymmetric under the real structure; real (of its own reflection type) under the reflection symmetry. The Hermitian pattern (G imaginary) is not derived here.",
+    "vacuum": "gauge-invariant phases of the neutral order parameters: 3 of 5 (two real one-forms), 2 of 4 (single real one-form). At the phase643 stable point the five-form doublets vanish (positive definite block) and the relative orientation of two real one-forms is a free potential parameter that drops out of all flavour quantities. An induced five-form doublet has the phase of its quartic source: real for the orientation-even invariant, imaginary for the orientation-odd one, arbitrary for a real combination. With the reflection symmetry the induced vacuum is real; without it the phases are free.",
+    "sReal": "with the field content assumed in phase643/647 (two real one-forms locked into one complex one-form with a single H) S-real = S2 exactly: 19 effective parameters, rank 13 of 13 at C (no charged-fermion relation), 3 relations at L22 (neutral sector only). With a single real one-form (the draft\u0027s content): 18 parameters, still rank 13 at C, 4 relations at L22. With two real one-forms and no locking (two free matrices H1, H2): 29 parameters, rank 22 of 22 at L22 and 25 of 25 at L25: no relation at all.",
+    "sCp": "S-CP = S3: 12 parameters, 1 charged-fermion relation and 6 in total within the phase-blind class; with a single real one-form 11 parameters, 2 charged-fermion relations, 7 in total; with two one-forms of opposite reflection type and independent matrices (S-CP-2) 17 parameters, 0 charged-fermion relations, 1 in total. If the vacuum breaks the reflection symmetry (S-CPv): 14 parameters, rank 13 of 13 at C (no charged-fermion relation), 8 relations at L22; with a single real one-form (S-CPv-1): 13 parameters, rank 12 of 13 at C (1 charged-fermion relation), 9 at L22.",
+    "claimBoundary": "structure and counting of a constructed model, tree level, at the symmetry-breaking scale; no measured value is used; no relation is tested against observation; nothing here is a prediction of a physical quantity"
+  },
+  "scenarioTable": [
+    {
+      "scenario": "S-real",
+      "origin": "real structure alone",
+      "parametersModuloRedefinitions": 21,
+      "parametersEffectiveAtLowEnergy": 19,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 19,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 19,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 19,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-real-1",
+      "origin": "real structure alone, real one-form not doubled",
+      "parametersModuloRedefinitions": 20,
+      "parametersEffectiveAtLowEnergy": 18,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 18,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 18,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-real-2",
+      "origin": "real structure alone, without the extra phase symmetry that locks the two one-forms into one complex one-form",
+      "parametersModuloRedefinitions": 31,
+      "parametersEffectiveAtLowEnergy": 29,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-CP",
+      "origin": "ADDED discrete symmetry",
+      "parametersModuloRedefinitions": 12,
+      "parametersEffectiveAtLowEnergy": 12,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 11,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 12,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 5
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 12,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 12,
+          "relationsNMinusR": 10,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 12,
+          "relationsNMinusR": 13,
+          "relationsWithinPhaseBlindClass": 9
+        }
+      ]
+    },
+    {
+      "scenario": "S-CP-1",
+      "origin": "ADDED discrete symmetry, real one-form not doubled",
+      "parametersModuloRedefinitions": 11,
+      "parametersEffectiveAtLowEnergy": 11,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 10,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": 2
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 11,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 6
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 11,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": 7
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 11,
+          "relationsNMinusR": 11,
+          "relationsWithinPhaseBlindClass": 7
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 11,
+          "relationsNMinusR": 14,
+          "relationsWithinPhaseBlindClass": 10
+        }
+      ]
+    },
+    {
+      "scenario": "S-CP-2",
+      "origin": "ADDED discrete symmetry, without the locking of the two one-forms",
+      "parametersModuloRedefinitions": 17,
+      "parametersEffectiveAtLowEnergy": 17,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 17,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 17,
+          "relationsNMinusR": 5,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 17,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 4
+        }
+      ]
+    },
+    {
+      "scenario": "S-CPv",
+      "origin": "ADDED discrete symmetry, spontaneously broken",
+      "parametersModuloRedefinitions": 17,
+      "parametersEffectiveAtLowEnergy": 14,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 14,
+          "relationsNMinusR": 5,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 14,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 14,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 14,
+          "relationsNMinusR": 11,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-CPv-1",
+      "origin": "ADDED discrete symmetry, spontaneously broken",
+      "parametersModuloRedefinitions": 15,
+      "parametersEffectiveAtLowEnergy": 13,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 13,
+          "relationsNMinusR": 6,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 13,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 13,
+          "relationsNMinusR": 9,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 13,
+          "relationsNMinusR": 12,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-K",
+      "origin": "not a consistent principle (see the kinetic check); shown for comparison",
+      "parametersModuloRedefinitions": 19,
+      "parametersEffectiveAtLowEnergy": 17,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 17,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 17,
+          "relationsNMinusR": 5,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 17,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-real\u002BG",
+      "origin": "real structure alone",
+      "parametersModuloRedefinitions": 33,
+      "parametersEffectiveAtLowEnergy": 31,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-real-1\u002BG",
+      "origin": "real structure alone, real one-form not doubled",
+      "parametersModuloRedefinitions": 32,
+      "parametersEffectiveAtLowEnergy": 30,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 25,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-CP\u002BG",
+      "origin": "ADDED discrete symmetry",
+      "parametersModuloRedefinitions": 18,
+      "parametersEffectiveAtLowEnergy": 18,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 18,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": 3
+        }
+      ]
+    },
+    {
+      "scenario": "S-CP-1\u002BG",
+      "origin": "ADDED discrete symmetry, real one-form not doubled",
+      "parametersModuloRedefinitions": 17,
+      "parametersEffectiveAtLowEnergy": 17,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 12,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 17,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": 0
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 17,
+          "relationsNMinusR": 3,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 17,
+          "relationsNMinusR": 5,
+          "relationsWithinPhaseBlindClass": 1
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 17,
+          "relationsNMinusR": 8,
+          "relationsWithinPhaseBlindClass": 4
+        }
+      ]
+    },
+    {
+      "scenario": "S-CPv\u002BG",
+      "origin": "ADDED discrete symmetry, spontaneously broken",
+      "parametersModuloRedefinitions": 27,
+      "parametersEffectiveAtLowEnergy": 24,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 19,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 20,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 22,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 24,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    },
+    {
+      "scenario": "S-H\u002BG",
+      "origin": "NOT derived from anything in this study; for comparison only",
+      "parametersModuloRedefinitions": 18,
+      "parametersEffectiveAtLowEnergy": 18,
+      "levels": [
+        {
+          "level": "C",
+          "observablesN": 13,
+          "rankR": 13,
+          "relationsNMinusR": 0,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L19",
+          "observablesN": 19,
+          "rankR": 18,
+          "relationsNMinusR": 1,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L20",
+          "observablesN": 20,
+          "rankR": 18,
+          "relationsNMinusR": 2,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L22",
+          "observablesN": 22,
+          "rankR": 18,
+          "relationsNMinusR": 4,
+          "relationsWithinPhaseBlindClass": null
+        },
+        {
+          "level": "L25",
+          "observablesN": 25,
+          "rankR": 18,
+          "relationsNMinusR": 7,
+          "relationsWithinPhaseBlindClass": null
+        }
+      ]
+    }
+  ],
+  "realTrilinearInvariants": [
+    {
+      "formDegree": 1,
+      "realInvariantsUnderReducedSymmetry": 2,
+      "byTargetDegree": {
+        "Lambda^1": 1,
+        "Lambda^9": 1
+      },
+      "theTwoInvariants": "Phi^I chi1^T (C Gamma_I) chi2 and Phi^I chi1^T (C Gamma_I J) chi2 (= coupling through the Hodge dual form)",
+      "complexLanguage": "Re[ y (16 16 Phi) ] with y = h \u002B i h\u0027 an arbitrary complex number: both real and imaginary parts of y are real invariants",
+      "couplingPhaseFixedByRealStructure": false,
+      "endomorphismsOfTheFormFieldCommutingWithSo64": 1,
+      "phaseAbsorbableByCovariantFieldRedefinition": false,
+      "realInvariantsIfOnlyTheCompactAlgebraSo6PlusSo4IsRequired": 8,
+      "compactByTargetDegree": {
+        "Lambda^1": 2,
+        "Lambda^3": 1,
+        "Lambda^5": 2,
+        "Lambda^7": 1,
+        "Lambda^9": 2
+      },
+      "evidence": "computed: exact solution of the invariance equations (every equation has at most two terms; signed union-find)"
+    },
+    {
+      "formDegree": 3,
+      "realInvariantsUnderReducedSymmetry": 2,
+      "byTargetDegree": {
+        "Lambda^3": 1,
+        "Lambda^7": 1
+      },
+      "theTwoInvariants": "Phi^I chi1^T (C Gamma_I) chi2 and Phi^I chi1^T (C Gamma_I J) chi2 (= coupling through the Hodge dual form)",
+      "complexLanguage": "Re[ y (16 16 Phi) ] with y = h \u002B i h\u0027 an arbitrary complex number: both real and imaginary parts of y are real invariants",
+      "couplingPhaseFixedByRealStructure": false,
+      "endomorphismsOfTheFormFieldCommutingWithSo64": 1,
+      "phaseAbsorbableByCovariantFieldRedefinition": false,
+      "realInvariantsIfOnlyTheCompactAlgebraSo6PlusSo4IsRequired": 16,
+      "compactByTargetDegree": {
+        "Lambda^1": 1,
+        "Lambda^3": 6,
+        "Lambda^5": 2,
+        "Lambda^7": 6,
+        "Lambda^9": 1
+      },
+      "evidence": "computed: exact solution of the invariance equations (every equation has at most two terms; signed union-find)"
+    },
+    {
+      "formDegree": 5,
+      "realInvariantsUnderReducedSymmetry": 2,
+      "byTargetDegree": {
+        "Lambda^5": 2
+      },
+      "theTwoInvariants": "Phi^I chi1^T (C Gamma_I) chi2 and Phi^I chi1^T (C Gamma_I J) chi2 (= coupling through the Hodge dual form)",
+      "complexLanguage": "Re[ y (16 16 Phi) ] with y = h \u002B i h\u0027 an arbitrary complex number: both real and imaginary parts of y are real invariants",
+      "couplingPhaseFixedByRealStructure": false,
+      "endomorphismsOfTheFormFieldCommutingWithSo64": 2,
+      "phaseAbsorbableByCovariantFieldRedefinition": true,
+      "realInvariantsIfOnlyTheCompactAlgebraSo6PlusSo4IsRequired": 20,
+      "compactByTargetDegree": {
+        "Lambda^1": 2,
+        "Lambda^3": 2,
+        "Lambda^5": 12,
+        "Lambda^7": 2,
+        "Lambda^9": 2
+      },
+      "evidence": "computed: exact solution of the invariance equations (every equation has at most two terms; signed union-find)"
+    }
+  ],
+  "vacuumPhaseBookkeeping": {
+    "statement": "in the real theory the order parameters are real vectors; v_u, v_d, a_u, a_d, v_R are the complex coordinates of their neutral components (weight vectors). A phase is removable exactly when a rotation by a broken Cartan generator shifts it; colour acts trivially and the unbroken charge Q acts trivially on every one of them",
+    "chargesUnderBMinusLDirection_w3_w4": [
+      {
+        "amplitude": "v_u (one-form doublet, up-type)",
+        "weight": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "charges": [
+          "0",
+          "0",
+          "-1"
+        ],
+        "electricCharge": "0"
+      },
+      {
+        "amplitude": "v_d (one-form doublet, down-type)",
+        "weight": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "charges": [
+          "0",
+          "0",
+          "1"
+        ],
+        "electricCharge": "0"
+      },
+      {
+        "amplitude": "a_u (five-form doublet, up-type)",
+        "weight": [
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "charges": [
+          "0",
+          "0",
+          "-1"
+        ],
+        "electricCharge": "0"
+      },
+      {
+        "amplitude": "a_d (five-form doublet, down-type)",
+        "weight": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "charges": [
+          "0",
+          "0",
+          "1"
+        ],
+        "electricCharge": "0"
+      },
+      {
+        "amplitude": "v_R (five-form singlet direction v0)",
+        "weight": [
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "charges": [
+          "3",
+          "1",
+          "-1"
+        ],
+        "electricCharge": "0"
+      },
+      {
+        "amplitude": "v_L (five-form triplet direction)",
+        "weight": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "charges": [
+          "-3",
+          "-1",
+          "-1"
+        ],
+        "electricCharge": "0"
+      }
+    ],
+    "twoRealOneForms": {
+      "amplitudes": "v_u, v_d, a_u, a_d, v_R",
+      "phases": 5,
+      "removableByGaugeRotations": 2,
+      "physical": 3,
+      "which": "arg(a_u / v_u), arg(a_d / v_d), arg(v_u v_d)"
+    },
+    "singleRealOneForm": {
+      "amplitudes": "w (v_u = w, v_d = conj w), a_u, a_d, v_R",
+      "phases": 4,
+      "removableByGaugeRotations": 2,
+      "physical": 2,
+      "which": "arg(a_u / w), arg(a_d w)"
+    },
+    "oneFormAlone": {
+      "phases": 2,
+      "removable": 1,
+      "physical": 1,
+      "note": "arg(v_u v_d): gauge-invariant, but it multiplies whole sector matrices and is removed by rephasing weak-singlet fermions; never visible in the flavour quantities"
+    },
+    "withTriplet": {
+      "phases": 6,
+      "removable": 2,
+      "physical": 4
+    },
+    "lowEnergyVisibility": "the rank engine removes in addition the rephasings of whole sector matrices; what stays visible are the relative phases between the one-form\u0027s and the five-form\u0027s doublet values within the up-type and within the down-type sector",
+    "evidence": "computed (weights of the explicit vectors of phase643; exact rank)"
+  },
+  "explicitRelations": {
+    "appliesTo": "S-CP and S-CP-1 only (reflection symmetry imposed and unbroken). S-real, S-real-1 and S-CPv impose NO relation among charged-fermion quantities; S-CPv-1 imposes one (by count; its explicit form, which involves the mixing phase, is not derived here)",
+    "kind": "a relation among the nine charged-fermion masses and the quark mixing quantities (the mixing phase being trivial in this class), at tree level at the symmetry-breaking scale; it involves the unobservable signs of the nine real eigenvalues and holds for one sign assignment. Nothing here is evaluated on data",
+    "sCp": [
+      "signed traces of the real symmetric matrices: t_x = tr M_x, s_xy = tr(M_x M_y), c_xyz = tr(M_x M_y M_z)",
+      "beta = (t_e - alpha t_u) / t_d",
+      "q(alpha) = s_uu alpha^2 \u002B 2 s_ud alpha beta \u002B s_dd beta^2 - s_ee",
+      "c(alpha) = c_uuu alpha^3 \u002B 3 c_uud alpha^2 beta \u002B 3 c_udd alpha beta^2 \u002B c_ddd beta^3 - c_eee",
+      "relation: Resultant_alpha(q, c) = 0 (5 x 5 Sylvester determinant)",
+      "the signed traces are fixed by masses and mixing only up to the unobservable signs of the nine eigenvalues: the relation holds for one sign assignment"
+    ],
+    "sCpSingleOneForm": [
+      "M_e = alpha M_u \u002B (1 - alpha) M_d with alpha = (t_e - t_d) / (t_u - t_d)",
+      "q(alpha) = s_uu alpha^2 \u002B 2 s_ud alpha (1 - alpha) \u002B s_dd (1 - alpha)^2 - s_ee = 0",
+      "c(alpha) = c_uuu alpha^3 \u002B 3 c_uud alpha^2 (1 - alpha) \u002B 3 c_udd alpha (1 - alpha)^2 \u002B c_ddd (1 - alpha)^3 - c_eee = 0",
+      "two relations (the resultant relation of S-CP is a consequence)"
+    ],
+    "specialPoints": [
+      "S-CP-1 seed 1: t_u = t_d, alpha not fixed by the traces (a_u = a_d at this point, i.e. M_u = M_d: True)",
+      "S-CP seed 3: v_u = v_d at this point, so it lies on S-CP-1 (single-form relations vanish: True)"
+    ]
+  },
+  "caveats": [
+    "All assumptions of phases 638, 640, 641, 643, 645, 647 are inherited: reduction to Spin(1,3) x Spin(6,4) by hand, fields on four-dimensional spacetime, three origin sectors, the two-matrix sector formulas, tree level.",
+    "The trilinear invariant count is for so(6,4)-covariant couplings. With only the compact algebra so(6)\u002Bso(4) required there are more invariants per form field (table realTrilinearInvariants); that relaxes the structure further and is not followed up.",
+    "The reflection symmetry is one candidate added principle; this study does not show that the draft contains it, and the chiral selection of phase638/645 is itself made by hand.",
+    "Vacuum phases: the statement \u0027real vacuum\u0027 is established only at the order where the five-form doublet is induced linearly (unique minimum because the block is positive definite). Whether a reflection-symmetric potential with a large five-form doublet value can break the symmetry spontaneously is unresolved. The Hessian of the reflection-symmetric member (c0 = 0) of the phase643 family is not recomputed.",
+    "S-CPv / S-CPv-1 show what a vacuum that breaks the reflection symmetry costs: with two real one-forms no charged-fermion relation survives; with a single real one-form exactly one does (12 charged-sector parameters against 13 quantities).",
+    "S-K and S-H\u002BG are comparison rows without a derivation.",
+    "S2 (= S-real) itself contains an assumption beyond the real structure: the two real one-forms couple through ONE matrix H (H2 = i H1), which needs an extra phase symmetry. Without it (S-real-2) there is no relation at any level; with a single real one-form (S-real-1) there is one more neutral-sector relation than in S2 and still none among charged fermions. Two one-forms of the SAME reflection type with a real vacuum reduce to S-CP-1 (proved: up-type and down-type sectors then receive the same combination of the two matrices).",
+    "Rank counts equalities only; they do not say whether any scenario can describe observation. Exotic-block mixing (phase647 caveat) is not repeated here and would remove relations in every row."
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}

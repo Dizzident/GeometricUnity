@@ -502,6 +502,8 @@
     <PhaseProject Include="../studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/Phase645ReducedSymmetryFermionContentFamilyCountCompletion.csproj" />
     <PhaseProject Include="../studies/phase646_large_unitary_algebra_role_completion_001/Phase646LargeUnitaryAlgebraRoleCompletion.csproj" />
     <PhaseProject Include="../studies/phase647_completed_model_predictivity_parameter_count_audit_001/Phase647CompletedModelPredictivityParameterCountAudit.csproj" />
+    <PhaseProject Include="../studies/phase648_real_clifford_structure_coupling_reality_audit_001/Phase648RealCliffordStructureCouplingRealityAudit.csproj" />
+    <PhaseProject Include="../studies/phase649_derived_exotic_mixing_protection_audit_001/Phase649DerivedExoticMixingProtectionAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

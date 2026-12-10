@@ -30179,3 +30179,30 @@ effective valid prediction count remains 0. What would change this is outside
 the reach of further exact audits of the same kind: a new principle that fixes
 the hand-made choices (the sector selection, the reality condition, the
 positive reference element, the scales), or new input from the theory's author.
+
+### The remaining lead tested: Phases 648-649 (2026-12-09)
+
+User ruling 2026-12-09: pursue the one remaining lead from Phase647 (a principle
+forcing the reality condition and forbidding the harmful mixing). Two exact
+studies, run in parallel; both negative.
+
+Phase648: the main session's candidate principle, that the draft's real
+Clifford algebra forces real family couplings, FAILS. A real half-spinor is one
+unconstrained complex family; each coupling has two real invariants and is an
+arbitrary complex number; the resulting scenario equals the two-complex-matrix
+scenario with no charged-fermion relation. Reality follows only from an added
+antilinear reflection symmetry, which is an assumption.
+
+Phase649: the mixing allowed by the symmetries was derived instead of
+illustrated. It is member-dependent at first order in the five-form vacuum
+without any dressing, and one parity-odd term at the compact level already
+removes every relation of the two-complex-matrix scenario. The real scenario
+keeps one relation at the compact level and none beyond. No symmetry arising
+from the construction protects the relations; an imposed exotic-number symmetry
+would, ad hoc. A fermionic shift symmetry removes two of the three families and
+is not a protection.
+
+STANDING. Relations among flavour quantities follow only if TWO further
+assumptions are added by hand: a fundamental reflection symmetry and an
+exotic-number symmetry. Neither is derived. The conclusion of the Phase647
+entry stands unchanged: no valid prediction exists on this path.

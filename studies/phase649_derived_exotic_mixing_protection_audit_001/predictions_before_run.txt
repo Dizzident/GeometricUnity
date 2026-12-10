@@ -1,0 +1,70 @@
+Phase649 predictions, written before any code of this study was compiled or run.
+Hand reasoning only (representation theory and Clifford identities). Our
+construction "in the spirit of" the April 2021 draft; not the author's theory.
+No measured value is used anywhere.
+
+Notation: f = the three family sectors (nu, T, N) in the 16; Z- = 144bar-type
+block; Z+ = its added conjugate; k = so(6)+so(4); h = stabiliser of the
+five-form vacuum v0; lambda = weight of the 126-type component of v0; grade d
+= (sum of the two fermion weights) / lambda; P = the internal reflection
+r5 r9 (one positive and one negative normal direction), an element of SO(6,4)
+outside its identity component, which exchanges (4;2,1) and (4bar;1,2).
+
+P1  Controls (phase645): 16 x Z+ has 0 / 2 / 11 singlets under the full
+    internal algebra / k / h; 16 x Z- has 0 / 0 / 3 and 3 channels linear in
+    v0; Z- x Z+ has 1 / 6 / 40.
+P2  The two k-singlets of 16 x Z+ come from the 54 (metric-type dressing) and
+    the 210 (four-form-type dressing) inside 16 (x) 144. The first is even
+    and the second odd under P. On the family-like part of Z+ the
+    coefficients are (alpha + beta) for the weak-doublet half and
+    (alpha - beta) for the weak-singlet half.
+P3  k-level mixing: the light states are the complement of one 4-vector for
+    the weak doublets and of another for the weak singlets. With P-even
+    terms only: member-independent. With the P-odd terms: left-right
+    dependent ONLY (quarks = leptons, up-type = down-type).
+P4  Linear in v0: of the 3 channels of 16 x Z-, 1 is a bare coupling to the
+    five-form and 2 need the dressing; they pair only the d^c, L and nu^c
+    members of a family. Even the completely undressed theory therefore has
+    member-dependent mixing: d^c and L share one mixing matrix, Q, u^c, e^c
+    are unmixed.
+P5  16 x Z+ at grade 0 has 9 h-singlets = 2 (k-level) + 7 new at order
+    v0 x conj(v0); every grade-0 h-singlet is reached at that order. The
+    remaining 2 of the 11 sit at nonzero grade.
+P6  Family-like embedding of the 16 in the 144-type block: zeta_a = c_a
+    Gamma_a chi with (c6, c4) = (2, -3). The bare coupling f Z- Phi restricted
+    to it equals (2 p6 - 3 p4) times the family coupling for a form with p6
+    legs in R^6 and p4 in R^4: vector doublet -3, v0 direction 0, B2 (2,3)
+    -5, B4 (4,1) +5 (signs up to convention; B2 and B4 opposite).
+P7  Rank engine, mixing only (no family-exotic doublet couplings):
+    P-even k-level: unchanged, S2 13/19/19/19, S3 11/12/12/12 (C/L19/L20/L22).
+    All k-level: S2 13/19/20/22 (every S2 relation lost); S3 12/17/17/17 (one
+    relation left), as in phase647's left-right variant.
+P8  With every h-invariant mass term: S2 reaches 22 at L22 and S3 reaches 18:
+    no relation.
+P9  Undressed theory with the bare family-exotic couplings: S2 loses all
+    relations; S3 loses the charged-sector relation but keeps at least one
+    neutral-sector relation.
+P10 Symmetry search. (a) centre and (-1)^F: cannot forbid anything gauge
+    invariant. (b) form-degree and tangent/normal gradings: N and Z are never
+    distinguished, so N x Z+ stays allowed: fails. (c) the doubly-traceless
+    projector defines an "exotic number" (0 on families and bosons, +1 on Z-,
+    Q-, -1 on Z+, Q+) which forbids all family-exotic terms, allows every
+    family coupling and both pairings and is unbroken by all vacua; no
+    texture is forced; it is definable but nothing in the construction
+    imposes it. The fermionic shift symmetries (delta zeta = gamma epsilon)
+    remove T and N instead: three families become one. (d) P forbids the
+    P-odd k-level terms but v0 breaks it with no surviving subgroup; the
+    orientation-reversing reflections act as conjugation-type maps and only
+    give reality conditions. (e) the pseudoscalar partners and the two
+    central elements act alike on 16-type and 144-type sectors: no. (f) the
+    U(1) solution space with all family couplings allowed is 3-dimensional
+    (family number, exotic number, spin-3/2 number); minimal working choice:
+    the Z2 exotic parity; it is ad hoc.
+P11 With family-exotic doublet couplings switched on, exchange of the
+    neutral exotic states changes the light neutral matrix even with no
+    mixing at all: the S2 relations at L20/L22 are lost at the bare level.
+P12 Toy: one light state, one heavy pair with mass M and mixing mu: overlap
+    of the light state with the original field = M^2 / (M^2 + mu^2).
+P13 (if computed) Requiring the exotic number on 14D-covariant family
+    couplings leaves only structures that see zeta through its 14D
+    gamma-trace: family-coupling rank drops (one family decouples).
