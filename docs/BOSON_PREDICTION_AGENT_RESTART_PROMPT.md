@@ -77,7 +77,12 @@ refuted; two verdicts were too strong. Phase657 shows non-chiral CONTENT only
 (the draft's decoupling claim is untouched) and the total space has no known
 symmetry exchanging the two handednesses. Phase659's unhealthiness is
 contingent on omitting torsion-squared terms. See the implementation addenda.
-NEXT FREE PHASE NUMBER: 660. Phase659 done 2026-12-10: NEGATIVE - no
+NEXT FREE PHASE NUMBER: 661. Phase660 done 2026-12-10: one handedness on
+the total space gives a non-zero net family index but no rigid integer
+(counting- and assignment-dependent; covariant kinetic term forces doubling;
+unremovable net higher-spin content). See the journal entry "Single
+handedness: Phase660".
+Phase659 done 2026-12-10: NEGATIVE - no
 symmetry principle forces the minimal observer-field action, and the full
 dressed form with an independent connection is unhealthy. The observer-field
 thread does not yield a principled relation. See the journal entry

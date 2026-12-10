@@ -123,7 +123,8 @@ back, NO new phase directory may be created outside this table.
 | 657 | Fibre-dependent chirality route audit | DONE 2026-12-10: closed for the draft as written (restriction preserves self-conjugate content); as a zero-mode count the question is ill-posed in indefinite fibre signature. |
 | 658 | Soldered observer field induced coefficient audit | DONE 2026-12-10 (our addition to the draft): minimal version gives one free parameter and two relations among three speeds; not robust to further contractions, not distinctive. |
 | 659 | Observer field symmetry-fixed action health audit | DONE 2026-12-10: NEGATIVE - the minimal action is a choice, not forced; the full dressed form is unhealthy; healthy only on one block slice. |
-| 659+ | Unassigned - extend this registry before use | - |
+| 660 | Single handedness total space family index audit | DONE 2026-12-10 (our departure from the draft): net index non-zero and odd but dependent on counting and assignment; no covariant kinetic term for a real half-spinor. |
+| 660+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

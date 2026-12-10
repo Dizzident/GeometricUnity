@@ -1,0 +1,63 @@
+Phase660 - predictions written BEFORE any code of this phase was compiled or run
+(2026-12-10). Hand derivations only. Each is checked by the program; the report
+says which held. Nothing here is a statement about nature.
+
+Conventions fixed in advance (same model as phases 635/645/656): Fock model of
+Cl(7,7), e_i (square +1, index i), f_i (square -1, index 7+i), i = 0..6.
+Base: time e6, space f4,f5,f6. Fibre: e0..e5 (+), f0..f3 (-), signature (6,4).
+Omega = product of generators 0..13. C = e0...e6. Cartan elements
+H0..H3 = e_i f_i, H4 = i e4 e5 (internal), H5 = i f4 f5, H6 = e6 f6 (Lorentz).
+"L" := H5 H6 = +1; "16" := H0 H1 H2 H3 H4 = +1; "S+" := even Fock states.
+Net numbers are per REAL field (one left-handed multiplet per conjugate pair);
+a complex field doubles them.
+
+P1  Omega^2 = +1, Omega is a real matrix, Omega = -(Fock parity). S+ has
+    Omega = -1. Real structure (entrywise conjugation) commutes with Omega.
+P2  S+ = (L;16) + (R;16bar), S- = (L;16bar) + (R;16), every weight once.
+P3  Internal volume element squares to -1 and base volume element squares to
+    -1 (both real matrices): 16 and 16bar are complex conjugates (complex
+    type), L and R are conjugates. Hence a real S+ (64 real components) is
+    exactly ONE four-dimensional Weyl family (L;16); a complex S+ is TWO.
+P4  Invariant bilinears on S are spanned by C (antisymmetric) and C Omega
+    (symmetric); both pair S+ only with S-. No invariant mass term on one
+    handedness. Also no Spin(1,3)xSpin(6,4)-invariant one (multiplicity of the
+    trivial representation in S+ (x) S+ is 0).
+P5  The vector sits in Lambda^2 S+: C Gamma_a is antisymmetric for all 14 a.
+    Lambda^2 S+ = 14 + 2002, Sym^2 S+ = 364 + 1716, S+ (x) S- = 1+91+1001+3003.
+P6  For ONE real anticommuting S+ every 14-covariant first-order bilinear
+    vanishes identically (spinor and one-form spinor alike, including the
+    Rarita-Schwinger form). A complex S+ has one (Hermitian form i C Gamma^a),
+    of split signature (32,32).
+P7  With only the base/fibre-split symmetry a real S+ DOES have a first-order
+    term with base derivatives: C Gamma^mu J (J = internal volume element) is
+    symmetric for the 4 base directions and antisymmetric for the 10 fibre
+    directions; split signature (32,32).
+P8  Blocks. Opposite handedness (nu+, zeta-): the derivative cross terms
+    nu C d.zeta and nu C Gamma Gamma d zeta exist; no algebraic invariant term
+    of any kind. Equal handedness (nu+, zeta+): no derivative cross term;
+    exactly one algebraic invariant term nu C Gamma^a zeta_a.
+P9  Real-field first-order symbol on (nu+, zeta-) has rank at most 128 of 960
+    (only the cross term survives): degenerate.
+P10 Net table per real field (spin-1/2 n16, spin-1/2 n144, spin-3/2 n16):
+    nu+: (+1, 0, 0); nu-: (-1, 0, 0); zeta+: (-2, +1, +1); zeta-: (+2, -1, -1).
+P11 Family integers (net spin-1/2 16), sum / (one-form minus zero-form):
+    (+,+): -1 / -3;  (+,-): +3 / +1;  (-,+): -3 / -1;  (-,-): +1 / +3.
+    So NO single integer is counting- and assignment-independent; only: odd,
+    absolute value 1 or 3, and the sign is opposite to both the spin-3/2 net
+    16 number and the net 144 number in all eight cases.
+P12 Full spinors: net 0 in every sector. Phase645's selection (nu+, zeta-)
+    reproduces gross 3.
+P13 Cubic symmetrised trace vanishes identically on 16, 16bar, 144, 144bar and
+    on the vector; all single-generator traces vanish. Control: restricted to
+    the unitary rank-4 subalgebra, the five-dimensional piece alone and the
+    ten-dimensional piece alone are non-zero and cancel in the sum.
+P14 Degree-16 index densities of a spinor and of a one-form spinor in 14
+    dimensions are linearly independent: no combination of the two cancels.
+    (Guess; least certain.)
+P15 Background T0_a = Gamma_a (1 + s Omega) (base a): all 26 words of phase656
+    vanish on (nu+, zeta-) for both s. On equal handedness only nu-zeta words
+    survive, and the words with T adjacent to the field vanish for one sign of
+    s (s * omega = -1, omega the Omega eigenvalue of the field).
+P16 The kinetic doubling of P6 means the 14-covariant minimal content has an
+    even number of Weyl families per zero-form (2), so the 14-covariant family
+    integers are 2x those of P11.

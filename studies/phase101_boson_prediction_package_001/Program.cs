@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase660SingleHandednessTotalSpaceFamilyIndexAuditPath = "studies/phase660_single_handedness_total_space_family_index_audit_001/output/single_handedness_total_space_family_index_audit_summary.json";
 const string Phase659ObserverFieldSymmetryFixedActionHealthAuditPath = "studies/phase659_observer_field_symmetry_fixed_action_health_audit_001/output/observer_field_symmetry_fixed_action_health_audit_summary.json";
 const string Phase658SolderedObserverFieldInducedCoefficientAuditPath = "studies/phase658_soldered_observer_field_induced_coefficient_audit_001/output/soldered_observer_field_induced_coefficient_audit_summary.json";
 const string Phase657FibreDependentChiralityRouteAuditPath = "studies/phase657_fibre_dependent_chirality_route_audit_001/output/fibre_dependent_chirality_route_audit_summary.json";
@@ -674,6 +675,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase660 = TryParseJson(Phase660SingleHandednessTotalSpaceFamilyIndexAuditPath);
 using var phase659 = TryParseJson(Phase659ObserverFieldSymmetryFixedActionHealthAuditPath);
 using var phase658 = TryParseJson(Phase658SolderedObserverFieldInducedCoefficientAuditPath);
 using var phase657 = TryParseJson(Phase657FibreDependentChiralityRouteAuditPath);
@@ -2290,6 +2292,15 @@ var package = new
             passedCheckCount = JsonInt(phase659.RootElement, "checksPassed"),
             checkCount = JsonInt(phase659.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase659.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    singleHandednessTotalSpaceFamilyIndexAudit = phase660 is not null
+        ? new
+        {
+            status = JsonString(phase660.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase660.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase660.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase660.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null
