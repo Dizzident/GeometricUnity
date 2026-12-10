@@ -1,0 +1,81 @@
+Phase653 predictions, written before any code of this study was compiled or run.
+Hand reasoning only. Our construction "in the spirit of" the April 2021 draft; not the
+author's theory. No measured value is used anywhere.
+
+Notation: nu, T, N = the three family-type sectors (0-form, 4D gamma-trace, internal gamma-trace);
+Z = doubly gamma-traceless part of zeta_n (144-type), Q = gamma-traceless part of zeta_mu (spin 3/2);
+E = projector onto Z + Q ("exotic number" of phase649, with Q charged); E_Z = projector onto Z only
+("Z-number" = exotic number minus spin-3/2 number, also in phase649's solution space);
+K = so(6)+so(4); R = antilinear reflection of phase648 (one tangent, one normal direction);
+R6 / R4 = the normal direction taken in the positive 6-plane / the negative 4-plane.
+
+Part 1 (14D covariance)
+P1  14D gamma-trace weights of T and N are 4 and 10; G = T + N intertwines all 91 generators;
+    F = 5T - 2N is 14D-traceless; T, N, F intertwine the 51 reduced generators and none of the 40
+    mixed ones.
+P2  The commutant of so(7,7) on vector (x) half-spinor has dimension 2 (identity and the 14D trace
+    projector). E commutes with the 51 reduced generators and with none of the 40 mixed ones; it is
+    not in the commutant. 14D covariance cannot imply exotic-number conservation.
+P3  so(7,7)-invariant bilinears on {nu, zeta}: mass-type (no order parameter): 0 in every pairing.
+    One derivative (or a vector order parameter): nu nu 1; nu zeta 2; zeta zeta 4 (so phase645's five
+    zeta-zeta structures have one linear relation in degree 1). Degrees 3 and 5: nu nu 1, nu zeta 2,
+    zeta zeta at least 5 (not predicted exactly).
+P4  (= phase649's untested P13) The combinations of phase645's eight 14D-covariant structures with
+    vanishing family-exotic blocks (family x Z and family x Q) are exactly the three that see zeta
+    only through its 14D gamma-trace (A1, B1, C2): dimension 3 in every degree; their family rank is
+    3 of 6 (degree 1, 5) and 1 of 3 (degree 3): the F family decouples. P13 holds.
+    Consequence: 14D covariance is not neutral; it is in tension with the exotic number.
+
+Part 2 (kinetic health)
+P5  Controls: a 64-component real spinor has residue inertia (32,0,0) at every null momentum; the 4D
+    Rarita-Schwinger operator on zeta_mu has a 64-dimensional gauge kernel at generic momentum and
+    residue inertia (32,0,64) at null momentum (helicity 3/2 one-signed).
+P6  The gamma-traceless spin-3/2 sector Q alone: its time density is indefinite with inertia ratio
+    2:1 (128 positive, 64 negative on the 192 real components). No kinetic operator acting on Q alone
+    is healthy.
+P7  In the two-parameter family zeta_mu p-slash zeta^mu + x (p.zeta gamma.zeta + transposed)
+    + y gamma.zeta p-slash gamma.zeta, a member is healthy (one-signed residues, zeros = gauge kernel)
+    exactly on the curve y = (3 x^2 + 2 x + 1)/2 with x != -1/2, all equivalent to Rarita-Schwinger by
+    an algebraic field redefinition. On that curve T is pure gauge (does not propagate). At
+    x = -1/2, y = 3/8 the operator acts on Q alone (algebraic shift symmetry removes T) and Q has
+    wrong-sign modes. Off the curve: wrong-sign modes or non-simple roots at every grid point.
+P8  The Rarita-Schwinger cross term between T and Q has exotic number 1 (it is a family-exotic
+    block): every healthy member violates E as defined in phase649. With E imposed, Q is unhealthy.
+P9  The 14D Rarita-Schwinger operator restricted to 4D momenta with the dressed (positive) normal
+    metric: gauge kernel 64, residue inertia (352,0,64): healthy; T pure gauge; N and Z healthy; it
+    conserves E_Z and violates E. With the invariant indefinite normal metric (6,4 signs) in place of
+    the dressed one: wrong-sign modes (at least 100).
+P10 T and N can both propagate healthily together with a healthy Q only if another family-type
+    field is used as the compensator of the fermionic gauge invariance (nu, or the family-like part
+    of Z): in every healthy member exactly one family-type combination per gauge invariance is
+    removed. With E_Z conserved, at most two of {nu, T, N} propagate. Three healthy propagating
+    families + healthy Q + conserved exotic number: no member.
+
+Part 3 (reflection)
+P11 Gauge kinetic forms (four K-invariant forms): all four even under R6; under R4 three even and
+    one odd (the two su(2) coefficients are exchanged).
+P12 K-invariants on the five-form: 8 quadratic, 0 cubic, 253 quartic (phase641, control).
+    Under R6: quadratic 6 even + 2 odd (the cross terms A1-A5 and B2-B4). Under R4: 5 even + 3 odd
+    (in addition q_W - q_CL). Quartic: R-odd invariants exist; between 60 and 126 of the 253 for R6.
+    With one vector: quadratic K-invariants 12 in total, 3 odd under R6 (for either relative type).
+    So R is also an assumption about bosonic coefficients.
+P13 v0 is preserved by an R6-type reflection composed with an element of K (a diagonal sign matrix
+    exists), and by no R4-type one (R4 maps W to its mirror). With one real vector along e8: preserved.
+    At phase643's two-vector point (phi1 = 2 e8, phi2 = e8 + e9, c0 = 2): broken for every type
+    assignment (both phi1.phi2 and the Kaehler-type pairing J_w(phi1, phi2) are nonzero).
+    At the reflection-symmetric member (c0 = 0, phi2 along e9, opposite types): preserved; the Hessian
+    there has inertia (260,0,12) and is positive on the R-odd directions outside the orbit.
+P14 R commutes with E and E_Z (and with the exotic parities), anticommutes with the generator J E
+    of the exotic-number rotation (R normalises the U(1): mutually compatible, non-commuting).
+
+Part 4 (closure, ledger)
+P15 With E (U(1)) imposed the only fermion mass bilinears are family x family (h: 1) and Z- Z+
+    (1 / 6 / 40), Q- Q+; with the Z2 only, Z- Z- and Z+ Z+ (8 + 8, linear in v0) return but mix no
+    family with an exotic. The light theory with every allowed term on has the ranks of level B:
+    complex 13/19/19/19/19, real 11/12/12/12/12.
+P16 phase648 rows: S-CP 12 parameters, ranks 11/12/12/12/12 (phase-blind relations 1/5/6/6/9);
+    S-CP-1 11 parameters, ranks 10/11/11/11/11 (2/6/7/7/10).
+P17 Ledger: at least 7 hand-made inputs against 1 (two one-forms) or 2 (single one-form) relations
+    among charged-fermion quantities. And the three-family premise itself fails kinetic health (P10).
+
+Confidence: P1, P2, P5, P6, P11, P16 high; P4, P7, P9, P13 moderate; P12 quartic count low.

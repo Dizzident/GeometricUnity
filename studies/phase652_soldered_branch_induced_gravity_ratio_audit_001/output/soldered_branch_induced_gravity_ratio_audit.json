@@ -1,0 +1,1515 @@
+{
+  "phaseId": "phase652-soldered-branch-induced-gravity-ratio-audit",
+  "terminalStatus": "soldered-branch-induced-gravity-audit-completed-scalar-curvature-restriction-has-no-quadratic-terms",
+  "scope": "exploration of the soldered branch of the draft under explicitly listed choices; properties of the construction at the stated order only; not the author\u0027s theory, not a prediction, never compared with observation",
+  "checks": [
+    {
+      "checkId": "A1-signature-vs-lambda",
+      "passed": true,
+      "detail": "inertia of G_lambda at a (1,3) point for 16 rational lambda: (7,3) for lambda \u003C 1/4, (6,3)\u002B1 null at lambda = 1/4, (6,4) for lambda \u003E 1/4"
+    },
+    {
+      "checkId": "A2-traceless-6-3-and-trace-norm",
+      "passed": true,
+      "detail": "traceless part has signature (6,3) independent of lambda; trace direction is orthogonal to it with norm 4(1-4 lambda)"
+    },
+    {
+      "checkId": "A3-positive-definite-analogue",
+      "passed": true,
+      "detail": "positive-definite base point: (10,0) at lambda = 0 and (9,1) at lambda = 1/2 (the one negative direction is the trace)"
+    },
+    {
+      "checkId": "B1-fibre-riemann-double-bracket",
+      "passed": true,
+      "detail": "jet computation of the Riemann tensor of G_lambda equals G_lambda(.,-(1/4)[[X,Y],Z]) in 38 (dimension, signature, lambda) cases"
+    },
+    {
+      "checkId": "B2-fibre-ricci",
+      "passed": true,
+      "detail": "Ricci = -(n/4)(tr(XY) - (1/n) trX trY) in every case: proportional to the traceless form only, zero on the trace direction, independent of lambda"
+    },
+    {
+      "checkId": "B3-fibre-scalar-curvature",
+      "passed": true,
+      "detail": "scalar curvature = -n(n-1)(n\u002B2)/8 in every case: -9 (n=4), -15/4 (n=3), -1 (n=2), for every lambda != 1/n and both signatures"
+    },
+    {
+      "checkId": "B4-control-n2-gauss-curvature",
+      "passed": true,
+      "detail": "Gaussian curvature of the traceless (SL(2)/SO(2)) factor in the tr(g^-1 h g^-1 k) normalisation = -1/2; the trace line is flat"
+    },
+    {
+      "checkId": "B5-positive-definite-sectional-range",
+      "passed": true,
+      "detail": "600 random rational planes, positive-definite point, lambda in {0, 1/8, -1} (fibre metric positive definite): all sectional curvatures in [-1/2, 0]"
+    },
+    {
+      "checkId": "B6-lorentzian-sectional-unbounded",
+      "passed": true,
+      "detail": "(1,3) point: sectional curvature is unbounded of both signs (exact rational witness): X = e_(0, 0), Y_t = e_(0, 1) \u002B t e_(1, 2), lambda = 1/2: plane degenerate at t = 1; K(1 - 1e-6) = -250000, K(1 \u002B 1e-6) = 250000"
+    },
+    {
+      "checkId": "C1-section-is-horizontal",
+      "passed": true,
+      "detail": "the vertical derivative D(section) = d(section) - omega(section) vanishes (jet check through first order for a random rational 2-jet); it is the identity nabla g = 0, so every first-derivative invariant of the pull-back built from the section\u0027s own connection is zero and the induced metric on the graph is the section metric itself"
+    },
+    {
+      "checkId": "C2-horizontal-curvature-vanishes-on-section",
+      "passed": true,
+      "detail": "vertical part of [E_s, E_t] at a fibre point g is the 4D Riemann tensor acting on g; it vanishes at g = section (the curvature annihilates its own metric) and is non-zero in every direction off the section (derivative = Riemann acting on Sym^2, checked against the 4D Riemann tensor computed from the same jet)"
+    },
+    {
+      "checkId": "D0-named-base-examples",
+      "passed": true,
+      "detail": "the constant-curvature, sphere-type and product jets have the intended exact 4D invariants (R = 12K, Riem^2 = 24K^2, Ric^2 = 36K^2; products accordingly)"
+    },
+    {
+      "checkId": "D1-scalar-curvature-on-section",
+      "passed": true,
+      "detail": "R_Y|section = R_X \u002B C(lambda)/L with C = -(25-90 lambda)/(2(1-4 lambda)), NO term quadratic in the 4D curvature: exact at 92 points (random rational 2-jets of a (1,3) section, 20 values of lambda, positive and negative L, the named constant-curvature / sphere-type / product examples, and positive-definite base points)"
+    },
+    {
+      "checkId": "D2-scalar-curvature-pieces",
+      "passed": true,
+      "detail": "block decomposition: horizontal-horizontal = R_X \u002B 3(1/2 - c)/L, vertical-vertical = -9/L (fibres totally geodesic), mixed (counted once) = -(10 \u002B 4c)/(4L), c = lambda/(1-4 lambda)"
+    },
+    {
+      "checkId": "D3-frozen-horizontal-variant",
+      "passed": true,
+      "detail": "variant with the horizontal metric frozen to the section metric (a Riemannian submersion): R_Y|section = R_X - 9/L, mixed part zero, lambda-independent (4 points)"
+    },
+    {
+      "checkId": "D4-other-dimensions",
+      "passed": true,
+      "detail": "same closed formula for n = 2 and n = 3 (both signatures), C(n,lambda) = n(n-1)/4 (1/2 - c) - n(n-1)(n\u002B2)/8 - (n(n\u002B1)/2 \u002B c n)/2, c = lambda/(1 - n lambda) (12 points)"
+    },
+    {
+      "checkId": "E1-quadratic-invariants-structure",
+      "passed": true,
+      "detail": "|Ric_Y|^2 and |Riem_Y|^2 on the section are each alpha/L^2 \u002B beta R_X/L \u002B b1 Riem^2 \u002B b2 Ric^2 \u002B b3 R^2 (no cubic or higher term): solved from 5 random jets per lambda and exact on the held-out jet, at 12 values of lambda"
+    },
+    {
+      "checkId": "E2-closed-forms-in-lambda",
+      "passed": true,
+      "detail": "each of the 10 coefficients is a rational function of lambda with denominator a power of (1-4 lambda), fitted on part of the lambda grid and exact on at least 5 further grid values: RicY2:alpha (1/L^2) = [115/8 \u002B (-225/2) lambda \u002B (225) lambda^2] / (1 - 4 lambda)^2; RicY2:beta (R_X/L) = [-1/2] / (1 - 4 lambda)^1; RicY2:b1 (Riem^2) = 0; RicY2:b2 (Ric^2) = 1; RicY2:b3 (R^2) = 0; RiemY2:alpha (1/L^2) = [197/8 \u002B (-387/2) lambda \u002B (765/2) lambda^2] / (1 - 4 lambda)^2; RiemY2:beta (R_X/L) = [-17/2 \u002B (33) lambda] / (1 - 4 lambda)^1; RiemY2:b1 (Riem^2) = 19; RiemY2:b2 (Ric^2) = 0; RiemY2:b3 (R^2) = 0"
+    },
+    {
+      "checkId": "E3-closed-forms-fresh-points",
+      "passed": true,
+      "detail": "the complete closed formulas reproduce |Ric_Y|^2 and |Riem_Y|^2 exactly at 20 further points (8 fresh random (lambda, jet, L), the named examples, positive-definite base points)"
+    },
+    {
+      "checkId": "F1-control-circle-bundle-submersion-formulas",
+      "passed": true,
+      "detail": "circle bundle with constant field strength B over a surface of curvature K: R = 2K - B^2/2, horizontal sectional K - 3B^2/4, mixed B^2/4 (Riemannian-submersion formulas); K=4, B=2 gives the unit three-sphere (all sectional curvatures 1, R = 6, |Riem|^2 = 12): K=0,B=1: R=-1/2, K_hor=-3/4, K_mixed=1/4; K=4,B=2: R=6, K_hor=1, K_mixed=1; K=-3/2,B=5/3: R=-79/18, K_hor=-43/12, K_mixed=25/36; K=7/5,B=0: R=14/5, K_hor=7/5, K_mixed=0"
+    },
+    {
+      "checkId": "G1-constant-values",
+      "passed": true,
+      "detail": "C(0) = -25/2, C(5/18) = 0, C(1/3) = -15/2, C(1/2) = -10, C(1) = -65/6; C \u003E 0 exactly for 1/4 \u003C lambda \u003C 5/18, C \u003C 0 for lambda \u003E 5/18 (limit -45/4) and for lambda \u003C 1/4"
+    },
+    {
+      "checkId": "G2-constant-sign-pattern",
+      "passed": true,
+      "detail": "sign of C(lambda) on 400 rational points of (1/4, 41/4]: positive below 5/18, negative above (C is a Moebius function of lambda with single zero 5/18 and pole 1/4, so this is the full pattern)"
+    }
+  ],
+  "checksPassed": 22,
+  "checksTotal": 22,
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "(7,3) below 1/4, degenerate at 1/4, (6,4) above; traceless (6,3); literal Frobenius (lambda=0) gives (7,3), the case the draft discards"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "R = -(1/4)[[X,Y],Z]; Ricci = -(n/4) traceless form; scalar curvature -9 / -15/4 / -1 independent of lambda and signature; K(SL2/SO2) = -1/2; unbounded sectional curvature at a (1,3) point"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "section horizontal; the antisymmetric (O\u0027Neill A) tensor vanishes on the section"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "a = 1, b1 = b2 = b3 = 0, C = -(25 - 90 lambda)/(2(1 - 4 lambda)) with the three predicted pieces"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "frozen-horizontal variant: R_X - 9/L"
+    },
+    {
+      "predictionId": "P7-structure",
+      "held": true,
+      "observed": "quadratic invariants restricted to the section are quadratic polynomials in the 4D curvature with pure-number coefficients"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "circle-bundle / Hopf control values"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "scalar-curvature choice: no quadratic terms, so no b1:b2:b3, no Weyl^2 / R^2 sign, no extra excitation and no mass-squared ratio; the only pure number is C(lambda)"
+    },
+    {
+      "predictionId": "P7-kretschmann-b1-at-least-1-and-weyl-nonzero",
+      "held": true,
+      "observed": "lambda=1/2: b1 = 19, Weyl^2 coefficient = 38"
+    },
+    {
+      "predictionId": "P7-guess-degree-at-most-2-in-c",
+      "held": true,
+      "observed": "closed forms: RicY2:alpha (1/L^2) = [115/8 \u002B (-225/2) lambda \u002B (225) lambda^2] / (1 - 4 lambda)^2; RicY2:beta (R_X/L) = [-1/2] / (1 - 4 lambda)^1; RicY2:b1 (Riem^2) = 0; RicY2:b2 (Ric^2) = 1; RicY2:b3 (R^2) = 0; RiemY2:alpha (1/L^2) = [197/8 \u002B (-387/2) lambda \u002B (765/2) lambda^2] / (1 - 4 lambda)^2; RiemY2:beta (R_X/L) = [-17/2 \u002B (33) lambda] / (1 - 4 lambda)^1; RiemY2:b1 (Riem^2) = 19; RiemY2:b2 (Ric^2) = 0; RiemY2:b3 (R^2) = 0"
+    }
+  ],
+  "predictionsHeld": 10,
+  "predictionsTotal": 10,
+  "headline": {
+    "fibreSignature": "(7,3) for lambda \u003C 1/4; degenerate at 1/4; (6,4) for lambda \u003E 1/4; traceless part (6,3), trace norm 4(1-4 lambda)",
+    "draftFixesLambda": "no: only the trace sign (lambda \u003E 1/4 in this parametrisation); literal Frobenius lambda = 0 gives the discarded (7,3)",
+    "fibreScalarCurvature": "-9 for every lambda != 1/4 (n = 4), any signature",
+    "fibreRicci": "-(tr(XY) - (1/4) trX trY): traceless form only, zero on the trace direction",
+    "scalarCurvatureOnSection": "R_Y = R_X \u002B C(lambda)/L, C = -(25 - 90 lambda)/(2(1 - 4 lambda))",
+    "a": "1",
+    "b1": "0",
+    "b2": "0",
+    "b3": "0",
+    "ratioB1B2B3": "undefined (all three vanish identically on the section)",
+    "massSquaredRatioForScalarCurvatureChoice": "undefined (no quadratic terms, no extra excitation at this order)",
+    "scaleFreeCombination": "none for the scalar-curvature choice: under g -\u003E c g the constant term is invariant, R_X scales as 1/c, and there is no quadratic term; L is free, so only C(lambda) = (constant term) * L is a pure number. For the quadratic 14D invariants the L-independent combination (constant)*(quadratic coefficient)/(linear coefficient)^2 exists and is tabulated; it depends on lambda and on the choice of invariant",
+    "kretschmannMultiplier": "|Riem_Y|^2 restricted to the section contains exactly 19 Riem_X^2 = (1 \u002B 3(n\u002B2)) Riem_X^2 for n = 4, independent of lambda; |Ric_Y|^2 contains exactly 1 Ric_X^2; R_Y^2 contains exactly 1 R_X^2",
+    "massSquaredRatiosForQuadraticChoices": "-2 for |Ric_Y|^2 alone, -1/2 for |Riem_Y|^2 alone, undefined for R_Y^2 alone: these equal the values of the plain 4D invariants Ric^2 and Riem^2 and are not specific to the bundle; a negative ratio means exactly one of the two extra excitations has negative mass-squared at formal quadratic order",
+    "constantVanishesAt": "lambda = 5/18 (inside the (6,4) range)"
+  },
+  "signatureTable": [
+    {
+      "lambda": "-3",
+      "fibreSignature": "(7,3)",
+      "totalWithBase13": "(8,6)"
+    },
+    {
+      "lambda": "-1",
+      "fibreSignature": "(7,3)",
+      "totalWithBase13": "(8,6)"
+    },
+    {
+      "lambda": "0",
+      "fibreSignature": "(7,3)",
+      "totalWithBase13": "(8,6)"
+    },
+    {
+      "lambda": "1/8",
+      "fibreSignature": "(7,3)",
+      "totalWithBase13": "(8,6)"
+    },
+    {
+      "lambda": "1/5",
+      "fibreSignature": "(7,3)",
+      "totalWithBase13": "(8,6)"
+    },
+    {
+      "lambda": "6/25",
+      "fibreSignature": "(7,3)",
+      "totalWithBase13": "(8,6)"
+    },
+    {
+      "lambda": "1/4",
+      "fibreSignature": "(6,3) \u002B 1 null",
+      "totalWithBase13": "degenerate"
+    },
+    {
+      "lambda": "13/50",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "5/18",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "3/10",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "1/3",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "1/2",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "1",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "2",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "7/3",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    },
+    {
+      "lambda": "100",
+      "fibreSignature": "(6,4)",
+      "totalWithBase13": "(7,7)"
+    }
+  ],
+  "fibreCurvatureTable": [
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "0",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "1/2",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "5/18",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "1/3",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "-1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (1,3)",
+      "lambda": "2/7",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "0",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "1/2",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "5/18",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "1/3",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "-1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=4 (4,0)",
+      "lambda": "2/7",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-9"
+    },
+    {
+      "case": "n=3 (3,0)",
+      "lambda": "0",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (3,0)",
+      "lambda": "1/2",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (3,0)",
+      "lambda": "5/18",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (3,0)",
+      "lambda": "1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (3,0)",
+      "lambda": "-1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (3,0)",
+      "lambda": "2/7",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (1,2)",
+      "lambda": "0",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (1,2)",
+      "lambda": "1/2",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (1,2)",
+      "lambda": "5/18",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (1,2)",
+      "lambda": "1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (1,2)",
+      "lambda": "-1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=3 (1,2)",
+      "lambda": "2/7",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-15/4"
+    },
+    {
+      "case": "n=2 (2,0)",
+      "lambda": "0",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (2,0)",
+      "lambda": "5/18",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (2,0)",
+      "lambda": "1/3",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (2,0)",
+      "lambda": "1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (2,0)",
+      "lambda": "-1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (2,0)",
+      "lambda": "2/7",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (1,1)",
+      "lambda": "0",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (1,1)",
+      "lambda": "5/18",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (1,1)",
+      "lambda": "1/3",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (1,1)",
+      "lambda": "1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (1,1)",
+      "lambda": "-1",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=2 (1,1)",
+      "lambda": "2/7",
+      "riemannEqualsMinusQuarterDoubleBracket": true,
+      "ricciEqualsMinusNOver4TracelessForm": true,
+      "scalarCurvature": "-1"
+    },
+    {
+      "case": "n=4 (1,3) coordinate planes",
+      "sectionalCurvatureValues": [
+        "lambda=0: -1/4",
+        "lambda=0: -1/8",
+        "lambda=0: 0",
+        "lambda=1/2: -1/2",
+        "lambda=1/2: -1/8",
+        "lambda=1/2: 0"
+      ]
+    }
+  ],
+  "scalarCurvatureSamples": [
+    {
+      "sample": "grid",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-18",
+      "totalScalarOnSection": "-28",
+      "formula": "-28",
+      "matches": true
+    },
+    {
+      "sample": "grid",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "6",
+      "totalScalarOnSection": "1",
+      "formula": "1",
+      "matches": true
+    },
+    {
+      "sample": "grid",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "-1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-8",
+      "totalScalarOnSection": "2",
+      "formula": "2",
+      "matches": true
+    },
+    {
+      "sample": "grid",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "1/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "28",
+      "totalScalarOnSection": "8",
+      "formula": "8",
+      "matches": true
+    },
+    {
+      "sample": "grid",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "24",
+      "totalScalarOnSection": "62/3",
+      "formula": "62/3",
+      "matches": true
+    },
+    {
+      "sample": "grid",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "-2/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "10",
+      "totalScalarOnSection": "25",
+      "formula": "25",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "2/5",
+      "l2": "3/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-16",
+      "totalScalarOnSection": "-199/9",
+      "formula": "-199/9",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "-3/2",
+      "l2": "-1/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "34",
+      "totalScalarOnSection": "398/7",
+      "formula": "398/7",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "4/7",
+      "l2": "4",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "6",
+      "totalScalarOnSection": "247/72",
+      "formula": "247/72",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "9/10",
+      "l2": "1/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-40",
+      "totalScalarOnSection": "-940/13",
+      "formula": "-940/13",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "3",
+      "l2": "-5",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "14",
+      "totalScalarOnSection": "357/22",
+      "formula": "357/22",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/6",
+      "l2": "2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "4",
+      "totalScalarOnSection": "-7/2",
+      "formula": "-7/2",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "7/20",
+      "l2": "-1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-38",
+      "totalScalarOnSection": "-239/8",
+      "formula": "-239/8",
+      "matches": true
+    },
+    {
+      "sample": "fresh",
+      "signature": "1,-1,-1,-1",
+      "lambda": "-2/3",
+      "l2": "7/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "10",
+      "totalScalarOnSection": "515/77",
+      "formula": "515/77",
+      "matches": true
+    },
+    {
+      "sample": "named:constant curvature K=2/3, (1,3)",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "8",
+      "totalScalarOnSection": "-2",
+      "formula": "-2",
+      "matches": true
+    },
+    {
+      "sample": "named:constant curvature K=2/3, (1,3)",
+      "signature": "1,-1,-1,-1",
+      "lambda": "0",
+      "l2": "3/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "8",
+      "totalScalarOnSection": "-1/3",
+      "formula": "-1/3",
+      "matches": true
+    },
+    {
+      "sample": "named:constant curvature K=-5/4, (1,3)",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-15",
+      "totalScalarOnSection": "-25",
+      "formula": "-25",
+      "matches": true
+    },
+    {
+      "sample": "named:constant curvature K=-5/4, (1,3)",
+      "signature": "1,-1,-1,-1",
+      "lambda": "0",
+      "l2": "3/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-15",
+      "totalScalarOnSection": "-70/3",
+      "formula": "-70/3",
+      "matches": true
+    },
+    {
+      "sample": "named:sphere-type K=3/2, (4,0)",
+      "signature": "1,1,1,1",
+      "lambda": "1/2",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "18",
+      "totalScalarOnSection": "8",
+      "formula": "8",
+      "matches": true
+    },
+    {
+      "sample": "named:sphere-type K=3/2, (4,0)",
+      "signature": "1,1,1,1",
+      "lambda": "0",
+      "l2": "3/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "18",
+      "totalScalarOnSection": "29/3",
+      "formula": "29/3",
+      "matches": true
+    },
+    {
+      "sample": "named:product of two surfaces K1=2, K2=-1/3, (1,1)x(0,2)",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "10/3",
+      "totalScalarOnSection": "-20/3",
+      "formula": "-20/3",
+      "matches": true
+    },
+    {
+      "sample": "named:product of two surfaces K1=2, K2=-1/3, (1,1)x(0,2)",
+      "signature": "1,-1,-1,-1",
+      "lambda": "0",
+      "l2": "3/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "10/3",
+      "totalScalarOnSection": "-5",
+      "formula": "-5",
+      "matches": true
+    },
+    {
+      "sample": "named:product: 3D constant curvature K=1/2 times a line",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "3",
+      "totalScalarOnSection": "-7",
+      "formula": "-7",
+      "matches": true
+    },
+    {
+      "sample": "named:product: 3D constant curvature K=1/2 times a line",
+      "signature": "1,-1,-1,-1",
+      "lambda": "0",
+      "l2": "3/2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "3",
+      "totalScalarOnSection": "-16/3",
+      "formula": "-16/3",
+      "matches": true
+    },
+    {
+      "sample": "euclid",
+      "signature": "1,1,1,1",
+      "lambda": "1/2",
+      "l2": "2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "18",
+      "totalScalarOnSection": "13",
+      "formula": "13",
+      "matches": true
+    },
+    {
+      "sample": "euclid",
+      "signature": "1,1,1,1",
+      "lambda": "0",
+      "l2": "-1/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "14",
+      "totalScalarOnSection": "103/2",
+      "formula": "103/2",
+      "matches": true
+    },
+    {
+      "sample": "frozen",
+      "signature": "1,-1,-1,-1",
+      "lambda": "0",
+      "l2": "1",
+      "tautologicalHorizontalMetric": false,
+      "baseScalar": "16",
+      "totalScalarOnSection": "7",
+      "formula": "7",
+      "matches": true
+    },
+    {
+      "sample": "frozen",
+      "signature": "1,-1,-1,-1",
+      "lambda": "1/2",
+      "l2": "2",
+      "tautologicalHorizontalMetric": false,
+      "baseScalar": "4",
+      "totalScalarOnSection": "-1/2",
+      "formula": "-1/2",
+      "matches": true
+    },
+    {
+      "sample": "frozen",
+      "signature": "1,-1,-1,-1",
+      "lambda": "5/18",
+      "l2": "-1/2",
+      "tautologicalHorizontalMetric": false,
+      "baseScalar": "-6",
+      "totalScalarOnSection": "12",
+      "formula": "12",
+      "matches": true
+    },
+    {
+      "sample": "frozen",
+      "signature": "1,-1,-1,-1",
+      "lambda": "3",
+      "l2": "3/4",
+      "tautologicalHorizontalMetric": false,
+      "baseScalar": "-12",
+      "totalScalarOnSection": "-24",
+      "formula": "-24",
+      "matches": true
+    },
+    {
+      "sample": "dim2",
+      "signature": "1,1",
+      "lambda": "0",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "6",
+      "totalScalarOnSection": "15/4",
+      "formula": "15/4",
+      "matches": true
+    },
+    {
+      "sample": "dim2",
+      "signature": "1,1",
+      "lambda": "3/4",
+      "l2": "-2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "8",
+      "totalScalarOnSection": "8",
+      "formula": "8",
+      "matches": true
+    },
+    {
+      "sample": "dim2",
+      "signature": "1,1",
+      "lambda": "-2/5",
+      "l2": "1/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "0",
+      "totalScalarOnSection": "-23/4",
+      "formula": "-23/4",
+      "matches": true
+    },
+    {
+      "sample": "dim2",
+      "signature": "1,-1",
+      "lambda": "0",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "12",
+      "totalScalarOnSection": "39/4",
+      "formula": "39/4",
+      "matches": true
+    },
+    {
+      "sample": "dim2",
+      "signature": "1,-1",
+      "lambda": "3/4",
+      "l2": "-2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "0",
+      "totalScalarOnSection": "0",
+      "formula": "0",
+      "matches": true
+    },
+    {
+      "sample": "dim2",
+      "signature": "1,-1",
+      "lambda": "-2/5",
+      "l2": "1/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-6",
+      "totalScalarOnSection": "-47/4",
+      "formula": "-47/4",
+      "matches": true
+    },
+    {
+      "sample": "dim3",
+      "signature": "1,1,1",
+      "lambda": "0",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "22",
+      "totalScalarOnSection": "16",
+      "formula": "16",
+      "matches": true
+    },
+    {
+      "sample": "dim3",
+      "signature": "1,1,1",
+      "lambda": "3/4",
+      "l2": "-2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-14",
+      "totalScalarOnSection": "-119/10",
+      "formula": "-119/10",
+      "matches": true
+    },
+    {
+      "sample": "dim3",
+      "signature": "1,1,1",
+      "lambda": "-2/5",
+      "l2": "1/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-28",
+      "totalScalarOnSection": "-488/11",
+      "formula": "-488/11",
+      "matches": true
+    },
+    {
+      "sample": "dim3",
+      "signature": "1,-1,-1",
+      "lambda": "0",
+      "l2": "1",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-8",
+      "totalScalarOnSection": "-14",
+      "formula": "-14",
+      "matches": true
+    },
+    {
+      "sample": "dim3",
+      "signature": "1,-1,-1",
+      "lambda": "3/4",
+      "l2": "-2",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "10",
+      "totalScalarOnSection": "121/10",
+      "formula": "121/10",
+      "matches": true
+    },
+    {
+      "sample": "dim3",
+      "signature": "1,-1,-1",
+      "lambda": "-2/5",
+      "l2": "1/3",
+      "tautologicalHorizontalMetric": true,
+      "baseScalar": "-10",
+      "totalScalarOnSection": "-290/11",
+      "formula": "-290/11",
+      "matches": true
+    }
+  ],
+  "quadraticInvariantClosedForms": {
+    "RicY2:alpha (1/L^2)": "[115/8 \u002B (-225/2) lambda \u002B (225) lambda^2] / (1 - 4 lambda)^2",
+    "RicY2:beta (R_X/L)": "[-1/2] / (1 - 4 lambda)^1",
+    "RicY2:b1 (Riem^2)": "0",
+    "RicY2:b2 (Ric^2)": "1",
+    "RicY2:b3 (R^2)": "0",
+    "RiemY2:alpha (1/L^2)": "[197/8 \u002B (-387/2) lambda \u002B (765/2) lambda^2] / (1 - 4 lambda)^2",
+    "RiemY2:beta (R_X/L)": "[-17/2 \u002B (33) lambda] / (1 - 4 lambda)^1",
+    "RiemY2:b1 (Riem^2)": "19",
+    "RiemY2:b2 (Ric^2)": "0",
+    "RiemY2:b3 (R^2)": "0"
+  },
+  "restrictedActionTable": [
+    {
+      "action": "R_Y (scalar curvature; coefficients are C/L, 1, then L*b)",
+      "lambda": "0",
+      "constantTimesL2": "-25/2",
+      "linearCoefficientTimesL": "1",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "0",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 0,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no quadratic terms)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "0"
+    },
+    {
+      "action": "R_Y^2",
+      "lambda": "0",
+      "constantTimesL2": "625/4",
+      "linearCoefficientTimesL": "-25",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "1",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "1",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no Weyl^2 term)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "1/4"
+    },
+    {
+      "action": "|Ric_Y|^2",
+      "lambda": "0",
+      "constantTimesL2": "115/8",
+      "linearCoefficientTimesL": "-1/2",
+      "b1Riem2": "0",
+      "b2Ric2": "1",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "1/2",
+      "gaussBonnetTypeCoefficient": "-1/2",
+      "rSquaredCoefficient": "1/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "-2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "115/4",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "115/6"
+    },
+    {
+      "action": "|Riem_Y|^2",
+      "lambda": "0",
+      "constantTimesL2": "197/8",
+      "linearCoefficientTimesL": "-17/2",
+      "b1Riem2": "19",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "38",
+      "gaussBonnetTypeCoefficient": "-19",
+      "rSquaredCoefficient": "19/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "-1/2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "3743/289",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "3743/1734"
+    },
+    {
+      "action": "R_Y (scalar curvature; coefficients are C/L, 1, then L*b)",
+      "lambda": "5/18",
+      "constantTimesL2": "0",
+      "linearCoefficientTimesL": "1",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "0",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 0,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no quadratic terms)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "0"
+    },
+    {
+      "action": "R_Y^2",
+      "lambda": "5/18",
+      "constantTimesL2": "0",
+      "linearCoefficientTimesL": "0",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "1",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "1",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": 0,
+      "massSquaredRatioSpin2OverScalar": "undefined (no Weyl^2 term)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "undefined (linear coefficient zero)",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "undefined (linear coefficient zero)"
+    },
+    {
+      "action": "|Ric_Y|^2",
+      "lambda": "5/18",
+      "constantTimesL2": "315/8",
+      "linearCoefficientTimesL": "9/2",
+      "b1Riem2": "0",
+      "b2Ric2": "1",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "1/2",
+      "gaussBonnetTypeCoefficient": "-1/2",
+      "rSquaredCoefficient": "1/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "-2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "35/36",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "35/54"
+    },
+    {
+      "action": "|Riem_Y|^2",
+      "lambda": "5/18",
+      "constantTimesL2": "63/2",
+      "linearCoefficientTimesL": "-6",
+      "b1Riem2": "19",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "38",
+      "gaussBonnetTypeCoefficient": "-19",
+      "rSquaredCoefficient": "19/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "-1/2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "133/4",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "133/24"
+    },
+    {
+      "action": "R_Y (scalar curvature; coefficients are C/L, 1, then L*b)",
+      "lambda": "1/3",
+      "constantTimesL2": "-15/2",
+      "linearCoefficientTimesL": "1",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "0",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 0,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no quadratic terms)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "0"
+    },
+    {
+      "action": "R_Y^2",
+      "lambda": "1/3",
+      "constantTimesL2": "225/4",
+      "linearCoefficientTimesL": "-15",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "1",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "1",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no Weyl^2 term)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "1/4"
+    },
+    {
+      "action": "|Ric_Y|^2",
+      "lambda": "1/3",
+      "constantTimesL2": "135/8",
+      "linearCoefficientTimesL": "3/2",
+      "b1Riem2": "0",
+      "b2Ric2": "1",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "1/2",
+      "gaussBonnetTypeCoefficient": "-1/2",
+      "rSquaredCoefficient": "1/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "-2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "15/4",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "5/2"
+    },
+    {
+      "action": "|Riem_Y|^2",
+      "lambda": "1/3",
+      "constantTimesL2": "189/8",
+      "linearCoefficientTimesL": "-15/2",
+      "b1Riem2": "19",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "38",
+      "gaussBonnetTypeCoefficient": "-19",
+      "rSquaredCoefficient": "19/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "-1/2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "399/25",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "133/50"
+    },
+    {
+      "action": "R_Y (scalar curvature; coefficients are C/L, 1, then L*b)",
+      "lambda": "1/2",
+      "constantTimesL2": "-10",
+      "linearCoefficientTimesL": "1",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "0",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 0,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no quadratic terms)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "0"
+    },
+    {
+      "action": "R_Y^2",
+      "lambda": "1/2",
+      "constantTimesL2": "100",
+      "linearCoefficientTimesL": "-20",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "1",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "1",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no Weyl^2 term)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "1/4"
+    },
+    {
+      "action": "|Ric_Y|^2",
+      "lambda": "1/2",
+      "constantTimesL2": "115/8",
+      "linearCoefficientTimesL": "1/2",
+      "b1Riem2": "0",
+      "b2Ric2": "1",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "1/2",
+      "gaussBonnetTypeCoefficient": "-1/2",
+      "rSquaredCoefficient": "1/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "-2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "115/4",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "115/6"
+    },
+    {
+      "action": "|Riem_Y|^2",
+      "lambda": "1/2",
+      "constantTimesL2": "47/2",
+      "linearCoefficientTimesL": "-8",
+      "b1Riem2": "19",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "38",
+      "gaussBonnetTypeCoefficient": "-19",
+      "rSquaredCoefficient": "19/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "-1/2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "893/64",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "893/384"
+    },
+    {
+      "action": "R_Y (scalar curvature; coefficients are C/L, 1, then L*b)",
+      "lambda": "1",
+      "constantTimesL2": "-65/6",
+      "linearCoefficientTimesL": "1",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "0",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 0,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no quadratic terms)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "0"
+    },
+    {
+      "action": "R_Y^2",
+      "lambda": "1",
+      "constantTimesL2": "4225/36",
+      "linearCoefficientTimesL": "-65/3",
+      "b1Riem2": "0",
+      "b2Ric2": "0",
+      "b3R2": "1",
+      "weylSquaredCoefficient": "0",
+      "gaussBonnetTypeCoefficient": "0",
+      "rSquaredCoefficient": "1",
+      "weylSquaredSign": 0,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "undefined (no Weyl^2 term)",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "0",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "1/4"
+    },
+    {
+      "action": "|Ric_Y|^2",
+      "lambda": "1",
+      "constantTimesL2": "1015/72",
+      "linearCoefficientTimesL": "1/6",
+      "b1Riem2": "0",
+      "b2Ric2": "1",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "1/2",
+      "gaussBonnetTypeCoefficient": "-1/2",
+      "rSquaredCoefficient": "1/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": 1,
+      "massSquaredRatioSpin2OverScalar": "-2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "1015/4",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "1015/6"
+    },
+    {
+      "action": "|Riem_Y|^2",
+      "lambda": "1",
+      "constantTimesL2": "1709/72",
+      "linearCoefficientTimesL": "-49/6",
+      "b1Riem2": "19",
+      "b2Ric2": "0",
+      "b3R2": "0",
+      "weylSquaredCoefficient": "38",
+      "gaussBonnetTypeCoefficient": "-19",
+      "rSquaredCoefficient": "19/3",
+      "weylSquaredSign": 1,
+      "rSquaredSign": 1,
+      "linearCoefficientSign": -1,
+      "massSquaredRatioSpin2OverScalar": "-1/2",
+      "scaleFreeConstantTimesWeylOverLinearSquared": "32471/2401",
+      "scaleFreeConstantTimesRSquaredOverLinearSquared": "32471/14406"
+    }
+  ],
+  "signTableOverSixFourRange": [
+    {
+      "invariant": "|Ric_Y|^2",
+      "quantity": "constant alpha",
+      "closedForm": "[115/8 \u002B (-225/2) lambda \u002B (225) lambda^2] / (1 - 4 lambda)^2",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "115/8"
+    },
+    {
+      "invariant": "|Ric_Y|^2",
+      "quantity": "linear beta",
+      "closedForm": "[-1/2] / (1 - 4 lambda)^1",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "1/2"
+    },
+    {
+      "invariant": "|Ric_Y|^2",
+      "quantity": "Weyl^2 coefficient 2 b1 \u002B b2/2",
+      "closedForm": "1/2",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "1/2"
+    },
+    {
+      "invariant": "|Ric_Y|^2",
+      "quantity": "Gauss-Bonnet-type coefficient -b1 - b2/2",
+      "closedForm": "-1/2",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": -1,
+      "signAtLargeLambda": -1,
+      "valueAtHalf": "-1/2"
+    },
+    {
+      "invariant": "|Ric_Y|^2",
+      "quantity": "R^2 coefficient (b1\u002Bb2)/3 \u002B b3",
+      "closedForm": "1/3",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "1/3"
+    },
+    {
+      "invariant": "|Riem_Y|^2",
+      "quantity": "constant alpha",
+      "closedForm": "[197/8 \u002B (-387/2) lambda \u002B (765/2) lambda^2] / (1 - 4 lambda)^2",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "47/2"
+    },
+    {
+      "invariant": "|Riem_Y|^2",
+      "quantity": "linear beta",
+      "closedForm": "[-17/2 \u002B (33) lambda] / (1 - 4 lambda)^1",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 1,
+      "rationalRootsAboveQuarter": [
+        "17/66"
+      ],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": -1,
+      "valueAtHalf": "-8"
+    },
+    {
+      "invariant": "|Riem_Y|^2",
+      "quantity": "Weyl^2 coefficient 2 b1 \u002B b2/2",
+      "closedForm": "38",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "38"
+    },
+    {
+      "invariant": "|Riem_Y|^2",
+      "quantity": "Gauss-Bonnet-type coefficient -b1 - b2/2",
+      "closedForm": "-19",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": -1,
+      "signAtLargeLambda": -1,
+      "valueAtHalf": "-19"
+    },
+    {
+      "invariant": "|Riem_Y|^2",
+      "quantity": "R^2 coefficient (b1\u002Bb2)/3 \u002B b3",
+      "closedForm": "19/3",
+      "identicallyZero": false,
+      "distinctRealRootsForLambdaAboveQuarter": 0,
+      "rationalRootsAboveQuarter": [],
+      "signJustAboveQuarter": 1,
+      "signAtLargeLambda": 1,
+      "valueAtHalf": "19/3"
+    }
+  ],
+  "unfixedChoices": [
+    "lambda: the draft fixes only the sign of the trace direction (equivalently lambda \u003E 1/4), not its value",
+    "the overall sign of the fibre metric ((6,4) versus (4,6)) and of the horizontal part ((7,7) versus (5,9) total): stated in the draft as not forced",
+    "the relative length scale L between horizontal and vertical parts: G_lambda is scale-free, so a dimensionful constant is needed and the draft gives none",
+    "the horizontal metric: tautological (the fibre point\u0027s own metric, draft eq. 3.7) versus frozen to the section metric",
+    "the horizontal distribution away from the section: here the Levi-Civita connection of the section is used on the whole fibre (draft: \u0027when a metric is chosen ... via the Levi-Civita connection\u0027); the draft does not say what is used off the section",
+    "the 14-dimensional Lagrangian: scalar curvature is NOT the draft\u0027s Lagrangian (its second-order operator was found undetermined in phase632); any mixture of R_Y, R_Y^2, |Ric_Y|^2, |Riem_Y|^2 adds free relative coefficients",
+    "restriction of the Lagrangian to the section followed by variation of the section is itself a choice: it is not the 14-dimensional field equation evaluated on the section"
+  ],
+  "unfixedChoiceCount": 7,
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 1.2745717
+}

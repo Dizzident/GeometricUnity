@@ -1,0 +1,57 @@
+Phase652 predictions, written before any code of this study was compiled or run.
+Hand reasoning only. Notation: n = 4, base signature (1,3) = diag(+,-,-,-);
+fibre metric G_lambda(h,k) = tr(g^-1 h g^-1 k) - lambda tr(g^-1 h) tr(g^-1 k);
+c = lambda/(1 - n lambda); metric on Y at the point (x,g):
+  g(dx,dx) + L * G_lambda(Dg,Dg),  L = (fibre length scale)^2, D = covariant
+  differential of the Levi-Civita connection of the section ("tautological"
+  horizontal metric: the horizontal space at the point g carries g itself).
+
+P1  Signature of G_lambda at a (1,3) point: traceless part (6,3) for every
+    lambda; trace direction has norm 4(1 - 4 lambda). Hence (7,3) for
+    lambda < 1/4, degenerate (6,3) + one null direction at lambda = 1/4, and
+    (6,4) for lambda > 1/4. Total (7,7) with the (1,3) base only for
+    lambda > 1/4. The literal Frobenius form (lambda = 0) therefore gives the
+    case the draft discards; the draft's stated (6,4)/(4,6) needs the opposite
+    trace sign, i.e. lambda > 1/4, and the draft fixes only that sign, not a
+    value of lambda.
+P2  Fibre curvature: R(X,Y)Z = -(1/4)[[X,Y],Z] (X = g^-1 h), the same (1,3)
+    tensor for every lambda != 1/4. Ricci = -(n/4) * (traceless Frobenius
+    form) = -(n/4) G_{1/n}, zero on the trace direction. Scalar curvature
+    = -n(n-1)(n+2)/8 for every lambda and every signature: -9 for n = 4,
+    -15/4 for n = 3, -1 for n = 2. Gaussian curvature of the SL(2)/SO(2)
+    factor = -1/2 in this normalisation. Sectional curvature: in [-1/2, 0]
+    for the positive-definite case; unbounded of both signs for a (1,3) point.
+P3  The section is horizontal for its own connection (vertical derivative
+    identically zero; induced metric on the graph = the section metric), and
+    the curvature of the horizontal distribution (the 4D Riemann tensor
+    acting on Sym^2) annihilates the section's own metric, so the O'Neill
+    A-tensor VANISHES on the section.
+P4  Consequently, for the scalar curvature of Y restricted to the section:
+       R_Y|section = a R_X + C(lambda)/L + L (b1 Riem^2 + b2 Ric^2 + b3 R^2)
+    with a = 1, b1 = b2 = b3 = 0 (the quadratic terms are identically absent),
+    and for general n
+       C = n(n-1)/4 (1/2 - c) - n(n-1)(n+2)/8 - (1/2)(n(n+1)/2 + c n),
+    i.e. for n = 4:  C = -25/2 - 5c = -(25 - 90 lambda)/(2 (1 - 4 lambda)).
+    Values: lambda = 0: -25/2; lambda = 1/2: -10; lambda = 5/18: 0 (inside
+    the (6,4) range). Pieces: horizontal-horizontal part R_X + n(n-1)/4 (1/2 - c)/L,
+    vertical-vertical part -n(n-1)(n+2)/(8L), mixed part (counted once)
+    -(1/(4L)) (n(n+1)/2 + c n). Fibres are totally geodesic; the projection
+    is NOT a Riemannian submersion (horizontal metric varies along the fibre).
+P5  Variant with the horizontal metric frozen to the section metric (a true
+    Riemannian submersion): R_Y|section = R_X - n(n-1)(n+2)/(8L), lambda-
+    independent, again no quadratic terms.
+P6  So for the scalar-curvature choice there is no b1:b2:b3, no Weyl^2 or R^2
+    coefficient, no extra massive excitation at quadratic order, and no mass-
+    squared ratio (0/0). No scale-free combination of the three kinds of terms
+    exists; the only pure number is C(lambda) (the constant in units of 1/L).
+P7  For the quadratic 14D invariants (R_Y^2, |Ric_Y|^2, |Riem_Y|^2) restricted
+    to the section: each is alpha/L^2 + beta R_X/L + (b1 Riem^2 + b2 Ric^2 +
+    b3 R^2) with pure-number coefficients depending on lambda only; no cubic
+    or higher terms. R_Y^2 gives (b1,b2,b3) = (0,0,1). For |Riem_Y|^2 I expect
+    b1 >= 1 and a non-zero Weyl^2 coefficient. NO value predicted for the
+    |Ric_Y|^2 and |Riem_Y|^2 coefficients or for the resulting mass-squared
+    ratio; guess: coefficients are polynomials of degree <= 2 in c.
+P8  Controls: circle bundle with constant field strength B over a surface of
+    curvature K: R = 2K - B^2/2, horizontal sectional curvature K - 3B^2/4,
+    mixed B^2/4; with K = 4, B = 2 all sectional curvatures equal 1 (unit
+    three-sphere, Hopf).

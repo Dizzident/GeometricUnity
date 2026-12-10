@@ -1,0 +1,1674 @@
+{
+  "phaseId": "phase653-exotic-number-and-reflection-derivability-audit",
+  "terminalStatus": "exotic-symmetry-and-reflection-are-imposed-inputs-not-derived-closure-holds-conditionally",
+  "checksPassed": 23,
+  "checksTotal": 23,
+  "checks": [
+    {
+      "checkId": "trace-weights-and-which-combination-is-the-14d-trace",
+      "kind": "control",
+      "passed": true,
+      "detail": "14D gamma-trace of the T embedding = 4 chi, of the N embedding = 10 chi (ratio 4:10); G = T \u002B N has trace 14 and intertwines 51\u002B40 of the 51\u002B40 generators; F = 5T - 2N has trace 0 (it lies in the 14D-traceless part) and intertwines 51 reduced and 0 mixed generators; T: 51/0; N: 51/0. So only T \u002B N is the 14D gamma-trace; the orthogonal family combination F sits in the 14D-irreducible traceless piece together with Z and Q"
+    },
+    {
+      "checkId": "exotic-number-is-not-in-the-commutant-of-so77",
+      "kind": "computed",
+      "passed": true,
+      "detail": "vector (x) S- = 1 x [dim 64] \u002B 1 x [dim 832] under so(14,C): commutant dimension 2 (identity and the 14D trace projector; the latter commutes with 91/91 generators). The exotic-number projector E (onto Z \u002B Q) commutes with 51/51 reduced generators and with 0/40 mixed ones; likewise the Z projector (51/51, 0/40) and the Q projector (51/51, 0/40). E is not an so(7,7)-invariant operator: the 14D-traceless irreducible piece contains the family combination F together with Z and Q, so no so(7,7)-covariant statement can single out Z \u002B Q"
+    },
+    {
+      "checkId": "so77-invariant-bilinear-counts",
+      "kind": "computed",
+      "passed": true,
+      "detail": "multiplicity of the trivial representation (characters), per pairing of {nu, 14D trace of zeta, 14D-traceless part of zeta}; zeta-zeta counted as ordered blocks (no symmetrisation). No order parameter: nu nu 0, nu zeta 0, zeta zeta 0 (no bare mass term of any kind). One derivative or a vector: nu nu 1, nu zeta 2, zeta zeta 4. Three-form: nu nu 1, nu zeta 2, zeta zeta 5. Five-form: nu nu 1, nu zeta 2, zeta zeta 5. phase645\u0027s list (1 \u002B 2 \u002B 5 structures) is therefore complete for the five-form and has 1 linear relation(s) in degree 1"
+    },
+    {
+      "checkId": "control-covector-engine-agrees-with-linked-family-matrices",
+      "kind": "control",
+      "passed": true,
+      "detail": "the Grassmann-effective family-family blocks computed by this study\u0027s covector engine equal the linked phase645 FamilyMatrices (antisymmetrised with the symmetry of C Gamma_I) for all 8 structures, 9 entries, 8 form monomials"
+    },
+    {
+      "checkId": "exotic-number-versus-14d-covariant-couplings",
+      "kind": "computed",
+      "passed": true,
+      "detail": "for normal form order parameters of degree 1 / 3 / 5 (Grassmann-effective bilinears; combinations vanishing identically removed): the exotic-number-conserving ones (family x Z and family x Q blocks all zero) number 3 of 6 / 1 of 3 / 4 of 7; they contain the trace-only structures A1, B1, C2 and equal their span in degree 1 / 3 / 5: True / True / False. Rank on family couplings: 3 of 6 / 1 of 3 / 4 of 6; generic rank of the 3 x 3 family matrix: 2 (all: 3) / 2 (all: 2) / 3 (all: 3). In every degree exotic-number conservation removes 14D-covariant family couplings: 14D covariance does not imply the exotic number, and it is not neutral - the family-exotic terms are cross terms of the same contractions that supply the full set of family couplings"
+    },
+    {
+      "checkId": "control-fermionic-shift-row-of-phase649",
+      "kind": "control",
+      "passed": true,
+      "detail": "combinations of the eight structures invariant under the algebraic shifts zeta_mu -\u003E zeta_mu \u002B gamma_mu eps and zeta_n -\u003E zeta_n \u002B Gamma_n eps: family rank 1 of 6 / 0 of 3 / 1 of 6 (only nu couples: three families become one); invariant under the single 14D shift zeta_a -\u003E zeta_a \u002B Gamma_a eps: 3 of 6 / 1 of 3 / 3 of 6. phase649\u0027s verdict (the shift removes T and N from every non-derivative term; it is not a protection) is reproduced on the 14D-covariant structures"
+    },
+    {
+      "checkId": "control-dirac-and-rarita-schwinger-residues",
+      "kind": "control",
+      "passed": true,
+      "detail": "through the kinetic-inertia code at 3 rational null momenta (3;1,2,2), (7;2,3,6), (9;4,1,8): a 64-component real spinor with beta p-slash: residue inertia (32,0,0) gauge 0 (one-signed, 32 modes); the 4D Rarita-Schwinger operator on zeta_mu (256 components), written -zeta_mu^T beta gamma^(mu nu rho) p_nu zeta_rho: (32,0,64) gauge 64 = 32 one-signed helicity-3/2 modes and 64 zeros equal to the gauge kernel at generic momentum (with the opposite overall sign: (0,32,64) gauge 64; the minus sign is the one that agrees with a Dirac field, because the Lorentz metric gives the spatial components a minus sign); delta zeta_mu = p_mu eps annihilated exactly for all 64 eps (True)"
+    },
+    {
+      "checkId": "spin-three-half-sector-alone-is-indefinite",
+      "kind": "computed",
+      "passed": true,
+      "detail": "time density of -zeta_mu^T beta p-slash zeta^mu (sign with spin 3/2 positive) restricted to the gamma-traceless subspace Q (192 real components): inertia (128,64,0); on the trace subspace T (64): (64,0,0). The member (x, y) = (-1/2, 3/8) annihilates all 64 T vectors (True): it is the kinetic operator of Q alone, with the algebraic shift symmetry zeta_mu -\u003E zeta_mu \u002B gamma_mu eps; its residues at the 3 null momenta: (32,0,96) gauge 64: 32 one-signed modes, and 96 zeros of which only 64 are the (trivial) shift kernel - 32 zero-norm on-shell solutions beyond the gauge kernel, i.e. non-simple roots (Jordan pairs of indefinite signature, matching the 64 negative directions of the time density over both signs of the frequency). By Schur (Q is one irreducible (1,1/2) multiplet per K-irreducible: recalled) every invariant first-order form on Q alone is a multiple of this one per K-block, so no kinetic operator acting on Q alone is healthy (its helicity-1/2 components are dipole-type)"
+    },
+    {
+      "checkId": "vector-spinor-family-healthy-only-with-gauge-invariance",
+      "kind": "computed",
+      "passed": true,
+      "detail": "19 members at 3 null momenta each: on the gauge curve 4 of 5 are healthy (the exception is x = -1/2, the Q-only operator); off the curve 0 of 14 are healthy. Healthy propagation of the spin-3/2 part requires the fermionic gauge invariance, and that invariance makes the trace combination pure gauge: in every healthy member exactly 32 modes (helicity 3/2) propagate out of the 256 components, none of them in T"
+    },
+    {
+      "checkId": "healthy-member-has-t-pure-gauge",
+      "kind": "computed",
+      "passed": true,
+      "detail": "M-std: residues (384,0,64) gauge 64; on-shell solutions purely in nu / T / N / Z / Q: 32 / 0 / 32 / 288 / 64 (Q: 32 helicity-3/2 modes \u002B 32 gauge directions p_mu eps with p-slash eps = 0; the other 32 gauge directions mix T and Q). T does not propagate: 384 = 32 (nu) \u002B 32 (N) \u002B 288 (Z) \u002B 32 (Q). Symmetries of the kinetic terms: exotic parity False, exotic number False, Z-parity True, Z-number True, modified number (Z \u002B1, Q -1) False: the Rarita-Schwinger cross term p.zeta gamma.zeta is a T-Q block, which the exotic number of phase649 (Q charged) forbids"
+    },
+    {
+      "checkId": "three-propagating-families-with-dirac-terms-have-wrong-sign-modes",
+      "kind": "computed",
+      "passed": true,
+      "detail": "M-dirac (T given its own Dirac term, no fermionic gauge invariance): residues (448,32,0) gauge 0: wrong-sign modes; pure-sector solutions nu / T / N / Z / Q: 32 / 0 / 32 / 288 / 64. With the invariant (6,4) normal metric in M-std: (256,128,64) gauge 64 (the dressing is needed for N and Z; that member also mixes N with the family-like part of Z: exotic parity False, exotic number False, Z-parity False, Z-number False, modified number (Z \u002B1, Q -1) False)"
+    },
+    {
+      "checkId": "compensator-can-be-moved-but-one-family-type-multiplet-is-always-pure-gauge",
+      "kind": "computed",
+      "passed": true,
+      "detail": "M-nu-comp: (384,0,64) gauge 64, pure-sector solutions 0 / 32 / 32 / 288 / 64: T, N and Q healthy, nu is pure gauge; exotic parity False, exotic number False, Z-parity True, Z-number True, modified number (Z \u002B1, Q -1) False. M-zf-comp: (384,0,64) gauge 64, 32 / 32 / 32 / 256 / 64: nu, T, N and Q all healthy; the compensator is the family-like K-submultiplet of Z (Z keeps 256 of 288 modes); exotic parity True, exotic number False, Z-parity False, Z-number False, modified number (Z \u002B1, Q -1) True. In each healthy member exactly one (L;16)-type K-multiplet out of {nu, T, N, family-like part of Z} is pure gauge: 384 propagating modes in all three healthy members"
+    },
+    {
+      "checkId": "exotic-number-with-q-charged-excludes-a-healthy-spin-three-half-sector",
+      "kind": "computed",
+      "passed": true,
+      "detail": "M-exotic-number (no first-order term between Q and any other sector, as the U(1) exotic number of phase649 requires: Q has charge 1 and every possible partner charge 0 or 1): exotic parity True, exotic number True, Z-parity True, Z-number True, modified number (Z \u002B1, Q -1) True; residues (416,0,32) gauge 0: 32 zero-norm on-shell solutions beyond the gauge kernel (the non-simple roots of Q alone). Healthy Q is compatible with: the Z-number (compensator nu or T), or the exotic parity / the modified number with Q of charge -1 (compensator = family-like part of Z)"
+    },
+    {
+      "checkId": "so77-covariant-kinetic-terms-propagate-nothing",
+      "kind": "computed",
+      "passed": true,
+      "detail": "the eight so(7,7)-covariant one-derivative structures span a 3-dimensional space after the symmetrisation forced by anticommuting real fields; vanishing identically: A1, C1, C2, C3. Two generic members: time density inertia (64,64,832) and (64,64,832) on the 960 components (balanced, 832 null directions); the kinetic matrix has the same kernel at generic and at null momentum ((0,0,832) gauge 832 and (0,0,832) gauge 832): no on-shell condition, no propagating mode. Before the reduction there is no healthy kinetic term at all (phase638/648 recalled: the positive term needs the tangent volume element); kinetic health exists only after the reduction, where it is a K-level statement"
+    },
+    {
+      "checkId": "gauge-kinetic-forms-reflection-parity",
+      "kind": "computed",
+      "passed": true,
+      "detail": "the four dressed gauge kinetic forms are K-invariant (True). Under an internal reflection in the 6-block: 4 even, 0 odd. Under a reflection in the 4-block: 3 even, 1 odd (the two su(2) halves are exchanged: R4 would force their coefficients equal). The epsilon-tensor partners of the four forms are R-odd in either case (recalled)"
+    },
+    {
+      "checkId": "control-phase641-invariant-counts-by-torus-integration",
+      "kind": "control",
+      "passed": true,
+      "detail": "K-invariants on the five-form by this study\u0027s constant-term integration: degree 2: 8, degree 3: 0, degree 4: 253 (phase641: 8, 0, 253); all odd-degree counts with vectors vanish (0); every (N_K - N_twisted) is even (True)"
+    },
+    {
+      "checkId": "reflection-odd-bosonic-invariants-exist",
+      "kind": "computed",
+      "passed": true,
+      "detail": "R-odd K-invariant polynomials (R6 = reflection in the positive 6-block; R4 in the negative 4-block). Five-form alone: quadratic 2 of 8 odd under R6 (3 under R4), quartic 100 of 253 (116 under R4). With one real vector: quadratic 3 (same type) or 3 (opposite type) of 12; quartic 176 or 176 of 419. With two real vectors: quadratic 4 (equal types) or 6 (opposite types) of 18; quartic 294 or 304 of 686. Cubic: none exists at all (-1 is in K). The quadratic rows also count the kinetic terms of the form fields. Imposing R on the fermion couplings is therefore one assumption with many bosonic consequences: every one of these coefficients must vanish as well"
+    },
+    {
+      "checkId": "vacuum-reflection-parity",
+      "kind": "computed",
+      "passed": true,
+      "detail": "linked phase643 parts 0-2b reproduced (True). R6: 32 diagonal elements of the coset fix v0 up to sign; R4: 0, and every R4 element maps v0 out of its K-irreducible W (q_W = 0: True; R6 keeps it in W: True), so no R4-type reflection is preserved (proved from K-invariance of W). The Kaehler-type pairing is K-invariant (True) and reflection-odd (True). v0 alone: preserved, Hessian (243,0,9), R-odd block (121,0,5) on 126 R-odd directions, of which 5 are orbit directions. One real vector: preserved, (250,0,12), (124,0,7) on 131 R-odd directions, of which 7 are orbit directions. phase643 two-vector point (c0 = 2): phi1.phi2 = 2 and Kaehler pairing = 32 are both nonzero, and they have opposite R-parity for every choice of types: R is spontaneously broken there (no element of the coset can fix the vacuum: proved). Member c0 = 0 (perpendicular one-forms of opposite type): preserved, Hessian (260,0,12), R-odd block (129,0,7) on 136 R-odd directions, of which 7 are orbit directions: no R-odd flat or unstable direction beyond the orbit. Collinear member: preserved, Hessian (259,0,13), R-odd block (128,0,8) on 136 R-odd directions, of which 7 are orbit directions"
+    },
+    {
+      "checkId": "reflection-and-exotic-number-are-compatible",
+      "kind": "computed",
+      "passed": true,
+      "detail": "all 40 reflections R = G_t G_n: anticommute with J (40/40), commute with the exotic projector (40/40), with the Z projector (40/40) and with the Q projector (40/40); 22 square to \u002B1. Hence R inverts the exotic-number rotation and commutes with the exotic parity: the two symmetries close into a semidirect product, neither breaks the other. No vacuum value carries exotic number (all order parameters are bosons of charge 0), so no combination of R with an exotic-number rotation is broken unless R itself is. Kinetic members under R (momentum reflected): M-std: tangent time, normal 6-block: sign reversed (-1); M-zf-comp: tangent time, normal 6-block: sign reversed (-1); M-std: tangent time, normal 4-block: sign reversed (-1); M-zf-comp: tangent time, normal 4-block: sign reversed (-1); M-std: tangent space, normal 6-block: invariant (\u002B1); M-zf-comp: tangent space, normal 6-block: invariant (\u002B1); M-std: tangent space, normal 4-block: invariant (\u002B1); M-zf-comp: tangent space, normal 4-block: invariant (\u002B1)"
+    },
+    {
+      "checkId": "control-phase649-exotic-number-rows-and-variants",
+      "kind": "control",
+      "passed": true,
+      "detail": "phase649\u0027s evaluator on its own harmful channels (14 per family: 11 with Z\u002B, 3 with Z-): c1 (exotic number) and c3 (exotic parity) forbid every family-exotic mass term, force no texture zero, allow both pairings, vacuum neutral (True, True: as in phase649). The non-derivative protection never uses the charge of the spin-3/2 sectors (a spin-1/2 field and a gamma-traceless spin-3/2 field have no Lorentz-invariant bilinear without a derivative: recalled), so the Z-number, the Z-parity and the modified number protect equally (True, True, True); the spin-3/2 number alone does not (False). Which of them can be a symmetry of the whole Lagrangian is decided by the kinetic terms (part 2)"
+    },
+    {
+      "checkId": "protected-theory-reduces-to-the-real-two-matrix-form",
+      "kind": "computed",
+      "passed": true,
+      "detail": "phase647 rank engine through phase649\u0027s light-state solver, 5 rational points per row, ranks at C / L19 / L20 / L22 / L25. Level B (bare pairing only; phase649 control): complex 13 / 19 / 19 / 19 / 19, real 11 / 12 / 12 / 12 / 12. With a U(1) exotic symmetry and EVERY allowed pairing on (40 Z- Z\u002B terms): complex 13 / 19 / 19 / 19 / 19, real 11 / 12 / 12 / 12 / 12. With the parity only (\u002B 8 \u002B 8 same-sector terms): complex 13 / 19 / 19 / 19 / 19, real 11 / 12 / 12 / 12 / 12. Without the symmetry (phase649 level V2, control): complex 13 / 19 / 20 / 22 / 25, real 12 / 17 / 18 / 18 / 21. At the protected levels the light states are pure family states (kinetic Gram matrix = identity), the four Dirac-type matrices are real symmetric and span exactly 2 dimensions at every point tested (True): the light sector is the real two-matrix form, independent of all 56 exotic-sector coefficients (tree level, non-derivative terms)"
+    },
+    {
+      "checkId": "control-phase648-rows-s-cp-and-s-cp-1",
+      "kind": "control",
+      "passed": true,
+      "detail": "phase648\u0027s runner at its own points (5 each): S-CP 12 parameters, ranks 11 / 12 / 12 / 12 / 12, relations against the phase-blind class 1 / 5 / 6 / 6 / 9; S-CP-1 11 parameters, ranks 10 / 11 / 11 / 11 / 11, relations 2 / 6 / 7 / 7 / 10. The protected explicit theory with real couplings (previous check) has the S-CP ranks: nothing else is left"
+    },
+    {
+      "checkId": "ledger-inputs-versus-relations",
+      "kind": "computed",
+      "passed": true,
+      "detail": "11 hand-made inputs (listed in the ledger table) against 1 relation among charged-fermion quantities with two locked vectors (6 at L22 against the phase-blind class) or 2 with a single real vector (7 at L22). The closure is real but bought: each symmetry is an input, each brings further choices (kinetic member, vacuum member, R-odd bosonic coefficients), and the three-family count holds only for the kinetic member whose compensator is the family-like part of Z"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "statement": "trace weights 4 and 10; G = T \u002B N intertwines all 91; F = 5T - 2N traceless; T, N, F intertwine only the 51",
+      "outcome": "held",
+      "observed": "4, 10; G 91; F trace 0"
+    },
+    {
+      "predictionId": "P2",
+      "statement": "commutant dimension 2; E commutes with the 51 and none of the 40",
+      "outcome": "held",
+      "observed": "dimension 2; E 51/51, 0/40"
+    },
+    {
+      "predictionId": "P3",
+      "statement": "mass-type 0; one derivative: 1, 2, 4; degrees 3 and 5: 1, 2, at least 5",
+      "outcome": "held",
+      "observed": "vector nu nu 1, nu zeta 2, zeta zeta 4; three-form nu nu 1, nu zeta 2, zeta zeta 5; five-form nu nu 1, nu zeta 2, zeta zeta 5"
+    },
+    {
+      "predictionId": "P4",
+      "statement": "E-conserving 14D-covariant combinations = span(A1, B1, C2); family rank 3 of 6 (1 of 3 for the three-form)",
+      "outcome": "refuted in part",
+      "observed": "E-conserving 3 of 6 / 1 of 3 / 4 of 7; equal to the trace-only span: True / True / False; family ranks 3 of 6 / 1 of 3 / 4 of 6; generic 3 x 3 matrix rank 2 (all: 3) / 2 (all: 2) / 3 (all: 3)"
+    },
+    {
+      "predictionId": "P5",
+      "statement": "Dirac (32,0,0); Rarita-Schwinger gauge kernel 64 and residue (32,0,64)",
+      "outcome": "held",
+      "observed": "Dirac (32,0,0) gauge 0; Rarita-Schwinger (32,0,64) gauge 64"
+    },
+    {
+      "predictionId": "P6",
+      "statement": "Q alone: time density inertia (128,64,0); no healthy operator on Q alone",
+      "outcome": "held (the unhealthiness is non-simple roots, not wrong-sign residues)",
+      "observed": "(128,64,0); Q-only member (32,0,96) gauge 64"
+    },
+    {
+      "predictionId": "P7",
+      "statement": "healthy exactly on the curve y = (3x^2\u002B2x\u002B1)/2 with x != -1/2",
+      "outcome": "held",
+      "observed": "on curve healthy 4/5, off curve healthy 0/14"
+    },
+    {
+      "predictionId": "P8",
+      "statement": "the Rarita-Schwinger cross term violates E; with E imposed Q is unhealthy",
+      "outcome": "held",
+      "observed": "M-std: exotic parity False, exotic number False, Z-parity True, Z-number True, modified number (Z \u002B1, Q -1) False; M-exotic-number (416,0,32) gauge 0"
+    },
+    {
+      "predictionId": "P9",
+      "statement": "dressed normal metric: gauge 64, residue (352,0,64) for zeta alone, T pure gauge, E_Z conserved, E violated; invariant metric: at least 100 wrong-sign modes",
+      "outcome": "held",
+      "observed": "M-std (with nu: \u002B32) (384,0,64) gauge 64; M-inv-metric (256,128,64) gauge 64"
+    },
+    {
+      "predictionId": "P10",
+      "statement": "T and N healthy with healthy Q only with another family-type compensator; with E_Z conserved at most two of {nu, T, N} propagate; no member has three healthy families \u002B healthy Q \u002B conserved exotic number",
+      "outcome": "refuted in part",
+      "observed": "first two clauses held (M-nu-comp 0/32/32/288/64; no healthy Z-number-conserving member with all three). The last clause is refuted: M-zf-comp has nu, T, N and Q healthy and conserves the exotic PARITY and the modified number (Z \u002B1, Q -1), though not the exotic number of phase649 and not the Z-number; its price is that the family-like K-submultiplet of Z is pure gauge"
+    },
+    {
+      "predictionId": "P11",
+      "statement": "gauge forms: 4 even under R6; 3 even \u002B 1 odd under R4",
+      "outcome": "held",
+      "observed": "R6 4\u002B0; R4 3\u002B1"
+    },
+    {
+      "predictionId": "P12",
+      "statement": "five-form: 8 / 0 / 253; R6-odd quadratic 2, R4-odd 3; quartic R6-odd between 60 and 126; with one vector 12 quadratic, 3 odd under R6",
+      "outcome": "held",
+      "observed": "quadratic odd R6 2, R4 3; quartic odd R6 100 of 253; one vector: 12 quadratic, odd 3 / 3"
+    },
+    {
+      "predictionId": "P13",
+      "statement": "v0 preserved by an R6-type element, by no R4-type one; one vector preserved; phase643 two-vector point broken; c0 = 0 member preserved with Hessian (260,0,12), positive on R-odd directions outside the orbit",
+      "outcome": "held",
+      "observed": "v0 True; one vector True; phase643 point False; c0 = 0: True, (260,0,12), odd block (129,0,7) on 136 R-odd directions, of which 7 are orbit directions; collinear: (259,0,13), (128,0,8) on 136 R-odd directions, of which 7 are orbit directions"
+    },
+    {
+      "predictionId": "P14",
+      "statement": "R commutes with E, E_Z and the parities, anticommutes with the generator J E",
+      "outcome": "held",
+      "observed": "anticommute with J 40/40; commute with projectors 40/40/40"
+    },
+    {
+      "predictionId": "P15",
+      "statement": "protected theory has the ranks of level B: complex 13/19/19/19/19, real 11/12/12/12/12; allowed bilinears: family x family 1, Z- Z\u002B 1/6/40, Z- Z- and Z\u002B Z\u002B 8 \u002B 8 with the parity only",
+      "outcome": "held",
+      "observed": "E-U1 13 / 19 / 19 / 19 / 19 | 11 / 12 / 12 / 12 / 12; E-Z2 13 / 19 / 19 / 19 / 19 | 11 / 12 / 12 / 12 / 12; family x family 1; Z- Z\u002B 1/6/40; Z- Z- 8, Z\u002B Z\u002B 8"
+    },
+    {
+      "predictionId": "P16",
+      "statement": "S-CP 12 parameters, 11/12/12/12/12 (relations 1/5/6/6/9); S-CP-1 11 parameters, 10/11/11/11/11 (2/6/7/7/10)",
+      "outcome": "held",
+      "observed": "S-CP 12: 11 / 12 / 12 / 12 / 12 (1 / 5 / 6 / 6 / 9); S-CP-1 11: 10 / 11 / 11 / 11 / 11 (2 / 6 / 7 / 7 / 10)"
+    },
+    {
+      "predictionId": "P17",
+      "statement": "at least 7 hand-made inputs against 1 (two one-forms) or 2 (single one-form) charged relations; the three-family premise itself fails kinetic health",
+      "outcome": "held in part",
+      "observed": "11 inputs, relations 1 / 2: held. The last clause is refuted as stated: three propagating family-type multiplets ARE compatible with kinetic health (M-zf-comp), but not with the exotic number of phase649 and not with the Z-number"
+    }
+  ],
+  "predictionsHeld": 14,
+  "predictionsTotal": 17,
+  "answers": {
+    "Q1_exoticSymmetryDerivable": {
+      "verdict": "NOT DERIVABLE. Imposed input.",
+      "from14DCovariance": "computed: the reduced sector projectors are not so(7,7)-covariant (commutant of so(7,7) on the vector-spinor has dimension 2: the 14D trace split only, with weights 4 : 10 on tangent and normal traces). The 14D-invariant non-derivative bilinears tie the family block to the family-exotic block: the combinations that respect the exotic symmetry are 3 of the independent ones in degree 1, 1 in degree 3, 4 in degree 5, and in degrees 1 and 3 they are exactly the trace-only ones. 14D covariance is in tension with the symmetry, it does not supply it. phase649\u0027s prediction P13 holds in degrees 1 and 3 and fails in degree 5 (one extra conserving combination)",
+      "fromKineticHealth": "computed on explicit members: NOT derivable, and the phase649 form (Z and Q both of charge \u002B1) is EXCLUDED by kinetic health: the spin-3/2 sector alone has non-simple roots (zero-norm on-shell solutions beyond the gauge kernel), it is healthy only with the fermionic gauge invariance, whose first-order cross term couples Q to a compensator of a different charge. Healthy members exist for the Z-number (compensator T or nu; two family-type multiplets propagate) and for the exotic parity / the modified number Z \u002B1, Q -1 (compensator = family-like part of Z; three propagate). Kinetic health constrains the symmetry but selects none",
+      "doTraceTypeFamiliesPropagateHealthily": "nu and N: yes in every healthy member tested. T: only if something else is the compensator. In each healthy member exactly one (L;16)-type K-multiplet of {nu, T, N, family-like part of Z} is pure gauge; a member with Dirac terms for all of nu, T, N and no gauge invariance has wrong-sign modes. Before the reduction the so(7,7)-covariant first-order terms propagate nothing at all"
+    },
+    "Q2_reflection": {
+      "verdict": "NOT a symmetry of the bosonic action as it stands; imposing it is a real restriction there too. Vacuum parity depends on the member.",
+      "bosonicAction": "computed: the four dressed gauge kinetic forms are R-even (6-block type). The five-form potential is not: 2 of 8 quadratic and 100 of 253 quartic K-invariants are R-odd; with vectors more (see table). The epsilon-tensor partners of the gauge terms are R-odd (recalled)",
+      "vacua": "computed: v0 alone and v0 \u002B one real vector preserve an R of the 6-block type (no R-odd flat or unstable direction beyond the orbit). Every 4-block reflection is broken by v0. The two-vector point used in phase643 BREAKS R spontaneously (two invariants of opposite R-parity are both nonzero there); the member with perpendicular one-forms preserves it and has Hessian inertia (260,0,12) with a positive R-odd block modulo the orbit",
+      "compatibilityWithTheExoticSymmetry": "computed: R commutes with the sector projectors and anticommutes with J: it inverts the U(1) and commutes with the parity; the two are compatible (semidirect product)"
+    },
+    "Q3_closure": {
+      "verdict": "CONDITIONALLY CLOSED at tree level for the non-derivative terms; what is left is exactly the real two-matrix form (S-CP: 12 parameters, or S-CP-1: 11).",
+      "conditions": "the exotic symmetry must be one the healthy kinetic terms respect (not the phase649 form); the R-odd bosonic coefficients must be set to zero; the vacuum member must preserve R; the three-family count needs the kinetic member whose compensator is the family-like part of Z",
+      "ledger": "see tables.ledger: 11 hand-made inputs against 1 (two locked vectors) or 2 (single vector) relations among charged-fermion quantities"
+    }
+  },
+  "construction": "OUR construction in the spirit of the April 2021 draft (phases 629-651); not the author\u0027s theory",
+  "claimBoundary": "exact algebra and counting only. No quantity in physical units, no comparison with any measured value, nothing here is a validated prediction. Statements tagged in each check: control / computed; in the tables: proved / recalled / inferred / unresolved",
+  "failuresBeforeTheFinalRun": [
+    "part 1, first run: the null space of the \u0027family-exotic blocks vanish\u0027 condition came out 5 / 6 / 5 instead of 3: the eight structures are not independent as bilinears of anticommuting fields; fixed by quotienting by the identically-vanishing combinations (not by changing the question). Result after the fix: 3 of 6 / 1 of 3 / 4 of 7",
+    "part 2, first run: 3 of 8 checks. (a) Sign convention: the vector-spinor operator was written with the overall sign opposite to the Dirac terms (the Lorentz metric gives the spatial components a minus sign), so the control read (0,32,64) and the standard member (352,32,64); corrected by writing the operator with the sign that makes the helicity-3/2 modes positive, both signs are reported in the control. (b) The check on the so(7,7)-covariant kinetic terms expected \u0027unhealthy\u0027; they are degenerate instead (same kernel at null and generic momentum, nothing propagates); the check was rewritten to state what is observed. (c) The expectation \u0027Q-only operator has wrong-sign residues\u0027 was wrong: the residues are one-signed and the defect is 32 zero-norm on-shell solutions beyond the gauge kernel (non-simple roots)",
+    "part 2: prediction P10 (no member with three healthy family-type multiplets, healthy Q and a conserved exotic number) is refuted by M-zf-comp for the parity and the modified number; the check was NOT tuned: the refutation is reported",
+    "one RespectsBlocks helper wrongly rejected entries on wrong-parity states (a guard bug, no effect on any reported number)"
+  ],
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 33.5,
+  "tables": {
+    "commutant": {
+      "decompositionOfVectorTimesHalfSpinorUnderSo14": "1 x [dim 64] \u002B 1 x [dim 832]",
+      "commutantDimension": 2,
+      "traceProjectorCommutesWithGenerators": 91,
+      "exoticNumberProjectorCommutes_reduced51": 51,
+      "exoticNumberProjectorCommutes_mixed40": 0,
+      "zProjectorCommutes_reduced51_mixed40": "51 / 0",
+      "qProjectorCommutes_reduced51_mixed40": "51 / 0",
+      "evidence": "characters (Weyl alternating sum, linked phase645 machinery) for the dimension; commutators evaluated exactly on 3 integer vectors of the 896-dimensional space (a nonzero commutator is a proof; \u0027commutes\u0027 is exact on the sample and proved for the 51 by the intertwining check)"
+    },
+    "so77InvariantBilinears": [
+      {
+        "orderParameter": "mass-type (no order parameter)",
+        "nu x nu": 0,
+        "nu x trace(zeta)": 0,
+        "nu x traceless(zeta)": 0,
+        "trace(zeta) x trace(zeta)": 0,
+        "trace(zeta) x traceless(zeta)": 0,
+        "traceless(zeta) x traceless(zeta)": 0,
+        "nu nu": 0,
+        "nu zeta": 0,
+        "zeta zeta (ordered blocks)": 0
+      },
+      {
+        "orderParameter": "one derivative / vector",
+        "nu x nu": 1,
+        "nu x trace(zeta)": 1,
+        "nu x traceless(zeta)": 1,
+        "trace(zeta) x trace(zeta)": 1,
+        "trace(zeta) x traceless(zeta)": 1,
+        "traceless(zeta) x traceless(zeta)": 1,
+        "nu nu": 1,
+        "nu zeta": 2,
+        "zeta zeta (ordered blocks)": 4
+      },
+      {
+        "orderParameter": "three-form",
+        "nu x nu": 1,
+        "nu x trace(zeta)": 1,
+        "nu x traceless(zeta)": 1,
+        "trace(zeta) x trace(zeta)": 1,
+        "trace(zeta) x traceless(zeta)": 1,
+        "traceless(zeta) x traceless(zeta)": 2,
+        "nu nu": 1,
+        "nu zeta": 2,
+        "zeta zeta (ordered blocks)": 5
+      },
+      {
+        "orderParameter": "five-form",
+        "nu x nu": 1,
+        "nu x trace(zeta)": 1,
+        "nu x traceless(zeta)": 1,
+        "trace(zeta) x trace(zeta)": 1,
+        "trace(zeta) x traceless(zeta)": 1,
+        "traceless(zeta) x traceless(zeta)": 2,
+        "nu nu": 1,
+        "nu zeta": 2,
+        "zeta zeta (ordered blocks)": 5
+      }
+    ],
+    "exoticNumberContentOf14DCovariantStructures": [
+      {
+        "orderParameter": "vector",
+        "monomialsTested": [
+          "e[0]",
+          "e[7]"
+        ],
+        "structuresWithNonzeroFamilyExoticBlock": {
+          "nu x Z": "B2",
+          "T x Z": "C3, C5a, C5b",
+          "N x Z": "C1, C3, C5a, C5b",
+          "nu x Q": "",
+          "T x Q": "",
+          "N x Q": ""
+        },
+        "independentEffectiveBilinears_ofEight": 6,
+        "combinationsVanishingIdentically": 2,
+        "rankOfTheFamilyExoticMap": 3,
+        "exoticNumberConservingBilinears": 3,
+        "traceOnlyBilinears_A1_B1_C2": 3,
+        "exoticNumberConservingEqualsTraceOnly": true,
+        "familyRank_allEightStructures": 6,
+        "familyRank_exoticNumberConserving": 3,
+        "familyRank_traceOnlyControl": 3,
+        "genericRankOfThe3x3FamilyMatrix_all": 3,
+        "genericRankOfThe3x3FamilyMatrix_exoticNumberConserving": 2,
+        "genericRankOfThe3x3FamilyMatrix_traceOnly": 2,
+        "shiftInvariant_T_and_N_shifts_combinations": 1,
+        "familyRank_shiftInvariant": 1,
+        "shiftInvariant_14D_shift_combinations": 3,
+        "familyRank_14DShiftInvariant": 3
+      },
+      {
+        "orderParameter": "three-form",
+        "monomialsTested": [
+          "e[0,1,2]",
+          "e[0,1,7]",
+          "e[7,8,9]"
+        ],
+        "structuresWithNonzeroFamilyExoticBlock": {
+          "nu x Z": "B2",
+          "T x Z": "C5a, C5b",
+          "N x Z": "C5a, C5b",
+          "nu x Q": "",
+          "T x Q": "",
+          "N x Q": ""
+        },
+        "independentEffectiveBilinears_ofEight": 3,
+        "combinationsVanishingIdentically": 5,
+        "rankOfTheFamilyExoticMap": 2,
+        "exoticNumberConservingBilinears": 1,
+        "traceOnlyBilinears_A1_B1_C2": 1,
+        "exoticNumberConservingEqualsTraceOnly": true,
+        "familyRank_allEightStructures": 3,
+        "familyRank_exoticNumberConserving": 1,
+        "familyRank_traceOnlyControl": 1,
+        "genericRankOfThe3x3FamilyMatrix_all": 2,
+        "genericRankOfThe3x3FamilyMatrix_exoticNumberConserving": 2,
+        "genericRankOfThe3x3FamilyMatrix_traceOnly": 2,
+        "shiftInvariant_T_and_N_shifts_combinations": 0,
+        "familyRank_shiftInvariant": 0,
+        "shiftInvariant_14D_shift_combinations": 1,
+        "familyRank_14DShiftInvariant": 1
+      },
+      {
+        "orderParameter": "five-form",
+        "monomialsTested": [
+          "e[0,1,2,3,4]",
+          "e[0,1,2,7,8]",
+          "e[0,7,8,9,10]"
+        ],
+        "structuresWithNonzeroFamilyExoticBlock": {
+          "nu x Z": "B2",
+          "T x Z": "C3, C5a, C5b",
+          "N x Z": "C1, C5a, C5b",
+          "nu x Q": "",
+          "T x Q": "",
+          "N x Q": ""
+        },
+        "independentEffectiveBilinears_ofEight": 7,
+        "combinationsVanishingIdentically": 1,
+        "rankOfTheFamilyExoticMap": 3,
+        "exoticNumberConservingBilinears": 4,
+        "traceOnlyBilinears_A1_B1_C2": 3,
+        "exoticNumberConservingEqualsTraceOnly": false,
+        "familyRank_allEightStructures": 6,
+        "familyRank_exoticNumberConserving": 4,
+        "familyRank_traceOnlyControl": 3,
+        "genericRankOfThe3x3FamilyMatrix_all": 3,
+        "genericRankOfThe3x3FamilyMatrix_exoticNumberConserving": 3,
+        "genericRankOfThe3x3FamilyMatrix_traceOnly": 2,
+        "shiftInvariant_T_and_N_shifts_combinations": 1,
+        "familyRank_shiftInvariant": 1,
+        "shiftInvariant_14D_shift_combinations": 4,
+        "familyRank_14DShiftInvariant": 3
+      }
+    ],
+    "vectorSpinorKineticFamily": {
+      "family": "q = zeta_mu^T beta p-slash zeta^mu \u002B x (p.zeta^T beta gamma.zeta \u002B transposed) \u002B y (gamma.zeta)^T beta p-slash (gamma.zeta); Rarita-Schwinger is (x, y) = (-1, 1); the gauge curve is y = (3 x^2 \u002B 2 x \u002B 1)/2",
+      "criterion": "healthy = residue form one-signed on the on-shell space at each of 3 rational null momenta and its zeros equal to the gauge kernel at generic momentum",
+      "rows": [
+        {
+          "x": "-2",
+          "y": "9/2",
+          "onGaugeCurve": true,
+          "residueInertia_pos_neg_zero": [
+            "(0,32,64)",
+            "(0,32,64)",
+            "(0,32,64)"
+          ],
+          "gaugeKernelAtGenericMomentum": 64,
+          "healthy": true,
+          "note": "Rarita-Schwinger after zeta_mu -\u003E zeta_mu \u002B a gamma_mu gamma.zeta: T is pure gauge"
+        },
+        {
+          "x": "-2",
+          "y": "11/2",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,32,32)",
+            "(32,32,32)",
+            "(32,32,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-2",
+          "y": "7/2",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-2",
+          "y": "0",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,96,0)",
+            "(32,96,0)",
+            "(32,96,0)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-1",
+          "y": "1",
+          "onGaugeCurve": true,
+          "residueInertia_pos_neg_zero": [
+            "(0,32,64)",
+            "(0,32,64)",
+            "(0,32,64)"
+          ],
+          "gaugeKernelAtGenericMomentum": 64,
+          "healthy": true,
+          "note": "Rarita-Schwinger after zeta_mu -\u003E zeta_mu \u002B a gamma_mu gamma.zeta: T is pure gauge"
+        },
+        {
+          "x": "-1",
+          "y": "2",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,32,32)",
+            "(32,32,32)",
+            "(32,32,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-1",
+          "y": "0",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-1/2",
+          "y": "3/8",
+          "onGaugeCurve": true,
+          "residueInertia_pos_neg_zero": [
+            "(0,32,96)",
+            "(0,32,96)",
+            "(0,32,96)"
+          ],
+          "gaugeKernelAtGenericMomentum": 64,
+          "healthy": false,
+          "note": "operator of Q alone (algebraic shift symmetry removes T): wrong-sign modes"
+        },
+        {
+          "x": "-1/2",
+          "y": "11/8",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,32,32)",
+            "(32,32,32)",
+            "(32,32,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-1/2",
+          "y": "-5/8",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "-1/2",
+          "y": "0",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "0",
+          "y": "1/2",
+          "onGaugeCurve": true,
+          "residueInertia_pos_neg_zero": [
+            "(0,32,64)",
+            "(0,32,64)",
+            "(0,32,64)"
+          ],
+          "gaugeKernelAtGenericMomentum": 64,
+          "healthy": true,
+          "note": "Rarita-Schwinger after zeta_mu -\u003E zeta_mu \u002B a gamma_mu gamma.zeta: T is pure gauge"
+        },
+        {
+          "x": "0",
+          "y": "3/2",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,32,32)",
+            "(32,32,32)",
+            "(32,32,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "0",
+          "y": "-1/2",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "0",
+          "y": "0",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,96,0)",
+            "(32,96,0)",
+            "(32,96,0)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "1",
+          "y": "3",
+          "onGaugeCurve": true,
+          "residueInertia_pos_neg_zero": [
+            "(0,32,64)",
+            "(0,32,64)",
+            "(0,32,64)"
+          ],
+          "gaugeKernelAtGenericMomentum": 64,
+          "healthy": true,
+          "note": "Rarita-Schwinger after zeta_mu -\u003E zeta_mu \u002B a gamma_mu gamma.zeta: T is pure gauge"
+        },
+        {
+          "x": "1",
+          "y": "4",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(32,32,32)",
+            "(32,32,32)",
+            "(32,32,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "1",
+          "y": "2",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        },
+        {
+          "x": "1",
+          "y": "0",
+          "onGaugeCurve": false,
+          "residueInertia_pos_neg_zero": [
+            "(0,64,32)",
+            "(0,64,32)",
+            "(0,64,32)"
+          ],
+          "gaugeKernelAtGenericMomentum": 0,
+          "healthy": false,
+          "note": "no fermionic gauge invariance"
+        }
+      ]
+    },
+    "kineticMembers": {
+      "conventions": "real fields; quadratic form Psi^T B(p) Psi, kinetic matrix K = B \u002B B^T; beta = time gamma (K- and Lorentz-invariant, positive time density: the dressed positive form at the base point); a real 64-component half-spinor carries 32 modes",
+      "rows": [
+        {
+          "member": "M-dirac",
+          "label": "Dirac-type term on every component (nu, zeta_mu with the Lorentz metric, zeta_n with the dressed positive metric): three would-be families",
+          "components": 960,
+          "gaugeKernelAtGenericMomentum": 0,
+          "residueInertia_pos_neg_zero": [
+            "(448,32,0)",
+            "(448,32,0)",
+            "(448,32,0)"
+          ],
+          "healthy": false,
+          "zeroNormOnShellSolutionsBeyondTheGaugeKernel": 0,
+          "onShellSolutionsPurelyInSector_nu_T_N_Z_Q": [
+            32,
+            0,
+            32,
+            288,
+            64
+          ],
+          "conservesExoticParity_ZandQodd": false,
+          "conservesZParity_onlyZodd": true,
+          "conservesU1": {
+            "exoticNumber_Z\u002B1_Q\u002B1": false,
+            "zNumber_Z\u002B1_Q0": true,
+            "modifiedNumber_Z\u002B1_Q-1": false
+          }
+        },
+        {
+          "member": "M-std",
+          "label": "Dirac(nu) \u002B Rarita-Schwinger(zeta_mu) \u002B Dirac(zeta_n, dressed positive metric)",
+          "components": 960,
+          "gaugeKernelAtGenericMomentum": 64,
+          "residueInertia_pos_neg_zero": [
+            "(384,0,64)",
+            "(384,0,64)",
+            "(384,0,64)"
+          ],
+          "healthy": true,
+          "zeroNormOnShellSolutionsBeyondTheGaugeKernel": 0,
+          "onShellSolutionsPurelyInSector_nu_T_N_Z_Q": [
+            32,
+            0,
+            32,
+            288,
+            64
+          ],
+          "conservesExoticParity_ZandQodd": false,
+          "conservesZParity_onlyZodd": true,
+          "conservesU1": {
+            "exoticNumber_Z\u002B1_Q\u002B1": false,
+            "zNumber_Z\u002B1_Q0": true,
+            "modifiedNumber_Z\u002B1_Q-1": false
+          }
+        },
+        {
+          "member": "M-inv-metric",
+          "label": "as M-std with the invariant (6,4) metric on the normal index instead of the dressed one",
+          "components": 960,
+          "gaugeKernelAtGenericMomentum": 64,
+          "residueInertia_pos_neg_zero": [
+            "(256,128,64)",
+            "(256,128,64)",
+            "(256,128,64)"
+          ],
+          "healthy": false,
+          "zeroNormOnShellSolutionsBeyondTheGaugeKernel": 0,
+          "onShellSolutionsPurelyInSector_nu_T_N_Z_Q": [
+            32,
+            0,
+            32,
+            288,
+            64
+          ],
+          "conservesExoticParity_ZandQodd": false,
+          "conservesZParity_onlyZodd": false,
+          "conservesU1": {
+            "exoticNumber_Z\u002B1_Q\u002B1": false,
+            "zNumber_Z\u002B1_Q0": false,
+            "modifiedNumber_Z\u002B1_Q-1": false
+          }
+        },
+        {
+          "member": "M-nu-comp",
+          "label": "Rarita-Schwinger on psi_mu = (traceless part of zeta_mu) \u002B gamma_mu nu, Dirac on the trace T and on zeta_n: nu is the compensator",
+          "components": 960,
+          "gaugeKernelAtGenericMomentum": 64,
+          "residueInertia_pos_neg_zero": [
+            "(384,0,64)",
+            "(384,0,64)",
+            "(384,0,64)"
+          ],
+          "healthy": true,
+          "zeroNormOnShellSolutionsBeyondTheGaugeKernel": 0,
+          "onShellSolutionsPurelyInSector_nu_T_N_Z_Q": [
+            0,
+            32,
+            32,
+            288,
+            64
+          ],
+          "conservesExoticParity_ZandQodd": false,
+          "conservesZParity_onlyZodd": true,
+          "conservesU1": {
+            "exoticNumber_Z\u002B1_Q\u002B1": false,
+            "zNumber_Z\u002B1_Q0": true,
+            "modifiedNumber_Z\u002B1_Q-1": false
+          }
+        },
+        {
+          "member": "M-zf-comp",
+          "label": "Rarita-Schwinger on psi_mu = (traceless part of zeta_mu) \u002B gamma_mu chi_Z, chi_Z the family-like K-submultiplet of Z; Dirac on nu, T and on the rest of zeta_n",
+          "components": 960,
+          "gaugeKernelAtGenericMomentum": 64,
+          "residueInertia_pos_neg_zero": [
+            "(384,0,64)",
+            "(384,0,64)",
+            "(384,0,64)"
+          ],
+          "healthy": true,
+          "zeroNormOnShellSolutionsBeyondTheGaugeKernel": 0,
+          "onShellSolutionsPurelyInSector_nu_T_N_Z_Q": [
+            32,
+            32,
+            32,
+            256,
+            64
+          ],
+          "conservesExoticParity_ZandQodd": true,
+          "conservesZParity_onlyZodd": false,
+          "conservesU1": {
+            "exoticNumber_Z\u002B1_Q\u002B1": false,
+            "zNumber_Z\u002B1_Q0": false,
+            "modifiedNumber_Z\u002B1_Q-1": true
+          }
+        },
+        {
+          "member": "M-exotic-number",
+          "label": "exotic number of phase649 imposed (Q charged): Dirac(nu) \u002B Dirac(T) \u002B the operator of Q alone \u002B Dirac(zeta_n)",
+          "components": 960,
+          "gaugeKernelAtGenericMomentum": 0,
+          "residueInertia_pos_neg_zero": [
+            "(416,0,32)",
+            "(416,0,32)",
+            "(416,0,32)"
+          ],
+          "healthy": false,
+          "zeroNormOnShellSolutionsBeyondTheGaugeKernel": 32,
+          "onShellSolutionsPurelyInSector_nu_T_N_Z_Q": [
+            32,
+            32,
+            32,
+            288,
+            64
+          ],
+          "conservesExoticParity_ZandQodd": true,
+          "conservesZParity_onlyZodd": true,
+          "conservesU1": {
+            "exoticNumber_Z\u002B1_Q\u002B1": true,
+            "zNumber_Z\u002B1_Q0": true,
+            "modifiedNumber_Z\u002B1_Q-1": true
+          }
+        }
+      ]
+    },
+    "kineticVerdict": {
+      "healthySpinThreeHalfRequiresGaugeInvariance": "computed on the two-parameter family (19 members) and on Q alone; general statement by Schur \u002B signature counting: inferred",
+      "whatTheGaugeInvarianceRemoves": "one (L;16)-type K-multiplet: T (M-std), nu (M-nu-comp) or the family-like part of Z (M-zf-comp)",
+      "membersWithNuTNAllPropagatingAndHealthy": [
+        "M-zf-comp"
+      ],
+      "symmetriesCompatibleWithThem": "exotic parity (Z and Q odd) and the U(1) with charges Z \u002B1, Q -1; NOT the exotic number of phase649 (Z \u002B1, Q \u002B1), NOT the Z-number",
+      "consequenceForTheAddedConjugateSectors": "inferred: Q\u002B has no trace partner in the selected content, so its only possible compensator is the family-like K-submultiplet of Z\u002B; the pattern with three propagating families is: Q- compensated by the family-like part of Z-, Q\u002B by that of Z\u002B. With compensator T or nu instead, only two of the three family-type sectors propagate",
+      "kineticHealthDerivesAnExoticSymmetry": false
+    },
+    "so77CovariantKineticStructures": {
+      "structures": "phase645\u0027s eight structures with the order parameter replaced by the momentum (a tangent vector), bilinear form built with C (the so(7,7)-invariant form); for anticommuting real fields only the symmetric part B \u002B B^T survives",
+      "dimensionOfTheSpanAfterSymmetrisation": 3,
+      "structuresVanishingIdentically": [
+        "A1",
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "genericMembers": [
+        {
+          "coefficients": [
+            1,
+            2,
+            -1,
+            3,
+            1,
+            -2,
+            2,
+            5
+          ],
+          "timeDensityInertiaOn960Components": "(64,64,832)",
+          "residueInertia": [
+            "(0,0,832)",
+            "(0,0,832)"
+          ],
+          "gaugeKernelGeneric": 832
+        },
+        {
+          "coefficients": [
+            2,
+            -1,
+            3,
+            1,
+            -2,
+            1,
+            4,
+            -3
+          ],
+          "timeDensityInertiaOn960Components": "(64,64,832)",
+          "residueInertia": [
+            "(0,0,832)",
+            "(0,0,832)"
+          ],
+          "gaugeKernelGeneric": 832
+        }
+      ]
+    },
+    "gaugeKineticForms": {
+      "forms": "the four K-invariant quadratic forms on the adjoint of phase640/651: so(6), self-dual and anti-self-dual halves of so(4), non-compact part p",
+      "kInvariant": true,
+      "underR6_even_odd": [
+        4,
+        0
+      ],
+      "underR4_even_odd": [
+        3,
+        1
+      ],
+      "thetaTypeTerms": "recalled, not computed: each of the four forms also defines a term with the 4D epsilon tensor (F wedge F); these are odd under any R (tangent reflection), locally total derivatives",
+      "dressingFieldKineticTerm": "one term (p is K-irreducible: phase640), built from the Lorentz metric and the invariant form only: even under R6 and R4 (proved from the form being reflection invariant, which the p entry above shows)"
+    },
+    "bosonicInvariantsByReflectionParity": {
+      "method": "number of invariants of the connected group SO(6) x SO(4) = constant term of (character) x (Weyl measure) / |W|; the trace of the reflection on them = the same integral over the other component of O(6) x SO(4) (resp. SO(6) x O(4)), whose class functions are integrated with the measure of the symplectic group of rank one less (recalled); odd = (N_K - N_twisted)/2. Kinetic terms of the form fields are counted by the quadratic rows",
+      "totals": [
+        {
+          "fields": "five-form alone",
+          "degree": 2,
+          "kInvariants": "8",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "2",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "3"
+        },
+        {
+          "fields": "five-form alone",
+          "degree": 3,
+          "kInvariants": "0",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "0",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "0"
+        },
+        {
+          "fields": "five-form alone",
+          "degree": 4,
+          "kInvariants": "253",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "100",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "116"
+        },
+        {
+          "fields": "five-form \u002B one real vector",
+          "degree": 2,
+          "kInvariants": "12",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "3",
+          "oddUnderR6_vectorsOfTheOppositeType": "3",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "4",
+          "oddUnderR4_vectorsOfTheOppositeType": "4"
+        },
+        {
+          "fields": "five-form \u002B one real vector",
+          "degree": 3,
+          "kInvariants": "0",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "0",
+          "oddUnderR6_vectorsOfTheOppositeType": "0",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "0",
+          "oddUnderR4_vectorsOfTheOppositeType": "0"
+        },
+        {
+          "fields": "five-form \u002B one real vector",
+          "degree": 4,
+          "kInvariants": "419",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "176",
+          "oddUnderR6_vectorsOfTheOppositeType": "176",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "194",
+          "oddUnderR4_vectorsOfTheOppositeType": "194"
+        },
+        {
+          "fields": "five-form \u002B two real vectors",
+          "degree": 2,
+          "kInvariants": "18",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "4",
+          "oddUnderR6_vectorsOfTheOppositeType": "4",
+          "oddUnderR6_twoVectorsOfOppositeTypes": "6",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "5",
+          "oddUnderR4_vectorsOfTheOppositeType": "5",
+          "oddUnderR4_twoVectorsOfOppositeTypes": "7"
+        },
+        {
+          "fields": "five-form \u002B two real vectors",
+          "degree": 3,
+          "kInvariants": "0",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "0",
+          "oddUnderR6_vectorsOfTheOppositeType": "0",
+          "oddUnderR6_twoVectorsOfOppositeTypes": "0",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "0",
+          "oddUnderR4_vectorsOfTheOppositeType": "0",
+          "oddUnderR4_twoVectorsOfOppositeTypes": "0"
+        },
+        {
+          "fields": "five-form \u002B two real vectors",
+          "degree": 4,
+          "kInvariants": "686",
+          "oddUnderR6_vectorsOfTheSameTypeAsTheFiveForm": "294",
+          "oddUnderR6_vectorsOfTheOppositeType": "294",
+          "oddUnderR6_twoVectorsOfOppositeTypes": "304",
+          "oddUnderR4_vectorsOfTheSameTypeAsTheFiveForm": "312",
+          "oddUnderR4_vectorsOfTheOppositeType": "312",
+          "oddUnderR4_twoVectorsOfOppositeTypes": "326"
+        }
+      ],
+      "byMultidegree": [
+        {
+          "degree_fiveForm_vector1_vector2": "(0,0,2)",
+          "kInvariants": "2",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(0,1,1)",
+          "kInvariants": "2",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "2",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(0,2,0)",
+          "kInvariants": "2",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(0,3,0)",
+          "kInvariants": "0",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(0,4,0)",
+          "kInvariants": "3",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(1,0,1)",
+          "kInvariants": "2",
+          "oddUnderR6_sameType": "1",
+          "oddUnderR6_oppositeType": "1",
+          "oddUnderR4_sameType": "1"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(1,1,0)",
+          "kInvariants": "2",
+          "oddUnderR6_sameType": "1",
+          "oddUnderR6_oppositeType": "1",
+          "oddUnderR4_sameType": "1"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(1,2,0)",
+          "kInvariants": "0",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(1,3,0)",
+          "kInvariants": "4",
+          "oddUnderR6_sameType": "2",
+          "oddUnderR6_oppositeType": "2",
+          "oddUnderR4_sameType": "2"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(2,0,0)",
+          "kInvariants": "8",
+          "oddUnderR6_sameType": "2",
+          "oddUnderR6_oppositeType": "2",
+          "oddUnderR4_sameType": "3"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(2,1,0)",
+          "kInvariants": "0",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(2,2,0)",
+          "kInvariants": "43",
+          "oddUnderR6_sameType": "16",
+          "oddUnderR6_oppositeType": "16",
+          "oddUnderR4_sameType": "18"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(3,0,0)",
+          "kInvariants": "0",
+          "oddUnderR6_sameType": "0",
+          "oddUnderR6_oppositeType": "0",
+          "oddUnderR4_sameType": "0"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(3,1,0)",
+          "kInvariants": "116",
+          "oddUnderR6_sameType": "58",
+          "oddUnderR6_oppositeType": "58",
+          "oddUnderR4_sameType": "58"
+        },
+        {
+          "degree_fiveForm_vector1_vector2": "(4,0,0)",
+          "kInvariants": "253",
+          "oddUnderR6_sameType": "100",
+          "oddUnderR6_oppositeType": "100",
+          "oddUnderR4_sameType": "116"
+        }
+      ],
+      "notCovered": "three-form order parameter; invariants containing the coset field or field strengths beyond the four gauge forms; derivative couplings"
+    },
+    "reflectionOddCounts": {
+      "fiveFormQuadratic_R6": "2",
+      "fiveFormQuartic_R6": "100",
+      "fiveFormQuadratic_R4": "3",
+      "fiveFormQuartic_R4": "116",
+      "withOneVector_quadratic_R6_sameType_oppositeType": "3 / 3 of 12",
+      "withOneVector_quartic_R6_sameType_oppositeType": "176 / 176 of 419",
+      "withTwoVectors_quadratic_R6_equalTypes_oppositeTypes": "4 / 6 of 18",
+      "withTwoVectors_quartic_R6_equalTypes_oppositeTypes": "294 / 304 of 686"
+    },
+    "vacuumReflectionParity": {
+      "potential": "phase641/643 family at the phase643 coupling point (V641 at mu2 = 32, l1 = 2, l2 = 1, m2 = 64; m6 = 1, lam = 1, kappa = 1/2, tau = 1), with (a0, b0, c0) set by the vacuum values so that every member is critical there",
+      "reflection": "R6: internal reflection of one direction of the 6-block times an element of K (diagonal sign matrices searched: 256 in the coset), acting on each form field with its own type sign",
+      "r6SignMatricesFixingV0UpToSign": 32,
+      "r4SignMatricesFixingV0UpToSign": 0,
+      "r4MapsV0OutOfItsKIrreducible_qW": true,
+      "kaehlerPairing": "A_w(a,b) = \u003Ci_a w, i_b *w\u003E - \u003Ci_b w, i_a *w\u003E: quartic K-invariant (w^2 a b), odd under every reflection when all fields are tensors; with types eps1, eps2 it has R-parity -eps1 eps2 while a.b has parity \u002Beps1 eps2",
+      "points": [
+        {
+          "point": "five-form-only",
+          "label": "v0 alone (phase641)",
+          "hessianInertia": "(243,0,9)",
+          "orbitRank": 9,
+          "hessianAnnihilatesOrbit": true,
+          "alignmentTermVanishesAtThePoint": true,
+          "reflectionR6PreservedByTheVacuum": true,
+          "typeAssignmentsThatWork": [
+            "five-form -",
+            "five-form \u002B"
+          ],
+          "phi1DotPhi2": "0",
+          "kaehlerPairingOfPhi1Phi2": "0",
+          "obstructionBothInvariantsNonzero": false,
+          "hessianCommutesWithTheReflection": true,
+          "hessianOnROddDirections": "(121,0,5) on 126 R-odd directions, of which 5 are orbit directions",
+          "rOddDirectionsFlatOrUnstableBeyondTheOrbit": 0
+        },
+        {
+          "point": "one-vector",
+          "label": "v0 \u002B one real vector 2 e8 (phase643)",
+          "hessianInertia": "(250,0,12)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "alignmentTermVanishesAtThePoint": true,
+          "reflectionR6PreservedByTheVacuum": true,
+          "typeAssignmentsThatWork": [
+            "five-form -, vector1 -",
+            "five-form -, vector1 \u002B",
+            "five-form \u002B, vector1 -",
+            "five-form \u002B, vector1 \u002B"
+          ],
+          "phi1DotPhi2": "0",
+          "kaehlerPairingOfPhi1Phi2": "0",
+          "obstructionBothInvariantsNonzero": false,
+          "hessianCommutesWithTheReflection": true,
+          "hessianOnROddDirections": "(124,0,7) on 131 R-odd directions, of which 7 are orbit directions",
+          "rOddDirectionsFlatOrUnstableBeyondTheOrbit": 0
+        },
+        {
+          "point": "two-vectors-phase643",
+          "label": "v0 \u002B phi1 = 2 e8, phi2 = e8 \u002B e9 (phase643 point, c0 = 2)",
+          "hessianInertia": "(260,0,12)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "alignmentTermVanishesAtThePoint": true,
+          "reflectionR6PreservedByTheVacuum": false,
+          "typeAssignmentsThatWork": [],
+          "phi1DotPhi2": "2",
+          "kaehlerPairingOfPhi1Phi2": "32",
+          "obstructionBothInvariantsNonzero": true,
+          "hessianCommutesWithTheReflection": false,
+          "hessianOnROddDirections": "-",
+          "rOddDirectionsFlatOrUnstableBeyondTheOrbit": -1
+        },
+        {
+          "point": "two-vectors-perpendicular",
+          "label": "v0 \u002B phi1 = 2 e8, phi2 = e9 (member c0 = 0 of the phase643 family)",
+          "hessianInertia": "(260,0,12)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "alignmentTermVanishesAtThePoint": true,
+          "reflectionR6PreservedByTheVacuum": true,
+          "typeAssignmentsThatWork": [
+            "five-form -, vector1 -, vector2 \u002B",
+            "five-form -, vector1 \u002B, vector2 -",
+            "five-form \u002B, vector1 -, vector2 \u002B",
+            "five-form \u002B, vector1 \u002B, vector2 -"
+          ],
+          "phi1DotPhi2": "0",
+          "kaehlerPairingOfPhi1Phi2": "32",
+          "obstructionBothInvariantsNonzero": false,
+          "hessianCommutesWithTheReflection": true,
+          "hessianOnROddDirections": "(129,0,7) on 136 R-odd directions, of which 7 are orbit directions",
+          "rOddDirectionsFlatOrUnstableBeyondTheOrbit": 0
+        },
+        {
+          "point": "two-vectors-collinear",
+          "label": "v0 \u002B phi1 = 2 e8, phi2 = e8 (member c0^2 = a0 b0)",
+          "hessianInertia": "(259,0,13)",
+          "orbitRank": 12,
+          "hessianAnnihilatesOrbit": true,
+          "alignmentTermVanishesAtThePoint": true,
+          "reflectionR6PreservedByTheVacuum": true,
+          "typeAssignmentsThatWork": [
+            "five-form -, vector1 -, vector2 -",
+            "five-form -, vector1 \u002B, vector2 \u002B",
+            "five-form \u002B, vector1 -, vector2 -",
+            "five-form \u002B, vector1 \u002B, vector2 \u002B"
+          ],
+          "phi1DotPhi2": "2",
+          "kaehlerPairingOfPhi1Phi2": "0",
+          "obstructionBothInvariantsNonzero": false,
+          "hessianCommutesWithTheReflection": true,
+          "hessianOnROddDirections": "(128,0,8) on 136 R-odd directions, of which 7 are orbit directions",
+          "rOddDirectionsFlatOrUnstableBeyondTheOrbit": 1
+        }
+      ]
+    },
+    "reflectionOnFermions": {
+      "reflections": 40,
+      "anticommuteWithJ": 40,
+      "squareToPlusOne": 22,
+      "commuteWithExoticProjector": 40,
+      "commuteWithZProjector": 40,
+      "commuteWithQProjector": 40,
+      "kineticMembersUnderR": {
+        "M-std: tangent time, normal 6-block": "sign reversed (-1)",
+        "M-zf-comp: tangent time, normal 6-block": "sign reversed (-1)",
+        "M-std: tangent time, normal 4-block": "sign reversed (-1)",
+        "M-zf-comp: tangent time, normal 4-block": "sign reversed (-1)",
+        "M-std: tangent space, normal 6-block": "invariant (\u002B1)",
+        "M-zf-comp: tangent space, normal 6-block": "invariant (\u002B1)",
+        "M-std: tangent space, normal 4-block": "invariant (\u002B1)",
+        "M-zf-comp: tangent space, normal 4-block": "invariant (\u002B1)"
+      },
+      "groupStructure": "R commutes with the sector projectors and anticommutes with J, so R X R^-1 = -X for every exotic-number generator X = J P: R normalises each U(1) (R exp(tX) R^-1 = exp(-tX)); the parities (-1)^P commute with R. The two symmetries are compatible and do not commute (semidirect product), exactly like a charge and a CP-type map",
+      "evidence": "exact: signed-permutation identities for J; projector commutators on 2 integer vectors per reflection; kinetic covariance on 42 vectors per case"
+    },
+    "symmetryCandidates": [
+      {
+        "candidate": "c1",
+        "label": "exotic number of phase649: Z- and Q- \u002B1, added conjugates -1",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": -1,
+          "Qm": 1,
+          "Qp": -1,
+          "V": 0,
+          "C5": 0
+        },
+        "forbidsAllFamilyExoticMassTerms": true,
+        "familyExoticChannelsStillAllowed": [],
+        "threeMassiveFamiliesNoTextureZero": true,
+        "exoticPairingsAllowed": true,
+        "vacuumNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "protectsTheMassTerms": true,
+        "compatibleHealthyKineticMember_phase653Part2": "NO healthy member: the spin-3/2 sector needs a first-order cross term with a neutral or equally charged compensator, and none exists (M-exotic-number is unhealthy)"
+      },
+      {
+        "candidate": "c3",
+        "label": "exotic parity: Z and Q sectors odd",
+        "group": "Z2",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "forbidsAllFamilyExoticMassTerms": true,
+        "familyExoticChannelsStillAllowed": [],
+        "threeMassiveFamiliesNoTextureZero": true,
+        "exoticPairingsAllowed": true,
+        "vacuumNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "protectsTheMassTerms": true,
+        "compatibleHealthyKineticMember_phase653Part2": "compensator = family-like part of Z (M-zf-comp): three family-type multiplets propagate"
+      },
+      {
+        "candidate": "z1",
+        "label": "Z-number: Z- \u002B1, Z\u002B -1, spin-3/2 sectors neutral",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": -1,
+          "Qm": 0,
+          "Qp": 0,
+          "V": 0,
+          "C5": 0
+        },
+        "forbidsAllFamilyExoticMassTerms": true,
+        "familyExoticChannelsStillAllowed": [],
+        "threeMassiveFamiliesNoTextureZero": true,
+        "exoticPairingsAllowed": true,
+        "vacuumNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "protectsTheMassTerms": true,
+        "compatibleHealthyKineticMember_phase653Part2": "compensator T (M-std) or nu (M-nu-comp): two of the three family-type multiplets propagate"
+      },
+      {
+        "candidate": "z2",
+        "label": "Z-parity: only the Z sectors odd",
+        "group": "Z2",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 0,
+          "Qp": 0,
+          "V": 0,
+          "C5": 0
+        },
+        "forbidsAllFamilyExoticMassTerms": true,
+        "familyExoticChannelsStillAllowed": [],
+        "threeMassiveFamiliesNoTextureZero": true,
+        "exoticPairingsAllowed": true,
+        "vacuumNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "protectsTheMassTerms": true,
+        "compatibleHealthyKineticMember_phase653Part2": "as z1"
+      },
+      {
+        "candidate": "m1",
+        "label": "modified number: Z- \u002B1, Z\u002B -1, Q- -1, Q\u002B \u002B1",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": -1,
+          "Qm": -1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "forbidsAllFamilyExoticMassTerms": true,
+        "familyExoticChannelsStillAllowed": [],
+        "threeMassiveFamiliesNoTextureZero": true,
+        "exoticPairingsAllowed": true,
+        "vacuumNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "protectsTheMassTerms": true,
+        "compatibleHealthyKineticMember_phase653Part2": "compensator = family-like part of Z (M-zf-comp): three family-type multiplets propagate"
+      },
+      {
+        "candidate": "q1",
+        "label": "spin-3/2 number alone: Q- \u002B1, Q\u002B -1 (control: must NOT protect)",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 0,
+          "Zp": 0,
+          "Qm": 1,
+          "Qp": -1,
+          "V": 0,
+          "C5": 0
+        },
+        "forbidsAllFamilyExoticMassTerms": false,
+        "familyExoticChannelsStillAllowed": [
+          "nu x Z\u002B (grade 0, 11 channels)",
+          "nu x Z- (grade -1, 1 channel)",
+          "nu x Z- (grade 1, 2 channels)",
+          "T x Z\u002B (grade 0, 11 channels)",
+          "T x Z- (grade -1, 1 channel)",
+          "T x Z- (grade 1, 2 channels)",
+          "N x Z\u002B (grade 0, 11 channels)",
+          "N x Z- (grade -1, 1 channel)",
+          "N x Z- (grade 1, 2 channels)"
+        ],
+        "threeMassiveFamiliesNoTextureZero": true,
+        "exoticPairingsAllowed": true,
+        "vacuumNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "nu Z- vector",
+          "nu Z- five-form",
+          "T Z- vector",
+          "T Z- five-form",
+          "N Z- vector",
+          "N Z- five-form"
+        ],
+        "protectsTheMassTerms": false,
+        "compatibleHealthyKineticMember_phase653Part2": "-"
+      }
+    ],
+    "allowedTermsWithBothSymmetries": {
+      "familyFamilyMassChannels_hInvariant": 1,
+      "familyFamilyDoubletCouplings": "one vector-type and one five-form-type structure, each with a symmetric 3 x 3 family matrix (6 \u002B 6 coefficients); R makes them real",
+      "zMinusZPlusPairing_bare_compact_hInvariant": [
+        1,
+        6,
+        40
+      ],
+      "qMinusQPlusPairing_bare_compact_hInvariant": [
+        1,
+        2,
+        6
+      ],
+      "forbiddenByTheExoticSymmetry_familyZPlus": 11,
+      "forbiddenByTheExoticSymmetry_familyZMinus": 3,
+      "zMinusZMinus_and_zPlusZPlus_linearInV0": {
+        "count": [
+          8,
+          8
+        ],
+        "withAU1": "forbidden",
+        "withTheParityOnly": "allowed; they mix no family with an exotic"
+      },
+      "familyExoticDoubletCouplings": "all forbidden (every candidate above)",
+      "effectOfR": "every surviving coefficient real (phase648: recalled), vacuum amplitudes real when the vacuum preserves R"
+    },
+    "rankEngineOnTheProtectedTheory": {
+      "rows": [
+        {
+          "level": "B",
+          "label": "bare pairing only (no mixing term); family-exotic doublet couplings off",
+          "couplings": "complex (R not imposed)",
+          "realParameterDimension": 36,
+          "rank_C_L19_L20_L22_L25": "13 / 19 / 19 / 19 / 19",
+          "pointsAtTheMaximalRank_min": 5
+        },
+        {
+          "level": "B",
+          "label": "bare pairing only (no mixing term); family-exotic doublet couplings off",
+          "couplings": "all real (R imposed and unbroken)",
+          "realParameterDimension": 18,
+          "rank_C_L19_L20_L22_L25": "11 / 12 / 12 / 12 / 12",
+          "pointsAtTheMaximalRank_min": 4
+        },
+        {
+          "level": "E-U1",
+          "label": "U(1) exotic symmetry: every h-invariant Z- Z\u002B pairing on, nothing else",
+          "couplings": "complex (R not imposed)",
+          "realParameterDimension": 114,
+          "rank_C_L19_L20_L22_L25": "13 / 19 / 19 / 19 / 19",
+          "pointsAtTheMaximalRank_min": 5
+        },
+        {
+          "level": "E-U1",
+          "label": "U(1) exotic symmetry: every h-invariant Z- Z\u002B pairing on, nothing else",
+          "couplings": "all real (R imposed and unbroken)",
+          "realParameterDimension": 57,
+          "rank_C_L19_L20_L22_L25": "11 / 12 / 12 / 12 / 12",
+          "pointsAtTheMaximalRank_min": 5
+        },
+        {
+          "level": "E-Z2",
+          "label": "exotic parity only: every h-invariant Z- Z\u002B pairing and every Z- Z-, Z\u002B Z\u002B term linear in v0",
+          "couplings": "complex (R not imposed)",
+          "realParameterDimension": 146,
+          "rank_C_L19_L20_L22_L25": "13 / 19 / 19 / 19 / 19",
+          "pointsAtTheMaximalRank_min": 5
+        },
+        {
+          "level": "E-Z2",
+          "label": "exotic parity only: every h-invariant Z- Z\u002B pairing and every Z- Z-, Z\u002B Z\u002B term linear in v0",
+          "couplings": "all real (R imposed and unbroken)",
+          "realParameterDimension": 73,
+          "rank_C_L19_L20_L22_L25": "11 / 12 / 12 / 12 / 12",
+          "pointsAtTheMaximalRank_min": 3
+        },
+        {
+          "level": "V2",
+          "label": "every h-invariant mass term (= all terms up to second order in v0); family-exotic doublet couplings off",
+          "couplings": "complex (R not imposed)",
+          "realParameterDimension": 230,
+          "rank_C_L19_L20_L22_L25": "13 / 19 / 20 / 22 / 25",
+          "pointsAtTheMaximalRank_min": 5
+        },
+        {
+          "level": "V2",
+          "label": "every h-invariant mass term (= all terms up to second order in v0); family-exotic doublet couplings off",
+          "couplings": "all real (R imposed and unbroken)",
+          "realParameterDimension": 115,
+          "rank_C_L19_L20_L22_L25": "12 / 17 / 18 / 18 / 21",
+          "pointsAtTheMaximalRank_min": 5
+        }
+      ],
+      "structure": {
+        "E-U1, point 1": {
+          "lightStatesArePureFamilyStates_kineticGramIdentity": true,
+          "spanOfTheFourDiracTypeMatrices": 2,
+          "allSymmetric": true,
+          "allReal": true,
+          "heavySingletMatrixInTheSpan": true,
+          "spanAtLevelB": 2
+        },
+        "E-U1, point 2": {
+          "lightStatesArePureFamilyStates_kineticGramIdentity": true,
+          "spanOfTheFourDiracTypeMatrices": 2,
+          "allSymmetric": true,
+          "allReal": true,
+          "heavySingletMatrixInTheSpan": true,
+          "spanAtLevelB": 2
+        },
+        "E-U1, point 3": {
+          "lightStatesArePureFamilyStates_kineticGramIdentity": true,
+          "spanOfTheFourDiracTypeMatrices": 2,
+          "allSymmetric": true,
+          "allReal": true,
+          "heavySingletMatrixInTheSpan": true,
+          "spanAtLevelB": 2
+        },
+        "E-Z2, point 1": {
+          "lightStatesArePureFamilyStates_kineticGramIdentity": true,
+          "spanOfTheFourDiracTypeMatrices": 2,
+          "allSymmetric": true,
+          "allReal": true,
+          "heavySingletMatrixInTheSpan": true,
+          "spanAtLevelB": 2
+        },
+        "E-Z2, point 2": {
+          "lightStatesArePureFamilyStates_kineticGramIdentity": true,
+          "spanOfTheFourDiracTypeMatrices": 2,
+          "allSymmetric": true,
+          "allReal": true,
+          "heavySingletMatrixInTheSpan": true,
+          "spanAtLevelB": 2
+        },
+        "E-Z2, point 3": {
+          "lightStatesArePureFamilyStates_kineticGramIdentity": true,
+          "spanOfTheFourDiracTypeMatrices": 2,
+          "allSymmetric": true,
+          "allReal": true,
+          "heavySingletMatrixInTheSpan": true,
+          "spanAtLevelB": 2
+        }
+      },
+      "singularPointsReplaced": 1
+    },
+    "oneVectorAndTwoVectorVariants": [
+      {
+        "scenario": "S-CP",
+        "label": "R imposed and unbroken: H, F real, amplitudes real; two real one-forms locked into one complex one-form",
+        "effectiveRealParameters": 12,
+        "rank_C_L19_L20_L22_L25": "11 / 12 / 12 / 12 / 12",
+        "relationsAgainstThePhaseBlindClass_12_17_18_18_21": "1 / 5 / 6 / 6 / 9",
+        "pointsAtTheMaximalRank_min": 5
+      },
+      {
+        "scenario": "S-CP-1",
+        "label": "S-CP with a single real one-form",
+        "effectiveRealParameters": 11,
+        "rank_C_L19_L20_L22_L25": "10 / 11 / 11 / 11 / 11",
+        "relationsAgainstThePhaseBlindClass_12_17_18_18_21": "2 / 6 / 7 / 7 / 10",
+        "pointsAtTheMaximalRank_min": 4
+      }
+    ],
+    "ledger": {
+      "handMadeInputs": [
+        {
+          "n": 1,
+          "handMadeInput": "one chirality of the one-form spinor as the matter content",
+          "status": "chosen",
+          "evidence": "recalled (phases 635-645)"
+        },
+        {
+          "n": 2,
+          "handMadeInput": "the added conjugate sectors Z\u002B and Q\u002B that give the exotic sectors a pairing",
+          "status": "added; not part of the 14-dimensional field content",
+          "evidence": "recalled (phases 645, 649)"
+        },
+        {
+          "n": 3,
+          "handMadeInput": "the positive dressing of the normal directions in the kinetic terms (the invariant metric gives wrong-sign modes)",
+          "status": "needed; uses the coset field",
+          "evidence": "computed here (M-inv-metric), phase638/640 recalled"
+        },
+        {
+          "n": 4,
+          "handMadeInput": "the kinetic member, i.e. WHICH family-type multiplet is the compensator of the fermionic gauge invariance",
+          "status": "chosen; decides how many family-type multiplets propagate (2 or 3) and which exotic symmetry is even possible",
+          "evidence": "computed here on six members; the general statement is inferred"
+        },
+        {
+          "n": 5,
+          "handMadeInput": "an exotic symmetry on the non-derivative terms",
+          "status": "imposed; NOT derivable from 14-dimensional covariance (which correlates the family and the family-exotic blocks) and NOT from kinetic health (which excludes the phase649 form and leaves a choice among the others)",
+          "evidence": "computed here (parts 1, 2)"
+        },
+        {
+          "n": 6,
+          "handMadeInput": "the reflection R on the fermion couplings AND on the bosonic action",
+          "status": "imposed; the bosonic action is not R-symmetric by itself: five-form alone: 2 of 8 quadratic and 100 of 253 quartic invariants are R-odd; with one vector 176 / 176 of 419 quartic; with two 294 / 304 of 686",
+          "evidence": "computed here (part 3)"
+        },
+        {
+          "n": 7,
+          "handMadeInput": "R of the 6-block type rather than the 4-block type",
+          "status": "forced once R is wanted: v0 breaks every 4-block reflection",
+          "evidence": "proved/computed here"
+        },
+        {
+          "n": 8,
+          "handMadeInput": "a vacuum member that preserves R",
+          "status": "chosen: the two-vector point of phase643 breaks R spontaneously; the perpendicular (or collinear, or single-vector) member preserves it and is a local minimum modulo the orbit",
+          "evidence": "computed here (part 3)"
+        },
+        {
+          "n": 9,
+          "handMadeInput": "one real vector, or two real vectors locked into one complex vector",
+          "status": "chosen; changes the count by one",
+          "evidence": "phase648 rows reproduced here"
+        },
+        {
+          "n": 10,
+          "handMadeInput": "which weak doublets are light, and the heavy-singlet term from v0",
+          "status": "assumed",
+          "evidence": "recalled (phases 643, 647); not re-derived"
+        },
+        {
+          "n": 11,
+          "handMadeInput": "the vacuum v0 in the K-irreducible W rather than its mirror",
+          "status": "chosen (the two are exchanged by the 4-block reflection)",
+          "evidence": "computed here (q_W test)"
+        }
+      ],
+      "handMadeInputCount": 11,
+      "relationsObtained": {
+        "amongChargedFermionQuantities_twoVectorsLocked": 1,
+        "amongChargedFermionQuantities_singleVector": 2,
+        "atL22AgainstThePhaseBlindClass_twoVectorsLocked": 6,
+        "atL22AgainstThePhaseBlindClass_singleVector": 7,
+        "caveat": "the comparison class is itself the class with no phases; against the general class the count of relations is larger only because R removes the phases by hand. Counting only: no relation has been compared with anything measured, and none is a validated prediction"
+      },
+      "technicalClosure": {
+        "treeLevelNonDerivativeTerms": "closed: computed (ranks equal to the two-matrix form with every allowed term on)",
+        "stabilityUnderCorrections": "inferred, not computed: holds only if the symmetries are symmetries of the WHOLE Lagrangian and of the vacuum. For the exotic symmetry this excludes the phase649 form (the healthy kinetic terms violate it) and requires the Z-number (two propagating family-type multiplets) or the parity / modified number (three, with the family-like part of Z as compensator). For R it requires the R-odd bosonic coefficients to be absent and an R-preserving vacuum member",
+        "threeFamilyCountAppliesTo": "the M-zf-comp-type member only; with compensator T or nu the light theory has two family-type multiplets and its count was NOT computed here (unresolved)",
+        "notDone": "interacting consistency of the fermionic gauge invariance (its closure with the gauge and order-parameter couplings), anomalies, loop corrections"
+      }
+    }
+  }
+}

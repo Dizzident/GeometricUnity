@@ -58,6 +58,9 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase654Path = "studies/phase654_soldered_first_order_lagrangian_health_scan_001/output/soldered_first_order_lagrangian_health_scan_summary.json";
+const string Phase653Path = "studies/phase653_exotic_number_and_reflection_derivability_audit_001/output/exotic_number_and_reflection_derivability_audit_summary.json";
+const string Phase652Path = "studies/phase652_soldered_branch_induced_gravity_ratio_audit_001/output/soldered_branch_induced_gravity_ratio_audit_summary.json";
 const string Phase651Path = "studies/phase651_dressed_gauge_coupling_normalisation_audit_001/output/dressed_gauge_coupling_normalisation_audit_summary.json";
 const string Phase650Path = "studies/phase650_boson_sector_spectrum_relation_count_audit_001/output/boson_sector_spectrum_relation_count_audit_summary.json";
 const string Phase649Path = "studies/phase649_derived_exotic_mixing_protection_audit_001/output/derived_exotic_mixing_protection_audit_summary.json";
@@ -495,6 +498,9 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase654 = File.Exists(Phase654Path) ? JsonDocument.Parse(File.ReadAllText(Phase654Path)) : null;
+using var phase653 = File.Exists(Phase653Path) ? JsonDocument.Parse(File.ReadAllText(Phase653Path)) : null;
+using var phase652 = File.Exists(Phase652Path) ? JsonDocument.Parse(File.ReadAllText(Phase652Path)) : null;
 using var phase651 = File.Exists(Phase651Path) ? JsonDocument.Parse(File.ReadAllText(Phase651Path)) : null;
 using var phase650 = File.Exists(Phase650Path) ? JsonDocument.Parse(File.ReadAllText(Phase650Path)) : null;
 using var phase649 = File.Exists(Phase649Path) ? JsonDocument.Parse(File.ReadAllText(Phase649Path)) : null;
@@ -1173,6 +1179,24 @@ var dressedGaugeCouplingNormalisationAuditPassed = dressedGaugeCouplingNormalisa
     && JsonInt(phase651.RootElement, "checksPassed") == 16
     && JsonInt(phase651.RootElement, "checksTotal") == 16
     && JsonInt(phase651.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var solderedBranchInducedGravityRatioAuditMaterialized = phase652 is not null;
+var solderedBranchInducedGravityRatioAuditPassed = solderedBranchInducedGravityRatioAuditMaterialized
+    && JsonString(phase652!.RootElement, "terminalStatus") == "soldered-branch-induced-gravity-audit-completed-scalar-curvature-restriction-has-no-quadratic-terms"
+    && JsonInt(phase652.RootElement, "checksPassed") == 22
+    && JsonInt(phase652.RootElement, "checksTotal") == 22
+    && JsonInt(phase652.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var exoticNumberAndReflectionDerivabilityAuditMaterialized = phase653 is not null;
+var exoticNumberAndReflectionDerivabilityAuditPassed = exoticNumberAndReflectionDerivabilityAuditMaterialized
+    && JsonString(phase653!.RootElement, "terminalStatus") == "exotic-symmetry-and-reflection-are-imposed-inputs-not-derived-closure-holds-conditionally"
+    && JsonInt(phase653.RootElement, "checksPassed") == 23
+    && JsonInt(phase653.RootElement, "checksTotal") == 23
+    && JsonInt(phase653.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var solderedFirstOrderLagrangianHealthScanMaterialized = phase654 is not null;
+var solderedFirstOrderLagrangianHealthScanPassed = solderedFirstOrderLagrangianHealthScanMaterialized
+    && JsonString(phase654!.RootElement, "terminalStatus") == "soldered-first-order-lagrangian-health-scan-completed-health-region-empty-in-every-reading-no-member-selected"
+    && JsonInt(phase654.RootElement, "checksPassed") == 24
+    && JsonInt(phase654.RootElement, "checksTotal") == 24
+    && JsonInt(phase654.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11741,6 +11765,30 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase651!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase651.RootElement, "checksPassed")}; checkCount={JsonInt(phase651.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase651.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase651 artifact not materialized",
         Phase651Path),
+    new ObjectiveChecklistItem(
+        "soldered-branch-induced-gravity-ratio-audit-materialized",
+        "Exploration of the draft's soldered branch under explicitly listed choices: exact fibre-metric signature and curvature, and the restriction of the fourteen-dimensional scalar curvature to a section; no measured values, no physical claim.",
+        solderedBranchInducedGravityRatioAuditPassed ? "passed" : "failed",
+        solderedBranchInducedGravityRatioAuditMaterialized
+            ? $"terminalStatus={JsonString(phase652!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase652.RootElement, "checksPassed")}; checkCount={JsonInt(phase652.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase652.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase652 artifact not materialized",
+        Phase652Path),
+    new ObjectiveChecklistItem(
+        "exotic-number-and-reflection-derivability-audit-materialized",
+        "Audit whether the two symmetries imposed by hand in our completed construction can be derived from its existing structure, with the ledger of hand-made inputs against relations; exact, no measured values, no physical claim.",
+        exoticNumberAndReflectionDerivabilityAuditPassed ? "passed" : "failed",
+        exoticNumberAndReflectionDerivabilityAuditMaterialized
+            ? $"terminalStatus={JsonString(phase653!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase653.RootElement, "checksPassed")}; checkCount={JsonInt(phase653.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase653.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase653 artifact not materialized",
+        Phase653Path),
+    new ObjectiveChecklistItem(
+        "soldered-first-order-lagrangian-health-scan-materialized",
+        "Exploration of the draft's first-order Lagrangian on the soldered branch over the classified operator family, at quadratic order around the zero-displacement background, under explicitly listed choices; exact, no physical claim.",
+        solderedFirstOrderLagrangianHealthScanPassed ? "passed" : "failed",
+        solderedFirstOrderLagrangianHealthScanMaterialized
+            ? $"terminalStatus={JsonString(phase654!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase654.RootElement, "checksPassed")}; checkCount={JsonInt(phase654.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase654.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase654 artifact not materialized",
+        Phase654Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

@@ -543,6 +543,12 @@ dotnet run --no-build -c Release --project studies/phase649_derived_exotic_mixin
 dotnet run --no-build -c Release --project studies/phase650_boson_sector_spectrum_relation_count_audit_001/Phase650BosonSectorSpectrumRelationCountAudit.csproj
 # Phase651 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase651_dressed_gauge_coupling_normalisation_audit_001/Phase651DressedGaugeCouplingNormalisationAudit.csproj
+# Phase652 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase652_soldered_branch_induced_gravity_ratio_audit_001/Phase652SolderedBranchInducedGravityRatioAudit.csproj
+# Phase653 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase653_exotic_number_and_reflection_derivability_audit_001/Phase653ExoticNumberAndReflectionDerivabilityAudit.csproj
+# Phase654 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase654_soldered_first_order_lagrangian_health_scan_001/Phase654SolderedFirstOrderLagrangianHealthScan.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj
