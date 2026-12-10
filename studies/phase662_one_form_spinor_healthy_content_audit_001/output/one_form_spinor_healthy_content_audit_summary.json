@@ -1,0 +1,407 @@
+{
+  "phaseId": "phase662-one-form-spinor-healthy-content-audit",
+  "terminalStatus": "one-form-spinor-healthy-content-audit-complete-gauge-type-symmetry-forced-two-spin-half-16-families-rigid-on-strictly-healthy-set-third-naive-unit-is-gauge-part-cross-coupling-removable-interacting-consistency-not-analysed",
+  "checksPassed": 38,
+  "checksTotal": 38,
+  "realParametersLabelFamily": 17,
+  "realParametersResidualGroupFamily": 54,
+  "gaugeTypeSymmetryForcedWhenGammaTracelessPartPropagates": true,
+  "contentIntegers": {
+    "strictlyHealthyLabelReading": {
+      "nHalf16Unsigned": 2,
+      "nHalf16Signed": 2,
+      "nThreeHalves16Unsigned": 1,
+      "nThreeHalves16Signed": -1,
+      "nHalf144Unsigned": 1,
+      "nHalf144Signed": -1,
+      "carriers": "two combinations of the three left-handed 16-type Weyl fields {nu, chi, gamma.zeta_mu}; in a member without nu-zeta_mu and chi-zeta_mu cross terms they are nu and chi, and gamma.zeta_mu is the gauge/constraint part"
+    },
+    "strictlyHealthyResidualGroupReading": {
+      "nHalfClass421": 3,
+      "nHalfClass4bar12": 3,
+      "nThreeHalvesPerClass": 1,
+      "otherClasses": "one Weyl field each in (20bar,2,1), (20,1,2), (4bar,3,2), (4,2,3)",
+      "carriers": "three combinations of the four Weyl fields {nu, chi, the 144-borne piece, gamma.zeta_mu} in each class"
+    },
+    "rigidOnStrictlyHealthySet": true,
+    "exceptionalValues": "healthy but degenerate members: (N3/2, N1/2) = (1, n-k), k = 1..n, where the reduced Weyl kinetic form has a k-dimensional null space (real codimension k^2 inside the gauge hypersurface); (0, r), r = 0..n\u002B1, on a = 0, b = 0 (real codimension 2n\u002B3) with A positive semidefinite of rank r; and (0, r), r = 0..n, on a = 0, b != 0 (real codimension 1; the gamma-traceless part is a multiplier and removes the Weyl combination it couples to). N3/2 = 1 exactly when a != 0. N1/2 = n\u002B1 occurs only on a = b = 0",
+    "relationToNaiveIndex": "naive sum counting (phase660): \u002B3 = nu \u002B gamma-trace \u002B one unit inside the 832. After the forced gauge reduction one of the three left-handed 16-type units is the gauge/constraint part of the vector-spinor: magnitude 2 propagates as spin 1/2 in the label reading. The naive (-1) spin-3/2 unit is the helicity \u002B-3/2 multiplet; the naive (-1) 144 unit is one Weyl field."
+  },
+  "su4CubicCoefficientStrictContent": "0",
+  "exceptionalLoci": [
+    {
+      "name": "strictly healthy (generic point of the healthy set)",
+      "locus": "2 a det A = 3 b^dagger adj(A) b, sign(a) fixed, A positive on the complement of b",
+      "healthy": true,
+      "strict": true,
+      "n32": 1,
+      "n12": 2,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2"
+    },
+    {
+      "name": "one Weyl combination absent",
+      "locus": "reduced Weyl kinetic form of rank n-1",
+      "healthy": true,
+      "strict": false,
+      "n32": 1,
+      "n12": 1,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2"
+    },
+    {
+      "name": "two Weyl combinations absent",
+      "locus": "reduced Weyl kinetic form of rank n-2",
+      "healthy": true,
+      "strict": false,
+      "n32": 1,
+      "n12": 0,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2"
+    },
+    {
+      "name": "beyond that boundary",
+      "locus": "reduced Weyl kinetic form indefinite",
+      "healthy": false,
+      "strict": false,
+      "n32": 1,
+      "n12": 1,
+      "negative": 2,
+      "nonDiagonalisable": false,
+      "note": "n = 2; not healthy"
+    },
+    {
+      "name": "gamma-traceless part absent",
+      "locus": "a = 0, b = 0, A positive definite",
+      "healthy": true,
+      "strict": false,
+      "n32": 0,
+      "n12": 3,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2; no helicity-3/2 states; the gamma-trace propagates"
+    },
+    {
+      "name": "gamma-traceless part absent, gamma-trace absent too",
+      "locus": "a = 0, b = 0, A positive semidefinite of rank 2",
+      "healthy": true,
+      "strict": false,
+      "n32": 0,
+      "n12": 2,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2"
+    },
+    {
+      "name": "gamma-traceless part without kinetic term but coupled (multiplier)",
+      "locus": "a = 0, b != 0, A positive on the complement of b",
+      "healthy": true,
+      "strict": false,
+      "n32": 0,
+      "n12": 2,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2; no helicity-3/2 states; the coupled Weyl combination is removed"
+    },
+    {
+      "name": "same, with one further Weyl field entering only through a mixed term with the coupled one",
+      "locus": "a = 0, b != 0, hyperbolic pair",
+      "healthy": true,
+      "strict": false,
+      "n32": 0,
+      "n12": 1,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "n = 2"
+    },
+    {
+      "name": "zero-form field absorbed (n = 1 example, field-strength cross coupling x = 1)",
+      "locus": "W = -3/2",
+      "healthy": true,
+      "strict": false,
+      "n32": 1,
+      "n12": 0,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "the Weyl field enters only through the redefined vector-spinor"
+    },
+    {
+      "name": "same, W above the critical value",
+      "locus": "W = -1/2",
+      "healthy": true,
+      "strict": true,
+      "n32": 1,
+      "n12": 1,
+      "negative": 0,
+      "nonDiagonalisable": false,
+      "note": "healthy, cross term present"
+    },
+    {
+      "name": "same, W below the critical value",
+      "locus": "W = -5/2",
+      "healthy": false,
+      "strict": false,
+      "n32": 1,
+      "n12": 0,
+      "negative": 2,
+      "nonDiagonalisable": false,
+      "note": "not healthy"
+    }
+  ],
+  "draftText": {
+    "section11_2": "While we do believe that a second copy of Fermionic matter matches this description, we believe that a third family is merely effectively identical to the other two and, presumably, only at low energy.",
+    "section12_10_title": "Three Generations Should be Replaced by 2\u002B1 model of two True Generations and one Effective Imposter Generation",
+    "section12_10_text_a": "We instead posited here that the so-called third generation of matter is instead part of pure Rarita-Schwinger Spin-3/2 matter on Y and its Spin-1/2 appearance on X is the result of branching rules under pull back from Y where it is native:",
+    "equation12_22": "pullback of R(TY) = R(TX (\u002B) N) = [ R(TX) (x) S(N) ] (\u002B) [ S(TX) (x) R(N) ] (\u002B) [ S(TX) (x) S(N) ], the last summand under-braced \u0027Imposter Third Generation\u0027",
+    "section12_10_text_b": "Thus, part of the field zeta in Omega^1(Y, S_R) is an ordinary second generation spinor in Omega^0(Y, S_L) via the Dirac gamma matrix contraction while the complement R_R(TY) corresponding to the sum of the highest weights contains the imposter third generation which is only revealed under decomposition as in the above. Thus, it is not a true generation as it has a different representation structure than the other two beyond its obvious mass difference.",
+    "section12_11_items_viii_ix": "viii) The branching rules of nu leads to the appearance of one family of Fermions. ix) zeta branches as a second family due to gamma matrix multiplication on Y as TY (x) S_Y = S_Y (\u002B) R_Y with a Rarita-Schwinger remainder. The Spin 3/2 portion of zeta breaks down under pull back to reveal a third \u0027imposter generation\u0027 that is merely effective, as it has different representation behavior in the full theory.",
+    "comparison": "TEXT: three spin-1/2 units: nu; the fourteen-dimensional gamma-contraction of zeta; and the S(TX)(x)S(N) summand of the gamma-traceless remainder. OURS (free level, strictly healthy, label reading): the three left-handed 16-type units are nu, the fibre gamma-trace chi and the base gamma-trace gamma.zeta_mu; the text\u0027s second and third units are two combinations of chi and gamma.zeta_mu; exactly ONE combination of the three units is removed by the forced gauge-type symmetry, so TWO spin-1/2 16-families propagate and no third spin-1/2 family is borne by the vector-spinor: what the vector-spinor carries is the helicity-3/2 multiplet (the first summand of eq. 12.22, which the text does not call a generation). Same: two ordinary families, the third unit tied to the vector-spinor. Different: in our healthy free theory that third unit does not appear as a spin-1/2 family at all. In the residual-group reading a third 16-like spin-1/2 piece exists, but it comes from the 144-type part (the MIDDLE summand of eq. 12.22), not from the under-braced one.",
+    "departures": "single handedness per field (the text has full non-chiral spinors); an added positive structure (the text has none); base dependence only; free level; the general family of Lagrangians instead of the draft\u0027s operator"
+  },
+  "caveats": [
+    {
+      "id": "i",
+      "status": "recalled; not analysed",
+      "text": "A massless vector-spinor carrying a non-trivial representation of a gauged internal group: interacting consistency of gauge-coupled massless spin-3/2 fields is known to fail outside special theories in which the gauge-type parameter is itself a local symmetry of the whole action. Nothing here addresses interactions. The strictly healthy free content contains such a field in the 16 (both residual classes)."
+    },
+    {
+      "id": "ii",
+      "status": "computed",
+      "text": "The forced gauge-type parameter has the handedness and internal type of zeta_mu (K3). nu is not required to take part: there is always a field basis in which it is inert (E1, F5). The nu-zeta cross terms are NOT forced to vanish: on the strictly healthy set they are allowed (one gauge-invariant complex word per Weyl field with nu inert, F4; both words when nu shifts, F5) but they are removable by zeta_mu -\u003E zeta_mu \u002B gamma_mu (c nu \u002B ...), after which nu is a decoupled Weyl field (E1, F3). So at free level the cross-coupling carries no content and cannot be what fixes the relative handedness. What does distinguish the two assignments here: with equal handedness mass-type pairings of nu with zeta exist (A8), with opposite handedness none (A7)."
+    },
+    {
+      "id": "iii",
+      "status": "inferred from phase661; not recomputed",
+      "text": "The constants s and b of phase661 enter no count: b rescales the two residual classes relative to each other (a congruence of the kinetic form), s conjugates the compact subgroup inside so(6,4). Health needs only positivity, which holds for the whole admissible range."
+    },
+    {
+      "id": "iv",
+      "status": "not treated",
+      "text": "Fields depending on fibre coordinates, the fibre-derivative terms (phase661 found no real first-order term along six fibre directions), and the mixed base/fibre operator are not treated. All statements are for base dependence only."
+    },
+    {
+      "id": "v",
+      "status": "computed (weight 3 recalled)",
+      "text": "SU(4) cubic coefficient of the strictly healthy content: 0, multiplet by multiplet (G1). It is non-zero, 2 (n1 - n2) in units of the 4, on degenerate healthy loci where the two residual classes lose different numbers of Weyl fields; the residual group does not tie the two classes. The SU(2) factors have no cubic invariant; global and gravitational questions are not analysed."
+    }
+  ],
+  "predictions": {
+    "held": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8 (for a != 0 and non-degenerate Weyl part)",
+      "P12",
+      "P13",
+      "P14",
+      "P15 (by argument)"
+    ],
+    "heldInPart": [
+      "P9: every a != 0 statement held; the hyperbolic core with a = 0 is NOT unhealthy but degenerate healthy and empty",
+      "P10: all stated values held; the list of degenerate loci was incomplete (a = 0, b != 0 was missing)"
+    ],
+    "refuted": [
+      "P11: a = 0, b != 0 is healthy (degenerate): nothing from the vector-spinor propagates and the coupled Weyl combination is removed"
+    ]
+  },
+  "checks": [
+    {
+      "checkId": "A1-zeta-minus-content-matches-phase660-table",
+      "passed": true,
+      "detail": "[computed] zeta- (real field, complexified) under base Lorentz \u002B label algebra: 2x[(0,1/2);16bar] \u002B [(0,1/2);144] \u002B 2x[(1/2,0);16] \u002B [(1/2,0);144bar] \u002B [(1/2,1);16] \u002B [(1,1/2);16bar]. Phase660 row: 2 (L;16) \u002B (L;144bar) \u002B ((1,1/2);16bar) plus conjugates."
+    },
+    {
+      "checkId": "A2-nu-plus-content",
+      "passed": true,
+      "detail": "[computed] nu\u002B : [(0,1/2);16bar] \u002B [(1/2,0);16]: one Weyl field with its conjugate."
+    },
+    {
+      "checkId": "A3-zeta-mu-is-right-handed-vector-spinor-in-16",
+      "passed": true,
+      "detail": "[computed] zeta_mu as a complex field: [(1/2,0);16] \u002B [(1/2,1);16]; its gamma-trace is (1/2,0);16, the same type as nu."
+    },
+    {
+      "checkId": "A4-zeta-A-is-16-trace-plus-144bar",
+      "passed": true,
+      "detail": "[computed] zeta_A as a complex field: [(1/2,0);16] \u002B [(1/2,0);144bar]."
+    },
+    {
+      "checkId": "A5-residual-group-content-144bar-holds-a-further-16-like-piece",
+      "passed": true,
+      "detail": "[computed] under base Lorentz \u002B so(6)\u002Bso(4): nu = [(1/2,0);(4bar,1,2)] \u002B [(1/2,0);(4,2,1)]; zeta_mu = [(1/2,0);(4bar,1,2)] \u002B [(1/2,0);(4,2,1)] \u002B [(1/2,1);(4bar,1,2)] \u002B [(1/2,1);(4,2,1)]; zeta_A = 2x[(1/2,0);(4bar,1,2)] \u002B [(1/2,0);(4bar,3,2)] \u002B 2x[(1/2,0);(4,2,1)] \u002B [(1/2,0);(4,2,3)] \u002B [(1/2,0);(20bar,2,1)] \u002B [(1/2,0);(20,1,2)]. The classes (4,2,1) and (4bar,1,2) occur twice in zeta_A: once in the gamma-trace and once inside the 144bar."
+    },
+    {
+      "checkId": "A6-parameter-counts-by-characters",
+      "passed": true,
+      "detail": "[computed] first-order sesquilinear invariants of {nu, zeta_mu, zeta_A}: 54 under base Lorentz x so(6)\u002Bso(4) (= 25 \u002B 25 \u002B 4), 17 with the internal labels of so(6,4) (= 16 \u002B 1). Each is one real parameter of the Hermitian action."
+    },
+    {
+      "checkId": "A7-no-zeroth-order-invariant-opposite-handedness",
+      "passed": true,
+      "detail": "[computed] (nu\u002B, zeta-), residual group: sesquilinear zeroth-order 0, holomorphic zeroth-order 0, holomorphic first-order 0. No mass-type term; the dressing adds none while base Lorentz invariance is kept."
+    },
+    {
+      "checkId": "A8-equal-handedness-has-mass-type-pairings-and-no-derivative-cross-term",
+      "passed": true,
+      "detail": "[computed] (nu\u002B, zeta\u002B): zeroth-order holomorphic invariants nu.zeta_mu 2, nu.zeta_A 4, zeta_mu.zeta_A 0 (label algebra: 1, 1); first-order nu-zeta_mu cross invariants 0. (nu\u002B, zeta-): first-order nu-zeta_mu cross invariants 4 per the two internal classes together, zeroth-order none."
+    },
+    {
+      "checkId": "B1-cl64-model-and-compact-invariance-of-identity-form",
+      "passed": true,
+      "detail": "[computed] 10 real 32x32 generators, 6 symmetric (square \u002B1), 4 antisymmetric (square -1); of the 45 products 21 are antisymmetric (the compact so(6)\u002Bso(4): they preserve the identity form) and 24 symmetric (non-compact: they do not). The dressed form is the identity on this model, hence positive on EVERY invariant subspace [proved]."
+    },
+    {
+      "checkId": "B2-gamma-trace-and-gamma-traceless-split-orthogonal-for-dressed-form",
+      "passed": true,
+      "detail": "[computed] symmetric projectors on R^10 (x) R^32: gamma-trace part rank 32 (complex 16), gamma-traceless part = R1 (rank 160) \u002B R2 (rank 96) \u002B R3 (rank 32) (complex 144). Dressed form (identity): (16,0) on the gamma-trace part, (144,0) on the gamma-traceless part, and the two are orthogonal."
+    },
+    {
+      "checkId": "B3-undressed-index-gives-negative-norm-components",
+      "passed": true,
+      "detail": "[computed] index left with the (6,4) metric, spinor form dressed: whole zeta_A (96,64) complex; gamma-trace part positive (16,0) (form = 1/5 of the dressed one); gamma-traceless part (80,64) = R1 (\u002B80) \u002B R2 (-48) \u002B R3 (-16); the gamma-trace and gamma-traceless parts are NOT orthogonal for this form. In the residual-group classes (4,2,1) and (4bar,1,2) (multiplicity 2 in zeta_A) the P-trace direction is positive and the N-trace direction negative."
+    },
+    {
+      "checkId": "C1-words-are-lorentz-invariant-and-psihat-gamma-traceless",
+      "passed": true,
+      "detail": "[computed] every word (T1, T2, T3, X1, X2, Q, Y, Z) satisfies D^dagger K(p) \u002B K(p) D \u002B K(delta p) = 0 for all six generators at a rational momentum; the relative sign of the vector and spinor actions (1) is fixed by this and the other sign fails."
+    },
+    {
+      "checkId": "C2-weyl-vector-spinor-has-exactly-four-real-first-order-invariants",
+      "passed": true,
+      "detail": "[computed \u002B proved] covariance conditions on a general first-order symbol of a right-handed vector-spinor: 256 unknowns, rank 252 modulo 2^31-1, so at most 4 invariants; the 4 constructed Hermitian words are independent (exact rank 4); hence exactly 4 complex sesquilinear = 4 real Hermitian parameters: T1, Re T2, Im T2, T3 (one more than the three words usually quoted; for a Weyl field the fourth is the imaginary part of the mixed coefficient)."
+    },
+    {
+      "checkId": "C3-family-dimension-n-plus-2-squared",
+      "passed": true,
+      "detail": "[computed] with n Weyl fields of the same type: n=1: nullity bound 9, word rank 9; n=2: word rank 16; n=3: word rank 25 (n = 2, 3 upper bounds from the character count A6: 16 and 25 per class). (n\u002B2)^2 real parameters."
+    },
+    {
+      "checkId": "C4-no-lorentz-scalar-sesquilinear-zeroth-order-term",
+      "passed": true,
+      "detail": "[computed] zeroth-order sesquilinear symbols on (vector-spinor \u002B Weyl): 100 unknowns, rank 100 modulo p (full rank modulo p implies full rank exactly): none."
+    },
+    {
+      "checkId": "C5-t-basis-to-irreducible-basis-map",
+      "passed": true,
+      "detail": "[computed] at a random rational point: a = c1; b_lambda = c1/2 \u002B c2; b_I = x1_I; A_lambda,lambda = c3 - c1/8 \u002B Re(c2)/2; A_I,lambda = x1_I/4 \u002B x2_I; A_IJ = W_IJ."
+    },
+    {
+      "checkId": "K1-control-single-weyl-field",
+      "passed": true,
+      "detail": "[computed] one Weyl field alone: healthy=True strict=False N3/2=0 N1/2=1 [h=\u002B1/2 roots: \u002B1:0 -1:1] neg=0 defective=False gauge=0 (the vector-spinor is absent from this action, hence not strict). Sign-reversed: healthy=False strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=2 defective=False gauge=0."
+    },
+    {
+      "checkId": "K2-control-gauge-invariant-vector-spinor-two-helicity-states-no-spin-half-shell",
+      "passed": true,
+      "detail": "[computed] (c1,c2,c3) = -1*(1,-1,1): healthy=True strict=True N3/2=1 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2; h=\u002B1/2 block: size 3, absent 0, gauge 1, reduced 0, constraints 0, root\u002B1: alg 0 geo 0 (\u002B0,-0,0:0), root-1: alg 0 geo 0 (\u002B0,-0,0:0); h=\u002B3/2 block: size 1, absent 0, gauge 0, reduced 1, constraints 0, root\u002B1: alg 1 geo 1 (\u002B1,-0,0:0), root-1: alg 0 geo 0 (\u002B0,-0,0:0). The other overall sign: healthy=False strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=2 defective=False gauge=2."
+    },
+    {
+      "checkId": "K3-gauge-direction-is-d-epsilon-with-right-handed-16-parameter",
+      "passed": true,
+      "detail": "[computed] K(p) (p_mu epsilon) = 0 at 5 random rational momenta for both components of epsilon. epsilon has the index structure of zeta_mu itself (right-handed, 16), i.e. the SAME fourteen-dimensional handedness as zeta. The helicity-3/2 mode has the chirality type opposite to a left-handed Weyl field of the 16 (it is a left-handed multiplet of the 16bar)."
+    },
+    {
+      "checkId": "K4-control-non-gauge-invariant-vector-spinor-is-unhealthy",
+      "passed": true,
+      "detail": "[computed] psi-bar_mu p-slash psi^mu alone: healthy=False strict=False N3/2=0 N1/2=1 [h=\u002B1/2 roots: \u002B1:1 -1:0] neg=6 defective=False gauge=0; sign-reversed: healthy=False strict=False N3/2=1 N1/2=2 [h=\u002B1/2 roots: \u002B1:1 -1:1] neg=2 defective=False gauge=0. 24 random rational (c1,c2,c3): 23 off the gauge hypersurface 2 a alpha = 3 |b|^2: regular 23, unhealthy 23; 1 happened to lie ON it (singular, healthy exactly for the right sign of a: 1); kinds off the hypersurface: non-diagonalisable\u002Bwrong-sign x7, non-diagonalisable x16."
+    },
+    {
+      "checkId": "D1-core-determinant-affine-in-alpha-single-singular-value",
+      "passed": true,
+      "detail": "[computed] core (a = \u002B-1, b = 1, alpha): det(E A - B) of each helicity-1/2 block is affine in alpha and equals (alpha - alpha*) x (alpha-independent cubic); the determinant of the time form A is affine in alpha too and vanishes exactly at the same alpha*: a=1, h=1/2: alpha* = 3/2, time-form inertia alpha \u003C 3/2: (1, 2, 0); alpha \u003E 3/2: (2, 1, 0) | a=1, h=-1/2: alpha* = 3/2, time-form inertia alpha \u003C 3/2: (1, 2, 0); alpha \u003E 3/2: (2, 1, 0) | a=-1, h=1/2: alpha* = -3/2, time-form inertia alpha \u003C -3/2: (1, 2, 0); alpha \u003E -3/2: (2, 1, 0) | a=-1, h=-1/2: alpha* = -3/2, time-form inertia alpha \u003C -3/2: (1, 2, 0); alpha \u003E -3/2: (2, 1, 0)"
+    },
+    {
+      "checkId": "D2-gauge-hypersurface-tau-star-three-halves",
+      "passed": true,
+      "detail": "[computed] alpha* = 3/2 for a = 1, b = 1 (tau* = a alpha / |b|^2 = 3/2). At tau*: a = -1: healthy=True strict=True N3/2=1 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2; a = 1: healthy=False strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=2 defective=False gauge=2."
+    },
+    {
+      "checkId": "D3-every-core-off-the-gauge-hypersurface-with-a-nonzero-is-unhealthy",
+      "passed": true,
+      "detail": "[proved from the computed inertias of D1; samples as a cross-check] for a = \u002B-1, b = 1 and every alpha != alpha* the helicity-1/2 pencils are regular with non-singular time form; a regular Hermitian pencil with non-singular time form satisfies H2-H4 only if the time form is positive definite (root spaces of distinct real roots are orthogonal for it and span the space); its inertia is (1,2) or (2,1) on the two sides of alpha*, never (3,0). Direct runs at 44 values of alpha off alpha* (both signs of a): unhealthy 44; kinds: non-diagonalisable\u002Bwrong-sign x27, non-diagonalisable x16, \u002Bwrong-sign x1."
+    },
+    {
+      "checkId": "D4-gamma-traceless-vector-spinor-alone-is-unhealthy",
+      "passed": true,
+      "detail": "[computed] b = 0, a = -1: healthy=False strict=False N3/2=1 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=True gauge=0; h=\u002B1/2 block: size 3, absent 1, gauge 0, reduced 2, constraints 0, root\u002B1: alg 2 geo 1 (\u002B0,-0,0:1), root-1: alg 0 geo 0 (\u002B0,-0,0:0). a = 1: healthy=False strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=2 defective=True gauge=0."
+    },
+    {
+      "checkId": "D5-locus-a-zero-b-zero-gamma-trace-is-an-ordinary-weyl-field",
+      "passed": true,
+      "detail": "[computed] a = 0, b = 0: alpha = 1: healthy=True strict=False N3/2=0 N1/2=1 [h=\u002B1/2 roots: \u002B1:0 -1:1] neg=0 defective=False gauge=0; alpha = 0: healthy=True strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=0; alpha = -1: healthy=False strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=2 defective=False gauge=0. The gamma-traceless part is absent from the action (6 absent components); the gamma-trace is then a free Weyl field."
+    },
+    {
+      "checkId": "D6-locus-a-zero-b-nonzero-is-healthy-and-empty",
+      "passed": true,
+      "detail": "[computed] a = 0, b = 1: alpha = 1: healthy=True strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2 | size 3, absent 0, gauge 1, reduced 0, constraints 0, root\u002B1: alg 0 geo 0 (\u002B0,-0,0:0), root-1: alg 0 geo 0 (\u002B0,-0,0:0); alpha = 0: healthy=True strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2 | size 3, absent 0, gauge 1, reduced 0, constraints 0, root\u002B1: alg 0 geo 0 (\u002B0,-0,0:0), root-1: alg 0 geo 0 (\u002B0,-0,0:0); alpha = -1: healthy=True strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2 | size 3, absent 0, gauge 1, reduced 0, constraints 0, root\u002B1: alg 0 geo 0 (\u002B0,-0,0:0), root-1: alg 0 geo 0 (\u002B0,-0,0:0). All unhealthy: False (PREDICTION P11 REFUTED: these members are degenerate healthy with nothing propagating: the gamma-traceless part has no kinetic term, acts as a multiplier, and removes the Weyl combination it couples to)."
+    },
+    {
+      "checkId": "D7-hyperbolic-cores-unhealthy-unless-a-is-zero",
+      "passed": true,
+      "detail": "[computed] b = (1,0), A = [[0,1],[1,0]]: a = 1: healthy=False strict=False N3/2=0 N1/2=1 [h=\u002B1/2 roots: \u002B1:0 -1:1] neg=4 defective=True gauge=0; a = 0: healthy=True strict=False N3/2=0 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2 | size 4, absent 1, gauge 1, reduced 0, constraints 0, root\u002B1: alg 0 geo 0 (\u002B0,-0,0:0), root-1: alg 0 geo 0 (\u002B0,-0,0:0); a = -1: healthy=False strict=False N3/2=1 N1/2=1 [h=\u002B1/2 roots: \u002B1:0 -1:1] neg=2 defective=True gauge=0. All unhealthy: False (the a = 0 member is degenerate healthy and empty; P9 refuted for that member only)."
+    },
+    {
+      "checkId": "E1-normal-forms-transported-by-random-field-redefinitions",
+      "passed": true,
+      "detail": "[computed] 38 members with n = 2 and n = 3 obtained from (core) \u002B (decoupled Weyl fields of signs \u002B,0,-) by a random invertible Gaussian-rational redefinition of the Weyl multiplet and rescaling of psihat: health, strictness, N3/2, N1/2 and the negative count agree with (core result) \u002B (Weyl signs) in 38."
+    },
+    {
+      "checkId": "E2-gauge-locus-equals-hypersurface-2a-detA-equals-3-b-adjA-b",
+      "passed": true,
+      "detail": "[computed] on 12 transported members with a != 0 and non-degenerate Weyl part: a first-order gauge direction exists exactly when 2 a det(A) - 3 b^dagger adj(A) b = 0: 12."
+    },
+    {
+      "checkId": "E3-closed-form-of-the-strictly-healthy-set",
+      "passed": true,
+      "detail": "[computed] 28 members generated directly on the hypersurface a = (3/2) b^dagger A^-1 b (n = 2, 3): healthy exactly when sign(a) = -1 and A restricted to the orthogonal complement of b is positive definite, and then strict with N3/2 = 1, N1/2 = n: agreement 28 (healthy 14, unhealthy 14)."
+    },
+    {
+      "checkId": "E4-generic-member-of-the-family-is-unhealthy",
+      "passed": true,
+      "detail": "[computed] 24 random rational members (n = 2, 3) off the hypersurface: unhealthy 24, regular 24; kinds: non-diagonalisable\u002Bwrong-sign x24."
+    },
+    {
+      "checkId": "F0-rank-of-the-full-symbol-off-and-on-the-light-cone",
+      "passed": true,
+      "detail": "[computed] rank of K(p) at one off-cone and four null rational momenta (no helicity reduction used): gauge-invariant vector-spinor 6,5,5,5,5 of 8 (phase661 found 192 and 160 on 32 real internal components: 6 and 5); strict member n = 2: 10,7,7,7,7 of 12; a = 0, b != 0 member: 8,6,6,6,6; a = b = 0 member: 6,3,3,3,3. The drop on the cone equals N3/2 \u002B N1/2 in each case."
+    },
+    {
+      "checkId": "F1-content-integers-generic-and-exceptional",
+      "passed": true,
+      "detail": "[computed] n = 2: strict: (N3/2, N1/2) = (1,2); degenerate healthy: (1,1), (1,0); a = b = 0: (0,3), (0,2); a = 0, b != 0: (0,2), with a hyperbolic pair (0,1)."
+    },
+    {
+      "checkId": "F2-chirality-types-of-the-propagating-modes",
+      "passed": true,
+      "detail": "[computed] strict member, n = 2: at h = \u002B1/2 the 2 positive roots sit at the root of a left-handed Weyl field of the 16 and 0 at the opposite root; the helicity-3/2 root has the opposite chirality type. Signed (phase660 convention): N1/2(16) = \u002B2, N3/2(16) = -1."
+    },
+    {
+      "checkId": "F3-cross-coupled-member-healthy-until-the-zero-form-is-absorbed",
+      "passed": true,
+      "detail": "[computed] n = 1, gauge-invariant vector-spinor word \u002B the gauge-invariant cross word (X1 - X2) with coefficient 1 \u002B W nu-bar p-slash nu: W = -1/2: healthy=True strict=True N3/2=1 N1/2=1 [h=\u002B1/2 roots: \u002B1:0 -1:1] neg=0 defective=False gauge=2; W = -3/2: healthy=True strict=False N3/2=1 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=0 defective=False gauge=2; W = -5/2: healthy=False strict=False N3/2=1 N1/2=0 [h=\u002B1/2 roots: \u002B1:0 -1:0] neg=2 defective=False gauge=2."
+    },
+    {
+      "checkId": "F4-gauge-invariant-subfamily-and-the-cross-terms",
+      "passed": true,
+      "detail": "[computed] members invariant under delta psi_mu = p_mu epsilon with the Weyl fields inert: dimension 1, 4, 9 for n = 0, 1, 2 = (n\u002B1)^2: the vector-spinor word is unique up to scale, each Weyl field has ONE complex gauge-invariant cross word (X1 - X2, the coupling to the curl of psi) of the two, and the Weyl kinetic matrix is free. Neither X1 nor X2 alone is invariant."
+    },
+    {
+      "checkId": "F5-gauge-direction-of-a-general-strictly-healthy-member",
+      "passed": true,
+      "detail": "[computed] 6 random strictly healthy members (n = 2): the null direction is delta psi_mu = p_mu eps \u002B c gamma_mu p-slash eps, delta phi_I = w_I p-slash eps with member-dependent constants (c, w_I), the same at three momenta and both components of eps. It is delta zeta = d eps up to the algebraic redefinition psi_mu -\u003E psi_mu \u002B gamma_mu (...); in a general member the Weyl fields shift (w_I != 0 occurs), in a suitable field basis they do not."
+    },
+    {
+      "checkId": "G1-su4-cubic-coefficient-of-the-strictly-healthy-content",
+      "passed": true,
+      "detail": "[computed; the weight 3 of the helicity-3/2 multiplet is recalled] cubic index in units of the 4: 4: 1, 4bar: -1, 6: 0, 20: 7, 20bar: -7; 16: 0, 16bar: 0, 10: 0, 144bar: 0. Strictly healthy content (nu, chi, rho, helicity-3/2 16bar): total 0. Every so(6,4) multiplet cancels by itself (2 x 4 against 2 x 4bar, 2 x 20bar against 2 x 20, 6 x 4bar against 6 x 4). Under the residual group the two classes (4,2,1) and (4bar,1,2) have independent parameters; on a degenerate locus with counts n1, n2 the coefficient is 2 (n1 - n2)."
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0
+}
