@@ -1,0 +1,1100 @@
+{
+  "phaseId": "phase664-mixed-handedness-content-and-mechanism-audit",
+  "terminalStatus": "mixed-handedness-content-and-mechanism-audit-complete-exploration-reproduced-two-family-content-only-by-choice-on-tuned-locus-draft-type-operator-gives-one-no-mechanism-forces-two",
+  "scope": "OUR construction, free level, base momentum only, internal 16 as a label. Not the author\u0027s theory. No prediction. No comparison with observation. Exact port of two exploratory Python computations.",
+  "checks": [
+    {
+      "checkId": "A0-clifford-7-7-chirality-and-charge-conjugation",
+      "passed": true,
+      "detail": "Clifford relations of signature (7,7), integer 128x128: True; chirality squares to 1, diagonal, dim S\u002B = 64, dim S- = 64: True; symmetric gammas 7, antisymmetric 7; C Gamma_a = s Gamma_a^T C with uniform s = -1: True; C pairs S\u002B with S- only: True, as a signed permutation (invertible): True; x^T C y invariant under all 91 generators: True"
+    },
+    {
+      "checkId": "A1-trace-idempotent-rank-64-complement-832",
+      "passed": true,
+      "detail": "P = (1/14) Gamma_a Gamma^b on Lambda^1 x S: (14P)^2 = 14(14P): True; preserves chirality: True; rank on Lambda^1 x S- = trace = 64, complement 832; on Lambda^1 x S\u002B: 64, 832; Gamma^a Gamma_a = 14: True; Gamma-trace of (1-P) psi vanishes: True; P commutes with all 91 generators: True; Weyl dimension of highest weight (3/2,1/2^6): 832, mirror: 832, spinor: 64 (so the complement, which contains that highest weight, is the irreducible 832)"
+    },
+    {
+      "checkId": "A2-invariant-bilinears-on-one-form-spinors",
+      "passed": true,
+      "detail": "B1 = eta x C and B2 = trace-trace invariant under all 91 generators: True, True; both vanish on equal handedness and are non-zero on (Lambda^1 x S-) x (Lambda^1 x S\u002B): True, True; P^T B1 = B1 P: True; B1 is a signed permutation (invertible): True; B1 P = s B2 (B2 lives on trace x trace): True. Count on (Lambda^1 x S-) x (Lambda^1 x S\u002B): exactly 2 = span{B1(1-P), B1 P} [Schur: Lambda^1 x S- = S\u002B \u002B 832 with two inequivalent irreducibles (dimensions 64, 832; Casimir values -91, -147 in the 4J^2 normalisation, scalar on each piece: True), and the two explicit non-degenerate pairings identify the duals]. traceless x traceless: 1, rank 832 = rank(1-P) since B1 is invertible and commutes with P [cross-check exact: rank mod p = 832 (lower bound) and an exactly verified rational kernel of dimension 64 (upper bound)]; trace x traceless: 0 (B1(1-P) annihilates the trace embedding on both sides: True); trace x trace: 1, rank 64 [exact: rank mod p = 64 (lower bound) and an exactly verified rational kernel of dimension 832 (upper bound)]. Self-pairings of Lambda^1 x S-: 0 [weights: Cartan generators diagonal True, weight parity of S\u002B / S- = \u002B1 / -1: True, True; a pair of opposite weights in Lambda^1 x S-: False]"
+    },
+    {
+      "checkId": "A3-nu-pairs-with-the-trace-of-zeta-plus",
+      "passed": true,
+      "detail": "nu^T C Gamma.zeta is invariant under all 91 generators: True; non-zero on nu (S\u002B) x zeta\u002B (Lambda^1 x S\u002B): True, rank 64 (pairs all of nu with the trace of zeta\u002B); identically zero on nu (S\u002B) x zeta-: True. So nu and tau stay unpaired only because the trace of zeta\u002B is removed by hand."
+    },
+    {
+      "checkId": "A4-net-indices-of-the-mixed-handedness-content",
+      "passed": true,
+      "detail": "S\u002B = 1(L;16) \u002B 1(R;16\u0027); S- = 1(L;16\u0027) \u002B 1(R;16); 832 = 1(L;144\u0027) \u002B 1(L;16) \u002B 1(R;144) \u002B 1(R;16\u0027) \u002B 1(RS_L;16\u0027) \u002B 1(RS_R;16); 832\u0027 = 1(L;144) \u002B 1(L;16\u0027) \u002B 1(R;144\u0027) \u002B 1(R;16) \u002B 1(RS_L;16) \u002B 1(RS_R;16\u0027); content {nu\u002B, tau, 832, 832\u0027} = 1(L;144\u0027) \u002B 1(L;144) \u002B 1(L;16\u0027) \u002B 3(L;16) \u002B 1(R;144\u0027) \u002B 1(R;144) \u002B 3(R;16\u0027) \u002B 1(R;16) \u002B 1(RS_L;16\u0027) \u002B 1(RS_L;16) \u002B 1(RS_R;16\u0027) \u002B 1(RS_R;16); signed indices (L-type, Y minus Y\u0027): spin-1/2 16: 2, spin-3/2 16: 0, 144: 0; unsigned L-type 16-like pieces: (L;16) = 3, (L;16\u0027) = 1; 832 alone (1, -1, -1), 832\u0027 alone (-1, 1, 1); for comparison all-single-handed nu \u002B Lambda^1 x S-: (3, -1, -1)"
+    },
+    {
+      "checkId": "A5-base-internal-map-of-the-invariant-pairing",
+      "passed": true,
+      "detail": "base directions (0,1,3,5) of signature (\u002B,-,-,-), internal 6 plus 4 minus: True; exact matrix identity B1 = hat.hat\u0027 \u002B rho.rho\u0027 - (lam C lam\u0027/4 \u002B chi C chi\u0027/10): True (with the opposite sign: False); trace embedding Gamma_a eps has base trace 4 eps and internal trace 10 eps: True; B1(Gamma_a eps, traceless zeta\u002B) = 0: True; on traceless zeta\u002B lambda\u0027 \u002B chi\u0027 = 0: True; B1(zeta-, traceless zeta\u002B) = hat.hat\u0027 \u002B rho.rho\u0027 - (lam/4 - chi/10)^T C lam\u0027: True. So lambda\u0027 pairs with the 832-type combination; tau = lam \u002B chi and nu have no mass term."
+    },
+    {
+      "checkId": "A6-reduction-coefficients-of-the-14d-words-on-the-internal-trace-ansatz",
+      "passed": true,
+      "detail": "for every base direction b, exact 128x128 identities: (1/100) Gamma_i Gamma^(i b j) Gamma_j = (9/10) Gamma^b: True; (1/10) Gamma^(m b j) Gamma_j = Gamma^(m b): True; (1/10) Gamma_i Gamma^(i b m) = Gamma^(b m): True; (1/100) Gamma_i Gamma^b Gamma^i = -(1/10) Gamma^b: True. These are the coefficients 9/10, 1 and -1/10 used in the four-dimensional reduction of the gauge-type word and of the full contraction; the uniform bar rule itself is an inherited assumption, not checked here."
+    },
+    {
+      "checkId": "C1a-trace-shift-invariant-mass-words-three-to-one",
+      "passed": true,
+      "detail": "mass words on the content with full zeta\u002B: 3 independent invariants (832-832\u0027 pairing, tau-tau\u0027 = B2, nu-tau\u0027; A2 and A3 give 2 \u002B 1, and nu-nu, nu-zeta- vanish by handedness). Under delta zeta\u002B_a = Gamma_a eta: 832-832\u0027 invariant: True; tau-tau\u0027 invariant: False; nu-tau\u0027 invariant: False; full contraction B1 invariant: False. Invariant mass words: 3 -\u003E 1. The pairing is trace-blind on both sides (shift of zeta- also leaves it invariant: True), so a one-handed action is consistent."
+    },
+    {
+      "checkId": "C1b-trace-shift-invariant-kinetic-words-four-to-one",
+      "passed": true,
+      "detail": "kinetic bilinear words W1..W4 at a generic covector (p^2 = -10): zeta\u002B x zeta\u002B: independent 4, shift-invariant 1 [-49,-7,7,4] (verified for all covectors by linearity: True), gauge-type-invariant 1 [-1,-1,1,1] (verified for all covectors, quadratic: True), invariant under both 0; zeta- x zeta-: independent 4, shift-invariant 1 [-49,-7,7,4] (verified for all covectors by linearity: True), gauge-type-invariant 1 [-1,-1,1,1] (verified for all covectors, quadratic: True), invariant under both 0; kinetic words between zeta\u002B and zeta- all vanish: True. Kinetic words 4 -\u003E 1."
+    },
+    {
+      "checkId": "C1c-nu-kinetic-couplings",
+      "passed": true,
+      "detail": "nu\u002B kinetic couplings V1 = nu C p.zeta, V2 = nu C pslash Gamma.zeta: with zeta\u002B both vanish: True; with zeta- both non-zero: True, independent 2; invariant under the shift of zeta-: [-14,1]; under the gauge-type map: [-1,1]; nu C pslash nu non-zero: True"
+    },
+    {
+      "checkId": "C3a-draft-type-symbol-complex-property-and-trace-parts",
+      "passed": true,
+      "detail": "two-parameter contraction R(al,be): p.R(al,be) = (al\u002Bbe) X with X non-zero at a generic covector: True, so only the gauge-map-type contraction (1,-1) has the complex property; for (1,-1), p.R = 0 and R(p eps) = 0 for all covectors (quadratic identities on unit covectors and pairs): True, True; it does not annihilate the trace embedding (zeta- side: True, zeta\u002B side: True) and its image is not traceless (True): neither trace part is projected out; it exchanges handedness of the one-form spinor (True), so p_a nu\u002B can only be added to R zeta-, and nu- to R zeta\u002B."
+    },
+    {
+      "checkId": "C3b-draft-type-symbol-ranks",
+      "passed": true,
+      "detail": "gauge-type block on zeta-, generic covector: 832 [exact: rank mod p = 832 (lower bound) and an exactly verified rational kernel of dimension 64 (upper bound)]; gauge-type block on zeta-, null covector: 480 [exact: rank mod p = 480 (lower bound) and an exactly verified rational kernel of dimension 416 (upper bound)]; full symbol on (zeta-, nu\u002B), generic covector: 960 [exact: full column rank mod p is a lower bound that meets the upper bound]; full symbol on (zeta-, nu\u002B), base timelike covector: 960 [exact: full column rank mod p is a lower bound that meets the upper bound]; full symbol on (zeta-, nu\u002B), null covector: 512 [exact: rank mod p = 512 (lower bound) and an exactly verified rational kernel of dimension 448 (upper bound)]. All five certified exactly: True."
+    },
+    {
+      "checkId": "C5-no-signed-product-of-the-three-gradings-fixes-the-kept-content",
+      "passed": true,
+      "detail": "16 signed products of chirality X, form parity F and trace grading T on {nu\u002B, nu-, tau, tau\u0027, 832, 832\u0027}: number whose fixed set is exactly {nu\u002B, tau, 832, 832\u0027}: 0. The removed set is the S- isotypic part {nu-, Gamma_a nu-} (Gamma_a(S-) is the tau\u0027 slot: rank 64, fixed by P): a rule for the spin-1/2 pieces only."
+    },
+    {
+      "checkId": "B1-control-standard-massive-vector-spinor",
+      "passed": true,
+      "detail": "redefinition parameter 0: healthy=True regular=True massive=8 massless=0 other=0 comps=16, block dims 2,6,6,2, every block has exactly the two roots E = \u002B-5 (k = 3, M = 4); redefinition parameter 1/3: healthy=True regular=True massive=8 massless=0 other=0 comps=16, block dims 2,6,6,2, every block has exactly the two roots E = \u002B-5 (k = 3, M = 4); redefinition parameter -2/5: healthy=True regular=True massive=8 massless=0 other=0 comps=16, block dims 2,6,6,2, every block has exactly the two roots E = \u002B-5 (k = 3, M = 4). Symbolic determinants (M, k symbolic): helicity 3/2 = (4) (u - M^2): True; helicity \u002B-1/2 = (36) M^4 (u - M^2): True, True, u = E^2 - k^2 (spin-3/2 poles only). On shell (E = \u002B-5): kernel dimension 4, gamma-trace and divergence vanish: True. Overall sign flipped: helicity 3/2 unhealthy: True. M = 0: K (p_mu eps) = 0 identically: True (at M = 4: False). Calibration: \u002Bphibar pslash phi for an L Weyl field is healthy with its root at E = -k in the helicity \u002B1/2 block: True. In hat/trace words the control is (a, b, alpha, mu_hat, mu_trace) = (-1, 1/2, -3/8, -M, 3M/4): True."
+    },
+    {
+      "checkId": "B2-minimal-set-without-chi-determinant-factorisation",
+      "passed": true,
+      "detail": "fields psi^R (base trace lambda = tau kept, no mass partner), psi^L gamma-traceless, hat-hat mass mu, nu decoupled; helicity-1/2 block dimension 5 after removing 2 absent combinations (one per helicity \u002B-1/2). b_lambda = 1: det = (-9/2) (E\u002Bk)(u-mu^2)(-(2 alpha_R \u002B 3) u \u002B 8 alpha_R mu^2): True; b_lambda = 0: det = (9) alpha_R (E\u002Bk)(u-mu^2)(u-4mu^2): True; helicity 3/2: (4) (u-mu^2): True. An extra massive pole is absent only on the gauge-type hypersurface alpha_R = -3/2 with b_lambda non-zero (alpha_R = 0, b_lambda = 1 puts the extra root at u = 0)."
+    },
+    {
+      "checkId": "B3-minimal-set-without-chi-healthy-set-empty",
+      "passed": true,
+      "detail": "on alpha_R = -3/2, b_lambda = 1 the helicity-1/2 determinant is a constant times (E\u002Bk)(u-mu^2), and det\u0027(E) tr adj K(E) at the massless root E = -k equals -729/2*mu^8 \u002B -1944*k^2*mu^6 (symbolic in k, mu; all coefficients negative, all exponents even): negative for all real k and non-zero mu: True, i.e. the massless trace mode has NEGATIVE residue; numerically (mu = 4, k = 3) Gram inertia (\u002B,-,0) = (0,1,0) with all other roots at E = \u002B-5: True. Sampled members all unhealthy: True (b=1, alpha_R=-3/2: 1/2:negative-norm|-1/2:negative-norm; b=1, alpha_R=-1: 1/2:complex-roots|-1/2:complex-roots; b=1, alpha_R=1/2: 1/2:negative-norm|-1/2:negative-norm; b=1, alpha_R=2: 1/2:negative-norm|-1/2:negative-norm; b=1, alpha_R=-3: 1/2:negative-norm|-1/2:negative-norm; b=1, alpha_R=0: 1/2:non-diagonalisable|-1/2:non-diagonalisable; b=0, alpha_R=1: 1/2:negative-norm|-1/2:negative-norm; b=0, alpha_R=0: 1/2:negative-norm|-1/2:negative-norm). Sub-cases with nu mixed in: nu coupled to the divergence: det = (-9/2) (E\u002Bk)^2 (u-mu^2)(-(3 alpha b_nu^2 \u002B 2 alpha \u002B 3) u \u002B 8 alpha mu^2): True; on its hypersurface 0 of 6 sampled points healthy [sampled; this sub-case was printed but not health-tested in the exploration] (b_nu=1/2, alpha=-12/11: healthy=False regular=True massive=8 massless=4 other=0 comps=16 [1/2:negative-norm|-1/2:negative-norm], massless Gram inertia (1, 1, 0) | b_nu=1, alpha=-3/5: healthy=False regular=True massive=8 massless=4 other=0 comps=16 [1/2:negative-norm|-1/2:negative-norm], massless Gram inertia (1, 1, 0)); nu without own kinetic term mixed with lambda: det = (-9) (E\u002Bk)^2 (u-mu^2)(u-4mu^2): True (extra pole always). Healthy set with the target content: EMPTY in this normal form [determinant proved; residue sign proved on the main stratum; nu-mixed stratum sampled]."
+    },
+    {
+      "checkId": "B4-normal-form-with-chi-determinant-factorisation",
+      "passed": true,
+      "detail": "normal form Phi = (Phi1 mass-partnered, Phi2 massless candidate), b = (1, b2), A = diag(alpha_R, 1), L: (b_L = 1, alpha_L), masses mu (hat-hat), x \u002B i y (lambda\u0027-bar Phi1); helicity-1/2 block 7x7, 8 symbols. det = (4) (E\u002Bk)(u-mu^2)(c u^2 - d u \u002B e) with c = (2 alpha_L\u002B3)(2 alpha_R\u002B3\u002B3 alpha_R b2^2), d = 16 alpha_L alpha_R mu^2 \u002B 24 mu x \u002B (4\u002B6 b2^2)(x^2\u002By^2), e = 16 mu^2 (x^2\u002By^2): True. Stratum b_R = 0: c = alpha_R (2 alpha_L\u002B3)(3 b2^2\u002B2), d = 16 alpha_L alpha_R mu^2 \u002B (6 b2^2\u002B4)(x^2\u002By^2), same e, constant (4): True. Stratum b_L = 0: c = 2 alpha_L (2 alpha_R\u002B3\u002B3 alpha_R b2^2), same d as b_R = 0, same e, constant (4): True. Massless kinetic sign flipped (alpha2 = -1): c = (2 alpha_L\u002B3)(3 alpha_R b2^2 - 2 alpha_R - 3), d = -16 alpha_L alpha_R mu^2 \u002B (6 b2^2 - 4)(x^2\u002By^2) - 24 mu x, e = -16 mu^2 (x^2\u002By^2), constant (4): True. Helicity 3/2: (4) (u-mu^2): True."
+    },
+    {
+      "checkId": "B5-necessity-of-the-codimension-two-locus",
+      "passed": true,
+      "detail": "the target content allows, in the helicity-1/2 block, only the roots E = -k and E^2 = k^2 \u002B mu^2 once each; by B4 every further root is a root of c u^2 - d u \u002B e, with e = 16 mu^2 |m|^2 non-zero when the mass terms are present. Hence the target content REQUIRES c = 0 and d = 0: one of the two chiral kinetic sectors on its gauge-type hypersurface (a factor of c) plus one real mass tuning (d = 0). Real codimension 2. [necessity proved from the determinant, in this normal form; completeness of the normal-form strata is inherited from the exploration]"
+    },
+    {
+      "checkId": "B6-health-on-the-codimension-two-locus-sampled",
+      "passed": true,
+      "detail": "SAMPLED, not proved: exact rational points with c = d = 0, e non-zero (verified from the proved determinant: True), both branches, three strata, k = 3: 52 of 52 healthy with the target content (massive spin-3/2 at mu^2 only, one massless positive L mode; the decoupled nu is left out of the normal form); per stratum: generic 28/28, b_R=0 12/12, b_L=0 12/12. Standard point (alpha_R = alpha_L = -3/2, b2 = 0, mu = -4, m = 12): True. Exploration: 53/53."
+    },
+    {
+      "checkId": "B7-controls-flipped-massless-sign-and-generic-members",
+      "passed": true,
+      "detail": "SAMPLED: massless kinetic sign flipped (alpha2 = -1), points on the corresponding determinantal locus: 0 of 32 meet the target (alpha2=-1 0/16, b_R=0,alpha2=-1 0/8, b_L=0,alpha2=-1 0/8); generic members of the 20-parameter family (random Gaussian-rational kinetic parameters, 14D mass form): healthy 0 of 12, target 0 of 12. Exploration: 0/32 and 0/12."
+    },
+    {
+      "checkId": "B8-constructed-solutions-and-transversal-perturbations",
+      "passed": true,
+      "detail": "decoupled solution in raw variables (lambda, chi, nu): b_R = (-1/6, 1/15, 0), A_R = [[-1/24, 1/60, 0],[1/60, 1/300, 0],[0,0,1]], m = (-1, 2/5, 0) = -M (1/4, -1/10, 0): True; content healthy=True regular=True massive=8 massless=4 other=0 comps=20: target True; massless kernel (dimension 2 at each of E = \u002B-3) is exactly the tau direction (lambda : chi = 4 : 10) and nu, with psihat^R = 0 and psi^L = 0: True; random members (shifted complement, GL2 on the massless pair, 14D mass form kept: True): 6/6 meet the target; other normalisations of the trace mass: kap=-1: m=(1,-2/5,0) target True, kap=7/3: m=(-7/3,14/15,0) target True, kap=2: m=(-2,4/5,0) target True [the exploration\u0027s run labelled kap=7/3 was in fact kap=2: True]. Transversal perturbations (target met / expected): unperturbed: True/True; coupling of tau to p.psihat^R added: False/False; coupling of nu to p.psihat^R added: False/False; sigma-sigma kinetic entry off the R hypersurface: False/False; L hypersurface off: False/False; hat mass rescaled (real mass tuning off): False/False; trace mass phase off (m -\u003E (1 \u002B i/3) m): False/False; kinetic sign of tau flipped: False/False; a_R sign flipped: False/False; tau-sigma kinetic mixing added, sigma-sigma entry not compensated: False/False; tau-sigma mixing added and sigma-sigma entry compensated (Schur complement -3/8): True/True."
+    },
+    {
+      "checkId": "B9-fallback-constrained-vector-like-sector",
+      "passed": true,
+      "detail": "gamma-traceless (14D sense) massive vector-like sector alone, fields (psihat^R, sigma | psihat^L, lambda\u0027): standard point k=3: healthy=True regular=True massive=8 massless=0 other=0 comps=16; k=5: healthy=True regular=True massive=8 massless=0 other=0 comps=16; asymmetric member (alpha_L = -3/2, alpha_R = 7/6, mu = 4, m = 4): healthy=True regular=True massive=8 massless=0 other=0 comps=16; a locus point with b2 = 1 at a second momentum (alpha_R = 29/48, mu = 12, m = 6, k = 5): healthy=True regular=True massive=8 massless=2 other=0 comps=18. Adding two free 0-form L spinors gives the same free theory as the decoupled solutions of B8. Chirally asymmetric locus point with b2 = 1 (alpha_L = -3/2, alpha_R = 29/48, mu = 4, m = 2, k = 3): healthy=True regular=True massive=8 massless=2 other=0 comps=18; its massless kernel has psihat^R = 0 and Phi1 = 0 but Phi2 and psi^L non-zero: True (so healthy members are NOT all of the decoupled standard form: the exploration\u0027s own first prediction was refuted, and is refuted here too)."
+    },
+    {
+      "checkId": "B10-natural-14d-contracted-kinetic-term-not-healthy",
+      "passed": true,
+      "detail": "the unique shift-invariant 14D word on traceless zeta\u002B (full contraction with chi\u0027 = -lambda\u0027) equals the hat words (a, b, alpha) = (-1, -1/2, 9/40): True, i.e. alpha_L = 9/10 in the normal form, not -3/2; the gauge-type word equals (-1, 1/2, -3/8): True, i.e. -3/2. Both one-form fields with the full 14D contraction and the 14D mass pairing (c2 = c4 = 0, nu free, mu = 4, k = 3): healthy=False regular=True massive=16 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]. NOT healthy. (Control: the massless four-dimensional gauge-type word on both handednesses has rank deficiency 4 at an off-shell point; the exploration first expected 8.)"
+    },
+    {
+      "checkId": "C1d-trace-shift-family-with-14d-covariant-kinetic-words-determinant",
+      "passed": true,
+      "detail": "zeta- with c1 = -1 times the full contraction plus c2 (tau-bar p.zeta \u002B h.c.) \u002B c4 tau-bar pslash tau, traceless zeta\u002B with its unique word, 14D mass pairing, nu free; helicity-1/2 block 8x8, symbols E, k, mu, c2, c4: det = (-4/25) (E\u002Bk)^2 (u-mu^2)^2 (-A u \u002B B mu^2) with A = 39 c2^2 - 6 c2 \u002B 36 c4 \u002B 3, B = 7 c2 \u002B 49 c4 \u002B 3: True; helicity 3/2: (4) (u-mu^2): True. The mass tuning is automatic (double factor (u-mu^2)^2); the extra pole sits at u = mu^2 B/A. With the other sign of the trace mass the double factor is absent: True (at (c2, c4) = (1, -1), mu = 4, k = 3 the remaining factor is (0) u^2 \u002B (-384/25) u \u002B (-39936/25): single root u = -104 \u003C 0, a negative mass-squared). On A = 0: B = -(39/36)(7 c2 - 1)^2 exactly: True."
+    },
+    {
+      "checkId": "C1e-massless-trace-mode-gram",
+      "passed": true,
+      "detail": "massless kernel of the helicity-1/2 block at E = -k (mu = 4, k = 3), basis normalised to unit chi component and unit nu component: Gram = diag(B/25, 1) at 81 of 81 exact grid points with a two-dimensional kernel (81-point grid; SAMPLED identity); at (c2, c4) = (1, -1): trace-mode Gram = -39/25 (exploration: -39/25). With C1d: on A = 0 the trace-mode Gram is -13 (7 c2 - 1)^2 / 300 \u003C= 0; six exact points on that curve, all unhealthy with exactly that Gram value: True (c2=1: -39/25, c2=0: -13/300, c2=1/2: -13/48, c2=-1: -208/75, c2=2: -2197/300, c2=1/13: -3/325)."
+    },
+    {
+      "checkId": "C1f-trace-shift-family-exact-scan-no-healthy-member",
+      "passed": true,
+      "detail": "SAMPLED, not proved: exact scan of 361 points (mu = 4, k = 3): healthy 0; grid, nu decoupled: 0/81; random real, nu coupled: 0/40; real, A\u003E0 and B\u003E0, nu decoupled: 0/160; complex c2, nu decoupled: 0/40; complex c2, complex nu couplings: 0/40. Points with a positive massless pair: 269; of these healthy: 0 (the extra massive pole has negative norm or the block is non-diagonalisable). Exploration: 0/361, 257 points with a positive massless pair."
+    },
+    {
+      "checkId": "C2-compensator-readings-fail",
+      "passed": true,
+      "detail": "(B) tau\u0027 as compensator of the gauge-type map on zeta-, first-order requirement: zeta- kinetic term = the reduced 14D gauge-type word; this model is the point (c2, c4) = (1, -1) of the C1 family exactly: True; with a general 4D kinetic term (-1, bL, alL) on traceless zeta\u002B: det = (-3/25) mu^2 (E\u002Bk)^2 (u-mu^2)(-(120 alL - 60 bL - 5) u \u002B 52 mu^2): True; with the gauge-invariant nu coupling n2 the same times (13 n2^2 \u002B 12), constant (-1/100): True; with the 14D word: healthy=False regular=True massive=12 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]; trace-mode Gram (unit chi) = -39/25: NEGATIVE NORM; with the gauge-invariant nu coupling 2/3: healthy=False regular=True massive=12 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]; second momentum: healthy=False regular=True massive=12 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]; other sign of the trace mass: healthy=False regular=True massive=8 massless=4 other=4 comps=20 [1/2:complex-roots|-1/2:complex-roots]; extra pole tuned away (alL = bL/2 \u002B 1/24): bL=1/2: healthy=False regular=True massive=8 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm] | bL=-1/2: healthy=False regular=True massive=8 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm] | bL=1: healthy=False regular=True massive=8 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]. (A) nu as compensator on zeta\u002B: rank deficiency of the pencil at an off-shell point 2, helicity blocks singular: True (nu is pure gauge); unitary gauge (no nu): healthy=False regular=True massive=16 massless=0 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]: 0 massless families and unhealthy; with a nu kinetic term the deficiency is 0. (C) mirror, tau as compensator on zeta\u002B: healthy=False regular=True massive=12 massless=4 other=0 comps=20 [1/2:negative-norm|-1/2:negative-norm]; massless L-type 1, R-type 1: signed count 0, unhealthy."
+    },
+    {
+      "checkId": "C3c-draft-type-operator-in-four-dimensions-gives-one-family",
+      "passed": true,
+      "detail": "(zeta-, nu\u002B) block, massless: rank deficiency 0, healthy=False regular=True massive=0 massless=12 other=0 comps=12 [1/2:non-diagonalisable|-1/2:non-diagonalisable] (helicity 1/2: non-diagonalisable); the same without nu: deficiency 2 (gauge). zeta\u002B alone: deficiency 2, blocks singular: True: a massless charged helicity-3/2 gauge-type field, not acceptable content. Both handednesses with the invariant mass m1 B1 \u002B m2 B2, no nu: m2 = -m1 healthy with 0 massless ((4,-4): healthy True, massive 12, massless 0; (-4,4): healthy True, massive 12, massless 0; (4,0): healthy False, massive 16, massless 0; (4,4): healthy False, massive 16, massless 0; (4,-2): healthy False, massive 16, massless 0). Plus the draft\u0027s nu coupling without a nu kinetic term: m1=4, c_nu=1: healthy False; m1=-4, c_nu=1: healthy False; m1=4, c_nu=1/3: healthy False. Plus nu with its own kinetic term (the \u0027other version\u0027 with a non-trivial lower-right block): m1=4, c_nu=0: healthy True, massless roots 2 (L-type 1); m1=-4, c_nu=0: healthy True, massless roots 2 (L-type 1); m1=4, c_nu=1: healthy False, massless roots 2 (L-type 1); m1=-4, c_nu=1: healthy False, massless roots 2 (L-type 1). The healthy reading has ONE massless family; its massless kernel is nu alone, both trace parts tau and tau\u0027 are auxiliary: True."
+    },
+    {
+      "checkId": "C4-multiplier-restates-the-decree",
+      "passed": true,
+      "detail": "reference: decree tau\u0027 = 0: healthy True, massive 8, massless 4 (L 2, R 0); 4a multiplier, no other tau\u0027 words: healthy True, massive 8, massless 4 (L 2, R 0); 4b multiplier plus tau\u0027 kinetic words and nu-tau\u0027, tau-tau\u0027 mass terms: healthy True, massive 8, massless 4 (L 2, R 0); 4c multiplier with kinetic term e=1, t1=1: healthy True, massive 12, massless 4 (L 2, R 0); 4c multiplier with kinetic term e=1, t1=0: healthy True, massive 8, massless 4 (L 2, R 0); 4c multiplier with kinetic term e=1/10, t1=1: healthy True, massive 12, massless 4 (L 2, R 0); 4c multiplier with kinetic term e=-1, t1=1: healthy False, massive 8, massless 4 (L 2, R 0); 4c multiplier with kinetic term e=1, t1=-1: healthy False, massive 8, massless 4 (L 2, R 0); 4d nu as the multiplier (no nu kinetic term): healthy True, massive 8, massless 2 (L 1, R 0); 4e no decree, nu-tau\u0027 mass 2, t1=1: healthy True, massive 12, massless 2 (L 1, R 0); 4e no decree, nu-tau\u0027 mass 2, t1=-1: healthy False, massive 8, massless 2 (L 1, R 0); 4e no decree, nu-tau\u0027 mass -3, t1=1: healthy True, massive 12, massless 2 (L 1, R 0); 4f no tau\u0027 mass term at all, t1=1: healthy True, massive 8, massless 6 (L 2, R 1). Massless L-type families by sub-case: multiplier 2 (also when the multiplier has a positive kinetic term), nu as the multiplier 1, no decree with a nu-tau\u0027 mass term 1; without any tau\u0027 mass term signed 1, unsigned 3. The multiplier has the quantum numbers of nu and tau; nothing forbids its kinetic term; tunings enforced: 0 of 2."
+    },
+    {
+      "checkId": "M1-residue-criterion-agrees-with-kernel-and-gram-criterion",
+      "passed": true,
+      "detail": "on every analysed helicity block whose roots are all rational and known (E = \u002B-k and the expected massive pair), the residue criterion used here (simple poles, positive semidefinite residues, Sturm-Tarski counts) and the exploration\u0027s criterion (kernel dimension = multiplicity, positive definite Gram) agree: 1052 of 1052 blocks"
+    },
+    {
+      "checkId": "D1-verdict-table",
+      "passed": true,
+      "detail": "massless L-type 16-families: decree on the tuned locus 2; trace-shift index (none / zeta\u002B / zeta- / both) 1 / 2 / 0 / 1; draft-type operator 1; multiplier 2; nu as multiplier 1; no decree 1; compensator readings 0 or unhealthy; no involution. Overall: the two-family content is realisable at free level only by choice (a decree or its equivalent) on a tuned locus; the draft-type operator gives one; no mechanism examined makes two a consequence."
+    }
+  ],
+  "checksPassed": 31,
+  "checksTotal": 31,
+  "tables": {
+    "fourteenDimensionalDecomposition": {
+      "sPlus": "1(L;16) \u002B 1(R;16\u0027)",
+      "sMinus": "1(L;16\u0027) \u002B 1(R;16)",
+      "rep832": "1(L;144\u0027) \u002B 1(L;16) \u002B 1(R;144) \u002B 1(R;16\u0027) \u002B 1(RS_L;16\u0027) \u002B 1(RS_R;16)",
+      "rep832Mirror": "1(L;144) \u002B 1(L;16\u0027) \u002B 1(R;144\u0027) \u002B 1(R;16) \u002B 1(RS_L;16) \u002B 1(RS_R;16\u0027)",
+      "mixedHandednessContent": "1(L;144\u0027) \u002B 1(L;144) \u002B 1(L;16\u0027) \u002B 3(L;16) \u002B 1(R;144\u0027) \u002B 1(R;144) \u002B 3(R;16\u0027) \u002B 1(R;16) \u002B 1(RS_L;16\u0027) \u002B 1(RS_L;16) \u002B 1(RS_R;16\u0027) \u002B 1(RS_R;16)",
+      "netIndexSpinHalf16": 2,
+      "netIndexSpinThreeHalf16": 0,
+      "netIndex144": 0,
+      "spinHalf16IndexByTraceShift": {
+        "noShift": 1,
+        "shiftOnZetaPlus": 2,
+        "shiftOnZetaMinus": 0,
+        "shiftOnBoth": 1
+      }
+    },
+    "massWordsUnderTraceShift": [
+      {
+        "word": "B1 full contraction",
+        "nonZero": true,
+        "invariantUnderShiftOfZetaPlus": false,
+        "invariantUnderShiftOfZetaMinus": false
+      },
+      {
+        "word": "B2 trace-trace (tau-tau\u0027)",
+        "nonZero": true,
+        "invariantUnderShiftOfZetaPlus": false,
+        "invariantUnderShiftOfZetaMinus": false
+      },
+      {
+        "word": "B1(1-P) 832-832\u0027 pairing",
+        "nonZero": true,
+        "invariantUnderShiftOfZetaPlus": true,
+        "invariantUnderShiftOfZetaMinus": true
+      },
+      {
+        "word": "nu-tau\u0027 word nu^T C Gamma.zeta\u002B",
+        "nonZero": true,
+        "invariantUnderShiftOfZetaPlus": false,
+        "invariantUnderShiftOfZetaMinus": true
+      }
+    ],
+    "kineticWordsUnderTraceShift": [
+      {
+        "sector": "zeta\u002B x zeta\u002B",
+        "independentWords": 4,
+        "shiftInvariant": 1,
+        "shiftInvariantCombination": [
+          -49,
+          -7,
+          7,
+          4
+        ],
+        "shiftInvariantForAllCovectors": true,
+        "gaugeTypeInvariant": 1,
+        "gaugeTypeInvariantCombination": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "gaugeTypeInvariantForAllCovectors": true,
+        "invariantUnderBoth": 0
+      },
+      {
+        "sector": "zeta- x zeta-",
+        "independentWords": 4,
+        "shiftInvariant": 1,
+        "shiftInvariantCombination": [
+          -49,
+          -7,
+          7,
+          4
+        ],
+        "shiftInvariantForAllCovectors": true,
+        "gaugeTypeInvariant": 1,
+        "gaugeTypeInvariantCombination": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "gaugeTypeInvariantForAllCovectors": true,
+        "invariantUnderBoth": 0
+      }
+    ],
+    "draftTypeSymbolRanks": [
+      {
+        "matrix": "gauge-type block on zeta-, generic covector",
+        "rank": 832,
+        "exact": true,
+        "note": "exact: rank mod p = 832 (lower bound) and an exactly verified rational kernel of dimension 64 (upper bound)",
+        "explorationValue": 832
+      },
+      {
+        "matrix": "gauge-type block on zeta-, null covector",
+        "rank": 480,
+        "exact": true,
+        "note": "exact: rank mod p = 480 (lower bound) and an exactly verified rational kernel of dimension 416 (upper bound)",
+        "explorationValue": 480
+      },
+      {
+        "matrix": "full symbol on (zeta-, nu\u002B), generic covector",
+        "rank": 960,
+        "exact": true,
+        "note": "exact: full column rank mod p is a lower bound that meets the upper bound",
+        "explorationValue": 960
+      },
+      {
+        "matrix": "full symbol on (zeta-, nu\u002B), base timelike covector",
+        "rank": 960,
+        "exact": true,
+        "note": "exact: full column rank mod p is a lower bound that meets the upper bound",
+        "explorationValue": 960
+      },
+      {
+        "matrix": "full symbol on (zeta-, nu\u002B), null covector",
+        "rank": 512,
+        "exact": true,
+        "note": "exact: rank mod p = 512 (lower bound) and an exactly verified rational kernel of dimension 448 (upper bound)",
+        "explorationValue": 512
+      }
+    ],
+    "involutions": [
+      {
+        "involution": "\u002B X^0 F^0 T^0",
+        "fixedSet": [
+          "nu\u002B",
+          "nu-",
+          "tau",
+          "tau\u0027",
+          "832",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "- X^0 F^0 T^0",
+        "fixedSet": []
+      },
+      {
+        "involution": "\u002B X^0 F^0 T^1",
+        "fixedSet": [
+          "nu\u002B",
+          "nu-",
+          "832",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "- X^0 F^0 T^1",
+        "fixedSet": [
+          "tau",
+          "tau\u0027"
+        ]
+      },
+      {
+        "involution": "\u002B X^0 F^1 T^0",
+        "fixedSet": [
+          "nu\u002B",
+          "nu-"
+        ]
+      },
+      {
+        "involution": "- X^0 F^1 T^0",
+        "fixedSet": [
+          "tau",
+          "tau\u0027",
+          "832",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "\u002B X^0 F^1 T^1",
+        "fixedSet": [
+          "nu\u002B",
+          "nu-",
+          "tau",
+          "tau\u0027"
+        ]
+      },
+      {
+        "involution": "- X^0 F^1 T^1",
+        "fixedSet": [
+          "832",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "\u002B X^1 F^0 T^0",
+        "fixedSet": [
+          "nu\u002B",
+          "tau\u0027",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "- X^1 F^0 T^0",
+        "fixedSet": [
+          "nu-",
+          "tau",
+          "832"
+        ]
+      },
+      {
+        "involution": "\u002B X^1 F^0 T^1",
+        "fixedSet": [
+          "nu\u002B",
+          "tau",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "- X^1 F^0 T^1",
+        "fixedSet": [
+          "nu-",
+          "tau\u0027",
+          "832"
+        ]
+      },
+      {
+        "involution": "\u002B X^1 F^1 T^0",
+        "fixedSet": [
+          "nu\u002B",
+          "tau",
+          "832"
+        ]
+      },
+      {
+        "involution": "- X^1 F^1 T^0",
+        "fixedSet": [
+          "nu-",
+          "tau\u0027",
+          "832\u0027"
+        ]
+      },
+      {
+        "involution": "\u002B X^1 F^1 T^1",
+        "fixedSet": [
+          "nu\u002B",
+          "tau\u0027",
+          "832"
+        ]
+      },
+      {
+        "involution": "- X^1 F^1 T^1",
+        "fixedSet": [
+          "nu-",
+          "tau",
+          "832\u0027"
+        ]
+      }
+    ],
+    "minimalSetWithoutChi": [
+      {
+        "bLambda": 1,
+        "alphaR": "-3/2",
+        "healthy": false,
+        "massive": 8,
+        "massless": 2,
+        "other": 0,
+        "failure": "1/2:negative-norm|-1/2:negative-norm",
+        "masslessGramInertia": "(0, 1, 0)"
+      },
+      {
+        "bLambda": 1,
+        "alphaR": "-1",
+        "healthy": false,
+        "massive": 8,
+        "massless": 2,
+        "other": 4,
+        "failure": "1/2:complex-roots|-1/2:complex-roots",
+        "masslessGramInertia": "(0, 1, 0)"
+      },
+      {
+        "bLambda": 1,
+        "alphaR": "1/2",
+        "healthy": false,
+        "massive": 12,
+        "massless": 2,
+        "other": 0,
+        "failure": "1/2:negative-norm|-1/2:negative-norm",
+        "masslessGramInertia": "(1, 0, 0)"
+      },
+      {
+        "bLambda": 1,
+        "alphaR": "2",
+        "healthy": false,
+        "massive": 12,
+        "massless": 2,
+        "other": 0,
+        "failure": "1/2:negative-norm|-1/2:negative-norm",
+        "masslessGramInertia": "(1, 0, 0)"
+      },
+      {
+        "bLambda": 1,
+        "alphaR": "-3",
+        "healthy": false,
+        "massive": 12,
+        "massless": 2,
+        "other": 0,
+        "failure": "1/2:negative-norm|-1/2:negative-norm",
+        "masslessGramInertia": "(0, 1, 0)"
+      },
+      {
+        "bLambda": 1,
+        "alphaR": "0",
+        "healthy": false,
+        "massive": 8,
+        "massless": 6,
+        "other": 0,
+        "failure": "1/2:non-diagonalisable|-1/2:non-diagonalisable",
+        "masslessGramInertia": "(0, 0, 1)"
+      },
+      {
+        "bLambda": 0,
+        "alphaR": "1",
+        "healthy": false,
+        "massive": 12,
+        "massless": 2,
+        "other": 0,
+        "failure": "1/2:negative-norm|-1/2:negative-norm",
+        "masslessGramInertia": "(1, 0, 0)"
+      },
+      {
+        "bLambda": 0,
+        "alphaR": "0",
+        "healthy": false,
+        "massive": 12,
+        "massless": 0,
+        "other": 0,
+        "failure": "1/2:negative-norm|-1/2:negative-norm",
+        "masslessGramInertia": "(0, 0, 0)"
+      }
+    ],
+    "locusSample": [
+      {
+        "stratum": "generic",
+        "masslessKineticSign": 1,
+        "sampledLocusPoints": 28,
+        "meetingTarget": 28,
+        "examples": [
+          "generic: alpha_R=7/12 alpha_L=-3/2 b2=0 mu=3 m=3/2\u002B-3/2i: healthy=True regular=True massive=8 massless=2 other=0 comps=18",
+          "generic: alpha_R=-3/2 alpha_L=7/12 b2=0 mu=3 m=3/2\u002B-3/2i: healthy=True regular=True massive=8 massless=2 other=0 comps=18",
+          "generic: alpha_R=-28/27 alpha_L=-3/2 b2=0 mu=-3/2 m=2\u002B0i: healthy=True regular=True massive=8 massless=2 other=0 comps=18"
+        ]
+      },
+      {
+        "stratum": "b_R=0",
+        "masslessKineticSign": 1,
+        "sampledLocusPoints": 12,
+        "meetingTarget": 12,
+        "examples": [
+          "b_R=0: alpha_R=37/6 alpha_L=-3/2 b2=0 mu=-1/2 m=-3\u002B1/2i: healthy=True regular=True massive=8 massless=2 other=0 comps=18",
+          "b_R=0: alpha_R=8/3 alpha_L=-3/2 b2=0 mu=1/2 m=-2\u002B0i: healthy=True regular=True massive=8 massless=2 other=0 comps=18",
+          "b_R=0: alpha_R=101/6 alpha_L=-3/2 b2=0 mu=1/2 m=5\u002B1/2i: healthy=True regular=True massive=8 massless=2 other=0 comps=18"
+        ]
+      },
+      {
+        "stratum": "b_L=0",
+        "masslessKineticSign": 1,
+        "sampledLocusPoints": 12,
+        "meetingTarget": 12,
+        "examples": [
+          "b_L=0: alpha_R=-3/2 alpha_L=8/15 b2=0 mu=-5/2 m=4\u002B2i: healthy=True regular=True massive=8 massless=2 other=0 comps=18",
+          "b_L=0: alpha_R=-3/2 alpha_L=32/75 b2=0 mu=5/2 m=-4\u002B0i: healthy=True regular=True massive=8 massless=2 other=0 comps=18",
+          "b_L=0: alpha_R=-3/2 alpha_L=41/75 b2=0 mu=-5/2 m=-9/2\u002B1/2i: healthy=True regular=True massive=8 massless=2 other=0 comps=18"
+        ]
+      },
+      {
+        "stratum": "alpha2=-1",
+        "masslessKineticSign": -1,
+        "sampledLocusPoints": 16,
+        "meetingTarget": 0,
+        "examples": [
+          "alpha2=-1: alpha_R=202/75 alpha_L=-3/2 b2=0 mu=-5/2 m=-5\u002B1i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]",
+          "alpha2=-1: alpha_R=-3/2 alpha_L=202/75 b2=0 mu=-5/2 m=-5\u002B1i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]",
+          "alpha2=-1: alpha_R=7/6 alpha_L=-3/2 b2=0 mu=1 m=1\u002B0i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]"
+        ]
+      },
+      {
+        "stratum": "b_R=0,alpha2=-1",
+        "masslessKineticSign": -1,
+        "sampledLocusPoints": 8,
+        "meetingTarget": 0,
+        "examples": [
+          "b_R=0,alpha2=-1: alpha_R=25/24 alpha_L=-3/2 b2=0 mu=-1 m=-2\u002B-3/2i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]",
+          "b_R=0,alpha2=-1: alpha_R=25/24 alpha_L=-3/2 b2=0 mu=1 m=-5/2\u002B0i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]",
+          "b_R=0,alpha2=-1: alpha_R=5/6 alpha_L=-3/2 b2=0 mu=1 m=2\u002B-1i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]"
+        ]
+      },
+      {
+        "stratum": "b_L=0,alpha2=-1",
+        "masslessKineticSign": -1,
+        "sampledLocusPoints": 8,
+        "meetingTarget": 0,
+        "examples": [
+          "b_L=0,alpha2=-1: alpha_R=-3/2 alpha_L=53/54 b2=0 mu=-3/2 m=7/2\u002B1i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]",
+          "b_L=0,alpha2=-1: alpha_R=-3/2 alpha_L=27/32 b2=0 mu=2 m=-9/2\u002B0i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]",
+          "b_L=0,alpha2=-1: alpha_R=-3/2 alpha_L=5/24 b2=0 mu=2 m=-1\u002B2i: healthy=False regular=True massive=8 massless=2 other=0 comps=18 [1/2:negative-norm|-1/2:negative-norm]"
+        ]
+      }
+    ],
+    "transversalPerturbations": [
+      {
+        "perturbation": "unperturbed",
+        "healthy": true,
+        "massive": 8,
+        "massless": 4,
+        "other": 0,
+        "target": true,
+        "explorationTarget": true,
+        "failure": ""
+      },
+      {
+        "perturbation": "coupling of tau to p.psihat^R added",
+        "healthy": false,
+        "massive": 12,
+        "massless": 4,
+        "other": 0,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:negative-norm|-1/2:negative-norm"
+      },
+      {
+        "perturbation": "coupling of nu to p.psihat^R added",
+        "healthy": false,
+        "massive": 8,
+        "massless": 4,
+        "other": 4,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:complex-roots|-1/2:complex-roots"
+      },
+      {
+        "perturbation": "sigma-sigma kinetic entry off the R hypersurface",
+        "healthy": false,
+        "massive": 8,
+        "massless": 4,
+        "other": 4,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:complex-roots|-1/2:complex-roots"
+      },
+      {
+        "perturbation": "L hypersurface off",
+        "healthy": false,
+        "massive": 8,
+        "massless": 4,
+        "other": 4,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:complex-roots|-1/2:complex-roots"
+      },
+      {
+        "perturbation": "hat mass rescaled (real mass tuning off)",
+        "healthy": false,
+        "massive": 12,
+        "massless": 4,
+        "other": 0,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:negative-norm|-1/2:negative-norm"
+      },
+      {
+        "perturbation": "trace mass phase off (m -\u003E (1 \u002B i/3) m)",
+        "healthy": false,
+        "massive": 12,
+        "massless": 4,
+        "other": 0,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:negative-norm|-1/2:negative-norm"
+      },
+      {
+        "perturbation": "kinetic sign of tau flipped",
+        "healthy": false,
+        "massive": 8,
+        "massless": 4,
+        "other": 4,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:tachyonic,negative-norm|-1/2:tachyonic,negative-norm"
+      },
+      {
+        "perturbation": "a_R sign flipped",
+        "healthy": false,
+        "massive": 0,
+        "massless": 4,
+        "other": 12,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "3/2:complex-roots|1/2:complex-roots|-1/2:complex-roots|-3/2:complex-roots"
+      },
+      {
+        "perturbation": "tau-sigma kinetic mixing added, sigma-sigma entry not compensated",
+        "healthy": false,
+        "massive": 12,
+        "massless": 4,
+        "other": 0,
+        "target": false,
+        "explorationTarget": false,
+        "failure": "1/2:negative-norm|-1/2:negative-norm"
+      },
+      {
+        "perturbation": "tau-sigma mixing added and sigma-sigma entry compensated (Schur complement -3/8)",
+        "healthy": true,
+        "massive": 8,
+        "massless": 4,
+        "other": 0,
+        "target": true,
+        "explorationTarget": true,
+        "failure": ""
+      }
+    ],
+    "traceShiftFamilyScan": [
+      {
+        "set": "grid, nu decoupled",
+        "points": 81,
+        "healthy": 0,
+        "masslessPairPositive": 53,
+        "failureModesHelicityHalf": {
+          "negative-norm": 68,
+          "tachyonic,negative-norm": 9,
+          "complex-roots": 4
+        }
+      },
+      {
+        "set": "random real, nu coupled",
+        "points": 40,
+        "healthy": 0,
+        "masslessPairPositive": 10,
+        "failureModesHelicityHalf": {
+          "negative-norm": 32,
+          "tachyonic,negative-norm": 4,
+          "complex-roots": 4
+        }
+      },
+      {
+        "set": "real, A\u003E0 and B\u003E0, nu decoupled",
+        "points": 160,
+        "healthy": 0,
+        "masslessPairPositive": 160,
+        "failureModesHelicityHalf": {
+          "negative-norm": 160
+        }
+      },
+      {
+        "set": "complex c2, nu decoupled",
+        "points": 40,
+        "healthy": 0,
+        "masslessPairPositive": 29,
+        "failureModesHelicityHalf": {
+          "negative-norm": 29,
+          "tachyonic,negative-norm": 7,
+          "complex-roots": 4
+        }
+      },
+      {
+        "set": "complex c2, complex nu couplings",
+        "points": 40,
+        "healthy": 0,
+        "masslessPairPositive": 17,
+        "failureModesHelicityHalf": {
+          "negative-norm": 25,
+          "tachyonic,negative-norm": 10,
+          "complex-roots": 5
+        }
+      }
+    ],
+    "draftTypeOperatorFourDimensional": {
+      "bothHandednessesWithInvariantMass": [
+        {
+          "m1": 4,
+          "m2": -4,
+          "rankDeficiency": 0,
+          "healthy": true,
+          "massive": 12,
+          "massless": 0,
+          "other": 0,
+          "failure": ""
+        },
+        {
+          "m1": -4,
+          "m2": 4,
+          "rankDeficiency": 0,
+          "healthy": true,
+          "massive": 12,
+          "massless": 0,
+          "other": 0,
+          "failure": ""
+        },
+        {
+          "m1": 4,
+          "m2": 0,
+          "rankDeficiency": 0,
+          "healthy": false,
+          "massive": 16,
+          "massless": 0,
+          "other": 0,
+          "failure": "1/2:negative-norm|-1/2:negative-norm"
+        },
+        {
+          "m1": 4,
+          "m2": 4,
+          "rankDeficiency": 0,
+          "healthy": false,
+          "massive": 16,
+          "massless": 0,
+          "other": 0,
+          "failure": "1/2:negative-norm|-1/2:negative-norm"
+        },
+        {
+          "m1": 4,
+          "m2": -2,
+          "rankDeficiency": 0,
+          "healthy": false,
+          "massive": 16,
+          "massless": 0,
+          "other": 0,
+          "failure": "1/2:negative-norm|-1/2:negative-norm"
+        }
+      ],
+      "withDraftNuCoupling": [
+        {
+          "m1": 4,
+          "cNu": "1",
+          "healthy": false,
+          "massive": 12,
+          "massless": 6,
+          "failure": "1/2:non-diagonalisable|-1/2:non-diagonalisable"
+        },
+        {
+          "m1": -4,
+          "cNu": "1",
+          "healthy": false,
+          "massive": 12,
+          "massless": 6,
+          "failure": "1/2:non-diagonalisable|-1/2:non-diagonalisable"
+        },
+        {
+          "m1": 4,
+          "cNu": "1/3",
+          "healthy": false,
+          "massive": 12,
+          "massless": 6,
+          "failure": "1/2:non-diagonalisable|-1/2:non-diagonalisable"
+        }
+      ],
+      "withNuKineticTerm": [
+        {
+          "m1": 4,
+          "cNu": 0,
+          "healthy": true,
+          "massive": 12,
+          "massless": 2,
+          "lType": 1,
+          "rType": 0,
+          "failure": ""
+        },
+        {
+          "m1": -4,
+          "cNu": 0,
+          "healthy": true,
+          "massive": 12,
+          "massless": 2,
+          "lType": 1,
+          "rType": 0,
+          "failure": ""
+        },
+        {
+          "m1": 4,
+          "cNu": 1,
+          "healthy": false,
+          "massive": 16,
+          "massless": 2,
+          "lType": 1,
+          "rType": 0,
+          "failure": "1/2:negative-norm|-1/2:negative-norm"
+        },
+        {
+          "m1": -4,
+          "cNu": 1,
+          "healthy": false,
+          "massive": 16,
+          "massless": 2,
+          "lType": 1,
+          "rType": 0,
+          "failure": "1/2:negative-norm|-1/2:negative-norm"
+        }
+      ]
+    },
+    "multiplierCases": [
+      {
+        "case": "reference: decree tau\u0027 = 0",
+        "healthy": true,
+        "massive": 8,
+        "massless": 4,
+        "other": 0,
+        "components": 20,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4a multiplier, no other tau\u0027 words",
+        "healthy": true,
+        "massive": 8,
+        "massless": 4,
+        "other": 0,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4b multiplier plus tau\u0027 kinetic words and nu-tau\u0027, tau-tau\u0027 mass terms",
+        "healthy": true,
+        "massive": 8,
+        "massless": 4,
+        "other": 0,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4c multiplier with kinetic term e=1, t1=1",
+        "healthy": true,
+        "massive": 12,
+        "massless": 4,
+        "other": 0,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4c multiplier with kinetic term e=1, t1=0",
+        "healthy": true,
+        "massive": 8,
+        "massless": 4,
+        "other": 0,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4c multiplier with kinetic term e=1/10, t1=1",
+        "healthy": true,
+        "massive": 12,
+        "massless": 4,
+        "other": 0,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4c multiplier with kinetic term e=-1, t1=1",
+        "healthy": false,
+        "massive": 8,
+        "massless": 4,
+        "other": 4,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": "1/2:tachyonic,negative-norm|-1/2:tachyonic,negative-norm"
+      },
+      {
+        "case": "4c multiplier with kinetic term e=1, t1=-1",
+        "healthy": false,
+        "massive": 8,
+        "massless": 4,
+        "other": 4,
+        "components": 24,
+        "masslessLType": 2,
+        "masslessRType": 0,
+        "failure": "1/2:tachyonic,negative-norm|-1/2:tachyonic,negative-norm"
+      },
+      {
+        "case": "4d nu as the multiplier (no nu kinetic term)",
+        "healthy": true,
+        "massive": 8,
+        "massless": 2,
+        "other": 0,
+        "components": 22,
+        "masslessLType": 1,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4e no decree, nu-tau\u0027 mass 2, t1=1",
+        "healthy": true,
+        "massive": 12,
+        "massless": 2,
+        "other": 0,
+        "components": 22,
+        "masslessLType": 1,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4e no decree, nu-tau\u0027 mass 2, t1=-1",
+        "healthy": false,
+        "massive": 8,
+        "massless": 2,
+        "other": 4,
+        "components": 22,
+        "masslessLType": 1,
+        "masslessRType": 0,
+        "failure": "1/2:tachyonic,negative-norm|-1/2:tachyonic,negative-norm"
+      },
+      {
+        "case": "4e no decree, nu-tau\u0027 mass -3, t1=1",
+        "healthy": true,
+        "massive": 12,
+        "massless": 2,
+        "other": 0,
+        "components": 22,
+        "masslessLType": 1,
+        "masslessRType": 0,
+        "failure": ""
+      },
+      {
+        "case": "4f no tau\u0027 mass term at all, t1=1",
+        "healthy": true,
+        "massive": 8,
+        "massless": 6,
+        "other": 0,
+        "components": 22,
+        "masslessLType": 2,
+        "masslessRType": 1,
+        "failure": ""
+      }
+    ],
+    "verdict": [
+      {
+        "mechanism": "decree (x664): trace of zeta\u002B removed by hand, tuned locus",
+        "masslessFamilies": 2,
+        "healthy": "yes, on a real codimension-2 locus (sampled)",
+        "protected": "no",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "removal of tau\u0027; gauge-type hypersurface of one chiral sector; one real mass tuning"
+      },
+      {
+        "mechanism": "C1 trace-shift symmetry on zeta\u002B",
+        "masslessFamilies": 2,
+        "healthy": "same family as the decree",
+        "protected": "masslessness of nu and tau yes (mass words 3 -\u003E 1); the handedness of the shift no",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "which one-form field is shifted (index 1 / 2 / 0 / 1 for none / zeta\u002B / zeta- / both); both tunings"
+      },
+      {
+        "mechanism": "C1 with 14D-covariant kinetic words",
+        "masslessFamilies": "2 massless roots but no healthy member",
+        "healthy": "no: 0 of 361 sampled",
+        "protected": "mass tuning automatic",
+        "tuningsEnforcedOfTwo": "1 (mass), at the price of health",
+        "handMade": "nothing left to choose that restores health in the sample"
+      },
+      {
+        "mechanism": "C2 compensator (A) nu compensates zeta\u002B",
+        "masslessFamilies": 0,
+        "healthy": "no (negative norm in unitary gauge)",
+        "protected": "n/a",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "n/a"
+      },
+      {
+        "mechanism": "C2 compensator (B) tau\u0027 compensates zeta-",
+        "masslessFamilies": "2 massless roots, trace mode Gram -39/25",
+        "healthy": "no (negative norm)",
+        "protected": "nu-tau\u0027, tau-tau\u0027 masses forbidden",
+        "tuningsEnforcedOfTwo": 1,
+        "handMade": "n/a (fails)"
+      },
+      {
+        "mechanism": "C2 compensator (C) mirror",
+        "masslessFamilies": 0,
+        "healthy": "no",
+        "protected": "n/a",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "n/a"
+      },
+      {
+        "mechanism": "C3 draft-type operator (healthy reading)",
+        "masslessFamilies": 1,
+        "healthy": "yes",
+        "protected": "tau and tau\u0027 auxiliary, no trace part projected out",
+        "tuningsEnforcedOfTwo": "n/a (m2 = -m1 needed)",
+        "handMade": "nu kinetic term; relative mass m2 = -m1"
+      },
+      {
+        "mechanism": "C4 multiplier for tau\u0027",
+        "masslessFamilies": 2,
+        "healthy": "yes (restated decree)",
+        "protected": "no (multiplier kinetic term allowed)",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "the multiplier itself; both tunings"
+      },
+      {
+        "mechanism": "C4 nu as the multiplier",
+        "masslessFamilies": 1,
+        "healthy": "yes",
+        "protected": "no",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "absence of the nu kinetic term"
+      },
+      {
+        "mechanism": "C4 no decree, nu-tau\u0027 mass term",
+        "masslessFamilies": 1,
+        "healthy": "yes for positive tau\u0027 kinetic sign",
+        "protected": "no",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "both tunings"
+      },
+      {
+        "mechanism": "C5 involution",
+        "masslessFamilies": "n/a",
+        "healthy": "n/a",
+        "protected": "none of 16 fixes the kept content",
+        "tuningsEnforcedOfTwo": 0,
+        "handMade": "everything"
+      }
+    ],
+    "disagreementsWithExploration": [],
+    "explorationRecordNotes": [
+      "x664 b3.out labels a run \u0027kap=7/3\u0027 with m = (-2, 4/5, 0). Exact computation here: kap = 7/3 gives m = (-7/3, 14/15, 0); m = (-2, 4/5, 0) is kap = 2 (True). The exploration script converts kap with an integer truncation, so its \u0027kap=7/3\u0027 run was a kap = 2 run. Both values (and kap = -1) meet the target here; the conclusion is unchanged.",
+      "Counting convention: \u0027other\u0027 here counts non-real or tachyonic ROOTS with multiplicity; the exploration counted irreducible FACTORS (so e.g. its \u0027other=2\u0027 appears here as \u0027other=4\u0027). Healthy / unhealthy outcomes are unaffected.",
+      "Sample points of the scans and locus samples are this program\u0027s own (deterministic generator); only the outcomes (all healthy / none healthy) are compared with the exploration, not the per-point lists. Exploration: 257 of 361 scan points with a positive massless pair; here: 269 of 361."
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 4.7
+}

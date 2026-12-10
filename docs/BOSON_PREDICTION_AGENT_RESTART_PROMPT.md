@@ -82,7 +82,12 @@ indefinite fermion time form is NOT specific to one handedness; it is the
 standing positive-reference problem and affects the draft's own content
 equally. Requiring the draft-type action cross-coupling selects opposite
 handedness, i.e. net index of magnitude 3 (sum counting). See the addendum.
-NEXT FREE PHASE NUMBER: 664. Phase663 done 2026-12-10: the charged
+NEXT FREE PHASE NUMBER: 665. Phase664 done 2026-12-10: with chirality
+confined to spin-half fields the content is consistent at free level, but two
+families arise only by choice on a tuned locus, the draft-type operator gives
+one, and no mechanism examined forces two. The forced two-plus-one reading of
+Phase662 is withdrawn. See the journal entry "Mixed handedness: Phase664".
+Phase663 done 2026-12-10: the charged
 helicity-three-halves multiplet has no consistent massless phase within the
 content; it can only be gapped where the 16 is self-conjugate, absorbing one
 family-equivalent and removing chiral protection. The single-handedness

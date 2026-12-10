@@ -1,0 +1,42 @@
+x664 predictions, written BEFORE any code was run (2026-12-10).
+OUR construction; free level; no statement about nature; no measured values.
+
+HEALTH CRITERIA (fixed now, per helicity block of the Hermitian pencil K(E)=E*A-H at fixed k>0):
+ H1 pencil regular (det not identically 0) [a singular pencil = gauge direction; counted as FAIL for the
+    massive problem unless explicitly the massless control];
+ H2 every finite root E real with E^2-k^2 = m^2 >= 0;
+ H3 every root semisimple (dim ker K(E0) = multiplicity);
+ H4 A positive definite on every root space (sign convention calibrated ONCE on a free Weyl field with
+    +phibar pslash phi, and on the helicity-3/2 block of the control);
+ H5 (content) the root set is exactly: massive spin-3/2 (hel +-3/2,+-1/2, both energy signs, mass M>0)
+    plus the stated number of massless L-type Weyl roots; no other root.
+ "Solution" of B3 = member passing H1-H4 whose content is spin-3/2 at M>0 (Dirac, 16-labelled) plus
+ exactly two massless L spin-1/2 (nu and one more), nothing else.
+
+PREDICTIONS
+A1 P_trace = (1/14) Gamma_a Gamma^b (acting (P psi)_a = Gamma_a Gamma^b psi_b /14); idempotent; rank 64; complement 832;
+   832 irreducible (Weyl dimension formula for w1+w_spinor gives 832).  [confident]
+A2 Invariant bilinears on (L1xS-) x (L1xS+): exactly 2 (eta_ab C and C Gamma_a Gamma_b type). Restricted to
+   traceless x traceless: 1, non-degenerate (rank 832). trace x trace: 1 (NOT zero - it is the second invariant;
+   it is absent in the proposal only because the S- trace of zeta+ is removed by hand). trace x traceless: 0.
+   Self-pairings on (L1xS-)x(L1xS-), incl. 832x832 and S+xS+: 0 (weight argument).  Also nu(S+) x trace(zeta+)(S-)
+   is an allowed invariant pairing, so nu is protected only if the trace of zeta+ is absent. [confident]
+A3 Net signed 16 index: spin-1/2 = +2, spin-3/2 = 0, 144 = 0. [confident]
+B1 Standard massive vector-spinor: healthy; hel +-3/2 and +-1/2 roots only at E=+-sqrt(k^2+M^2); both gamma-traces
+   and divergence vanish on shell; M->0 has gauge null direction p_mu eps. [confident]
+B2 Map: 14D trace tau = base gamma-trace lambda + internal trace chi (weights 4:10 in the embedding Gamma_a eps);
+   the 832 contains the other combination; 14D-invariant mass on 832x832' with Gamma.zeta+=0 becomes, in base
+   variables, psibar^L_mu psi^R^mu minus a (lambda'-bar chi) term, no mass for tau or nu. The minimal analysis
+   WITHOUT chi cannot represent it (then tau=lambda is the unique 4D trace and the standard mass term needs it). [confident]
+B3 Solution set NON-EMPTY (a family). Every solution is equivalent, by algebraic field redefinitions inside the
+   family, to: standard massive vector-spinor (whose auxiliary spin-1/2 is the 832-type L combination paired with
+   lambda') + two decoupled free L Weyl fields (tau, nu). Conditions: two gauge-hypersurface-type conditions
+   (R and L kinetic), a complex mass tuning, and vanishing of the coupling of the massless combinations to
+   p.psihat. So codimension > 0, tuned, not protected by a symmetry at this level. [70%]
+   Sub-prediction: with a non-zero coupling of a massless Weyl combination to p.psihat^R (b2 != 0) no healthy
+   member with the required content exists. [65%]
+   Sub-prediction: in the MINIMAL field set without chi (tau = base gamma-trace) the solution set is EMPTY. [75%]
+B4 Gamma-traceless-constrained (14D sense) massive vector-like sector + two 0-form chiral spinors: healthy; it is
+   the SAME free theory as the B3 solutions (field renaming). [confident]
+C  Integers: chiral spin-1/2 16-families 2; one massive Dirac vector-spinor in the 16; one massive Dirac 144-type
+   spin-1/2; nothing massless with helicity 3/2. Net 144 index 0.

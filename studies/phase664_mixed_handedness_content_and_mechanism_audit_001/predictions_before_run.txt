@@ -1,0 +1,59 @@
+phase664 predictions, written BEFORE the C# program was built or run (2026-12-10).
+OUR construction; free level; base dependence only; not the author's theory; no statement about
+nature; no measured values; no prediction of any observable.
+
+This study is an exact PORT (C#, rationals / Gaussian rationals / exact ranks) of two exploratory
+Python computations whose own pre-run predictions are preserved verbatim next to this file
+(predictions_before_run_x664.txt, predictions_before_run_x665.txt). My prediction is simply that the
+port REPRODUCES the exploration's recorded results. If any item below is not reproduced, that is to
+be reported as a DISAGREEMENT, not reconciled.
+
+Health criteria (fixed now; equivalent residue form of the exploration's H1-H4): per helicity block of
+the Hermitian pencil K(E) = E*A - H at fixed k > 0:
+  R1 regular (determinant not identically zero);
+  R2 every root of the determinant real;
+  R3 no root with E^2 < k^2;
+  R4 the inverse pencil has only simple poles (adjugate divisible by det / squarefree(det));
+  R5 every residue of the inverse pencil is positive semidefinite (then its rank equals the
+     multiplicity). Tested without root finding, by exact Sturm-Tarski sign counts.
+ Wherever all roots are rational I also run the exploration's kernel-and-Gram test and expect the two
+ methods to agree on every such block.
+
+Expected to reproduce:
+ A  (14D, explicit Cl(7,7) matrices) Lambda^1 x S- = S+ + 832 through the equivariant idempotent
+    (rank 64, complement 832); invariant bilinears on (Lambda^1 x S-) x (Lambda^1 x S+): exactly 2;
+    traceless x traceless 1 and non-degenerate (rank 832); trace x traceless 0; trace x trace 1;
+    self-pairings of Lambda^1 x S-: 0; nu (S+) pairs with the trace of zeta+; net indices of
+    {nu+, tau, 832, 832'}: spin-1/2 16: +2, spin-3/2 16: 0, 144: 0. Base/internal trace embedding 4:10.
+ B  (4D, x664) control vector-spinor healthy with spin-3/2 poles only; minimal set without chi:
+    helicity-1/2 determinant proportional to (E+k)(u-mu^2)(-(2 alpha_R+3) u + 8 alpha_R mu^2),
+    u = E^2-k^2, and on alpha_R = -3/2 the massless trace mode has NEGATIVE residue: healthy set
+    empty; with chi: determinant proportional to (E+k)(u-mu^2)(c u^2 - d u + e),
+    c = (2 alpha_L+3)(2 alpha_R+3+3 alpha_R b2^2), d = 16 alpha_L alpha_R mu^2 + 24 mu x
+    + (4+6 b2^2)(x^2+y^2), e = 16 mu^2 (x^2+y^2); necessity c = d = 0 (real codimension 2); every
+    sampled point of that locus (positive massless kinetic sign) healthy with the target content,
+    none with the massless kinetic sign flipped, none among generic members; the natural
+    14D-contracted kinetic term not healthy.
+ C1 trace-shift: invariant mass words 3 -> 1; kinetic words on zeta+ 4 -> 1; none invariant under the
+    shift and the gauge-type map together; 0 of 2 tunings enforced; 14D-covariant family:
+    helicity-1/2 determinant proportional to (E+k)^2 (u-mu^2)^2 (-A u + B mu^2),
+    A = 39 c2^2 - 6 c2 + 36 c4 + 3, B = 7 c2 + 49 c4 + 3; massless trace-mode Gram B/25 (unit chi
+    normalisation); no healthy member in an exact scan of 361 points.
+ C2 compensator readings fail: (B) Gram -39/25 on the trace mode; (A) gauge rank 2, nu removed,
+    0 families, unhealthy in unitary gauge; (C) mirror, signed count 0, unhealthy.
+ C3 draft-type operator: only the gauge-map-type contraction (1,-1) has the complex property; it
+    projects out neither trace part; symbol ranks 960 (generic and base-timelike covector) and 512
+    (null covector); gauge-type block alone 832 and 480; the healthy reading has ONE massless family.
+ C4 multiplier: counts 2 (multiplier, also with its own kinetic term) / 1 (nu as multiplier) /
+    1 (no decree, nu-tau' mass term); signed 1, unsigned 3 without any tau' mass term.
+ C5 none of the 16 signed products of the three gradings fixes the kept content.
+ D  overall: two-family content realisable at free level only by choice on a tuned locus; the
+    draft-type operator gives one; no mechanism examined makes two a consequence.
+
+Least sure before running: (i) whether my explicit helicity basis and null-vector normalisation give
+the same numerical constants (overall determinant constants are basis dependent; signs and the
+unit-chi Gram values should not be); (ii) whether exact rank certificates (rank mod p as lower bound
+plus an exactly verified rational kernel as upper bound) succeed for the null-covector ranks 512 and
+480, or have to be reported as "rank mod p"; (iii) counts in my own scans will differ in detail from
+the exploration's (different sample points); only the zero-healthy / all-healthy outcomes are
+expected to reproduce.

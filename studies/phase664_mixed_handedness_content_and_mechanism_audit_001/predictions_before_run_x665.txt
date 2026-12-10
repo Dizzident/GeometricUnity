@@ -1,0 +1,33 @@
+x665 predictions, written BEFORE any computation (2026-12-10). OUR construction, free level. No statement about nature.
+
+Health criteria (fixed now): every pole real with mass^2 >= 0; positive residue (kernel Gram of dK/dE positive definite)
+on every physical mode; no non-diagonalisable multiple root (kernel dim = multiplicity); no massless charged helicity-3/2
+state (in particular no surviving derivative gauge symmetry on a charged vector-spinor without a mass). A pencil that is
+identically singular is "gauge": analysed in a gauge-fixed (unitary) form, and counted unhealthy if a massless helicity-3/2 remains.
+Convention inherited from x664 (assumption, not verified here): 4D Dirac-bar with uniform sign bar(Gamma_a e) = bar(e) Gamma_a
+for base and internal gammas; internal 16 treated as a label.
+
+P1 (C1 i)  Mass words on the content with full zeta+: 3 (832-832', nu-tau', tau-tau'); trace-shift invariant: 1 (832-832').
+           Kinetic bilinear words zeta+ x zeta+: 4 -> 1.  nu+ has NO kinetic word with zeta+ at all (chirality), 2 with zeta-.
+P2 (C1 ii) An algebraic local shift symmetry is the same thing as omitting the field: x664's 20-parameter family is already
+           the invariant family; the symmetry enforces 0 of the 2 tuning conditions. The unique 14D shift-invariant zeta+
+           kinetic word reduces to (a,b,alpha)=(-1,-1/2,9/40), i.e. alpha_L = 9/10 in normal form, NOT -3/2: it misses the
+           L gauge-type hypersurface; health then needs the R branch plus the mass tuning (still codimension 2).
+P3 (C1 iii) One-handed action is consistent with the 832-832' pairing. Massless chiral count = (#S+ type) - (#S- type)
+           spin-1/2: no shift 1; shift on zeta+ 2; shift on zeta- 0; both 1.
+P4 (C2)    Stueckelberg rewriting is always available, so by itself it constrains nothing. With nu the compensator of
+           d(eps+) on zeta+: nu is eaten. With tau' the compensator of d(eps-) on zeta- AND a first-order requirement:
+           zeta- kinetic must be Rarita-Schwinger type (this is the R gauge-type hypersurface: 1 of 2 conditions).
+           Guess (50%): the remaining real mass tuning is NOT automatic.
+P5 (C3)    Draft operator (9.16)/(9.18) at symbol level = rolled-up complex d, (Clifford contraction of d), d*. The complex
+           property forces the Rarita-Schwinger contraction. It contains trace and traceless parts of zeta together (no
+           projection). It couples nu+ only to zeta- and nu- only to zeta+. With nu+ alone, zeta+ keeps its gauge kernel
+           (massless helicity 3/2: unhealthy as content); the nu+/zeta- pair has non-diagonalisable massless roots.
+           It does not single out removal of tau'.
+P6 (C4)    A multiplier mu (S+) enforces tau'=0 and stays non-propagating only if it has no kinetic term, which no symmetry
+           guarantees (mu has the quantum numbers of nu and tau). Massless count 2 either way (3 S+ type + mu minus tau').
+           nu as the multiplier: 1.
+P7 (C5)    No product of the three gradings (form parity, chirality, trace/traceless) has the kept content as its fixed set
+           (needs both 832 and 832' but must separate nu+ from nu-). Kept content = complement of the S- isotypic part.
+Verdict guess: no candidate makes "two" a consequence; the count is an index of the chosen content.
+Thu 10 Dec 2026 01:02:49 PM EST
