@@ -555,6 +555,8 @@ dotnet run --no-build -c Release --project studies/phase655_soldered_displaced_b
 dotnet run --no-build -c Release --project studies/phase656_chiral_background_fermion_spectrum_audit_001/Phase656ChiralBackgroundFermionSpectrumAudit.csproj
 # Phase657 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase657_fibre_dependent_chirality_route_audit_001/Phase657FibreDependentChiralityRouteAudit.csproj
+# Phase658 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase658_soldered_observer_field_induced_coefficient_audit_001/Phase658SolderedObserverFieldInducedCoefficientAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

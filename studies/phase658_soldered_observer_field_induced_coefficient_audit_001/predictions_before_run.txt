@@ -1,0 +1,54 @@
+Phase658 - predictions and health criteria written BEFORE any program of this study was compiled or run.
+(Derived by hand or recalled as marked; the program then tests each one. No measured values; nothing here is a
+statement about nature. Signature (+,-,-,-), u.u = +1, g_E = 2 u(x)u - g, R_u = 2 u u^flat - 1.)
+
+HEALTH CRITERIA (fixed now, not to be changed after the run)
+ H1  every propagation speed squared s_2, s_1, s_0 is defined, real and > 0 (s = 0 or an undefined speed is
+     recorded as "degenerate", not healthy);
+ H2  every mass shell has positive kinetic sign: the number of positive eigenvalues of the gauge-fixed quadratic
+     form of its helicity sector increases by one as omega crosses the shell upwards (exact rational brackets
+     on both sides of the shell; no square root is ever evaluated);
+ H3  healthy = H1 and H2 for all five modes. Speeds squared above 1 (outside the null cone of g) are recorded
+     separately and are NOT counted as unhealthy.
+ Action convention (E = Einstein coefficient): L/E = -R - c1 K1 - c2 K2 - c3 K3 - c4 K4 + multiplier (u.u - 1),
+     K1 = D_a u_b D^a u^b, K2 = (D.u)^2, K3 = D_a u_b D^b u^a, K4 = (u.D u_a)(u.D u^a).
+
+P1  Inertia of G_lambda(h, theta_u k) on Sym^2 T*X (theta_u induced by R_u): (10,0) for lambda < 1/4,
+    (9,0,1) at lambda = 1/4, (9,1) for lambda > 1/4. So on the draft's (6,4) branch (lambda > 1/4) the observer
+    field ALONE does not give a positive fibre form: the trace direction is Lorentz invariant and no
+    u-induced involution can flip it. With the extra u-independent trace reflection, sigma_u = theta_u o rho_tr,
+    the form G_lambda(h, sigma_u k) is (10,0) for lambda > 1/4 and (9,1) for lambda < 1/4.
+P2  On so(G_lambda) (45-dim), lambda > 1/4: Ad(theta_u) fixes a 24-dim subalgebra and its dressed form has
+    inertia (36,9): NOT a Cartan involution. Ad(sigma_u) fixes 21 = dim so(6)+so(4), dressed form (45,0): Cartan.
+P3  Image of so(1,3) in so(G_lambda) is 6-dim; its intersection with the fixed algebra of sigma_u is the so(3)
+    stabilising u (3-dim); the three boosts map injectively into the 24-dim complement. Collapse 24 -> 3.
+P4  Counts of invariant symmetric bilinear forms (so(3) = stabiliser of u; "even" = also parity invariant):
+    boosts 1; so(1,3) adjoint 3 (2 even); vector 2; Sym^2 5; Majorana spinor 1 (and 0 under the full so(1,3));
+    Sym^2 under so(1,3): 2; first-derivative space of u (12-dim): 5 (4 even);
+    algebraic curvature tensors (20-dim): 10 (8 even); so(3)-invariant linear functionals on curvature: 2;
+    so(1,3)-invariant forms on T (x) Lambda^2 (24-dim): 5 (3 even).
+P5  tr_rho(M^-1 D_c M M^-1 D_d M) = -8 kappa_rho g(D_c u, D_d u) with kappa = 1 (vector), 6 (Sym^2, every
+    lambda: lambda drops out), 2 (adjoint), 1/2 (spinor). Unequal block weights (a,b) only rescale by
+    (a+b)^2/(4ab). So the phase640-form kinetic term is PURE K1: c1 = eps > 0, c2 = c3 = c4 = 0, one parameter.
+P6  Soldered contractions of P_abc = (M^-1 D_a M)_bc: P_abc P^abc = 8 K1, P_abc P^bac = 4 (K3 + K4),
+    (P^a_ac)^2 = 4 (K2 + K4): three g-only invariants, obeying c4 = c2 + c3; with u allowed in the contraction
+    all four K_i are free. Derivative index contracted with g_E instead of g: -8 (2 K4 - K1).
+P7  Ric(u,u) = K2 - K3 + total derivative (checked at quadratic order around flat space). Algebraically
+    R_abcd g_E^ac g_E^bd = R - 4 Ric(u,u) and R_abcd g^ac g_E^bd = 2 Ric(u,u) - R.
+P8  Linearised theory: quadratic form gauge invariant (rank 9 of 13), helicity-block-diagonal;
+    s_2 = 1/(1-c13); s_1 = (2c1 - c1^2 + c3^2)/(2 c14 (1-c13));
+    s_0 = c123 (2-c14)/(c14 (1-c13)(2+c13+3c2))   [recalled closed forms; to be derived symbolically by the program]
+    kinetic signs [recalled]: spin-2 positive whenever its shell is real; spin-1 sign of
+    (2c1 - c1^2 + c3^2)/(1-c13); spin-0 sign of c14 (2 - c14).
+P9  Controls: all c_i = 0 gives s_2 = 1 and no other shell; c1 = -c3 (c2 = c4 = 0) gives s_1 = 1 and no
+    spin-0 shell. -sqrt(-g) R is the healthy sign and equals the unique gauge-invariant two-derivative form.
+P10 Construction (phase640-form term, undressed Einstein term): c = (eps,0,0,0); healthy iff 0 < eps < 1;
+    s_2 = 1/(1-eps), s_1 = (2-eps)/(2(1-eps)), s_0 = (2-eps)/((1-eps)(2+eps)); relations
+    2 s_1 - s_2 - 1 = 0 and s_0 (3 s_2 - 1) - s_2 (s_2 + 1) = 0; (s_1-1)/(s_2-1) = 1/2 for every eps;
+    ordering s_2 > s_1 > s_0 > 1 in the healthy range.
+P11 Einstein term with g_E in one or both contractions (zeta = -2, -4; c2 = zeta, c3 = -zeta): unhealthy for
+    every eps on the scan grid.
+P12 Derivative index dressed with g_E (c1 = -eps, c4 = 2 eps): unhealthy for every eps > 0.
+P13 g-only soldered class (c1, c2, c3 free, c4 = c2 + c3): Jacobian of (s_2,s_1,s_0) has rank 3: no relation
+    among the speeds; general class: 4 parameters, nothing fixed.
+P14 Not distinctive: lambda, the fibre and the algebra enter only through an overall rescaling of eps.

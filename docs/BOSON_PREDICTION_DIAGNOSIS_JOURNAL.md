@@ -30401,3 +30401,27 @@ change the conclusion is new structure not in the draft (for example a
 positive reference metric on the fibre, a compactification, or a principle
 fixing the operator and the hand-made selections), or new input from the
 theory's author.
+
+### Observer field: Phase658 (2026-12-10)
+
+Constructive attempt by the main session after Phase657: two lines (640, 657)
+ended at a missing positive reference structure, and on the soldered branch a
+unit time-like vector could supply it with an induced, not free, action. This
+field is OUR addition; the draft has none.
+
+Result. The premise partly fails: for the draft's fibre signature the vector
+alone leaves one negative direction and an extra reflection must be chosen. In
+the minimal version the induced action is a single term with one free
+parameter, and the three propagation speeds then satisfy two parameter-free
+relations (recorded in the implementation document), healthy in a range of the
+parameter at two-derivative order. These are the first parameter-free
+dimensionless relations any construction in this investigation has produced.
+
+They are NOT promoted and should not be read as a prediction of the draft's
+theory: (1) the field is added by us; (2) the relations hold only for the
+minimal set of contractions and disappear when the other admissible ones are
+included; (3) nothing specific to the draft enters them, any sigma model on the
+same coset gives the same; (4) fourth-order terms the construction also
+contains were not analysed; (5) the construction breaks local boost invariance,
+with all speeds different from one. The main session checked the key algebra
+separately.

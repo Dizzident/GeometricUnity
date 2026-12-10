@@ -512,6 +512,7 @@
     <PhaseProject Include="../studies/phase655_soldered_displaced_background_first_order_health_scan_001/Phase655SolderedDisplacedBackgroundFirstOrderHealthScan.csproj" />
     <PhaseProject Include="../studies/phase656_chiral_background_fermion_spectrum_audit_001/Phase656ChiralBackgroundFermionSpectrumAudit.csproj" />
     <PhaseProject Include="../studies/phase657_fibre_dependent_chirality_route_audit_001/Phase657FibreDependentChiralityRouteAudit.csproj" />
+    <PhaseProject Include="../studies/phase658_soldered_observer_field_induced_coefficient_audit_001/Phase658SolderedObserverFieldInducedCoefficientAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

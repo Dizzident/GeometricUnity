@@ -1,0 +1,1513 @@
+{
+  "phaseId": "phase658-soldered-observer-field-induced-coefficient-audit",
+  "terminalStatus": "soldered-observer-field-audit-complete-pure-k1-one-free-parameter-generic-not-distinctive",
+  "checksPassed": 29,
+  "checksTotal": 29,
+  "checks": [
+    {
+      "checkId": "C01-theta-u-form-inertia-vs-lambda",
+      "passed": true,
+      "detail": "G_lambda(h, theta_u k): (10,0) for lambda\u003C1/4, (9,0,1) at 1/4, (9,1) for lambda\u003E1/4, at 5 rational unit time-like u and 8 lambda; theta_u is a G_lambda-isometric involution commuting with the trace reflection [computed]"
+    },
+    {
+      "checkId": "C02-trace-reflection-needed-on-6-4-branch",
+      "passed": true,
+      "detail": "G_lambda(h, theta_u rho_tr k): (10,0) for lambda\u003E1/4 and (9,1) for lambda\u003C1/4: on the (6,4) branch positivity needs the u-independent trace reflection in addition to u [computed]"
+    },
+    {
+      "checkId": "C03-cartan-involution-of-so-6-4",
+      "passed": true,
+      "detail": "on so(G_lambda) (45-dim, lambda = 1/2 and 3, two u): Ad(theta_u) fixes 24 dims with dressed form (36,9) - not Cartan; Ad(theta_u rho_tr) fixes 21 = so(6)\u002Bso(4) with dressed form (45,0) - Cartan [computed]"
+    },
+    {
+      "checkId": "C04-collapse-24-to-3",
+      "passed": true,
+      "detail": "image of so(1,3) in so(G_lambda) has dim 6 and commutes with the trace reflection; stabiliser of sigma_u in it is the so(3) fixing u (dim 3); tangent of u -\u003E sigma_u has rank 3; abstract coset dim 45-21 = 24 [computed, 2 lambda x 5 u]"
+    },
+    {
+      "checkId": "C05-alternative-positive-metric-reference",
+      "passed": true,
+      "detail": "the Frobenius-type form built from g_E alone equals G_0(h, theta_u k); its trace-modified family is positive for mu\u003C1/4 [computed]; a general positive metric on X would be a 10-component reference field [noted, not pursued]"
+    },
+    {
+      "checkId": "C06-positivity-of-dressed-forms",
+      "passed": true,
+      "detail": "vector g_E (4,0), fibre G_lambda sigma_u (10,0), adjoint Cartan form (6,0), Majorana spinor form -C u-slash (4,0) at 5 rational unit time-like u, including unequal block weights; identity matrices at u = (1,0,0,0) [computed]"
+    },
+    {
+      "checkId": "C07-covariance-under-rational-boosts",
+      "passed": true,
+      "detail": "rho(L)^T M(L u) rho(L) = M(u) for vector, fibre, adjoint and spinor forms under a rational boost and a rational boost.rotation.boost, at 5 u; L derived from a rational spin-group element [computed]"
+    },
+    {
+      "checkId": "C08-sigma-term-is-pure-K1-all-representations",
+      "passed": true,
+      "detail": "tr(M^-1 D_c M M^-1 D_d M) = -8 kappa g(D_c u, D_d u), kappa = 1 (vector), 6 (fibre, lambda-independent), 2 (adjoint), 1/2 (spinor): 30 exact samples at 5 u [computed]"
+    },
+    {
+      "checkId": "C09-unequal-block-weights-only-rescale",
+      "passed": true,
+      "detail": "vector form a u u \u002B b (u u - g) and adjoint form a_k (rotations) \u002B a_p (boosts): same invariant times (a\u002Bb)^2/(4ab) [computed]"
+    },
+    {
+      "checkId": "C10-soldered-contractions",
+      "passed": true,
+      "detail": "P_abc P^abc = 8 K1, P_abc P^bac = 4 (K3\u002BK4), trace^2 = 4 (K2\u002BK4), g^ab tr(P_a P_b) = -8 K1, g_E^ab tr(P_a P_b) = -8 (2 K4 - K1): 6 exact random samples [computed]"
+    },
+    {
+      "checkId": "C11-coset-metric-unique",
+      "passed": true,
+      "detail": "so(3)-invariant symmetric forms on the three boosts: 1 (the invariant metric on SO(1,3)/SO(3) is unique up to scale) [computed]"
+    },
+    {
+      "checkId": "C12-block-normalisations-on-soldered-branch",
+      "passed": true,
+      "detail": "so(3)-invariant symmetric forms on so(1,3): 3, parity-even 2 (rotation block, boost block; the third is the parity-odd rotation-boost pairing). phase651\u0027s four collapse to two [computed]"
+    },
+    {
+      "checkId": "C13-two-derivative-invariant-count",
+      "passed": true,
+      "detail": "so(3)-invariant quadratic forms on the first derivative of u (12 components): 5, parity-even 4 = K1..K4 [computed]"
+    },
+    {
+      "checkId": "C14-curvature-squared-and-linear-counts",
+      "passed": true,
+      "detail": "quadratic curvature invariants with u: 10 (parity-even 8); linear curvature invariants with u: 2 (R and Ric(u,u)) [computed]"
+    },
+    {
+      "checkId": "C15-other-invariant-counts",
+      "passed": true,
+      "detail": "vector 2, fibre 5 (so(3)) and 2 (so(1,3): the G_lambda family), Majorana spinor 1 (so(3)) and 0 (so(1,3)), T x Lambda^2 under so(1,3) 5 (parity-even 3) [computed]"
+    },
+    {
+      "checkId": "C16-dressed-gauge-form-and-curvature-linear-contractions",
+      "passed": true,
+      "detail": "M_ad^(a_k,a_p)(X,X) = -a_k tr X^2 - 2(a_k\u002Ba_p) g(Xu,Xu) (8 samples); R_abcd g_E^ac g_E^bd = R - 4 Ric(u,u) and R_abcd g^ac g_E^bd = 2 Ric(u,u) - R on random algebraic curvature tensors (6 samples) [computed]"
+    },
+    {
+      "checkId": "C17-ricci-uu-equals-K2-minus-K3",
+      "passed": true,
+      "detail": "second-order part of sqrt(-g) R_ab u^a u^b equals K2 - K3 as 14 x 14 quadratic forms (no unit constraint used), 6 random rational momenta [computed]; all orders: commutator identity [proved by hand]"
+    },
+    {
+      "checkId": "C18-gauge-invariance-and-rank",
+      "passed": true,
+      "detail": "each of sqrt(-g)R, K1..K4 is annihilated by the four linearised diffeomorphisms (delta h = d xi \u002B d xi, delta v = -d_0 xi) on the constrained 13 variables; generic rank 9 = 13 - 4 [computed, 6 momenta]"
+    },
+    {
+      "checkId": "C19-einstein-quadratic-form-unique",
+      "passed": true,
+      "detail": "gauge-invariant two-derivative quadratic forms of h: 1-dimensional; -sqrt(-g) R (2nd order) = 1/4 (d_c h_ab)^2 \u002B -1/2 (d_a h^ab)^2 \u002B 1/2 d_a h^ab d_b h \u002B -1/4 (d h)^2 [computed]"
+    },
+    {
+      "checkId": "C20-helicity-block-structure-and-gauge-slice",
+      "passed": true,
+      "detail": "with momentum along z the quadratic form is block diagonal: helicity 2 (2 variables), helicity 1 (3\u002B3), helicity 0 (5); the slice h_xz = h_yz = h_zz = h_0z = 0 is transversal to the gauge directions for every frequency [computed]"
+    },
+    {
+      "checkId": "C21-sector-determinants-have-one-shell-each",
+      "passed": true,
+      "detail": "each gauge-fixed helicity-sector determinant is w^j (A w^2 \u002B B) with polynomial A, B in c1..c4: one mass shell per polarisation; the two spin-2 and the two spin-1 polarisations have identical shells [computed symbolically]"
+    },
+    {
+      "checkId": "C22-speed-formulas-exact-polynomial-identities",
+      "passed": true,
+      "detail": "s2 = 1/(1-c13), s1 = (2c1-c1^2\u002Bc3^2)/(2 c14 (1-c13)), s0 = c123(2-c14)/(c14(1-c13)(2\u002Bc13\u002B3c2)) hold as exact polynomial identities B*Den \u002B A*Num = 0 in c1..c4 [computed symbolically, all c]"
+    },
+    {
+      "checkId": "C23-control-all-c-zero",
+      "passed": true,
+      "detail": "c = 0: spin-2 speed squared 1 with positive kinetic sign; the vector drops out and the remaining helicity-1 and helicity-0 metric determinants are monomials (1/2; -1/4): no other shell [computed]"
+    },
+    {
+      "checkId": "C24-control-field-strength-squared",
+      "passed": true,
+      "detail": "c1 = -c3, c2 = c4 = 0 (pure curl-squared): spin-1 speed squared 1, spin-2 speed squared 1, and the helicity-0 determinant is a monomial in w (speed squared 0: no propagating spin-0 mode) [computed, 3 values]"
+    },
+    {
+      "checkId": "C25-kinetic-sign-sampling-well-defined",
+      "passed": true,
+      "detail": "kinetic signs computed at 302/241/177 real spin-2/1/0 shells of random rational coefficient sets, including 247 negative-sign shells (the criterion discriminates) [computed]"
+    },
+    {
+      "checkId": "C26-construction-speeds-and-healthy-range",
+      "passed": true,
+      "detail": "c = (eps,0,0,0): s2 = 1/(1-eps), s1 = (2-eps)/(2(1-eps)), s0 = (2-eps)/((1-eps)(2\u002Beps)) at 40 rational eps; scan of 113 grid values healthy exactly for 0 \u003C eps \u003C 1 (15 grid points) [computed]"
+    },
+    {
+      "checkId": "C27-rigid-relations",
+      "passed": true,
+      "detail": "2 s1 - s2 - 1 = 0, s0 (3 s2 - 1) - s2 (s2 \u002B 1) = 0 and (s1-1)/(s2-1) = 1/2 at 45 rational eps (degree bound far below 45: identities in eps); ordering s2 \u003E s1 \u003E s0 \u003E 1 on the healthy range [computed]"
+    },
+    {
+      "checkId": "C28-dressed-variants-scanned",
+      "passed": true,
+      "detail": "healthy grid points (113 values of eps each): Einstein term dressed once 0, dressed twice 0, derivative index dressed 0 (of which with eps \u003E 0: 0); grid points in any of the four scans where all three shells are real with uniformly negative kinetic sign: 0 [computed]"
+    },
+    {
+      "checkId": "C29-parameter-counts-and-jacobians",
+      "passed": true,
+      "detail": "g-only soldered class: speed Jacobian rank 3 at 5 random points (no relation), s0 = (2-c)/((1-c13)(2\u002Bc13\u002B3c2)); general class: rank 3 of 3 x 4; one-parameter class: rank 1 [computed]"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "detail": "observer field alone is positive on the fibre only for lambda\u003C1/4; (9,1) on the draft\u0027s (6,4) branch"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "detail": "theta_u alone is not a Cartan involution of so(6,4); with the trace reflection it is"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "detail": "collapse 24 -\u003E 3 with stabiliser so(3)"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "detail": "phase640-form kinetic term is pure K1 with weights 1 : 6 : 2 : 1/2; lambda drops out"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "detail": "three g-only soldered invariants with c4 = c2 \u002B c3"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "detail": "counts got [1,3,2,2,5,1,0,2,5,4,10,8,2,5,3] expected [1,3,2,2,5,1,0,2,5,4,10,8,2,5,3]"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "detail": "Ric(u,u) = K2 - K3 up to total derivatives at quadratic order"
+    },
+    {
+      "predictionId": "P8a",
+      "held": true,
+      "detail": "recalled speed formulas reproduced by the symbolic derivation"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "detail": "controls: c = 0 and curl-squared"
+    },
+    {
+      "predictionId": "P8b",
+      "held": true,
+      "detail": "recalled kinetic-sign conditions: spin-2 positive 302/302; spin-1 sign rule 241/241; spin-0 sign rule 177/177"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "detail": "pure-K1 construction: healthy iff 0 \u003C eps \u003C 1, two exact relations among three speeds"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "detail": "Einstein term with g_E in its contractions is unhealthy for every eps on the grid (healthy points: 0, 0)"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "detail": "derivative index dressed with g_E is unhealthy for every eps \u003E 0 (healthy grid points with eps \u003E 0: 0)"
+    },
+    {
+      "predictionId": "P13",
+      "held": true,
+      "detail": "no relation among speeds once the two new soldered contractions are admitted"
+    },
+    {
+      "predictionId": "P14",
+      "held": true,
+      "detail": "[inferred from C08, C09, C11; not an independent computation] outcome uses only the coset SO(1,3)/SO(3) and minimal coupling: lambda, the fibre and the algebra enter through integer weights that rescale eps"
+    }
+  ],
+  "predictionsHeld": 15,
+  "predictionsTotal": 15,
+  "promotedPhysicalMassClaimCount": 0,
+  "claimBoundary": "OUR construction adding a unit time-like vector field to the draft\u0027s soldered branch; not the author\u0027s theory; no prediction; exact dimensionless properties of the construction under listed choices at quadratic order about flat space; nothing is compared with any measurement",
+  "tables": {
+    "fibreFormInertiaVersusLambda": [
+      {
+        "lambda": "-1",
+        "inertiaGLambda": "(7,3)",
+        "inertiaOfGLambdaThetaU": "(10,0)",
+        "inertiaOfGLambdaThetaURhoTrace": "(9,1)"
+      },
+      {
+        "lambda": "0",
+        "inertiaGLambda": "(7,3)",
+        "inertiaOfGLambdaThetaU": "(10,0)",
+        "inertiaOfGLambdaThetaURhoTrace": "(9,1)"
+      },
+      {
+        "lambda": "1/8",
+        "inertiaGLambda": "(7,3)",
+        "inertiaOfGLambdaThetaU": "(10,0)",
+        "inertiaOfGLambdaThetaURhoTrace": "(9,1)"
+      },
+      {
+        "lambda": "1/4",
+        "inertiaGLambda": "(6,3,1)",
+        "inertiaOfGLambdaThetaU": "(9,0,1)",
+        "inertiaOfGLambdaThetaURhoTrace": "(9,0,1)"
+      },
+      {
+        "lambda": "1/3",
+        "inertiaGLambda": "(6,4)",
+        "inertiaOfGLambdaThetaU": "(9,1)",
+        "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+      },
+      {
+        "lambda": "1/2",
+        "inertiaGLambda": "(6,4)",
+        "inertiaOfGLambdaThetaU": "(9,1)",
+        "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+      },
+      {
+        "lambda": "1",
+        "inertiaGLambda": "(6,4)",
+        "inertiaOfGLambdaThetaU": "(9,1)",
+        "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+      },
+      {
+        "lambda": "3",
+        "inertiaGLambda": "(6,4)",
+        "inertiaOfGLambdaThetaU": "(9,1)",
+        "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+      }
+    ],
+    "cartanInvolutionOfFibreAlgebra": [
+      {
+        "lambda": "1/2",
+        "u": "1,0,0,0",
+        "involution": "theta_u",
+        "fixedSubalgebraDim": 24,
+        "dressedAdjointFormInertia": "(36,9)",
+        "isCartanInvolution": false
+      },
+      {
+        "lambda": "1/2",
+        "u": "1,0,0,0",
+        "involution": "sigma_u = theta_u rho_tr",
+        "fixedSubalgebraDim": 21,
+        "dressedAdjointFormInertia": "(45,0)",
+        "isCartanInvolution": true
+      },
+      {
+        "lambda": "1/2",
+        "u": "2,1,1,1",
+        "involution": "theta_u",
+        "fixedSubalgebraDim": 24,
+        "dressedAdjointFormInertia": "(36,9)",
+        "isCartanInvolution": false
+      },
+      {
+        "lambda": "1/2",
+        "u": "2,1,1,1",
+        "involution": "sigma_u = theta_u rho_tr",
+        "fixedSubalgebraDim": 21,
+        "dressedAdjointFormInertia": "(45,0)",
+        "isCartanInvolution": true
+      },
+      {
+        "lambda": "3",
+        "u": "1,0,0,0",
+        "involution": "theta_u",
+        "fixedSubalgebraDim": 24,
+        "dressedAdjointFormInertia": "(36,9)",
+        "isCartanInvolution": false
+      },
+      {
+        "lambda": "3",
+        "u": "1,0,0,0",
+        "involution": "sigma_u = theta_u rho_tr",
+        "fixedSubalgebraDim": 21,
+        "dressedAdjointFormInertia": "(45,0)",
+        "isCartanInvolution": true
+      },
+      {
+        "lambda": "3",
+        "u": "2,1,1,1",
+        "involution": "theta_u",
+        "fixedSubalgebraDim": 24,
+        "dressedAdjointFormInertia": "(36,9)",
+        "isCartanInvolution": false
+      },
+      {
+        "lambda": "3",
+        "u": "2,1,1,1",
+        "involution": "sigma_u = theta_u rho_tr",
+        "fixedSubalgebraDim": 21,
+        "dressedAdjointFormInertia": "(45,0)",
+        "isCartanInvolution": true
+      }
+    ],
+    "collapseCounts": {
+      "fibreAlgebraDim": 45,
+      "maximalCompactDim": 21,
+      "cosetDimAbstract": 24,
+      "solderedLorentzImageDim": 6,
+      "stabiliserOfInducedStructureInSolderedImage": 3,
+      "reachableReferenceStructuresDim": 3,
+      "alternativeFullPositiveMetricOnXDim": 10,
+      "note": "24 -\u003E 3: the reachable structures are SO(1,3)/SO(3); a full positive-definite metric on X instead of u would have 10 components (GL(4)/O(4)); u and -u give the same structure"
+    },
+    "rationalLorentzTransformationsUsed": [
+      "17/8,15/8,0,0 ; 15/8,17/8,0,0 ; 0,0,1,0 ; 0,0,0,1",
+      "1649/576,21/40,9/5,1105/576 ; 485/192,119/200,51/25,325/192 ; 0,-24/25,7/25,0 ; 65/72,0,0,97/72"
+    ],
+    "sigmaModelTermPerRepresentation": {
+      "statement": "tr_rho(M^-1 D_c M M^-1 D_d M) = -8 kappa_rho g(D_c u, D_d u); with (f^2/8) and derivative index contracted with g this is -kappa_rho f^2 K1",
+      "kappa": {
+        "vector": "1",
+        "fibreSym2": "6",
+        "adjoint": "2",
+        "spinor": "1/2"
+      },
+      "lambdaDependence": "none (lambda = 1/3, 1/2, 3 give the same value)",
+      "unequalBlockWeights": "multiply by (a\u002Bb)^2/(4ab) \u003E= 1; still pure K1",
+      "inducedCoefficients": "c1 = eps := f_eff^2/E with f_eff^2 = sum over representations of kappa_rho * weight factor * f_rho^2; c2 = c3 = c4 = 0",
+      "samples": 30
+    },
+    "solderedContractions": {
+      "P": "P_abc = g_bd (M^-1 nabla_a M)^d_c = 2 (u_b nabla_a u_c - u_c nabla_a u_b), antisymmetric in bc",
+      "forcedByPhase640Form": "g^ab tr(P_a P_b) = -P_abc P^abc = -8 K1",
+      "newSolderedGOnly": [
+        "P_abc P^bac = 4 (K3 \u002B K4)",
+        "(P^a_ac)(P^b_b^c) = 4 (K2 \u002B K4)"
+      ],
+      "gOnlyClass": "three invariants; coefficients obey c4 = c2 \u002B c3",
+      "withUInContraction": "g_E^ab tr(P_a P_b) = -8 (2 K4 - K1); with u allowed all four K_i are independent (plus one parity-odd invariant)"
+    },
+    "invariantFormCounts": {
+      "dims": {
+        "vector": 4,
+        "boosts": 3,
+        "adjoint": 6,
+        "fibreSym2": 10,
+        "gradU": 12,
+        "vectorTimesTwoForm": 24,
+        "curvature": 20
+      },
+      "boosts_so3": 1,
+      "adjoint_so3": 3,
+      "adjoint_so3_parityEven": 2,
+      "vector_so3": 2,
+      "fibreSym2_so3": 5,
+      "fibreSym2_so13": 2,
+      "spinor_so3": 1,
+      "spinor_so13": 0,
+      "gradU_so3": 5,
+      "gradU_so3_parityEven": 4,
+      "curvature_so3": 10,
+      "curvature_so3_parityEven": 8,
+      "vectorTimesTwoForm_so13": 5,
+      "vectorTimesTwoForm_so13_parityEven": 3,
+      "curvatureLinearFunctionals_so3": 2
+    },
+    "dressedGaugeKineticTerm": {
+      "form": "M_ad(X,X) = -a_k tr(X^2) - 2 (a_k \u002B a_p) g(Xu, Xu) on so(1,3); with F = Riemann: -1/4 [ a_k R_mnab R^mnab - 2 (a_k \u002B a_p) R_mnab u^b R^mna_c u^c ]",
+      "order": "quadratic in curvature, fourth order in derivatives of g; NOT analysed here; does not contribute to c1..c4",
+      "blockNormalisations": "2 parity-even (rotation, boost) on the soldered branch versus 4 in the abstract completion; 8 parity-even quadratic curvature invariants if the form indices may also be contracted with u"
+    },
+    "curvatureLinearTerms": {
+      "independentInvariants": "R and Ric(u,u) only; Ric(u,u) = K2 - K3 \u002B total derivative, so it is the shift c2 -\u003E c2 \u002B zeta, c3 -\u003E c3 - zeta and adds no new term",
+      "bothContractionsDressed": "R_abcd g_E^ac g_E^bd = R - 4 Ric(u,u)  (zeta = -4)",
+      "oneContractionDressed": "R_abcd g^ac g_E^bd = -(R - 2 Ric(u,u))  (zeta = -2)",
+      "undressed": "zeta = 0 (main line)"
+    },
+    "einsteinQuadraticForm": "-sqrt(-g) R (2nd order) = 1/4 (d_c h_ab)^2 \u002B -1/2 (d_a h^ab)^2 \u002B 1/2 d_a h^ab d_b h \u002B -1/4 (d h)^2",
+    "derivedDispersion": {
+      "spin2": {
+        "gaugeFixedSectorDeterminant": "w^0 * [ (1/2 - 1/2*c1 - 1/2*c3) * w^2 \u002B (-1/2) ]",
+        "speedSquared": "-(-1/2) / (1/2 - 1/2*c1 - 1/2*c3)",
+        "equalsClosedForm": true
+      },
+      "spin1": {
+        "gaugeFixedSectorDeterminant": "w^0 * [ (1/2*c1 - 1/2*c1^2 - 1/2*c1*c3 \u002B 1/2*c4 - 1/2*c1*c4 - 1/2*c3*c4) * w^2 \u002B (-1/2*c1 \u002B 1/4*c1^2 - 1/4*c3^2) ]",
+        "speedSquared": "-(-1/2*c1 \u002B 1/4*c1^2 - 1/4*c3^2) / (1/2*c1 - 1/2*c1^2 - 1/2*c1*c3 \u002B 1/2*c4 - 1/2*c1*c4 - 1/2*c3*c4)",
+        "equalsClosedForm": true
+      },
+      "spin0": {
+        "gaugeFixedSectorDeterminant": "w^0 * [ (-1/4*c1 \u002B 1/8*c1^2 \u002B 1/8*c1^3 - 3/8*c1*c2 \u002B 3/8*c1^2*c2 \u002B 1/8*c1*c3 \u002B 1/4*c1^2*c3 \u002B 3/8*c1*c2*c3 \u002B 1/8*c1*c3^2 - 1/4*c4 \u002B 1/8*c1*c4 \u002B 1/8*c1^2*c4 - 3/8*c2*c4 \u002B 3/8*c1*c2*c4 \u002B 1/8*c3*c4 \u002B 1/4*c1*c3*c4 \u002B 3/8*c2*c3*c4 \u002B 1/8*c3^2*c4) * w^2 \u002B (1/4*c1 - 1/8*c1^2 \u002B 1/4*c2 - 1/8*c1*c2 \u002B 1/4*c3 - 1/8*c1*c3 - 1/8*c1*c4 - 1/8*c2*c4 - 1/8*c3*c4) ]",
+        "speedSquared": "-(1/4*c1 - 1/8*c1^2 \u002B 1/4*c2 - 1/8*c1*c2 \u002B 1/4*c3 - 1/8*c1*c3 - 1/8*c1*c4 - 1/8*c2*c4 - 1/8*c3*c4) / (-1/4*c1 \u002B 1/8*c1^2 \u002B 1/8*c1^3 - 3/8*c1*c2 \u002B 3/8*c1^2*c2 \u002B 1/8*c1*c3 \u002B 1/4*c1^2*c3 \u002B 3/8*c1*c2*c3 \u002B 1/8*c1*c3^2 - 1/4*c4 \u002B 1/8*c1*c4 \u002B 1/8*c1^2*c4 - 3/8*c2*c4 \u002B 3/8*c1*c2*c4 \u002B 1/8*c3*c4 \u002B 1/4*c1*c3*c4 \u002B 3/8*c2*c3*c4 \u002B 1/8*c3^2*c4)",
+        "equalsClosedForm": true
+      },
+      "closedForms": {
+        "spin2": "1/(1 - c13)",
+        "spin1": "(2 c1 - c1^2 \u002B c3^2)/(2 c14 (1 - c13))",
+        "spin0": "c123 (2 - c14)/(c14 (1 - c13)(2 \u002B c13 \u002B 3 c2))",
+        "status": "sector determinants derived symbolically by the program; closed forms recalled and verified as exact polynomial identities in c1..c4",
+        "multiplicities": "spin2: 2 (h_xx - h_yy and h_xy), spin1: 2 (x and y polarisations), spin0: 1"
+      }
+    },
+    "kineticSignSampling": {
+      "method": "inertia of the gauge-fixed sector form at exact rational frequencies just below and above the shell; \u002B1 jump = positive kinetic sign",
+      "spin2RealShells": 302,
+      "spin2Positive": 302,
+      "spin1RealShells": 241,
+      "spin1AgreeWithSignOf_(2c1-c1^2\u002Bc3^2)/(1-c13)": 241,
+      "spin0RealShells": 177,
+      "spin0AgreeWithSignOf_c14(2-c14)": 177,
+      "negativeKineticShellsSeen": 247,
+      "status": "closed-form sign conditions recalled; agreement is a sampled exact computation, not a symbolic proof"
+    },
+    "constructionMainLine": {
+      "choices": "phase640-form kinetic term (derivative index contracted with g), undressed Einstein term",
+      "coefficients": "c1 = eps, c2 = c3 = c4 = 0; eps = f_eff^2 / E is the single free parameter",
+      "speedsSquared": {
+        "spin2": "1/(1-eps)",
+        "spin1": "(2-eps)/(2(1-eps))",
+        "spin0": "(2-eps)/((1-eps)(2\u002Beps))"
+      },
+      "healthyRange": "0 \u003C eps \u003C 1 (scan grid eps = j/16, j = -48..64: healthy exactly at j = 1..15)",
+      "allSpeedsExceedOne": "yes for every 0 \u003C eps \u003C 1 (ordering s2 \u003E s1 \u003E s0 \u003E 1); recorded, not counted as unhealthy",
+      "samples": [
+        {
+          "eps": "1/16",
+          "s2": "16/15",
+          "s1": "31/30",
+          "s0": "496/495",
+          "healthy": true
+        },
+        {
+          "eps": "1/4",
+          "s2": "4/3",
+          "s1": "7/6",
+          "s0": "28/27",
+          "healthy": true
+        },
+        {
+          "eps": "1/2",
+          "s2": "2",
+          "s1": "3/2",
+          "s0": "6/5",
+          "healthy": true
+        },
+        {
+          "eps": "3/4",
+          "s2": "4",
+          "s1": "5/2",
+          "s0": "20/11",
+          "healthy": true
+        }
+      ],
+      "scan": [
+        {
+          "eps": "-3",
+          "healthy": false,
+          "s2": "1/4",
+          "s1": "5/8",
+          "s0": "-5/4",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "-11/4",
+          "healthy": false,
+          "s2": "4/15",
+          "s1": "19/30",
+          "s0": "-76/45",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "-5/2",
+          "healthy": false,
+          "s2": "2/7",
+          "s1": "9/14",
+          "s0": "-18/7",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "-9/4",
+          "healthy": false,
+          "s2": "4/13",
+          "s1": "17/26",
+          "s0": "-68/13",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "-2",
+          "healthy": false,
+          "s2": "1/3",
+          "s1": "2/3",
+          "s0": "undefined",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | no shell (no w^2 term)"
+        },
+        {
+          "eps": "-7/4",
+          "healthy": false,
+          "s2": "4/11",
+          "s1": "15/22",
+          "s0": "60/11",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "-3/2",
+          "healthy": false,
+          "s2": "2/5",
+          "s1": "7/10",
+          "s0": "14/5",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "-5/4",
+          "healthy": false,
+          "s2": "4/9",
+          "s1": "13/18",
+          "s0": "52/27",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "-1",
+          "healthy": false,
+          "s2": "1/2",
+          "s1": "3/4",
+          "s0": "3/2",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "-3/4",
+          "healthy": false,
+          "s2": "4/7",
+          "s1": "11/14",
+          "s0": "44/35",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "-1/2",
+          "healthy": false,
+          "s2": "2/3",
+          "s1": "5/6",
+          "s0": "10/9",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "-1/4",
+          "healthy": false,
+          "s2": "4/5",
+          "s1": "9/10",
+          "s0": "36/35",
+          "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "0",
+          "healthy": false,
+          "s2": "1",
+          "s1": "undefined",
+          "s0": "undefined",
+          "notes": "positive kinetic sign | sector determinant vanishes identically (undetermined) | sector determinant vanishes identically (undetermined)"
+        },
+        {
+          "eps": "1/4",
+          "healthy": true,
+          "s2": "4/3",
+          "s1": "7/6",
+          "s0": "28/27",
+          "notes": "positive kinetic sign | positive kinetic sign | positive kinetic sign"
+        },
+        {
+          "eps": "1/2",
+          "healthy": true,
+          "s2": "2",
+          "s1": "3/2",
+          "s0": "6/5",
+          "notes": "positive kinetic sign | positive kinetic sign | positive kinetic sign"
+        },
+        {
+          "eps": "3/4",
+          "healthy": true,
+          "s2": "4",
+          "s1": "5/2",
+          "s0": "20/11",
+          "notes": "positive kinetic sign | positive kinetic sign | positive kinetic sign"
+        },
+        {
+          "eps": "1",
+          "healthy": false,
+          "s2": "undefined",
+          "s1": "undefined",
+          "s0": "undefined",
+          "notes": "no shell (no w^2 term) | no shell (no w^2 term) | no shell (no w^2 term)"
+        },
+        {
+          "eps": "5/4",
+          "healthy": false,
+          "s2": "-4",
+          "s1": "-3/2",
+          "s0": "-12/13",
+          "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "3/2",
+          "healthy": false,
+          "s2": "-2",
+          "s1": "-1/2",
+          "s0": "-2/7",
+          "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "7/4",
+          "healthy": false,
+          "s2": "-4/3",
+          "s1": "-1/6",
+          "s0": "-4/45",
+          "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+        },
+        {
+          "eps": "2",
+          "healthy": false,
+          "s2": "-1",
+          "s1": "0",
+          "s0": "0",
+          "notes": "negative speed squared (gradient instability) | zero speed (degenerate) | zero speed (degenerate)"
+        },
+        {
+          "eps": "9/4",
+          "healthy": false,
+          "s2": "-4/5",
+          "s1": "1/10",
+          "s0": "4/85",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "5/2",
+          "healthy": false,
+          "s2": "-2/3",
+          "s1": "1/6",
+          "s0": "2/27",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "11/4",
+          "healthy": false,
+          "s2": "-4/7",
+          "s1": "3/14",
+          "s0": "12/133",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "3",
+          "healthy": false,
+          "s2": "-1/2",
+          "s1": "1/4",
+          "s0": "1/10",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "13/4",
+          "healthy": false,
+          "s2": "-4/9",
+          "s1": "5/18",
+          "s0": "20/189",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "7/2",
+          "healthy": false,
+          "s2": "-2/5",
+          "s1": "3/10",
+          "s0": "6/55",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "15/4",
+          "healthy": false,
+          "s2": "-4/11",
+          "s1": "7/22",
+          "s0": "28/253",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        },
+        {
+          "eps": "4",
+          "healthy": false,
+          "s2": "-1/3",
+          "s1": "1/3",
+          "s0": "1/9",
+          "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+        }
+      ]
+    },
+    "rigidOutputs": {
+      "parameterFreeCoefficientRatios": "c2/c1 = c3/c1 = c4/c1 = 0",
+      "parameterFreeNumber": "(s1 - 1)/(s2 - 1) = 1/2 for every eps",
+      "relations": [
+        "2 s1 - s2 - 1 = 0",
+        "s0 (3 s2 - 1) - s2 (s2 \u002B 1) = 0"
+      ],
+      "ordering": "s2 \u003E s1 \u003E s0 \u003E 1 on the healthy range",
+      "smallEpsBehaviour": "s2 - 1 = eps \u002B O(eps^2), s1 - 1 = eps/2 \u002B O(eps^2), s0 - 1 = eps^2/2 \u002B O(eps^3) [from the exact formulas]",
+      "remainingFreeParameters": 1,
+      "scope": "properties of this construction under its listed choices at quadratic order about flat space; not statements about nature; generic to any minimally coupled sigma model on SO(1,3)/SO(3)"
+    },
+    "dressedVariants": {
+      "einsteinTermOneContractionDressed_zeta-2": {
+        "coefficients": "(eps, -2, 2, 0)",
+        "healthyGridPoints": 0,
+        "scan": [
+          {
+            "eps": "-3",
+            "healthy": false,
+            "s2": "1/2",
+            "s1": "11/12",
+            "s0": "-1/2",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-11/4",
+            "healthy": false,
+            "s2": "4/7",
+            "s1": "145/154",
+            "s0": "-4/7",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-5/2",
+            "healthy": false,
+            "s2": "2/3",
+            "s1": "29/30",
+            "s0": "-2/3",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-9/4",
+            "healthy": false,
+            "s2": "4/5",
+            "s1": "89/90",
+            "s0": "-4/5",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-2",
+            "healthy": false,
+            "s2": "1",
+            "s1": "1",
+            "s0": "-1",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-7/4",
+            "healthy": false,
+            "s2": "4/3",
+            "s1": "41/42",
+            "s0": "-4/3",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-3/2",
+            "healthy": false,
+            "s2": "2",
+            "s1": "5/6",
+            "s0": "-2",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-5/4",
+            "healthy": false,
+            "s2": "4",
+            "s1": "1/10",
+            "s0": "-4",
+            "notes": "positive kinetic sign | negative kinetic sign (ghost) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-1",
+            "healthy": false,
+            "s2": "undefined",
+            "s1": "undefined",
+            "s0": "undefined",
+            "notes": "no shell (no w^2 term) | no shell (no w^2 term) | no shell (no w^2 term)"
+          },
+          {
+            "eps": "-3/4",
+            "healthy": false,
+            "s2": "-4",
+            "s1": "31/6",
+            "s0": "4",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-1/2",
+            "healthy": false,
+            "s2": "-2",
+            "s1": "11/2",
+            "s0": "2",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-1/4",
+            "healthy": false,
+            "s2": "-4/3",
+            "s1": "55/6",
+            "s0": "4/3",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "0",
+            "healthy": false,
+            "s2": "-1",
+            "s1": "undefined",
+            "s0": "undefined",
+            "notes": "negative speed squared (gradient instability) | no shell (no w^2 term) | sector determinant vanishes identically (undetermined)"
+          },
+          {
+            "eps": "1/4",
+            "healthy": false,
+            "s2": "-4/5",
+            "s1": "-71/10",
+            "s0": "4/5",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "1/2",
+            "healthy": false,
+            "s2": "-2/3",
+            "s1": "-19/6",
+            "s0": "2/3",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "3/4",
+            "healthy": false,
+            "s2": "-4/7",
+            "s1": "-79/42",
+            "s0": "4/7",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "1",
+            "healthy": false,
+            "s2": "-1/2",
+            "s1": "-5/4",
+            "s0": "1/2",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "5/4",
+            "healthy": false,
+            "s2": "-4/9",
+            "s1": "-79/90",
+            "s0": "4/9",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "3/2",
+            "healthy": false,
+            "s2": "-2/5",
+            "s1": "-19/30",
+            "s0": "2/5",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "7/4",
+            "healthy": false,
+            "s2": "-4/11",
+            "s1": "-71/154",
+            "s0": "4/11",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "2",
+            "healthy": false,
+            "s2": "-1/3",
+            "s1": "-1/3",
+            "s0": "undefined",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | sector determinant vanishes identically (undetermined)"
+          },
+          {
+            "eps": "9/4",
+            "healthy": false,
+            "s2": "-4/13",
+            "s1": "-55/234",
+            "s0": "4/13",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "5/2",
+            "healthy": false,
+            "s2": "-2/7",
+            "s1": "-11/70",
+            "s0": "2/7",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "11/4",
+            "healthy": false,
+            "s2": "-4/15",
+            "s1": "-31/330",
+            "s0": "4/15",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "3",
+            "healthy": false,
+            "s2": "-1/4",
+            "s1": "-1/24",
+            "s0": "1/4",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "13/4",
+            "healthy": false,
+            "s2": "-4/17",
+            "s1": "1/442",
+            "s0": "4/17",
+            "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "7/2",
+            "healthy": false,
+            "s2": "-2/9",
+            "s1": "5/126",
+            "s0": "2/9",
+            "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "15/4",
+            "healthy": false,
+            "s2": "-4/19",
+            "s1": "41/570",
+            "s0": "4/19",
+            "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "4",
+            "healthy": false,
+            "s2": "-1/5",
+            "s1": "1/10",
+            "s0": "1/5",
+            "notes": "negative speed squared (gradient instability) | positive kinetic sign | negative kinetic sign (ghost)"
+          }
+        ]
+      },
+      "einsteinTermBothContractionsDressed_zeta-4": {
+        "coefficients": "(eps, -4, 4, 0)",
+        "healthyGridPoints": 0,
+        "scan": [
+          {
+            "eps": "-3",
+            "healthy": false,
+            "s2": "undefined",
+            "s1": "undefined",
+            "s0": "undefined",
+            "notes": "no shell (no w^2 term) | no shell (no w^2 term) | no shell (no w^2 term)"
+          },
+          {
+            "eps": "-11/4",
+            "healthy": false,
+            "s2": "-4",
+            "s1": "47/22",
+            "s0": "76/35",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-5/2",
+            "healthy": false,
+            "s2": "-2",
+            "s1": "19/10",
+            "s0": "18/17",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-9/4",
+            "healthy": false,
+            "s2": "-4/3",
+            "s1": "103/54",
+            "s0": "68/99",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-2",
+            "healthy": false,
+            "s2": "-1",
+            "s1": "2",
+            "s0": "1/2",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-7/4",
+            "healthy": false,
+            "s2": "-4/5",
+            "s1": "151/70",
+            "s0": "12/31",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-3/2",
+            "healthy": false,
+            "s2": "-2/3",
+            "s1": "43/18",
+            "s0": "14/45",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-5/4",
+            "healthy": false,
+            "s2": "-4/7",
+            "s1": "191/70",
+            "s0": "52/203",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-1",
+            "healthy": false,
+            "s2": "-1/2",
+            "s1": "13/4",
+            "s0": "3/14",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-3/4",
+            "healthy": false,
+            "s2": "-4/9",
+            "s1": "223/54",
+            "s0": "44/243",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-1/2",
+            "healthy": false,
+            "s2": "-2/5",
+            "s1": "59/10",
+            "s0": "2/13",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-1/4",
+            "healthy": false,
+            "s2": "-4/11",
+            "s1": "247/22",
+            "s0": "36/275",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "0",
+            "healthy": false,
+            "s2": "-1/3",
+            "s1": "undefined",
+            "s0": "undefined",
+            "notes": "negative speed squared (gradient instability) | no shell (no w^2 term) | sector determinant vanishes identically (undetermined)"
+          },
+          {
+            "eps": "1/4",
+            "healthy": false,
+            "s2": "-4/13",
+            "s1": "-263/26",
+            "s0": "28/299",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "1/2",
+            "healthy": false,
+            "s2": "-2/7",
+            "s1": "-67/14",
+            "s0": "6/77",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "3/4",
+            "healthy": false,
+            "s2": "-4/15",
+            "s1": "-271/90",
+            "s0": "4/63",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "1",
+            "healthy": false,
+            "s2": "-1/4",
+            "s1": "-17/8",
+            "s0": "1/20",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "5/4",
+            "healthy": false,
+            "s2": "-4/17",
+            "s1": "-271/170",
+            "s0": "12/323",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "3/2",
+            "healthy": false,
+            "s2": "-2/9",
+            "s1": "-67/54",
+            "s0": "2/81",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "7/4",
+            "healthy": false,
+            "s2": "-4/19",
+            "s1": "-263/266",
+            "s0": "4/323",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | positive kinetic sign"
+          },
+          {
+            "eps": "2",
+            "healthy": false,
+            "s2": "-1/5",
+            "s1": "-4/5",
+            "s0": "0",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | zero speed (degenerate)"
+          },
+          {
+            "eps": "9/4",
+            "healthy": false,
+            "s2": "-4/21",
+            "s1": "-247/378",
+            "s0": "-4/315",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "5/2",
+            "healthy": false,
+            "s2": "-2/11",
+            "s1": "-59/110",
+            "s0": "-2/77",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "11/4",
+            "healthy": false,
+            "s2": "-4/23",
+            "s1": "-223/506",
+            "s0": "-12/299",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "3",
+            "healthy": false,
+            "s2": "-1/6",
+            "s1": "-13/36",
+            "s0": "-1/18",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "13/4",
+            "healthy": false,
+            "s2": "-4/25",
+            "s1": "-191/650",
+            "s0": "-4/55",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "7/2",
+            "healthy": false,
+            "s2": "-2/13",
+            "s1": "-43/182",
+            "s0": "-6/65",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "15/4",
+            "healthy": false,
+            "s2": "-4/27",
+            "s1": "-151/810",
+            "s0": "-28/243",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "4",
+            "healthy": false,
+            "s2": "-1/7",
+            "s1": "-1/7",
+            "s0": "-1/7",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          }
+        ]
+      },
+      "derivativeIndexDressed": {
+        "coefficients": "(-eps, 0, 0, 2 eps)",
+        "healthyGridPoints": 0,
+        "healthyEps": [],
+        "scan": [
+          {
+            "eps": "-3",
+            "healthy": false,
+            "s2": "-1/2",
+            "s1": "-1/4",
+            "s0": "1/2",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-11/4",
+            "healthy": false,
+            "s2": "-4/7",
+            "s1": "-3/14",
+            "s0": "4/7",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-5/2",
+            "healthy": false,
+            "s2": "-2/3",
+            "s1": "-1/6",
+            "s0": "2/3",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-9/4",
+            "healthy": false,
+            "s2": "-4/5",
+            "s1": "-1/10",
+            "s0": "4/5",
+            "notes": "negative speed squared (gradient instability) | negative speed squared (gradient instability) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-2",
+            "healthy": false,
+            "s2": "-1",
+            "s1": "0",
+            "s0": "1",
+            "notes": "negative speed squared (gradient instability) | zero speed (degenerate) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-7/4",
+            "healthy": false,
+            "s2": "-4/3",
+            "s1": "1/6",
+            "s0": "4/3",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-3/2",
+            "healthy": false,
+            "s2": "-2",
+            "s1": "1/2",
+            "s0": "2",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-5/4",
+            "healthy": false,
+            "s2": "-4",
+            "s1": "3/2",
+            "s0": "4",
+            "notes": "negative speed squared (gradient instability) | negative kinetic sign (ghost) | negative kinetic sign (ghost)"
+          },
+          {
+            "eps": "-1",
+            "healthy": false,
+            "s2": "undefined",
+            "s1": "undefined",
+            "s0": "undefined",
+            "notes": "no shell (no w^2 term) | no shell (no w^2 term) | no shell (no w^2 term)"
+          },
+          {
+            "eps": "-3/4",
+            "healthy": false,
+            "s2": "4",
+            "s1": "-5/2",
+            "s0": "-4",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-1/2",
+            "healthy": false,
+            "s2": "2",
+            "s1": "-3/2",
+            "s0": "-2",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "-1/4",
+            "healthy": false,
+            "s2": "4/3",
+            "s1": "-7/6",
+            "s0": "-4/3",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "0",
+            "healthy": false,
+            "s2": "1",
+            "s1": "undefined",
+            "s0": "undefined",
+            "notes": "positive kinetic sign | sector determinant vanishes identically (undetermined) | sector determinant vanishes identically (undetermined)"
+          },
+          {
+            "eps": "1/4",
+            "healthy": false,
+            "s2": "4/5",
+            "s1": "-9/10",
+            "s0": "-4/5",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "1/2",
+            "healthy": false,
+            "s2": "2/3",
+            "s1": "-5/6",
+            "s0": "-2/3",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "3/4",
+            "healthy": false,
+            "s2": "4/7",
+            "s1": "-11/14",
+            "s0": "-4/7",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "1",
+            "healthy": false,
+            "s2": "1/2",
+            "s1": "-3/4",
+            "s0": "-1/2",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "5/4",
+            "healthy": false,
+            "s2": "4/9",
+            "s1": "-13/18",
+            "s0": "-4/9",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "3/2",
+            "healthy": false,
+            "s2": "2/5",
+            "s1": "-7/10",
+            "s0": "-2/5",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "7/4",
+            "healthy": false,
+            "s2": "4/11",
+            "s1": "-15/22",
+            "s0": "-4/11",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "2",
+            "healthy": false,
+            "s2": "1/3",
+            "s1": "-2/3",
+            "s0": "undefined",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | sector determinant vanishes identically (undetermined)"
+          },
+          {
+            "eps": "9/4",
+            "healthy": false,
+            "s2": "4/13",
+            "s1": "-17/26",
+            "s0": "-4/13",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "5/2",
+            "healthy": false,
+            "s2": "2/7",
+            "s1": "-9/14",
+            "s0": "-2/7",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "11/4",
+            "healthy": false,
+            "s2": "4/15",
+            "s1": "-19/30",
+            "s0": "-4/15",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "3",
+            "healthy": false,
+            "s2": "1/4",
+            "s1": "-5/8",
+            "s0": "-1/4",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "13/4",
+            "healthy": false,
+            "s2": "4/17",
+            "s1": "-21/34",
+            "s0": "-4/17",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "7/2",
+            "healthy": false,
+            "s2": "2/9",
+            "s1": "-11/18",
+            "s0": "-2/9",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "15/4",
+            "healthy": false,
+            "s2": "4/19",
+            "s1": "-23/38",
+            "s0": "-4/19",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          },
+          {
+            "eps": "4",
+            "healthy": false,
+            "s2": "1/5",
+            "s1": "-3/5",
+            "s0": "-1/5",
+            "notes": "positive kinetic sign | negative speed squared (gradient instability) | negative speed squared (gradient instability)"
+          }
+        ]
+      }
+    },
+    "parameterCounts": {
+      "phase640FormOnly": "1 free parameter (eps); three speeds, two relations",
+      "gOnlySolderedClass": "3 free parameters (c1, c2, c3) with c4 = c2 \u002B c3; Jacobian of the three speeds has rank 3: no relation among speeds; s0 simplifies to (2 - c)/((1 - c13)(2 \u002B c13 \u002B 3 c2)), c = c1 \u002B c2 \u002B c3",
+      "contractionsWithU": "4 free parameters; nothing fixed; the three speeds leave a one-parameter degeneracy",
+      "einsteinDressing": "discrete zeta in {0, -2, -4}; equivalent to the shift (c2, c3) -\u003E (c2 \u002B zeta, c3 - zeta)",
+      "parametersThatDropOut": "lambda; the choice and number of representations; block weights of every dressed form (all absorbed in eps); a_k, a_p enter only fourth-order terms"
+    },
+    "draftSearch": {
+      "observerFieldInDraft": "none found: the draft has no unit time-like vector field, preferred time-like direction or positive reference metric",
+      "nearestPassages": [
+        "section 4.1: \u0027it is natural to wonder whether the structure group breaking to a maximal compact subgroup with better stability behavior is advantaged\u0027",
+        "footnote 5: \u0027incorporating an endomorphism of the non-compact complements into to the Hodge Star operators but have yet to successfully resurrect the technique\u0027"
+      ],
+      "method": "text search of the mirror for: time-like, timelike, unit vector, vector field, positive definite, Euclidean, preferred, maximal compact"
+    },
+    "honesty": {
+      "observerFieldIsOurAddition": true,
+      "lorentzInvariance": "a dynamical unit time-like vector with a non-zero background value breaks local Lorentz (boost) invariance spontaneously; this is a property of the construction, stated plainly",
+      "scope": "quadratic order, flat background with u = (1,0,0,0), classical; fourth-order curvature-squared terms from the dressed gauge-kinetic term recorded but not analysed",
+      "distinctive": false,
+      "distinctiveExplanation": "any sigma model on SO(1,3)/SO(3) minimally coupled to gravity gives c = (eps,0,0,0); nothing specific to the fibre Sym^2 with G_lambda or to the algebra survives in the two-derivative numbers",
+      "choices": [
+        "1. add a unit time-like vector field u to the soldered branch (not in the draft)",
+        "2. signature (6,4) fibre branch lambda \u003E 1/4 (draft\u0027s choice of trace sign)",
+        "3. supplement u with the u-independent trace reflection to make the fibre form positive (forced if positivity is wanted on the (6,4) branch; u alone gives (9,1))",
+        "4. dressing action of the phase640 form: (f^2/8) tr(M^-1 D M M^-1 D M), sign f^2 \u003E 0",
+        "5. Levi-Civita connection of g in D (soldered, torsion-free)",
+        "6. derivative index contracted with g, not with g_E (the g_E choice is unhealthy)",
+        "7. the two additional g-only soldered contractions are NOT admitted in the main line (admitting them leaves 3 free parameters)",
+        "8. contractions with explicit u are NOT admitted (admitting them leaves 4 free parameters)",
+        "9. Einstein term undressed, zeta = 0 (dressed versions zeta = -2, -4 are unhealthy)",
+        "10. Einstein coefficient E \u003E 0 put in by hand (the soldered branch supplies it per phase652; its ratio to f^2 is free)",
+        "11. no potential for u (none is possible: every invariant function on the coset is constant) and the unit constraint imposed by a multiplier",
+        "12. parity-odd invariants excluded",
+        "13. equal treatment of representations: any set, any weights (drops out into eps)"
+      ],
+      "choiceCount": 13
+    },
+    "verdict": {
+      "collapse": "24 -\u003E 3 holds, but on the (6,4) branch u alone gives a (9,1) fibre form; positivity needs the canonical trace reflection as well",
+      "inducedCoefficients": "phase640-form term: pure K1, c1 = eps, c2 = c3 = c4 = 0 for every representation and every lambda",
+      "freeParameters": "1 (eps) in the main line; 3 with g-only soldered contractions; 4 with u-contractions",
+      "health": "healthy iff 0 \u003C eps \u003C 1; all three speeds squared exceed 1 there",
+      "rigid": "(s1-1)/(s2-1) = 1/2; 2 s1 - s2 - 1 = 0; s0 (3 s2 - 1) = s2 (s2 \u002B 1)",
+      "distinctive": "no: generic to a minimally coupled SO(1,3)/SO(3) sigma model"
+    }
+  },
+  "runtimeSeconds": 1
+}
