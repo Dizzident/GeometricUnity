@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../phase632_shiab_full_two_form_domain_uniqueness_audit_001/Core.cs" Link="Linked/Phase632Core.cs" />
+    <Compile Include="../phase633_draft_standard_model_group_intersection_audit_001/Exact.cs" Link="Linked/Phase633Exact.cs" />
+    <Compile Include="../phase636_indefinite_form_quadratic_action_inertia_audit_001/Engine.cs" Link="Linked/Phase636Engine.cs" />
+    <Compile Include="../phase636_indefinite_form_quadratic_action_inertia_audit_001/Exact.cs" Link="Linked/Phase636Exact.cs" />
+    <Compile Include="../phase637_frame_dependent_first_order_action_completion_001/Alg.cs" Link="Linked/Phase637Alg.cs" />
+    <Compile Include="../phase637_frame_dependent_first_order_action_completion_001/Model.cs" Link="Linked/Phase637Model.cs" />
+    <Compile Include="../phase652_soldered_branch_induced_gravity_ratio_audit_001/Geometry.cs" Link="Linked/Phase652Geometry.cs" />
+  </ItemGroup>
+</Project>

@@ -115,7 +115,10 @@ back, NO new phase directory may be created outside this table.
 | 649 | Derived exotic mixing protection audit | DONE 2026-12-09: NEGATIVE - derived mixing is member-dependent at first order in the vacuum; no natural protecting symmetry. |
 | 650 | Boson sector spectrum relation count audit | DONE 2026-12-09: forced relations involve only the heaviest states; nothing beyond the standard doublet statement at the lowest stage; nothing distinctive. |
 | 651 | Dressed gauge coupling normalisation audit | DONE 2026-12-09: four independent gauge-kinetic invariants; the unbroken-factor couplings are not tied together. |
-| 651+ | Unassigned - extend this registry before use | - |
+| 652 | Soldered branch induced gravity ratio audit | DONE 2026-12-09: NEGATIVE - scalar-curvature restriction gives only the four-dimensional scalar curvature plus an unfixed constant. |
+| 653 | Exotic number and reflection derivability audit | DONE 2026-12-09: NEGATIVE - both symmetries are imposed inputs; ledger eleven hand-made inputs for one or two relations. |
+| 654 | Soldered first-order Lagrangian health scan | DONE 2026-12-09: health region empty around the zero-displacement background; non-zero background not computed. |
+| 654+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

@@ -1,0 +1,1099 @@
+{
+  "phaseId": "phase654-soldered-first-order-lagrangian-health-scan",
+  "terminalStatus": "soldered-first-order-lagrangian-health-scan-completed-health-region-empty-in-every-reading-no-member-selected",
+  "checksPassed": 24,
+  "checksTotal": 24,
+  "checks": [
+    {
+      "checkId": "A1-fibre-metric-signature",
+      "passed": true,
+      "detail": "phase652 fibre metric G_lambda at the flat (1,3) point has inertia (6,4,0) for lambda in {3/10, 1/2, 1, 2, 37/29}"
+    },
+    {
+      "checkId": "A2-rational-orthonormal-basis",
+      "passed": true,
+      "detail": "nine rational traceless tensors are G_lambda-orthonormal with signs (\u002B6,-3) for every tested lambda (the form on traceless tensors does not contain lambda); the trace direction is orthogonal with norm 4 - 16 lambda \u003C 0; agrees with the linked phase652 form"
+    },
+    {
+      "checkId": "A3-induced-lorentz-action",
+      "passed": true,
+      "detail": "the induced action of so(1,3) on tangent \u002B Sym^2 axes is a Lie-algebra homomorphism into so(7,7) (15 commutators), and its trace-axis row and column vanish: lambda cannot enter any quantity below (computed for the generators; the pencil never refers to lambda)"
+    },
+    {
+      "checkId": "C1-first-order-gravity",
+      "passed": true,
+      "detail": "phase637 linked frame \u002B Lorentz-connection model: off-shell kernel 10 = 6 \u002B 4, one shell (null cone), residue (2,0), simple, no other shell; overall sign reversed: (0,2). [N=40 g=10 deg=2 nonreal=0 | u=0 [massless] ker=12 res=(2,0,10) jordan\u003E=2:0 jump=(\u002B2,-2)]"
+    },
+    {
+      "checkId": "C2-second-order-gravity",
+      "passed": true,
+      "detail": "second-order linearised gravity: kernel 4, null-cone residue (2,0), helicity \u002B-2 [N=10 g=4 deg=2 nonreal=0 | u=0 [massless] ker=6 res=(2,0,4) jordan\u003E=2:0 jump=(\u002B2,-2) hel:phys{\u002B-2:1} radical{0:2}]"
+    },
+    {
+      "checkId": "C3-unhealthy-toy-flagged",
+      "passed": true,
+      "detail": "auxiliary-field form of a curvature-squared system: massless (2,0) plus a massive shell at u = 3 with residue (0,5), helicities 0,\u002B-1,\u002B-2 (one spin-2 of the opposite sign); flagged unhealthy: residues of both signs"
+    },
+    {
+      "checkId": "C4-first-order-massive-vector",
+      "passed": true,
+      "detail": "first-order massive vector: kernel 0, one massive shell u = 2, residue (3,0) (reversed overall sign: (0,3)) [N=10 g=0 deg=3 nonreal=0 | u=2 [massive] ker=3 res=(3,0,0) jordan\u003E=2:0 jump=(\u002B3,-3)]"
+    },
+    {
+      "checkId": "C5-phase636-residue-routine-agrees",
+      "passed": true,
+      "detail": "the linked phase636 kernel-residue routine gives the same inertias on the control shells: (2, 0, 10, 12), (0, 5, 4, 9), (3, 0, 0, 3)"
+    },
+    {
+      "checkId": "D1-parity-kills-spin-algebra-readings",
+      "passed": true,
+      "detail": "displacement in Omega^1(X) (x) so(7,7) (364 components): for all 20 base operators the pairing g(T, O(xi ^ T\u0027)) has 0 non-zero entries and the coupling g(T, O(Riem(h))) has 0; every output of every base operator on this domain has odd algebra degree (21840 tangent-leg outputs, all outside the spin algebra)"
+    },
+    {
+      "checkId": "D2-R1-R2-nothing-propagates",
+      "passed": true,
+      "detail": "R1 (34 fields) and R2 (374 fields): L2 = (kappa/2) g(T,T) only; no shell at all, the metric fluctuation is entirely undetermined (kernel 10, not 4). Mass form on the R1 displacement has inertia (12, 12, 10). Failure: gauge-kernel 10 != 4; no massless shell"
+    },
+    {
+      "checkId": "E1-parity-all-operators",
+      "passed": true,
+      "detail": "degree 1 \u002B 2 space (420 components): no entry of g(T, O(xi ^ T\u0027)) or of the coupling joins equal algebra-degree parity (0 and 0 violations over 20 base operators); 2160 entries carry an antisymmetric part (enter the action), 1392 a symmetric part (total derivative)"
+    },
+    {
+      "checkId": "E2-soldered-subspace-is-rotation-invariant",
+      "passed": true,
+      "detail": "the R3a field space (tangent frame-like one-form \u002B soldered Lorentz-algebra one-form \u002B h) is invariant under the soldered rotation generator"
+    },
+    {
+      "checkId": "E3-soldered-lorentz-covariance",
+      "passed": true,
+      "detail": "L^T P(xi) \u002B P(xi) L \u002B dP(xi)[delta xi] = 0 for all six soldered Lorentz generators on the full R3b pencil (random member over all 20 base operators, kappa = 3/7, generic rational covector): the characteristic roots depend on xi^2 only"
+    },
+    {
+      "checkId": "E4-einstein-type-member-present",
+      "passed": true,
+      "detail": "member E3A applied to the induced linearised curvature: its tangent degree-one output is symmetric, conserved and equals 1/2 x (linearised Einstein tensor) at a generic covector (66 non-zero components compared). The Einstein-type contraction is a point of the family"
+    },
+    {
+      "checkId": "E5-phase636-routine-on-draft-pencil",
+      "passed": true,
+      "detail": "linked phase636 kernel-residue routine on the full R3b pencil of member E3A at the null cone: (2, 0, 7, 9); analyser: (2,0,7) on a kernel of 9"
+    },
+    {
+      "checkId": "E6-schur-complement-consistent",
+      "passed": true,
+      "detail": "R3a, kappa = 1: the 24 connection-like components enter without derivatives of themselves and are eliminated exactly; the resulting second-order pencil on 16 \u002B 10 fields has the same shells, kernel dimensions and residue inertias as the first-order pencil. E3A: -7/4:7:(2,1,4) | -7/8:7:(1,2,4) | 0:9:(2,0,7); off-shell inertia of the second-order form on (frame-like, h): timelike (12, 10, 4), spacelike (10, 12, 4) || eq-9.3: -28/3:5:(0,1,4) | -7:7:(1,2,4) | -7/2:7:(1,2,4) | -7/6:7:(2,1,4) | 0:9:(2,0,7); off-shell inertia of the second-order form on (frame-like, h): timelike (12, 10, 4), spacelike (10, 12, 4)"
+    },
+    {
+      "checkId": "E7-no-healthy-member-R3",
+      "passed": true,
+      "detail": "no h-h block in the pencil; healthy members: 0 of 1136 scanned (R3a and R3b, kappa = 1 and kappa = 0, integer grid plus random rational points on the 4 effective coefficients) and 0 of 56 named cases"
+    },
+    {
+      "checkId": "E8-mechanism-of-failure",
+      "passed": true,
+      "detail": "kappa = 1: in every named case either the helicity-2 part of h is in the off-shell kernel or the null cone carries Jordan chains of length \u003E= 2 (the T-eliminated form for h is of fourth order); kappa = 0: on every shell the residue inertia is (p,p,z) (the pencil is odd under the algebra-degree grading)"
+    },
+    {
+      "checkId": "F4-h-elimination-method-agrees-on-R3b",
+      "passed": true,
+      "detail": "null-cone structure from the exactly T-eliminated 10 x 10 form S(u) = -E^T K^-1 E (Taylor coefficients to third order) equals the full first-order analysis on R3b for three members. E3A: T components coupled to h: 38 in 7 connected pieces; off-shell kernel 4; null cone: kernel 9, residue (2,0,7), Jordan chains \u003E=2: 3, \u003E=3: 0, \u003E=4: 0; helicity of kernel/radical {\u002B-1:1}, of the radical {0:3,\u002B-1:1,\u002B-2:1} || first[G,C]: T components coupled to h: 40 in 4 connected pieces; off-shell kernel 4; null cone: kernel 9, residue (2,0,7), Jordan chains \u003E=2: 3, \u003E=3: 0, \u003E=4: 0; helicity of kernel/radical {\u002B-1:1}, of the radical {0:3,\u002B-1:1,\u002B-2:1} || eq-9.3: T components coupled to h: 40 in 4 connected pieces; off-shell kernel 4; null cone: kernel 9, residue (2,0,7), Jordan chains \u003E=2: 3, \u003E=3: 0, \u003E=4: 0; helicity of kernel/radical {\u002B-1:1}, of the radical {0:3,\u002B-1:1,\u002B-2:1}"
+    },
+    {
+      "checkId": "F5-R4-h-sector-null-cone",
+      "passed": true,
+      "detail": "all algebra degrees (the draft\u0027s ad), full h sector (3200 displacement components in the h-coupled blocks), kappa = 1, 15 members: none has a simple helicity-2 null-cone root with residue (2,0); in every case the off-shell kernel exceeds 4, or h has no null-cone kernel beyond gauge, or the null cone carries Jordan chains of length \u003E= 2"
+    },
+    {
+      "checkId": "F1-R4-block-structure",
+      "passed": true,
+      "detail": "full u(64,64)-valued displacement restricted to X (65536 components) splits into 2048 closed blocks of 32 for covectors in a fixed tangent 2-plane (0 outputs leave a block, 0 equal-parity entries over all 20 base operators); 100 blocks contain a component reached by the induced curvature of h and are excluded, 1948 are analysed"
+    },
+    {
+      "checkId": "F3-principal-variational-family-shells",
+      "passed": true,
+      "detail": "(alpha \u002B beta Omega) E3A on the h-decoupled blocks, kappa = 1, 6 members with alpha^2 != beta^2: exactly three shells xi^2 = -1/(4D), -1/(8D), -1/(16D), D = alpha^2 - beta^2 (ratios 4 : 2 : 1 independent of alpha, beta; closed form read off from the first runs, exact at every listed member); spacelike for |alpha| \u003E |beta|, timelike for |beta| \u003E |alpha|; no Jordan chains, no non-real roots; residues of both signs on every shell; at alpha = \u002B-beta nothing propagates in these blocks"
+    },
+    {
+      "checkId": "F2-R4-no-member-passes-necessary-conditions",
+      "passed": true,
+      "detail": "h-decoupled blocks, kappa = 1, 17 members (four gauge-perpendicular generators, Ricci-like term, one eq-9.3 two-term reading, random combinations): every member fails at least one of: spacelike shell, non-real root, residues of both signs, Jordan chain"
+    },
+    {
+      "checkId": "G1-kappa-zero-scale-free",
+      "passed": true,
+      "detail": "kappa = 0: every root of every scanned member lies on the null cone (R3a|kappa=0: 177 null-cone shells, 0 others; R3b|kappa=0: 177 null-cone shells, 0 others)"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0,
+  "scope": "exploration of the soldered branch of the April 2021 draft under explicitly listed choices; not the author\u0027s theory; no prediction; no measured value is used; every number is a property of the construction at quadratic order",
+  "choices": [
+    "C1 Lagrangian: draft eq. 9.4, I = \u003CT, *(O(F_B \u002B (1/2) d_B T \u002B (1/3)[T,T]) \u002B (kappa/2) T)\u003E, taken as the fundamental action; eq. 9.7-9.10 are NOT assumed (phase632: they do not follow from an action at cubic order)",
+    "C2 fields: T = displacement - eps^-1 d_0 eps (draft section 7, eq. 9.4 item 2); eps gauge-fixed to the identity at quadratic order, so T = displacement; B = A_0 \u002B eps^-1 d_0 eps (eq. 6.22)",
+    "C3 pull-back: all forms restricted to X along the canonical section (form legs in the four tangent directions only); the 14D operator O acts on the pushed-forward form and the tangent legs of its output are kept",
+    "C4 connection on the pulled-back chimeric bundle: Levi-Civita on the tangent part plus the induced connection on Sym^2 (product connection); the alternative (Levi-Civita connection of a metric on Y, which has tangent-normal components of size 1/L on the section) is NOT used",
+    "C5 background: flat X, T = 0 (trivial displacement), F = 0; a background displacement proportional to the tautological one-form is NOT explored",
+    "C6 operator: any real combination of the 20 phase632 base operators (16-dimensional span), with parameters set to the identity-eps values; pairing = (metric on forms) x (-Re Tr), phase632/636 conventions",
+    "C7 algebra of the displacement: R1 soldered Lorentz image; R2 spin(7,7); R3a soldered degree 1 \u002B Lorentz image; R3b degrees 1 \u002B 2 (truncation, not closed under O); R4 all of u(64,64), blocks not coupled to h only",
+    "C8 fibre metric G_lambda (phase652), lambda \u003E 1/4; only the signature and the Lorentz action enter",
+    "C9 kappa (coefficient of the term quadratic in T) real; kappa != 0 scaled to 1 (sets the unit of xi^2), and kappa = 0",
+    "C10 metric fluctuation h enters only through the linearised induced curvature in F_B; Hodge stars and frames are background at this order because every other term is already quadratic in T",
+    "C11 health criteria fixed before the run: no spacelike or non-real roots in xi^2; residues of one sign on physical polarisations; no Jordan chains; null cone = exactly helicity \u002B-2 with residue (2,0); off-shell kernel = 4"
+  ],
+  "verdict": {
+    "healthRegion": "empty in every reading, for every member of the family, every real kappa and every lambda \u003E 1/4",
+    "selection": "none: health does not select a member; not even the Einstein-type member is healthy, and plain first-order gravity is not a point of the family in this setting",
+    "mechanismKappaNonZero": "h has no h-h term; after eliminating T the form for h is of fourth order, so the helicity-2 part of h is a double root with a Jordan chain at the null cone (or decouples entirely)",
+    "mechanismKappaZero": "the pencil is odd under the algebra-degree grading, so every residue form has inertia (p,p,z)",
+    "universalNullCone": "every member with non-zero coupling, in R3a, R3b and R4 (kappa = 1): off-shell kernel 4; null-cone kernel 9 = 4 gauge \u002B 2 simple states of helicity \u002B-1 (residue of one sign) \u002B 3 Jordan chains of length exactly 2 (helicity 0 and \u002B-2)",
+    "additionalFailures": "degree 1\u002B2: every finite shell at xi^2 \u003C 0 (the trace form gives degree-1 and degree-2 elements opposite relative sign to a metric-induced form: inferred); residues of both signs on every shell family",
+    "r4PrincipalVariationalFamily": "(alpha \u002B beta Omega) E3A, all algebra degrees, h-decoupled blocks: three shells at xi^2 = -kappa^2/(4D), -kappa^2/(8D), -kappa^2/(16D), D = alpha^2 - beta^2: ratios 4 : 2 : 1, rigid inside this family, with residues of both signs on each shell. Not a healthy member; not an output",
+    "shellRatios": "no healthy member, hence no rigid output. For the record: member E3A on degree 1\u002B2 has two shells with ratio 2 in both R3a (-7/8, -7/4) and R3b (-1/8, -1/4), both at xi^2 \u003C 0 and both of mixed sign; other members have different shell sets",
+    "dependenceOnPhase652Choices": "lambda: none; the scale L, the horizontal distribution off the section and the tautological/frozen choice do not enter at this order; signs of the two parts of the metric: fixed to (1,3)\u002B(6,4); choice of 14D Lagrangian: replaced here by the draft\u0027s first-order one; restriction-then-variation: applies (choice C3)"
+  },
+  "effectiveFamily": {
+    "spanDimensionPhase632": 16,
+    "baseOperators": 20,
+    "r1": 0,
+    "r2": 0,
+    "r3a": 4,
+    "r3b": 4,
+    "r3bKineticOnly": 4,
+    "r4KineticAllBlocks": 14,
+    "r3EffectiveCoordinates": [
+      "first[G,C]",
+      "second[outer G,C; inner Gamma2,C]",
+      "second[outer G,A; inner Gamma2,A]",
+      "second[outer OmegaG,C; inner iOmegaGamma2,A]"
+    ]
+  },
+  "readings": [
+    {
+      "reading": "R1",
+      "description": "displacement = image of a 4D Lorentz-algebra-valued one-form under (tangent \u002B induced Sym^2) soldering; 24 \u002B 10 fields",
+      "effectiveFamilyDimension": 0,
+      "healthRegion": "empty",
+      "failsAt": "gauge-kernel 10 != 4; no massless shell",
+      "massFormInertia": [
+        12,
+        12,
+        10
+      ]
+    },
+    {
+      "reading": "R2",
+      "description": "displacement in Omega^1(X) (x) so(7,7), components soldered to 4D tensors; 364 \u002B 10 fields",
+      "effectiveFamilyDimension": 0,
+      "healthRegion": "empty",
+      "failsAt": "gauge-kernel 10 != 4; no massless shell",
+      "massFormInertia": []
+    },
+    {
+      "reading": "R3a",
+      "description": "soldered: tangent frame-like one-form (16) \u002B Lorentz image (24) \u002B h (10)",
+      "effectiveFamilyDimension": 4,
+      "healthRegion": "empty",
+      "failsAt": "kappa != 0: helicity-2 part of h is a Jordan chain at the null cone or is in the kernel; every finite shell is at xi^2 \u003C 0 with residues of both signs. kappa = 0: residues (p,p), kernel \u003E 4",
+      "massFormInertia": []
+    },
+    {
+      "reading": "R3b",
+      "description": "degrees 1 \u002B 2 of the Clifford algebra (420) \u002B h (10), components soldered to 4D tensors",
+      "effectiveFamilyDimension": 4,
+      "healthRegion": "empty",
+      "failsAt": "same as R3a",
+      "massFormInertia": []
+    },
+    {
+      "reading": "R4",
+      "description": "all of u(64,64) (65536 components): 1948 blocks not coupled to h analysed in full for 17 members; the h sector (3200 components) by exact elimination for 15 members",
+      "effectiveFamilyDimension": 14,
+      "healthRegion": "empty (argument for every member; computed for the listed members)",
+      "failsAt": "null cone: helicity \u002B-2 and one helicity-0 direction of h are Jordan chains of length 2, the only simple null-cone states have helicity \u002B-1; residues of both signs on every shell of every member with propagating content; spacelike shells or non-real roots for most",
+      "massFormInertia": []
+    }
+  ],
+  "predictions": [
+    {
+      "id": "P1",
+      "statement": "parity: all 20 base operators give identically zero kinetic form and coupling on spin-algebra-valued displacement; R1 and R2 empty, h entirely undetermined",
+      "outcome": "held"
+    },
+    {
+      "id": "P2",
+      "statement": "lambda drops out for every lambda \u003E 1/4",
+      "outcome": "held"
+    },
+    {
+      "id": "P3",
+      "statement": "no h-h term; for kappa != 0 the helicity-2 part of h is a double root with a Jordan chain or is in the kernel; never a simple (2,0); health region empty in every reading",
+      "outcome": "held (R1, R2, R3a, R3b computed in full; R4: h sector computed for 15 members by exact elimination, argument for all members)"
+    },
+    {
+      "id": "P4",
+      "statement": "effective family smaller than 16; guesses: 3 on degree 1\u002B2, about 8 on all degrees",
+      "outcome": "structure held, numbers refuted: 4 on degree 1\u002B2, 14 (kinetic forms) on all degrees"
+    },
+    {
+      "id": "P5",
+      "statement": "mixed sector: massive vectors, sign following the normal axis (6:4)",
+      "outcome": "partly refuted: both signs do occur, but the shells are at xi^2 \u003C 0, not massive, and the split is 16:14 of 30 states, not 18:12"
+    },
+    {
+      "id": "P6",
+      "statement": "all-degree blocks not coupled to h: residues of both signs for every non-zero member",
+      "outcome": "held for every member examined with propagating content in those blocks"
+    },
+    {
+      "id": "P7",
+      "statement": "shells at kappa^2 x rational; ratios depend on free coefficients; some members have negative or complex roots",
+      "outcome": "held, and understated: on degree 1\u002B2 EVERY finite shell of every scanned member is at xi^2 \u003C 0 (not predicted); non-real roots occur on all degrees for generic combinations"
+    },
+    {
+      "id": "P8",
+      "statement": "kappa = 0: all roots on the null cone, no healthy member",
+      "outcome": "held"
+    },
+    {
+      "id": "P9",
+      "statement": "controls: first-order gravity (2,0) with kernel 10; curvature-squared auxiliary toy flagged (0,5); first-order massive vector (3,0)",
+      "outcome": "held"
+    },
+    {
+      "id": "P10",
+      "statement": "pure first-order gravity is not a point of the draft family in this setting",
+      "outcome": "held: no member has a simple helicity-2 null-cone root; the control is an external pencil"
+    }
+  ],
+  "scanSummary": [
+    {
+      "scan": "R3a|kappa=1",
+      "points": 284,
+      "healthy": 0,
+      "failureCounts": {
+        "spacelike shell": 284,
+        "residues of both signs": 284,
+        "non-diagonalisable multiple root": 235,
+        "massless sector is not a simple (2,0)": 235,
+        "irrational shell with mixed signature": 177,
+        "no massless shell": 49,
+        "gauge-kernel 9 != 4": 41,
+        "gauge-kernel 10 != 4": 8
+      },
+      "membersWithoutSpacelikeNonRealOrBothSigns": 0,
+      "examples": [],
+      "massiveShells": 0,
+      "spacelikeShells": 1010,
+      "nullConeShells": 235,
+      "nonRealRoots": 0
+    },
+    {
+      "scan": "R3a|kappa=0",
+      "points": 284,
+      "healthy": 0,
+      "failureCounts": {
+        "massless sector is not a simple (2,0)": 177,
+        "residues of both signs": 173,
+        "gauge-kernel 18 != 4": 147,
+        "non-diagonalisable multiple root": 146,
+        "no massless shell": 107,
+        "gauge-kernel 24 != 4": 58,
+        "gauge-kernel 28 != 4": 28,
+        "gauge-kernel 20 != 4": 19,
+        "gauge-kernel 26 != 4": 10,
+        "gauge-kernel 36 != 4": 7,
+        "gauge-kernel 30 != 4": 7,
+        "gauge-kernel 34 != 4": 5,
+        "gauge-kernel 40 != 4": 1,
+        "gauge-kernel 42 != 4": 1,
+        "gauge-kernel 38 != 4": 1
+      },
+      "membersWithoutSpacelikeNonRealOrBothSigns": 111,
+      "examples": [
+        "(0,0,0,1): gauge-kernel 40 != 4; no massless shell",
+        "(0,0,1,-2): gauge-kernel 34 != 4; no massless shell",
+        "(0,0,1,-1): gauge-kernel 34 != 4; no massless shell",
+        "(0,0,1,0): gauge-kernel 42 != 4; no massless shell",
+        "(0,0,1,1): gauge-kernel 36 != 4; no massless shell",
+        "(0,0,1,2): gauge-kernel 34 != 4; no massless shell"
+      ],
+      "massiveShells": 0,
+      "spacelikeShells": 0,
+      "nullConeShells": 177,
+      "nonRealRoots": 0
+    },
+    {
+      "scan": "R3b|kappa=1",
+      "points": 284,
+      "healthy": 0,
+      "failureCounts": {
+        "spacelike shell": 284,
+        "residues of both signs": 284,
+        "non-diagonalisable multiple root": 235,
+        "massless sector is not a simple (2,0)": 235,
+        "irrational shell with mixed signature": 178,
+        "no massless shell": 49,
+        "gauge-kernel 9 != 4": 41,
+        "gauge-kernel 10 != 4": 8
+      },
+      "membersWithoutSpacelikeNonRealOrBothSigns": 0,
+      "examples": [],
+      "massiveShells": 0,
+      "spacelikeShells": 1486,
+      "nullConeShells": 235,
+      "nonRealRoots": 0
+    },
+    {
+      "scan": "R3b|kappa=0",
+      "points": 284,
+      "healthy": 0,
+      "failureCounts": {
+        "massless sector is not a simple (2,0)": 177,
+        "residues of both signs": 173,
+        "gauge-kernel 318 != 4": 147,
+        "non-diagonalisable multiple root": 146,
+        "no massless shell": 107,
+        "gauge-kernel 344 != 4": 30,
+        "gauge-kernel 328 != 4": 28,
+        "gauge-kernel 324 != 4": 22,
+        "gauge-kernel 320 != 4": 19,
+        "gauge-kernel 330 != 4": 7,
+        "gauge-kernel 336 != 4": 6,
+        "gauge-kernel 404 != 4": 6,
+        "gauge-kernel 354 != 4": 5,
+        "gauge-kernel 326 != 4": 5,
+        "gauge-kernel 346 != 4": 4,
+        "gauge-kernel 420 != 4": 1,
+        "gauge-kernel 362 != 4": 1,
+        "gauge-kernel 356 != 4": 1,
+        "gauge-kernel 338 != 4": 1,
+        "gauge-kernel 406 != 4": 1
+      },
+      "membersWithoutSpacelikeNonRealOrBothSigns": 111,
+      "examples": [
+        "(0,0,0,1): gauge-kernel 420 != 4; no massless shell",
+        "(0,0,1,-2): gauge-kernel 354 != 4; no massless shell",
+        "(0,0,1,-1): gauge-kernel 354 != 4; no massless shell",
+        "(0,0,1,0): gauge-kernel 362 != 4; no massless shell",
+        "(0,0,1,1): gauge-kernel 356 != 4; no massless shell",
+        "(0,0,1,2): gauge-kernel 354 != 4; no massless shell"
+      ],
+      "massiveShells": 0,
+      "spacelikeShells": 0,
+      "nullConeShells": 177,
+      "nonRealRoots": 0
+    }
+  ],
+  "r4Members": [
+    {
+      "member": "E3A (Einstein-type contraction; gauge-perpendicular, principal-variational in phase632)",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 14610,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; residues of both signs",
+      "shells": [
+        "-1/4 [spacelike] states 7792 residue (3896,3896,0) jordan 0",
+        "-1/8 [spacelike] states 5844 residue (2924,2920,0) jordan 0",
+        "-1/16 [spacelike] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    },
+    {
+      "member": "E3C",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 0,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 0,
+      "negativeResidues": 0,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "no propagating content in these blocks",
+      "shells": [],
+      "distinctShells": 0
+    },
+    {
+      "member": "OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 14610,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "residues of both signs",
+      "shells": [
+        "1/4 [massive] states 7792 residue (3904,3888,0) jordan 0",
+        "1/8 [massive] states 5844 residue (2916,2928,0) jordan 0",
+        "1/16 [massive] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    },
+    {
+      "member": "OmegaE3C",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 0,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 0,
+      "negativeResidues": 0,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "no propagating content in these blocks",
+      "shells": [],
+      "distinctShells": 0
+    },
+    {
+      "member": "first[G,C] alone (Ricci-like term only)",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 18506,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 18506,
+      "masslessShellStates": 0,
+      "positiveResidues": 9254,
+      "negativeResidues": 9252,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; residues of both signs",
+      "shells": [
+        "-1 [spacelike] states 2922 residue (1462,1460,0) jordan 0",
+        "-1/2 [spacelike] states 2922 residue (1462,1460,0) jordan 0",
+        "-1/3 [spacelike] states 974 residue (486,488,0) jordan 0",
+        "-1/4 [spacelike] states 4870 residue (2436,2434,0) jordan 0",
+        "-1/5 [spacelike] states 2922 residue (1460,1462,0) jordan 0",
+        "-1/6 [spacelike] states 2922 residue (1460,1462,0) jordan 0",
+        "-1/7 [spacelike] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 7
+    },
+    {
+      "member": "eq-9.3 two-term reading CCA (a=1,b=0,c=1,d=0)",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 22402,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 22402,
+      "masslessShellStates": 0,
+      "positiveResidues": 11202,
+      "negativeResidues": 11200,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; residues of both signs",
+      "shells": [
+        "-1/4 [spacelike] states 4870 residue (2436,2434,0) jordan 0",
+        "-1/5 [spacelike] states 2922 residue (1460,1462,0) jordan 0",
+        "-1/6 [spacelike] states 2922 residue (1460,1462,0) jordan 0",
+        "-1/7 [spacelike] states 974 residue (488,486,0) jordan 0",
+        "root 1 of 2 real of [u^2 \u002B (5/3)u \u002B 1/9] ~ -1.5971 [spacelike] states 974 residue (486,488,0) jordan 0",
+        "root 2 of 2 real of [u^2 \u002B (5/3)u \u002B 1/9] ~ -0.0695707 [spacelike] states 974 residue (486,488,0) jordan 0",
+        "root 2 of 3 real of [u^3 \u002B (25/16)u^2 \u002B (11/16)u \u002B 1/16] ~ -0.63582 [spacelike] states 2922 residue (1462,1460,0) jordan 0",
+        "root 1 of 3 real of [u^3 \u002B (25/16)u^2 \u002B (11/16)u \u002B 1/16] ~ -0.804493 [spacelike] states 2922 residue (1462,1460,0) jordan 0",
+        "root 3 of 3 real of [u^3 \u002B (25/16)u^2 \u002B (11/16)u \u002B 1/16] ~ -0.122187 [spacelike] states 2922 residue (1462,1460,0) jordan 0"
+      ],
+      "distinctShells": 9
+    },
+    {
+      "member": "random integer combination #1 of the 20 base operators [-1,2,-2,0,3,2,-2,0,-3,3,0,-1,0,3,2,-1,-3,2,2,1]",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 26298,
+      "nonRealRoots": 14660,
+      "massiveShellStates": 4870,
+      "spacelikeShellStates": 6768,
+      "masslessShellStates": 0,
+      "positiveResidues": 5824,
+      "negativeResidues": 5814,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; non-real roots; residues of both signs",
+      "shells": [
+        "1/12 [massive] states 4870 residue (2440,2430,0) jordan 0",
+        "root 1 of 2 real of [u^6 \u002B (61505863/4170272)u^5 \u002B (34163207/4170272)u^4 \u002B (846539/8340544)u^3 \u002B (-1735/33362176)u^2 \u002B (5/16681088)u \u002B 1/33362176] ~ -14.1711 [spacelike] states 1024 residue (512,512,0) jordan 0",
+        "root 2 of 2 real of [u^6 \u002B (61505863/4170272)u^5 \u002B (34163207/4170272)u^4 \u002B (846539/8340544)u^3 \u002B (-1735/33362176)u^2 \u002B (5/16681088)u \u002B 1/33362176] ~ -0.564888 [spacelike] states 1024 residue (512,512,0) jordan 0",
+        "root 1 of 2 real of [u^6 \u002B (1388291/3396649)u^5 \u002B (112764337/108692768)u^4 \u002B (4923245/217385536)u^3 \u002B (9589/108692768)u^2 \u002B (-1/108692768)u \u002B 1/217385536] ~ -0.0146677 [spacelike] states 924 residue (460,464,0) jordan 0",
+        "root 2 of 2 real of [u^6 \u002B (1388291/3396649)u^5 \u002B (112764337/108692768)u^4 \u002B (4923245/217385536)u^3 \u002B (9589/108692768)u^2 \u002B (-1/108692768)u \u002B 1/217385536] ~ -0.0114917 [spacelike] states 924 residue (464,460,0) jordan 0",
+        "root 1 of 4 real of [u^10 \u002B (36761096023/62824419904)u^9 \u002B (629251766417/565419779136)u^8 \u002B (11234104751989/54280298797056)u^7 \u002B (143858884295/19157752516608)u^6 \u002B (98500471/4789438129152)u^5 \u002B (-90025619/162840896391168)u^4 \u002B (805355/81420448195584)u^3 \u002B (1523/20355112048896)u^2 \u002B (-13/40710224097792)u \u002B 1/325681792782336] ~ -0.151242 [spacelike] states 462 residue (230,232,0) jordan 0",
+        "root 2 of 4 real of [u^10 \u002B (36761096023/62824419904)u^9 \u002B (629251766417/565419779136)u^8 \u002B (11234104751989/54280298797056)u^7 \u002B (143858884295/19157752516608)u^6 \u002B (98500471/4789438129152)u^5 \u002B (-90025619/162840896391168)u^4 \u002B (805355/81420448195584)u^3 \u002B (1523/20355112048896)u^2 \u002B (-13/40710224097792)u \u002B 1/325681792782336] ~ -0.0399414 [spacelike] states 462 residue (232,230,0) jordan 0",
+        "root 3 of 4 real of [u^10 \u002B (36761096023/62824419904)u^9 \u002B (629251766417/565419779136)u^8 \u002B (11234104751989/54280298797056)u^7 \u002B (143858884295/19157752516608)u^6 \u002B (98500471/4789438129152)u^5 \u002B (-90025619/162840896391168)u^4 \u002B (805355/81420448195584)u^3 \u002B (1523/20355112048896)u^2 \u002B (-13/40710224097792)u \u002B 1/325681792782336] ~ -0.0146677 [spacelike] states 462 residue (232,230,0) jordan 0",
+        "root 4 of 4 real of [u^10 \u002B (36761096023/62824419904)u^9 \u002B (629251766417/565419779136)u^8 \u002B (11234104751989/54280298797056)u^7 \u002B (143858884295/19157752516608)u^6 \u002B (98500471/4789438129152)u^5 \u002B (-90025619/162840896391168)u^4 \u002B (805355/81420448195584)u^3 \u002B (1523/20355112048896)u^2 \u002B (-13/40710224097792)u \u002B 1/325681792782336] ~ -0.0114917 [spacelike] states 462 residue (230,232,0) jordan 0",
+        "root 1 of 2 real of [u^10 \u002B (71337197263/4904239872)u^9 \u002B (1056383853911/201774440448)u^8 \u002B (-6158154185047/5649684332544)u^7 \u002B (4051893415175/16949052997632)u^6 \u002B (50166710509/16949052997632)u^5 \u002B (-422110151/135592423981056)u^4 \u002B (127903/4237263249408)u^3 \u002B (62983/67796211990528)u^2 \u002B (-1/1059315812352)u \u002B 1/135592423981056] ~ -14.1711 [spacelike] states 512 residue (256,256,0) jordan 0",
+        "root 2 of 2 real of [u^10 \u002B (71337197263/4904239872)u^9 \u002B (1056383853911/201774440448)u^8 \u002B (-6158154185047/5649684332544)u^7 \u002B (4051893415175/16949052997632)u^6 \u002B (50166710509/16949052997632)u^5 \u002B (-422110151/135592423981056)u^4 \u002B (127903/4237263249408)u^3 \u002B (62983/67796211990528)u^2 \u002B (-1/1059315812352)u \u002B 1/135592423981056] ~ -0.564888 [spacelike] states 512 residue (256,256,0) jordan 0"
+      ],
+      "distinctShells": 11
+    },
+    {
+      "member": "random integer combination #2 of the 20 base operators [2,-1,-2,2,1,3,2,3,3,-3,1,-3,-2,3,-2,-2,0,-1,-1,-1]",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14660,
+      "nonRealRoots": 6768,
+      "massiveShellStates": 6868,
+      "spacelikeShellStates": 1024,
+      "masslessShellStates": 0,
+      "positiveResidues": 3946,
+      "negativeResidues": 3946,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; non-real roots; residues of both signs",
+      "shells": [
+        "1/4 [massive] states 1386 residue (696,690,0) jordan 0",
+        "root 1 of 1 real of [u^3 \u002B (-647/27316)u^2 \u002B (-21/27316)u - 1/109264] ~ 0.0451834 [massive] states 924 residue (460,464,0) jordan 0",
+        "root 1 of 2 real of [u^4 \u002B (-131429/633586)u^3 \u002B (2751/316793)u^2 \u002B (-10/316793)u \u002B 1/633586] ~ 0.057409 [massive] states 1024 residue (512,512,0) jordan 0",
+        "root 2 of 2 real of [u^4 \u002B (-131429/633586)u^3 \u002B (2751/316793)u^2 \u002B (-10/316793)u \u002B 1/633586] ~ 0.150767 [massive] states 1024 residue (512,512,0) jordan 0",
+        "root 1 of 1 real of [u^5 \u002B (-323563/7894324)u^4 \u002B (-18677/71048916)u^3 \u002B (133/71048916)u^2 \u002B (1/11841486)u - 1/1136782656] ~ 0.0451834 [massive] states 462 residue (230,232,0) jordan 0",
+        "root 4 of 6 real of [u^8 \u002B (-2984077021/5190336512)u^7 \u002B (7581035177/93426057216)u^6 \u002B (-329361991/140139085824)u^5 \u002B (-15794389/420417257472)u^4 \u002B (70595/420417257472)u^3 \u002B (-317/140139085824)u^2 \u002B (25/210208628736)u \u002B 1/840834514944] ~ 0.057409 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 5 of 6 real of [u^8 \u002B (-2984077021/5190336512)u^7 \u002B (7581035177/93426057216)u^6 \u002B (-329361991/140139085824)u^5 \u002B (-15794389/420417257472)u^4 \u002B (70595/420417257472)u^3 \u002B (-317/140139085824)u^2 \u002B (25/210208628736)u \u002B 1/840834514944] ~ 0.150767 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 6 of 6 real of [u^8 \u002B (-2984077021/5190336512)u^7 \u002B (7581035177/93426057216)u^6 \u002B (-329361991/140139085824)u^5 \u002B (-15794389/420417257472)u^4 \u002B (70595/420417257472)u^3 \u002B (-317/140139085824)u^2 \u002B (25/210208628736)u \u002B 1/840834514944] ~ 0.376848 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 3 of 6 real of [u^8 \u002B (-2984077021/5190336512)u^7 \u002B (7581035177/93426057216)u^6 \u002B (-329361991/140139085824)u^5 \u002B (-15794389/420417257472)u^4 \u002B (70595/420417257472)u^3 \u002B (-317/140139085824)u^2 \u002B (25/210208628736)u \u002B 1/840834514944] ~ 0.0152736 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 1 of 6 real of [u^8 \u002B (-2984077021/5190336512)u^7 \u002B (7581035177/93426057216)u^6 \u002B (-329361991/140139085824)u^5 \u002B (-15794389/420417257472)u^4 \u002B (70595/420417257472)u^3 \u002B (-317/140139085824)u^2 \u002B (25/210208628736)u \u002B 1/840834514944] ~ -0.0168668 [spacelike] states 512 residue (256,256,0) jordan 0",
+        "root 2 of 6 real of [u^8 \u002B (-2984077021/5190336512)u^7 \u002B (7581035177/93426057216)u^6 \u002B (-329361991/140139085824)u^5 \u002B (-15794389/420417257472)u^4 \u002B (70595/420417257472)u^3 \u002B (-317/140139085824)u^2 \u002B (25/210208628736)u \u002B 1/840834514944] ~ -0.00776169 [spacelike] states 512 residue (256,256,0) jordan 0"
+      ],
+      "distinctShells": 11
+    },
+    {
+      "member": "random integer combination #3 of the 20 base operators [-2,1,3,-1,-3,-2,-1,3,-3,1,-2,-1,1,3,1,-3,0,-1,2,3]",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 26298,
+      "nonRealRoots": 16408,
+      "massiveShellStates": 5894,
+      "spacelikeShellStates": 3996,
+      "masslessShellStates": 0,
+      "positiveResidues": 4950,
+      "negativeResidues": 4940,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; non-real roots; residues of both signs",
+      "shells": [
+        "1/20 [massive] states 4870 residue (2440,2430,0) jordan 0",
+        "root 1 of 2 real of [u^6 \u002B (240783/432964)u^5 \u002B (-116973/1731856)u^4 \u002B (44691/6927424)u^3 \u002B (1143/589568)u^2 \u002B (95/13854848)u \u002B 1/27709696] ~ -0.665621 [spacelike] states 1024 residue (512,512,0) jordan 0",
+        "root 2 of 2 real of [u^6 \u002B (240783/432964)u^5 \u002B (-116973/1731856)u^4 \u002B (44691/6927424)u^3 \u002B (1143/589568)u^2 \u002B (95/13854848)u \u002B 1/27709696] ~ -0.102981 [spacelike] states 1024 residue (512,512,0) jordan 0",
+        "root 4 of 4 real of [u^10 \u002B (28852235/105210252)u^9 \u002B (-447580145/1893784536)u^8 \u002B (104752793/5681353608)u^7 \u002B (67354601/90901657728)u^6 \u002B (-142417969/242404420608)u^5 \u002B (-27343909/969617682432)u^4 \u002B (-177683/242404420608)u^3 \u002B (22619/1454426523648)u^2 \u002B (19/363606630912)u \u002B 1/2908853047296] ~ 0.322408 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 1 of 4 real of [u^10 \u002B (28852235/105210252)u^9 \u002B (-447580145/1893784536)u^8 \u002B (104752793/5681353608)u^7 \u002B (67354601/90901657728)u^6 \u002B (-142417969/242404420608)u^5 \u002B (-27343909/969617682432)u^4 \u002B (-177683/242404420608)u^3 \u002B (22619/1454426523648)u^2 \u002B (19/363606630912)u \u002B 1/2908853047296] ~ -0.665621 [spacelike] states 512 residue (256,256,0) jordan 0",
+        "root 2 of 4 real of [u^10 \u002B (28852235/105210252)u^9 \u002B (-447580145/1893784536)u^8 \u002B (104752793/5681353608)u^7 \u002B (67354601/90901657728)u^6 \u002B (-142417969/242404420608)u^5 \u002B (-27343909/969617682432)u^4 \u002B (-177683/242404420608)u^3 \u002B (22619/1454426523648)u^2 \u002B (19/363606630912)u \u002B 1/2908853047296] ~ -0.102981 [spacelike] states 512 residue (256,256,0) jordan 0",
+        "root 3 of 4 real of [u^10 \u002B (28852235/105210252)u^9 \u002B (-447580145/1893784536)u^8 \u002B (104752793/5681353608)u^7 \u002B (67354601/90901657728)u^6 \u002B (-142417969/242404420608)u^5 \u002B (-27343909/969617682432)u^4 \u002B (-177683/242404420608)u^3 \u002B (22619/1454426523648)u^2 \u002B (19/363606630912)u \u002B 1/2908853047296] ~ 0.0155353 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 1 of 2 real of [u^10 \u002B (27011090171/9695085312)u^9 \u002B (217792897409/1047069213696)u^8 \u002B (61579149817/2355905730816)u^7 \u002B (-48371172085/18847245846528)u^6 \u002B (-717689389/4188276854784)u^5 \u002B (327227419/50259322257408)u^4 \u002B (5880547/37694491693056)u^3 \u002B (100823/75388983386112)u^2 \u002B (1/495980153856)u \u002B 1/150777966772224] ~ -2.71307 [spacelike] states 462 residue (232,230,0) jordan 0",
+        "root 2 of 2 real of [u^10 \u002B (27011090171/9695085312)u^9 \u002B (217792897409/1047069213696)u^8 \u002B (61579149817/2355905730816)u^7 \u002B (-48371172085/18847245846528)u^6 \u002B (-717689389/4188276854784)u^5 \u002B (327227419/50259322257408)u^4 \u002B (5880547/37694491693056)u^3 \u002B (100823/75388983386112)u^2 \u002B (1/495980153856)u \u002B 1/150777966772224] ~ -0.0606304 [spacelike] states 462 residue (230,232,0) jordan 0"
+      ],
+      "distinctShells": 9
+    },
+    {
+      "member": "random integer combination #4 of the 20 base operators [-3,-2,0,3,-1,-1,-2,1,1,1,3,1,0,-1,-1,-3,-1,3,2,0]",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 26298,
+      "nonRealRoots": 13636,
+      "massiveShellStates": 1024,
+      "spacelikeShellStates": 11638,
+      "masslessShellStates": 0,
+      "positiveResidues": 6332,
+      "negativeResidues": 6330,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; non-real roots; residues of both signs",
+      "shells": [
+        "-1/36 [spacelike] states 4870 residue (2436,2434,0) jordan 0",
+        "root 1 of 2 real of [u^6 \u002B (4987573/2101250)u^5 \u002B (5134349/3362000)u^4 \u002B (54809/8405000)u^3 \u002B (14187/13448000)u^2 \u002B (161/16810000)u \u002B 1/67240000] ~ -0.0068505 [spacelike] states 1024 residue (512,512,0) jordan 0",
+        "root 1 of 2 real of [u^6 \u002B (1496923/1928648)u^5 \u002B (189001/1928648)u^4 \u002B (-80715/61716736)u^3 \u002B (6337/246866944)u^2 \u002B (103/123433472)u \u002B 1/246866944] ~ -0.61259 [spacelike] states 924 residue (464,460,0) jordan 0",
+        "root 2 of 2 real of [u^6 \u002B (4987573/2101250)u^5 \u002B (5134349/3362000)u^4 \u002B (54809/8405000)u^3 \u002B (14187/13448000)u^2 \u002B (161/16810000)u \u002B 1/67240000] ~ -0.00198313 [spacelike] states 1024 residue (512,512,0) jordan 0",
+        "root 2 of 2 real of [u^6 \u002B (1496923/1928648)u^5 \u002B (189001/1928648)u^4 \u002B (-80715/61716736)u^3 \u002B (6337/246866944)u^2 \u002B (103/123433472)u \u002B 1/246866944] ~ -0.177018 [spacelike] states 924 residue (460,464,0) jordan 0",
+        "root 4 of 4 real of [u^10 \u002B (1063449149/605160000)u^9 \u002B (87056077/871430400)u^8 \u002B (-222428908007/261429120000)u^7 \u002B (156193989907/3137149440000)u^6 \u002B (-4629389899/3137149440000)u^5 \u002B (88542221/2509719552000)u^4 \u002B (-1189181/3137149440000)u^3 \u002B (-1237/2091432960000)u^2 \u002B (1/24508980000)u \u002B 1/12548597760000] ~ 0.554295 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 3 of 4 real of [u^10 \u002B (1063449149/605160000)u^9 \u002B (87056077/871430400)u^8 \u002B (-222428908007/261429120000)u^7 \u002B (156193989907/3137149440000)u^6 \u002B (-4629389899/3137149440000)u^5 \u002B (88542221/2509719552000)u^4 \u002B (-1189181/3137149440000)u^3 \u002B (-1237/2091432960000)u^2 \u002B (1/24508980000)u \u002B 1/12548597760000] ~ 0.0323663 [massive] states 512 residue (256,256,0) jordan 0",
+        "root 1 of 4 real of [u^10 \u002B (1063449149/605160000)u^9 \u002B (87056077/871430400)u^8 \u002B (-222428908007/261429120000)u^7 \u002B (156193989907/3137149440000)u^6 \u002B (-4629389899/3137149440000)u^5 \u002B (88542221/2509719552000)u^4 \u002B (-1189181/3137149440000)u^3 \u002B (-1237/2091432960000)u^2 \u002B (1/24508980000)u \u002B 1/12548597760000] ~ -0.0068505 [spacelike] states 512 residue (256,256,0) jordan 0",
+        "root 2 of 4 real of [u^10 \u002B (1063449149/605160000)u^9 \u002B (87056077/871430400)u^8 \u002B (-222428908007/261429120000)u^7 \u002B (156193989907/3137149440000)u^6 \u002B (-4629389899/3137149440000)u^5 \u002B (88542221/2509719552000)u^4 \u002B (-1189181/3137149440000)u^3 \u002B (-1237/2091432960000)u^2 \u002B (1/24508980000)u \u002B 1/12548597760000] ~ -0.00198313 [spacelike] states 512 residue (256,256,0) jordan 0",
+        "root 1 of 4 real of [u^10 \u002B (590368429/468661464)u^9 \u002B (8309307863/12653859528)u^8 \u002B (230378830801/1214770514688)u^7 \u002B (267267844363/14577246176256)u^6 \u002B (-6014066809/58308984705024)u^5 \u002B (835453649/233235938820096)u^4 \u002B (601555/3239388039168)u^3 \u002B (211535/116617969410048)u^2 \u002B (347/58308984705024)u \u002B 1/233235938820096] ~ -0.61259 [spacelike] states 462 residue (230,232,0) jordan 0",
+        "root 2 of 4 real of [u^10 \u002B (590368429/468661464)u^9 \u002B (8309307863/12653859528)u^8 \u002B (230378830801/1214770514688)u^7 \u002B (267267844363/14577246176256)u^6 \u002B (-6014066809/58308984705024)u^5 \u002B (835453649/233235938820096)u^4 \u002B (601555/3239388039168)u^3 \u002B (211535/116617969410048)u^2 \u002B (347/58308984705024)u \u002B 1/233235938820096] ~ -0.177018 [spacelike] states 462 residue (232,230,0) jordan 0",
+        "root 3 of 4 real of [u^10 \u002B (590368429/468661464)u^9 \u002B (8309307863/12653859528)u^8 \u002B (230378830801/1214770514688)u^7 \u002B (267267844363/14577246176256)u^6 \u002B (-6014066809/58308984705024)u^5 \u002B (835453649/233235938820096)u^4 \u002B (601555/3239388039168)u^3 \u002B (211535/116617969410048)u^2 \u002B (347/58308984705024)u \u002B 1/233235938820096] ~ -0.00594372 [spacelike] states 462 residue (230,232,0) jordan 0",
+        "root 4 of 4 real of [u^10 \u002B (590368429/468661464)u^9 \u002B (8309307863/12653859528)u^8 \u002B (230378830801/1214770514688)u^7 \u002B (267267844363/14577246176256)u^6 \u002B (-6014066809/58308984705024)u^5 \u002B (835453649/233235938820096)u^4 \u002B (601555/3239388039168)u^3 \u002B (211535/116617969410048)u^2 \u002B (347/58308984705024)u \u002B 1/233235938820096] ~ -0.000989014 [spacelike] states 462 residue (232,230,0) jordan 0"
+      ],
+      "distinctShells": 13
+    },
+    {
+      "member": "gauge-perpendicular combination 2 E3A \u002B E3C - 3 OmegaE3A \u002B 5 OmegaE3C",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 14610,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "residues of both signs",
+      "shells": [
+        "1/20 [massive] states 7792 residue (3904,3888,0) jordan 0",
+        "1/40 [massive] states 5844 residue (2916,2928,0) jordan 0",
+        "1/80 [massive] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (1) OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 0,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 0,
+      "negativeResidues": 0,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "no propagating content in these blocks",
+      "shells": [],
+      "distinctShells": 0
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (-1) OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 0,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 0,
+      "negativeResidues": 0,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "no propagating content in these blocks",
+      "shells": [],
+      "distinctShells": 0
+    },
+    {
+      "member": "principal-variational family (2) E3A \u002B (1) OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 14610,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; residues of both signs",
+      "shells": [
+        "-1/12 [spacelike] states 7792 residue (3896,3896,0) jordan 0",
+        "-1/24 [spacelike] states 5844 residue (2924,2920,0) jordan 0",
+        "-1/48 [spacelike] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (2) OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 14610,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "residues of both signs",
+      "shells": [
+        "1/12 [massive] states 7792 residue (3904,3888,0) jordan 0",
+        "1/24 [massive] states 5844 residue (2916,2928,0) jordan 0",
+        "1/48 [massive] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    },
+    {
+      "member": "principal-variational family (3) E3A \u002B (1) OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 0,
+      "spacelikeShellStates": 14610,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "spacelike shell; residues of both signs",
+      "shells": [
+        "-1/32 [spacelike] states 7792 residue (3896,3896,0) jordan 0",
+        "-1/64 [spacelike] states 5844 residue (2924,2920,0) jordan 0",
+        "-1/128 [spacelike] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (3) OmegaE3A",
+      "kappa": "1",
+      "blocks": 1948,
+      "fields": 62336,
+      "genericKernel": 0,
+      "characteristicDegree": 14610,
+      "nonRealRoots": 0,
+      "massiveShellStates": 14610,
+      "spacelikeShellStates": 0,
+      "masslessShellStates": 0,
+      "positiveResidues": 7308,
+      "negativeResidues": 7302,
+      "jordanChains": 0,
+      "irrationalMixedShells": 0,
+      "failures": "residues of both signs",
+      "shells": [
+        "1/32 [massive] states 7792 residue (3904,3888,0) jordan 0",
+        "1/64 [massive] states 5844 residue (2916,2928,0) jordan 0",
+        "1/128 [massive] states 974 residue (488,486,0) jordan 0"
+      ],
+      "distinctShells": 3
+    }
+  ],
+  "r4HSector": [
+    {
+      "member": "E3A (Einstein-type contraction; gauge-perpendicular, principal-variational in phase632)",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 346,
+      "connectedPieces": 73,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 346,
+      "connectedPieces": 73,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        0,
+        2,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "first[G,C] alone (Ricci-like term only)",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 40,
+      "connectedPieces": 4,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "eq-9.3 two-term reading CCA (a=1,b=0,c=1,d=0)",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 1120,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "random integer combination #1 of the 20 base operators [-1,2,-2,0,3,2,-2,0,-3,3,0,-1,0,3,2,-1,-3,2,2,1]",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 2240,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "random integer combination #2 of the 20 base operators [2,-1,-2,2,1,3,2,3,3,-3,1,-3,-2,3,-2,-2,0,-1,-1,-1]",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 2240,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        0,
+        2,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "random integer combination #3 of the 20 base operators [-2,1,3,-1,-3,-2,-1,3,-3,1,-2,-1,1,3,1,-3,0,-1,2,3]",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 2240,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "random integer combination #4 of the 20 base operators [-3,-2,0,3,-1,-1,-2,1,1,1,3,1,0,-1,-1,-3,-1,3,2,0]",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 2240,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "gauge-perpendicular combination 2 E3A \u002B E3C - 3 OmegaE3A \u002B 5 OmegaE3C",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        0,
+        2,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (1) OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 10,
+      "nullConeKernel": 10,
+      "nullConeResidue": [
+        0,
+        0,
+        10
+      ],
+      "jordanChainsAtLeast2": 0,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "",
+      "helicityRadical": "0:4,\u002B-1:2,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (-1) OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 10,
+      "nullConeKernel": 10,
+      "nullConeResidue": [
+        0,
+        0,
+        10
+      ],
+      "jordanChainsAtLeast2": 0,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "",
+      "helicityRadical": "0:4,\u002B-1:2,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "principal-variational family (2) E3A \u002B (1) OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (2) OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        0,
+        2,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "principal-variational family (3) E3A \u002B (1) OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        2,
+        0,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    },
+    {
+      "member": "principal-variational family (1) E3A \u002B (3) OmegaE3A",
+      "kappa": "1",
+      "displacementComponentsCoupledToH": 938,
+      "connectedPieces": 70,
+      "offShellKernel": 4,
+      "nullConeKernel": 9,
+      "nullConeResidue": [
+        0,
+        2,
+        7
+      ],
+      "jordanChainsAtLeast2": 3,
+      "jordanChainsAtLeast3": 0,
+      "jordanChainsAtLeast4": 0,
+      "helicityKernelModRadical": "\u002B-1:1",
+      "helicityRadical": "0:3,\u002B-1:1,\u002B-2:1",
+      "simpleSpinTwo": false
+    }
+  ],
+  "r4Blocks": {
+    "total": 2048,
+    "coupledToH": 100,
+    "analysed": 1948
+  },
+  "quickMode": false
+}

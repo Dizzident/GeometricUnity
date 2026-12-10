@@ -1,0 +1,43 @@
+Phase654 predictions, written before any code of this study was compiled or run.
+Hand reasoning only. Setting: draft eq. 9.4 first-order action
+  I = < T , *( O(F_B + (1/2) d_B T + (1/3)[T,T]) + (kappa/2) T ) >,
+T = displacement - eps^-1 d_0 eps (draft section 7, eq. 9.4 item 2), eps gauge-fixed to the identity at
+quadratic order, background: flat X, canonical section, T = 0, pulled-back chimeric connection = Levi-Civita on
+the tangent part plus the induced connection on Sym^2 (flat). Quadratic Lagrangian
+  L2 = (1/2) g(T, O(dT)) + g(T, O(Riem_lin(h))) + (kappa/2) g(T,T),
+O in the span of the 20 phase632 base operators (16-dimensional), form legs restricted to X.
+
+P1  PARITY. Every base operator maps (two-form) x (algebra degree k) to (one-form) x (algebra degree of the
+    opposite parity). The pairing is diagonal in the algebra degree. Hence for a displacement valued in the spin
+    algebra alone (algebra degree 2; readings R1 and R2 as posed) both the kinetic form g(T,O(dT)) and the
+    coupling g(T,O(Riem(h))) vanish identically for ALL 20 base operators. L2 = (kappa/2) g(T,T): nothing
+    propagates, the metric fluctuation is entirely undetermined (kernel 10, not 4). Health region EMPTY in R1
+    and R2; the question as posed is degenerate there. The nearest well-defined question needs odd-degree
+    components of the draft's algebra (the draft's own ad is the full u(64,64)); readings R3a/R3b (degree 1+2)
+    and R4 (all degrees, block-wise) are added.
+P2  LAMBDA. The fibre-metric parameter lambda drops out completely for every lambda > 1/4: the trace direction
+    of Sym^2 is Lorentz-invariant, G-orthogonal to the traceless part, and its normalisation never enters.
+    No computed quantity depends on lambda.
+P3  NO h-h TERM. The metric fluctuation enters only linearly (through Riem_lin(h) paired with T). After
+    eliminating T the effective form for h is of fourth order in derivatives. For kappa != 0 and every member
+    with a non-zero coupling, the transverse-traceless part of h at the null cone is a DOUBLE root with a
+    Jordan block of length 2 (non-diagonalisable), never a simple root with residue (2,0). For members with zero
+    coupling h is pure kernel (10 > 4). So criterion "exactly one massless spin-2 with residue (2,0)" fails for
+    EVERY member in EVERY reading: health region EMPTY; health selects nothing.
+P4  The symmetric part of the principal pairing drops out of the action; the effective family is smaller than
+    16. Guess: effective dimension on R3b (degree 1+2) is 3 (at most 6); on R4 blocks about 8.
+P5  R3b mixed sector (normal-vector-valued one-form coupled to tangent-normal connection components): first-order
+    massive-vector systems, one per normal axis, residue sign following the sign of the normal axis (6 of one
+    sign, 4 of the other) whenever the mixed coupling is non-zero: wrong-sign massive vectors.
+P6  R4 blocks not coupled to h: every non-zero member has shells with residues of both signs (the pairing on
+    u(64,64) is neutral).
+P7  Massive shells sit at xi^2 = kappa^2 * (rational function of the member coefficients); mass-squared ratios
+    depend on the free coefficients; no rigid ratio. Guess (low confidence): some members also have
+    negative or complex xi^2 roots.
+P8  kappa = 0: all roots at the null cone only (scale-free), no healthy member.
+P9  Controls: first-order gravity (frame + Lorentz connection, phase637 linked model) gives null-cone residue
+    (2,0), simple, no other shell, off-shell kernel 6 + 4 = 10; the auxiliary-field form of a
+    curvature-squared system is flagged (massive shell with residue (0,5)); first-order massive vector gives
+    one massive shell with residue (3,0), kernel 0.
+P10 Pure first-order gravity is NOT a point of the draft family in this setting (no frame field and no
+    connection-connection term at T = 0); the control is run through the same engine as an external pencil.

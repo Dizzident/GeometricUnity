@@ -30259,3 +30259,34 @@ session's SUMMARIES claimed more than the study established:
 Every correction qualifies or weakens a claim; none reverses a conclusion. The
 remaining delegated studies of this session have NOT been independently
 verified and carry the same risk of overstated summaries.
+
+### Soldered branch and derivability: Phases 652-654 (2026-12-09)
+
+Phase652 (the draft's own geometry, scalar-curvature choice): the restriction
+to a section is ordinary four-dimensional gravity plus a constant that depends
+on an unfixed parameter and an unsupplied length. No rigid number. The literal
+Frobenius fibre form gives signature (7,3); the draft's (6,4) needs the trace
+sign flipped, with no value given. Signature table and fibre curvature
+confirmed by the main session with separate code.
+
+Phase653: neither the exotic-number symmetry nor the reflection symmetry can
+be derived. Kinetic health of the one-form spinor needs a fermionic gauge
+invariance that removes one family-type multiplet; three families survive only
+for one choice of compensator. Ledger: eleven hand-made inputs for one or two
+relations. This closes the fermion-relations line.
+
+Phase654 (the draft's first-order Lagrangian on the soldered branch, operator
+family as parameters, action taken as fundamental): no healthy member around
+the zero-displacement background. In the most soldered readings the operators
+vanish identically by a parity statement; in wider readings the helicity-two
+metric fluctuation is a non-diagonalisable double root. SCOPE LIMIT raised by
+the agent and accepted by the main session: the zero background is the reason
+no second-order metric term appears; the draft's own annotation points to a
+non-zero background displacement, which was not computed. The negative is
+therefore not final.
+
+Build-warning note (same day): three unused-constant warnings dating from June
+were mislabelled transient by the main session. Two were removed (phases 396,
+407). The third is in phase402's Program.cs, whose checksum is pinned by
+Phase559's preregistered contract; an edit made Phase559 fail closed, the file
+was restored byte-for-byte, and one warning remains as a documented exception.

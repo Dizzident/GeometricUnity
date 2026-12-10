@@ -1,0 +1,285 @@
+{
+  "phaseId": "phase653-exotic-number-and-reflection-derivability-audit",
+  "terminalStatus": "exotic-symmetry-and-reflection-are-imposed-inputs-not-derived-closure-holds-conditionally",
+  "checksPassed": 23,
+  "checksTotal": 23,
+  "checks": [
+    {
+      "checkId": "trace-weights-and-which-combination-is-the-14d-trace",
+      "passed": true,
+      "detail": "14D gamma-trace of the T embedding = 4 chi, of the N embedding = 10 chi (ratio 4:10); G = T \u002B N has trace 14 and intertwines 51\u002B40 of the 51\u002B40 generators; F = 5T - 2N has trace 0 (it lies in the 14D-traceless part) and intertwines 51 reduced and 0 mixed generators; T: 51/0; N: 51/0. So only T \u002B N is the 14D gamma-trace; the orthogonal family combination F sits in the 14D-irreducible traceless pie ..."
+    },
+    {
+      "checkId": "exotic-number-is-not-in-the-commutant-of-so77",
+      "passed": true,
+      "detail": "vector (x) S- = 1 x [dim 64] \u002B 1 x [dim 832] under so(14,C): commutant dimension 2 (identity and the 14D trace projector; the latter commutes with 91/91 generators). The exotic-number projector E (onto Z \u002B Q) commutes with 51/51 reduced generators and with 0/40 mixed ones; likewise the Z projector (51/51, 0/40) and the Q projector (51/51, 0/40). E is not an so(7,7)-invariant operator: the 14D-trac ..."
+    },
+    {
+      "checkId": "so77-invariant-bilinear-counts",
+      "passed": true,
+      "detail": "multiplicity of the trivial representation (characters), per pairing of {nu, 14D trace of zeta, 14D-traceless part of zeta}; zeta-zeta counted as ordered blocks (no symmetrisation). No order parameter: nu nu 0, nu zeta 0, zeta zeta 0 (no bare mass term of any kind). One derivative or a vector: nu nu 1, nu zeta 2, zeta zeta 4. Three-form: nu nu 1, nu zeta 2, zeta zeta 5. Five-form: nu nu 1, nu zeta ..."
+    },
+    {
+      "checkId": "control-covector-engine-agrees-with-linked-family-matrices",
+      "passed": true,
+      "detail": "the Grassmann-effective family-family blocks computed by this study\u0027s covector engine equal the linked phase645 FamilyMatrices (antisymmetrised with the symmetry of C Gamma_I) for all 8 structures, 9 entries, 8 form monomials"
+    },
+    {
+      "checkId": "exotic-number-versus-14d-covariant-couplings",
+      "passed": true,
+      "detail": "for normal form order parameters of degree 1 / 3 / 5 (Grassmann-effective bilinears; combinations vanishing identically removed): the exotic-number-conserving ones (family x Z and family x Q blocks all zero) number 3 of 6 / 1 of 3 / 4 of 7; they contain the trace-only structures A1, B1, C2 and equal their span in degree 1 / 3 / 5: True / True / False. Rank on family couplings: 3 of 6 / 1 of 3 / 4  ..."
+    },
+    {
+      "checkId": "control-fermionic-shift-row-of-phase649",
+      "passed": true,
+      "detail": "combinations of the eight structures invariant under the algebraic shifts zeta_mu -\u003E zeta_mu \u002B gamma_mu eps and zeta_n -\u003E zeta_n \u002B Gamma_n eps: family rank 1 of 6 / 0 of 3 / 1 of 6 (only nu couples: three families become one); invariant under the single 14D shift zeta_a -\u003E zeta_a \u002B Gamma_a eps: 3 of 6 / 1 of 3 / 3 of 6. phase649\u0027s verdict (the shift removes T and N from every non-derivative term;  ..."
+    },
+    {
+      "checkId": "control-dirac-and-rarita-schwinger-residues",
+      "passed": true,
+      "detail": "through the kinetic-inertia code at 3 rational null momenta (3;1,2,2), (7;2,3,6), (9;4,1,8): a 64-component real spinor with beta p-slash: residue inertia (32,0,0) gauge 0 (one-signed, 32 modes); the 4D Rarita-Schwinger operator on zeta_mu (256 components), written -zeta_mu^T beta gamma^(mu nu rho) p_nu zeta_rho: (32,0,64) gauge 64 = 32 one-signed helicity-3/2 modes and 64 zeros equal to the gauge ..."
+    },
+    {
+      "checkId": "spin-three-half-sector-alone-is-indefinite",
+      "passed": true,
+      "detail": "time density of -zeta_mu^T beta p-slash zeta^mu (sign with spin 3/2 positive) restricted to the gamma-traceless subspace Q (192 real components): inertia (128,64,0); on the trace subspace T (64): (64,0,0). The member (x, y) = (-1/2, 3/8) annihilates all 64 T vectors (True): it is the kinetic operator of Q alone, with the algebraic shift symmetry zeta_mu -\u003E zeta_mu \u002B gamma_mu eps; its residues at t ..."
+    },
+    {
+      "checkId": "vector-spinor-family-healthy-only-with-gauge-invariance",
+      "passed": true,
+      "detail": "19 members at 3 null momenta each: on the gauge curve 4 of 5 are healthy (the exception is x = -1/2, the Q-only operator); off the curve 0 of 14 are healthy. Healthy propagation of the spin-3/2 part requires the fermionic gauge invariance, and that invariance makes the trace combination pure gauge: in every healthy member exactly 32 modes (helicity 3/2) propagate out of the 256 components, none of ..."
+    },
+    {
+      "checkId": "healthy-member-has-t-pure-gauge",
+      "passed": true,
+      "detail": "M-std: residues (384,0,64) gauge 64; on-shell solutions purely in nu / T / N / Z / Q: 32 / 0 / 32 / 288 / 64 (Q: 32 helicity-3/2 modes \u002B 32 gauge directions p_mu eps with p-slash eps = 0; the other 32 gauge directions mix T and Q). T does not propagate: 384 = 32 (nu) \u002B 32 (N) \u002B 288 (Z) \u002B 32 (Q). Symmetries of the kinetic terms: exotic parity False, exotic number False, Z-parity True, Z-number True ..."
+    },
+    {
+      "checkId": "three-propagating-families-with-dirac-terms-have-wrong-sign-modes",
+      "passed": true,
+      "detail": "M-dirac (T given its own Dirac term, no fermionic gauge invariance): residues (448,32,0) gauge 0: wrong-sign modes; pure-sector solutions nu / T / N / Z / Q: 32 / 0 / 32 / 288 / 64. With the invariant (6,4) normal metric in M-std: (256,128,64) gauge 64 (the dressing is needed for N and Z; that member also mixes N with the family-like part of Z: exotic parity False, exotic number False, Z-parity Fa ..."
+    },
+    {
+      "checkId": "compensator-can-be-moved-but-one-family-type-multiplet-is-always-pure-gauge",
+      "passed": true,
+      "detail": "M-nu-comp: (384,0,64) gauge 64, pure-sector solutions 0 / 32 / 32 / 288 / 64: T, N and Q healthy, nu is pure gauge; exotic parity False, exotic number False, Z-parity True, Z-number True, modified number (Z \u002B1, Q -1) False. M-zf-comp: (384,0,64) gauge 64, 32 / 32 / 32 / 256 / 64: nu, T, N and Q all healthy; the compensator is the family-like K-submultiplet of Z (Z keeps 256 of 288 modes); exotic p ..."
+    },
+    {
+      "checkId": "exotic-number-with-q-charged-excludes-a-healthy-spin-three-half-sector",
+      "passed": true,
+      "detail": "M-exotic-number (no first-order term between Q and any other sector, as the U(1) exotic number of phase649 requires: Q has charge 1 and every possible partner charge 0 or 1): exotic parity True, exotic number True, Z-parity True, Z-number True, modified number (Z \u002B1, Q -1) True; residues (416,0,32) gauge 0: 32 zero-norm on-shell solutions beyond the gauge kernel (the non-simple roots of Q alone).  ..."
+    },
+    {
+      "checkId": "so77-covariant-kinetic-terms-propagate-nothing",
+      "passed": true,
+      "detail": "the eight so(7,7)-covariant one-derivative structures span a 3-dimensional space after the symmetrisation forced by anticommuting real fields; vanishing identically: A1, C1, C2, C3. Two generic members: time density inertia (64,64,832) and (64,64,832) on the 960 components (balanced, 832 null directions); the kinetic matrix has the same kernel at generic and at null momentum ((0,0,832) gauge 832 a ..."
+    },
+    {
+      "checkId": "gauge-kinetic-forms-reflection-parity",
+      "passed": true,
+      "detail": "the four dressed gauge kinetic forms are K-invariant (True). Under an internal reflection in the 6-block: 4 even, 0 odd. Under a reflection in the 4-block: 3 even, 1 odd (the two su(2) halves are exchanged: R4 would force their coefficients equal). The epsilon-tensor partners of the four forms are R-odd in either case (recalled)"
+    },
+    {
+      "checkId": "control-phase641-invariant-counts-by-torus-integration",
+      "passed": true,
+      "detail": "K-invariants on the five-form by this study\u0027s constant-term integration: degree 2: 8, degree 3: 0, degree 4: 253 (phase641: 8, 0, 253); all odd-degree counts with vectors vanish (0); every (N_K - N_twisted) is even (True)"
+    },
+    {
+      "checkId": "reflection-odd-bosonic-invariants-exist",
+      "passed": true,
+      "detail": "R-odd K-invariant polynomials (R6 = reflection in the positive 6-block; R4 in the negative 4-block). Five-form alone: quadratic 2 of 8 odd under R6 (3 under R4), quartic 100 of 253 (116 under R4). With one real vector: quadratic 3 (same type) or 3 (opposite type) of 12; quartic 176 or 176 of 419. With two real vectors: quadratic 4 (equal types) or 6 (opposite types) of 18; quartic 294 or 304 of 68 ..."
+    },
+    {
+      "checkId": "vacuum-reflection-parity",
+      "passed": true,
+      "detail": "linked phase643 parts 0-2b reproduced (True). R6: 32 diagonal elements of the coset fix v0 up to sign; R4: 0, and every R4 element maps v0 out of its K-irreducible W (q_W = 0: True; R6 keeps it in W: True), so no R4-type reflection is preserved (proved from K-invariance of W). The Kaehler-type pairing is K-invariant (True) and reflection-odd (True). v0 alone: preserved, Hessian (243,0,9), R-odd bl ..."
+    },
+    {
+      "checkId": "reflection-and-exotic-number-are-compatible",
+      "passed": true,
+      "detail": "all 40 reflections R = G_t G_n: anticommute with J (40/40), commute with the exotic projector (40/40), with the Z projector (40/40) and with the Q projector (40/40); 22 square to \u002B1. Hence R inverts the exotic-number rotation and commutes with the exotic parity: the two symmetries close into a semidirect product, neither breaks the other. No vacuum value carries exotic number (all order parameters ..."
+    },
+    {
+      "checkId": "control-phase649-exotic-number-rows-and-variants",
+      "passed": true,
+      "detail": "phase649\u0027s evaluator on its own harmful channels (14 per family: 11 with Z\u002B, 3 with Z-): c1 (exotic number) and c3 (exotic parity) forbid every family-exotic mass term, force no texture zero, allow both pairings, vacuum neutral (True, True: as in phase649). The non-derivative protection never uses the charge of the spin-3/2 sectors (a spin-1/2 field and a gamma-traceless spin-3/2 field have no Lor ..."
+    },
+    {
+      "checkId": "protected-theory-reduces-to-the-real-two-matrix-form",
+      "passed": true,
+      "detail": "phase647 rank engine through phase649\u0027s light-state solver, 5 rational points per row, ranks at C / L19 / L20 / L22 / L25. Level B (bare pairing only; phase649 control): complex 13 / 19 / 19 / 19 / 19, real 11 / 12 / 12 / 12 / 12. With a U(1) exotic symmetry and EVERY allowed pairing on (40 Z- Z\u002B terms): complex 13 / 19 / 19 / 19 / 19, real 11 / 12 / 12 / 12 / 12. With the parity only (\u002B 8 \u002B 8 sam ..."
+    },
+    {
+      "checkId": "control-phase648-rows-s-cp-and-s-cp-1",
+      "passed": true,
+      "detail": "phase648\u0027s runner at its own points (5 each): S-CP 12 parameters, ranks 11 / 12 / 12 / 12 / 12, relations against the phase-blind class 1 / 5 / 6 / 6 / 9; S-CP-1 11 parameters, ranks 10 / 11 / 11 / 11 / 11, relations 2 / 6 / 7 / 7 / 10. The protected explicit theory with real couplings (previous check) has the S-CP ranks: nothing else is left"
+    },
+    {
+      "checkId": "ledger-inputs-versus-relations",
+      "passed": true,
+      "detail": "11 hand-made inputs (listed in the ledger table) against 1 relation among charged-fermion quantities with two locked vectors (6 at L22 against the phase-blind class) or 2 with a single real vector (7 at L22). The closure is real but bought: each symmetry is an input, each brings further choices (kinetic member, vacuum member, R-odd bosonic coefficients), and the three-family count holds only for t ..."
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P2",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P3",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P4",
+      "outcome": "refuted in part"
+    },
+    {
+      "predictionId": "P5",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P6",
+      "outcome": "held (the unhealthiness is non-simple roots, not wrong-sign residues)"
+    },
+    {
+      "predictionId": "P7",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P8",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P9",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P10",
+      "outcome": "refuted in part"
+    },
+    {
+      "predictionId": "P11",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P12",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P13",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P14",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P15",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P16",
+      "outcome": "held"
+    },
+    {
+      "predictionId": "P17",
+      "outcome": "held in part"
+    }
+  ],
+  "predictionsHeld": 14,
+  "predictionsTotal": 17,
+  "answers": {
+    "Q1_exoticSymmetryDerivable": "NOT DERIVABLE. Imposed input.",
+    "Q2_reflection": "NOT a symmetry of the bosonic action as it stands; imposing it is a real restriction there too. Vacuum parity depends on the member.",
+    "Q3_closure": "CONDITIONALLY CLOSED at tree level for the non-derivative terms; what is left is exactly the real two-matrix form (S-CP: 12 parameters, or S-CP-1: 11)."
+  },
+  "ledger": {
+    "handMadeInputs": [
+      {
+        "n": 1,
+        "handMadeInput": "one chirality of the one-form spinor as the matter content",
+        "status": "chosen",
+        "evidence": "recalled (phases 635-645)"
+      },
+      {
+        "n": 2,
+        "handMadeInput": "the added conjugate sectors Z\u002B and Q\u002B that give the exotic sectors a pairing",
+        "status": "added; not part of the 14-dimensional field content",
+        "evidence": "recalled (phases 645, 649)"
+      },
+      {
+        "n": 3,
+        "handMadeInput": "the positive dressing of the normal directions in the kinetic terms (the invariant metric gives wrong-sign modes)",
+        "status": "needed; uses the coset field",
+        "evidence": "computed here (M-inv-metric), phase638/640 recalled"
+      },
+      {
+        "n": 4,
+        "handMadeInput": "the kinetic member, i.e. WHICH family-type multiplet is the compensator of the fermionic gauge invariance",
+        "status": "chosen; decides how many family-type multiplets propagate (2 or 3) and which exotic symmetry is even possible",
+        "evidence": "computed here on six members; the general statement is inferred"
+      },
+      {
+        "n": 5,
+        "handMadeInput": "an exotic symmetry on the non-derivative terms",
+        "status": "imposed; NOT derivable from 14-dimensional covariance (which correlates the family and the family-exotic blocks) and NOT from kinetic health (which excludes the phase649 form and leaves a choice among the others)",
+        "evidence": "computed here (parts 1, 2)"
+      },
+      {
+        "n": 6,
+        "handMadeInput": "the reflection R on the fermion couplings AND on the bosonic action",
+        "status": "imposed; the bosonic action is not R-symmetric by itself: five-form alone: 2 of 8 quadratic and 100 of 253 quartic invariants are R-odd; with one vector 176 / 176 of 419 quartic; with two 294 / 304 of 686",
+        "evidence": "computed here (part 3)"
+      },
+      {
+        "n": 7,
+        "handMadeInput": "R of the 6-block type rather than the 4-block type",
+        "status": "forced once R is wanted: v0 breaks every 4-block reflection",
+        "evidence": "proved/computed here"
+      },
+      {
+        "n": 8,
+        "handMadeInput": "a vacuum member that preserves R",
+        "status": "chosen: the two-vector point of phase643 breaks R spontaneously; the perpendicular (or collinear, or single-vector) member preserves it and is a local minimum modulo the orbit",
+        "evidence": "computed here (part 3)"
+      },
+      {
+        "n": 9,
+        "handMadeInput": "one real vector, or two real vectors locked into one complex vector",
+        "status": "chosen; changes the count by one",
+        "evidence": "phase648 rows reproduced here"
+      },
+      {
+        "n": 10,
+        "handMadeInput": "which weak doublets are light, and the heavy-singlet term from v0",
+        "status": "assumed",
+        "evidence": "recalled (phases 643, 647); not re-derived"
+      },
+      {
+        "n": 11,
+        "handMadeInput": "the vacuum v0 in the K-irreducible W rather than its mirror",
+        "status": "chosen (the two are exchanged by the 4-block reflection)",
+        "evidence": "computed here (q_W test)"
+      }
+    ],
+    "handMadeInputCount": 11,
+    "relationsObtained": {
+      "amongChargedFermionQuantities_twoVectorsLocked": 1,
+      "amongChargedFermionQuantities_singleVector": 2,
+      "atL22AgainstThePhaseBlindClass_twoVectorsLocked": 6,
+      "atL22AgainstThePhaseBlindClass_singleVector": 7,
+      "caveat": "the comparison class is itself the class with no phases; against the general class the count of relations is larger only because R removes the phases by hand. Counting only: no relation has been compared with anything measured, and none is a validated prediction"
+    },
+    "technicalClosure": {
+      "treeLevelNonDerivativeTerms": "closed: computed (ranks equal to the two-matrix form with every allowed term on)",
+      "stabilityUnderCorrections": "inferred, not computed: holds only if the symmetries are symmetries of the WHOLE Lagrangian and of the vacuum. For the exotic symmetry this excludes the phase649 form (the healthy kinetic terms violate it) and requires the Z-number (two propagating family-type multiplets) or the parity / modified number (three, with the family-like part of Z as compensator). For R it requires the R-odd bosonic coefficients to be absent and an R-preserving vacuum member",
+      "threeFamilyCountAppliesTo": "the M-zf-comp-type member only; with compensator T or nu the light theory has two family-type multiplets and its count was NOT computed here (unresolved)",
+      "notDone": "interacting consistency of the fermionic gauge invariance (its closure with the gauge and order-parameter couplings), anomalies, loop corrections"
+    }
+  },
+  "promotedPhysicalMassClaimCount": 0
+}

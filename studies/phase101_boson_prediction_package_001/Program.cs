@@ -147,6 +147,9 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase654SolderedFirstOrderLagrangianHealthScanPath = "studies/phase654_soldered_first_order_lagrangian_health_scan_001/output/soldered_first_order_lagrangian_health_scan_summary.json";
+const string Phase653ExoticNumberAndReflectionDerivabilityAuditPath = "studies/phase653_exotic_number_and_reflection_derivability_audit_001/output/exotic_number_and_reflection_derivability_audit_summary.json";
+const string Phase652SolderedBranchInducedGravityRatioAuditPath = "studies/phase652_soldered_branch_induced_gravity_ratio_audit_001/output/soldered_branch_induced_gravity_ratio_audit_summary.json";
 const string Phase651DressedGaugeCouplingNormalisationAuditPath = "studies/phase651_dressed_gauge_coupling_normalisation_audit_001/output/dressed_gauge_coupling_normalisation_audit_summary.json";
 const string Phase650BosonSectorSpectrumRelationCountAuditPath = "studies/phase650_boson_sector_spectrum_relation_count_audit_001/output/boson_sector_spectrum_relation_count_audit_summary.json";
 const string Phase649DerivedExoticMixingProtectionAuditPath = "studies/phase649_derived_exotic_mixing_protection_audit_001/output/derived_exotic_mixing_protection_audit_summary.json";
@@ -666,6 +669,9 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase654 = TryParseJson(Phase654SolderedFirstOrderLagrangianHealthScanPath);
+using var phase653 = TryParseJson(Phase653ExoticNumberAndReflectionDerivabilityAuditPath);
+using var phase652 = TryParseJson(Phase652SolderedBranchInducedGravityRatioAuditPath);
 using var phase651 = TryParseJson(Phase651DressedGaugeCouplingNormalisationAuditPath);
 using var phase650 = TryParseJson(Phase650BosonSectorSpectrumRelationCountAuditPath);
 using var phase649 = TryParseJson(Phase649DerivedExoticMixingProtectionAuditPath);
@@ -2202,6 +2208,33 @@ var package = new
             passedCheckCount = JsonInt(phase651.RootElement, "checksPassed"),
             checkCount = JsonInt(phase651.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase651.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    solderedBranchInducedGravityRatioAudit = phase652 is not null
+        ? new
+        {
+            status = JsonString(phase652.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase652.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase652.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase652.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    exoticNumberAndReflectionDerivabilityAudit = phase653 is not null
+        ? new
+        {
+            status = JsonString(phase653.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase653.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase653.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase653.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    solderedFirstOrderLagrangianHealthScan = phase654 is not null
+        ? new
+        {
+            status = JsonString(phase654.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase654.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase654.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase654.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

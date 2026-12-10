@@ -506,6 +506,9 @@
     <PhaseProject Include="../studies/phase649_derived_exotic_mixing_protection_audit_001/Phase649DerivedExoticMixingProtectionAudit.csproj" />
     <PhaseProject Include="../studies/phase650_boson_sector_spectrum_relation_count_audit_001/Phase650BosonSectorSpectrumRelationCountAudit.csproj" />
     <PhaseProject Include="../studies/phase651_dressed_gauge_coupling_normalisation_audit_001/Phase651DressedGaugeCouplingNormalisationAudit.csproj" />
+    <PhaseProject Include="../studies/phase652_soldered_branch_induced_gravity_ratio_audit_001/Phase652SolderedBranchInducedGravityRatioAudit.csproj" />
+    <PhaseProject Include="../studies/phase653_exotic_number_and_reflection_derivability_audit_001/Phase653ExoticNumberAndReflectionDerivabilityAudit.csproj" />
+    <PhaseProject Include="../studies/phase654_soldered_first_order_lagrangian_health_scan_001/Phase654SolderedFirstOrderLagrangianHealthScan.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

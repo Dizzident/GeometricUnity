@@ -72,7 +72,13 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 652. Phases 650-651 done 2026-12-09: the boson
+NEXT FREE PHASE NUMBER: 655. Phases 652-654 done 2026-12-09: the soldered
+branch's scalar curvature gives only ordinary gravity plus a constant (652);
+neither hand-made symmetry is derivable, ledger eleven inputs for one or two
+relations (653); the draft's first-order Lagrangian on the soldered branch has
+no healthy member around the ZERO-displacement background (654). OPEN: the
+non-zero background displacement flagged by 654 has not been computed.
+Phases 650-651 done 2026-12-09: the boson
 sector has no distinctive relation (650) and the dressed construction has four
 independent gauge-kinetic invariants, so the couplings are not tied (651).
 Independent re-verification of phases 636/640/645/646 completed the same day:
