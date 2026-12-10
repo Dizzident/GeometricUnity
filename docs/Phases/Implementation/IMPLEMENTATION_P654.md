@@ -45,3 +45,19 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-09)
+
+A separate verifier (own Python, exact, four-dimensional analogue, no study
+source read) CONFIRMED the parity statement, the absence of a metric-only
+quadratic term at zero displacement, and the null-cone structure (kernel
+9 = 4 + 2 + 3 chains). Criticisms:
+
+- The two most soldered readings are not what the draft requires: its own
+  equations need a displacement of odd algebra degree.
+- The double root is the generic behaviour of a curvature-squared form with no
+  Einstein-type term; it is an artefact of the zero background.
+- "Every finite shell is spacelike" depends on an overall sign convention the
+  draft treats as cosmetic.
+
+It also computed non-zero backgrounds; see Phase655, which agrees.

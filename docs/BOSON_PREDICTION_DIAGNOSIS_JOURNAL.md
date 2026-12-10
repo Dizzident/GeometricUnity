@@ -30290,3 +30290,31 @@ were mislabelled transient by the main session. Two were removed (phases 396,
 407). The third is in phase402's Program.cs, whose checksum is pinned by
 Phase559's preregistered contract; an edit made Phase559 fail closed, the file
 was restored byte-for-byte, and one warning remains as a documented exception.
+
+### Displaced background on the soldered branch: Phase655 (2026-12-10)
+
+Phase654's negative was a statement about the zero-displacement background.
+Phase655 repeats the scan around non-zero backgrounds, and an independent
+verifier of Phase654 computed the same question separately in a
+four-dimensional analogue. They agree:
+
+- the soldering one-form alone is not a solution;
+- a chiral combination is an exact flat-space solution with vanishing
+  potential, and on it the action contains an Einstein-type term;
+- a generic operator member is unhealthy there.
+
+Phase655 adds: the healthy members are exactly the chirally projected ones (a
+7-dimensional subspace of the 14-dimensional effective family), and on them
+the quadratic theory is the linearised Einstein form with one helicity-two
+excitation and nothing else.
+
+STANDING (main session). This is the first positive structural result on the
+draft's own branch: the mechanism the draft describes does yield the
+Einstein-type term, and consistency ties the operator to chirality. It is NOT
+a prediction: at quadratic order the healthy theory has no content beyond the
+linearised Einstein form, no ratio and no rigid number, and the result rests
+on thirteen listed choices. The health criterion for the projected members is
+established on a sample, without a derived mechanism, and the sign of the
+Einstein block needs an independent check. Anything distinctive could only
+appear at cubic order or in the coupling of the fermions on this background;
+neither has been computed.
