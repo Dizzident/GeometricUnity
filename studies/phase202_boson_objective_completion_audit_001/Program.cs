@@ -58,6 +58,8 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase651Path = "studies/phase651_dressed_gauge_coupling_normalisation_audit_001/output/dressed_gauge_coupling_normalisation_audit_summary.json";
+const string Phase650Path = "studies/phase650_boson_sector_spectrum_relation_count_audit_001/output/boson_sector_spectrum_relation_count_audit_summary.json";
 const string Phase649Path = "studies/phase649_derived_exotic_mixing_protection_audit_001/output/derived_exotic_mixing_protection_audit_summary.json";
 const string Phase648Path = "studies/phase648_real_clifford_structure_coupling_reality_audit_001/output/real_clifford_structure_coupling_reality_audit_summary.json";
 const string Phase647Path = "studies/phase647_completed_model_predictivity_parameter_count_audit_001/output/completed_model_predictivity_parameter_count_audit_summary.json";
@@ -493,6 +495,8 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase651 = File.Exists(Phase651Path) ? JsonDocument.Parse(File.ReadAllText(Phase651Path)) : null;
+using var phase650 = File.Exists(Phase650Path) ? JsonDocument.Parse(File.ReadAllText(Phase650Path)) : null;
 using var phase649 = File.Exists(Phase649Path) ? JsonDocument.Parse(File.ReadAllText(Phase649Path)) : null;
 using var phase648 = File.Exists(Phase648Path) ? JsonDocument.Parse(File.ReadAllText(Phase648Path)) : null;
 using var phase647 = File.Exists(Phase647Path) ? JsonDocument.Parse(File.ReadAllText(Phase647Path)) : null;
@@ -1157,6 +1161,18 @@ var derivedExoticMixingProtectionAuditPassed = derivedExoticMixingProtectionAudi
     && JsonInt(phase649.RootElement, "checksPassed") == 24
     && JsonInt(phase649.RootElement, "checksTotal") == 24
     && JsonInt(phase649.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var bosonSectorSpectrumRelationCountAuditMaterialized = phase650 is not null;
+var bosonSectorSpectrumRelationCountAuditPassed = bosonSectorSpectrumRelationCountAuditMaterialized
+    && JsonString(phase650!.RootElement, "terminalStatus") == "audit-complete-boson-sector-relations-are-superheavy-or-standard-doublet-or-need-unenforced-single-coupling-nothing-distinctive"
+    && JsonInt(phase650.RootElement, "checksPassed") == 20
+    && JsonInt(phase650.RootElement, "checksTotal") == 20
+    && JsonInt(phase650.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var dressedGaugeCouplingNormalisationAuditMaterialized = phase651 is not null;
+var dressedGaugeCouplingNormalisationAuditPassed = dressedGaugeCouplingNormalisationAuditMaterialized
+    && JsonString(phase651!.RootElement, "terminalStatus") == "dressed-gauge-coupling-normalisation-audit-completed-block-couplings-independent"
+    && JsonInt(phase651.RootElement, "checksPassed") == 16
+    && JsonInt(phase651.RootElement, "checksTotal") == 16
+    && JsonInt(phase651.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11709,6 +11725,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase649!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase649.RootElement, "checksPassed")}; checkCount={JsonInt(phase649.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase649.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase649 artifact not materialized",
         Phase649Path),
+    new ObjectiveChecklistItem(
+        "boson-sector-spectrum-relation-count-audit-materialized",
+        "Count the tree-level boson multiplets of our completed construction against its free parameters and record the exact relations among them, in abstract units with no measured values; counting audit only, no physical claim.",
+        bosonSectorSpectrumRelationCountAuditPassed ? "passed" : "failed",
+        bosonSectorSpectrumRelationCountAuditMaterialized
+            ? $"terminalStatus={JsonString(phase650!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase650.RootElement, "checksPassed")}; checkCount={JsonInt(phase650.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase650.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase650 artifact not materialized",
+        Phase650Path),
+    new ObjectiveChecklistItem(
+        "dressed-gauge-coupling-normalisation-audit-materialized",
+        "Count the independent gauge-kinetic invariants of the dressed construction and the resulting tree-level coupling relations at the symmetric point; exact group theory, no measured values, no physical claim.",
+        dressedGaugeCouplingNormalisationAuditPassed ? "passed" : "failed",
+        dressedGaugeCouplingNormalisationAuditMaterialized
+            ? $"terminalStatus={JsonString(phase651!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase651.RootElement, "checksPassed")}; checkCount={JsonInt(phase651.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase651.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase651 artifact not materialized",
+        Phase651Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

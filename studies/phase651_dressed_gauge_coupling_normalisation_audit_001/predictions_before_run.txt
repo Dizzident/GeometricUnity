@@ -1,0 +1,35 @@
+Phase651 predictions, written before any code of this phase was compiled or run.
+(Our construction "in the spirit of" the draft; not the author's theory. No measured value is used anywhere.)
+
+Disclosure: P1 is not independent of earlier work - phase640's STUDY.md already reports the count 4 for
+k-invariant symmetric forms on the adjoint. Everything else is a hand expectation.
+
+P1  k-invariant symmetric forms on so(6,4): dimension 4 = so(6):1 + su(2)_L:1 + su(2)_R:1 + p:1, no cross terms.
+    On the so(4) block alone: 2, and the dual (epsilon) pairing lies in the span of the two su(2) forms
+    (it is their difference), so there is no additional parity-odd form.
+P2  Invariance under the full disconnected stabiliser S(O(6)xO(4)) (one extra reflection-pair element) exchanges
+    the two su(2) forms: dimension 3.
+P3  Phase640's M_ad at the base point is the single form B_theta (equal normalisation on all four blocks),
+    inertia (45,0,0); the invariant form has inertia (21,24,0).
+P4  Four explicit G-covariant quadratic expressions in F built from sigma_phi and the four-form omega_phi span
+    the whole 4-dimensional space: equality of the block normalisations is NOT forced by so(6,4) invariance.
+    Number of independent couplings of the massless (compact) vectors: 3; plus one normalisation for the 24.
+P5  Normalisation sums tr(T_3L^2) : tr(Y^2) : tr(T_colour^2) = 1 : 5/3 : 1 in the vector 10, 2 : 10/3 : 2 in the 16,
+    8 : 40/3 : 8 in the adjoint 45.
+P6  Single-form (symmetric) point, tree level: g_3 = g_2 = g_1 with g_1^2 = (5/3) g'^2, and
+    sin^2(theta) = g'^2/(g^2+g'^2) = 3/8. Also sum T_3L^2 / sum Q^2 over the 16 = 3/8.
+P7  General block normalisations (c_6, c_L, c_R), g_i^2 = 1/c_i: 1/g'^2 = c_R + (2/3) c_6,
+    sin^2(theta) = c_L / (c_L + c_R + (2/3) c_6).
+P8  Relations among (g_3, g_2, g'): 0 for the algebra-invariant family, 1 with the su(2) exchange element imposed,
+    2 for the single form.
+P9  Parity-odd (epsilon F F) terms: 4 k-invariant forms; exactly one combination (the so(6,4)-invariant form) is a
+    total derivative; 3 are field-dependent.
+P10 h-invariant symmetric forms: 3 on h; 5 on the intermediate algebra su(3)+su(2)_L+u(1)_R+u(1)_{B-L}
+    (one abelian mixing parameter allowed by that algebra alone); the mixing entry vanishes identically on the
+    whole 4-parameter k-invariant family. On k: 7. On all of so(6,4): 9. Centraliser of h in so(6,4): dimension 2.
+P11 Toy controls: ad-invariant symmetric forms: so(4): 2, so(3,1): 2, so(3) = su(2): 1.
+P12 Gravity: the ratio of the first-order gravity coefficient to the gauge coefficients is a free parameter
+    (separately invariant terms; phase644 lists them as free).
+P13 Honesty expectation: the 3/8 value is the standard group-theory number of this embedding, not distinctive;
+    the number of undetermined thresholds exceeds the number of relations, so scale evolution cannot be
+    predictive without further input.

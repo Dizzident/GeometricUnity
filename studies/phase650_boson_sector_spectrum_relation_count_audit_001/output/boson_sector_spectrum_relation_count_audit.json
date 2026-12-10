@@ -1,0 +1,1507 @@
+{
+  "phaseId": "phase650-boson-sector-spectrum-relation-count-audit",
+  "terminalStatus": "audit-complete-boson-sector-relations-are-superheavy-or-standard-doublet-or-need-unenforced-single-coupling-nothing-distinctive",
+  "scope": "Our construction in the spirit of the April 2021 draft, not the author\u0027s theory. Tree level, abstract units, exact rational arithmetic. Ratios are ratios among states of this construction; none is identified with an observed particle and no measured value is used or predicted.",
+  "checksPassed": 20,
+  "checksTotal": 20,
+  "checks": [
+    {
+      "checkId": "control-phase641-stabiliser-and-linked-checks-reproduced",
+      "passed": true,
+      "detail": "linked phase641 parts 1-4 re-executed: 14/14 of its checks pass; stabiliser of v0 in k has dimension 12 (su(3)\u002Bsu(2)_L\u002Bu(1)_Y), orbit dimension 9; W-block curvature map rank 5 with 2 relations"
+    },
+    {
+      "checkId": "control-phase640-compact-noncompact-split-21-plus-24-reproduced",
+      "passed": true,
+      "detail": "linked phase640 CosetModel(6,4): compact 21, non-compact 24; invariant form inertia (21,24,0), dressed form at the base point (45,0,0); the 45 adapted generators used here lie in the phase640 algebra and span it (True); blocks so(6), su(2)_L, su(2)_R, p = 15,3,3,24; compact generators antisymmetric, non-compact symmetric (True)"
+    },
+    {
+      "checkId": "lambda5-action-of-so64-is-a-representation-with-euclidean-dressed-form",
+      "passed": true,
+      "detail": "rho([X,Y]) = [rho(X),rho(Y)] on Lambda^5 for 57 generator pairs covering k-k, k-p and p-p (True); agrees with the linked phase641 action on the 21 compact generators (True); with the dressed (Euclidean) form compact generators act antisymmetrically and non-compact ones symmetrically (True)"
+    },
+    {
+      "checkId": "invariant-counts-by-exact-character-counting",
+      "passed": true,
+      "detail": "K-invariant symmetric forms on the adjoint 45: 4 (independent gauge normalisations), on p: 1 (one dressing-kinetic invariant); h-invariant forms on p: 2, on the 45: 9. Potential invariants (degree 2/3/4): five-form 8/0/253; one real 10: 2/0/3; two real 10s: 6/0/21; mixed quadratic F.T: 2; mixed cubic F^2T, FT^2: 0, 0 (two 10s: 0, 0); mixed quartic with one 10: F^3T 116, F^2T^2 43, FT^3 4 (total quartic 419); with two 10s: 232, 152, 28 (total quartic 686). Invariants of type W.CL.(bidoublet)^2: 2; W^2.(bidoublet)^2: 1; two-derivative couplings p.p.W.W: 4, p.p.T.T: 4"
+    },
+    {
+      "checkId": "stage-a-noncompact-vectors-one-common-mass",
+      "passed": true,
+      "detail": "dressing vacuum only: the mass-squared operator is a scalar on p (True) with m^2 = 1 gp^2 f^2 (verified at 5 random rational points), zero on k; rank 24; exactly 1 K-invariant form on p so no splitting and one dressing-kinetic invariant; Jacobian rank 1 (single coupling) / 1 (four couplings): N = 1, r = 1, N - r = 0"
+    },
+    {
+      "checkId": "stage-b-vector-spectrum-by-h-multiplet",
+      "passed": true,
+      "detail": "with v0: sectors su(3) octet (8,1,0) [8]; colour singlets Y=0: su(2)_L \u002B Y \u002B Z\u0027 [5]; W_R (1,1,|Y|=1) [2]; X (3,1,|Y|=2/3) [6]; P1 (3,2,|Y|=1/6) [12]; P5 (3,2,|Y|=5/6) [12]. Closed forms (|v0|^2 = squared norm): m_X^2 = 1/2 g4^2 |v0|^2; m_WR^2 = 1/2 gR^2 |v0|^2; m_Z\u0027^2 = (3/2 g4^2 \u002B 1 gR^2) |v0|^2; m_P1^2 = gp^2 (1 f^2 \u002B 1/2 |v0|^2); m_P5^2 = gp^2 (1 f^2 \u002B 0 |v0|^2); all verified at 5 random rational points (True); the operator is a scalar on each irreducible sector (True); no entry connects the 21 compact and the 24 non-compact generators (True); rank 33 = 45 - 12 (True); h is exactly massless (True); the Y=0 singlet sector has exactly one massive direction (True)"
+    },
+    {
+      "checkId": "stage-b-jacobian-ranks-and-z-prime-sum-rule",
+      "passed": true,
+      "detail": "N = 5 multiplet masses. Single coupling (g, f, v0): rank 2 (per point 2,2,2,2,2), N - r = 3. Four couplings: rank 4 (per point 4,4,4,4,4), N - r = 1. The one relation with arbitrary couplings, found as the exact null vector of 6 random points: m_Z\u0027^2 \u002B (-3) m_X^2 \u002B (-2) m_WR^2 = 0. Coefficient pattern c_X = c_WR, c_Z\u0027 = 3 c_X g4^2 \u002B 2 c_WR gR^2: True"
+    },
+    {
+      "checkId": "stage-c-light-sector-rho-parameter-exact",
+      "passed": true,
+      "detail": "su(3)\u002Bu(1)_em-fixed subspace: dimension 8 in Lambda^5 (2 each in W, CL, B2, B4) and 2 per real 10. On span(su(2)_L, Y): charged block scalar, neutral block of rank 1 (True). m_W^2 = gL^2 (1/4 D \u002B 1/2 T), m_Z^2 = (gL^2 \u002B gY^2)(1/4 D \u002B 1 T), 1/gY^2 = 2/3/g4^2 \u002B 1/gR^2, cos^2 = gL^2/(gL^2\u002BgY^2) (all verified at 10 random points with four couplings: True); rho = 1 for every doublet-type value (True); rho = (D \u002B 2T)/(D \u002B 4T) with the CL triplet-type value (True); v0 and Im Omega do not enter (True); single coupling: cos^2 = 5/8. Per type: phi1[e8]: rho = 1; phi1[e9]: rho = 1; phi2[e8]: rho = 1; phi2[e9]: rho = 1; t[B2:0]: rho = 1; t[B2:1]: rho = 1; t[B4:0]: rho = 1; t[B4:1]: rho = 1; t[CL:0]: rho = 1/2; t[CL:1]: rho = 1/2"
+    },
+    {
+      "checkId": "stage-c-full-matrix-structure-and-jacobian-ranks",
+      "passed": true,
+      "detail": "full 45x45 operator at generic rational points of six models: rank 36 = 45 - 9, kernel = su(3)\u002Bu(1)_em, sectors (colour, |Q|) invariant (True); 9 distinct nonzero masses (True): 2 neutral singlets, 2 charged singlets, colour triplets |Q|=2/3 (2), 1/3 (2), 4/3 (1). Jacobian ranks r (N - r): C-single-real10: 3 (6); C-single-complex10: 4 (5); C-single-full: 8 (1); C-four-real10: 6 (3); C-four-complex10: 7 (2); C-four-full: 9 (0)"
+    },
+    {
+      "checkId": "stage-c-single-coupling-real-10-closed-forms-and-trace-sum-rules",
+      "passed": true,
+      "detail": "single coupling g = 1, one real 10 with value t e8, v0 = u Re Omega (|v0|^2 = 16 u^2): every sector\u0027s sum and product of mass-squared is an exact homogeneous polynomial in (f, u, t), fitted and verified at 5 further points (True); the five traces depend on three combinations, giving 2 exact linear sum rules, verified at 5 fresh points (True): (1)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-2)*(m_W^2\u002Bm_WR^2) \u002B (-2)*(sum |Q|=2/3) \u002B (1)*(sum |Q|=1/3) = 0 ; (1/2)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-1/2)*(m_W^2\u002Bm_WR^2) \u002B (-1)*(sum |Q|=2/3) \u002B (1)*m^2[|Q|=4/3] = 0. The six relations among the nine masses, verified at 5 random points (True): (1) the |Q|=2/3 pair is (m_X^2, m_X^2 \u002B m_43^2), m_43^2 = g^2 f^2 the |Q|=4/3 mass ; (2,3) the |Q|=1/3 pair is (m_43^2 \u002B m_W^2, m_43^2 \u002B m_WR^2) ; (4) m_Z^2 \u002B m_Z\u0027^2 - m_W^2 - m_WR^2 = 4 m_X^2 ; (5) m_Z^2 m_Z\u0027^2 = 8 m_W^2 m_WR^2 ; (6) 2 m_W^2 m_WR^2 = m_X^2 (m_W^2 \u002B m_WR^2 - m_X^2)"
+    },
+    {
+      "checkId": "stage-c-explicit-relations-with-four-couplings-and-trace-relations",
+      "passed": true,
+      "detail": "four couplings, one real 10 (N - r = 3): the three relations (F1) m_Z^2 m_Z\u0027^2 = 2 m_W^2 m_WR^2 \u002B 3 m_X^2 (2 (m_W^2 \u002B m_WR^2) - (m_Z^2 \u002B m_Z\u0027^2) \u002B 3 m_X^2) ; (F2) (sum of the |Q|=1/3 pair) = 2 m_43^2 \u002B E \u002B 2 G ; (F3) (product of the |Q|=1/3 pair) = m_43^4 \u002B m_43^2 (E \u002B 2 G) \u002B E G ; with m_X^2 the |Q|=2/3 mass that does not involve gp or f, m_P^2 the other one, E = m_P^2 - m_43^2, C = m_Z^2 \u002B m_Z\u0027^2 - m_W^2 - m_WR^2 - 3 m_X^2, G = E (m_W^2 \u002B m_WR^2 - C - m_W^2 m_WR^2 / C) / C hold exactly at 5 random rational points (True). Linear trace relations at a single coupling (null space over 7 random points, verified at 3 more: True): complex 10: (1)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-2)*(m_W^2\u002Bm_WR^2) \u002B (-2)*(sum |Q|=2/3) \u002B (1)*(sum |Q|=1/3) = 0 ; (1/2)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-1/2)*(m_W^2\u002Bm_WR^2) \u002B (-1)*(sum |Q|=2/3) \u002B (1)*m^2[|Q|=4/3] = 0; all fixed values: none"
+    },
+    {
+      "checkId": "stage-c-second-order-shift-of-the-light-sector",
+      "passed": true,
+      "detail": "exact second-order operator on the unbroken algebra of stage B (kernel against range of the stage-B operator): its first-order part equals the light-sector operator of the previous check (True), the photon direction is exactly massless in the full matrix. Single coupling, one real 10: (delta m_W^2/m_W^2 - delta m_Z^2/m_Z^2) |v0|^2/|phi|^2 = -23/50, the same exact number at 4 points with different g, f, v0, phi (True). Four couplings (2,3,5,1), complex 10 sample: -799/2304 (not universal)"
+    },
+    {
+      "checkId": "stage-b-scalar-h-types-and-goldstone-count",
+      "passed": true,
+      "detail": "Lambda^5 at v0 splits into 16 h-types (real irreducible types, triality-refined), total dimension 252; absorbed directions 9 = 9 broken compact generators; physical multiplets N_s = 20; h-invariant forms on the 243-dimensional slice counted from the types: 34 (phase641 character count: 34); every unit Hessian and the non-compact mixing form preserve each type block (True); on shell H = s l1 H1 \u002B s l2 H2 \u002B m2 H3 exactly, checked at the phase641 stable point and at a second point with s = 1/4 (True); stable-point Hessian inertia (243,0,9)"
+    },
+    {
+      "checkId": "general-five-form-potential-forces-one-scalar-sum-rule",
+      "passed": true,
+      "detail": "the linked phase641 curvature map (7 quartic invariants on W -\u003E 7 block curvatures, rank 5) has a 2-dimensional relation space; the (3,1)|Y|=1/3 block also occurs in A1 and A5 and mixes through the 4 invariants of type W^3X, so its W-W entry is not a mass. Eliminating it leaves exactly one relation among multiplets that occur once in Lambda^5: (-2)*m^2[(6,1)|Y|=1/3] \u002B (2)*m^2[(3,1)|Y|=4/3] \u002B (1)*m^2[(6,1)|Y|=4/3] \u002B (-1)*m^2[(1,1)|Y|=2] = 0. It holds for every quartic K-invariant potential of the five-form (W-W block of the Hessian receives contributions only from the 7 W quartics and the radial equation: proved from the invariant types) and is verified on the explicit family at two points (True)"
+    },
+    {
+      "checkId": "general-potential-rank-lower-bound-from-an-enlarged-invariant-family",
+      "passed": true,
+      "detail": "199 quartic K-invariants (three families: Re tr(A(E_a w) A(E_b w)^dag A(E_c w) A(E_d w)^dag) with the 12 K-equivariant endomorphisms E of Lambda^5 and A the 16x16 bilinear matrix; the 7 phase641 quartics on W; moment-map and exchange quartics built from the k-action) plus the 7 quadratic invariants other than the W norm: every gradient at v0 is radial (True); every on-shell Hessian annihilates the 9 orbit directions (True); their Hessians span 31 of the 34 h-invariant forms on the slice (at most 32 possible because of the two W-W relations); on the W-only blocks they span 5 (phase641: 5); Jacobian rank of the 20 multiplet masses with respect to the 206 couplings at 3 random base points: 19,19,19. Lower bound 19 meets the upper bound from the proved sum rule: the general potential forces EXACTLY ONE relation among the scalar multiplet masses at stage B"
+    },
+    {
+      "checkId": "stage-b-explicit-family-jacobian-ranks",
+      "passed": true,
+      "detail": "explicit phase641 family (s = |v0|^2/16, l1, l2, m2; mu2 eliminated by the radial equation) with the canonical coupling to the non-compact vectors: N_s = 20 scalar multiplets; Jacobian rank 3 without the non-compact mixing (f -\u003E infinity) and 4 with it (per point 4,4,4,4,4). Vectors \u002B scalars: N = 25; single coupling r = 5 (N - r = 20); four couplings r = 7 (N - r = 18)"
+    },
+    {
+      "checkId": "stage-c-scalars-phase643-family-reproduced-and-goldstone-count",
+      "passed": true,
+      "detail": "phase643 explicit family rebuilt on the linked phase641 Hessian (its Hessian routine is a local function and cannot be linked): one real 10: inertia (250,0,12), k-orbit rank 12, annihilated True; complex 10 with alignment coupling: (260,0,12), orbit rank 12, annihilated True. Absorbed scalars 12 from the matter fields \u002B 24 coset directions = 36 = broken generators; physical scalars in the bidoublet sector: 1 (real 10) or 5 (complex 10)"
+    },
+    {
+      "checkId": "goldstone-counting-matches-broken-generators-at-every-stage",
+      "passed": true,
+      "detail": "dimension of the G-orbit of the vacuum (coset point, v0, doublet value) = broken generators = rank of the vector mass operator = absorbed scalars: stage A 24 / 24 / 24; stage B 33 / 33 / 33; stage C 36 / 36 / 36"
+    },
+    {
+      "checkId": "controls-known-answer-toys",
+      "passed": true,
+      "detail": "{ toy = su(2) with a doublet of unit norm (real 4-vector), expected = three equal masses g^2/4, found = eigenvalue 1/4 with multiplicity 3, ok = True }; { toy = su(2) with a real triplet of unit norm, expected = two equal massive, one massless, found = eigenvalue 1/2 x 2, zero x 1, ok = True }; { toy = su(3) with adjoint value diag(1,1,-2), expected = 4 massless (su(2)\u002Bu(1)) \u002B 4 equal, mass-squared (a-c)^2 = 9, found = zero x 4, 9 x 4, ok = True }; { toy = su(3) with adjoint value diag(1,2,-3), expected = 2 massless \u002B pairs at (a-b)^2 = 1, (b-c)^2 = 25, (a-c)^2 = 16, found = zero x 2, 1 x 2, 25 x 2, 16 x 2, ok = True }; { toy = su(2)_L x u(1)_Y with a doublet / with a Y = 1 triplet (actual representations), expected = rho = 1, m_W^2 = gL^2 |phi|^2/4; rho = 1/2, found = rho = 1, m_W^2/gL^2 = 1/4; rho = 1/2, ok = True }"
+    },
+    {
+      "checkId": "explicit-relations-verified-at-random-rational-points",
+      "passed": true,
+      "detail": "stage B, single coupling: m_WR^2/m_X^2 = 1, m_Z\u0027^2/m_X^2 = 5, (m_P1^2 - m_P5^2)/m_X^2 = 1; four couplings: m_Z\u0027^2 = 3 m_X^2 \u002B 2 m_WR^2; each verified at 5 random rational points"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "stage A: one common mass-squared 1 gp^2 f^2, one invariant form on p, N - r = 0"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "broken compact vectors 6 \u002B 2 \u002B 1, no mixing with the 24, which split into (3,2,1/6) \u002B (3,2,5/6)"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "c_X = c_WR = 1/2; m_Z\u0027^2 = 3 m_X^2 \u002B 2 m_WR^2: True; non-compact |v0|^2 coefficients 1/2 and 0 (unequal predicted: True)"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "stage B: single coupling r = 2, four couplings r = 4 (predicted 2 and 4)"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "rho = 1 for doublets, (D\u002B2T)/(D\u002B4T) with the triplet, v0 absent, cos^2 = 5/8 at a single coupling"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "rank 36 and 9 distinct masses: True; r(single, real 10) = 3 (predicted 3); r(four couplings, full content) = 9 (predicted 9)"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "second-order shift coefficient -23/50: nonzero and constant (True); both light masses pushed down (True)"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "Goldstone counts 24 / 33 / 36 at stages A / B / C; 243 physical five-form scalars at stage B"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "explicit-family ranks 3 / 4 (predicted \u003C= 3 / \u003C= 4); general-potential sum rule: (-2)*m^2[(6,1)|Y|=1/3] \u002B (2)*m^2[(3,1)|Y|=4/3] \u002B (1)*m^2[(6,1)|Y|=4/3] \u002B (-1)*m^2[(1,1)|Y|=2] = 0"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "no cubic invariants; one real 10: 2, 3; five-form 8, 253; F^2T^2: 43 (\u003E= 3 predicted); W.CL.(bidoublet)^2: 2 (\u003E= 1 predicted)"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "K-invariant forms on the adjoint: 4"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "observed": "all five known-answer toys reproduce the hand values"
+    },
+    {
+      "predictionId": "P13",
+      "held": true,
+      "observed": "every fixed-number relation is superheavy-only or the standard doublet statement or needs the single-coupling choice; see the relations table"
+    }
+  ],
+  "predictionsHeld": 13,
+  "predictionsTotal": 13,
+  "verdict": {
+    "question": "Does the boson sector of the completed construction impose relations among tree-level boson masses?",
+    "answer": "Only of three kinds: (1) relations among superheavy states that follow from the breaking chain and the order-parameter representation; (2) the standard doublet statement for the light vectors; (3) fixed numbers that need the single-coupling choice, which the dressed action does not enforce. With four independent gauge normalisations and the full vacuum content the vector count closes with no relation.",
+    "electroweakScaleBeyondStandard": "none",
+    "distinctive": "none"
+  },
+  "tables": {
+    "invariantCounts": {
+      "method": "multiplicity of the trivial representation of k = so(6)\u002Bso(4) from weight multisets (linked phase641 WeylCounter); G-invariant functions of (coset field, matter fields) correspond one-to-one to K-invariant functions of the matter fields in the gauge where the coset field sits at the base point (proved: G acts transitively on the coset with stabiliser K)",
+      "gaugeKineticForms": {
+        "onAdjoint45": 4,
+        "meaning": "so(6), su(2)_L, su(2)_R and p normalisations are independent G-invariant couplings (phase640 statement reproduced by an independent count)"
+      },
+      "dressingKineticForms": {
+        "onP": 1
+      },
+      "matterKineticForms": {
+        "fiveForm": 8,
+        "oneRealTen": 2,
+        "twoRealTens": 6
+      },
+      "cubic": {
+        "fiveForm": 0,
+        "oneTen": 0,
+        "mixedOneTen": 0,
+        "mixedTwoTens": 0,
+        "reason": "-1 lies in K and every field is odd (proved); the count confirms it"
+      },
+      "quadratic": {
+        "fiveForm": 8,
+        "oneRealTen": 2,
+        "twoRealTens": 6,
+        "mixed": 2
+      },
+      "quartic": {
+        "fiveForm": 253,
+        "oneRealTen": 3,
+        "twoRealTens": 21,
+        "mixedOneTen": {
+          "f3T": 116,
+          "f2T2": 43,
+          "fT3": 4
+        },
+        "mixedTwoTens": {
+          "f3T": 232,
+          "f2T2": 152,
+          "fT3": 28
+        },
+        "totalWithOneTen": 419,
+        "totalWithTwoTens": 686
+      },
+      "generalPotentialCouplings": {
+        "fiveFormAlone": 261,
+        "withOneRealTen": 431,
+        "withTwoRealTens": 704
+      },
+      "tripletSource": {
+        "w_CL_bidoubletSquared": 2,
+        "meaning": "an invariant linear in the su(2)_L-triplet component CL exists once v0 (in W) and a doublet value are present, so a triplet-type value is induced by the general potential"
+      },
+      "nonCompactVectorMassCouplings": {
+        "hInvariantFormsOnP": 2,
+        "twoDerivativeInvariants_ppWW": 4,
+        "ppTT": 4
+      },
+      "evidence": "computed (exact)"
+    },
+    "stageA": {
+      "unbroken": "k = so(6)\u002Bso(4) (21 massless vectors)",
+      "multiplets": [
+        {
+          "multiplet": "non-compact vectors",
+          "kRepresentation": "(6;2,2)",
+          "realDimension": 24,
+          "massSquared": "1 gp^2 f^2",
+          "status": "computed (operator is a scalar on p); proved (p is K-irreducible: 1 invariant form)"
+        }
+      ],
+      "scalars": "24 coset directions: all would-be Goldstone modes, absorbed by the 24 vectors; no physical scalar and no potential (G acts transitively on the coset)",
+      "count": {
+        "n": 1,
+        "rSingleCoupling": 1,
+        "rFourCouplings": 1,
+        "relations": 0,
+        "ranksPerPoint": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "stageB": {
+      "unbroken": "h = su(3)\u002Bsu(2)_L\u002Bu(1)_Y (12 massless vectors)",
+      "vacuumValues": "v0 only: the h-fixed subspace of Lambda^5 is the plane (Re Omega, Im Omega), one k-orbit direction, so the phase641 vacuum needs no further vacuum value (phase641, re-executed)",
+      "multiplets": [
+        {
+          "multiplet": "X",
+          "hRepresentation": "(3,1,|Y|=2/3) complex",
+          "realDimension": 6,
+          "origin": "so(6)/su(3)\u002Bu(1)",
+          "massSquared": "1/2 g4^2 |v0|^2"
+        },
+        {
+          "multiplet": "W_R",
+          "hRepresentation": "(1,1,|Y|=1) complex",
+          "realDimension": 2,
+          "origin": "su(2)_R",
+          "massSquared": "1/2 gR^2 |v0|^2"
+        },
+        {
+          "multiplet": "Z\u0027",
+          "hRepresentation": "(1,1,0) real",
+          "realDimension": 1,
+          "origin": "combination of B-L and T3R orthogonal to Y",
+          "massSquared": "(3/2 g4^2 \u002B 1 gR^2) |v0|^2"
+        },
+        {
+          "multiplet": "P1",
+          "hRepresentation": "(3,2,|Y|=1/6) complex",
+          "realDimension": 12,
+          "origin": "p",
+          "massSquared": "gp^2 (1 f^2 \u002B 1/2 |v0|^2)"
+        },
+        {
+          "multiplet": "P5",
+          "hRepresentation": "(3,2,|Y|=5/6) complex",
+          "realDimension": 12,
+          "origin": "p",
+          "massSquared": "gp^2 (1 f^2 \u002B 0 |v0|^2)"
+        }
+      ],
+      "mixingBetweenThe24AndThe9": "none: computed (all 21 x 24 entries vanish at every sampled point) and proved (the 24 are su(2)_L doublets, the 9 are su(2)_L singlets)",
+      "caveatNonCompact": "P5 receives nothing from v0 because Lambda^5 contains no (3,2,|Y|=5/6) (present h-types of that kind: (3,2)|Y|=1/6 and (3,2)|Y|=7/6 only), so rho(X) v0 = 0 on P5 for every K-invariant kinetic normalisation; the |v0|^2 coefficient of P1 is that of the canonical Euclidean dressed kinetic term of the five-form; the general dressed action has 8 kinetic forms on the five-form and 4 two-derivative couplings of type p.p.W.W, and symmetry allows 2 independent masses on p, so with general normalisations m_P1^2 and m_P5^2 are independent",
+      "count": {
+        "n": 5,
+        "rSingleCoupling": 2,
+        "relationsSingleCoupling": 3,
+        "rFourCouplings": 4,
+        "relationsFourCouplings": 1,
+        "ranksPerPointSingle": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "ranksPerPointFour": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "stageCLight": {
+      "level": "leading order in (electroweak values)/|v0|: mass operator on the unbroken algebra h of stage B",
+      "definitions": "D = sum of squared norms of doublet-type values (bidoublet of each real 10; (1;2,2) inside B2 and B4); T = squared norm of the su(2)_L-triplet value in CL; real fields with kinetic term 1/2 |D w|^2",
+      "mW2": "gL^2 (1/4 D \u002B 1/2 T)",
+      "mZ2": "(gL^2 \u002B gY^2) (1/4 D \u002B 1 T)",
+      "hyperchargeCoupling": "1/gY^2 = 2/3/g4^2 \u002B 1/gR^2",
+      "cos2": "gL^2/(gL^2 \u002B gY^2)",
+      "rho": "m_W^2/(m_Z^2 cos^2) = (D \u002B 2T)/(D \u002B 4T); = 1 for doublets only; = 1/2 for the triplet alone",
+      "neutralToCharged": "m_Z^2/m_W^2 = (1/cos^2) (D \u002B 4T)/(D \u002B 2T)",
+      "vRType": "v0 (the su(2)_R-triplet, su(2)_L-singlet value) is h-invariant and does not enter at this order",
+      "singleCoupling": "cos^2 = 5/8 at g4 = gL = gR (tree level, no scale evolution; not enforced by the dressed action)",
+      "perType": [
+        "phi1[e8]: rho = 1",
+        "phi1[e9]: rho = 1",
+        "phi2[e8]: rho = 1",
+        "phi2[e9]: rho = 1",
+        "t[B2:0]: rho = 1",
+        "t[B2:1]: rho = 1",
+        "t[B4:0]: rho = 1",
+        "t[B4:1]: rho = 1",
+        "t[CL:0]: rho = 1/2",
+        "t[CL:1]: rho = 1/2"
+      ],
+      "evidence": "computed (exact, random rational points); the doublet statement is the standard one (recalled) and is reproduced"
+    },
+    "stageCFull": {
+      "unbroken": "su(3)\u002Bu(1)_em (9 massless vectors)",
+      "sectors": [
+        {
+          "sector": "su(3) octet",
+          "realDimension": 8
+        },
+        {
+          "sector": "colour singlets Q=0",
+          "realDimension": 3
+        },
+        {
+          "sector": "colour singlets |Q|=1",
+          "realDimension": 4
+        },
+        {
+          "sector": "colour triplets |Q|=2/3",
+          "realDimension": 12
+        },
+        {
+          "sector": "colour triplets |Q|=1/3",
+          "realDimension": 12
+        },
+        {
+          "sector": "colour triplets |Q|=4/3",
+          "realDimension": 6
+        }
+      ],
+      "observables": [
+        "p1[neutral singlets] = m_Z^2 \u002B m_Z\u0027^2",
+        "p2[neutral singlets] = m_Z^4 \u002B m_Z\u0027^4",
+        "p1[charged singlets] = m_W^2 \u002B m_WR^2",
+        "p2[charged singlets]",
+        "p1[triplets |Q|=2/3]",
+        "p2[triplets |Q|=2/3]",
+        "p1[triplets |Q|=1/3]",
+        "p2[triplets |Q|=1/3]",
+        "m^2[triplet |Q|=4/3]"
+      ],
+      "note": "sectors with two distinct eigenvalues are represented by their power sums p1, p2 (equivalent to the eigenvalues wherever these are distinct, which is checked at each sampled point)",
+      "models": [
+        {
+          "model": "C-single-real10",
+          "content": "single coupling; f, v0, one real 10 doublet value",
+          "freeParameters": [
+            "g4^2",
+            "f^2",
+            "t[W:ReOmega]",
+            "phi1[e8]"
+          ],
+          "rankOfMassOperator": 36,
+          "kernelIsSu3PlusQ": true,
+          "sectorsInvariant": true,
+          "nineDistinctNonzeroMasses": true,
+          "n": 9,
+          "r": 3,
+          "relations": 6,
+          "ranksPerPoint": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "model": "C-single-complex10",
+          "content": "single coupling; f, v0, complex 10 (two magnitudes and a relative phase)",
+          "freeParameters": [
+            "g4^2",
+            "f^2",
+            "t[W:ReOmega]",
+            "phi1[e8]",
+            "phi2[e8]",
+            "phi2[e9]"
+          ],
+          "rankOfMassOperator": 36,
+          "kernelIsSu3PlusQ": true,
+          "sectorsInvariant": true,
+          "nineDistinctNonzeroMasses": true,
+          "n": 9,
+          "r": 4,
+          "relations": 5,
+          "ranksPerPoint": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "model": "C-single-full",
+          "content": "single coupling; f and every su(3)\u002Bu(1)_em-fixed value (8 five-form \u002B 4 ten)",
+          "freeParameters": [
+            "g4^2",
+            "f^2",
+            "t[W:ReOmega]",
+            "t[W:ImOmega]",
+            "t[CL:0]",
+            "t[CL:1]",
+            "t[B2:0]",
+            "t[B2:1]",
+            "t[B4:0]",
+            "t[B4:1]",
+            "phi1[e8]",
+            "phi1[e9]",
+            "phi2[e8]",
+            "phi2[e9]"
+          ],
+          "rankOfMassOperator": 36,
+          "kernelIsSu3PlusQ": true,
+          "sectorsInvariant": true,
+          "nineDistinctNonzeroMasses": true,
+          "n": 9,
+          "r": 8,
+          "relations": 1,
+          "ranksPerPoint": [
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "model": "C-four-real10",
+          "content": "four couplings; f, v0, one real 10 doublet value",
+          "freeParameters": [
+            "g4^2",
+            "gL^2",
+            "gR^2",
+            "gp^2",
+            "f^2",
+            "t[W:ReOmega]",
+            "phi1[e8]"
+          ],
+          "rankOfMassOperator": 36,
+          "kernelIsSu3PlusQ": true,
+          "sectorsInvariant": true,
+          "nineDistinctNonzeroMasses": true,
+          "n": 9,
+          "r": 6,
+          "relations": 3,
+          "ranksPerPoint": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "model": "C-four-complex10",
+          "content": "four couplings; f, v0, complex 10",
+          "freeParameters": [
+            "g4^2",
+            "gL^2",
+            "gR^2",
+            "gp^2",
+            "f^2",
+            "t[W:ReOmega]",
+            "phi1[e8]",
+            "phi2[e8]",
+            "phi2[e9]"
+          ],
+          "rankOfMassOperator": 36,
+          "kernelIsSu3PlusQ": true,
+          "sectorsInvariant": true,
+          "nineDistinctNonzeroMasses": true,
+          "n": 9,
+          "r": 7,
+          "relations": 2,
+          "ranksPerPoint": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        {
+          "model": "C-four-full",
+          "content": "four couplings; f and every fixed value",
+          "freeParameters": [
+            "g4^2",
+            "gL^2",
+            "gR^2",
+            "gp^2",
+            "f^2",
+            "t[W:ReOmega]",
+            "t[W:ImOmega]",
+            "t[CL:0]",
+            "t[CL:1]",
+            "t[B2:0]",
+            "t[B2:1]",
+            "t[B4:0]",
+            "t[B4:1]",
+            "phi1[e8]",
+            "phi1[e9]",
+            "phi2[e8]",
+            "phi2[e9]"
+          ],
+          "rankOfMassOperator": 36,
+          "kernelIsSu3PlusQ": true,
+          "sectorsInvariant": true,
+          "nineDistinctNonzeroMasses": true,
+          "n": 9,
+          "r": 9,
+          "relations": 0,
+          "ranksPerPoint": [
+            9,
+            9,
+            9,
+            9,
+            9
+          ]
+        }
+      ]
+    },
+    "stageCSingleCouplingRealTen": {
+      "conventions": "g = 1 (multiply every mass-squared by g^2), f = dressing scale, u = |v0|/4, t = |doublet value of the real 10|",
+      "closedForms": [
+        {
+          "sector": "neutral singlets (Z, Z\u0027)",
+          "sumOfTheTwoMassSquared": "(40)*u^2 \u002B (1/2)*t^2",
+          "productOfTheTwoMassSquared": "(16)*u^2*t^2"
+        },
+        {
+          "sector": "charged singlets (W, W_R)",
+          "sumOfTheTwoMassSquared": "(8)*u^2 \u002B (1/2)*t^2",
+          "productOfTheTwoMassSquared": "(2)*u^2*t^2"
+        },
+        {
+          "sector": "triplets |Q|=2/3",
+          "sumOfTheTwoMassSquared": "(1)*f^2 \u002B (16)*u^2",
+          "productOfTheTwoMassSquared": "(8)*f^2*u^2 \u002B (64)*u^4"
+        },
+        {
+          "sector": "triplets |Q|=1/3",
+          "sumOfTheTwoMassSquared": "(2)*f^2 \u002B (8)*u^2 \u002B (1/2)*t^2",
+          "productOfTheTwoMassSquared": "(1)*f^4 \u002B (8)*f^2*u^2 \u002B (1/2)*f^2*t^2 \u002B (2)*u^2*t^2"
+        },
+        {
+          "sector": "triplet |Q|=4/3",
+          "sumOfTheTwoMassSquared": "(1)*f^2",
+          "productOfTheTwoMassSquared": "n/a (one multiplet)"
+        }
+      ],
+      "traceSumRules": [
+        "(1)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-2)*(m_W^2\u002Bm_WR^2) \u002B (-2)*(sum |Q|=2/3) \u002B (1)*(sum |Q|=1/3) = 0",
+        "(1/2)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-1/2)*(m_W^2\u002Bm_WR^2) \u002B (-1)*(sum |Q|=2/3) \u002B (1)*m^2[|Q|=4/3] = 0"
+      ],
+      "sixRelationsAmongTheNineMasses": [
+        "(1) the |Q|=2/3 pair is (m_X^2, m_X^2 \u002B m_43^2), m_43^2 = g^2 f^2 the |Q|=4/3 mass",
+        "(2,3) the |Q|=1/3 pair is (m_43^2 \u002B m_W^2, m_43^2 \u002B m_WR^2)",
+        "(4) m_Z^2 \u002B m_Z\u0027^2 - m_W^2 - m_WR^2 = 4 m_X^2",
+        "(5) m_Z^2 m_Z\u0027^2 = 8 m_W^2 m_WR^2",
+        "(6) 2 m_W^2 m_WR^2 = m_X^2 (m_W^2 \u002B m_WR^2 - m_X^2)"
+      ],
+      "count": {
+        "n": 9,
+        "r": 3,
+        "relations": 6
+      },
+      "evidence": "computed (exact polynomial fit with verification points)"
+    },
+    "stageCFurtherRelations": {
+      "fourCouplingsOneRealTen": {
+        "n": 9,
+        "r": 6,
+        "relations": [
+          "(F1) m_Z^2 m_Z\u0027^2 = 2 m_W^2 m_WR^2 \u002B 3 m_X^2 (2 (m_W^2 \u002B m_WR^2) - (m_Z^2 \u002B m_Z\u0027^2) \u002B 3 m_X^2)",
+          "(F2) (sum of the |Q|=1/3 pair) = 2 m_43^2 \u002B E \u002B 2 G",
+          "(F3) (product of the |Q|=1/3 pair) = m_43^4 \u002B m_43^2 (E \u002B 2 G) \u002B E G",
+          "with m_X^2 the |Q|=2/3 mass that does not involve gp or f, m_P^2 the other one, E = m_P^2 - m_43^2, C = m_Z^2 \u002B m_Z\u0027^2 - m_W^2 - m_WR^2 - 3 m_X^2, G = E (m_W^2 \u002B m_WR^2 - C - m_W^2 m_WR^2 / C) / C"
+        ],
+        "verified": true
+      },
+      "singleCouplingComplexTen": {
+        "n": 9,
+        "r": 4,
+        "linearTraceRelations": [
+          "(1)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-2)*(m_W^2\u002Bm_WR^2) \u002B (-2)*(sum |Q|=2/3) \u002B (1)*(sum |Q|=1/3) = 0",
+          "(1/2)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-1/2)*(m_W^2\u002Bm_WR^2) \u002B (-1)*(sum |Q|=2/3) \u002B (1)*m^2[|Q|=4/3] = 0"
+        ],
+        "note": "the remaining relations are non-linear in the masses and were not extracted in closed form"
+      },
+      "singleCouplingAllFixedValues": {
+        "n": 9,
+        "r": 8,
+        "linearTraceRelations": []
+      },
+      "fourCouplingsComplexTen": {
+        "n": 9,
+        "r": 7,
+        "note": "two relations by count; not extracted in closed form"
+      },
+      "fourCouplingsAllFixedValues": {
+        "n": 9,
+        "r": 9,
+        "note": "no relation"
+      }
+    },
+    "stageCPolynomialRelationSearch": {
+      "variables": "sZ, sW, s23, s13 = sums of the two mass-squared of each sector, m43; pZ, pW, p23, p13 = products",
+      "results": [
+        {
+          "model": "C-single-complex10",
+          "weightedDegree": 2,
+          "monomials": 19,
+          "samplePoints": 25,
+          "relationSpaceDimension": 12,
+          "relations": []
+        },
+        {
+          "model": "C-single-full",
+          "weightedDegree": 2,
+          "monomials": 19,
+          "samplePoints": 25,
+          "relationSpaceDimension": 1,
+          "relations": [
+            "(1/4)*sW*sW \u002B (-1/2)*sW*s13 \u002B (1/2)*sW*m43 \u002B (-1/4)*s23*s23 \u002B (1/4)*s13*s13 \u002B (-1/2)*s13*m43 \u002B (1/4)*m43*m43 \u002B (1)*p23 = 0"
+          ]
+        },
+        {
+          "model": "C-single-full",
+          "weightedDegree": 3,
+          "monomials": 55,
+          "samplePoints": 61,
+          "relationSpaceDimension": 5,
+          "relations": []
+        },
+        {
+          "model": "C-four-complex10",
+          "weightedDegree": 2,
+          "monomials": 19,
+          "samplePoints": 25,
+          "relationSpaceDimension": 0,
+          "relations": []
+        },
+        {
+          "model": "C-four-complex10",
+          "weightedDegree": 3,
+          "monomials": 55,
+          "samplePoints": 61,
+          "relationSpaceDimension": 0,
+          "relations": []
+        }
+      ]
+    },
+    "stageCSecondOrder": {
+      "statement": "beyond leading order the ratio m_W^2/(m_Z^2 cos^2) deviates from its leading value by a relative amount (coefficient) x |doublet value|^2/|v0|^2; the non-compact vectors do not contribute (they are colour triplets)",
+      "singleCouplingOneRealTenCoefficient": "-23/50",
+      "samples": [
+        {
+          "g2": "1",
+          "f2": "1",
+          "v0Norm2": "144",
+          "doubletNorm2": "1",
+          "relativeShiftW": "-1/288",
+          "relativeShiftZ": "-1/3600",
+          "rhoShiftTimesV0Norm2OverDoubletNorm2": "-23/50"
+        },
+        {
+          "g2": "2",
+          "f2": "4",
+          "v0Norm2": "400",
+          "doubletNorm2": "4",
+          "relativeShiftW": "-1/200",
+          "relativeShiftZ": "-1/2500",
+          "rhoShiftTimesV0Norm2OverDoubletNorm2": "-23/50"
+        },
+        {
+          "g2": "1/3",
+          "f2": "1/4",
+          "v0Norm2": "784",
+          "doubletNorm2": "9/4",
+          "relativeShiftW": "-9/6272",
+          "relativeShiftZ": "-9/78400",
+          "rhoShiftTimesV0Norm2OverDoubletNorm2": "-23/50"
+        },
+        {
+          "g2": "5",
+          "f2": "9",
+          "v0Norm2": "64",
+          "doubletNorm2": "1/25",
+          "relativeShiftW": "-1/3200",
+          "relativeShiftZ": "-1/40000",
+          "rhoShiftTimesV0Norm2OverDoubletNorm2": "-23/50"
+        }
+      ],
+      "fourCouplingComplexTenSampleCoefficient": "-799/2304",
+      "evidence": "computed (exact Schur complement); coefficient constancy checked at 4 rational points"
+    },
+    "goldstoneCounting": {
+      "stageA": {
+        "brokenGenerators": 24,
+        "massiveVectors": 24,
+        "absorbedScalars": 24,
+        "physicalScalars": 0
+      },
+      "stageB": {
+        "brokenGenerators": 33,
+        "massiveVectors": 33,
+        "absorbedScalars": 33,
+        "physicalScalars": 243,
+        "physicalScalarMultiplets": 20
+      },
+      "stageC": {
+        "brokenGenerators": 36,
+        "massiveVectors": 36,
+        "absorbedScalars": 36,
+        "physicalScalarsRealTen": 250,
+        "physicalScalarsComplexTen": 260
+      }
+    },
+    "scalarsStageB": {
+      "dressingScalars": "24 coset directions, all absorbed; in the gauge where the coset field sits at the base point the 24 non-compact Goldstone directions are combinations of the coset field and the five-form directions rho(p).v0 (in B2\u002BB4); the physical scalar mass operator is H (1 \u002B (s/f^2) R0), R0 = sum over p of rho(X)v0 rho(X)v0^T / tr(X^T X) (proved; implemented exactly)",
+      "explicitFamily": "V = -mu2 q \u002B l1 q^2 - l2 Fhat \u002B m2 (q - q_W) (phase641); on shell mu2 = 32 s (l1 - l2), H = s l1 H1 \u002B s l2 H2 \u002B m2 H3 with H1 = 8 v0 v0^T (radial only)",
+      "stablePoint": "s = 1, l1 = 2, l2 = 1, m2 = 64 (phase641), f^2 = 1 where mixing is shown",
+      "hTypes": [
+        {
+          "hType": "(1,1)|Y|=0",
+          "components": "W",
+          "irreducibleRealDimension": 1,
+          "complexType": false,
+          "multiplicity": 2,
+          "absorbed": 1,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "128",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(3,2)|Y|=1/6 [triality opposite to Y]",
+          "components": "B2\u002BB4",
+          "irreducibleRealDimension": 12,
+          "complexType": true,
+          "multiplicity": 2,
+          "absorbed": 0,
+          "physicalMultiplets": 2,
+          "mixesWithNonCompactVectors": true,
+          "massSquaredAtStablePointNoMixing": "128, 192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "128, 1728"
+        },
+        {
+          "hType": "(3,1)|Y|=1/3 [triality aligned with Y]",
+          "components": "A1\u002BA5\u002BW",
+          "irreducibleRealDimension": 6,
+          "complexType": true,
+          "multiplicity": 3,
+          "absorbed": 0,
+          "physicalMultiplets": 3,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "roots of monic polynomial with coefficients (low to high) [-983040, 45056, -400, 1]",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(3,3)|Y|=1/3 [triality aligned with Y]",
+          "components": "CL",
+          "irreducibleRealDimension": 18,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(6,1)|Y|=1/3 [triality aligned with Y]",
+          "components": "W",
+          "irreducibleRealDimension": 12,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "64",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(6,3)|Y|=1/3 [triality aligned with Y]",
+          "components": "CL",
+          "irreducibleRealDimension": 36,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(1,2)|Y|=1/2",
+          "components": "B2\u002BB4",
+          "irreducibleRealDimension": 4,
+          "complexType": true,
+          "multiplicity": 2,
+          "absorbed": 0,
+          "physicalMultiplets": 2,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "144, 192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(8,2)|Y|=1/2",
+          "components": "B2\u002BB4",
+          "irreducibleRealDimension": 32,
+          "complexType": true,
+          "multiplicity": 2,
+          "absorbed": 0,
+          "physicalMultiplets": 2,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "192, 192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(3,1)|Y|=2/3 [triality opposite to Y]",
+          "components": "W",
+          "irreducibleRealDimension": 6,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 1,
+          "physicalMultiplets": 0,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "none",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(6,1)|Y|=2/3 [triality opposite to Y]",
+          "components": "W",
+          "irreducibleRealDimension": 12,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "64",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(1,1)|Y|=1",
+          "components": "W",
+          "irreducibleRealDimension": 2,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 1,
+          "physicalMultiplets": 0,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "none",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(1,3)|Y|=1",
+          "components": "CL",
+          "irreducibleRealDimension": 6,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(3,2)|Y|=7/6 [triality opposite to Y]",
+          "components": "B2\u002BB4",
+          "irreducibleRealDimension": 12,
+          "complexType": true,
+          "multiplicity": 2,
+          "absorbed": 0,
+          "physicalMultiplets": 2,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "192, 192",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(3,1)|Y|=4/3 [triality aligned with Y]",
+          "components": "W",
+          "irreducibleRealDimension": 6,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "64",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(6,1)|Y|=4/3 [triality aligned with Y]",
+          "components": "W",
+          "irreducibleRealDimension": 12,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "64",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        },
+        {
+          "hType": "(1,1)|Y|=2",
+          "components": "W",
+          "irreducibleRealDimension": 2,
+          "complexType": true,
+          "multiplicity": 1,
+          "absorbed": 0,
+          "physicalMultiplets": 1,
+          "mixesWithNonCompactVectors": false,
+          "massSquaredAtStablePointNoMixing": "64",
+          "massSquaredAtStablePointWithMixingFSquaredEqualsOne": "same"
+        }
+      ],
+      "physicalMultiplets": 20,
+      "hInvariantFormsOnSlice": 34,
+      "generalPotential": {
+        "couplings": {
+          "quadratic": 8,
+          "cubic": 0,
+          "quartic": 253
+        },
+        "forcedRelationAmongMultiplets": "(-2)*m^2[(6,1)|Y|=1/3] \u002B (2)*m^2[(3,1)|Y|=4/3] \u002B (1)*m^2[(6,1)|Y|=4/3] \u002B (-1)*m^2[(1,1)|Y|=2] = 0",
+        "formsOnWWBlock": {
+          "allowedBySymmetry": 7,
+          "reachedByTheSevenQuartics": 5,
+          "forcedFormRelations": 2
+        },
+        "outsideW": "resolved by an explicit enlarged family (199 quartics: bilinear-matrix traces with equivariant insertions, the 7 W quartics, moment-map and exchange quartics; plus 7 quadratic invariants): its Hessians span 31 of the 34 allowed forms and the Jacobian rank of the 20 multiplet masses is 19 = N_s - 1, so no relation beyond the sum rule is forced",
+        "enlargedFamily": {
+          "quartics": 199,
+          "parameters": 206,
+          "formRank": 31,
+          "formRankOnWOnlyBlocks": 5,
+          "massJacobianRanksAtThreeBasePoints": [
+            19,
+            19,
+            19
+          ],
+          "forms": [
+            "W.W.W.A1",
+            "W.W.W.A5",
+            "W.W.W.*A1",
+            "W.W.W.*A5",
+            "W.W.IW.A1",
+            "W.W.IW.A5",
+            "W.W.IW.*A1",
+            "W.W.IW.*A5",
+            "W.W.A1.A1",
+            "W.W.A1.A5",
+            "W.W.A1.*A5",
+            "W.W.A5.A5",
+            "W.W.A5.*A1",
+            "W.W.*A1.*A1",
+            "W.W.*A1.*A5",
+            "W.W.*A5.*A5",
+            "W.W.B2.B2",
+            "W.W.B2.B4",
+            "W.W.B2.*B4",
+            "W.W.B4.B4",
+            "W.W.B4.*B2",
+            "W.W.*B2.*B2",
+            "W.W.*B2.*B4",
+            "W.W.*B4.*B4",
+            "W.IW.W.A1",
+            "W.IW.W.A5",
+            "W.IW.W.*A1",
+            "W.IW.W.*A5",
+            "W.IW.IW.A1",
+            "W.IW.IW.A5",
+            "W.IW.IW.*A1",
+            "W.IW.IW.*A5",
+            "W.IW.A1.W",
+            "W.IW.A1.IW",
+            "W.IW.A1.A5",
+            "W.IW.A1.*A1",
+            "W.IW.A1.*A5",
+            "W.IW.A5.W",
+            "W.IW.A5.IW",
+            "W.IW.A5.A1",
+            "W.IW.A5.*A1",
+            "W.IW.A5.*A5",
+            "W.IW.*A1.W",
+            "W.IW.*A1.IW",
+            "W.IW.*A1.A1",
+            "W.IW.*A1.A5",
+            "W.IW.*A1.*A5",
+            "W.IW.*A5.W",
+            "W.IW.*A5.IW",
+            "W.IW.*A5.A1",
+            "W.IW.*A5.A5",
+            "W.IW.*A5.*A1",
+            "W.IW.B2.B4",
+            "W.IW.B2.*B2",
+            "W.IW.B2.*B4",
+            "W.IW.B4.B2",
+            "W.IW.B4.*B2",
+            "W.IW.B4.*B4",
+            "W.IW.*B2.B2",
+            "W.IW.*B2.B4",
+            "W.IW.*B2.*B4",
+            "W.IW.*B4.B2",
+            "W.IW.*B4.B4",
+            "W.IW.*B4.*B2",
+            "W.A1.IW.IW",
+            "W.A1.A1.W",
+            "W.A1.A5.W",
+            "W.A1.A5.IW",
+            "W.A1.*A1.IW",
+            "W.A1.*A5.W",
+            "W.A1.*A5.IW",
+            "W.A5.IW.IW",
+            "W.A5.A1.IW",
+            "W.A5.A5.W",
+            "W.A5.*A1.W",
+            "W.A5.*A1.IW",
+            "W.A5.*A5.IW",
+            "W.*A1.IW.IW",
+            "W.*A1.A1.IW",
+            "W.*A1.A5.IW",
+            "W.*A1.*A1.W",
+            "W.*A1.*A5.W",
+            "W.*A1.*A5.IW",
+            "W.*A5.IW.IW",
+            "W.*A5.A1.IW",
+            "W.*A5.A5.IW",
+            "W.*A5.*A1.IW",
+            "W.*A5.*A5.W",
+            "W.B2.B2.W",
+            "W.B2.B4.W",
+            "W.B2.B4.IW",
+            "W.B2.*B2.IW",
+            "W.B2.*B4.W",
+            "W.B2.*B4.IW",
+            "W.B4.B2.IW",
+            "W.B4.B4.W",
+            "W.B4.*B2.W",
+            "W.B4.*B2.IW",
+            "W.B4.*B4.IW",
+            "W.*B2.B2.IW",
+            "W.*B2.B4.IW",
+            "W.*B2.*B2.W",
+            "W.*B2.*B4.W",
+            "W.*B2.*B4.IW",
+            "W.*B4.B2.IW",
+            "W.*B4.B4.IW",
+            "W.*B4.*B2.IW",
+            "W.*B4.*B4.W",
+            "IW.IW.IW.A1",
+            "IW.IW.IW.A5",
+            "IW.IW.IW.*A1",
+            "IW.IW.IW.*A5",
+            "IW.IW.A1.A1",
+            "IW.IW.A1.A5",
+            "IW.IW.A1.*A5",
+            "IW.IW.A5.A5",
+            "IW.IW.A5.*A1",
+            "IW.IW.*A1.*A1",
+            "IW.IW.*A1.*A5",
+            "IW.IW.*A5.*A5",
+            "IW.IW.B2.B2",
+            "IW.IW.B2.B4",
+            "IW.IW.B2.*B4",
+            "IW.IW.B4.B4",
+            "IW.IW.B4.*B2",
+            "IW.IW.*B2.*B2",
+            "IW.IW.*B2.*B4",
+            "IW.IW.*B4.*B4",
+            "IW.A1.A1.IW",
+            "IW.A1.A5.IW",
+            "IW.A1.*A5.IW",
+            "IW.A5.A5.IW",
+            "IW.A5.*A1.IW",
+            "IW.*A1.*A1.IW",
+            "IW.*A1.*A5.IW",
+            "IW.*A5.*A5.IW",
+            "IW.B2.B2.IW",
+            "IW.B2.B4.IW",
+            "IW.B2.*B4.IW",
+            "IW.B4.B4.IW",
+            "IW.B4.*B2.IW",
+            "IW.*B2.*B2.IW",
+            "IW.*B2.*B4.IW",
+            "IW.*B4.*B4.IW",
+            "W:flat(0,0)[0000]",
+            "W:flat(1,0)[0000]",
+            "W:flat(1,0)[1000]",
+            "W:flat(1,0)[1010]",
+            "W:flat(1,0)[0110]",
+            "W:flat(0,1)[1010]",
+            "W:flat(1,1)[0000]",
+            "moment so(6): CL,ICL",
+            "moment so(6): ICL,CL",
+            "moment so(6): A1,*A5",
+            "moment so(6): A5,*A1",
+            "moment so(6): *A1,A5",
+            "moment so(6): *A5,A1",
+            "moment so(6): B2,*B4",
+            "moment so(6): B4,*B2",
+            "moment so(6): *B2,B4",
+            "moment so(6): *B4,B2",
+            "moment su(2)_R: B2,*B4",
+            "moment su(2)_R: B4,*B2",
+            "moment su(2)_R: *B2,B4",
+            "moment su(2)_R: *B4,B2",
+            "exchange so(6) so(6): CL,CL",
+            "exchange so(6) so(6): ICL,ICL",
+            "exchange so(6) so(6): A1,A1",
+            "exchange so(6) so(6): A1,*A5",
+            "exchange so(6) so(6): A5,A5",
+            "exchange so(6) so(6): A5,*A1",
+            "exchange so(6) so(6): *A1,A5",
+            "exchange so(6) so(6): *A1,*A1",
+            "exchange so(6) so(6): *A5,A1",
+            "exchange so(6) so(6): *A5,*A5",
+            "exchange so(6) so(6): B2,B2",
+            "exchange so(6) so(6): B2,*B4",
+            "exchange so(6) so(6): B4,B4",
+            "exchange so(6) so(6): B4,*B2",
+            "exchange so(6) so(6): *B2,B4",
+            "exchange so(6) so(6): *B2,*B2",
+            "exchange so(6) so(6): *B4,B2",
+            "exchange so(6) so(6): *B4,*B4",
+            "exchange su(2)_R su(2)_R: B2,B2",
+            "exchange su(2)_R su(2)_R: B2,*B4",
+            "exchange su(2)_R su(2)_R: B4,B4",
+            "exchange su(2)_R su(2)_R: B4,*B2",
+            "exchange su(2)_R su(2)_R: *B2,B4",
+            "exchange su(2)_R su(2)_R: *B2,*B2",
+            "exchange su(2)_R su(2)_R: *B4,B2",
+            "exchange su(2)_R su(2)_R: *B4,*B4",
+            "exchange so(6) su(2)_R: B2,B2",
+            "exchange so(6) su(2)_R: B2,*B4",
+            "exchange so(6) su(2)_R: B4,B4",
+            "exchange so(6) su(2)_R: B4,*B2",
+            "exchange so(6) su(2)_R: *B2,B4",
+            "exchange so(6) su(2)_R: *B2,*B2",
+            "exchange so(6) su(2)_R: *B4,B2",
+            "exchange so(6) su(2)_R: *B4,*B4",
+            "norm A1",
+            "norm A5",
+            "norm B2",
+            "norm B4",
+            "norm CL",
+            "cross A1-A5",
+            "cross B2-B4"
+          ]
+        }
+      },
+      "explicitFamilyCount": {
+        "n": 20,
+        "rWithoutMixing": 3,
+        "rWithMixing": 4,
+        "relations": 16,
+        "nature": "artefacts of the four-coupling family (class c)"
+      },
+      "evidence": "computed (exact)"
+    },
+    "scalarsStageC": {
+      "explicitFamily": "phase643 family: V641 \u002B m6 |phi on R^6|^2 \u002B lam[...] \u002B kappa (q-16)(...) \u002B tau |i_phi1 i_phi2 w|^2 at (32,2,1,64), m6 = lam = 1, kappa = 1/2",
+      "realTen": {
+        "inertia": "(250,0,12)",
+        "absorbed": 12,
+        "physicalBidoubletScalars": 1
+      },
+      "complexTen": {
+        "inertia": "(260,0,12)",
+        "absorbed": 12,
+        "physicalBidoubletScalars": 5
+      },
+      "generalPotentialCouplings": {
+        "withOneRealTen": 431,
+        "withTwoRealTens": 704
+      },
+      "count": "explicit family: at most 3 \u002B 4 potential couplings and 4 vacuum values for more than 40 scalar multiplets, so nearly all scalar masses are tied (artefacts, class c; Jacobian not computed at stage C); general potential: couplings far outnumber multiplets, no scalar relation is expected beyond the stage-B sum rule (which receives corrections of relative order |doublet value|^2/|v0|^2); in particular the single physical bidoublet scalar of the real 10 has a free quartic coupling and its mass is not tied to the vector masses",
+      "evidence": "computed (inertia, Goldstone count); inferred (general count, by inequality of counts only)"
+    },
+    "controls": [
+      {
+        "toy": "su(2) with a doublet of unit norm (real 4-vector)",
+        "expected": "three equal masses g^2/4",
+        "found": "eigenvalue 1/4 with multiplicity 3",
+        "ok": true
+      },
+      {
+        "toy": "su(2) with a real triplet of unit norm",
+        "expected": "two equal massive, one massless",
+        "found": "eigenvalue 1/2 x 2, zero x 1",
+        "ok": true
+      },
+      {
+        "toy": "su(3) with adjoint value diag(1,1,-2)",
+        "expected": "4 massless (su(2)\u002Bu(1)) \u002B 4 equal, mass-squared (a-c)^2 = 9",
+        "found": "zero x 4, 9 x 4",
+        "ok": true
+      },
+      {
+        "toy": "su(3) with adjoint value diag(1,2,-3)",
+        "expected": "2 massless \u002B pairs at (a-b)^2 = 1, (b-c)^2 = 25, (a-c)^2 = 16",
+        "found": "zero x 2, 1 x 2, 25 x 2, 16 x 2",
+        "ok": true
+      },
+      {
+        "toy": "su(2)_L x u(1)_Y with a doublet / with a Y = 1 triplet (actual representations)",
+        "expected": "rho = 1, m_W^2 = gL^2 |phi|^2/4; rho = 1/2",
+        "found": "rho = 1, m_W^2/gL^2 = 1/4; rho = 1/2",
+        "ok": true
+      }
+    ],
+    "relations": [
+      {
+        "id": "R1",
+        "stage": "B",
+        "scale": "superheavy",
+        "identity": "m_Z\u0027^2 = 3 m_X^2 \u002B 2 m_WR^2",
+        "holdsFor": "arbitrary g4, gR, f, |v0|",
+        "relationClass": "(b) minimal order-parameter content",
+        "uses": "only that the order parameter breaking k to h is the single component W = (10;1,3)\u002Bconj; an additional order parameter with an su(2)_R doublet, an (1;1,3) or a (15;1,1) vacuum value would break it",
+        "distinctive": "no: the same identity holds in any construction with gauge algebra su(4)\u002Bsu(2)\u002Bsu(2) broken by a (10,1,3)",
+        "evidence": "computed (exact null vector, verified at random points)"
+      },
+      {
+        "id": "R2",
+        "stage": "B",
+        "scale": "superheavy",
+        "identity": "m_WR^2 = 1 m_X^2 and m_Z\u0027^2 = 5 m_X^2",
+        "holdsFor": "single coupling only (g4 = gR)",
+        "relationClass": "(a) pure group theory GIVEN the single-coupling choice; that choice is not enforced (4 independent gauge normalisations)",
+        "uses": "equal normalisation of the so(6) and su(2)_R blocks plus R1",
+        "distinctive": "no: generic for a simple compact parent algebra so(10) with the same order parameter",
+        "evidence": "computed"
+      },
+      {
+        "id": "R3",
+        "stage": "B",
+        "scale": "superheavy",
+        "identity": "m_P5^2 = gp^2 f^2 and m_P1^2 - m_P5^2 = gp^2 (1/2) |v0|^2; at a single coupling m_P1^2 - m_P5^2 = 1 m_X^2",
+        "holdsFor": "canonical Euclidean dressed kinetic term of the five-form",
+        "relationClass": "(b)/(c): the first statement uses only that Lambda^5 has no (3,2,5/6) component and a kinetic term of the form |D w|^2; the fixed number in the second needs the canonical normalisation and the single coupling. Two-derivative couplings of type p.p.W.W (4 invariants) make the two masses independent",
+        "uses": "canonical dressing",
+        "distinctive": "these multiplets exist only because the algebra is non-compact; the fixed number is a normalisation artefact",
+        "evidence": "computed"
+      },
+      {
+        "id": "R4",
+        "stage": "C",
+        "scale": "electroweak",
+        "identity": "m_W^2/(m_Z^2 cos^2 theta) = 1 with doublet-type values only; = (D \u002B 2T)/(D \u002B 4T) with a triplet-type value T",
+        "holdsFor": "arbitrary couplings, leading order in |doublet value|^2/|v0|^2",
+        "relationClass": "(b) representation content (doublets); standard",
+        "uses": "only su(2)_L x u(1)_Y quantum numbers of the vacuum values",
+        "distinctive": "no: identical to the doublet statement of the Standard Model itself; here it is moreover not protected, because the general potential induces a triplet-type value (W.CL.doublet^2 invariants exist) and the heavy vectors shift it at relative order |doublet|^2/|v0|^2",
+        "evidence": "computed (exact)"
+      },
+      {
+        "id": "R5",
+        "stage": "C",
+        "scale": "electroweak",
+        "identity": "m_Z^2/m_W^2 = 1/cos^2 theta = 8/5 at a single coupling with doublets only",
+        "holdsFor": "single coupling, tree level, no scale evolution",
+        "relationClass": "(a) pure group theory GIVEN the single-coupling choice (not enforced); normalisation question is the subject of phase651",
+        "uses": "embedding of Y in so(6)\u002Bsu(2)_R and equal block normalisations",
+        "distinctive": "no: the standard value for any simple parent algebra containing so(10)-type hypercharge embedding",
+        "evidence": "computed"
+      },
+      {
+        "id": "R6",
+        "stage": "C",
+        "scale": "mixed (superheavy and light states together)",
+        "identity": "six exact relations among the nine vector masses (single coupling, one real 10): (1) the |Q|=2/3 pair is (m_X^2, m_X^2 \u002B m_43^2), m_43^2 = g^2 f^2 the |Q|=4/3 mass ; (2,3) the |Q|=1/3 pair is (m_43^2 \u002B m_W^2, m_43^2 \u002B m_WR^2) ; (4) m_Z^2 \u002B m_Z\u0027^2 - m_W^2 - m_WR^2 = 4 m_X^2 ; (5) m_Z^2 m_Z\u0027^2 = 8 m_W^2 m_WR^2 ; (6) 2 m_W^2 m_WR^2 = m_X^2 (m_W^2 \u002B m_WR^2 - m_X^2); equivalently two linear trace sum rules: (1)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-2)*(m_W^2\u002Bm_WR^2) \u002B (-2)*(sum |Q|=2/3) \u002B (1)*(sum |Q|=1/3) = 0 ; (1/2)*(m_Z^2\u002Bm_Z\u0027^2) \u002B (-1/2)*(m_W^2\u002Bm_WR^2) \u002B (-1)*(sum |Q|=2/3) \u002B (1)*m^2[|Q|=4/3] = 0",
+        "holdsFor": "single coupling, canonical kinetic terms, one real 10",
+        "relationClass": "(a)\u002B(b): group theory GIVEN the single-coupling choice, the canonical dressed kinetic terms and the minimal doublet content; a second doublet or general normalisations break them (four couplings with all fixed values: N - r = 0)",
+        "uses": "the mass operator depends on three combinations g^2 f^2, g^2 |v0|^2, g^2 |phi|^2 only",
+        "distinctive": "no; relations (1)-(3) say the non-compact vectors sit at f^2 above the compact ones, an artefact of the canonical normalisation",
+        "evidence": "computed (exact fit; verified at random points)"
+      },
+      {
+        "id": "R6b",
+        "stage": "C",
+        "scale": "mixed",
+        "identity": "three exact relations among the nine vector masses with four couplings and one real 10: (F1) m_Z^2 m_Z\u0027^2 = 2 m_W^2 m_WR^2 \u002B 3 m_X^2 (2 (m_W^2 \u002B m_WR^2) - (m_Z^2 \u002B m_Z\u0027^2) \u002B 3 m_X^2) ; (F2) (sum of the |Q|=1/3 pair) = 2 m_43^2 \u002B E \u002B 2 G ; (F3) (product of the |Q|=1/3 pair) = m_43^4 \u002B m_43^2 (E \u002B 2 G) \u002B E G ; with m_X^2 the |Q|=2/3 mass that does not involve gp or f, m_P^2 the other one, E = m_P^2 - m_43^2, C = m_Z^2 \u002B m_Z\u0027^2 - m_W^2 - m_WR^2 - 3 m_X^2, G = E (m_W^2 \u002B m_WR^2 - C - m_W^2 m_WR^2 / C) / C",
+        "holdsFor": "arbitrary g4, gL, gR, gp; canonical kinetic terms; one real 10",
+        "relationClass": "(b): minimal doublet content (one real 10, whose two doublet amplitudes are tied) and, for F2-F3, the canonical dressed kinetic terms; a complex 10 leaves 2, the full vacuum content 0",
+        "uses": "F1 is the stage-C continuation of R1; F2, F3 tie the non-compact vectors to the compact ones through the common vacuum values",
+        "distinctive": "no",
+        "evidence": "computed (verified at random points)"
+      },
+      {
+        "id": "R7",
+        "stage": "B",
+        "scale": "superheavy scalars",
+        "identity": "(-2)*m^2[(6,1)|Y|=1/3] \u002B (2)*m^2[(3,1)|Y|=4/3] \u002B (1)*m^2[(6,1)|Y|=4/3] \u002B (-1)*m^2[(1,1)|Y|=2] = 0",
+        "holdsFor": "every quartic K-invariant potential of the five-form at v0",
+        "relationClass": "(b) minimal order-parameter content with a renormalisable potential",
+        "uses": "only 5 of the 7 symmetry-allowed curvature forms on W are generated by quartic invariants",
+        "distinctive": "specific to a (10;1,3)-type order parameter of so(6)\u002Bso(4) with a quartic potential; not specific to the non-compact completion",
+        "evidence": "computed (phase641 curvature map) \u002B proved (which invariants reach the W-W block)"
+      },
+      {
+        "id": "R8",
+        "stage": "B/C",
+        "scale": "superheavy scalars",
+        "identity": "16 relations among the 20 scalar multiplet masses of the explicit phase641 family (rank 4)",
+        "holdsFor": "explicit four-coupling family only",
+        "relationClass": "(c) artefact of the explicit family",
+        "uses": "the family has 3 effective couplings plus s/f^2",
+        "distinctive": "no",
+        "evidence": "computed"
+      }
+    ],
+    "countSummary": {
+      "method": "phase647 Jacobian-rank method: exact dual-number Jacobian of (parameters -\u003E multiplet mass-squared or their power sums) at 5 random rational points per model; generic rank = maximum attained; relations = N - r",
+      "gaugeCouplings": {
+        "independentNormalisations": 4,
+        "used": "both the single-coupling member and the general four-coupling family are counted; the dressed action does not enforce the former (phase640; recounted here); phase651 analyses the normalisation in depth"
+      },
+      "vectorsOnly": [
+        {
+          "stage": "A",
+          "model": "single or four couplings",
+          "n": 1,
+          "r": 1,
+          "relations": 0
+        },
+        {
+          "stage": "B",
+          "model": "single coupling",
+          "n": 5,
+          "r": 2,
+          "relations": 3
+        },
+        {
+          "stage": "B",
+          "model": "four couplings (canonical matter kinetic terms)",
+          "n": 5,
+          "r": 4,
+          "relations": 1
+        },
+        {
+          "stage": "C",
+          "model": "single coupling, one real 10",
+          "n": 9,
+          "r": 3,
+          "relations": 6
+        },
+        {
+          "stage": "C",
+          "model": "single coupling, complex 10",
+          "n": 9,
+          "r": 4,
+          "relations": 5
+        },
+        {
+          "stage": "C",
+          "model": "single coupling, all fixed values",
+          "n": 9,
+          "r": 8,
+          "relations": 1
+        },
+        {
+          "stage": "C",
+          "model": "four couplings, one real 10",
+          "n": 9,
+          "r": 6,
+          "relations": 3
+        },
+        {
+          "stage": "C",
+          "model": "four couplings, complex 10",
+          "n": 9,
+          "r": 7,
+          "relations": 2
+        },
+        {
+          "stage": "C",
+          "model": "four couplings, all fixed values",
+          "n": 9,
+          "r": 9,
+          "relations": 0
+        }
+      ],
+      "vectorsPlusScalarsExplicitFamilies": [
+        {
+          "stage": "B",
+          "model": "single coupling \u002B phase641 family",
+          "n": 25,
+          "r": 5,
+          "relations": 20,
+          "ranksPerPoint": [
+            5,
+            5,
+            5,
+            5,
+            5
+          ]
+        },
+        {
+          "stage": "B",
+          "model": "four couplings \u002B phase641 family",
+          "n": 25,
+          "r": 7,
+          "relations": 18,
+          "ranksPerPoint": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        {
+          "stage": "C",
+          "model": "phase643 family",
+          "n": "more than 9 \u002B 40",
+          "r": "at most the number of parameters (not computed)",
+          "relations": "nearly all scalar masses tied; artefacts"
+        }
+      ],
+      "vectorsPlusScalarsGeneralPotential": {
+        "stageB": {
+          "scalarMultiplets": 20,
+          "potentialCouplings": 261,
+          "formsAllowedBySymmetry": 34,
+          "n": 20,
+          "rLowerBoundFromEnlargedFamily": 19,
+          "rUpperBoundFromSumRule": 19,
+          "forcedScalarRelations": "exactly 1",
+          "vectorRelations": 1
+        },
+        "stageC": {
+          "potentialCouplingsWithOneRealTen": 431,
+          "statement": "#couplings \u003E= #scalar multiplets: no scalar relation in general beyond the stage-B sum rule; vector relations as in the four-coupling rows; with general kinetic normalisations the non-compact vector masses are free as well"
+        }
+      }
+    },
+    "robustness": {
+      "superheavyOnly": "R1, R2, R3, R7, R8 (stages A-B): all states at the dressing scale f or the scale |v0|",
+      "electroweakScale": "R4, R5 and the light part of R6",
+      "beyondStandardDoubletResult": "nothing. R4 is the doublet statement itself; R5 is the tree-level value of the mixing angle at the single-coupling point, which this construction does not enforce and which is not a statement at the electroweak scale without scale evolution (not done here)",
+      "notProtected": "rho-type ratio: (i) triplet-type value T in CL is induced by the general potential (2 invariants of type W.CL.doublet^2), giving (D\u002B2T)/(D\u002B4T); (ii) heavy-vector mixing shifts it at relative order |doublet|^2/|v0|^2 with coefficient -23/50 at a single coupling with one real 10",
+      "distinctiveness": "none of the relations is distinctive: each uses only (i) the breaking chain so(6)\u002Bso(4) -\u003E h -\u003E su(3)\u002Bu(1)_em, (ii) the representation of the order parameter, (iii) for fixed numbers, equal block normalisations. The non-compact completion adds the 24 vectors P1, P5 but no relation that survives general kinetic normalisations",
+      "treeLevelOnly": "all statements are tree level in abstract units; no scale evolution, no comparison with any measured quantity"
+    }
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 13.6
+}

@@ -1,0 +1,57 @@
+Phase650 predictions, written BEFORE any phase650 code was compiled or run.
+Our construction in the spirit of the April 2021 draft; not the author's theory.
+All statements are tree level, abstract units, about states of OUR construction only.
+Conventions: L = -1/4 kappa(F,F) + (f^2/8) tr(M^-1 DM M^-1 DM) + sum_fields 1/2 |D w|^2 - V,
+kappa(X,Y) = tr(X^T Y)/g^2 block by block (so(6): g4, su(2)_L: gL, su(2)_R: gR, non-compact p: gp);
+"single coupling" = all four equal (the member (1,1,1,1) of the phase640 four-parameter family).
+Mass form mu(X,Y) = f^2 tr(X_p^T Y_p) + sum <rho(X) vev, rho(Y) vev>; mass-squared operator kappa^-1 mu.
+
+P1  Stage A (dressing vacuum only). The 24 non-compact vectors form ONE K-irreducible multiplet (6;2,2)
+    with one common mass-squared gp^2 f^2; exactly one K-invariant form on p, so one dressing-kinetic
+    invariant; 21 massless. N = 1, r = 1, N - r = 0. 24 would-be Goldstone scalars, all absorbed.
+P2  Stage B (plus v0). Broken compact vectors 9 = complex colour triplet (3,1,|Y|=2/3) [6 real]
+    + charged singlet pair (1,1,|Y|=1) [2] + neutral singlet (1,1,0) [1]. No mixing between the 9 and
+    the 24 (the 24 are all su(2)_L doublets, the 9 all singlets). The 24 split into two h-multiplets
+    (3,2,|Y|=1/6) and (3,2,|Y|=5/6), 12 real each.
+P3  Stage B mass-squared: m_X^2 = g4^2 c |v0|^2, m_WR^2 = gR^2 c |v0|^2 with the SAME rational c, and
+    m_Z'^2 = 3 m_X^2 + 2 m_WR^2 for arbitrary g4, gR (so 1 : 1 : 5 at a single coupling).
+    The two non-compact multiplets: gp^2 (f^2 + c_i |v0|^2) with c_1 != c_2 (guess: unequal).
+P4  Stage B counts. Single coupling: N = 5, r = 2, N - r = 3. Four couplings: N = 5, r = 4, N - r = 1
+    (the Z' sum rule of P3).
+P5  Stage C, light sector at the level of h = su(3)+su(2)_L+u(1)_Y (vacuum values in the
+    su(3)+u(1)_em-fixed subspace, dimension 8 in the five-form and 2 per real 10):
+    rho = m_W^2/(m_Z^2 cos^2 theta) = 1 exactly for every combination of doublet-type values (10, B2, B4);
+    with the su(2)_L-triplet value in CL (norm-squared T) and doublet norm-squared D:
+    rho = (D + 2T)/(D + 4T); v0 itself (v_R type) does not enter at this level.
+    m_Z^2/m_W^2 = 1/cos^2 theta; at a single coupling cos^2 theta = 5/8.
+P6  Stage C, full 45 x 45 matrix: rank 36, kernel = su(3)+u(1)_em (9); N = 9 distinct nonzero
+    mass-squared (2 charged singlets, 2 neutral singlets, colour triplets of |Q| = 2/3 (2), 1/3 (2), 4/3 (1)).
+    Single coupling with one real 10: r = 3, N - r = 6. Four couplings with the full fixed-subspace
+    vacuum content: r = 9, N - r = 0 (guess; r = 8 would not surprise).
+P7  Beyond leading order the light-sector rho-type ratio is NOT exactly 1 in the full matrix: the
+    correction is of relative order |doublet value|^2/|v0|^2 with a fixed rational coefficient at a single
+    coupling for one real 10 (sign guess: m_W and m_Z both pushed down; coefficient nonzero).
+P8  Goldstone counting matches broken-generator counting at every stage: 24, 33 = 45-12, 36 = 45-9.
+    Stage B physical scalars: 243 from the five-form (9 absorbed), 0 from the coset field.
+P9  Scalars, five-form at v0: for the explicit phase641 family the Jacobian rank is at most 3
+    (plus one for f if the non-compact mixing matters), far below the number of scalar multiplets:
+    many relations, all artefacts of the family. For the general quartic potential of the five-form
+    exactly ONE relation is forced among multiplets that occur once in Lambda^5:
+    m^2[(6,1)4/3] - 2 m^2[(6,1)1/3] + 2 m^2[(3,1)4/3] - m^2[(1,1)2] = 0 (from the two phase641 W-block
+    relations after eliminating the (3,1)1/3 block, which mixes with A1/A5). Whether the non-W blocks
+    carry further forced relations: not predicted.
+P10 Invariant counts: no cubic invariant in any combination of the five-form and vector fields
+    (-1 is in K and every field is odd). One real 10: 2 quadratic, 3 quartic. Five-form: 8 and 253
+    (phase641 reproduced). Mixed five-form^2 x vector^2: at least 3. An invariant of type
+    W x CL x (10)^2 exists (count >= 1), so a triplet-type value in CL is induced in general and
+    rho = 1 is not protected at tree level by the general potential.
+P11 Gauge couplings: 4 independent K-invariant forms on the adjoint (phase640 reproduced by character
+    count): the dressed form does NOT tie the so(6), su(2)_L, su(2)_R and p normalisations.
+P12 Controls: su(2) on a doublet: three equal masses; su(2) on a real triplet: 2 equal + 1 massless;
+    su(3) adjoint value diag(1,1,-2): 4 massless + 4 equal; generic (a,b,c): three pairs
+    proportional to (a-b)^2, (b-c)^2, (a-c)^2; complex triplet with Y=1: rho = 1/2.
+P13 Honest bottom line expected: every exact relation with fixed numbers either involves only
+    superheavy states or is the standard doublet statement; nothing electroweak-scale beyond that;
+    nothing distinctive to this construction (all follow from the breaking chain and the
+    representation content, and the fixed numbers need the single-coupling choice, which the dressed
+    action does not enforce).
