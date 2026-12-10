@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase657FibreDependentChiralityRouteAuditPath = "studies/phase657_fibre_dependent_chirality_route_audit_001/output/fibre_dependent_chirality_route_audit_summary.json";
 const string Phase656ChiralBackgroundFermionSpectrumAuditPath = "studies/phase656_chiral_background_fermion_spectrum_audit_001/output/chiral_background_fermion_spectrum_audit_summary.json";
 const string Phase655SolderedDisplacedBackgroundFirstOrderHealthScanPath = "studies/phase655_soldered_displaced_background_first_order_health_scan_001/output/soldered_displaced_background_first_order_health_scan_summary.json";
 const string Phase654SolderedFirstOrderLagrangianHealthScanPath = "studies/phase654_soldered_first_order_lagrangian_health_scan_001/output/soldered_first_order_lagrangian_health_scan_summary.json";
@@ -671,6 +672,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase657 = TryParseJson(Phase657FibreDependentChiralityRouteAuditPath);
 using var phase656 = TryParseJson(Phase656ChiralBackgroundFermionSpectrumAuditPath);
 using var phase655 = TryParseJson(Phase655SolderedDisplacedBackgroundFirstOrderHealthScanPath);
 using var phase654 = TryParseJson(Phase654SolderedFirstOrderLagrangianHealthScanPath);
@@ -2257,6 +2259,15 @@ var package = new
             passedCheckCount = JsonInt(phase656.RootElement, "checksPassed"),
             checkCount = JsonInt(phase656.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase656.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    fibreDependentChiralityRouteAudit = phase657 is not null
+        ? new
+        {
+            status = JsonString(phase657.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase657.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase657.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase657.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null
