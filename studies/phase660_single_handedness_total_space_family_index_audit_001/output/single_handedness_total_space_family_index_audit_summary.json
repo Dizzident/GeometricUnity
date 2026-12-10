@@ -1,0 +1,406 @@
+{
+  "realSPlusRealComponents": 64,
+  "weylFamiliesPerRealSPlus": 1,
+  "weylFamiliesPerComplexSPlus": 2,
+  "invariantMassTermOnSingleHandedness": false,
+  "vectorLiesIn": "Lambda^2 S\u002B (antisymmetric)",
+  "firstOrderRankRealOpposite": 128,
+  "firstOrderRankRealEqual": 128,
+  "firstOrderRankComplexOpposite": 960,
+  "firstOrderRankComplexEqual": 960,
+  "netIndexPerRealPiece": [
+    {
+      "piece": "nu\u002B",
+      "netSpinHalf16": 1,
+      "netSpinHalf144": 0,
+      "netSpinThreeHalves16": 0
+    },
+    {
+      "piece": "nu-",
+      "netSpinHalf16": -1,
+      "netSpinHalf144": 0,
+      "netSpinThreeHalves16": 0
+    },
+    {
+      "piece": "zeta\u002B:base-index",
+      "netSpinHalf16": -1,
+      "netSpinHalf144": 0,
+      "netSpinThreeHalves16": 1
+    },
+    {
+      "piece": "zeta\u002B:fibre-index",
+      "netSpinHalf16": -1,
+      "netSpinHalf144": 1,
+      "netSpinThreeHalves16": 0
+    },
+    {
+      "piece": "zeta\u002B",
+      "netSpinHalf16": -2,
+      "netSpinHalf144": 1,
+      "netSpinThreeHalves16": 1
+    },
+    {
+      "piece": "zeta-:base-index",
+      "netSpinHalf16": 1,
+      "netSpinHalf144": 0,
+      "netSpinThreeHalves16": -1
+    },
+    {
+      "piece": "zeta-:fibre-index",
+      "netSpinHalf16": 1,
+      "netSpinHalf144": -1,
+      "netSpinThreeHalves16": 0
+    },
+    {
+      "piece": "zeta-",
+      "netSpinHalf16": 2,
+      "netSpinHalf144": -1,
+      "netSpinThreeHalves16": -1
+    }
+  ],
+  "familyIndexByAssignmentAndCounting": [
+    {
+      "nu": "S\u002B",
+      "zeta": "S\u002B",
+      "netSpinHalf16_sumCounting": -1,
+      "netSpinHalf16_oneFormMinusZeroFormCounting": -3,
+      "netSpinHalf16_sum_complexFields": -2,
+      "netSpinHalf16_difference_complexFields": -6,
+      "netSpinHalf144": 1,
+      "netSpinThreeHalves16": 1,
+      "derivativeCrossTermExists": false,
+      "algebraicCrossTermExists": true
+    },
+    {
+      "nu": "S\u002B",
+      "zeta": "S-",
+      "netSpinHalf16_sumCounting": 3,
+      "netSpinHalf16_oneFormMinusZeroFormCounting": 1,
+      "netSpinHalf16_sum_complexFields": 6,
+      "netSpinHalf16_difference_complexFields": 2,
+      "netSpinHalf144": -1,
+      "netSpinThreeHalves16": -1,
+      "derivativeCrossTermExists": true,
+      "algebraicCrossTermExists": false
+    },
+    {
+      "nu": "S-",
+      "zeta": "S\u002B",
+      "netSpinHalf16_sumCounting": -3,
+      "netSpinHalf16_oneFormMinusZeroFormCounting": -1,
+      "netSpinHalf16_sum_complexFields": -6,
+      "netSpinHalf16_difference_complexFields": -2,
+      "netSpinHalf144": 1,
+      "netSpinThreeHalves16": 1,
+      "derivativeCrossTermExists": true,
+      "algebraicCrossTermExists": false
+    },
+    {
+      "nu": "S-",
+      "zeta": "S-",
+      "netSpinHalf16_sumCounting": 1,
+      "netSpinHalf16_oneFormMinusZeroFormCounting": 3,
+      "netSpinHalf16_sum_complexFields": 2,
+      "netSpinHalf16_difference_complexFields": 6,
+      "netSpinHalf144": -1,
+      "netSpinThreeHalves16": -1,
+      "derivativeCrossTermExists": false,
+      "algebraicCrossTermExists": true
+    }
+  ],
+  "indexDensityDimension14Degree16": {
+    "P1^4": {
+      "spinor": "1/7962624",
+      "gaugeSubtractedOneFormSpinor": "-83/7962624",
+      "fullOneFormSpinor": "-41/3981312"
+    },
+    "P1^2 P2": {
+      "spinor": "1/3317760",
+      "gaugeSubtractedOneFormSpinor": "41/663552",
+      "fullOneFormSpinor": "103/1658880"
+    },
+    "P2^2": {
+      "spinor": "1/16588800",
+      "gaugeSubtractedOneFormSpinor": "493/16588800",
+      "fullOneFormSpinor": "247/8294400"
+    },
+    "P1 P3": {
+      "spinor": "1/4354560",
+      "gaugeSubtractedOneFormSpinor": "-103/870912",
+      "fullOneFormSpinor": "-257/2177280"
+    },
+    "P4": {
+      "spinor": "1/9676800",
+      "gaugeSubtractedOneFormSpinor": "493/9676800",
+      "fullOneFormSpinor": "247/4838400"
+    }
+  },
+  "gravitationalDensityCancellableBySpinorsAndOneFormSpinorsAlone": false,
+  "backgroundWordsOnSingleHandedness": [
+    {
+      "s": 1,
+      "nu": "S\u002B",
+      "zeta": "S\u002B",
+      "omegaNu": -1,
+      "omegaZeta": -1,
+      "survivingWords": 4,
+      "ids": "nz3 nz4 zn3 zn4"
+    },
+    {
+      "s": 1,
+      "nu": "S\u002B",
+      "zeta": "S-",
+      "omegaNu": -1,
+      "omegaZeta": 1,
+      "survivingWords": 0,
+      "ids": ""
+    },
+    {
+      "s": 1,
+      "nu": "S-",
+      "zeta": "S\u002B",
+      "omegaNu": 1,
+      "omegaZeta": -1,
+      "survivingWords": 0,
+      "ids": ""
+    },
+    {
+      "s": 1,
+      "nu": "S-",
+      "zeta": "S-",
+      "omegaNu": 1,
+      "omegaZeta": 1,
+      "survivingWords": 6,
+      "ids": "nz1 nz2 nz5 zn1 zn2 zn5"
+    },
+    {
+      "s": -1,
+      "nu": "S\u002B",
+      "zeta": "S\u002B",
+      "omegaNu": -1,
+      "omegaZeta": -1,
+      "survivingWords": 6,
+      "ids": "nz1 nz2 nz5 zn1 zn2 zn5"
+    },
+    {
+      "s": -1,
+      "nu": "S\u002B",
+      "zeta": "S-",
+      "omegaNu": -1,
+      "omegaZeta": 1,
+      "survivingWords": 0,
+      "ids": ""
+    },
+    {
+      "s": -1,
+      "nu": "S-",
+      "zeta": "S\u002B",
+      "omegaNu": 1,
+      "omegaZeta": -1,
+      "survivingWords": 0,
+      "ids": ""
+    },
+    {
+      "s": -1,
+      "nu": "S-",
+      "zeta": "S-",
+      "omegaNu": 1,
+      "omegaZeta": 1,
+      "survivingWords": 4,
+      "ids": "nz3 nz4 zn3 zn4"
+    }
+  ],
+  "literalCouplingDecouplesWhen": "s * omega = -1 (omega = Omega eigenvalue of the single handedness; S\u002B = even Fock has omega = -1)",
+  "phaseId": "phase660-single-handedness-total-space-family-index-audit",
+  "terminalStatus": "single-handedness-family-index-audit-complete-net-index-nonzero-odd-but-counting-and-assignment-dependent-no-covariant-real-kinetic-term-gravitational-density-uncancelled",
+  "checksPassed": 34,
+  "checksTotal": 34,
+  "promotedPhysicalMassClaimCount": 0,
+  "claimBoundary": "OUR construction, departing from the draft\u0027s full spinors; representation theory and exact algebra only; no measured value, no physical unit, no comparison with observation, no prediction",
+  "choices": [
+    "C1 one 14-dimensional handedness instead of the draft\u0027s full spinors (the departure)",
+    "C2 which handedness for the zero-form",
+    "C3 which handedness for the one-form (equal or opposite)",
+    "C4 real (Majorana-Weyl) or complex fields",
+    "C5 covariance demanded of the kinetic term: full Spin(7,7) or only spin(1,3)\u002Bspin(6,4) with base derivatives",
+    "C6 counting rule: sum of zero-form and one-form content, or one-form minus zero-form",
+    "C7 base/fibre split: time e6, space f4 f5 f6, fibre signature (6,4) (phases 638/645/656)",
+    "C8 restriction to the base keeps all components (no zero-mode or compactification prescription; phase657)",
+    "C9 naming conventions L/R and 16/16bar (do not affect any net statement up to overall sign)",
+    "C10 the bilinear word family for couplings (phase656\u0027s 26 words; Clifford left multiplication)",
+    "C11 flat constant background; no fibre dependence; no topology"
+  ],
+  "choiceCount": 11,
+  "checks": [
+    {
+      "checkId": "A1-clifford-relations",
+      "passed": true,
+      "detail": "14 generators of Cl(7,7) on R^128: squares (\u002B1)^7 (-1)^7, all distinct pairs anticommute"
+    },
+    {
+      "checkId": "A2-chirality-operator",
+      "passed": true,
+      "detail": "Omega = product of generators 0..13 is a real diagonal matrix, Omega^2 = \u002B1, Omega = -(Fock parity); S\u002B := even Fock states has Omega = -1, S- has Omega = \u002B1; 64 \u002B 64"
+    },
+    {
+      "checkId": "A3-real-structure",
+      "passed": true,
+      "detail": "all generators and Omega are real integer matrices: entrywise conjugation is a real structure commuting with Omega (Majorana-Weyl half-spinors of 64 real components exist); Omega anticommutes with every generator"
+    },
+    {
+      "checkId": "A4-base-and-fibre-volume-elements",
+      "passed": true,
+      "detail": "base volume (e6 f4 f5 f6) squares to -1; fibre volume J (e0..e5 f0..f3, signature (6,4)) squares to -1; Omega = \u002B Vol4 J; J commutes with base generators and anticommutes with fibre generators (so it commutes with spin(1,3)\u002Bspin(6,4)), Vol4 the reverse. Both are REAL with square -1, so each acts as a complex structure: its \u002Bi and -i eigenspaces are exchanged by conjugation"
+    },
+    {
+      "checkId": "A5-adapted-cartan",
+      "passed": true,
+      "detail": "seven commuting elements H_k (H0..H3 = e_i f_i boosts, H4 = i e4 e5 rotation: fibre; H5 = i f4 f5 rotation, H6 = e6 f6 boost: base), each squaring to \u002B1 and lying in spin(1,3)\u002Bspin(6,4); H_k anticommutes with its own two generators and commutes with the other twelve, so the vector has weights \u002B-e_k, each once"
+    },
+    {
+      "checkId": "B1-weights-by-projector-traces",
+      "passed": true,
+      "detail": "multiplicity of each of the 128 sign vectors in each Omega eigenspace = trace of prod_k (1 \u002B s_k H_k)/2 * (1 -\u002B Omega)/2: every half-spinor has 64 weights, each once"
+    },
+    {
+      "checkId": "B2-half-spinor-decomposition",
+      "passed": true,
+      "detail": "CONFIRMED: S\u002B = (L;16) \u002B (R;16bar), S- = (L;16bar) \u002B (R;16) under spin(1,3)\u002Bspin(6,4) (Weyl alternating sum, dimension 64 = 2*16 \u002B 2*16 each). L := H5 H6 = \u002B1, 16 := H0..H4 = \u002B1 (even number of minus signs), S\u002B := even Fock = Omega -1; the labels are conventions, the pairing \u0027one four-dimensional chirality with one internal half-spinor, the other with the other\u0027 is not"
+    },
+    {
+      "checkId": "B3-reality-type",
+      "passed": true,
+      "detail": "chi4 = H5 H6 = \u002B i Vol4 and chi10 = H0..H4 = \u002B i J, with Vol4 and J real: complex conjugation reverses chi4 and chi10 separately (it reverses exactly s4 and s5). So for Spin(6,4) the 16 and the 16bar are complex conjugates of each other (COMPLEX type, neither real nor quaternionic), L and R likewise, and conj(L;16) = (R;16bar): each real half-spinor is self-conjugate as it must be"
+    },
+    {
+      "checkId": "B4-family-count-per-half-spinor",
+      "passed": true,
+      "detail": "a REAL S\u002B (64 real components) is exactly ONE four-dimensional Weyl multiplet (L;16) [16 complex two-component spinors = 64 real]; its (R;16bar) part is the conjugate, not a second field. A COMPLEX S\u002B (128 real components) is TWO Weyl multiplets of type (L;16): the (L;16) part and the conjugate of the independent (R;16bar) part"
+    },
+    {
+      "checkId": "C1-invariant-bilinears",
+      "passed": true,
+      "detail": "C = e0..e6 satisfies C Gamma_a = Gamma_a^T C and is ANTIsymmetric; C Omega is SYMMETRIC with C Omega Gamma_a = -Gamma_a^T C Omega. Of the 16384 Clifford monomials (a basis of the 128 x 128 matrices; all but the identity traceless) exactly two commute with spin(7,7): 1 and Omega. So the invariant bilinears on S are spanned by C and C Omega, and BOTH exchange the Fock parities: they pair S\u002B only with S-. There is NO Spin(7,7)-invariant bilinear (mass-type term) on a single handedness"
+    },
+    {
+      "checkId": "C2-vector-in-antisymmetric-square",
+      "passed": true,
+      "detail": "psi^T C Gamma_I chi pairs equal handedness exactly for odd form degree. C Gamma_a is ANTIsymmetric for all 14 a: the vector lies in Lambda^2 S\u002B. Degrees 1, 5 (9, 13) antisymmetric, 3, 7 (11) symmetric; with k and 14-k identified on a half-spinor: Lambda^2 S\u002B = 14 \u002B 2002 = 2016, Sym^2 S\u002B = 364 \u002B 1716 = 2080, S\u002B (x) S- = 1 \u002B 91 \u002B 1001 \u002B 3003 = 4096"
+    },
+    {
+      "checkId": "C3-tensor-squares-by-characters",
+      "passed": true,
+      "detail": "Weyl alternating sum over the 322560 elements of W(D7): Lambda^2 S\u002B = Lambda5[2002] \u002B Lambda1[14]; Sym^2 S\u002B = Lambda7\u002B[1716] \u002B Lambda3[364]; S\u002B (x) S- = Lambda6[3003] \u002B Lambda4[1001] \u002B Lambda2[91] \u002B Lambda0[1]"
+    },
+    {
+      "checkId": "C4-residual-symmetry-bilinears",
+      "passed": true,
+      "detail": "under spin(1,3)\u002Bspin(6,4) only: S\u002B (x) S\u002B contains the trivial representation 0 times (no mass-type term on one handedness even after the symmetry is reduced this far) and the base vector (1/2,1/2;1) once in Sym^2 and once in Lambda^2"
+    },
+    {
+      "checkId": "D1-no-covariant-kinetic-term-for-one-real-half-spinor",
+      "passed": true,
+      "detail": "for anticommuting fields psi^T M d psi equals psi^T M^T d psi up to a total derivative, so only the SYMMETRIC part of M survives. C Gamma_a restricted to S\u002B is antisymmetric for every a (and it is the only invariant vector bilinear, C3): the Spin(7,7)-covariant first-order term of ONE real S\u002B vanishes identically. Two real copies with an antisymmetric pairing (= one complex S\u002B with the Hermitian form i psi^dagger C Gamma^a d_a psi) are needed; i times a non-singular real antisymmetric 64 x 64 matrix has signature (32,32)"
+    },
+    {
+      "checkId": "D2-base-only-kinetic-term-for-one-real-half-spinor",
+      "passed": true,
+      "detail": "with only spin(1,3)\u002Bspin(6,4) there is a second vector bilinear (C4): C Gamma_a J, J the real fibre volume element. It is SYMMETRIC for the 4 base directions and ANTIsymmetric for the 10 fibre directions. So one real S\u002B has a first-order term with base derivatives only (the usual four-dimensional Weyl term of (L;16)), not 14-covariant, and none with fibre derivatives. The time form C Gamma_t J on S\u002B has signature (32,32): indefinite, as for any invariant form of the non-compact internal group"
+    },
+    {
+      "checkId": "D3-block-selection-rules",
+      "passed": true,
+      "detail": "first-order: nu-nu and zeta-zeta words need EQUAL handedness, the nu-zeta derivative words (nu C d.zeta, nu C Gamma Gamma d zeta) need OPPOSITE handedness. Zeroth-order: nu C nu and both zeta-zeta words need OPPOSITE handedness; the algebraic word nu C Gamma^a zeta_a needs EQUAL handedness. Identical under exchange of the two handednesses"
+    },
+    {
+      "checkId": "D4-invariant-counts-by-characters",
+      "passed": true,
+      "detail": "number of Spin(7,7) invariants in V^k (x) S_a (x) S_b, k = 0..3: equal handedness 0,1,0,4; opposite 1,0,2,0. So the word list is complete: mass nu-nu 0/1, [nu-nu derivative and nu-zeta algebraic] 1/0, [nu-zeta derivative and zeta-zeta mass] 0/2, zeta-zeta derivative 4/0 (spanned by k_zz1, k_zz2, k_zz3, k_zz4; the Rarita-Schwinger word lies in their span)"
+    },
+    {
+      "checkId": "D5-real-one-form-spinor-first-order-terms",
+      "passed": true,
+      "detail": "one REAL handedness of the one-form spinor: the Dirac-type word k_zz1, the triple-gamma word k_zz4, the Rarita-Schwinger word and k_zz2 \u002B k_zz3 are antisymmetric and vanish; exactly ONE of the four invariants survives, k_zz2 - k_zz3 = 2 (Gamma.zeta)^T C (d.zeta), which pairs the gamma-trace with the divergence only. (This REFUTES the part of prediction P6 that said every such term vanishes.)"
+    },
+    {
+      "checkId": "D6-real-single-handed-content-is-degenerate",
+      "passed": true,
+      "detail": "generic combination of all invariant first-order words at a generic momentum, REAL anticommuting fields, 960 components: rank 128 for opposite handedness (nu\u002B, zeta-) and 128 for equal handedness (nu\u002B, zeta\u002B) [rank mod 998244353 is a lower bound; upper bound 128 proved: with chi = Gamma.zeta and delta = p.zeta the form is (b nu \u002B c chi)^T (C delta \u002B (a/b) C pslash chi) for opposite handedness, since chi^T C pslash chi vanishes, and c chi^T C delta for equal handedness; so the rank is exactly 128]. 832 of 960 real components have no first-order term at all: no 14-covariant real single-handed theory with a propagating one-form spinor exists in this word family"
+    },
+    {
+      "checkId": "D7-complex-single-handed-content-first-order-rank",
+      "passed": true,
+      "detail": "same with COMPLEX fields and a generic Hermitian combination: rank 960 of 960 (opposite handedness) and 960 of 960 (equal handedness) [mod-prime lower bound; exact when equal to 960]. Rank says nothing about the signs of the residues (health): not examined here"
+    },
+    {
+      "checkId": "E1-restricted-content",
+      "passed": true,
+      "detail": "content of each real piece under spin(1,3)\u002Bspin(6,4) (dimension totals 64, 256, 640 enforced): only spin-1/2 with 16, 16bar, 144, 144bar and spin-3/2 with 16, 16bar occur; every piece is self-conjugate ((L;R) with (R;Rbar)), as a real field must be. zeta\u002B = base-index part [(R;16) \u002B (L32;16) \u002B conj] \u002B fibre-index part [(L;16bar) \u002B (L;144) \u002B conj]"
+    },
+    {
+      "checkId": "E2-net-index-per-piece",
+      "passed": true,
+      "detail": "net numbers per REAL field, n(R) = #(L;R) - #(L;Rbar): nu\u002B (1, 0, 0), nu- (-1, 0, 0), zeta\u002B (-2, 1, 1), zeta- (2, -1, -1) as (spin-1/2 16, spin-1/2 144, spin-3/2 16). A complex field doubles every entry"
+    },
+    {
+      "checkId": "E3-family-integers",
+      "passed": true,
+      "detail": "net spin-1/2 16 number per real field, (nu, zeta) handedness: SUM counting (\u002B\u002B) -1, (\u002B-) \u002B3, (-\u002B) -3, (--) \u002B1; ONE-FORM-MINUS-ZERO-FORM counting (\u002B\u002B) -3, (\u002B-) \u002B1, (-\u002B) -1, (--) \u002B3. With the derivative cross term present (opposite handedness) and both fields physical: 3. With zeta = d(nu)-type gauge complex Omega^0(S) -\u003E Omega^1(S) (equal handedness, d preserves handedness): 3 in absolute value. The other two pairings give 1"
+    },
+    {
+      "checkId": "E4-no-counting-and-assignment-independent-integer",
+      "passed": true,
+      "detail": "NEGATIVE: the eight values are {\u002B-1, \u002B-3}; no single integer survives both the choice of counting and the choice of assignment. What is common to all eight: the number is odd, never 0; its sign is opposite to the net spin-3/2 16 number (\u002B-1) and to the net 144 number (\u002B-1), which cannot be removed inside one handedness. The equality \u0027sum on opposite handedness = difference on equal handedness\u0027 is the identity n(nu-) = -n(nu\u002B), not an independent agreement"
+    },
+    {
+      "checkId": "E5-control-full-spinors-net-zero",
+      "passed": true,
+      "detail": "the draft\u0027s full spinors (both handednesses of nu and of zeta): net 0 in every sector, reproducing phase656\u0027s self-conjugacy"
+    },
+    {
+      "checkId": "E6-control-phase645-three-copies",
+      "passed": true,
+      "detail": "phase645\u0027s selected half (nu in S\u002B, zeta in S-): gross multiplicity of (L;16) at spin 1/2 is 3 (zero-form, base trace, fibre trace) with no (L;16bar) at spin 1/2, plus (L32;16bar) and (L;144bar); here that gross 3 coincides with the net spin-1/2 number of that assignment, and the two accompanying net-chiral sectors remain"
+    },
+    {
+      "checkId": "E7-fourteen-dimensional-split-of-the-one-form-spinor",
+      "passed": true,
+      "detail": "under Spin(7,7): Lambda^1 (x) S- = S\u002B(64)[64] \u002B hw(3,1,1,1,1,1,-1)/2[832]. The gamma-trace part is a copy of S\u002B (net (1,0,0)); the irreducible 832 carries net (1, -1, -1): one further spin-1/2 16, one spin-3/2 16bar-type and one 144bar-type multiplet. So the sum-counting 3 of (nu\u002B, zeta-) is 1 (zero-form) \u002B 1 (gamma-trace) \u002B 1 (inside the 14-dimensionally irreducible remainder, inseparable from its spin-3/2 and 144-type partners)"
+    },
+    {
+      "checkId": "F1-cubic-trace-vanishes-on-16",
+      "passed": true,
+      "detail": "symmetrised cubic trace tr(X {Y, Z}) over the (L;16) and (L;16bar) subspaces (projector (1 \u002B chi4)(1 \u002B- chi10)/4, Gaussian-integer traces of Clifford monomials) for all 16215 unordered triples of the 45 generators of the fibre algebra: identically zero; single-generator traces zero (no mixed trace with the base curvature either)"
+    },
+    {
+      "checkId": "F2-cubic-trace-vanishes-on-10-hence-144",
+      "passed": true,
+      "detail": "vector representation built from [ (1/2) Gamma_i Gamma_j, Gamma_b ] (verified against the Clifford matrices): cubic and linear traces all zero. For traceless generators tr over a tensor product is dim(W) d_V \u002B dim(V) d_W, so d(144) = 16 d(10) \u002B 10 d(16) - d(16bar) = 0 and likewise d(144bar) = 0"
+    },
+    {
+      "checkId": "F3-weight-third-moments",
+      "passed": true,
+      "detail": "independent of the matrices: 10 (x) 16 - 16bar is one irreducible representation of dimension 144 (and the conjugate statement); every first and third moment sum_w w_i w_j w_k of the weights of 16, 16bar, 144, 144bar, 10 vanishes"
+    },
+    {
+      "checkId": "F4-controls-detect-a-cubic-invariant",
+      "passed": true,
+      "detail": "the same machinery is not blind: (i) restricted to the unitary rank-4 subalgebra the five-dimensional and the ten-dimensional piece of the 16 each have a non-zero cubic sum and cancel exactly; (ii) by matrices, the so(6) subalgebra on one of its four-dimensional half-spinors inside (L;16) has 15 non-zero symmetrised cubic traces, the other half-spinor the exact negatives"
+    },
+    {
+      "checkId": "F5-fourteen-dimensional-index-densities",
+      "passed": true,
+      "detail": "degree-16 parts of A-hat and of A-hat (ch(T) - 1) in 14 dimensions, in power sums of the formal curvature eigenvalues (formulas RECALLED; expansion computed over the rationals): linearly independent (rank 2), so no combination of spinors and one-form spinors of any handedness and multiplicity cancels the purely gravitational density. Controls: in 2 dimensions the ratio is -23 (recalled value reproduced); in 10 dimensions the rank is 2. Whether this density is an obstruction in signature (7,7), and for a theory whose metric on Y is not dynamical in the usual sense, is UNRESOLVED"
+    },
+    {
+      "checkId": "G1-background-decouples-from-opposite-handedness-assignment",
+      "passed": true,
+      "detail": "all 26 words of phase656, linear in T0_a = Gamma_a (1 \u002B s Omega), vanish identically on (nu\u002B, zeta-) and on (nu-, zeta\u002B), for both signs of s: with the handedness assignment that carries the derivative cross terms, the fermions do not see the displacement background at this order at all (every word is cross-handedness, as phase656 proved for the full content)"
+    },
+    {
+      "checkId": "G2-background-on-equal-handedness-assignment",
+      "passed": true,
+      "detail": "on (nu\u002B, zeta\u002B) [Omega = -1]: only nu-zeta words survive; s = \u002B1 keeps {nz3 nz4 zn3 zn4}, s = -1 keeps {nz1 nz2 nz5 zn1 zn2 zn5}. The words in which T acts DIRECTLY on the field (the literal covariant-derivative reading d_A = d \u002B T.) survive exactly when s * omega = \u002B1: on a field of Omega eigenvalue omega, T0 acts as (1 \u002B s omega) Gamma_a, i.e. 2 Gamma_a or 0. In the wider word family (gammas on both sides of T) neither sign decouples completely. The pattern depends only on the product s * omega"
+    }
+  ]
+}

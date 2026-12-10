@@ -30468,3 +30468,16 @@ rotation block exist on a grid. "Exhausted" in the previous entry is therefore
 also too strong: the open questions are (a) a single-handedness spinor on the
 total space, and (b) the observer-field action with the complete set of
 two-derivative terms. Neither is a prediction, and both are our constructions.
+
+### Single handedness: Phase660 (2026-12-10)
+
+Follow-up to the Phase657 verification. With one handedness of spinor on the
+total space (our departure from the draft) the net family index is non-zero,
+which full spinors cannot give. It is not a rigid number: over the four
+handedness assignments and two countings it takes the values 1 and 3 with
+either sign, a kinetic term covariant under the full group requires a complex
+field and doubles everything, and net-chiral spin-three-halves and 144 content
+of magnitude one always accompanies it. The only assignment-independent
+statements are that the index is odd and non-zero. The fourteen-dimensional
+index densities of the two fields do not cancel each other; what that means in
+this signature is unresolved. Not promoted; no prediction.
