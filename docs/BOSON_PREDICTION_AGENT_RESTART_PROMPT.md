@@ -72,7 +72,12 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 650. Phases 648-649 done 2026-12-09 (user ruling:
+NEXT FREE PHASE NUMBER: 652. Phases 650-651 done 2026-12-09: the boson
+sector has no distinctive relation (650) and the dressed construction has four
+independent gauge-kinetic invariants, so the couplings are not tied (651).
+Independent re-verification of phases 636/640/645/646 was started the same day;
+see the journal for its outcome before relying on those four.
+Phases 648-649 done 2026-12-09 (user ruling:
 pursue the one remaining lead): both NEGATIVE. The real Clifford structure does
 not force real couplings (648), and the derived family-exotic mixing removes
 the relations with no natural protecting symmetry (649). See the journal entry

@@ -30206,3 +30206,27 @@ STANDING. Relations among flavour quantities follow only if TWO further
 assumptions are added by hand: a fundamental reflection symmetry and an
 exotic-number symmetry. Neither is derived. The conclusion of the Phase647
 entry stands unchanged: no valid prediction exists on this path.
+
+### Boson-sector and coupling counts: Phases 650-651 (2026-12-09)
+
+Phase651: the coset-dressed construction allows four independent
+gauge-kinetic invariants, not one. The three unbroken-factor couplings are
+therefore independent at the symmetric point; the textbook relations of this
+embedding hold only if the single form of Phase640 is chosen, and the symmetry
+does not select it. The main session should have anticipated this at Phase640:
+a symmetry realised only through a dressing field constrains couplings no more
+than its compact part does. The count of four was confirmed by the main
+session with separate exact code and known-answer cases, after the user asked
+whether the result had been double-checked. It had only been rerun.
+
+Phase650: with those four forms, the forced boson-sector relations are one
+sum rule among heavy vector multiplets and one among heavy scalars. Everything
+else needs the single coupling or the explicit potential families. Nothing at
+the lowest stage goes beyond the standard doublet statement, and nothing is
+distinctive.
+
+VERIFICATION NOTE (main session). Through this session the check applied to
+each delegated study was: rerun, read the report, confirm controls and
+predictions-before-run. That does not catch a conceptual error shared by the
+brief and the study. At the user's instruction, independent verifiers with
+separate implementations were started for Phases 636, 640, 645 and 646.

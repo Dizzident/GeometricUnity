@@ -504,6 +504,8 @@
     <PhaseProject Include="../studies/phase647_completed_model_predictivity_parameter_count_audit_001/Phase647CompletedModelPredictivityParameterCountAudit.csproj" />
     <PhaseProject Include="../studies/phase648_real_clifford_structure_coupling_reality_audit_001/Phase648RealCliffordStructureCouplingRealityAudit.csproj" />
     <PhaseProject Include="../studies/phase649_derived_exotic_mixing_protection_audit_001/Phase649DerivedExoticMixingProtectionAudit.csproj" />
+    <PhaseProject Include="../studies/phase650_boson_sector_spectrum_relation_count_audit_001/Phase650BosonSectorSpectrumRelationCountAudit.csproj" />
+    <PhaseProject Include="../studies/phase651_dressed_gauge_coupling_normalisation_audit_001/Phase651DressedGaugeCouplingNormalisationAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

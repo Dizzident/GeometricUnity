@@ -113,7 +113,9 @@ back, NO new phase directory may be created outside this table.
 | 647 | Completed-model predictivity parameter count audit | DONE 2026-12-09: the viable scenarios impose no relation among charged-fermion quantities without a hand-imposed reality condition, and exotic-block mixing removes the rest. |
 | 648 | Real Clifford structure coupling reality audit | DONE 2026-12-09: NEGATIVE - the real structure does not force real couplings; an added reflection symmetry would. |
 | 649 | Derived exotic mixing protection audit | DONE 2026-12-09: NEGATIVE - derived mixing is member-dependent at first order in the vacuum; no natural protecting symmetry. |
-| 649+ | Unassigned - extend this registry before use | - |
+| 650 | Boson sector spectrum relation count audit | DONE 2026-12-09: forced relations involve only the heaviest states; nothing beyond the standard doublet statement at the lowest stage; nothing distinctive. |
+| 651 | Dressed gauge coupling normalisation audit | DONE 2026-12-09: four independent gauge-kinetic invariants; the unbroken-factor couplings are not tied together. |
+| 651+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

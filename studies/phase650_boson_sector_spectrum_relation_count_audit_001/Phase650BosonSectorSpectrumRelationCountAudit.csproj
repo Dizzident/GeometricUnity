@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../phase632_shiab_full_two_form_domain_uniqueness_audit_001/Core.cs" Link="Linked/Phase632Core.cs" />
+    <Compile Include="../phase633_draft_standard_model_group_intersection_audit_001/Exact.cs" Link="Linked/Phase633Exact.cs" />
+    <Compile Include="../phase635_effective_chirality_coupling_classification_audit_001/Clifford.cs" Link="Linked/Phase635Clifford.cs" />
+    <Compile Include="../phase638_four_dimensional_chiral_content_completion_search_001/Kinetic.cs" Link="Linked/Phase638Kinetic.cs" />
+    <Compile Include="../phase639_complex_structure_order_parameter_completion_search_001/Common.cs" Link="Linked/Phase639Common.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/Core.cs" Link="Linked/Phase640Core.cs" />
+    <Compile Include="../phase640_coset_dressed_positive_form_completion_001/Model.cs" Link="Linked/Phase640Model.cs" />
+    <Compile Include="../phase641_compact_reduced_five_form_vacuum_completion_001/Core.cs" Link="Linked/Phase641Core.cs" />
+    <Compile Include="../phase641_compact_reduced_five_form_vacuum_completion_001/StudySetup.cs" Link="Linked/Phase641StudySetup.cs" />
+    <Compile Include="../phase641_compact_reduced_five_form_vacuum_completion_001/StudyVacuum.cs" Link="Linked/Phase641StudyVacuum.cs" />
+    <Compile Include="../phase643_electroweak_order_parameter_bilinear_structure_completion_001/Alg.cs" Link="Linked/Phase643Alg.cs" />
+    <Compile Include="../phase647_completed_model_predictivity_parameter_count_audit_001/Engine.cs" Link="Linked/Phase647Engine.cs" />
+  </ItemGroup>
+</Project>

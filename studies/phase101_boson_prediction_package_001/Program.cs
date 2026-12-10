@@ -147,6 +147,8 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase651DressedGaugeCouplingNormalisationAuditPath = "studies/phase651_dressed_gauge_coupling_normalisation_audit_001/output/dressed_gauge_coupling_normalisation_audit_summary.json";
+const string Phase650BosonSectorSpectrumRelationCountAuditPath = "studies/phase650_boson_sector_spectrum_relation_count_audit_001/output/boson_sector_spectrum_relation_count_audit_summary.json";
 const string Phase649DerivedExoticMixingProtectionAuditPath = "studies/phase649_derived_exotic_mixing_protection_audit_001/output/derived_exotic_mixing_protection_audit_summary.json";
 const string Phase648RealCliffordStructureCouplingRealityAuditPath = "studies/phase648_real_clifford_structure_coupling_reality_audit_001/output/real_clifford_structure_coupling_reality_audit_summary.json";
 const string Phase647CompletedModelPredictivityParameterCountAuditPath = "studies/phase647_completed_model_predictivity_parameter_count_audit_001/output/completed_model_predictivity_parameter_count_audit_summary.json";
@@ -664,6 +666,8 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase651 = TryParseJson(Phase651DressedGaugeCouplingNormalisationAuditPath);
+using var phase650 = TryParseJson(Phase650BosonSectorSpectrumRelationCountAuditPath);
 using var phase649 = TryParseJson(Phase649DerivedExoticMixingProtectionAuditPath);
 using var phase648 = TryParseJson(Phase648RealCliffordStructureCouplingRealityAuditPath);
 using var phase647 = TryParseJson(Phase647CompletedModelPredictivityParameterCountAuditPath);
@@ -2180,6 +2184,24 @@ var package = new
             passedCheckCount = JsonInt(phase649.RootElement, "checksPassed"),
             checkCount = JsonInt(phase649.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase649.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    bosonSectorSpectrumRelationCountAudit = phase650 is not null
+        ? new
+        {
+            status = JsonString(phase650.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase650.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase650.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase650.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    dressedGaugeCouplingNormalisationAudit = phase651 is not null
+        ? new
+        {
+            status = JsonString(phase651.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase651.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase651.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase651.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

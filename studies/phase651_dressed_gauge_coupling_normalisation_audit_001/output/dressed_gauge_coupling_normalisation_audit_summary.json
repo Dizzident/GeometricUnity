@@ -1,0 +1,171 @@
+{
+  "phaseId": "phase651-dressed-gauge-coupling-normalisation-audit",
+  "terminalStatus": "dressed-gauge-coupling-normalisation-audit-completed-block-couplings-independent",
+  "checksPassed": 16,
+  "checksTotal": 16,
+  "checks": [
+    {
+      "checkId": "adapted-basis-exact",
+      "passed": true,
+      "detail": "adapted basis so(6)[15] \u002B su(2)_L[3] \u002B su(2)_R[3] \u002B p[24]: all in so(6,4): True; rank 45; closed-form coordinates reconstruct 4 random elements: True"
+    },
+    {
+      "checkId": "standard-model-subalgebra-is-phase641-stabiliser",
+      "passed": true,
+      "detail": "v0 = Re Omega (16 terms): stabiliser in k has dimension 12, equal to su(3)[8] \u002B su(2)_L[3] \u002B \u003CY\u003E: True; Y = -(2 J6 - 3 J4)/6 = (B-L)/2 \u002B T_3R: True; su(2)_L commutes with J4: True; Y central in h: True; the two colour generators used below lie in su(3): True"
+    },
+    {
+      "checkId": "phase640-form-reproduced-at-vacuum",
+      "passed": true,
+      "detail": "linked phase640 GramAd0 equals -tr(X sigma0 Y sigma0): True; inertia (45,0,0); invariant form -tr(XY) inertia (21,24,0); Killing form = 8 tr(XY): True; M_ad(phi0) = -B(X, theta Y)/8 (Cartan-involution form): True; it is the member (1,1,1,1) of the block family, no cross terms: True"
+    },
+    {
+      "checkId": "k-invariant-symmetric-forms-on-so64",
+      "passed": true,
+      "detail": "blocks stable under k: True; invariant pairings [so(6), su(2)_L, su(2)_R, p]: diagonal 1,1,1,1, all cross counts 0: True; total 4. so(4) as one block: 2 forms; the dual (epsilon) pairing on so(4) has block coordinates (0, 1/2, -1/2, 0) = a multiple of (su(2)_L form - su(2)_R form): no additional parity-odd form: True"
+    },
+    {
+      "checkId": "four-covariant-constructions-span-k-invariant-forms",
+      "passed": true,
+      "detail": "base-point Gram matrices of I1..I4 are symmetric: True, k-invariant: True; block coordinates (so(6), su(2)_L, su(2)_R, p): I1 (1, 1, 1, 1), I2 (1, 1, 1, -1), I3 (1, -1, -1, 0), I4 (0, 1/2, -1/2, 0); rank 4 of 4"
+    },
+    {
+      "checkId": "covariant-constructions-are-so64-invariant-at-sampled-points",
+      "passed": true,
+      "detail": "I_i(g.phi0)(gXg^-1, gYg^-1) = I_i(phi0)(X,Y), sampled exact rational group elements: Cayley(generic): in SO(6,4) True, non-base point True, I1..I4 covariant on all 1035 pairs True, frozen form fails True, dressed inertia (45,0,0); Cayley(non-compact): in SO(6,4) True, non-base point True, I1..I4 covariant on all 1035 pairs True, frozen form fails True, dressed inertia (45,0,0); product: in SO(6,4) True, non-base point True, I1..I4 covariant on all 1035 pairs True, frozen form fails True, dressed inertia (45,0,0)"
+    },
+    {
+      "checkId": "disconnected-stabiliser-element-exchanges-su2-forms",
+      "passed": true,
+      "detail": "r = reflection in e0 and e6: in SO(6,4) with det \u002B1: True; fixes the involution sigma0 (same coset point of SO(6,4)/S(O(6)xO(4))): True; reverses the four-form omega0: True; induced action on block forms: so(6) -\u003E (1, 0, 0, 0), su(2)_L -\u003E (0, 0, 1, 0), su(2)_R -\u003E (0, 1, 0, 0), p -\u003E (0, 0, 0, 1); forms invariant under k and r: 3"
+    },
+    {
+      "checkId": "spinor-dressing-depends-on-orientation",
+      "passed": true,
+      "detail": "S = gamma_0 gamma_6: S^2 = 1: True; vector image is the exchange element r: True; preserves the 16: True; base spinor form inertia on the 16 (16,0,0); congruence transform S^-dagger M_S S^-1 equals \u002BM_S: True, equals -M_S: False; phase640\u0027s formula M_S = B_S Theta(omega) on the reversed four-form equals -M_S: True; so the spinor dressing as built is equivariant under r: False"
+    },
+    {
+      "checkId": "unique-so64-invariant-member-of-the-family",
+      "passed": true,
+      "detail": "members of the 4-parameter block family invariant under all 24 non-compact generators with the coset field frozen: dimension 1, direction (1, 1, 1, -1) = the undressed form -tr(XY) (indefinite)"
+    },
+    {
+      "checkId": "embedding-indices-10-16-45",
+      "passed": true,
+      "detail": "-tr(T^2) for (T_3L, Y, T_colour diag, T_colour off-diag): vector 10 (1, 5/3, 1, 1); half-spinor 16 (2, 10/3, 2, 2); adjoint 45 (8, 40/3, 8, 8); proportional with factors 2 and 8: True"
+    },
+    {
+      "checkId": "control-family-charge-sums-five-thirds",
+      "passed": true,
+      "detail": "explicit 16 of the linked phase640 spinor: Cartan generators diagonal: True; (T_3L, Y, B-L) multiset equals the linked phase643 state table (rho = \u002Bi x charge); Q = T_3L \u002B Y on all 16 states: True; phase643 table: sum T_3L^2 = 2, sum Y^2 = 10/3, sum Q^2 = 16/3; phase629 weights: 16: 2, 10/3; 10: 1, 5/3; ratio sum Y^2 / sum T_3^2 = 5/3 (known answer 5/3); equal to the matrix traces: True"
+    },
+    {
+      "checkId": "coupling-formulas-from-block-normalisations",
+      "passed": true,
+      "detail": "block components (so(6), su(2)_L, su(2)_R, p) of the norms: T_3L (0, 1, 0, 0), T_colour (1, 0, 0, 0), Y (2/3, 0, 1, 0); Y = T_3R \u002B (B-L)/2: True, norms 1 and 2/3; 1/g\u0027^2 = c_R \u002B (2/3) c_6, 1/g_2^2 = c_L, 1/g_3^2 = c_6 at 4 rational points: True; sin^2 = c_L/(c_L \u002B c_R \u002B (2/3) c_6): True; no dependence on the coefficient of the non-compact block and no k-p cross entry: True"
+    },
+    {
+      "checkId": "symmetric-point-tree-level-value",
+      "passed": true,
+      "detail": "single-form point c_6 = c_L = c_R (phase640\u0027s M_ad as written): g_3 = g_2 = g_1 with g_1^2 = 5/3 g\u0027^2; sin^2(theta) = 3/8 (tree level, symmetric point, our construction); cross-check sum T_3L^2 / sum Q^2 over the 16 = 3/8"
+    },
+    {
+      "checkId": "relation-counts",
+      "passed": true,
+      "detail": "rank of (free normalisations) -\u003E (1/g_3^2, 1/g_2^2, 1/g\u0027^2): general 3 (0 relations), with su(2) exchange 2 (1 relation: 1/g\u0027^2 = 1/g_2^2 \u002B (2/3)/g_3^2, exact at 3 points: True), single form 1 (2 relations)"
+    },
+    {
+      "checkId": "abelian-kinetic-mixing-and-h-invariant-counts",
+      "passed": true,
+      "detail": "k-invariant family: entry between T_3R and B-L on the four block forms (0, 0, 0, 0) (no abelian kinetic mixing at tree level): True; invariant symmetric forms on h: 3; on the 13-dimensional intermediate algebra: 5 (one abelian mixing parameter allowed by that algebra alone); h-invariant forms on k: 7, on so(6,4): 9; intermediate-algebra-invariant forms on k: 7, on so(6,4): 9; no h-invariant pairing between compact and non-compact blocks: True; centraliser of h in so(6,4): dimension 2, inside k: True, = \u003CT_3R, B-L\u003E: True"
+    },
+    {
+      "checkId": "control-toy-invariant-form-counts",
+      "passed": true,
+      "detail": "ad-invariant symmetric forms through the same routine: so(4): 2 (known 2); so(3,1): 2 (known 2: trace form and its dual); so(2,2): 2 (known 2); so(3): 1; su(2)_L inside so(6,4): 1; so(5): 1 (known 1)"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P3",
+      "held": true,
+      "observed": "single form B_theta, inertia (45,0,0); invariant form (21,24,0)"
+    },
+    {
+      "predictionId": "P1",
+      "held": true,
+      "observed": "dimension 4 = 1\u002B1\u002B1\u002B1, no cross terms; so(4): 2; dual pairing in span"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "observed": "3 forms once the exchange element is imposed"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "observed": "four explicit covariant expressions span the 4-dimensional space; block normalisations are independent invariant couplings (3 for the massless compact vectors \u002B 1 for the 24)"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "observed": "parity-odd terms: 4 k-invariant forms, 1 field-independent combination (total derivative), 3 field-dependent"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "observed": "10: (1, 5/3, 1); 16: (2, 10/3, 2); 45: (8, 40/3, 8)"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "observed": "g_1^2 = 5/3 g\u0027^2, sin^2 = 3/8 at the single-form point"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "observed": "1/g\u0027^2 = 1 c_R \u002B 2/3 c_6; sin^2 = c_L/(c_L \u002B 1 c_R \u002B 2/3 c_6)"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "observed": "relations 0 / 1 / 2 in the three cases"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "observed": "h: 3; intermediate algebra: 5; mixing entry zero: True; h-invariant on k: 7; on so(6,4): 9; centraliser 2"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "observed": "so(4): 2, so(3,1): 2, su(2): 1"
+    }
+  ],
+  "predictionsNotTestedByComputation": [
+    {
+      "predictionId": "P12",
+      "status": "not tested by computation here",
+      "note": "agrees with what phase644 reports (free coefficients); recalled"
+    },
+    {
+      "predictionId": "P13",
+      "status": "not tested by computation here",
+      "note": "argued in STUDY.md from the inputs used; threshold count recalled from earlier phases"
+    }
+  ],
+  "headline": {
+    "independentGaugeKineticInvariants": 4,
+    "independentCouplingsOfMasslessCompactVectors": 3,
+    "withExchangeElementImposed": 3,
+    "equalityOfBlockCouplingsForced": false,
+    "symmetricPointMixingParameter_treeLevel_singleFormChoice": "3/8",
+    "generalMixingParameterFormula": "c_L / (c_L \u002B c_R \u002B (2/3) c_6)",
+    "gravityToGaugeRatio": "free parameter (recalled from phase644)",
+    "abelianKineticMixingAtTreeLevel": "none",
+    "distinctiveToThisConstruction": false,
+    "comparisonWithMeasurement": "none made or implied"
+  },
+  "claimBoundary": "Our construction in the spirit of the April 2021 draft, not the author\u0027s theory. Tree-level group-theory values at the symmetric point only; no scale evolution; no measured value used or compared; nothing here is a validated prediction.",
+  "promotedPhysicalMassClaimCount": 0
+}
