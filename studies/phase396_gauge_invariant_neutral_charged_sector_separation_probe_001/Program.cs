@@ -48,7 +48,6 @@ const string Phase256SummaryPath = "studies/phase256_observed_field_extraction_i
 const int ExpectedBackgroundCount = 2;
 const int CarrierDimension = 156;
 const int DimG = 3;
-const int EdgeCount = CarrierDimension / DimG;
 const double TripletClusterRelativeTolerance = 1e-2;
 const double NeutralContentTolerance = 0.05;
 const double InvarianceTolerance = 1e-12;

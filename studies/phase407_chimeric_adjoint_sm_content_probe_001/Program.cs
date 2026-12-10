@@ -46,7 +46,6 @@ const string DefaultOutputDir = "studies/phase407_chimeric_adjoint_sm_content_pr
 const string Phase404SummaryPath = "studies/phase404_gu_embedding_chain_coupling_ratio_enumeration_001/output/gu_embedding_chain_coupling_ratio_enumeration_summary.json";
 const string Phase406SummaryPath = "studies/phase406_choice_space_falsification_sweep_001/output/choice_space_falsification_sweep_summary.json";
 
-const double Tolerance = 1e-9;
 const int TotalDim = 14;   // 4 spacetime + 10 internal (compact arithmetic)
 
 var outputDir = Environment.GetEnvironmentVariable("PHASE407_OUTPUT_DIR") ?? DefaultOutputDir;
