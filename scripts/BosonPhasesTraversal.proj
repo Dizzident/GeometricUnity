@@ -517,6 +517,7 @@
     <PhaseProject Include="../studies/phase660_single_handedness_total_space_family_index_audit_001/Phase660SingleHandednessTotalSpaceFamilyIndexAudit.csproj" />
     <PhaseProject Include="../studies/phase661_observer_induced_positive_spinor_form_audit_001/Phase661ObserverInducedPositiveSpinorFormAudit.csproj" />
     <PhaseProject Include="../studies/phase662_one_form_spinor_healthy_content_audit_001/Phase662OneFormSpinorHealthyContentAudit.csproj" />
+    <PhaseProject Include="../studies/phase663_charged_vector_spinor_consistency_audit_001/Phase663ChargedVectorSpinorConsistencyAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

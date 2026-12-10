@@ -565,6 +565,8 @@ dotnet run --no-build -c Release --project studies/phase660_single_handedness_to
 dotnet run --no-build -c Release --project studies/phase661_observer_induced_positive_spinor_form_audit_001/Phase661ObserverInducedPositiveSpinorFormAudit.csproj
 # Phase662 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase662_one_form_spinor_healthy_content_audit_001/Phase662OneFormSpinorHealthyContentAudit.csproj
+# Phase663 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase663_charged_vector_spinor_consistency_audit_001/Phase663ChargedVectorSpinorConsistencyAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

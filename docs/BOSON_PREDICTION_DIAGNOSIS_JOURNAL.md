@@ -30542,3 +30542,20 @@ with a document. It is not a prediction: the construction departs from the
 draft in three listed ways, the two readings give different integers, and a
 charged massless vector-spinor is recalled to be inconsistent once
 interactions are switched on, which has not been analysed.
+
+### Charged vector-spinor: Phase663 (2026-12-10)
+
+The helicity-three-halves multiplet forced by Phase662 carries gauge charge.
+With the gauge field on, its gauge-type symmetry fails by an explicit term
+that nothing in the content cancels, and a massless phase is excluded by
+counting (sixteen generators against a maximum helicity of two; theorem
+recalled). It can be given a mass only where the internal 16 is
+self-conjugate, that is after the symmetry is broken far down; doing so
+absorbs exactly one family-equivalent of spin-half fields and leaves the rest
+unprotected. So the rigid content of Phase662 does not survive as it stands:
+the family integers drop by one, and the construction is conditionally viable
+only, with none of the conditions established.
+
+For the draft's own full-spinor content the massless charged case fails the
+same way, but a mass is available without breaking anything; the draft's text
+is silent on the matter. Not promoted; no prediction.

@@ -1,0 +1,82 @@
+Phase663 - predictions and criteria, written BEFORE any code of this phase was compiled or run.
+OUR construction (one handedness per field, added positive structure, abstract-bundle reading). Not the
+author's theory. No prediction, no comparison with observation. promotedPhysicalMassClaimCount = 0.
+
+CONVENTIONS FIXED HERE
+Metric (+,-,-,-); chiral basis; gamma5 = i g0 g1 g2 g3; right-handed = gamma5 = +1; eps^{0123} = +1;
+dual Ft^{mu sigma} = (1/2) eps^{mu sigma nu rho} F_{nu rho}; g^{mu nu rho} = totally antisymmetrised product.
+Vector-spinor word: L = k psi-bar_mu g^{mu nu rho} D_nu psi_rho (k a phase making it Hermitian).
+D_mu modelled as arbitrary anti-Hermitian matrices M_mu (operator model); F_{mu nu} := [M_mu, M_nu].
+Internal 16: weights (s1..s5), s = +-1/2, even number of minus signs. Colour-type u(3) acts on s1..s3,
+su(2)_A raises (s4,s5) = (-,-) to (+,+), su(2)_B raises (-,+) to (+,-). B-L := -(2/3)(s1+s2+s3),
+T3A = (s4+s5)/2, T3B = (s4-s5)/2, Y := T3B + (B-L)/2, Q := T3A + Y. These are labels of subgroups of the
+compact residual group, nothing more.
+
+CRITERIA (fixed; not to be changed)
+C-A  Option A (massless, deformed symmetry) is called IMPOSSIBLE WITHIN THE CONTENT when all of:
+     (1) the minimal-coupling variation is non-zero (computed);
+     (2) the number of invariants needed for an order-g cancellation without inverse-scale factors is zero for
+         each route: Majorana-type Pauli word (invariants in 16 x 16 x adjoint), shift of the vector-spinor
+         by gamma_mu times the conjugate parameter (invariants in 16 x 16), a spin-1/2 field of the type of
+         the parameter (multiplicity of that type in our spin-1/2 content);
+     (3) the counting N > 8 with maximal helicity 2 (the multiplet theorem itself is recalled, the arithmetic
+         is computed).
+     If (1) holds and (2) or (3) fails to be decisive, the verdict is "not excluded by this study".
+C-B  Mass rank at a subgroup H = generic rank of the space of H-invariant SYMMETRIC bilinear forms on the 16
+     (symmetric being what the Lorentz/Grassmann structure requires - to be computed, see P5). It is reported
+     as exact only if an exhibited invariant matrix attains the Cartan upper bound
+     sum_mu min(n(mu), n(-mu)).
+C-C  Counts by two methods must agree (explicit null space of the invariance equations vs Weyl-formula
+     singlet counts) or the row is reported as failed.
+C-D  Goldstone availability for a vector-spinor component in the H-irrep rho: a left-handed spin-1/2 Weyl
+     field in the conjugate irrep (equivalently right-handed in rho). "Families eaten" = number of spin-1/2
+     Weyl components removed divided by 16.
+C-E  Viability wording: "dead" only if both options are excluded by computed or read results; "conditionally
+     viable" if an option survives subject to listed conditions that this study does not establish.
+
+PREDICTIONS
+P1  The variation of the minimally coupled word under delta psi_mu = D_mu eps equals
+    (k/2) psi-bar_mu g^{mu nu rho} F_{nu rho} eps + conjugate = k c psi-bar_mu Ft^{mu sigma} g_sigma gamma5 eps
+    + conjugate with c = +i or -i (sign depends on the eps convention; I expect one of these, not +-1).
+    Non-zero; for generic F its matrix on Weyl parameters has full rank 2.
+P2  Controls: zero when the M_mu commute (A = 0; uncharged field with several momenta).
+P3  Pauli-type words psi-bar_mu X^{mu nu}(F) psi_nu (six hand-chosen X): for a Dirac (vector-like)
+    vector-spinor the single lowest-order condition "shift variation of Pauli words = minus obstruction" is
+    solvable; between two right-handed fields every such word vanishes identically, so for our Weyl field
+    the system is unsolvable (rank 0 against augmented rank > 0).
+P4  Invariant counts, label so(10) and residual so(6)+so(4): Majorana-type Pauli 0 and 0; shift 0 and 0;
+    compensating delta A of type eps-bar T psi: 1 and 3 (it exists but carries two derivatives and an
+    inverse-scale coefficient); adjoint-type spin-1/2 fields in {16, 10 x 16}: 0 and 0.
+P5  Lorentz-invariant zeroth-order bilinears on one right-handed vector-spinor: exactly 2, both
+    antisymmetric as matrices on (index, spinor), hence the internal mass matrix must be SYMMETRIC.
+P6  Mass table (sym count / antisym count / max rank):
+      so(10) label                          0 / 0 / 0
+      so(6)+so(4) residual                  0 / 0 / 0
+      su(3)+su(2)_A+su(2)_B+u(1)            0 / 0 / 0
+      su(3)+su(2)_A+u(1)_T3B+u(1)_B-L       0 / 0 / 0
+      su(3)+su(2)_A+u(1)_Y                  1 / 0 / 1
+      su(3)+u(1)_Q (colour-and-charge)      6 / 4 / 16
+    The task's expectation "full rank 16 ONLY at the colour-and-charge level" I expect to be FALSE as a
+    statement about all subgroups of the residual group: the stabiliser of a non-null fibre vector should
+    already make the 16 self-conjugate. Predicted extra rows:
+      so(6)+so(3) (diagonal su(2))          1 / 1 / 16
+      so(5)+so(4)                           2 / 0 / 16
+    Moderate confidence in the sym/antisym split of the last two rows; high confidence in rank 16.
+P7  16 restricted to H is equivalent to its conjugate exactly in the rows with rank 16.
+P8  Counting: the parameter is 16 complex Weyl spinors = 64 real components = N = 16 in the usual counting;
+    massless multiplets span N/2 = 8 units of helicity, so maximal |helicity| >= 4; with maximal helicity 2,
+    N <= 8 and at most 8 helicity-3/2 fields. Ours: 16. Even one residual class alone ((4,2,1), 8 complex)
+    would need the full N = 8 multiplet (28 helicity-1, 56 helicity-1/2, 70 helicity-0 states), which our
+    content does not match.
+P9  Draft-type full spinor: vector-spinor in 16 + 16bar; symmetric invariants under so(10): exactly 1, of
+    rank 32 (a Dirac-type mass with the internal group unbroken).
+P10 Goldstone fermions: available for exactly the components that can be gapped (same pairing); gapping all
+    16 removes 16 Weyl spin-1/2 components = one 16-equivalent: label reading 2 -> 1, residual reading
+    3 -> 2 per class.
+P11 At the colour-and-charge level the 10 x 16 content contains adjoint-type pieces (count > 0; value not
+    predicted) and several further copies of every irrep of the 16 (values not predicted), so the notion
+    "16-family" is not sharp there.
+P12 The draft's text does not discuss interacting consistency of its spin-3/2 content (document search).
+P13 Literature (to be read, not predicted in detail): minimal coupling of a massless spin-3/2 field to a
+    vector field in flat space is ruled out; massive charged spin-3/2 with minimal coupling propagates
+    acausally; cures need specific non-minimal terms or an embedding with a helicity-2 field.

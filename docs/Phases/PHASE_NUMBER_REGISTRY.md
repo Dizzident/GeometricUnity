@@ -126,7 +126,8 @@ back, NO new phase directory may be created outside this table.
 | 660 | Single handedness total space family index audit | DONE 2026-12-10 (our departure from the draft): net index non-zero and odd but dependent on counting and assignment; no covariant kinetic term for a real half-spinor. |
 | 661 | Observer induced positive spinor form audit | DONE 2026-12-10 (our addition): a positive spinor time form exists up to a two-constant family; zero-form base propagation healthy; one-form sector open; soldered single handedness unprotected. |
 | 662 | One-form spinor healthy content audit | DONE 2026-12-10 (our construction, free level): health forces a gauge-type symmetry; rigid content of one helicity-three-halves multiplet plus two (label reading) or three per class (residual-group reading) spin-half families; interacting consistency not analysed. |
-| 662+ | Unassigned - extend this registry before use | - |
+| 663 | Charged vector-spinor consistency audit | DONE 2026-12-10: massless phase excluded within the content; massive route needs a self-conjugate 16 and absorbs one 16-equivalent; construction conditionally viable only. |
+| 663+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
