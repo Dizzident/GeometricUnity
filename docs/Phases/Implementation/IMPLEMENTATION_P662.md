@@ -63,3 +63,15 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification addendum (2026-12-10)
+
+A separate agent re-derived the free-level claims with its own code, without
+reading the study source (scripts under the Phase663 study root,
+`independent_verification/`). The four real kinetic invariants, the healthy
+hypersurface, the forced gauge-type symmetry (found explicitly), the
+unhealthiness of every member off the hypersurface with a non-zero
+vector-spinor kinetic coefficient, and the rigid content count all reproduce.
+One wording correction: the hypersurface formula read literally gives false
+positives where the spin-half kinetic matrix is singular; it must be applied
+after deleting absent fields. No conclusion changes.

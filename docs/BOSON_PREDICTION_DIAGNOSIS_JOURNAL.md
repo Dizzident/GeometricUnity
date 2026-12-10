@@ -30577,3 +30577,16 @@ of five candidate mechanisms forces the arrangement. Requiring kinetic terms
 covariant in fourteen dimensions leaves no healthy member in the scan, and the
 draft's own operator gives one family in its one healthy reading. The forced
 two-plus-one reading of Phase662 is withdrawn. Not promoted; no prediction.
+
+### Independent verification of Phase662 and Phase663 (2026-12-10)
+
+Seven of eight claims reproduce under independent re-derivation, including
+the forced gauge-type symmetry, the obstruction and the full mass-rank table.
+One is refuted: the statement that giving the vector-spinor a mass absorbs
+exactly one family-equivalent of spin-half fields. It need not absorb any;
+that happens only on a codimension-one locus. The dropped family counts
+recorded in the Phase663 entry are withdrawn. This is the first delegated
+computation in the 629-664 series found wrong by a verifier, as opposed to a
+summary found too strong. The massless exclusion is established on the
+Lorentz-invariant branch only. The conclusion used by Phase664 (chirality in
+spin-half fields only) is unaffected there.
