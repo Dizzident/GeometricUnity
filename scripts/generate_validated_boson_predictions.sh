@@ -535,6 +535,10 @@ dotnet run --no-build -c Release --project studies/phase645_reduced_symmetry_fer
 dotnet run --no-build -c Release --project studies/phase646_large_unitary_algebra_role_completion_001/Phase646LargeUnitaryAlgebraRoleCompletion.csproj
 # Phase647 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase647_completed_model_predictivity_parameter_count_audit_001/Phase647CompletedModelPredictivityParameterCountAudit.csproj
+# Phase648 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase648_real_clifford_structure_coupling_reality_audit_001/Phase648RealCliffordStructureCouplingRealityAudit.csproj
+# Phase649 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase649_derived_exotic_mixing_protection_audit_001/Phase649DerivedExoticMixingProtectionAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

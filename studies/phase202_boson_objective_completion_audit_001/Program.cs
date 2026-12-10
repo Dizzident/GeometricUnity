@@ -58,6 +58,8 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase649Path = "studies/phase649_derived_exotic_mixing_protection_audit_001/output/derived_exotic_mixing_protection_audit_summary.json";
+const string Phase648Path = "studies/phase648_real_clifford_structure_coupling_reality_audit_001/output/real_clifford_structure_coupling_reality_audit_summary.json";
 const string Phase647Path = "studies/phase647_completed_model_predictivity_parameter_count_audit_001/output/completed_model_predictivity_parameter_count_audit_summary.json";
 const string Phase646Path = "studies/phase646_large_unitary_algebra_role_completion_001/output/large_unitary_algebra_role_completion_summary.json";
 const string Phase645Path = "studies/phase645_reduced_symmetry_fermion_content_family_count_completion_001/output/reduced_symmetry_fermion_content_family_count_completion_summary.json";
@@ -491,6 +493,8 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase649 = File.Exists(Phase649Path) ? JsonDocument.Parse(File.ReadAllText(Phase649Path)) : null;
+using var phase648 = File.Exists(Phase648Path) ? JsonDocument.Parse(File.ReadAllText(Phase648Path)) : null;
 using var phase647 = File.Exists(Phase647Path) ? JsonDocument.Parse(File.ReadAllText(Phase647Path)) : null;
 using var phase646 = File.Exists(Phase646Path) ? JsonDocument.Parse(File.ReadAllText(Phase646Path)) : null;
 using var phase645 = File.Exists(Phase645Path) ? JsonDocument.Parse(File.ReadAllText(Phase645Path)) : null;
@@ -1141,6 +1145,18 @@ var completedModelPredictivityParameterCountAuditPassed = completedModelPredicti
     && JsonInt(phase647.RootElement, "checksPassed") == 27
     && JsonInt(phase647.RootElement, "checksTotal") == 27
     && JsonInt(phase647.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var realCliffordStructureCouplingRealityAuditMaterialized = phase648 is not null;
+var realCliffordStructureCouplingRealityAuditPassed = realCliffordStructureCouplingRealityAuditMaterialized
+    && JsonString(phase648!.RootElement, "terminalStatus") == "real-structure-does-not-force-real-couplings-s-real-equals-s2-reality-requires-added-reflection-symmetry-no-physical-claim"
+    && JsonInt(phase648.RootElement, "checksPassed") == 44
+    && JsonInt(phase648.RootElement, "checksTotal") == 44
+    && JsonInt(phase648.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var derivedExoticMixingProtectionAuditMaterialized = phase649 is not null;
+var derivedExoticMixingProtectionAuditPassed = derivedExoticMixingProtectionAuditMaterialized
+    && JsonString(phase649!.RootElement, "terminalStatus") == "derived-exotic-mixing-protection-audit-completed"
+    && JsonInt(phase649.RootElement, "checksPassed") == 24
+    && JsonInt(phase649.RootElement, "checksTotal") == 24
+    && JsonInt(phase649.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11677,6 +11693,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase647!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase647.RootElement, "checksPassed")}; checkCount={JsonInt(phase647.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase647.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase647 artifact not materialized",
         Phase647Path),
+    new ObjectiveChecklistItem(
+        "real-clifford-structure-coupling-reality-audit-materialized",
+        "Audit whether the real Clifford structure forces real family couplings in our completed construction; exact invariant counting and parameter ranks with no measured values; no physical claim.",
+        realCliffordStructureCouplingRealityAuditPassed ? "passed" : "failed",
+        realCliffordStructureCouplingRealityAuditMaterialized
+            ? $"terminalStatus={JsonString(phase648!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase648.RootElement, "checksPassed")}; checkCount={JsonInt(phase648.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase648.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase648 artifact not materialized",
+        Phase648Path),
+    new ObjectiveChecklistItem(
+        "derived-exotic-mixing-protection-audit-materialized",
+        "Derive the family-exotic mixing allowed by the symmetries of our completed construction, its effect on the relation counts, and test candidate protecting symmetries; exact, no measured values; no physical claim.",
+        derivedExoticMixingProtectionAuditPassed ? "passed" : "failed",
+        derivedExoticMixingProtectionAuditMaterialized
+            ? $"terminalStatus={JsonString(phase649!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase649.RootElement, "checksPassed")}; checkCount={JsonInt(phase649.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase649.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase649 artifact not materialized",
+        Phase649Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

@@ -72,7 +72,12 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 648. Phase647 done 2026-12-09: exact parameter count
+NEXT FREE PHASE NUMBER: 650. Phases 648-649 done 2026-12-09 (user ruling:
+pursue the one remaining lead): both NEGATIVE. The real Clifford structure does
+not force real couplings (648), and the derived family-exotic mixing removes
+the relations with no natural protecting symmetry (649). See the journal entry
+"The remaining lead tested: Phases 648-649".
+Phase647 done 2026-12-09: exact parameter count
 of the completed construction's flavour sector; not predictive in any viable
 scenario without a hand-imposed reality condition, and not robust to mixing
 with the exotic block. CONCLUSION OF THE COMPLETION LINE recorded in the journal

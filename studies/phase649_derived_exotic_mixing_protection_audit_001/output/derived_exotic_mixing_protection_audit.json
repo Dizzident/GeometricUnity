@@ -1,0 +1,2632 @@
+{
+  "phaseId": "phase649-derived-exotic-mixing-protection-audit",
+  "terminalStatus": "derived-exotic-mixing-protection-audit-completed",
+  "checksPassed": 24,
+  "checksTotal": 24,
+  "checks": [
+    {
+      "checkId": "control-phase645-invariant-counts-reproduced",
+      "kind": "control",
+      "passed": true,
+      "detail": "independent recount (own alternating sum for h): 16 x Z\u002B: 0 / 2 / 11 singlets under the full internal algebra / k / h; 16 x Z-: 0 / 0 / 3, linear in v0: 3; Z- x Z\u002B: 1 / 6 / 40; Z- x Z- symmetric: h 8, linear 8; Q- x Q\u002B: 1 / 2 / 6; doublets 16 x Z-: 24, 16 x Z\u002B: 8, Z- x Z-: 42 (phase645: 12\u002B12, 4\u002B4, 21\u002B21)"
+    },
+    {
+      "checkId": "every-h-invariant-bilinear-is-reached-by-second-order-in-v0",
+      "kind": "computed",
+      "passed": true,
+      "detail": "h-singlets by grade against the channel counts at first order (copies of the v0 multiplet and its conjugate) and second order (the nine compact irreducibles in v0 (x) conj(v0), all reached because a highest-weight (x) lowest-weight vector is cyclic: recalled): ff.sym: grade 0: 0 (order \u003C= 2: 0), |grade| 1: 1 (linear: 1), |grade| 2: 0; ff.alt: grade 0: 0 (order \u003C= 2: 0), |grade| 1: 0 (linear: 0), |grade| 2: 0; fZ-: grade 0: 0 (order \u003C= 2: 0), |grade| 1: 3 (linear: 3), |grade| 2: 0; fZ\u002B: grade 0: 11 (order \u003C= 2: 11), |grade| 1: 0 (linear: 0), |grade| 2: 0; Z-Z\u002B: grade 0: 40 (order \u003C= 2: 40), |grade| 1: 0 (linear: 0), |grade| 2: 0; Z-Z-.sym: grade 0: 0 (order \u003C= 2: 0), |grade| 1: 8 (linear: 8), |grade| 2: 0; Z\u002BZ\u002B.sym: grade 0: 0 (order \u003C= 2: 0), |grade| 1: 8 (linear: 8), |grade| 2: 0; Q-Q\u002B: grade 0: 6 (order \u003C= 2: 6), |grade| 1: 0 (linear: 0), |grade| 2: 0; Q-Q-.sym: grade 0: 0 (order \u003C= 2: 0), |grade| 1: 1 (linear: 1), |grade| 2: 0. No bilinear of these sectors needs third order"
+    },
+    {
+      "checkId": "dressing-origin-of-the-two-compact-singlets",
+      "kind": "computed",
+      "passed": true,
+      "detail": "16 (x) 144 = 1 x [dim 1050] \u002B 1 x [dim 210] \u002B 1 x [dim 945] \u002B 1 x [dim 45] \u002B 1 x [dim 54] (45, 54, 210, 945, 1050). k-singlets: 54 has 1 (the symmetric traceless metric-type dressing), 210 has 1 (the four-form of the negative 4-plane), 45 has 0; total 2, so the 945 and 1050 carry none. Both k-level family-exotic terms contain the coset field non-trivially. Bare order-parameter couplings: 16 x Z- contains one vector 10, one 120 and one five-form half; 16 x Z\u002B contains no 10 and no five-form half"
+    },
+    {
+      "checkId": "explicit-invariant-tensor-spaces-match-the-counts",
+      "kind": "computed",
+      "passed": true,
+      "detail": "null spaces of the invariance equations solved exactly on explicit states (16: 16 states; 144-type: 144 traceless coordinates of 10 (x) 16-type) under the root vectors of the full algebra / k / h, and h plus the k-lowering (raising) operators for the terms linear in v0; dimensions equal the weight counts for every pair and level: ff.sym: bare 0, k 0, h by grade [-1: 1], linear in v0 0\u002B1; fZ-: bare 0, k 0, h by grade [-1: 1, 1: 2], linear in v0 2\u002B1; fZ\u002B: bare 0, k 2, h by grade [0: 11], linear in v0 0\u002B0; Z-Z\u002B: bare 1, k 6, h by grade [0: 40], linear in v0 0\u002B0; Z-Z-.sym: bare 0, k 0, h by grade [-1: 4, 1: 4], linear in v0 4\u002B4; Z\u002BZ\u002B.sym: bare 0, k 0, h by grade [-1: 4, 1: 4], linear in v0 4\u002B4"
+    },
+    {
+      "checkId": "explicit-clifford-forms-of-the-leading-channels",
+      "kind": "computed",
+      "passed": true,
+      "detail": "16 x Z\u002B, k level: t1 = sum over the four negative normal directions of chi^T C Gamma_a zeta\u002B_a and t2 = the same with the volume element omega of the negative 4-plane inserted; both lie in the solved 2-dimensional k-invariant space and span it (True); under the reflection P = r5 r9 (in SO(6,4), outside its identity component; exchanges (4;2,1) and (4bar;1,2)) t1 is even (factor 1) and t2 odd (factor -1). Z- x Z\u002B: the bare pairing zeta-_a^T C zeta\u002B_a is the unique invariant of the full algebra (True); six explicit words (sums over R^6 / R^4 / the double Gamma-contraction on R^4, each with and without omega) have rank 6 and lie in the solved 6-dimensional k-space (True); P splits it 3 \u002B 3 and the family-exotic space 1 \u002B 1"
+    },
+    {
+      "checkId": "family-like-embedding-and-its-coupling-factors",
+      "kind": "computed",
+      "passed": true,
+      "detail": "the k-equivariant copy of the 16 inside the 144-type block is zeta_a = c_a Gamma_a chi with (c6, c4) = (2, -3) (traceless: 6*2 - 4*3 = 0; the choice (1, 1) is rejected as not traceless). The bare coupling chi^T C Gamma(i_a Phi) zeta_a restricted to it is 2 (2 p6 - 3 p4) times the family coupling chi^T C Gamma(Phi) chi\u0027 for a form with p6 legs in R^6 and p4 in R^4: vector@u: -6, vector@d: -6, five-form@D2: -10, five-form@D4: 10, five-form@D2c: -10, five-form@D4c: 10, five-form@v0: 0. The vector doublet and the two five-form doublet pieces B2, B4 enter with different factors (-3, -5, \u002B5) and the v0 direction with 0: the family-like part of the exotic block does NOT couple like a fourth family"
+    },
+    {
+      "checkId": "vacuum-pairings-and-bare-order-parameter-couplings",
+      "kind": "computed",
+      "passed": true,
+      "detail": "C Gamma(v0) on the 16 has the single entry [N,N] (phase641/643 control: True); lepton/quark ratio of the five-form doublet couplings relative to the vector: D2: -3, D4: -3, D2c: -3, D4c: -3 (phase643: -3). Independent bare couplings found as explicit Clifford words and counted against the multiplicities of the 10 and of the five-form halves: f Z-: 1 vector \u002B 1 five-form; Z- Z-: 1 \u002B 2; Z\u002B Z\u002B: 1 \u002B 2 (equal to the weight counts: True). Covariance under root vectors outside k, with the order parameter transformed, holds exactly for the tested words (True). At v0 the bare f Z- five-form coupling is one of the 3 linear channels (grade 1) and the bare Z- Z- couplings lie in the 8 linear channels (True, True): so 1 of the 3 linear family-exotic channels is undressed, 2 need the dressing"
+    },
+    {
+      "checkId": "control-toy-light-state-extraction",
+      "kind": "control",
+      "passed": true,
+      "detail": "one light field \u002B one heavy pair, M = 3, mu = 4: the engine\u0027s graph-form kernel gives the admixture -mu/M = -4/3, overlap of the light state with the original field 9/25 = M^2/(M^2\u002Bmu^2) = 9/25 (cos^2 of the mixing angle, tan = mu/M), effective squared coupling 9/49 = cos^2 |y|^2"
+    },
+    {
+      "checkId": "derived-mixing-member-dependence-compact-level",
+      "kind": "computed",
+      "passed": true,
+      "detail": "exact kernels of the heavy bilinear at 3 rational points per level; classes of member types with identical light-state overlap matrix. Bare: no mixing. k level, P-even terms only: mixing present and IDENTICAL for all members (u,d,uc,dc,nu,e,ec,N). All k-invariant terms: u,d,nu,e | uc,dc,ec,N - weak doublets against weak singlets, nothing else (quarks = leptons, up-type = down-type). The exotic admixture has rank 1 per member at the k level (only the family-like part of Z- enters): u:1,d:1,uc:1,dc:1,nu:1,e:1,ec:1,N:1. Weak partners (u,d) and (nu,e) agree at every level (h-invariance)"
+    },
+    {
+      "checkId": "derived-mixing-member-dependence-vacuum-level",
+      "kind": "computed",
+      "passed": true,
+      "detail": "undressed theory (bare couplings of every sector pair, evaluated at v0): u,d,uc,ec,N | dc,nu,e - the d^c and L members share one mixing matrix and all other members are unmixed (the pattern of the su(5) that stabilises v0 inside the full algebra). k level plus all terms linear in v0: u,d | uc,ec | dc | nu,e | N. All h-invariant terms (second order in v0): u,d | uc | dc | nu,e | ec | N - all six member types Q, u^c, d^c, L, e^c, nu^c have different light-state overlaps. Member-dependent (harmful) mixing appears at first order in v0 and needs no dressing"
+    },
+    {
+      "checkId": "phase643-matrix-relations-in-the-light-theory",
+      "kind": "computed",
+      "passed": true,
+      "detail": "effective matrices K_x^T Y K_y in the family-graph basis (before the member-dependent normalisation), same outcome at 3 points per level. The phase643 matrix relations in basis-independent form (the four Dirac-type matrices span 2 dimensions, i.e. two linear matrix relations; the heavy singlet matrix lies in that span; all symmetric) hold at the bare level (control). Mixing alone (family-exotic doublet couplings off) keeps the 2-dimensional span and the symmetry at every order in these coordinates - the damage there comes only through the member-dependent normalisation matrices - but from first order in v0 the effective heavy singlet matrix leaves the span. With the bare family-exotic doublet couplings on, the span grows to 3 already for the member-independent P-even mixing and to 4 once terms linear in v0 are present (the family-like part of the exotic block couples with factors -3, -5, \u002B5, 0, not 1, 1, 1, 1): B: span 2, M_R in it: True, symmetric: True; Kp: span 2, M_R in it: True, symmetric: True; K: span 2, M_R in it: True, symmetric: True; V1: span 2, M_R in it: False, symmetric: True; V2: span 2, M_R in it: False, symmetric: True; B\u002BY: span 2, M_R in it: True, symmetric: True; Kp\u002BY: span 3, M_R in it: False, symmetric: True; K\u002BY: span 3, M_R in it: False, symmetric: False; U: span 4, M_R in it: False, symmetric: False; V1\u002BY: span 4, M_R in it: False, symmetric: False; V2\u002BY: span 4, M_R in it: False, symmetric: False"
+    },
+    {
+      "checkId": "control-phase647-linked-engine-reproduced",
+      "kind": "control",
+      "passed": true,
+      "detail": "phase647\u0027s own Runner on its own scenarios (C / L19 / L20 / L22 / L25, 3 points): S2-I 13 / 19 / 19 / 19 / 19; with a mixing matrix common to all members 13 / 19 / 19 / 19 / 19 (no rank changes); illustrative left-right variant 13 / 19 / 20 / 22 / 25; S3-I 11 / 12 / 12 / 12 / 12; common 11 / 12 / 12 / 12 / 12; left-right variant 12 / 17 / 17 / 17 / 17"
+    },
+    {
+      "checkId": "control-invariant-adapter-equals-linked-invariants",
+      "kind": "control",
+      "passed": true,
+      "detail": "the invariant coordinates written for a non-orthonormal light basis (Hermitian squares replaced by similar matrices built with the kinetic Gram matrices) agree exactly with phase647\u0027s Model.Invariants on the explicit effective matrices at the bare level: 123 values at 3 points"
+    },
+    {
+      "checkId": "control-explicit-pipeline-reproduces-phase647-baseline",
+      "kind": "control",
+      "passed": true,
+      "detail": "the explicit 336-state model with all exotic terms off, through kernel extraction and the adapter: S2-I 13 / 19 / 19 / 19 / 19, S3-I 11 / 12 / 12 / 12 / 12 at C / L19 / L20 / L22 / L25 (phase647: 13/19/19/19/19 and 11/12/12/12/12)"
+    },
+    {
+      "checkId": "rank-results-agree-at-three-points",
+      "kind": "computed",
+      "passed": true,
+      "detail": "5 independent rational points per level and scenario; the generic rank (the maximum, since the rank can only drop at special points: proved) is attained at 3 or more points in every one of the 110 cases. 5 of 110 points gave a lower rank somewhere and 4 drawn points had a singular heavy block and were replaced by the next draw (the linked generator draws from 24 small rationals, so special points occur, all in the real scenario or reported per row); ranks equal to the number of observable quantities are generic by the upper bound (proved), the others are generic with probability one (computed)"
+    },
+    {
+      "checkId": "predictivity-with-mixing-only",
+      "kind": "computed",
+      "passed": true,
+      "detail": "mixing alone (family-exotic doublet couplings off), ranks at C / L19 / L20 / L22: B: S2 13 / 19 / 19 / 19 (relations 0 / 0 / 1 / 3), S3 11 / 12 / 12 / 12 (phase-blind relations 1 / 5 / 6 / 6); Kp: S2 13 / 19 / 19 / 19 (relations 0 / 0 / 1 / 3), S3 11 / 12 / 12 / 12 (phase-blind relations 1 / 5 / 6 / 6); K: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 17 / 17 (phase-blind relations 0 / 0 / 1 / 1); V1: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0); V2: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0). The member-independent (P-even) k-level mixing changes nothing (True); the P-odd k-level term already removes every S2 relation (True)"
+    },
+    {
+      "checkId": "predictivity-with-the-full-derived-structure",
+      "kind": "computed",
+      "passed": true,
+      "detail": "with the bare family-exotic and exotic-exotic doublet couplings on, ranks at C / L19 / L20 / L22: B\u002BY: S2 13 / 19 / 19 / 19 (relations 0 / 0 / 1 / 3), S3 11 / 12 / 12 / 12 (phase-blind relations 1 / 5 / 6 / 6); Kp\u002BY: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0); K\u002BY: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0); U: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0); V1\u002BY: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0); V2\u002BY: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0)"
+    },
+    {
+      "checkId": "symmetry-a-centre-and-fermion-parity",
+      "kind": "computed",
+      "passed": true,
+      "detail": "a1: R1 no (9 of 9 family-exotic channels allowed), R2 yes, R3 yes; a2: R1 no (9 of 9 family-exotic channels allowed), R2 yes, R3 yes. Both are elements of the symmetry group already imposed, so every invariant term is allowed (proved; the charge table confirms it): 16-type and 144-type sectors are not distinguished"
+    },
+    {
+      "checkId": "symmetry-b-form-degree-and-index-gradings",
+      "kind": "computed",
+      "passed": true,
+      "detail": "b1: R1 no (4 of 9 family-exotic channels allowed), R2 no (rank 2, five-form rank 2; textures 0xx / x00 / x00 and 0xx / x00 / x00), R3 yes; b2: R1 no (2 of 9 family-exotic channels allowed), R2 no (rank 1, five-form rank 1; textures x00 / 000 / 000 and x00 / 000 / 000), R3 yes; b3: R1 no (6 of 9 family-exotic channels allowed), R2 yes, R3 yes; b4: R1 no (5 of 9 family-exotic channels allowed), R2 no (rank 2, five-form rank 2; textures 00x / 00x / xx0 and 00x / 00x / xx0), R3 yes. Exhaustive scan of the 32 Z2 assignments generated by form degree, tangent index and fermion parity with either parity for each order parameter: 0 forbid all family-exotic mass terms while allowing the pairings. Reason (proved): N and Z are both normal-index one-form components, so every such grading gives them equal charge and N x Z\u002B has the charge of the allowed pairing Z- x Z\u002B. The gradings do force textures (b1: only nu-T and nu-N entries; rank 2: one family without mass couplings), but they do not protect"
+    },
+    {
+      "checkId": "symmetry-c-trace-versus-traceless",
+      "kind": "computed",
+      "passed": true,
+      "detail": "c1: R1 yes, R2 yes, R3 yes; unbroken by v0 and by the doublets (True); it also forbids every family-exotic doublet coupling; textures xxx / xxx / xxx and xxx / xxx / xxx: NO zero is forced. c2: R1 yes, R2 yes, R3 no (the pairing Z- Z\u002B needs opposite charges on the added conjugate sectors). c3: R1 yes, R2 yes, R3 yes. The generator is the projector onto the doubly gamma-traceless part of the one-form spinor: a canonical operator, but the symmetry is not a consequence of anything in the construction - it has to be imposed on the mass and coupling terms (inferred), and the bare coupling chi^T C Gamma(i_a Phi) zeta_a that it forbids is the cross term of the same 14-dimensional contraction zeta_a^T C Phi zeta^a that supplies family couplings (hand identity; full classification unresolved). FERMIONIC SHIFT: delta zeta_n = Gamma_n epsilon translates exactly the N family and delta zeta_mu = gamma_mu epsilon the T family; the shifted directions are orthogonal to all 144 traceless coordinates (True), so the pairings survive, but a non-derivative term is shift-invariant only if it does not contain N (T) at all (proved): the symmetry removes N x Z\u002B and T x Z\u002B together with EVERY mass coupling of N and T, and leaves nu x Z\u002B allowed. As a gauge symmetry it makes T and N pure gauge: three families become ONE (the 14-dimensional shift delta zeta_a = Gamma_a epsilon removes only T \u002B N: two remain; phase645, recalled). A shift delta zeta_mu = d_mu epsilon also forbids the Q- Q\u002B pairing. It is not a protecting symmetry"
+    },
+    {
+      "checkId": "symmetry-d-reflections",
+      "kind": "computed",
+      "passed": true,
+      "detail": "P = r5 r9 (one positive and one negative normal direction; in SO(6,4) and in S(O(6)xO(4)), not in the identity component): linear on every sector, maps each sector to itself, exchanges the weak-doublet and weak-singlet halves. It forbids the P-odd k-level terms (1 of 2 in 16 x Z\u002B, 3 of 6 in Z- x Z\u002B), and the remaining k-level mixing is member-independent (True): R1 holds at the k level, R2 and R3 hold. R4 FAILS: P maps v0 to a different vacuum (C Gamma(P v0) on the 16 has its single entry on the diagonal of the weak-doublet state d[2] instead of [N,N]: it sits in the weak-triplet k-irreducible, the mirror of the one containing v0); k preserves each irreducible, so no element P k fixes v0 (proved) and no subgroup survives. All terms linear and quadratic in v0 return. Orientation-reversing single reflections (normal or tangent) exchange the 16 with its conjugate and are symmetries of the kept content only together with a spatial reflection, where they act as conjugation-type maps field -\u003E conjugate field; they relate each coupling to its complex conjugate and give reality conditions, not selection rules (inferred; what is computed is that every structure tensor used here is real in the weight basis, so \u0027all coefficients real\u0027 is a consistent subfamily). This gives phase647\u0027s S3 reality assumption a possible origin, but forbids nothing"
+    },
+    {
+      "checkId": "symmetry-e-central-elements-and-pseudoscalar-partners",
+      "kind": "computed",
+      "passed": true,
+      "detail": "e1: R1 yes, R2 no (rank 0, five-form rank 0; textures 000 / 000 / 000 and 000 / 000 / 000), R3 no; e2: R1 no (3 of 9 family-exotic channels allowed), R2 no (rank 2, five-form rank 2; textures 0x0 / x0x / 0x0 and 0x0 / x0x / 0x0), R3 no. The central element i gives one phase to every left-handed field and forbids every bilinear, including the pairings. omega4 acts on the spinor index: \u002B1 on nu, N, Z-, Q-, Z\u002B, Q\u002B (spinor index of the left-handed chirality) and -1 on T (opposite chirality); it forbids the pairings and leaves only T-nu and T-N couplings (rank 2). The partner generators omega4 so(6,4) act (inferred, not computed) on each left-handed sector as \u002B-i times the so(6,4) generators with that same sign, so they impose nothing new on holomorphic bilinears of nu, N, Z, Q and cannot tell the 16 from the 144-type block. None of them is a protecting symmetry"
+    },
+    {
+      "checkId": "symmetry-f-systematic-abelian-charges",
+      "kind": "computed",
+      "passed": true,
+      "detail": "linear system over the rationals, unknown charges (nu, T, N, Zm, Zp, Qm, Qp, V, C5): requiring every family coupling and both pairings leaves a 3-dimensional solution space: family number (families \u002B1, order parameters -2), exotic number (Z- \u002B1, Z\u002B -1), spin-3/2 number (Q- \u002B1, Q\u002B -1). No family-exotic channel is allowed identically on it (0), so a generic member forbids them all: the excluded members are the hyperplanes q_f \u002B q_Z\u002B = 0, q_f \u002B q_Z- = \u002B-C5. f1: R1 yes, R2 yes, R3 yes: works, but its order parameters are charged (complex vector, duality rotation of the five-form), the vacuum breaks it to the family parity (-1)^(family number), which still forbids every family-exotic term. The member with neutral order parameters is the exotic number c1, unbroken by every vacuum value. Minimal working choice: the Z2 exotic parity c3. Texture scan with family-dependent charges: 6 distinct textures give three massive families and an invertible five-form matrix; 6 of them admit an exotic charge that forbids all family-exotic terms; all would be ad hoc. None of the solutions is generated by a symmetry found in (a)-(e)"
+    },
+    {
+      "checkId": "protected-theory-predictivity",
+      "kind": "computed",
+      "passed": true,
+      "detail": "with the exotic number (or exotic parity) imposed there is no family-exotic mass term and no family-exotic doublet coupling at any order in v0, and no texture: the light theory is level B exactly. Ranks C / L19 / L20 / L22: S2 13 / 19 / 19 / 19 (relations 0 / 0 / 1 / 3), S3 11 / 12 / 12 / 12 (phase-blind relations 1 / 5 / 6 / 6) - phase647\u0027s numbers, neither more nor fewer relations"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "statement": "phase645 counts: 16 x Z\u002B 0/2/11; 16 x Z- 0/0/3 with 3 linear; Z- x Z\u002B 1/6/40",
+      "outcome": "held",
+      "observed": "reproduced exactly"
+    },
+    {
+      "predictionId": "P5",
+      "statement": "16 x Z\u002B: 9 h-singlets at grade 0 (2 \u002B 7 at second order), the other 2 at nonzero grade",
+      "outcome": "refuted in part",
+      "observed": "all 11 h-singlets are at grade 0: 2 at the k level \u002B 9 new at second order ((1;1,1) x 2, (15;1,1) x 4, (1;1,3) x 2, (15;1,3) x 3); the hand count missed two. That every grade-0 invariant is reached at second order held"
+    },
+    {
+      "predictionId": "P2",
+      "statement": "two k-singlets of 16 x Z\u002B from the 54 and the 210; first P-even, second P-odd",
+      "outcome": "held",
+      "observed": "P eigenvalues 1, -1"
+    },
+    {
+      "predictionId": "P6",
+      "statement": "restriction factors 2 p6 - 3 p4: vector -3, v0 0, B2 -5, B4 \u002B5",
+      "outcome": "held",
+      "observed": "vector@u: -6, vector@d: -6, five-form@D2: -10, five-form@D4: 10, five-form@D2c: -10, five-form@D4c: 10, five-form@v0: 0 (overall factor 2 from the contraction convention)"
+    },
+    {
+      "predictionId": "P12",
+      "statement": "toy overlap = M^2/(M^2\u002Bmu^2)",
+      "outcome": "held",
+      "observed": "9/25"
+    },
+    {
+      "predictionId": "P3",
+      "statement": "k level: member-independent with P-even terms; left-right dependent only with the P-odd terms",
+      "outcome": "held",
+      "observed": "Kp: u,d,uc,dc,nu,e,ec,N; K: u,d,nu,e | uc,dc,ec,N"
+    },
+    {
+      "predictionId": "P4",
+      "statement": "undressed theory: d^c and L share one mixing matrix, Q, u^c, e^c unmixed; 1 bare \u002B 2 dressed linear channels",
+      "outcome": "held",
+      "observed": "U: u,d,uc,ec,N | dc,nu,e"
+    },
+    {
+      "predictionId": "P7",
+      "statement": "P-even k level unchanged; all k level: S2 13/19/20/22, S3 12/17/17/17",
+      "outcome": "held",
+      "observed": "Kp S2 13 / 19 / 19 / 19, S3 11 / 12 / 12 / 12; K S2 13 / 19 / 20 / 22, S3 12 / 17 / 17 / 17"
+    },
+    {
+      "predictionId": "P8",
+      "statement": "all h-invariant mass terms: S2 reaches 22 at L22, S3 reaches 18",
+      "outcome": "held",
+      "observed": "V2\u002BY: S2 13 / 19 / 20 / 22, S3 12 / 17 / 18 / 18; V2: S2 13 / 19 / 20 / 22, S3 12 / 17 / 18 / 18"
+    },
+    {
+      "predictionId": "P9",
+      "statement": "undressed theory: S2 loses all relations; S3 loses the charged relation but keeps at least one neutral relation",
+      "outcome": "refuted in part",
+      "observed": "U: S2 13 / 19 / 20 / 22 (relations 0 / 0 / 0 / 0), S3 12 / 17 / 18 / 18 (phase-blind relations 0 / 0 / 0 / 0)"
+    },
+    {
+      "predictionId": "P11",
+      "statement": "exchange of neutral exotic states changes the light neutral matrix with no mixing at all: S2 relations at L20/L22 lost at the bare level",
+      "outcome": "refuted",
+      "observed": "B\u002BY: S2 13 / 19 / 19 / 19 (relations 0 / 0 / 1 / 3), S3 11 / 12 / 12 / 12 (relations 1 / 5 / 6 / 6)"
+    },
+    {
+      "predictionId": "P10",
+      "statement": "no symmetry arising from the construction protects; the exotic number works, forces no texture and is imposed; shift symmetries remove T and N; P is broken by v0; U(1) solution space 3-dimensional",
+      "outcome": "held",
+      "observed": "candidates from the construction that satisfy R1-R3: 0; solution-space dimension 3"
+    },
+    {
+      "predictionId": "P13",
+      "statement": "requiring the exotic number on 14D-covariant family couplings leaves only gamma-trace structures (one family decouples)",
+      "outcome": "not tested",
+      "observed": "not computed; only the hand identity for one structure is recorded (see symmetry-c)"
+    }
+  ],
+  "answers": {
+    "q1_derivedMixing": "bare: none. k level: 2 terms per family in 16 x Z\u002B (one P-even: member-independent; one P-odd: weak doublets against weak singlets only). First order in v0: 3 terms per family in 16 x Z- (1 undressed, 2 dressed) plus 8 \u002B 8 exotic-exotic terms: u,d | uc,ec | dc | nu,e | N; undressed alone: u,d,uc,ec,N | dc,nu,e. Second order in v0: 9 more terms per family in 16 x Z\u002B: u,d | uc | dc | nu,e | ec | N. The mixing is of the member-dependent kind from first order in v0 on, and from the k level on unless the reflection P is imposed.",
+    "q2_protectingSymmetry": "none that arises from the construction. P protects only the k level and is broken by v0. The exotic number / exotic parity (projector onto the doubly gamma-traceless part, opposite sign on the added conjugate sectors) satisfies all four requirements and forces no texture, but has to be imposed.",
+    "orderAtWhichRelationsAreLost": "S2: with mixing alone, at the k level if P-odd terms are present (ranks 13 / 19 / 20 / 22), otherwise at first order in v0 (13 / 19 / 20 / 22); with the bare family-exotic doublet couplings on, nothing changes while there is no mixing term (13 / 19 / 19 / 19), and every relation is lost as soon as any mixing term is present, including the member-independent P-even one (13 / 19 / 20 / 22); undressed theory at v0: 13 / 19 / 20 / 22. S3 (phase-blind class 12 / 17 / 18 / 18): mixing alone keeps one relation at the k level (12 / 17 / 17 / 17) and none from first order in v0 (12 / 17 / 18 / 18); with the doublet couplings on none survive any mixing (12 / 17 / 18 / 18); undressed theory 12 / 17 / 18 / 18."
+  },
+  "construction": "our construction in the spirit of the April 2021 draft; not the author\u0027s theory",
+  "claimBoundary": "representation theory and parameter counting only; no quantity in physical units, no comparison with any measured value, nothing is a validated prediction",
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 87.5,
+  "tables": {
+    "invariantCounts": [
+      {
+        "pair": "ff.sym",
+        "label": "family x family, symmetric part",
+        "dimension": 136,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 0,
+        "c_hSingletsByGrade": {
+          "-1": 1
+        },
+        "c_hSingletsTotal": 1,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 0,
+          "copiesOfItsConjugate": 1
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {},
+        "c_secondOrderGradeZeroTotal": 0,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "10": 1,
+          "126": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 1,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 1,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-3,X=-2": 2,
+          "6Y=3,X=2": 2
+        },
+        "d_standardDoubletsAllOrdersInV0": 4
+      },
+      {
+        "pair": "ff.alt",
+        "label": "family x family, antisymmetric part",
+        "dimension": 120,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 0,
+        "c_hSingletsByGrade": {},
+        "c_hSingletsTotal": 0,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 0,
+          "copiesOfItsConjugate": 0
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {},
+        "c_secondOrderGradeZeroTotal": 0,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "120": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 1,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 1,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-3,X=-2": 2,
+          "6Y=3,X=2": 2
+        },
+        "d_standardDoubletsAllOrdersInV0": 4
+      },
+      {
+        "pair": "fZ-",
+        "label": "family x Z-",
+        "dimension": 2304,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 0,
+        "c_hSingletsByGrade": {
+          "-1": 1,
+          "1": 2
+        },
+        "c_hSingletsTotal": 3,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 2,
+          "copiesOfItsConjugate": 1
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {},
+        "c_secondOrderGradeZeroTotal": 0,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "10": 1,
+          "120": 1,
+          "126bar": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 4,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 6,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-9,X=-6": 2,
+          "6Y=-3,X=-2": 12,
+          "6Y=3,X=2": 12,
+          "6Y=9,X=6": 2
+        },
+        "d_standardDoubletsAllOrdersInV0": 24
+      },
+      {
+        "pair": "fZ\u002B",
+        "label": "family x Z\u002B",
+        "dimension": 2304,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 2,
+        "c_hSingletsByGrade": {
+          "0": 11
+        },
+        "c_hSingletsTotal": 11,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 0,
+          "copiesOfItsConjugate": 0
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {
+          "(1;1,1)": 2,
+          "(15;1,1)": 4,
+          "(1;1,3)": 2,
+          "(15;1,3)": 3
+        },
+        "c_secondOrderGradeZeroTotal": 11,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "45": 1,
+          "54": 1,
+          "210": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 0,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 0,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-9,X=4": 3,
+          "6Y=-3,X=-12": 1,
+          "6Y=-3,X=8": 3,
+          "6Y=3,X=-8": 4,
+          "6Y=9,X=-4": 4,
+          "6Y=15,X=0": 1
+        },
+        "d_standardDoubletsAllOrdersInV0": 8
+      },
+      {
+        "pair": "Z-Z\u002B",
+        "label": "Z- x Z\u002B",
+        "dimension": 20736,
+        "a_fullInternalAlgebraSinglets": 1,
+        "b_compactSinglets": 6,
+        "c_hSingletsByGrade": {
+          "0": 40
+        },
+        "c_hSingletsTotal": 40,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 0,
+          "copiesOfItsConjugate": 0
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {
+          "(1;1,1)": 6,
+          "(15;1,1)": 12,
+          "(84;1,1)": 2,
+          "(1;1,3)": 6,
+          "(15;1,3)": 11,
+          "(84;1,3)": 1,
+          "(1;1,5)": 1,
+          "(15;1,5)": 1
+        },
+        "c_secondOrderGradeZeroTotal": 40,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "1": 1,
+          "45": 2,
+          "54": 1,
+          "210": 2
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 0,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 0,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-15,X=0": 3,
+          "6Y=-9,X=4": 14,
+          "6Y=-3,X=-12": 3,
+          "6Y=-3,X=8": 14,
+          "6Y=3,X=-8": 14,
+          "6Y=3,X=12": 3,
+          "6Y=9,X=-4": 14,
+          "6Y=15,X=0": 3
+        },
+        "d_standardDoubletsAllOrdersInV0": 34
+      },
+      {
+        "pair": "Z-Z-.sym",
+        "label": "Z- x Z-, symmetric part",
+        "dimension": 10440,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 0,
+        "c_hSingletsByGrade": {
+          "-1": 4,
+          "1": 4
+        },
+        "c_hSingletsTotal": 8,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 4,
+          "copiesOfItsConjugate": 4
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {},
+        "c_secondOrderGradeZeroTotal": 0,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "10": 1,
+          "126": 1,
+          "126bar": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 5,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 10,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-9,X=-6": 5,
+          "6Y=-3,X=-2": 21,
+          "6Y=3,X=2": 21,
+          "6Y=9,X=6": 5
+        },
+        "d_standardDoubletsAllOrdersInV0": 42
+      },
+      {
+        "pair": "Z\u002BZ\u002B.sym",
+        "label": "Z\u002B x Z\u002B, symmetric part",
+        "dimension": 10440,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 0,
+        "c_hSingletsByGrade": {
+          "-1": 4,
+          "1": 4
+        },
+        "c_hSingletsTotal": 8,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 4,
+          "copiesOfItsConjugate": 4
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {},
+        "c_secondOrderGradeZeroTotal": 0,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "10": 1,
+          "126": 1,
+          "126bar": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 5,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 10,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-9,X=-6": 5,
+          "6Y=-3,X=-2": 21,
+          "6Y=3,X=2": 21,
+          "6Y=9,X=6": 5
+        },
+        "d_standardDoubletsAllOrdersInV0": 42
+      },
+      {
+        "pair": "Q-Q\u002B",
+        "label": "Q- x Q\u002B (spin 3/2; internal part 16bar x 16)",
+        "dimension": 256,
+        "a_fullInternalAlgebraSinglets": 1,
+        "b_compactSinglets": 2,
+        "c_hSingletsByGrade": {
+          "0": 6
+        },
+        "c_hSingletsTotal": 6,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 0,
+          "copiesOfItsConjugate": 0
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {
+          "(1;1,1)": 2,
+          "(15;1,1)": 2,
+          "(1;1,3)": 1,
+          "(15;1,3)": 1
+        },
+        "c_secondOrderGradeZeroTotal": 6,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "1": 1,
+          "45": 1,
+          "210": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 0,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 0,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-9,X=4": 1,
+          "6Y=-3,X=8": 1,
+          "6Y=3,X=-8": 1,
+          "6Y=9,X=-4": 1
+        },
+        "d_standardDoubletsAllOrdersInV0": 2
+      },
+      {
+        "pair": "Q-Q-.sym",
+        "label": "Q- x Q-, symmetric part (internal 16bar)",
+        "dimension": 136,
+        "a_fullInternalAlgebraSinglets": 0,
+        "b_compactSinglets": 0,
+        "c_hSingletsByGrade": {
+          "1": 1
+        },
+        "c_hSingletsTotal": 1,
+        "c_linearInV0": {
+          "copiesOfTheV0Multiplet": 1,
+          "copiesOfItsConjugate": 0
+        },
+        "c_secondOrderGradeZero_byCompactIrreducible": {},
+        "c_secondOrderGradeZeroTotal": 0,
+        "c_secondOrderGradeTwo": 0,
+        "bareOrderParameterCouplings_multiplicityOfFullAlgebraIrreducibles": {
+          "10": 1,
+          "126bar": 1
+        },
+        "d_vectorTypeBidoublets_(1;2,2)": 1,
+        "d_fiveFormTypeBidoublets_(15;2,2)": 1,
+        "d_colourSingletWeakDoublets_by6YAndLambdaCharge": {
+          "6Y=-3,X=-2": 2,
+          "6Y=3,X=2": 2
+        },
+        "d_standardDoubletsAllOrdersInV0": 4
+      }
+    ],
+    "explicitInvariantSpaces": [
+      {
+        "pair": "ff.sym",
+        "bare": 0,
+        "compact": 0,
+        "compactEvenUnderP": 0,
+        "compactOddUnderP": 0,
+        "hByGrade": {
+          "-1": 1
+        },
+        "linearInV0GradePlus": 0,
+        "linearInV0GradeMinus": 1
+      },
+      {
+        "pair": "fZ-",
+        "bare": 0,
+        "compact": 0,
+        "compactEvenUnderP": 0,
+        "compactOddUnderP": 0,
+        "hByGrade": {
+          "-1": 1,
+          "1": 2
+        },
+        "linearInV0GradePlus": 2,
+        "linearInV0GradeMinus": 1
+      },
+      {
+        "pair": "fZ\u002B",
+        "bare": 0,
+        "compact": 2,
+        "compactEvenUnderP": 1,
+        "compactOddUnderP": 1,
+        "hByGrade": {
+          "0": 11
+        },
+        "linearInV0GradePlus": 0,
+        "linearInV0GradeMinus": 0
+      },
+      {
+        "pair": "Z-Z\u002B",
+        "bare": 1,
+        "compact": 6,
+        "compactEvenUnderP": 3,
+        "compactOddUnderP": 3,
+        "hByGrade": {
+          "0": 40
+        },
+        "linearInV0GradePlus": 0,
+        "linearInV0GradeMinus": 0
+      },
+      {
+        "pair": "Z-Z-.sym",
+        "bare": 0,
+        "compact": 0,
+        "compactEvenUnderP": 0,
+        "compactOddUnderP": 0,
+        "hByGrade": {
+          "-1": 4,
+          "1": 4
+        },
+        "linearInV0GradePlus": 4,
+        "linearInV0GradeMinus": 4
+      },
+      {
+        "pair": "Z\u002BZ\u002B.sym",
+        "bare": 0,
+        "compact": 0,
+        "compactEvenUnderP": 0,
+        "compactOddUnderP": 0,
+        "hByGrade": {
+          "-1": 4,
+          "1": 4
+        },
+        "linearInV0GradePlus": 4,
+        "linearInV0GradeMinus": 4
+      }
+    ],
+    "familyLikeCouplingFactors": {
+      "vector@u": "-6",
+      "vector@d": "-6",
+      "five-form@D2": "-10",
+      "five-form@D4": "10",
+      "five-form@D2c": "-10",
+      "five-form@D4c": "10",
+      "five-form@v0": "0"
+    },
+    "memberStateCounts": [
+      {
+        "member": "u",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 0,
+        "statesOfTheOppositeHWeight": 4,
+        "lightStates": 3
+      },
+      {
+        "member": "d",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 0,
+        "statesOfTheOppositeHWeight": 4,
+        "lightStates": 3
+      },
+      {
+        "member": "uc",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 0,
+        "statesOfTheOppositeHWeight": 4,
+        "lightStates": 3
+      },
+      {
+        "member": "dc",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 1,
+        "statesOfTheOppositeHWeight": 5,
+        "lightStates": 3
+      },
+      {
+        "member": "nu",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 1,
+        "statesOfTheOppositeHWeight": 5,
+        "lightStates": 3
+      },
+      {
+        "member": "e",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 1,
+        "statesOfTheOppositeHWeight": 5,
+        "lightStates": 3
+      },
+      {
+        "member": "ec",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 0,
+        "statesOfTheOppositeHWeight": 4,
+        "lightStates": 3
+      },
+      {
+        "member": "N",
+        "familyStates": 3,
+        "exoticStatesOfTheSameHWeightInZMinus": 4,
+        "inZPlus": 4,
+        "statesOfTheOppositeHWeight": 8,
+        "lightStates": 3
+      }
+    ],
+    "lightStatesPerLevel": [
+      {
+        "level": "B",
+        "label": "bare pairing only (no mixing term); family-exotic doublet couplings off",
+        "realParametersComplexCase": 36,
+        "realParametersRealCase": 18,
+        "membersWithEqualLightStateOverlap": "u,d,uc,dc,nu,e,ec,N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": true,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:0,d:0,uc:0,dc:0,nu:0,e:0,ec:0,N:0",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "Kp",
+        "label": "k-invariant mass terms even under the reflection P; family-exotic doublet couplings off",
+        "realParametersComplexCase": 46,
+        "realParametersRealCase": 23,
+        "membersWithEqualLightStateOverlap": "u,d,uc,dc,nu,e,ec,N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:1,d:1,uc:1,dc:1,nu:1,e:1,ec:1,N:1",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "K",
+        "label": "all k-invariant mass terms; family-exotic doublet couplings off",
+        "realParametersComplexCase": 58,
+        "realParametersRealCase": 29,
+        "membersWithEqualLightStateOverlap": "u,d,nu,e | uc,dc,ec,N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:1,d:1,uc:1,dc:1,nu:1,e:1,ec:1,N:1",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "V1",
+        "label": "k-invariant terms plus every term linear in v0; family-exotic doublet couplings off",
+        "realParametersComplexCase": 108,
+        "realParametersRealCase": 54,
+        "membersWithEqualLightStateOverlap": "u,d | uc,ec | dc | nu,e | N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:1,d:1,uc:1,dc:2,nu:2,e:2,ec:1,N:2",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "V2",
+        "label": "every h-invariant mass term (= all terms up to second order in v0); family-exotic doublet couplings off",
+        "realParametersComplexCase": 230,
+        "realParametersRealCase": 115,
+        "membersWithEqualLightStateOverlap": "u,d | uc | dc | nu,e | ec | N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:3,d:3,uc:2,dc:3,nu:3,e:3,ec:1,N:2",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "B\u002BY",
+        "label": "bare pairing only (no mixing term); bare family-exotic and exotic-exotic doublet couplings ON",
+        "realParametersComplexCase": 60,
+        "realParametersRealCase": 30,
+        "membersWithEqualLightStateOverlap": "u,d,uc,dc,nu,e,ec,N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": true,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:0,d:0,uc:0,dc:0,nu:0,e:0,ec:0,N:0",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 2,
+            "heavySingletMatrixInThatSpan": true,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "Kp\u002BY",
+        "label": "k-invariant mass terms even under the reflection P; bare family-exotic and exotic-exotic doublet couplings ON",
+        "realParametersComplexCase": 70,
+        "realParametersRealCase": 35,
+        "membersWithEqualLightStateOverlap": "u,d,uc,dc,nu,e,ec,N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:1,d:1,uc:1,dc:1,nu:1,e:1,ec:1,N:1",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 3,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 3,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 3,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": true
+          }
+        ]
+      },
+      {
+        "level": "K\u002BY",
+        "label": "all k-invariant mass terms; bare family-exotic and exotic-exotic doublet couplings ON",
+        "realParametersComplexCase": 82,
+        "realParametersRealCase": 41,
+        "membersWithEqualLightStateOverlap": "u,d,nu,e | uc,dc,ec,N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:1,d:1,uc:1,dc:1,nu:1,e:1,ec:1,N:1",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 3,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 3,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 3,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          }
+        ]
+      },
+      {
+        "level": "U",
+        "label": "undressed theory: bare pairing, bare order-parameter couplings of every sector pair, their values at v0 as mass terms (couplings tied)",
+        "realParametersComplexCase": 60,
+        "realParametersRealCase": 30,
+        "membersWithEqualLightStateOverlap": "u,d,uc,ec,N | dc,nu,e",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:0,d:0,uc:0,dc:1,nu:1,e:1,ec:0,N:0",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          }
+        ]
+      },
+      {
+        "level": "V1\u002BY",
+        "label": "k-invariant terms plus every term linear in v0; bare family-exotic and exotic-exotic doublet couplings ON",
+        "realParametersComplexCase": 132,
+        "realParametersRealCase": 66,
+        "membersWithEqualLightStateOverlap": "u,d | uc,ec | dc | nu,e | N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:1,d:1,uc:1,dc:2,nu:2,e:2,ec:1,N:2",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          }
+        ]
+      },
+      {
+        "level": "V2\u002BY",
+        "label": "every h-invariant mass term (= all terms up to second order in v0); bare family-exotic and exotic-exotic doublet couplings ON",
+        "realParametersComplexCase": 254,
+        "realParametersRealCase": 127,
+        "membersWithEqualLightStateOverlap": "u,d | uc | dc | nu,e | ec | N",
+        "sameAtAllPoints": true,
+        "noMixingAtAll": false,
+        "weakPartnersEqual": true,
+        "rankOfTheExoticAdmixturePerMember": "u:3,d:3,uc:2,dc:3,nu:3,e:3,ec:1,N:2",
+        "relationTestsInTheFamilyGraphBasis": [
+          {
+            "seed": 1,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 2,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          },
+          {
+            "seed": 3,
+            "spanOfTheFourDiracTypeMatrices": 4,
+            "heavySingletMatrixInThatSpan": false,
+            "allDiracTypeMatricesSymmetric": false
+          }
+        ]
+      }
+    ],
+    "predictivityWithDerivedMixing": [
+      {
+        "level": "B",
+        "label": "bare pairing only (no mixing term); family-exotic doublet couplings off",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 36,
+        "effectiveParametersVisible_rankAtL25": 19,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 19,
+          "L22": 19,
+          "L25": 19
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "19,19,19,19,19",
+          "L22": "19,19,19,19,19",
+          "L25": "19,19,19,19,19"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 1,
+          "L22": 3,
+          "L25": 6
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.1,0.1,0.1,0.1,0.1"
+      },
+      {
+        "level": "B",
+        "label": "bare pairing only (no mixing term); family-exotic doublet couplings off",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 18,
+        "effectiveParametersVisible_rankAtL25": 12,
+        "rank": {
+          "C": 11,
+          "L19": 12,
+          "L20": 12,
+          "L22": 12,
+          "L25": 12
+        },
+        "rankPerPoint": {
+          "C": "11,11,10,11,11",
+          "L19": "12,12,12,12,12",
+          "L20": "12,12,12,12,12",
+          "L22": "12,12,12,12,12",
+          "L25": "12,12,12,12,12"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 2,
+          "L19": 7,
+          "L20": 8,
+          "L22": 10,
+          "L25": 13
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 1,
+          "L19": 5,
+          "L20": 6,
+          "L22": 6,
+          "L25": 9
+        },
+        "saturatesObservableCount": {
+          "C": false,
+          "L19": false,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 4,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.0,0.0,0.0,0.0,0.0"
+      },
+      {
+        "level": "Kp",
+        "label": "k-invariant mass terms even under the reflection P; family-exotic doublet couplings off",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 46,
+        "effectiveParametersVisible_rankAtL25": 19,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 19,
+          "L22": 19,
+          "L25": 19
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "19,19,19,19,19",
+          "L22": "19,19,19,19,19",
+          "L25": "19,19,19,19,19"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 1,
+          "L22": 3,
+          "L25": 6
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.4,0.5,0.5,0.5,0.4"
+      },
+      {
+        "level": "Kp",
+        "label": "k-invariant mass terms even under the reflection P; family-exotic doublet couplings off",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 23,
+        "effectiveParametersVisible_rankAtL25": 12,
+        "rank": {
+          "C": 11,
+          "L19": 12,
+          "L20": 12,
+          "L22": 12,
+          "L25": 12
+        },
+        "rankPerPoint": {
+          "C": "11,11,11,11,11",
+          "L19": "12,12,12,12,12",
+          "L20": "12,12,12,12,12",
+          "L22": "12,12,12,12,12",
+          "L25": "12,12,12,12,12"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 2,
+          "L19": 7,
+          "L20": 8,
+          "L22": 10,
+          "L25": 13
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 1,
+          "L19": 5,
+          "L20": 6,
+          "L22": 6,
+          "L25": 9
+        },
+        "saturatesObservableCount": {
+          "C": false,
+          "L19": false,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.0,0.0,0.0,0.0,0.0"
+      },
+      {
+        "level": "K",
+        "label": "all k-invariant mass terms; family-exotic doublet couplings off",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 58,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.7,0.7,0.7,0.7,0.7"
+      },
+      {
+        "level": "K",
+        "label": "all k-invariant mass terms; family-exotic doublet couplings off",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 29,
+        "effectiveParametersVisible_rankAtL25": 17,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 17,
+          "L22": 17,
+          "L25": 17
+        },
+        "rankPerPoint": {
+          "C": "10,12,12,10,12",
+          "L19": "15,17,17,15,17",
+          "L20": "16,17,17,16,17",
+          "L22": "16,17,17,16,17",
+          "L25": "17,17,17,17,17"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 3,
+          "L22": 5,
+          "L25": 8
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 1,
+          "L22": 1,
+          "L25": 4
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 3,
+          "L19": 3,
+          "L20": 3,
+          "L22": 3,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.1,0.1,0.1,0.1,0.1"
+      },
+      {
+        "level": "V1",
+        "label": "k-invariant terms plus every term linear in v0; family-exotic doublet couplings off",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 108,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "2.8,2.8,2.4,2.5,2.4"
+      },
+      {
+        "level": "V1",
+        "label": "k-invariant terms plus every term linear in v0; family-exotic doublet couplings off",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 54,
+        "effectiveParametersVisible_rankAtL25": 21,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 21
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,12",
+          "L19": "17,17,17,17,17",
+          "L20": "18,18,18,18,18",
+          "L22": "18,18,18,18,18",
+          "L25": "21,21,21,21,21"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 4
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 1,
+        "secondsPerPoint": "0.3,0.3,0.4,0.3,0.3"
+      },
+      {
+        "level": "V2",
+        "label": "every h-invariant mass term (= all terms up to second order in v0); family-exotic doublet couplings off",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 230,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "5.7,5.8,5.3,6.0,6.0"
+      },
+      {
+        "level": "V2",
+        "label": "every h-invariant mass term (= all terms up to second order in v0); family-exotic doublet couplings off",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 115,
+        "effectiveParametersVisible_rankAtL25": 21,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 21
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,12",
+          "L19": "17,17,17,17,17",
+          "L20": "18,18,18,18,18",
+          "L22": "18,18,18,18,18",
+          "L25": "21,21,21,21,21"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 4
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.8,0.9,0.9,0.8,0.8"
+      },
+      {
+        "level": "B\u002BY",
+        "label": "bare pairing only (no mixing term); bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 60,
+        "effectiveParametersVisible_rankAtL25": 19,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 19,
+          "L22": 19,
+          "L25": 19
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "19,19,19,19,19",
+          "L22": "19,19,19,19,19",
+          "L25": "19,19,19,19,19"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 1,
+          "L22": 3,
+          "L25": 6
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.1,0.1,0.1,0.1,0.1"
+      },
+      {
+        "level": "B\u002BY",
+        "label": "bare pairing only (no mixing term); bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 30,
+        "effectiveParametersVisible_rankAtL25": 12,
+        "rank": {
+          "C": 11,
+          "L19": 12,
+          "L20": 12,
+          "L22": 12,
+          "L25": 12
+        },
+        "rankPerPoint": {
+          "C": "11,11,11,8,11",
+          "L19": "12,12,12,12,12",
+          "L20": "12,12,12,12,12",
+          "L22": "12,12,12,12,12",
+          "L25": "12,12,12,12,12"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 2,
+          "L19": 7,
+          "L20": 8,
+          "L22": 10,
+          "L25": 13
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 1,
+          "L19": 5,
+          "L20": 6,
+          "L22": 6,
+          "L25": 9
+        },
+        "saturatesObservableCount": {
+          "C": false,
+          "L19": false,
+          "L20": false,
+          "L22": false,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 4,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.0,0.0,0.0,0.0,0.0"
+      },
+      {
+        "level": "Kp\u002BY",
+        "label": "k-invariant mass terms even under the reflection P; bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 70,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.9,1.3,1.0,1.0,1.2"
+      },
+      {
+        "level": "Kp\u002BY",
+        "label": "k-invariant mass terms even under the reflection P; bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 35,
+        "effectiveParametersVisible_rankAtL25": 18,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 18
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,12",
+          "L19": "17,17,17,17,17",
+          "L20": "18,18,18,18,18",
+          "L22": "18,18,18,18,18",
+          "L25": "18,18,18,18,18"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 7
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 3
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": false
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.1,0.1,0.1,0.1,0.1"
+      },
+      {
+        "level": "K\u002BY",
+        "label": "all k-invariant mass terms; bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 82,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "1.2,1.3,1.1,1.1,1.4"
+      },
+      {
+        "level": "K\u002BY",
+        "label": "all k-invariant mass terms; bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 41,
+        "effectiveParametersVisible_rankAtL25": 21,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 21
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,12",
+          "L19": "17,17,17,17,17",
+          "L20": "18,18,18,18,18",
+          "L22": "18,18,18,18,18",
+          "L25": "21,21,21,21,21"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 4
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.2,0.2,0.3,0.3,0.2"
+      },
+      {
+        "level": "U",
+        "label": "undressed theory: bare pairing, bare order-parameter couplings of every sector pair, their values at v0 as mass terms (couplings tied)",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 60,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "1.5,1.4,1.8,2.1,2.1"
+      },
+      {
+        "level": "U",
+        "label": "undressed theory: bare pairing, bare order-parameter couplings of every sector pair, their values at v0 as mass terms (couplings tied)",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 30,
+        "effectiveParametersVisible_rankAtL25": 21,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 21
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,10",
+          "L19": "17,17,17,17,15",
+          "L20": "18,18,18,18,16",
+          "L22": "18,18,18,18,16",
+          "L25": "21,21,21,21,19"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 4
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 4,
+          "L19": 4,
+          "L20": 4,
+          "L22": 4,
+          "L25": 4
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "0.2,0.2,0.2,0.2,0.1"
+      },
+      {
+        "level": "V1\u002BY",
+        "label": "k-invariant terms plus every term linear in v0; bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 132,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "3.8,4.0,3.8,3.7,4.2"
+      },
+      {
+        "level": "V1\u002BY",
+        "label": "k-invariant terms plus every term linear in v0; bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 66,
+        "effectiveParametersVisible_rankAtL25": 21,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 21
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,12",
+          "L19": "17,17,17,17,17",
+          "L20": "18,18,18,18,18",
+          "L22": "18,18,18,18,18",
+          "L25": "21,21,21,21,21"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 4
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 2,
+        "secondsPerPoint": "0.3,0.5,0.5,0.5,0.5"
+      },
+      {
+        "level": "V2\u002BY",
+        "label": "every h-invariant mass term (= all terms up to second order in v0); bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S2-I (complex)",
+        "realParameterDimension": 254,
+        "effectiveParametersVisible_rankAtL25": 25,
+        "rank": {
+          "C": 13,
+          "L19": 19,
+          "L20": 20,
+          "L22": 22,
+          "L25": 25
+        },
+        "rankPerPoint": {
+          "C": "13,13,13,13,13",
+          "L19": "19,19,19,19,19",
+          "L20": "20,20,20,20,20",
+          "L22": "22,22,22,22,22",
+          "L25": "25,25,25,25,25"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "relationsAgainstPhaseBlindClass": {},
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 0,
+        "secondsPerPoint": "9.1,8.1,8.3,8.5,8.2"
+      },
+      {
+        "level": "V2\u002BY",
+        "label": "every h-invariant mass term (= all terms up to second order in v0); bare family-exotic and exotic-exotic doublet couplings ON",
+        "scenario": "S3-I (everything real)",
+        "realParameterDimension": 127,
+        "effectiveParametersVisible_rankAtL25": 21,
+        "rank": {
+          "C": 12,
+          "L19": 17,
+          "L20": 18,
+          "L22": 18,
+          "L25": 21
+        },
+        "rankPerPoint": {
+          "C": "12,12,12,12,12",
+          "L19": "17,17,17,17,17",
+          "L20": "18,18,18,18,18",
+          "L22": "18,18,18,18,18",
+          "L25": "21,21,21,21,21"
+        },
+        "relationsAgainstGeneralClass": {
+          "C": 1,
+          "L19": 2,
+          "L20": 2,
+          "L22": 4,
+          "L25": 4
+        },
+        "relationsAgainstPhaseBlindClass": {
+          "C": 0,
+          "L19": 0,
+          "L20": 0,
+          "L22": 0,
+          "L25": 0
+        },
+        "saturatesObservableCount": {
+          "C": true,
+          "L19": true,
+          "L20": true,
+          "L22": true,
+          "L25": true
+        },
+        "genericRankAttainedAtThreeOrMorePoints": true,
+        "pointsAtGenericRank": {
+          "C": 5,
+          "L19": 5,
+          "L20": 5,
+          "L22": 5,
+          "L25": 5
+        },
+        "pointsReplacedBecauseSingular": 1,
+        "secondsPerPoint": "1.2,1.2,1.2,1.2,1.2"
+      }
+    ],
+    "symmetryCandidates": [
+      {
+        "candidate": "a1",
+        "label": "centre of the internal spin group (Z4; acts as i on the 16, -i on the conjugate, -1 on vectors)",
+        "origin": "(a) element of the gauge group",
+        "group": "Z4",
+        "charges": {
+          "nu": 1,
+          "T": 1,
+          "N": 1,
+          "Zm": 1,
+          "Zp": 3,
+          "Qm": 3,
+          "Qp": 1,
+          "V": 2,
+          "C5": 2
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "nu x Z\u002B (grade 0, 11 channels)",
+          "nu x Z- (grade -1, 1 channel)",
+          "nu x Z- (grade 1, 2 channels)",
+          "T x Z\u002B (grade 0, 11 channels)",
+          "T x Z- (grade -1, 1 channel)",
+          "T x Z- (grade 1, 2 channels)",
+          "N x Z\u002B (grade 0, 11 channels)",
+          "N x Z- (grade -1, 1 channel)",
+          "N x Z- (grade 1, 2 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "xxx / xxx / xxx",
+        "R2_fiveFormTexture": "xxx / xxx / xxx",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": false,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "nu Z- vector",
+          "nu Z- five-form",
+          "T Z- vector",
+          "T Z- five-form",
+          "N Z- vector",
+          "N Z- five-form"
+        ],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "a2",
+        "label": "(-1)^F: every fermion odd, every boson even",
+        "origin": "(a) element of the Lorentz group",
+        "group": "Z2",
+        "charges": {
+          "nu": 1,
+          "T": 1,
+          "N": 1,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "nu x Z\u002B (grade 0, 11 channels)",
+          "nu x Z- (grade -1, 1 channel)",
+          "nu x Z- (grade 1, 2 channels)",
+          "T x Z\u002B (grade 0, 11 channels)",
+          "T x Z- (grade -1, 1 channel)",
+          "T x Z- (grade 1, 2 channels)",
+          "N x Z\u002B (grade 0, 11 channels)",
+          "N x Z- (grade -1, 1 channel)",
+          "N x Z- (grade 1, 2 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "xxx / xxx / xxx",
+        "R2_fiveFormTexture": "xxx / xxx / xxx",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "nu Z- vector",
+          "nu Z- five-form",
+          "T Z- vector",
+          "T Z- five-form",
+          "N Z- vector",
+          "N Z- five-form"
+        ],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "b1",
+        "label": "form degree on the 14-dimensional space, mod 2; order parameters carry their fibre degree (vector 1, five-form 5)",
+        "origin": "(b) reading I",
+        "group": "Z2",
+        "charges": {
+          "nu": 0,
+          "T": 1,
+          "N": 1,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 1,
+          "C5": 1
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "nu x Z- (grade -1, 1 channel)",
+          "nu x Z- (grade 1, 2 channels)",
+          "T x Z\u002B (grade 0, 11 channels)",
+          "N x Z\u002B (grade 0, 11 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": false,
+        "R2_vectorTexture": "0xx / x00 / x00",
+        "R2_fiveFormTexture": "0xx / x00 / x00",
+        "R2_rankVectorPlusFiveForm": 2,
+        "R2_rankFiveForm": 2,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": false,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "nu Z- vector",
+          "nu Z- five-form"
+        ],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "b2",
+        "label": "form degree as a U(1): nu 0, zeta- \u002B1, added conjugate sectors -1, order parameters real hence neutral",
+        "origin": "(b) reading I, continuous",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 1,
+          "N": 1,
+          "Zm": 1,
+          "Zp": -1,
+          "Qm": 1,
+          "Qp": -1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "T x Z\u002B (grade 0, 11 channels)",
+          "N x Z\u002B (grade 0, 11 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": false,
+        "R2_vectorTexture": "x00 / 000 / 000",
+        "R2_fiveFormTexture": "x00 / 000 / 000",
+        "R2_rankVectorPlusFiveForm": 1,
+        "R2_rankFiveForm": 1,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "b3",
+        "label": "form degree on spacetime only = tangent-index grading, mod 2 (zeta_mu odd; zeta_n, nu and all order parameters even)",
+        "origin": "(b) reading II",
+        "group": "Z2",
+        "charges": {
+          "nu": 0,
+          "T": 1,
+          "N": 0,
+          "Zm": 0,
+          "Zp": 0,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "nu x Z\u002B (grade 0, 11 channels)",
+          "nu x Z- (grade -1, 1 channel)",
+          "nu x Z- (grade 1, 2 channels)",
+          "N x Z\u002B (grade 0, 11 channels)",
+          "N x Z- (grade -1, 1 channel)",
+          "N x Z- (grade 1, 2 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "x0x / 0x0 / x0x",
+        "R2_fiveFormTexture": "x0x / 0x0 / x0x",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "nu Z- vector",
+          "nu Z- five-form",
+          "N Z- vector",
+          "N Z- five-form"
+        ],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "b4",
+        "label": "product of b1 and b3 = normal-index grading, mod 2 (zeta_n odd), order parameters odd",
+        "origin": "(b) combination",
+        "group": "Z2",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 1,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 0,
+          "Qp": 0,
+          "V": 1,
+          "C5": 1
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "nu x Z- (grade -1, 1 channel)",
+          "nu x Z- (grade 1, 2 channels)",
+          "T x Z- (grade -1, 1 channel)",
+          "T x Z- (grade 1, 2 channels)",
+          "N x Z\u002B (grade 0, 11 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": false,
+        "R2_vectorTexture": "00x / 00x / xx0",
+        "R2_fiveFormTexture": "00x / 00x / xx0",
+        "R2_rankVectorPlusFiveForm": 2,
+        "R2_rankFiveForm": 2,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": false,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "nu Z- vector",
+          "nu Z- five-form",
+          "T Z- vector",
+          "T Z- five-form"
+        ],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "c1",
+        "label": "number of the doubly gamma-traceless part (\u0027exotic number\u0027): families and bosons 0, Z- and Q- \u002B1, added conjugates -1",
+        "origin": "(c) projector onto the gamma-traceless parts",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": -1,
+          "Qm": 1,
+          "Qp": -1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": true,
+        "R1_stillAllowed": [],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "xxx / xxx / xxx",
+        "R2_fiveFormTexture": "xxx / xxx / xxx",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "works": true,
+        "arisesFromTheConstruction": false
+      },
+      {
+        "candidate": "c2",
+        "label": "the same projector number with one sign on all sectors",
+        "origin": "(c) projector, common sign",
+        "group": "U(1)",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": true,
+        "R1_stillAllowed": [],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "xxx / xxx / xxx",
+        "R2_fiveFormTexture": "xxx / xxx / xxx",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": false,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "works": false,
+        "arisesFromTheConstruction": false
+      },
+      {
+        "candidate": "c3",
+        "label": "exotic parity: the Z2 inside c1 (Z and Q sectors odd)",
+        "origin": "(c) discrete part",
+        "group": "Z2",
+        "charges": {
+          "nu": 0,
+          "T": 0,
+          "N": 0,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": true,
+        "R1_stillAllowed": [],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "xxx / xxx / xxx",
+        "R2_fiveFormTexture": "xxx / xxx / xxx",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "works": true,
+        "arisesFromTheConstruction": false
+      },
+      {
+        "candidate": "e1",
+        "label": "central element i of the Lorentz centraliser: one phase on every left-handed field",
+        "origin": "(e)",
+        "group": "U(1)",
+        "charges": {
+          "nu": 1,
+          "T": 1,
+          "N": 1,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": true,
+        "R1_stillAllowed": [],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": false,
+        "R2_vectorTexture": "000 / 000 / 000",
+        "R2_fiveFormTexture": "000 / 000 / 000",
+        "R2_rankVectorPlusFiveForm": 0,
+        "R2_rankFiveForm": 0,
+        "R3_exoticPairingsAllowed": false,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "e2",
+        "label": "omega4 on the spinor index (chirality of the spinor index: T sits on the opposite chirality)",
+        "origin": "(e)",
+        "group": "U(1)",
+        "charges": {
+          "nu": 1,
+          "T": -1,
+          "N": 1,
+          "Zm": 1,
+          "Zp": 1,
+          "Qm": 1,
+          "Qp": 1,
+          "V": 0,
+          "C5": 0
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": false,
+        "R1_stillAllowed": [
+          "T x Z\u002B (grade 0, 11 channels)",
+          "T x Z- (grade -1, 1 channel)",
+          "T x Z- (grade 1, 2 channels)"
+        ],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": false,
+        "R2_vectorTexture": "0x0 / x0x / 0x0",
+        "R2_fiveFormTexture": "0x0 / x0x / 0x0",
+        "R2_rankVectorPlusFiveForm": 2,
+        "R2_rankFiveForm": 2,
+        "R3_exoticPairingsAllowed": false,
+        "R4_allVacuumValuesNeutral": true,
+        "familyExoticDoubletCouplingsStillAllowed": [
+          "T Z- vector",
+          "T Z- five-form"
+        ],
+        "works": false,
+        "arisesFromTheConstruction": true
+      },
+      {
+        "candidate": "f1",
+        "label": "family number: families \u002B1, order parameters -2 (needs a complex vector and the duality rotation of the five-form), exotics 0",
+        "origin": "(f) solution of the linear system",
+        "group": "U(1)",
+        "charges": {
+          "nu": 1,
+          "T": 1,
+          "N": 1,
+          "Zm": 0,
+          "Zp": 0,
+          "Qm": 0,
+          "Qp": 0,
+          "V": -2,
+          "C5": -2
+        },
+        "R1_forbidsAllFamilyExoticMassTerms": true,
+        "R1_stillAllowed": [],
+        "R2_familyCouplingsGiveThreeMassiveFamilies": true,
+        "R2_vectorTexture": "xxx / xxx / xxx",
+        "R2_fiveFormTexture": "xxx / xxx / xxx",
+        "R2_rankVectorPlusFiveForm": 3,
+        "R2_rankFiveForm": 3,
+        "R3_exoticPairingsAllowed": true,
+        "R4_allVacuumValuesNeutral": false,
+        "familyExoticDoubletCouplingsStillAllowed": [],
+        "works": true,
+        "arisesFromTheConstruction": false
+      }
+    ],
+    "u1SolutionSpace": {
+      "unknowns": [
+        "nu",
+        "T",
+        "N",
+        "Zm",
+        "Zp",
+        "Qm",
+        "Qp",
+        "V",
+        "C5"
+      ],
+      "requirements": "all six vector and all six five-form family couplings allowed (hence the heavy-singlet term), Z- Z\u002B and Q- Q\u002B pairings allowed",
+      "dimension": 3,
+      "basis": [
+        [
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2",
+          "-1/2",
+          "-1/2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1"
+        ]
+      ],
+      "familyExoticChannelsAllowedOnTheWholeSolutionSpace": [],
+      "textureScan": {
+        "range": "family charges -2..2, order-parameter charges -4..4",
+        "distinctTexturesWithThreeMassiveFamiliesAndInvertibleFiveFormMatrix": 6,
+        "textures": [
+          {
+            "vectorPlusFiveForm": "000/000/000 \u002B xxx/xxx/xxx",
+            "protectingExoticChargeExists": true
+          },
+          {
+            "vectorPlusFiveForm": "xxx/xxx/xxx \u002B xxx/xxx/xxx",
+            "protectingExoticChargeExists": true
+          },
+          {
+            "vectorPlusFiveForm": "000/000/000 \u002B 00x/0x0/x00",
+            "protectingExoticChargeExists": true
+          },
+          {
+            "vectorPlusFiveForm": "000/000/00x \u002B 00x/0x0/x00",
+            "protectingExoticChargeExists": true
+          },
+          {
+            "vectorPlusFiveForm": "000/00x/0x0 \u002B 00x/0x0/x00",
+            "protectingExoticChargeExists": true
+          },
+          {
+            "vectorPlusFiveForm": "00x/0x0/x00 \u002B 00x/0x0/x00",
+            "protectingExoticChargeExists": true
+          }
+        ],
+        "note": "every texture other than the full one needs family-dependent charges; none of the gradings (a)-(e) supplies charges of this kind together with R1 and R3, so these are ad hoc"
+      }
+    }
+  }
+}
