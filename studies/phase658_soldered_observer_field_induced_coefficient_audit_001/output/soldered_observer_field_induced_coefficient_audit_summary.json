@@ -1,0 +1,320 @@
+{
+  "phaseId": "phase658-soldered-observer-field-induced-coefficient-audit",
+  "terminalStatus": "soldered-observer-field-audit-complete-pure-k1-one-free-parameter-generic-not-distinctive",
+  "checksPassed": 29,
+  "checksTotal": 29,
+  "checks": [
+    {
+      "checkId": "C01-theta-u-form-inertia-vs-lambda",
+      "passed": true,
+      "detail": "G_lambda(h, theta_u k): (10,0) for lambda\u003C1/4, (9,0,1) at 1/4, (9,1) for lambda\u003E1/4, at 5 rational unit time-like u and 8 lambda; theta_u is a G_lambda-isometric involution commuting with the trace reflection [computed]"
+    },
+    {
+      "checkId": "C02-trace-reflection-needed-on-6-4-branch",
+      "passed": true,
+      "detail": "G_lambda(h, theta_u rho_tr k): (10,0) for lambda\u003E1/4 and (9,1) for lambda\u003C1/4: on the (6,4) branch positivity needs the u-independent trace reflection in addition to u [computed]"
+    },
+    {
+      "checkId": "C03-cartan-involution-of-so-6-4",
+      "passed": true,
+      "detail": "on so(G_lambda) (45-dim, lambda = 1/2 and 3, two u): Ad(theta_u) fixes 24 dims with dressed form (36,9) - not Cartan; Ad(theta_u rho_tr) fixes 21 = so(6)\u002Bso(4) with dressed form (45,0) - Cartan [computed]"
+    },
+    {
+      "checkId": "C04-collapse-24-to-3",
+      "passed": true,
+      "detail": "image of so(1,3) in so(G_lambda) has dim 6 and commutes with the trace reflection; stabiliser of sigma_u in it is the so(3) fixing u (dim 3); tangent of u -\u003E sigma_u has rank 3; abstract coset dim 45-21 = 24 [computed, 2 lambda x 5 u]"
+    },
+    {
+      "checkId": "C05-alternative-positive-metric-reference",
+      "passed": true,
+      "detail": "the Frobenius-type form built from g_E alone equals G_0(h, theta_u k); its trace-modified family is positive for mu\u003C1/4 [computed]; a general positive metric on X would be a 10-component reference field [noted, not pursued]"
+    },
+    {
+      "checkId": "C06-positivity-of-dressed-forms",
+      "passed": true,
+      "detail": "vector g_E (4,0), fibre G_lambda sigma_u (10,0), adjoint Cartan form (6,0), Majorana spinor form -C u-slash (4,0) at 5 rational unit time-like u, including unequal block weights; identity matrices at u = (1,0,0,0) [computed]"
+    },
+    {
+      "checkId": "C07-covariance-under-rational-boosts",
+      "passed": true,
+      "detail": "rho(L)^T M(L u) rho(L) = M(u) for vector, fibre, adjoint and spinor forms under a rational boost and a rational boost.rotation.boost, at 5 u; L derived from a rational spin-group element [computed]"
+    },
+    {
+      "checkId": "C08-sigma-term-is-pure-K1-all-representations",
+      "passed": true,
+      "detail": "tr(M^-1 D_c M M^-1 D_d M) = -8 kappa g(D_c u, D_d u), kappa = 1 (vector), 6 (fibre, lambda-independent), 2 (adjoint), 1/2 (spinor): 30 exact samples at 5 u [computed]"
+    },
+    {
+      "checkId": "C09-unequal-block-weights-only-rescale",
+      "passed": true,
+      "detail": "vector form a u u \u002B b (u u - g) and adjoint form a_k (rotations) \u002B a_p (boosts): same invariant times (a\u002Bb)^2/(4ab) [computed]"
+    },
+    {
+      "checkId": "C10-soldered-contractions",
+      "passed": true,
+      "detail": "P_abc P^abc = 8 K1, P_abc P^bac = 4 (K3\u002BK4), trace^2 = 4 (K2\u002BK4), g^ab tr(P_a P_b) = -8 K1, g_E^ab tr(P_a P_b) = -8 (2 K4 - K1): 6 exact random samples [computed]"
+    },
+    {
+      "checkId": "C11-coset-metric-unique",
+      "passed": true,
+      "detail": "so(3)-invariant symmetric forms on the three boosts: 1 (the invariant metric on SO(1,3)/SO(3) is unique up to scale) [computed]"
+    },
+    {
+      "checkId": "C12-block-normalisations-on-soldered-branch",
+      "passed": true,
+      "detail": "so(3)-invariant symmetric forms on so(1,3): 3, parity-even 2 (rotation block, boost block; the third is the parity-odd rotation-boost pairing). phase651\u0027s four collapse to two [computed]"
+    },
+    {
+      "checkId": "C13-two-derivative-invariant-count",
+      "passed": true,
+      "detail": "so(3)-invariant quadratic forms on the first derivative of u (12 components): 5, parity-even 4 = K1..K4 [computed]"
+    },
+    {
+      "checkId": "C14-curvature-squared-and-linear-counts",
+      "passed": true,
+      "detail": "quadratic curvature invariants with u: 10 (parity-even 8); linear curvature invariants with u: 2 (R and Ric(u,u)) [computed]"
+    },
+    {
+      "checkId": "C15-other-invariant-counts",
+      "passed": true,
+      "detail": "vector 2, fibre 5 (so(3)) and 2 (so(1,3): the G_lambda family), Majorana spinor 1 (so(3)) and 0 (so(1,3)), T x Lambda^2 under so(1,3) 5 (parity-even 3) [computed]"
+    },
+    {
+      "checkId": "C16-dressed-gauge-form-and-curvature-linear-contractions",
+      "passed": true,
+      "detail": "M_ad^(a_k,a_p)(X,X) = -a_k tr X^2 - 2(a_k\u002Ba_p) g(Xu,Xu) (8 samples); R_abcd g_E^ac g_E^bd = R - 4 Ric(u,u) and R_abcd g^ac g_E^bd = 2 Ric(u,u) - R on random algebraic curvature tensors (6 samples) [computed]"
+    },
+    {
+      "checkId": "C17-ricci-uu-equals-K2-minus-K3",
+      "passed": true,
+      "detail": "second-order part of sqrt(-g) R_ab u^a u^b equals K2 - K3 as 14 x 14 quadratic forms (no unit constraint used), 6 random rational momenta [computed]; all orders: commutator identity [proved by hand]"
+    },
+    {
+      "checkId": "C18-gauge-invariance-and-rank",
+      "passed": true,
+      "detail": "each of sqrt(-g)R, K1..K4 is annihilated by the four linearised diffeomorphisms (delta h = d xi \u002B d xi, delta v = -d_0 xi) on the constrained 13 variables; generic rank 9 = 13 - 4 [computed, 6 momenta]"
+    },
+    {
+      "checkId": "C19-einstein-quadratic-form-unique",
+      "passed": true,
+      "detail": "gauge-invariant two-derivative quadratic forms of h: 1-dimensional; -sqrt(-g) R (2nd order) = 1/4 (d_c h_ab)^2 \u002B -1/2 (d_a h^ab)^2 \u002B 1/2 d_a h^ab d_b h \u002B -1/4 (d h)^2 [computed]"
+    },
+    {
+      "checkId": "C20-helicity-block-structure-and-gauge-slice",
+      "passed": true,
+      "detail": "with momentum along z the quadratic form is block diagonal: helicity 2 (2 variables), helicity 1 (3\u002B3), helicity 0 (5); the slice h_xz = h_yz = h_zz = h_0z = 0 is transversal to the gauge directions for every frequency [computed]"
+    },
+    {
+      "checkId": "C21-sector-determinants-have-one-shell-each",
+      "passed": true,
+      "detail": "each gauge-fixed helicity-sector determinant is w^j (A w^2 \u002B B) with polynomial A, B in c1..c4: one mass shell per polarisation; the two spin-2 and the two spin-1 polarisations have identical shells [computed symbolically]"
+    },
+    {
+      "checkId": "C22-speed-formulas-exact-polynomial-identities",
+      "passed": true,
+      "detail": "s2 = 1/(1-c13), s1 = (2c1-c1^2\u002Bc3^2)/(2 c14 (1-c13)), s0 = c123(2-c14)/(c14(1-c13)(2\u002Bc13\u002B3c2)) hold as exact polynomial identities B*Den \u002B A*Num = 0 in c1..c4 [computed symbolically, all c]"
+    },
+    {
+      "checkId": "C23-control-all-c-zero",
+      "passed": true,
+      "detail": "c = 0: spin-2 speed squared 1 with positive kinetic sign; the vector drops out and the remaining helicity-1 and helicity-0 metric determinants are monomials (1/2; -1/4): no other shell [computed]"
+    },
+    {
+      "checkId": "C24-control-field-strength-squared",
+      "passed": true,
+      "detail": "c1 = -c3, c2 = c4 = 0 (pure curl-squared): spin-1 speed squared 1, spin-2 speed squared 1, and the helicity-0 determinant is a monomial in w (speed squared 0: no propagating spin-0 mode) [computed, 3 values]"
+    },
+    {
+      "checkId": "C25-kinetic-sign-sampling-well-defined",
+      "passed": true,
+      "detail": "kinetic signs computed at 302/241/177 real spin-2/1/0 shells of random rational coefficient sets, including 247 negative-sign shells (the criterion discriminates) [computed]"
+    },
+    {
+      "checkId": "C26-construction-speeds-and-healthy-range",
+      "passed": true,
+      "detail": "c = (eps,0,0,0): s2 = 1/(1-eps), s1 = (2-eps)/(2(1-eps)), s0 = (2-eps)/((1-eps)(2\u002Beps)) at 40 rational eps; scan of 113 grid values healthy exactly for 0 \u003C eps \u003C 1 (15 grid points) [computed]"
+    },
+    {
+      "checkId": "C27-rigid-relations",
+      "passed": true,
+      "detail": "2 s1 - s2 - 1 = 0, s0 (3 s2 - 1) - s2 (s2 \u002B 1) = 0 and (s1-1)/(s2-1) = 1/2 at 45 rational eps (degree bound far below 45: identities in eps); ordering s2 \u003E s1 \u003E s0 \u003E 1 on the healthy range [computed]"
+    },
+    {
+      "checkId": "C28-dressed-variants-scanned",
+      "passed": true,
+      "detail": "healthy grid points (113 values of eps each): Einstein term dressed once 0, dressed twice 0, derivative index dressed 0 (of which with eps \u003E 0: 0); grid points in any of the four scans where all three shells are real with uniformly negative kinetic sign: 0 [computed]"
+    },
+    {
+      "checkId": "C29-parameter-counts-and-jacobians",
+      "passed": true,
+      "detail": "g-only soldered class: speed Jacobian rank 3 at 5 random points (no relation), s0 = (2-c)/((1-c13)(2\u002Bc13\u002B3c2)); general class: rank 3 of 3 x 4; one-parameter class: rank 1 [computed]"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "detail": "observer field alone is positive on the fibre only for lambda\u003C1/4; (9,1) on the draft\u0027s (6,4) branch"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "detail": "theta_u alone is not a Cartan involution of so(6,4); with the trace reflection it is"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "detail": "collapse 24 -\u003E 3 with stabiliser so(3)"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "detail": "phase640-form kinetic term is pure K1 with weights 1 : 6 : 2 : 1/2; lambda drops out"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "detail": "three g-only soldered invariants with c4 = c2 \u002B c3"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "detail": "counts got [1,3,2,2,5,1,0,2,5,4,10,8,2,5,3] expected [1,3,2,2,5,1,0,2,5,4,10,8,2,5,3]"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "detail": "Ric(u,u) = K2 - K3 up to total derivatives at quadratic order"
+    },
+    {
+      "predictionId": "P8a",
+      "held": true,
+      "detail": "recalled speed formulas reproduced by the symbolic derivation"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "detail": "controls: c = 0 and curl-squared"
+    },
+    {
+      "predictionId": "P8b",
+      "held": true,
+      "detail": "recalled kinetic-sign conditions: spin-2 positive 302/302; spin-1 sign rule 241/241; spin-0 sign rule 177/177"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "detail": "pure-K1 construction: healthy iff 0 \u003C eps \u003C 1, two exact relations among three speeds"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "detail": "Einstein term with g_E in its contractions is unhealthy for every eps on the grid (healthy points: 0, 0)"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "detail": "derivative index dressed with g_E is unhealthy for every eps \u003E 0 (healthy grid points with eps \u003E 0: 0)"
+    },
+    {
+      "predictionId": "P13",
+      "held": true,
+      "detail": "no relation among speeds once the two new soldered contractions are admitted"
+    },
+    {
+      "predictionId": "P14",
+      "held": true,
+      "detail": "[inferred from C08, C09, C11; not an independent computation] outcome uses only the coset SO(1,3)/SO(3) and minimal coupling: lambda, the fibre and the algebra enter through integer weights that rescale eps"
+    }
+  ],
+  "verdict": {
+    "collapse": "24 -\u003E 3 holds, but on the (6,4) branch u alone gives a (9,1) fibre form; positivity needs the canonical trace reflection as well",
+    "inducedCoefficients": "phase640-form term: pure K1, c1 = eps, c2 = c3 = c4 = 0 for every representation and every lambda",
+    "freeParameters": "1 (eps) in the main line; 3 with g-only soldered contractions; 4 with u-contractions",
+    "health": "healthy iff 0 \u003C eps \u003C 1; all three speeds squared exceed 1 there",
+    "rigid": "(s1-1)/(s2-1) = 1/2; 2 s1 - s2 - 1 = 0; s0 (3 s2 - 1) = s2 (s2 \u002B 1)",
+    "distinctive": "no: generic to a minimally coupled SO(1,3)/SO(3) sigma model"
+  },
+  "rigidOutputs": {
+    "parameterFreeCoefficientRatios": "c2/c1 = c3/c1 = c4/c1 = 0",
+    "parameterFreeNumber": "(s1 - 1)/(s2 - 1) = 1/2 for every eps",
+    "relations": [
+      "2 s1 - s2 - 1 = 0",
+      "s0 (3 s2 - 1) - s2 (s2 \u002B 1) = 0"
+    ],
+    "ordering": "s2 \u003E s1 \u003E s0 \u003E 1 on the healthy range",
+    "smallEpsBehaviour": "s2 - 1 = eps \u002B O(eps^2), s1 - 1 = eps/2 \u002B O(eps^2), s0 - 1 = eps^2/2 \u002B O(eps^3) [from the exact formulas]",
+    "remainingFreeParameters": 1,
+    "scope": "properties of this construction under its listed choices at quadratic order about flat space; not statements about nature; generic to any minimally coupled sigma model on SO(1,3)/SO(3)"
+  },
+  "parameterCounts": {
+    "phase640FormOnly": "1 free parameter (eps); three speeds, two relations",
+    "gOnlySolderedClass": "3 free parameters (c1, c2, c3) with c4 = c2 \u002B c3; Jacobian of the three speeds has rank 3: no relation among speeds; s0 simplifies to (2 - c)/((1 - c13)(2 \u002B c13 \u002B 3 c2)), c = c1 \u002B c2 \u002B c3",
+    "contractionsWithU": "4 free parameters; nothing fixed; the three speeds leave a one-parameter degeneracy",
+    "einsteinDressing": "discrete zeta in {0, -2, -4}; equivalent to the shift (c2, c3) -\u003E (c2 \u002B zeta, c3 - zeta)",
+    "parametersThatDropOut": "lambda; the choice and number of representations; block weights of every dressed form (all absorbed in eps); a_k, a_p enter only fourth-order terms"
+  },
+  "collapseCounts": {
+    "fibreAlgebraDim": 45,
+    "maximalCompactDim": 21,
+    "cosetDimAbstract": 24,
+    "solderedLorentzImageDim": 6,
+    "stabiliserOfInducedStructureInSolderedImage": 3,
+    "reachableReferenceStructuresDim": 3,
+    "alternativeFullPositiveMetricOnXDim": 10,
+    "note": "24 -\u003E 3: the reachable structures are SO(1,3)/SO(3); a full positive-definite metric on X instead of u would have 10 components (GL(4)/O(4)); u and -u give the same structure"
+  },
+  "fibreFormInertiaVersusLambda": [
+    {
+      "lambda": "-1",
+      "inertiaGLambda": "(7,3)",
+      "inertiaOfGLambdaThetaU": "(10,0)",
+      "inertiaOfGLambdaThetaURhoTrace": "(9,1)"
+    },
+    {
+      "lambda": "0",
+      "inertiaGLambda": "(7,3)",
+      "inertiaOfGLambdaThetaU": "(10,0)",
+      "inertiaOfGLambdaThetaURhoTrace": "(9,1)"
+    },
+    {
+      "lambda": "1/8",
+      "inertiaGLambda": "(7,3)",
+      "inertiaOfGLambdaThetaU": "(10,0)",
+      "inertiaOfGLambdaThetaURhoTrace": "(9,1)"
+    },
+    {
+      "lambda": "1/4",
+      "inertiaGLambda": "(6,3,1)",
+      "inertiaOfGLambdaThetaU": "(9,0,1)",
+      "inertiaOfGLambdaThetaURhoTrace": "(9,0,1)"
+    },
+    {
+      "lambda": "1/3",
+      "inertiaGLambda": "(6,4)",
+      "inertiaOfGLambdaThetaU": "(9,1)",
+      "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+    },
+    {
+      "lambda": "1/2",
+      "inertiaGLambda": "(6,4)",
+      "inertiaOfGLambdaThetaU": "(9,1)",
+      "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+    },
+    {
+      "lambda": "1",
+      "inertiaGLambda": "(6,4)",
+      "inertiaOfGLambdaThetaU": "(9,1)",
+      "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+    },
+    {
+      "lambda": "3",
+      "inertiaGLambda": "(6,4)",
+      "inertiaOfGLambdaThetaU": "(9,1)",
+      "inertiaOfGLambdaThetaURhoTrace": "(10,0)"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0,
+  "claimBoundary": "OUR construction adding a unit time-like vector field to the draft\u0027s soldered branch; not the author\u0027s theory; no prediction; exact dimensionless properties of the construction under listed choices at quadratic order about flat space; nothing is compared with any measurement",
+  "runtimeSeconds": 1
+}
