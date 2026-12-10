@@ -30372,3 +30372,32 @@ removes them.
 Also recorded: the verifier found a chiral imprint of the background in
 zero-norm and negative-norm modes on a tuned locus, which the study's
 kernel-count criterion understated.
+
+### Last identified route: Phase657 (2026-12-10)
+
+The verifier of Phase656 left one escape: fields depending on the fibre
+coordinates. Phase657 examined it. For the draft as written it is closed: the
+draft reaches four dimensions by restriction along a section, which keeps all
+components, so the self-conjugate content and the Phase656 obstruction carry
+over unchanged. As a zero-mode count the question is ill-posed, because the
+fibre has four time-like directions: the fibre operator is not elliptic and
+there is no invariant positive form on the fibre spinors. A rank criterion
+from the literature for discrete spectrum is not met (3 versus 1), and exact
+localisation models give either no normalisable mode or an infinite,
+deformation-unstable kernel. The fibre does have non-trivial topology (a
+projective three-space factor), contrary to what a positive-definite analogue
+would suggest. Not independently verified.
+
+STANDING (main session). Every route identified in this session has now been
+followed to an exact or literature-backed result:
+- conventional completion: consistent, nothing distinctive, no prediction
+  without about eleven hand-made inputs (637-653);
+- the draft's own branch: plain gravity by the draft's mechanism with a
+  chirally projected operator, no new bosonic content, mirror fermions always
+  present, no number (652, 654-657).
+No valid prediction exists and no untested route to one is currently
+identified. Each result is conditional on its listed choices. What would
+change the conclusion is new structure not in the draft (for example a
+positive reference metric on the fibre, a compactification, or a principle
+fixing the operator and the hand-made selections), or new input from the
+theory's author.

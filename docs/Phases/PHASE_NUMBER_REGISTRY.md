@@ -120,7 +120,8 @@ back, NO new phase directory may be created outside this table.
 | 654 | Soldered first-order Lagrangian health scan | DONE 2026-12-09: health region empty around the zero-displacement background; non-zero background not computed. |
 | 655 | Soldered displaced background first-order health scan | DONE 2026-12-10: chiral flat background gives an Einstein-type term; healthy set is the chirally projected subspace, equal to the linearised Einstein form at quadratic order; no rigid number. |
 | 656 | Chiral background fermion spectrum audit | DONE 2026-12-10: NEGATIVE - no net-chiral massless spectrum on the chiral background for any member analysed. |
-| 656+ | Unassigned - extend this registry before use | - |
+| 657 | Fibre-dependent chirality route audit | DONE 2026-12-10: closed for the draft as written (restriction preserves self-conjugate content); as a zero-mode count the question is ill-posed in indefinite fibre signature. |
+| 657+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

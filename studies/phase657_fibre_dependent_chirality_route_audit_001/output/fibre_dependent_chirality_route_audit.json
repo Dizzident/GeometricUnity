@@ -1,0 +1,1532 @@
+{
+  "phaseId": "phase657-fibre-dependent-chirality-route-audit",
+  "terminalStatus": "fibre-dependent-chirality-route-audit-complete-no-well-defined-zero-mode-count",
+  "checksPassed": 27,
+  "checksTotal": 27,
+  "checks": [
+    {
+      "checkId": "involutions-consistent",
+      "passed": true,
+      "detail": "sigma and theta are commuting involutive automorphisms; eigenspace dimensions add up"
+    },
+    {
+      "checkId": "fibre-eigenspace-dimensions",
+      "passed": true,
+      "detail": "gl(4,R), sigma fixing o(1,3): k\u2229h=3, k\u2229q=3, p\u2229h=3, p\u2229q=7 (retract dimension = k\u2229q, normal fibre = p\u2229q)"
+    },
+    {
+      "checkId": "definite-comparator-dimensions",
+      "passed": true,
+      "detail": "gl(4,R), sigma fixing o(4): k\u2229h=6, k\u2229q=0, p\u2229h=0, p\u2229q=10 (retract is a point: contractible)"
+    },
+    {
+      "checkId": "fibre-metric-signs-by-eigenspace",
+      "passed": true,
+      "detail": "G_lambda is negative definite on k\u2229q (3 compact directions), positive definite on traceless p\u2229q (6), trace norm 4(1-4 lambda); inertia (7,3) / degenerate / (6,4) across lambda = 1/4; for lambda \u003E 1/4 the time-like directions are the three compact ones plus the scale"
+    },
+    {
+      "checkId": "isotropy-characters",
+      "passed": true,
+      "detail": "Ad(diag(-1,-1,1,1)) in S(O(1)xO(3)): det on k\u2229q = 1, det on p\u2229q = 1; diag(-1,1,1,1) and diag(1,-1,-1,-1) act trivially on p\u2229q (det on k\u2229q of the orientation-reversing element of O(4): -1, which is not in SO(4))"
+    },
+    {
+      "checkId": "null-cone-nonempty",
+      "passed": true,
+      "detail": "X = eta (S_01 \u002B S_23) lies in q and G_lambda(X,X) = 0 for every lambda: the fibre symbol has real characteristics"
+    },
+    {
+      "checkId": "boost-weights-on-q",
+      "passed": true,
+      "detail": "characteristic polynomial of ad(boost) on q: [0,0,0,0,-4,0,9,0,-6,0,1] (t^0..t^10) = t^4 (t^2-1)^2 (t^2-4): real weights 0^4, \u00B11 (twice), \u00B12; spinor weights (\u00B12\u00B11\u00B11)/2 include non-zero real values"
+    },
+    {
+      "checkId": "fibre-dirac-symbol-not-elliptic",
+      "passed": true,
+      "detail": "Cl(6,4) on a 32-dimensional module: sigma(xi)^2 = Q(xi) 1 exactly; on non-zero null covectors the symbol has rank 16 (16-dimensional kernel); the operator is not elliptic. Flat-model consequence: u exp(i xi.y) with sigma(xi) u = 0 solves the fibre equation for every null xi (a 9-parameter cone, 16 polarisations each)"
+    },
+    {
+      "checkId": "control-sl2-over-so11",
+      "passed": true,
+      "detail": "SL(2,R)/SO(1,1): rank G/H = 1, rank K/(K\u2229H) = 1: condition met (one-sheeted hyperboloid: discrete series exist)"
+    },
+    {
+      "checkId": "control-sl2-over-so2",
+      "passed": true,
+      "detail": "SL(2,R)/SO(2): rank G/H = 1, rank K/(K\u2229H) = 0: condition not met (hyperbolic plane: none)"
+    },
+    {
+      "checkId": "control-hyperboloids",
+      "passed": true,
+      "detail": "SO(p,q)/SO(p-1,q): rank 1 versus 1 iff p \u003E= 2, else 0 \u2014 (2,1): 1 vs 1; (1,2): 1 vs 0; (2,2): 1 vs 1; (1,3): 1 vs 0; (3,1): 1 vs 1; (3,2): 1 vs 1"
+    },
+    {
+      "checkId": "control-sln-over-sopq",
+      "passed": true,
+      "detail": "SL(n,R)/SO(p,q), n = 3..5: rank n-1 versus min(p,q) \u2014 SL(3)/SO(3,0): 2 vs 0; SL(3)/SO(2,1): 2 vs 1; SL(4)/SO(4,0): 3 vs 0; SL(4)/SO(3,1): 3 vs 1; SL(4)/SO(2,2): 3 vs 2; SL(5)/SO(5,0): 4 vs 0; SL(5)/SO(4,1): 4 vs 1; SL(5)/SO(3,2): 4 vs 2"
+    },
+    {
+      "checkId": "fibre-rank-condition-fails",
+      "passed": true,
+      "detail": "SL(4,R)/SO(1,3): rank G/H = 3, rank K/(K\u2229H) = 1, maximal abelian in p\u2229q = 3; GL(4,R)/O(1,3): 4 versus 1 (the centre adds one flat non-compact direction). The rank condition is NOT met"
+    },
+    {
+      "checkId": "rank-witnesses",
+      "passed": true,
+      "detail": "traceless diagonal matrices: a 3-dimensional abelian subspace of p\u2229q equal to its own centraliser in q (a Cartan subspace with no compact part); in k\u2229q the centraliser of a rotation generator is 1-dimensional and the three basis brackets are independent (rank 3), so no abelian plane exists in k\u2229q"
+    },
+    {
+      "checkId": "definite-comparator-unequal-rank",
+      "passed": true,
+      "detail": "sl(4,R): rank 3; so(4): rank 2. rank G \u003E rank K, so even with a positive-definite fibre metric the cited criterion gives no L2 eigen-spinors on SL(4,R)/SO(4)"
+    },
+    {
+      "checkId": "clifford-relations-all-models",
+      "passed": true,
+      "detail": "all 2d generators anticommute, gamma_k^2 = s_k, Gamma_k^2 = t_k, Sigma_k = gamma_k Gamma_k diagonal with square -s_k t_k, Gamma_k = s_k gamma_k Sigma_k, chirality anticommutes with every generator \u2014 signatures (2,0),(1,1),(2,1),(2,2),(6,4),(10,0), three couplings"
+    },
+    {
+      "checkId": "square-identity",
+      "passed": true,
+      "detail": "D^2 = sum_k ( s_k d_k^2 \u002B t_k mu^2 c_k^2 y_k^2 \u002B mu c_k gamma_k Gamma_k ) on all monomials of degree \u003C= 3 times the full spinor basis for d \u003C= 4 (a complete proof there), and on degree \u003C= 2 times every 16th basis vector of the 1024-dimensional module for (6,4) and (10,0) (a sample; the identity follows from the Clifford relations, which are checked in full)"
+    },
+    {
+      "checkId": "per-direction-first-order-solutions",
+      "passed": true,
+      "detail": "in each direction gamma_k (f\u0027 \u002B mu c_k s_k Sigma_k y f) = 0; the Gaussian series satisfies the recurrence exactly; exactly one Sigma_k eigenvalue is normalisable iff tau_k = (gamma_k Gamma_k)^2 = \u002B1, otherwise both solutions have modulus one"
+    },
+    {
+      "checkId": "definite-ten-dimensional-comparator",
+      "passed": true,
+      "detail": "with a positive-definite flat 10-dimensional transverse space (a comparator, not the draft\u0027s signature) both couplings give exactly one normalisable product zero mode"
+    },
+    {
+      "checkId": "uniform-coupling-counts",
+      "passed": true,
+      "detail": "uniform coupling (Gamma_k^2 = -1 for all k): normalisable product zero modes \u2014 (2,0): 1; (1,1), (2,1), (2,2), (6,4): 0 (every time-like direction is oscillatory)"
+    },
+    {
+      "checkId": "reversed-coupling-counts",
+      "passed": true,
+      "detail": "reversed coupling (Gamma_k^2 = \u002Bs_k): no Gaussian in any direction, including definite signature"
+    },
+    {
+      "checkId": "matched-coupling-ground-mode",
+      "passed": true,
+      "detail": "matched coupling (Gamma_k^2 = -s_k): among the 2^d constant spinors times the all-direction Gaussian exactly one solves D psi = 0, in every signature including (6,4) (1024 candidates)"
+    },
+    {
+      "checkId": "matched-coupling-level-structure",
+      "passed": true,
+      "detail": "on each level space D^2 = -2 mu sum_k s_k |c_k| n_k exactly; non-null levels have no kernel; every null level other than the ground level has a kernel of exactly half its dimension, split evenly between chiralities; net chirality of the cumulative kernel is \u00B11 at every cutoff"
+    },
+    {
+      "checkId": "matched-coupling-kernel-vectors-explicit",
+      "passed": true,
+      "detail": "every kernel vector of the low levels, written out as polynomial times Gaussian, is annihilated by the differential operator itself (independent of the level algebra)"
+    },
+    {
+      "checkId": "matched-coupling-kernel-counts",
+      "passed": true,
+      "detail": "cumulative L2 kernel dimension by height \u2014 (2,0): 1,1,1,1,1; (1,1): 1,3,5,7; (2,1): 1,5,13,25,41; (2,2): 1,9,41,113; (6,4): 1,49,1201; (10,0): 1,1,1 \u2014 constant in definite signature, unbounded growth in every indefinite signature"
+    },
+    {
+      "checkId": "kernel-depends-on-slope-arithmetic",
+      "passed": true,
+      "detail": "(2,1), matched, slopes 2,2,3: cumulative kernel by space level sum 0..6 = 1,1,1,13,13,13,37"
+    },
+    {
+      "checkId": "wall-has-no-chirality",
+      "passed": true,
+      "detail": "the volume element of 13 anticommuting generators commutes with all of them (no grading: a 13-dimensional wall carries no chirality), whereas for 14 it anticommutes; a single profile along one space-like normal localises one direction only and leaves a field on a 13-dimensional wall"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "held": true,
+      "detail": "dimensions 3,3,3,7"
+    },
+    {
+      "predictionId": "P2",
+      "held": true,
+      "detail": "signs by eigenspace and inertia table"
+    },
+    {
+      "predictionId": "P3",
+      "held": true,
+      "detail": "isotropy determinants \u002B1; central-type elements trivial on p\u2229q"
+    },
+    {
+      "predictionId": "P4",
+      "held": true,
+      "detail": "ad(boost) characteristic polynomial"
+    },
+    {
+      "predictionId": "P5",
+      "held": true,
+      "detail": "symbol square and ranks 16 / 32"
+    },
+    {
+      "predictionId": "P6",
+      "held": true,
+      "detail": "all ranks as predicted"
+    },
+    {
+      "predictionId": "P7",
+      "held": true,
+      "detail": "square identity and tau rule"
+    },
+    {
+      "predictionId": "P8",
+      "held": true,
+      "detail": "uniform coupling counts 1,0,0,0"
+    },
+    {
+      "predictionId": "P11",
+      "held": true,
+      "detail": "reversed coupling: none"
+    },
+    {
+      "predictionId": "P9",
+      "held": true,
+      "detail": "kernel counts as predicted; infinite kernel in indefinite signature"
+    },
+    {
+      "predictionId": "P10",
+      "held": true,
+      "detail": "first non-ground null level at total height 5"
+    },
+    {
+      "predictionId": "P12",
+      "held": true,
+      "detail": "13-generator volume element central"
+    },
+    {
+      "predictionId": "P13",
+      "held": true,
+      "detail": "route closed as a well-defined count, not by uniform absence of modes; inverted-oscillator expectation holds for the uniform coupling only"
+    }
+  ],
+  "predictionsHeld": 13,
+  "predictionsTotal": 13,
+  "promotedPhysicalMassClaimCount": 0,
+  "claimBoundary": "exploration under explicitly listed choices; not the author\u0027s theory; no prediction; exact statements about a symmetric space, its Lie algebra and a flat model operator; nothing is compared with any measurement",
+  "tables": {
+    "fibreMetricInertia": [
+      {
+        "lambda": "0",
+        "inertiaOnQ": "(7,3,0)",
+        "onCompactDirectionsKQ": "(0,3,0)",
+        "onTracelessNonCompactPQ": "(6,0,0)",
+        "traceDirectionNorm": "4",
+        "blocksOrthogonal": true
+      },
+      {
+        "lambda": "1/8",
+        "inertiaOnQ": "(7,3,0)",
+        "onCompactDirectionsKQ": "(0,3,0)",
+        "onTracelessNonCompactPQ": "(6,0,0)",
+        "traceDirectionNorm": "2",
+        "blocksOrthogonal": true
+      },
+      {
+        "lambda": "1/4",
+        "inertiaOnQ": "(6,3,1)",
+        "onCompactDirectionsKQ": "(0,3,0)",
+        "onTracelessNonCompactPQ": "(6,0,0)",
+        "traceDirectionNorm": "0",
+        "blocksOrthogonal": true
+      },
+      {
+        "lambda": "1/2",
+        "inertiaOnQ": "(6,4,0)",
+        "onCompactDirectionsKQ": "(0,3,0)",
+        "onTracelessNonCompactPQ": "(6,0,0)",
+        "traceDirectionNorm": "-4",
+        "blocksOrthogonal": true
+      },
+      {
+        "lambda": "1",
+        "inertiaOnQ": "(6,4,0)",
+        "onCompactDirectionsKQ": "(0,3,0)",
+        "onTracelessNonCompactPQ": "(6,0,0)",
+        "traceDirectionNorm": "-12",
+        "blocksOrthogonal": true
+      },
+      {
+        "lambda": "3",
+        "inertiaOnQ": "(6,4,0)",
+        "onCompactDirectionsKQ": "(0,3,0)",
+        "onTracelessNonCompactPQ": "(6,0,0)",
+        "traceDirectionNorm": "-44",
+        "blocksOrthogonal": true
+      }
+    ],
+    "isotropyBoostOnQ": {
+      "charPolyLowToHigh": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-4",
+        "0",
+        "9",
+        "0",
+        "-6",
+        "0",
+        "1"
+      ],
+      "consequence": "proved from the computed weights: the isotropy representation on the spinor module has an element with non-zero real eigenvalues, so it preserves no positive-definite Hermitian form; an invariant L2 norm on spinor sections does not exist (only an indefinite one)"
+    },
+    "fibreDiracSymbol": [
+      {
+        "covector": "space-like",
+        "components": "1,2,0,-1,3,1,0,1,0,0",
+        "quadraticForm": 15,
+        "symbolSquareIsQTimesIdentity": true,
+        "symbolRank": 32,
+        "kernelDimension": 0
+      },
+      {
+        "covector": "time-like",
+        "components": "1,0,0,0,0,0,2,1,-1,3",
+        "quadraticForm": -14,
+        "symbolSquareIsQTimesIdentity": true,
+        "symbolRank": 32,
+        "kernelDimension": 0
+      },
+      {
+        "covector": "null-simple",
+        "components": "1,0,0,0,0,0,1,0,0,0",
+        "quadraticForm": 0,
+        "symbolSquareIsQTimesIdentity": true,
+        "symbolRank": 16,
+        "kernelDimension": 16
+      },
+      {
+        "covector": "null-generic",
+        "components": "3,4,0,12,0,0,5,0,12,0",
+        "quadraticForm": 0,
+        "symbolSquareIsQTimesIdentity": true,
+        "symbolRank": 16,
+        "kernelDimension": 16
+      },
+      {
+        "covector": "null-all-directions",
+        "components": "1,1,1,1,2,2,1,1,1,3",
+        "quadraticForm": 0,
+        "symbolSquareIsQTimesIdentity": true,
+        "symbolRank": 16,
+        "kernelDimension": 16
+      }
+    ],
+    "rankTable": [
+      {
+        "space": "SL(2,R)/SO(1,1)",
+        "dimG": 3,
+        "dimGoverH": 2,
+        "dimKoverKH": 1,
+        "rankGoverH": 1,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": true,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(2,R)/SO(2)",
+        "dimG": 3,
+        "dimGoverH": 2,
+        "dimKoverKH": 0,
+        "rankGoverH": 1,
+        "rankKoverKH": 0,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "empty space",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SO(2,1)/SO(1,1)",
+        "dimG": 3,
+        "dimGoverH": 2,
+        "dimKoverKH": 1,
+        "rankGoverH": 1,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": true,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 1",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SO(1,2)/SO(2)",
+        "dimG": 3,
+        "dimGoverH": 2,
+        "dimKoverKH": 0,
+        "rankGoverH": 1,
+        "rankKoverKH": 0,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "empty space",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SO(2,2)/SO(1,2)",
+        "dimG": 6,
+        "dimGoverH": 3,
+        "dimKoverKH": 1,
+        "rankGoverH": 1,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": true,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SO(1,3)/SO(3)",
+        "dimG": 6,
+        "dimGoverH": 3,
+        "dimKoverKH": 0,
+        "rankGoverH": 1,
+        "rankKoverKH": 0,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "empty space",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SO(3,1)/SO(2,1)",
+        "dimG": 6,
+        "dimGoverH": 3,
+        "dimKoverKH": 2,
+        "rankGoverH": 1,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": true,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SO(3,2)/SO(2,2)",
+        "dimG": 10,
+        "dimGoverH": 4,
+        "dimKoverKH": 2,
+        "rankGoverH": 1,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 1,
+        "rankConditionMet": true,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(3,R)/SO(3)",
+        "dimG": 8,
+        "dimGoverH": 5,
+        "dimKoverKH": 0,
+        "rankGoverH": 2,
+        "rankKoverKH": 0,
+        "maximalAbelianInNonCompactPartOfQ": 2,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 2,2,2; non-semisimple draws skipped: 0",
+        "detailKQ": "empty space",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 2,2,2; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(3,R)/SO(2,1)",
+        "dimG": 8,
+        "dimGoverH": 5,
+        "dimKoverKH": 2,
+        "rankGoverH": 2,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 2,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 2,2,2; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 2,2,2; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(4,R)/SO(4)",
+        "dimG": 15,
+        "dimGoverH": 9,
+        "dimKoverKH": 0,
+        "rankGoverH": 3,
+        "rankKoverKH": 0,
+        "maximalAbelianInNonCompactPartOfQ": 3,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0",
+        "detailKQ": "empty space",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(4,R)/SO(3,1)",
+        "dimG": 15,
+        "dimGoverH": 9,
+        "dimKoverKH": 3,
+        "rankGoverH": 3,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 3,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(4,R)/SO(2,2)",
+        "dimG": 15,
+        "dimGoverH": 9,
+        "dimKoverKH": 4,
+        "rankGoverH": 3,
+        "rankKoverKH": 2,
+        "maximalAbelianInNonCompactPartOfQ": 3,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 2,2,2; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(5,R)/SO(5)",
+        "dimG": 24,
+        "dimGoverH": 14,
+        "dimKoverKH": 0,
+        "rankGoverH": 4,
+        "rankKoverKH": 0,
+        "maximalAbelianInNonCompactPartOfQ": 4,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0",
+        "detailKQ": "empty space",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(5,R)/SO(4,1)",
+        "dimG": 24,
+        "dimGoverH": 14,
+        "dimKoverKH": 4,
+        "rankGoverH": 4,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 4,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(5,R)/SO(3,2)",
+        "dimG": 24,
+        "dimGoverH": 14,
+        "dimKoverKH": 6,
+        "rankGoverH": 4,
+        "rankKoverKH": 2,
+        "maximalAbelianInNonCompactPartOfQ": 4,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 2,2,2; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "SL(4,R)/SO(1,3)",
+        "dimG": 15,
+        "dimGoverH": 9,
+        "dimKoverKH": 3,
+        "rankGoverH": 3,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 3,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 3,3,3; non-semisimple draws skipped: 0"
+      },
+      {
+        "space": "GL(4,R)/O(1,3)",
+        "dimG": 16,
+        "dimGoverH": 10,
+        "dimKoverKH": 3,
+        "rankGoverH": 4,
+        "rankKoverKH": 1,
+        "maximalAbelianInNonCompactPartOfQ": 4,
+        "rankConditionMet": false,
+        "certified": true,
+        "detailQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0",
+        "detailKQ": "centraliser dimensions over 3 generic semisimple elements: 1,1,1; non-semisimple draws skipped: 0",
+        "detailPQ": "centraliser dimensions over 3 generic semisimple elements: 4,4,4; non-semisimple draws skipped: 0"
+      }
+    ],
+    "definiteComparator": {
+      "rankG": 3,
+      "rankK": 2,
+      "equalRank": false
+    },
+    "sourcesConsulted": [
+      "F. Kassel, T. Kobayashi, Spectral analysis on pseudo-Riemannian locally symmetric spaces, Proc. Japan Acad. 96 Ser. A (2020) 69-74 [text read; rank condition (3.2), Fact 4, Remark 7(2) quoted in STUDY.md]",
+      "C. Baer, A. Strohmaier, An index theorem for Lorentzian manifolds with compact spacelike Cauchy boundary, Amer. J. Math. 141 (2019) 1421-1455 [abstract read through an automated page reader]",
+      "W. Craig, S. Weinstein, On determinism and well-posedness in multiple time dimensions, Proc. R. Soc. A 465 (2009) 3023-3046 [extracts read through an automated page reader]",
+      "S. Goette, U. Semmelmann, The point spectrum of the Dirac operator on noncompact symmetric spaces, Proc. Amer. Math. Soc. 130 (2002) 915-923 [extracts read through an automated page reader]"
+    ],
+    "squareIdentity": [
+      {
+        "signature": "(2,0)",
+        "coupling": "uniform",
+        "cliffordRelations": true,
+        "module": "4 generators on a 4-dimensional module",
+        "monomialsTested": 10,
+        "spinorBasisVectorsTested": 4,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched",
+        "cliffordRelations": true,
+        "module": "4 generators on a 4-dimensional module",
+        "monomialsTested": 10,
+        "spinorBasisVectorsTested": 4,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "reversed",
+        "cliffordRelations": true,
+        "module": "4 generators on a 4-dimensional module",
+        "monomialsTested": 10,
+        "spinorBasisVectorsTested": 4,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "-1,-1"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "uniform",
+        "cliffordRelations": true,
+        "module": "4 generators on a 4-dimensional module",
+        "monomialsTested": 10,
+        "spinorBasisVectorsTested": 4,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,-1"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched",
+        "cliffordRelations": true,
+        "module": "4 generators on a 4-dimensional module",
+        "monomialsTested": 10,
+        "spinorBasisVectorsTested": 4,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "reversed",
+        "cliffordRelations": true,
+        "module": "4 generators on a 4-dimensional module",
+        "monomialsTested": 10,
+        "spinorBasisVectorsTested": 4,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "-1,-1"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "uniform",
+        "cliffordRelations": true,
+        "module": "6 generators on a 8-dimensional module",
+        "monomialsTested": 20,
+        "spinorBasisVectorsTested": 8,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,-1"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched",
+        "cliffordRelations": true,
+        "module": "6 generators on a 8-dimensional module",
+        "monomialsTested": 20,
+        "spinorBasisVectorsTested": 8,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,1"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "reversed",
+        "cliffordRelations": true,
+        "module": "6 generators on a 8-dimensional module",
+        "monomialsTested": 20,
+        "spinorBasisVectorsTested": 8,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "-1,-1,-1"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "uniform",
+        "cliffordRelations": true,
+        "module": "8 generators on a 16-dimensional module",
+        "monomialsTested": 35,
+        "spinorBasisVectorsTested": 16,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,-1,-1"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched",
+        "cliffordRelations": true,
+        "module": "8 generators on a 16-dimensional module",
+        "monomialsTested": 35,
+        "spinorBasisVectorsTested": 16,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,1,1"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "reversed",
+        "cliffordRelations": true,
+        "module": "8 generators on a 16-dimensional module",
+        "monomialsTested": 35,
+        "spinorBasisVectorsTested": 16,
+        "spinorBasisComplete": true,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "-1,-1,-1,-1"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "uniform",
+        "cliffordRelations": true,
+        "module": "20 generators on a 1024-dimensional module",
+        "monomialsTested": 66,
+        "spinorBasisVectorsTested": 64,
+        "spinorBasisComplete": false,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,1,1,1,1,-1,-1,-1,-1"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "matched",
+        "cliffordRelations": true,
+        "module": "20 generators on a 1024-dimensional module",
+        "monomialsTested": 66,
+        "spinorBasisVectorsTested": 64,
+        "spinorBasisComplete": false,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,1,1,1,1,1,1,1,1"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "reversed",
+        "cliffordRelations": true,
+        "module": "20 generators on a 1024-dimensional module",
+        "monomialsTested": 66,
+        "spinorBasisVectorsTested": 64,
+        "spinorBasisComplete": false,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "uniform",
+        "cliffordRelations": true,
+        "module": "20 generators on a 1024-dimensional module",
+        "monomialsTested": 66,
+        "spinorBasisVectorsTested": 64,
+        "spinorBasisComplete": false,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,1,1,1,1,1,1,1,1"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "matched",
+        "cliffordRelations": true,
+        "module": "20 generators on a 1024-dimensional module",
+        "monomialsTested": 66,
+        "spinorBasisVectorsTested": 64,
+        "spinorBasisComplete": false,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "1,1,1,1,1,1,1,1,1,1"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "reversed",
+        "cliffordRelations": true,
+        "module": "20 generators on a 1024-dimensional module",
+        "monomialsTested": 66,
+        "spinorBasisVectorsTested": 64,
+        "spinorBasisComplete": false,
+        "squareIdentityFailures": 0,
+        "tauPerDirection": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+      }
+    ],
+    "perDirectionSolutions": [
+      {
+        "signature": "(2,0)",
+        "coupling": "uniform",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "uniform",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "reversed",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "reversed",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "uniform",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "uniform",
+        "direction": 1,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched",
+        "direction": 1,
+        "metricSign": -1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "reversed",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "reversed",
+        "direction": 1,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "uniform",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "uniform",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "uniform",
+        "direction": 2,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched",
+        "direction": 2,
+        "metricSign": -1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "reversed",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "reversed",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "reversed",
+        "direction": 2,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "uniform",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "uniform",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "uniform",
+        "direction": 2,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "uniform",
+        "direction": 3,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched",
+        "direction": 2,
+        "metricSign": -1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched",
+        "direction": 3,
+        "metricSign": -1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "reversed",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "reversed",
+        "direction": 1,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "reversed",
+        "direction": 2,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "reversed",
+        "direction": 3,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "uniform",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "uniform",
+        "direction": 6,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "matched",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "matched",
+        "direction": 6,
+        "metricSign": -1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "reversed",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "reversed",
+        "direction": 6,
+        "metricSign": -1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(-1)i , (0)\u002B(1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "uniform",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "uniform",
+        "direction": 6,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "matched",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "matched",
+        "direction": 6,
+        "metricSign": 1,
+        "tau": 1,
+        "sigmaEigenvalues": "-1 , 1",
+        "solution": "exp(-mu|c| y^2/2) for exactly one eigenvalue of Sigma_k (the other gives exp(\u002Bmu|c| y^2/2))"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "reversed",
+        "direction": 0,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "reversed",
+        "direction": 6,
+        "metricSign": 1,
+        "tau": -1,
+        "sigmaEigenvalues": "(0)\u002B(1)i , (0)\u002B(-1)i",
+        "solution": "exp(\u2213 i mu c y^2/2): modulus one for both eigenvalues, not normalisable"
+      }
+    ],
+    "matchedCouplingLevels": [
+      {
+        "signature": "(2,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 0,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 1,
+        "kernelEven": 1,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 1,
+        "nullLevels": 0,
+        "kernelDimensionAtThisHeight": 0,
+        "kernelEven": 0,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 2,
+        "nullLevels": 0,
+        "kernelDimensionAtThisHeight": 0,
+        "kernelEven": 0,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 3,
+        "nullLevels": 0,
+        "kernelDimensionAtThisHeight": 0,
+        "kernelEven": 0,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 4,
+        "nullLevels": 0,
+        "kernelDimensionAtThisHeight": 0,
+        "kernelEven": 0,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 0,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 1,
+        "kernelEven": 0,
+        "kernelOdd": 1,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": -1
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 1,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 2,
+        "kernelEven": 1,
+        "kernelOdd": 1,
+        "cumulativeKernelDimension": 3,
+        "cumulativeNetChirality": -1
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 2,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 2,
+        "kernelEven": 1,
+        "kernelOdd": 1,
+        "cumulativeKernelDimension": 5,
+        "cumulativeNetChirality": -1
+      },
+      {
+        "signature": "(1,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 3,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 2,
+        "kernelEven": 1,
+        "kernelOdd": 1,
+        "cumulativeKernelDimension": 7,
+        "cumulativeNetChirality": -1
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 0,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 1,
+        "kernelEven": 1,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 1,
+        "nullLevels": 2,
+        "kernelDimensionAtThisHeight": 4,
+        "kernelEven": 2,
+        "kernelOdd": 2,
+        "cumulativeKernelDimension": 5,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 2,
+        "nullLevels": 3,
+        "kernelDimensionAtThisHeight": 8,
+        "kernelEven": 4,
+        "kernelOdd": 4,
+        "cumulativeKernelDimension": 13,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 3,
+        "nullLevels": 4,
+        "kernelDimensionAtThisHeight": 12,
+        "kernelEven": 6,
+        "kernelOdd": 6,
+        "cumulativeKernelDimension": 25,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,1)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 4,
+        "nullLevels": 5,
+        "kernelDimensionAtThisHeight": 16,
+        "kernelEven": 8,
+        "kernelOdd": 8,
+        "cumulativeKernelDimension": 41,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 0,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 1,
+        "kernelEven": 1,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 1,
+        "nullLevels": 4,
+        "kernelDimensionAtThisHeight": 8,
+        "kernelEven": 4,
+        "kernelOdd": 4,
+        "cumulativeKernelDimension": 9,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 2,
+        "nullLevels": 9,
+        "kernelDimensionAtThisHeight": 32,
+        "kernelEven": 16,
+        "kernelOdd": 16,
+        "cumulativeKernelDimension": 41,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(2,2)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 3,
+        "nullLevels": 16,
+        "kernelDimensionAtThisHeight": 72,
+        "kernelEven": 36,
+        "kernelOdd": 36,
+        "cumulativeKernelDimension": 113,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 0,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 1,
+        "kernelEven": 1,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 1,
+        "nullLevels": 24,
+        "kernelDimensionAtThisHeight": 48,
+        "kernelEven": 24,
+        "kernelOdd": 24,
+        "cumulativeKernelDimension": 49,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(6,4)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 2,
+        "nullLevels": 210,
+        "kernelDimensionAtThisHeight": 1152,
+        "kernelEven": 576,
+        "kernelOdd": 576,
+        "cumulativeKernelDimension": 1201,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 0,
+        "nullLevels": 1,
+        "kernelDimensionAtThisHeight": 1,
+        "kernelEven": 1,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 1,
+        "nullLevels": 0,
+        "kernelDimensionAtThisHeight": 0,
+        "kernelEven": 0,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      },
+      {
+        "signature": "(10,0)",
+        "coupling": "matched, |c| = 1",
+        "spaceLevelSum": 2,
+        "nullLevels": 0,
+        "kernelDimensionAtThisHeight": 0,
+        "kernelEven": 0,
+        "kernelOdd": 0,
+        "cumulativeKernelDimension": 1,
+        "cumulativeNetChirality": 1
+      }
+    ],
+    "anisotropicSlopes": {
+      "signature": "(2,1)",
+      "slopes": "|c_space| = 2, |c_time| = 3",
+      "cumulativeKernelBySpaceLevelSum": [
+        1,
+        1,
+        1,
+        13,
+        13,
+        13,
+        37
+      ],
+      "statement": "null levels need 2 (n_1 \u002B n_2) = 3 n_3; the kernel is 1-dimensional below space level sum 3. For an irrational slope ratio only the ground level is null (proved from the level formula, not computable in rational arithmetic) while D^2 has eigenvalues accumulating at 0: the kernel dimension jumps between 1 and infinity under arbitrarily small changes of the profile"
+    },
+    "normalisableZeroModeCounts": [
+      {
+        "signature": "(2,0)",
+        "uniformCoupling": "1 normalisable zero mode; net chirality \u00B11",
+        "matchedCouplingIsotropic": "1 normalisable zero mode; net chirality \u00B11",
+        "matchedCouplingIrrationalSlopeRatio": "1",
+        "reversedCoupling": "0"
+      },
+      {
+        "signature": "(2,1)",
+        "uniformCoupling": "0 normalisable zero modes (time-like directions oscillatory); net chirality 0",
+        "matchedCouplingIsotropic": "infinite-dimensional L2 kernel (cumulative by height: 1,5,13,25,41, ...); one all-Gaussian ground mode plus chirality-balanced towers; net chirality undefined as a count, \u00B11 if graded by level; D^2 unbounded in both directions",
+        "matchedCouplingIrrationalSlopeRatio": "1-dimensional kernel embedded in dense point spectrum (not isolated; not stable) [proved from the level formula]",
+        "reversedCoupling": "0"
+      },
+      {
+        "signature": "(2,2)",
+        "uniformCoupling": "0 normalisable zero modes (time-like directions oscillatory); net chirality 0",
+        "matchedCouplingIsotropic": "infinite-dimensional L2 kernel (cumulative by height: 1,9,41,113, ...); one all-Gaussian ground mode plus chirality-balanced towers; net chirality undefined as a count, \u00B11 if graded by level; D^2 unbounded in both directions",
+        "matchedCouplingIrrationalSlopeRatio": "1-dimensional kernel embedded in dense point spectrum (not isolated; not stable) [proved from the level formula]",
+        "reversedCoupling": "0"
+      },
+      {
+        "signature": "(6,4)",
+        "uniformCoupling": "0 normalisable zero modes (time-like directions oscillatory); net chirality 0",
+        "matchedCouplingIsotropic": "infinite-dimensional L2 kernel (cumulative by height: 1,49,1201, ...); one all-Gaussian ground mode plus chirality-balanced towers; net chirality undefined as a count, \u00B11 if graded by level; D^2 unbounded in both directions",
+        "matchedCouplingIrrationalSlopeRatio": "1-dimensional kernel embedded in dense point spectrum (not isolated; not stable) [proved from the level formula]",
+        "reversedCoupling": "0"
+      },
+      {
+        "signature": "(10,0)",
+        "uniformCoupling": "1 normalisable zero mode; net chirality \u00B11",
+        "matchedCouplingIsotropic": "1 normalisable zero mode; net chirality \u00B11",
+        "matchedCouplingIrrationalSlopeRatio": "1",
+        "reversedCoupling": "0"
+      }
+    ],
+    "topology": {
+      "status": "proved by the short argument in STUDY.md section 1; the dimension, sign and character inputs are computed above",
+      "fibre": "GL(4,R)/O(1,3) = space of (1,3) forms on R^4, diffeomorphic to RP^3 x R^7",
+      "retract": "O(4)/(O(1)xO(3)) = RP^3 (the time-like eigenline)",
+      "fundamentalGroup": "Z/2",
+      "orientable": true,
+      "parallelisable": true,
+      "spin": "yes; two spin structures (H^1 with Z/2 coefficients is Z/2)",
+      "eulerCharacteristic": 0,
+      "compactlySupportedEulerCharacteristic": 0,
+      "characteristicNumbers": "all Stiefel-Whitney and Pontryagin classes vanish (trivial tangent bundle); no characteristic NUMBER is defined (non-compact, no fundamental class); the retract is 3-dimensional, where the A-hat genus and the index of the Dirac operator vanish identically",
+      "definiteComparator": "GL(4,R)/O(4) is contractible (R^10)"
+    },
+    "verdict": {
+      "draftPrescription": "restriction (pull-back along the section): retains every component, cannot change the representation content; the constant-background obstruction of phase656 applies verbatim [proved, given phase656]",
+      "zeroModeCount": "not well defined in signature (6,4): symbol not elliptic [computed], no Fredholm index [literature], scalar rank condition fails 3 versus 1 [computed \u002B literature], flat model gives 0, 1 or infinitely many normalisable modes depending on choices the draft does not make [computed]",
+      "classification": "closed for the draft\u0027s own prescription; as a zero-mode count the question is ill-posed rather than answered in the negative; reopening needs structure absent from the draft"
+    }
+  },
+  "runtimeSeconds": 1.3
+}
