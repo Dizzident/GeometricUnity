@@ -75,8 +75,8 @@ the closed Phase627 row) and the integrity verifier, which passes when run direc
 NEXT FREE PHASE NUMBER: 652. Phases 650-651 done 2026-12-09: the boson
 sector has no distinctive relation (650) and the dressed construction has four
 independent gauge-kinetic invariants, so the couplings are not tied (651).
-Independent re-verification of phases 636/640/645/646 was started the same day;
-see the journal for its outcome before relying on those four.
+Independent re-verification of phases 636/640/645/646 completed the same day:
+no computation wrong, three summaries overstated and corrected (journal).
 Phases 648-649 done 2026-12-09 (user ruling:
 pursue the one remaining lead): both NEGATIVE. The real Clifford structure does
 not force real couplings (648), and the derived family-exotic mixing removes
@@ -89,7 +89,10 @@ with the exotic block. CONCLUSION OF THE COMPLETION LINE recorded in the journal
 entry "Predictivity count and conclusion of the completion line".
 Fourth completion round 645-646 done 2026-12-09:
 the family multiplicity three follows from the zero-form plus one-form content
-in any dimension and is not distinctive (645); only 51 (or 96) of the 16384
+in any dimension and is not distinctive (645; CORRECTED 2026-12-09, see the
+journal entry "Independent verification of four load-bearing studies": the
+family result needs two hand-made selections, and about 500 further inert
+dimensions are not excluded in 646); only 51 (or 96) of the 16384
 dimensions of the large unitary algebra can be symmetry with chiral content
 (646). See the journal entry "Completion studies, fourth round, and standing".
 Third completion round 642-644 done 2026-12-09: a

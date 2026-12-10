@@ -45,3 +45,22 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-09)
+
+A separate verifier (bitmask blade arithmetic cross-checked by own matrices,
+no study source read; scripts in `independent_verification/`) confirmed the
+dimension bookkeeping, the Lorentz centraliser and its real form, and the
+absence of any positive Lorentz-invariant form on the mixed blocks (with an
+explicit sign-reversing certificate). CONFIRMED WITH CORRECTIONS:
+
+- CORRECTION: "the anomaly-free algebras containing so(6,4) are exactly 45 and
+  90" is true of the IMAGE acting on a family. Half of the relevant generators
+  act as zero on a family; inside the algebra itself anomaly-free subalgebras
+  extend to 90 + 512 = 602.
+- CORRECTION: of the 844 labelled anomalous, only 422 independent directions
+  act anomalously; the other 422 are combinations acting as zero on a family.
+- The criterion is the strict complex-linear cubic trace; under a weaker
+  criterion more would survive (already marked unresolved).
+- The main session's brief to the verifier specified a real trace, which would
+  miss an abelian anomaly; the study used the correct complex trace.

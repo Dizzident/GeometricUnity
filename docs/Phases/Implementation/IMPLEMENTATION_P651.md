@@ -42,3 +42,8 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification script
+
+`independent_verification/forms.py` is the main session's separate exact count
+of invariant symmetric forms (four known-answer cases, then the count of four).

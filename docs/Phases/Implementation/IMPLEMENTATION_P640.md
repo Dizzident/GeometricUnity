@@ -48,3 +48,17 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-09)
+
+A separate verifier (own exact Python implementation, own basis, no study
+source read; scripts in `independent_verification/`) CONFIRMED all three
+claims with identical numbers, with known-answer controls on four smaller
+algebras, and found no hidden sign choice: one convention makes both the gauge
+term and the dressing-field term healthy.
+
+New defect found, not disclosed in the study: the fermion kinetic term as
+written is not Hermitian once the dressing field varies; it needs
+symmetrising. This enters at cubic order and does not affect the quadratic
+result. Positivity is a choice of five independent coupling signs, as the
+study states.
