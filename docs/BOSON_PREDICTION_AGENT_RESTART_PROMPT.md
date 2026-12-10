@@ -86,7 +86,13 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 666. Phase665 done 2026-12-10 after an independent
+NEXT FREE PHASE NUMBER: 667. Phase666 done 2026-12-10: fluctuations around
+the Phase665 solution. Frozen fourteen-dimensional theory not healthy
+(indefinite residues on every non-singlet shell); one exactly solved
+homogeneous sector healthy for one Clifford sign convention below an explicit
+threshold. Open: which sign convention the draft intends; modes with non-zero
+base momentum. See the journal entry "Fluctuations: Phase666".
+Phase665 done 2026-12-10 after an independent
 review of the program's framing. IMPORTANT REFRAMING: Phases 654-656 did not
 use the draft's distinguished connection, so "the draft's own branch" and
 "soldered branch closed" are withdrawn as labels. On the draft-literal

@@ -282,6 +282,7 @@ static bool IsGeneratedDiagnosticScanPath(string normalizedPath) =>
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P663.md"
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P664.md"
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P665.md"
+    || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P666.md"
     || normalizedPath == "docs/Phases/Implementation/IMPLEMENTATION_P627.md"
     || normalizedPath == "docs/Reference/ExperimentReferences/COLLECTIVE-COORDINATE-ASSUMPTIONS-20260908.md"
     || normalizedPath == "docs/Reference/ExperimentReferences/RELATIVE-TRANSPORT-OBSERVABLE-20260908.md"
@@ -382,6 +383,7 @@ static bool IsGeneratedDiagnosticScanPath(string normalizedPath) =>
     || normalizedPath.StartsWith("studies/phase663_charged_vector_spinor_consistency_audit_001/", StringComparison.Ordinal)
     || normalizedPath.StartsWith("studies/phase664_mixed_handedness_content_and_mechanism_audit_001/", StringComparison.Ordinal)
     || normalizedPath.StartsWith("studies/phase665_total_space_einstein_point_and_literal_vacuum_audit_001/", StringComparison.Ordinal)
+    || normalizedPath.StartsWith("studies/phase666_literal_vacuum_fluctuation_audit_001/", StringComparison.Ordinal)
     || normalizedPath.StartsWith("studies/phase627_full_mixed_metric_native_field_variation_audit_001/", StringComparison.Ordinal);
 
 static string DetermineKind(string lower, string file)

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="exploration_scripts/**" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Exact.cs" Link="Linked/Exact.cs" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Hom.cs" Link="Linked/Hom.cs" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Cliff.cs" Link="Linked/Cliff.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,114 @@
+PREDICTIONS AND FIXED CRITERIA, RECORDED BEFORE ANY COMPUTATION (x667)
+=====================================================================
+Written 2026-12-10 before any script in this directory existed or was run.
+Hand reasoning only; status of every item below is "inferred" until computed.
+Nothing here is compared with any measurement.
+
+0. SETTING (fixed)
+   Y^14, signature (8,6), lambda = 1/5, L > 0, B = Levi-Civita spin connection.
+   Clifford {G_a,G_b} = 2 eps g_ab, eps = +1 unless stated. (T^T)_ab = [T_a,T_b].
+   E3A(w)_j = - sum_{a<b} {G_jab, w^ab}. Pairing p = -tr/128 (abstract: minus scalar part).
+   I[T] = <T, O(F_B + 1/2 d_B T + 1/3 T^T) + (kappa/2) T>, O = n_E E3A.
+   T0 = x0 G_a e^a, n_E (312 x0^2 - 15/(2L)) + kappa x0 = 0.
+   Fluctuation space V = (R^14)* (x) Cl, dim 229376.
+   Dimensionless parameter:  rho = L x0^2,   c := -kappa/(n_E x0) = 312 - 15/(2 rho)  (eps=+1, c < 312 for L>0).
+
+   Operators:
+     (N t)_j     = E3A(T0^t + t^T0)_j                       (linearisation of the printed equation; theory II)
+     <s, N' t>   = <T0, E3A(s^t + t^s)>
+     Hess        = (1/3)(N + N^T + N')                      (second variation of the cubic; theory I)
+     M_I  = n_E Hess + kappa,   M_II = n_E N + kappa
+     sigma(p) t  = E3A(p ^ t)                               (principal symbol, both theories)
+     frozen pencil  P(p) = sigma~(p) + M   (odd Clifford degrees multiplied by i; real matrix)
+   Printed equation (draft eq. 9.7-9.9): Upsilon = Shiab(F_A) + * kappa_1 T,  F_A = F_B + d_B T + T^T.
+
+1. FORMULATION CHOSEN (before the run)
+   (a) algebraic operator M: exact, pointwise.
+   (b) principal symbol: exact, pointwise.
+   (c) frozen pencil P(p): EXACT for the flat-space displaced vacuum (limit L -> infinity at fixed x0,
+       c = 312); on the Einstein point it is the leading approximation when rho = L x0^2 >> 1 at
+       shells p^2 ~ x0^2, and the principal part for p^2 >> max(x0^2, 1/L). It determines exactly:
+       M on parallel (G-invariant) modes; the characteristic variety of the principal part.
+       It does NOT determine shell positions at finite rho (curvature enters through [nabla,nabla]).
+   (d) exact curved check, if feasible: G-invariant (parallel) modes V^{SO(2,3)} (operator = M exactly),
+       and the modes homogeneous under the unimodular affine group, t = f(log det g) * (Aff(4)-invariant
+       tensor): exact constant-coefficient ODE  A f' + (C + M) f = 0  on V^{so(1,3)}, A = sigma(d tau),
+       C = sum_m sigma(e^m) rho(Lambda(e_m)) (curvature-type term from the four tangent-normal
+       connection matrices). Characteristic polynomial det(s A + C + M).
+
+2. HEALTH / DIAGNOSTIC CRITERIA (FIXED NOW; will not be changed)
+   A "sector" is a subspace closed under the pencil (isotypic block of the stabiliser of p).
+   K1  generic-p kernel of the pencil is zero (the field t is gauge-fixed: eps = 1 has used up the
+       tilted gauge group; any kernel present for all p is an unexplained invariance and is reported
+       as "excess").
+   K2  all roots u = g(p,p) of the reduced characteristic polynomial are real.
+   K3  every root has the sign of the X-time direction: u > 0 (metric g_tot, e_0 timelike +).
+       u = 0 roots are reported separately.
+   K4  on each shell the residue form (d/du of the Hermitian pencil restricted to the kernel) is
+       definite, and the sign is the same on all shells of the sector.
+   K5  no Jordan chain of length >= 2 (root multiplicity > kernel dimension), EXCEPT a chain lying
+       entirely in directions annihilated by the principal symbol (constraint/multiplier pair);
+       such a chain is reported and classified, not counted as a failure by itself.
+   A sector is "healthy" iff K1-K5 all hold. The theory is healthy iff every propagating sector is.
+   Residue signs are meaningful only up to one overall sign; "both signs present" is the failure.
+   Inertias are reported for the real form u(64,64) = k + i p (k: degrees 1,2 mod 4; p: 0,3 mod 4)
+   and, where different, for gl(128,R) = k + p and for k = so(64,64) alone.
+
+3. PREDICTIONS
+ P1 [real form] Cl(8,6) = M(128,R). k := span of monomials of degree 1,2 mod 4 = so(64,64), dim 8128
+    (fixed algebra of minus Clifford conjugation; invariant form C = product of the 8 positive gammas,
+    symmetric, signature (64,64)); p := degrees 0,3 mod 4, dim 8256. T0 in k. N, N', sigma preserve
+    the k / p splitting, so the quadratic theory splits exactly into a k-sector and a p-sector;
+    gl(128,R) = k + p and u(64,64) = k + i p differ only by the overall sign of the p-sector form.
+ P2 [algebraic operators] N, N', N^T commute with O(8,6) and preserve Clifford degree mod 4, hence
+    preserve Clifford degree, hence act as SCALARS on each of the three O(14)-components
+    H_k (hook), L^{k+1}, L^{k-1} of R^14 (x) L^k. At most 13 + 14 + 14 = 41 rational eigenvalues.
+    N is G-symmetric (N^T = N). Hand values (x0 = n_E = 1):
+       N  on hook H_k :  nu_k = -24 + 4(-1)^k (7-k)        k = 1..13
+       N' on every hook: -48
+       Hess on hook H_k: h_k = -32 + (8/3)(-1)^k (7-k)  =  (8/3) * {-18,-7,-16,-9,-14,-11,-12,-13,-10,-15,-8,-17,-6}
+       on the scalar mode t = phi G_a e^a:  N = N' = Hess = 624.
+    So (I) and (II) differ already at zeroth order on every hook except k = 1.
+    Values on the form-type components: not derived by hand.
+ P3 [M] M_I = n_E x0 (Hess_1 - c). Invertible for generic c; kernel exactly when c is one of the
+    <= 41 eigenvalues of Hess_1. Scalar-mode eigenvalue n_E x0 (312 + 15/(2 rho)) never zero (L>0).
+    13 hook values c = h_k lie in [-48,-16], i.e. rho in [1/48, 15/656]: tuned couplings.
+    Zeroth-order gauge images [T0,eps] are form-type components (never hooks) and are NOT in ker M.
+ P4 [symbol] G sigma(p) antisymmetric. rank sigma(p) = 122850 for non-null p of either sign and for
+    null p (same as phase636 in (7,7): complex-equivalent); kernel beyond p (x) Cl = 90142.
+    By stabiliser type (W = p-perp, 13-dim): sigma vanishes on the pair (H_k(W) of even Clifford
+    degree k without p, its partner with p); for odd k the pair has rank 2. Hook rank 90114,
+    form-type rank 32736.
+ P5 [frozen pencil] det P(p) is a polynomial in u = g(p,p). Hook pair k odd (k=1,3,..,11):
+    exactly one shell  u_k = s * x0^2 (h_k - c)(h_{k+1} - c)/4 , multiplicity dim H_k(13) =
+    90, 2925, 14300, 19305, 7722, 715. Sign guess s = -1 for eps = +1 (phase654 found -kappa^2/4
+    at T0 = 0): i.e. hook shells have u < 0 (fail K3) for all c outside the windows between h_k and
+    h_{k+1}. Even-k hook pairs: purely algebraic (no shell). Form-type sectors L^m(W): 6x6 blocks,
+    at most 2 shells each, multiplicity C(13,m).
+    Flat-limit (c = 312) hook products (h_k-312)(h_{k+1}-312): 119040, 119168, 1073152/9, 357760/3,
+    357632/3, 1072000/9 (rigid numbers IF the hand values of P2 are right).
+ P6 [S5] generic kernel of P(p) is zero for generic c: no gauge-type invariance, no excess.
+    At tuned c in spec(Hess_1) a generic kernel appears (dimension = that of the algebraic
+    stabiliser-type concerned). No value of c makes all of it vanish.
+ P7 [residues] every non-singlet sector carries a non-trivial irreducible representation of the
+    non-compact stabiliser O(7,6) or O(8,5); an invariant form on it is indefinite (Schur +
+    non-compactness). So K4 fails in every non-singlet propagating sector: decided before running.
+    Singlet sectors (L^0(W), L^13(W)): open; guess: at least one shell each, signs not predicted.
+    Overall verdict predicted: NO healthy propagating sector except possibly singlets; theory not healthy.
+ P8 [theory II, second order] Lambda(p) = i sigma + n_E N + kappa is G-self-adjoint (N symmetric), so
+    Lambda^+ G Lambda = G Lambda^2: every shell of Lambda is a double root with a Jordan chain of
+    length 2 (dipole). Fails K5 on every shell.
+ P9 [eps = -1] Equivalent to eps = +1 on the metric -g: same formulas with L -> -L, i.e.
+    c = 312 + 15/(2 rho) > 312, u -> -u, overall sign of the action reversed. Eigenvalues of Hess_1
+    and N_1 unchanged. Hook shells then have u_g > 0 (pass K3) for every c > 312. Tuned kernels of
+    the hook type (c in [-48,-16]) do not occur for eps = -1.
+ P10 [S4a] (L^* m)^{SO(2,3)} has dimension 4 (degrees 0,5,9,14; cohomology of the compact dual).
+    dim V^{SO(2,3)}: guess between 10 and 30. The kinetic term vanishes identically on
+    phi * (parallel tensor) (no invariant vector in m): [proved by hand], x666's E9.
+ P11 [S4b] dim V^{so(1,3)}: guess ~300 (phase655 counted 80 for the 4 horizontal form legs).
+    The exact homogeneous pencil is regular for generic c; its characteristic polynomial is even in
+    s - s_0 for a shift s_0 fixed by the volume growth; roots differ from the frozen ones at
+    relative order 1/rho. No prediction for reality of the roots.
+
+4. Least sure before running: the form-type eigenvalues; signs in P5/P9; whether the 6x6 form
+   blocks have Jordan structure at generic c; feasibility of S4b within limits.

@@ -30620,3 +30620,21 @@ equation on the draft's geometry, and it replaces "nothing distinctive"
 (Phase652), which is withdrawn. Four further claims of the reviewer are
 recorded as unverified in the implementation document, including a suspected
 factor of two in Phase655.
+
+### Fluctuations: Phase666 (2026-12-10)
+
+What propagates on the Phase665 solution. The algebraic part of the
+fluctuation operator has a fully rational spectrum fixed by Clifford degree.
+In the frozen approximation there are thirty shells and the theory is not
+healthy: every non-singlet shell carries both residue signs, as expected with
+six negative directions. No hidden gauge-type invariance appears at generic
+coupling. One sector is solved exactly on the curved background, the modes
+homogeneous under the unimodular affine group, and there, for one Clifford
+sign convention and a small enough background parameter, all sixty roots are
+oscillatory with one sign per class.
+
+Every decisive sign depends on the Clifford sign convention, and the
+convention under which that sector is healthy is the one Phase665 found less
+natural. The port corrected four statements of the exploration. Not a
+prediction. Next: modes with non-zero base momentum, where the mass-shell
+quantity is not constant along the fibre.
