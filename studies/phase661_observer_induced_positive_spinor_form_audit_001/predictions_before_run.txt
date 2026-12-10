@@ -1,0 +1,99 @@
+Phase661 - predictions and health criteria written BEFORE any code of this
+phase was compiled or run (2026-12-10). Hand derivations only. Each is checked
+by the program; the report says which held. Nothing here is a statement about
+nature; every number is a property of OUR construction under listed choices.
+
+Conventions fixed in advance (Fock model of Cl(7,7) as in phases 635/645/656/660):
+e_i (square +1, index i), f_i (square -1, index 7+i), i = 0..6. Base: time e6
+(along the observer vector u), space f4,f5,f6. Fibre: e0..e5 (the six G-positive
+directions, P_u) and f0..f3 (the four G-negative directions, N_u). Inside the
+fibre: f0,f1,f2 = the directions u(.)v, f3 = the trace direction g, e0..e4 = the
+spatial symmetric traceless tensors, e5 = the traceless singlet. S+ = even Fock
+states. Pi_N = f0 f1 f2 f3, Pi_P = e0...e5, J = Pi_P Pi_N, C = e0...e6.
+Sym^2 side: g = diag(-1,1,1,1), u = (1,0,0,0).
+
+HEALTH CRITERIA (fixed now, not to be changed):
+ H1  time form K^t positive definite on the field space considered;
+ H2  every K^a of the directions considered is symmetric (real anticommuting
+     field) or Hermitian (complex field); the "defect" is the number of
+     directions failing this;
+ H3  every characteristic root of det(K^t w - K^a k_a) is real;
+ H4  base squared speeds exactly 1.
+ A field/operator is called healthy on a set of directions iff H1-H3 hold there.
+ For the one-form spinor: a time form with a negative or null direction before
+ any gauge reduction is recorded as "not healthy as it stands".
+
+PREDICTIONS
+P1  N_u = span{u(.)v, v perp u} + R g is G_lambda-negative definite and its
+    orthogonal complement P_u (= traceless tensors without time-space
+    components) positive definite for every lambda > 1/4. Both subspaces are
+    lambda-independent. Gram on N_u is diag(-2,-2,-2, 4(1-4 lambda)).
+P2  Covariance under a rational boost holds: N_{Lu} = L N_u, theta_{Lu} = L theta_u L^-1.
+P3  theta := (-1 on N_u, +1 on P_u) equals theta_u composed with the
+    u-independent trace reflection; G(h, theta_u k) has inertia (9,1) and
+    G(h, theta k) has (10,0); theta is a Cartan involution of so(6,4) (21 + 24).
+P4  The so(3)-singlets in Sym^2 form a 2-plane (g and u(.)u) of signature (1,1),
+    Gram determinant 3(1-4 lambda). The so(3)-invariant maximal negative
+    subspaces form a ONE-parameter family; the member containing g is the only
+    one whose splitting is lambda-independent. For lambda > 1 a second
+    natural-looking member exists: N' = u(.)(all covectors); for
+    1/4 < lambda <= 1 that one fails.
+P5  Boosts anticommute with theta, rotations commute; the stabiliser of theta
+    in the image of so(1,3) is exactly so(3) (3 of 6).
+P6  Among the 16 candidate forms {C, C Omega} x <gamma_t, Pi_N, Pi_P> exactly
+    one (up to sign) is definite: C gamma_t Pi_P = -identity; inertia (128,0),
+    (64,0) on S+ and on S-. All 15 others are split: (64,64) on the full space.
+P7  Invariance algebra of the definite form inside spin(1,3)+spin(6,4):
+    dimension 24 = 3 + 15 + 6 (base rotations, so(6), so(4)); base boosts and
+    the 24 non-compact fibre generators are broken.
+P8  The commutant of that 24-dimensional algebra among the 16384 Clifford
+    monomials has exactly 16 elements; 8 are symmetric. Invariant positive
+    cones: Hermitian forms on the complex full spinor 16 parameters; real
+    symmetric on the full spinor 8; Hermitian on complex S+ 4; real symmetric
+    on real S+ 2 (a + b Pi_N, a > |b|). So the positive form on real S+ is NOT
+    unique up to scale: one relative weight. A spatial-reflection-type element
+    (f4 f5 f6 f0 f1 f2) forces b = 0.
+P9  Phase660's C Gamma_t J equals +-Pi_N on S+ (hence (32,32)); the dressed
+    form is that form multiplied by Pi_N.
+P10 K^a = H+ gamma_t^-1 gamma^a for base a: K^t = 1, K^i = +-e6 f_i, all
+    symmetric, handedness-preserving, squares +1, mutually anticommuting:
+    (k.K)^2 = k^2, characteristic polynomial (w^2 - k^2)^32 on S+, squared
+    speeds exactly 1. A REAL single-handed S+ has a non-vanishing base kinetic
+    term with positive time form.
+P11 Covariance of the base operator: preserved by all 6 base generators
+    (boosts included) and the 21 compact fibre generators; broken by exactly
+    the 24 non-compact fibre generators. On the soldered branch the boost is
+    base boost + a non-compact fibre generator, hence broken.
+P12 Fibre directions: K^a is symmetric for the 4 N_u directions and
+    ANTISYMMETRIC for the 6 P_u directions. Covariant 14-dimensional symbol
+    squares to k_base^2 + k_N^2 - k_P^2. Real S+: 8 of 14 directions have a
+    first-order term (t, 3 base, 4 N_u), defect 6. Not symmetric-hyperbolic in
+    all 14 directions for any field type with the covariant operator.
+P13 One-form spinor, real S+: (a) spinor dressed, index undressed: (448,448);
+    (b) both dressed: (896,0).
+P14 Simplest dressed Rarita-Schwinger-type base operator
+    e6 gamma^[b gamma^d gamma^c]: block-symmetric (does not vanish on real S+);
+    time form on base-index components: 64 null (time index), and on the 192
+    space-index components split 128 / 64 (indefinite before gauge reduction);
+    symbol rank 192 of 256 at non-null momenta (gauge kernel 64), lower at null
+    momenta (guess 160; least certain prediction).
+P15 Under so(3)+spin(6)+spin(4) S+ = (2;4,2,1)+(2;4bar,1,2)+(2;4bar,2,1)+(2;4,1,2),
+    the first two from (L;16). S+ and S- have IDENTICAL characters under this
+    compact algebra.
+P16 Invariant bilinears on real S+ under so(3)+spin(6)+spin(4): 2 symmetric
+    (1, Pi_N), 2 antisymmetric (Pi_P, J). Both antisymmetric ones commute with
+    K^i (shift type, no gap). With the base boosts restored: 0 and 0.
+P17 Soldered reading, diagonal so(3): S+ = 4 x spin-5/2 + 8 x spin-3/2 +
+    4 x spin-1/2; invariant symmetric forms 40, antisymmetric 56.
+P18 Soldered reading, diagonal so(1,3) (no observer field at all): S+ complexified
+    = (5,2)+(3,2)+(3,4)+(1,4) + mirror images, 8 irreducibles each once;
+    0 symmetric and 8 antisymmetric invariant bilinears. C Gamma(g) (g the
+    trace direction, f3) is one: antisymmetric, squares to -1, anticommutes
+    with K^i: gap type. So on the soldered branch a single real handedness is
+    NOT protected against a mass-type bilinear.
+P19 Controls: replacing one N_u gamma by a P_u gamma in the recipe gives a
+    split form; the identity is invariant under exactly the 42 compact
+    generators of spin(7,7).
+P20 Verdict expectation: positive form exists, canonical only up to a family;
+    zero-form base propagation healthy with speed 1; fibre and one-form sectors
+    incomplete; soldered families unprotected.

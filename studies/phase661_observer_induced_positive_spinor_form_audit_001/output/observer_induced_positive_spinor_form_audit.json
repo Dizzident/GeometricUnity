@@ -1,0 +1,784 @@
+{
+  "negativePlaneByLambda": [
+    {
+      "lambda": "251/1000",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "13/50",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "1/3",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "1/2",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "1",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "2",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "7",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    },
+    {
+      "lambda": "1000",
+      "inertiaSym2": "(6,4)",
+      "inertiaOnN": "(0,4)",
+      "inertiaOnP": "(6,0)",
+      "crossTermsVanish": true,
+      "orthogonalComplementOfNEqualsP": true
+    }
+  ],
+  "boostedObserver": [
+    "65/48",
+    "13/16",
+    "1/4",
+    "1/3"
+  ],
+  "singletFamily": [
+    {
+      "lambda": "13/50",
+      "s": "0",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "13/50",
+      "s": "1/4",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "13/50",
+      "s": "1/2",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "13/50",
+      "s": "-1/2",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "13/50",
+      "s": "3/5",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "13/50",
+      "s": "-1",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "13/50",
+      "s": "1",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "13/50",
+      "s": "2",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1/2",
+      "s": "0",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1/2",
+      "s": "1/4",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1/2",
+      "s": "1/2",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1/2",
+      "s": "-1/2",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1/2",
+      "s": "3/5",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1/2",
+      "s": "-1",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1/2",
+      "s": "1",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1/2",
+      "s": "2",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1",
+      "s": "0",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1",
+      "s": "1/4",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1",
+      "s": "1/2",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1",
+      "s": "-1/2",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1",
+      "s": "3/5",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "1",
+      "s": "-1",
+      "inertiaOnNs": "(0,3,null 1)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1",
+      "s": "1",
+      "inertiaOnNs": "(0,3,null 1)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "1",
+      "s": "2",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    },
+    {
+      "lambda": "2",
+      "s": "0",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "1/4",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "1/2",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "-1/2",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "3/5",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "-1",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "1",
+      "inertiaOnNs": "(0,4)",
+      "validSplitting": true,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": true
+    },
+    {
+      "lambda": "2",
+      "s": "2",
+      "inertiaOnNs": "(1,3)",
+      "validSplitting": false,
+      "predictedBy3sSquaredLessThan4LambdaMinus1": false
+    }
+  ],
+  "candidateTimeForms": [
+    {
+      "form": "C",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "51 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 51,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C gamma_t",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(32,32)",
+      "inertiaOnSMinus": "(32,32)",
+      "invarianceAlgebra": "48 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 48,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Pi_N",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "27 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 27,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C gamma_t Pi_N",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(32,32)",
+      "inertiaOnSMinus": "(32,32)",
+      "invarianceAlgebra": "24 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 24,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Pi_P",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "27 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 27,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C gamma_t Pi_P",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(0,128)",
+      "inertiaOnSPlus": "(0,64)",
+      "inertiaOnSMinus": "(0,64)",
+      "invarianceAlgebra": "24 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 24,
+      "equalsSignedIdentity": -1
+    },
+    {
+      "form": "C Pi_N Pi_P",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "51 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 51,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C gamma_t Pi_N Pi_P",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(32,32)",
+      "inertiaOnSMinus": "(32,32)",
+      "invarianceAlgebra": "48 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 48,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "51 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 51,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega gamma_t",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(32,32)",
+      "inertiaOnSMinus": "(32,32)",
+      "invarianceAlgebra": "48 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 48,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega Pi_N",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "27 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 27,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega gamma_t Pi_N",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(32,32)",
+      "inertiaOnSMinus": "(32,32)",
+      "invarianceAlgebra": "24 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 24,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega Pi_P",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "27 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 27,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega gamma_t Pi_P",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,64)",
+      "inertiaOnSMinus": "(64,0)",
+      "invarianceAlgebra": "24 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0",
+      "invarianceDimension": 24,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega Pi_N Pi_P",
+      "type": "real antisymmetric (i times it is Hermitian)",
+      "handedness": "pairs S\u002B with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(0,0,null 64)",
+      "inertiaOnSMinus": "(0,0,null 64)",
+      "invarianceAlgebra": "51 = rot 3 \u002B boost 3 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 51,
+      "equalsSignedIdentity": 0
+    },
+    {
+      "form": "C Omega gamma_t Pi_N Pi_P",
+      "type": "real symmetric (Hermitian as it stands)",
+      "handedness": "pairs S\u002B with S\u002B and S- with S-",
+      "inertiaFull128": "(64,64)",
+      "inertiaOnSPlus": "(32,32)",
+      "inertiaOnSMinus": "(32,32)",
+      "invarianceAlgebra": "48 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 24",
+      "invarianceDimension": 48,
+      "equalsSignedIdentity": 0
+    }
+  ],
+  "baseOperatorCovariancePreservedByCategory": {
+    "baseRotation": 3,
+    "baseBoost": 3,
+    "so6": 15,
+    "so4": 6,
+    "fibreNonCompact": 0
+  },
+  "fibreHyperbolicity": [
+    {
+      "field": "real S\u002B (anticommuting), covariant operator",
+      "timeFormPositive": true,
+      "directionsWithSymmetricK": 8,
+      "defect": 6,
+      "symmetricHyperbolicOn": "t \u002B 3 base \u002B 4 N_u (8 of 14); the 6 P_u derivatives drop out"
+    },
+    {
+      "field": "complex S\u002B, covariant operator i psi^dagger K^a d_a psi",
+      "timeFormPositive": true,
+      "directionsWithHermitianK": 8,
+      "defect": 6,
+      "symmetricHyperbolicOn": "t \u002B 3 base \u002B 4 N_u; the P_u terms are anti-Hermitian (imaginary roots if kept, total derivative in the real part of the action)"
+    },
+    {
+      "field": "full spinor (real or complex), covariant operator",
+      "timeFormPositive": true,
+      "directionsWithSymmetricK": 8,
+      "defect": 6,
+      "symmetricHyperbolicOn": "same 8 of 14"
+    },
+    {
+      "field": "complex field, P_u terms multiplied by i (a further choice, not the covariant operator)",
+      "timeFormPositive": true,
+      "directionsWithHermitianK": 14,
+      "defect": 0,
+      "symmetricHyperbolicOn": "all 14: one time and 13 space-like directions, symbol square k_base^2 \u002B k_N^2 \u002B k_P^2; the relative coefficients of the N_u and P_u terms are free under the residual algebra"
+    }
+  ],
+  "oneFormTimeFormInertiaRealSPlus": {
+    "spinorDressedIndexUndressed": "(448,448)",
+    "ofWhichBaseIndex": "(64,192)",
+    "ofWhichFibreIndex": "(384,256)",
+    "spinorDressedFibreIndexDressedBaseIndexUndressed": "(704,192)",
+    "bothDressed": "(896,0)",
+    "undressedPhase660FormTimesUndressedIndex": "(448,448)"
+  },
+  "rsTypeTimeForm": {
+    "nullDirections": 64,
+    "eigenvalueOfMagnitudeTwoCount": 64,
+    "eigenvalueOfMagnitudeOneCount": 128,
+    "signsOpposite": true,
+    "sigma": 1
+  },
+  "rsTypeSymbolRanks": [
+    {
+      "momentumLowerIndex": "(1,0,0,0)",
+      "kind": "time-like",
+      "rankOf256": 192
+    },
+    {
+      "momentumLowerIndex": "(3,1,2,1)",
+      "kind": "time-like",
+      "rankOf256": 192
+    },
+    {
+      "momentumLowerIndex": "(0,1,0,0)",
+      "kind": "space-like",
+      "rankOf256": 192
+    },
+    {
+      "momentumLowerIndex": "(1,2,2,1)",
+      "kind": "space-like",
+      "rankOf256": 192
+    },
+    {
+      "momentumLowerIndex": "(1,1,0,0)",
+      "kind": "null",
+      "rankOf256": 160
+    },
+    {
+      "momentumLowerIndex": "(3,1,2,2)",
+      "kind": "null",
+      "rankOf256": 160
+    }
+  ],
+  "sPlusUnderBaseLorentzTimesCompactInternal": {
+    "(L;16) -\u003E (L;4,2,1)": 16,
+    "(L;16) -\u003E (L;4bar,1,2)": 16,
+    "(R;16bar) -\u003E (R;4,1,2)": 16,
+    "(R;16bar) -\u003E (R;4bar,2,1)": 16
+  },
+  "sPlusUnderDiagonalLorentz": {
+    "(1,4)": 1,
+    "(2,3)": 1,
+    "(2,5)": 1,
+    "(3,2)": 1,
+    "(3,4)": 1,
+    "(4,1)": 1,
+    "(4,3)": 1,
+    "(5,2)": 1
+  },
+  "phaseId": "phase661-observer-induced-positive-spinor-form-audit",
+  "terminalStatus": "observer-induced-positive-spinor-form-audit-complete-positive-form-exists-up-to-a-family-zero-form-base-propagation-healthy-unit-speed-fibre-and-one-form-sectors-incomplete-soldered-single-handedness-unprotected",
+  "checksPassed": 33,
+  "checksTotal": 33,
+  "promotedPhysicalMassClaimCount": 0,
+  "claimBoundary": "OUR construction (observer field added to the soldered branch, one handedness); exact algebra and representation theory only; no measured value, no physical unit, no comparison with observation, no prediction",
+  "verdict": {
+    "i_canonicalPositiveForm": "yes up to a family: the splitting is fixed by (g, u, lambda) only up to ONE real parameter s (two so(3)-singlets); given the splitting, the positive form on real S\u002B is fixed up to scale and ONE relative weight b. Natural member s = 0, b = 0. If only the soldered residual so(3) is demanded the cone has dimension 40.",
+    "ii_zeroFormPropagation": "healthy on the base for real S\u002B, complex S\u002B and the full spinor: K^t = 1, K^i symmetric, squared speeds exactly 1. Fibre: symmetric along N_u (4), no real first-order term along P_u (6).",
+    "iii_oneForm": "algebraic time form positive only with BOTH spinor and index dressed ((896,0)); spinor-only dressing gives (448,448). The simplest Rarita-Schwinger-type base operator is indefinite before gauge reduction (128/64/64 null of 256), gauge kernel 64, unit speed. Gauge structure and the mixed sector open; handedness tension unresolved.",
+    "iv_symmetryBroken": "the 24 non-compact internal generators; on the soldered branch therefore the local boosts (spontaneously: covariant when u transforms too). Residual: so(3)\u002Bso(6)\u002Bso(4) for the form (abstract reading, plus base boosts for the free base operator), the diagonal so(3) on the soldered branch.",
+    "v_versusPhase640": "different: the dressing is the image of u under the equivariant embedding SO(1,3)/SO(3) -\u003E SO(6,4)/(SO(6)xSO(4)), 3 components instead of 24 free ones; the singlet ambiguity adds one constant parameter s (one more scalar component if promoted to a field), and the form adds one constant b.",
+    "vi_handMadeInputs": 12,
+    "vii_open": [
+      "interactions and the back-reaction of the fermions on u",
+      "the gauge structure of the one-form spinor (which symmetry removes the 64 wrong-sign and 64 null base-index components, and the fibre-index sector)",
+      "the tension between the gauge-map handedness (equal) and the action cross-coupling handedness (opposite), and whether dressed cross terms change the phase660 assignment table",
+      "fourth-order terms recorded and not analysed in phase658",
+      "the fourteen-dimensional index densities of phase660 (meaning in this signature unresolved)",
+      "derivatives along P_u for real fields (none exists at first order)",
+      "whether anything selects s and b dynamically"
+    ],
+    "indexWithPositiveNorm": "abstract reading: yes, the phase660 net index per real field counts positive-norm states and is unchanged; no mass-type singlet with base Lorentz kept (0). Soldered reading: S\u002B and S- are indistinguishable to the residual compact algebra, and 8 Lorentz-invariant antisymmetric bilinears exist on a single real handedness (56 under the diagonal so(3)), at least one of gap type: not protected."
+  },
+  "handMadeInputs": [
+    "I1 the observer field u itself (unit time-like vector; not in the draft)",
+    "I2 the soldered branch: fibre = Sym^2 T*X, internal algebra = image of the Lorentz algebra",
+    "I3 lambda \u003E 1/4 (signature (6,4)); the splitting at s = 0 does not otherwise depend on lambda",
+    "I4 the member s = 0 of the one-parameter family of so(3)-invariant splittings (equivalently the use of the trace reflection)",
+    "I5 the relative weight b of the two Pi_N sectors in the positive form on real S\u002B (set to 0; fixed only by demanding the spatial reflection)",
+    "I6 invariance under the full compact so(6)\u002Bso(4) of theta demanded of the form, although the soldered residual algebra is only the diagonal so(3) (cone of dimension 40 otherwise)",
+    "I7 one handedness (phase660) and real versus complex field",
+    "I8 the kinetic operator K^a = H\u002B gamma_t^-1 gamma^a (gamma_t along u)",
+    "I9 treatment of fibre derivatives (dropped along P_u for real fields; factor i and free relative coefficients for complex fields)",
+    "I10 one-form index dressing: g_E on the base or not, G(., theta .) on the fibre, relative sign of base and fibre blocks",
+    "I11 the Rarita-Schwinger-type base operator as the \u0027simplest\u0027 one-form operator; no operator for the mixed sector",
+    "I12 naming and orientation conventions (L/R, 16/16bar, 4/4bar, the Fock model)"
+  ],
+  "handMadeInputCount": 12,
+  "checks": [
+    {
+      "checkId": "S1-negative-plane-symbolic-in-lambda",
+      "passed": true,
+      "detail": "g = diag(-1,1,1,1), u = (1,0,0,0). On N_u = span{u(.)e_i} \u002B R g the Gram matrices are A = diag(-2,-2,-2,4), B = diag(0,0,0,16): G_lambda = diag(-2,-2,-2,4(1-4 lambda)), negative definite exactly for lambda \u003E 1/4. The common A- and B-orthogonal complement P_u is 6-dimensional (traceless tensors with no time-space component), B vanishes on it and A has inertia (6,0): P_u is G_lambda-positive for EVERY lambda, and both subspaces are lambda-independent. [proved for all lambda from the two exact Gram matrices]"
+    },
+    {
+      "checkId": "S2-negative-plane-at-eight-rational-lambda",
+      "passed": true,
+      "detail": "at lambda = 251/1000, 13/50, 1/3, 1/2, 1, 2, 7, 1000: Sym^2 has inertia (6,4), N_u (0,4), P_u (6,0), cross terms zero, and the G_lambda-orthogonal complement of N_u is P_u. Boundary controls: lambda = 1/4 gives (6,3,null 1), lambda = 1/5 gives (7,3). [computed, exact congruence diagonalisation]"
+    },
+    {
+      "checkId": "S3-boost-covariance",
+      "passed": true,
+      "detail": "rational Lorentz transformation L (boost 3/5 in x, rotation in yz, boost 5/13 in y), u\u0027 = L u = (65/48, 13/16, 1/4, 1/3): G_lambda is invariant, N_u\u0027 built from its definition equals L N_u, P_u\u0027 = L P_u, and theta_u\u0027 L = L theta_u. [computed]"
+    },
+    {
+      "checkId": "S4-involution-factorises-phase658-control",
+      "passed": true,
+      "detail": "theta := (-1 on N_u, \u002B1 on P_u) is lambda-independent and equals theta_u composed with the trace reflection tau (h -\u003E h - (tr h / 2) g); tau is built from g alone, commutes with the Lorentz action and is a G_lambda-isometry for every lambda. Phase658 control reproduced at all eight lambda: G(h, theta_u k) has inertia (9,1); G(h, theta k) has (10,0). [computed]"
+    },
+    {
+      "checkId": "S5-cartan-involution-of-so-6-4",
+      "passed": true,
+      "detail": "the isometry algebra of G_lambda (lambda = 1/2) has dimension 45; the part commuting with theta has dimension 21 = 15 \u002B 6 (so(6)\u002Bso(4)); the part anticommuting has dimension 24: theta is a Cartan involution. [computed, exact rank]"
+    },
+    {
+      "checkId": "S6-observer-map-is-the-coset-embedding",
+      "passed": true,
+      "detail": "the image of so(1,3) in so(6,4) is 6-dimensional; the three rotations commute with theta, the three boosts ANTICOMMUTE with it (they lie entirely in the non-compact part); the stabiliser of theta in the image is exactly so(3). With S3 (theta_{Lu} = L theta_u L^-1) the map u -\u003E theta_u is the equivariant embedding of the 3-dimensional space of unit time-like vectors SO(1,3)/SO(3) into the 24-dimensional SO(6,4)/(SO(6)xSO(4)): the dressing is a function of u only (3 components instead of 24). [computed]"
+    },
+    {
+      "checkId": "S7-two-so3-singlets",
+      "passed": true,
+      "detail": "the so(3)-invariant vectors of Sym^2 form a 2-plane spanned by g and u(.)u; the commutant of so(3) in End(Sym^2) has dimension 6 = 2^2 \u002B 1 \u002B 1 (two singlets, one triplet, one quintet). On the singlet plane G_lambda has determinant 3(1 - 4 lambda) (eight lambda; a polynomial of degree at most 2, so an identity) and inertia (1,1); G(u(.)u, u(.)u) = 1 - lambda. The negative singlet line is therefore NOT unique. [computed]"
+    },
+    {
+      "checkId": "S8-one-parameter-family-of-so3-invariant-splittings",
+      "passed": true,
+      "detail": "N_s = span{u(.)e_i} \u002B R(g \u002B s w), w = 4 u(.)u \u002B g the traceless singlet: an so(3)-invariant maximal negative subspace with positive G-orthogonal complement exactly when 3 s^2 \u003C 4 lambda - 1 (32 (lambda, s) pairs, all as predicted). A maximal negative so(3)-invariant subspace must contain the triplet and one negative line of the (1,1) singlet plane, so this ONE-parameter family is all of them [proved from S7]. Requiring G-orthogonality of P does not select a member (each member has its own orthogonal complement). s = 0 (N contains g, P traceless; equivalently theta = theta_u o tau with tau u-independent) is the only member whose splitting is lambda-independent [computed at s = 0 and s = 1/4; proved: the complement of g \u002B s w in the singlet plane is spanned by 3 s g \u002B (4 lambda - 1) w]. The member s = -1 is N\u0027 = u(.)(all covectors), \u0027everything with a time index\u0027; it is a valid member exactly for lambda \u003E 1. So (g, u, lambda) supply the splitting only up to one real parameter; s = 0 is a natural member, not a forced one."
+    },
+    {
+      "checkId": "A1-clifford-relations-and-sign-bookkeeping",
+      "passed": true,
+      "detail": "14 generators of Cl(7,7) on R^128 (Fock model): squares (\u002B1)^7 (-1)^7, all distinct pairs anticommute; the seven square-(\u002B1) generators are symmetric matrices and the seven square-(-1) ones antisymmetric. Sign bookkeeping: base time e6 and the six fibre directions of P_u have square \u002B1; the three base space directions and the four fibre directions of N_u have square -1 ((1\u002B6, 3\u002B4) = (7,7)). spin(1,3)\u002Bspin(6,4) has 51 generators: 3 base rotations, 3 base boosts, 15 so(6), 6 so(4), 24 non-compact fibre. [computed]"
+    },
+    {
+      "checkId": "A2-volume-elements",
+      "passed": true,
+      "detail": "Pi_N = f0 f1 f2 f3: symmetric, square \u002B1, handedness-preserving, trace 0 on S\u002B and on S- (eigenvalues \u002B-1, 32 each). Pi_P = e0..e5: antisymmetric, square -1. J = \u002B-Pi_P Pi_N (fibre volume): antisymmetric, square -1. Base space volume f4 f5 f6: symmetric, square \u002B1. C = e0...e6 = \u002B-Pi_P gamma_t. [computed]"
+    },
+    {
+      "checkId": "B1-sixteen-candidate-time-forms",
+      "passed": true,
+      "detail": "of the 16 candidates exactly one is definite: C gamma_t Pi_P = -identity, inertia (128,0) on the full spinor, (64,0) on S\u002B and on S-, after the overall sign. The other 15 have inertia (64,64) on the full spinor. One of them, C Omega gamma_t Pi_P = \u002B-Omega, is definite on each half-spinor separately with opposite signs: on S\u002B alone it is the same form as H\u002B up to sign, and on the full spinor the relative sign and weight of the two halves is a free parameter of the cone (B3). Each candidate is a signed permutation matrix F with F F^T = 1, so its Hermitian representative is an involution and the inertia follows exactly from the trace. [computed]"
+    },
+    {
+      "checkId": "B2-invariance-algebra-of-the-positive-form",
+      "passed": true,
+      "detail": "invariance algebra of H\u002B inside spin(1,3)\u002Bspin(6,4): 24 = rot 3 \u002B boost 0 \u002B so(6) 15 \u002B so(4) 6 \u002B non-compact 0, i.e. so(3)\u002Bso(6)\u002Bso(4). The invariance algebra of a monomial form is spanned by the monomial generators that preserve it [proved: the defects M Gamma_ab are linearly independent]. Broken: the 3 base boosts and the 24 non-compact fibre generators. Both splittings used by H\u002B depend on u: gamma_t = gamma(u) (base 1|3) and Pi_P = volume of P_u (fibre 6|4). [computed]"
+    },
+    {
+      "checkId": "B3-all-invariant-forms-and-positive-cones",
+      "passed": true,
+      "detail": "of the 16384 Clifford monomials exactly 16 commute with so(3)\u002Bso(6)\u002Bso(4) (generated by gamma_t, the base space volume, Pi_P, Pi_N); the commutant is spanned by monomials [proved], and C times these are exactly the 16 candidates, so the candidate list is complete. Every invariant form is H\u002B times a commutant element. Symmetric ones: 8 of 16 on the full spinor; on S\u002B the 8 handedness-preserving ones reduce to 4 classes (1, Pi_N symmetric; Pi_P, J antisymmetric). Cones of positive invariant forms: complex full spinor 16 real parameters; real full spinor 8; complex S\u002B 4; real S\u002B 2: a \u002B b Pi_N with a \u003E |b| (Pi_N is an involution with trace 0). The positive form on a real S\u002B is therefore NOT unique up to scale: one relative weight between the two Pi_N sectors. [computed; cone dimensions proved from the commutant]"
+    },
+    {
+      "checkId": "B4-reflection-fixes-the-relative-weight",
+      "passed": true,
+      "detail": "the lift of the spatial reflection (it reverses the three base space directions and, on the soldered branch, the three directions u(.)e_i of N_u) preserves handedness, is orthogonal, anticommutes with Pi_N and commutes with Pi_P: demanding invariance under it forces b = 0, leaving H\u002B unique up to scale. Demanding it is a further choice. [computed]"
+    },
+    {
+      "checkId": "B5-singlet-family-on-spinors",
+      "passed": true,
+      "detail": "the family parameter of S8 acts on spinors through the boost e5 f3 (singlet direction of P_u with the trace direction): H_t = cosh t \u002B sinh t e5 f3 is symmetric positive definite for every t (e5 f3 is a symmetric involution, trace 0), handedness-preserving, and invariant under so(3)\u002Bso(5)\u002Bso(3) (16 generators, containing the diagonal so(3)); it is not invariant under 8 of the 21 compact fibre generators of the t = 0 member. Different t give inequivalent choices of the compact subalgebra. [computed]"
+    },
+    {
+      "checkId": "K1-phase660-controls-reproduced",
+      "passed": true,
+      "detail": "undressed forms: C Gamma_a is antisymmetric for all 14 directions; C Gamma_a J is symmetric for the 4 base directions and antisymmetric for the 10 fibre directions; the phase660 time form C Gamma_t J on S\u002B is \u002B-Pi_N, an involution with trace 0, inertia (32,32). The dressed operator is K^a = \u002B-Pi_N (C Gamma^a J) for base a: the dressing is multiplication by the volume element of the negative 4-plane, i.e. a sign flip on the Pi_N = -1 sector. [computed]"
+    },
+    {
+      "checkId": "K2-base-operator-symmetric-positive-speed-one",
+      "passed": true,
+      "detail": "K^t = H\u002B = identity (positive definite); K^i = -e6 f_i, i = 1..3: real SYMMETRIC, handedness-preserving, square \u002B1, mutually anticommuting. Hence (k.K)^2 = |k|^2 for every k [proved from the computed relations; confirmed densely on S\u002B at k = (1,2,2), (2,3,6), (0,0,5)] and k.K is traceless: det(w K^t - k_i K^i) = (w^2 - |k|^2)^32 on S\u002B, all roots real, squared speeds exactly 1, independent of u. A REAL single-handed anticommuting S\u002B has a non-vanishing base kinetic term psi^T K^a d_a psi with positive time form; health criteria H1-H4 hold on the base directions for real S\u002B, complex S\u002B and the full spinor (K is real symmetric and block-diagonal in handedness). [computed \u002B proved]"
+    },
+    {
+      "checkId": "K3-covariance-of-the-base-operator",
+      "passed": true,
+      "detail": "B^T K^a \u002B K^a B = rho(B)^a_b K^b with rho in so(1,3) holds for 27 of the 51 generators: all 3 base rotations, all 3 base BOOSTS (K^t = H\u002B is the time component of a base vector of bilinears), the 15 \u002B 6 compact fibre generators; it fails for all 24 non-compact fibre generators. With the internal bundle treated as abstract the free base operator keeps base Lorentz covariance and loses only the non-compact internal generators. On the soldered branch a boost is (base boost) \u002B (its image in so(6,4)), and that image lies entirely in the non-compact part (S6), so the boosts are broken there: the residual algebra is the diagonal so(3). The breaking is spontaneous in the sense that the operator is covariant when u is transformed too (S3). [computed; the soldered statement proved from S6 and the linear independence of the defects]"
+    },
+    {
+      "checkId": "F1-fibre-direction-symmetry-types",
+      "passed": true,
+      "detail": "K^a = H\u002B gamma_t^-1 gamma^a for fibre a: SYMMETRIC with square \u002B1 for the 4 directions of N_u (they behave as space directions); ANTISYMMETRIC with square -1 for the 6 directions of P_u (they carry the Clifford sign of the base time). All 13 non-time K^a anticommute pairwise, so the covariant symbol squares to k_base^2 \u002B k_N^2 - k_P^2 [proved; dense check on the full spinor at one integer sample gives 24]: the roots w are imaginary for momenta along P_u. With phase660\u0027s C Gamma_a J all 10 fibre directions were antisymmetric; the dressing repairs the 4 of N_u and not the 6 of P_u. [computed]"
+    },
+    {
+      "checkId": "F2-no-real-first-order-term-along-P",
+      "passed": true,
+      "detail": "every so(3)\u002Bso(6)\u002Bso(4)-covariant handedness-preserving matrix carrying a P_u vector index is (commutant element) x e6 e_j: 8 monomials, of which 0 are symmetric. On a REAL anticommuting S\u002B no first-order term with a derivative along P_u exists at all (it is a total derivative), even after reducing the symmetry to the residual compact algebra. For N_u 4 of 8 are symmetric (2 independent on S\u002B). [computed]"
+    },
+    {
+      "checkId": "F3-fourteen-dimensional-hyperbolicity",
+      "passed": true,
+      "detail": "with the covariant operator and the positive form the first-order system is symmetric-hyperbolic on 8 of the 14 directions (time, 3 base space, 4 of N_u) for real S\u002B, complex S\u002B and the full spinor alike; defect 6 (P_u). Multiplying the six P_u matrices by i makes all 14 Hermitian for a COMPLEX field, with symbol square k_base^2 \u002B k_N^2 \u002B k_P^2 (one time, 13 space-like) [proved from the computed squares and anticommutators]; that is a further choice, it is unavailable for a real field (F2), and under the residual algebra nothing fixes the relative coefficients of the base, N_u and P_u terms [inferred: so(3), so(4), so(6) act on separate index blocks]. No claim is made about what fibre dependence means."
+    },
+    {
+      "checkId": "Z1-one-form-time-form-inertia",
+      "passed": true,
+      "detail": "real one-form spinor with values in S\u002B (896 real components), algebraic time form (spinor form) x (index metric): (a) spinor part dressed, index undressed (the (7,7) metric, signs as in A1): (448,448) [base index (64,192), fibre index (384,256)]; fibre index dressed by G(., theta .), base index undressed: (704,192); (b) both dressed (base index by g_E = g \u002B 2 u u, fibre index by G(., theta .)): (896,0). The invariance algebra of (b) is again so(3)\u002Bso(6)\u002Bso(4) [proved: X (x) g \u002B H (x) Y = 0 with H, g invertible forces X = c H, and B \u002B B^T = c forces c = 0 by tracelessness]; in particular dressing the BASE index with g_E breaks the base boosts even for the abstract bundle. [computed; inertia of a diagonal sign matrix]"
+    },
+    {
+      "checkId": "Z2-dressed-rarita-schwinger-type-base-operator",
+      "passed": true,
+      "detail": "simplest dressed operator on the base-index components of a real S\u002B one-form spinor (4 x 64 = 256): zeta_b^T e6 gamma^[b gamma^d gamma^c] d_d zeta_c, base index contracted with the UNDRESSED base metric. It is block-symmetric, so it does NOT vanish on a real anticommuting S\u002B (the undressed C-based form is block-antisymmetric: phase660 control). Time form: identically zero on the 64 time-index components; on the 192 space-index components M^2 - M - 2 = 0 with trace 0, so 64 directions of one sign (|eigenvalue| 2, the gamma-trace part) and 128 of the other (|eigenvalue| 1): INDEFINITE before any gauge reduction, criterion H1 fails as it stands. Symbol: K(p)(p (x) epsilon) = 0 for all six sample momenta (64 gauge directions, zeta -\u003E zeta \u002B d epsilon); exact rank 192 of 256 at time-like and space-like samples, 160 at null samples. Covariance under the base Lorentz algebra holds because e6 intertwines it (K3), so the rank depends only on the orbit of p: the rank drops exactly on the null cone, squared speed 1 [computed at samples \u002B proved by covariance]. No canonical operator was found for the mixed base/fibre index sector; none is claimed. [computed]"
+    },
+    {
+      "checkId": "Z3-gauge-map-versus-cross-coupling-handedness",
+      "passed": true,
+      "detail": "removing the wrong-sign and null index components needs a gauge symmetry zeta -\u003E zeta \u002B d epsilon; d carries no gamma matrix, so epsilon has the SAME handedness as zeta. The draft-type action cross-coupling (nu^T C d.zeta, nu^T C Gamma Gamma d zeta) pairs OPPOSITE handedness because C exchanges the two (phase660 and its verification). So with (nu, zeta) of opposite handedness nu cannot be the partner of the gauge parameter of zeta, and with equal handedness the cross-coupling is absent: TENSION, reported squarely. The dressing does not remove it while base Lorentz covariance is kept: the base-covariant dressed intertwiners are e6 times an even fibre commutant element, still handedness-exchanging, so the same words still need opposite handedness. If only the residual compact algebra is demanded, the identity (handedness-preserving) is an intertwiner too and an equal-handedness cross term nu^T d.zeta with the dressed index metric exists; but then S\u002B and S- are isomorphic (R2) and the handedness assignment has no invariant meaning. Either way the tension is not resolved by this construction. [computed parity types and invariances; the conclusion inferred]"
+    },
+    {
+      "checkId": "R1-s-plus-under-the-compact-internal-algebra",
+      "passed": true,
+      "detail": "weights by exact projector traces over seven commuting involutions. S\u002B = (L;16) \u002B (R;16bar) (phase660 labels chi4 = \u002Bi Vol4, chi10 = \u002Bi J) restricts under so(6)\u002Bso(4) = su(4)\u002Bsu(2)\u002Bsu(2) as: (L;16) -\u003E (L;4,2,1); (L;16) -\u003E (L;4bar,1,2); (R;16bar) -\u003E (R;4,1,2); (R;16bar) -\u003E (R;4bar,2,1) (16 weights each). With the naming \u00274\u0027 := positive so(6) chirality and \u0027(2,1)\u0027 := positive so(4) chirality: (L;16) -\u003E (4,2,1) \u002B (4bar,1,2) or its relabelling; the computed fact is that inside (L;16) the so(6) and so(4) chiralities are correlated. [computed]"
+    },
+    {
+      "checkId": "R2-handedness-invisible-to-the-residual-compact-algebra",
+      "passed": true,
+      "detail": "under so(3)\u002Bso(6)\u002Bso(4) (boosts dropped) S\u002B and S- have IDENTICAL characters: each of the 64 weights occurs once in each. Both are (2;4,2,1) \u002B (2;4bar,1,2) \u002B (2;4bar,2,1) \u002B (2;4,1,2). The distinction between the two handednesses, and with it any net chirality count, is carried by the base boosts alone (L versus R); it is not visible to the residual compact algebra. [computed]"
+    },
+    {
+      "checkId": "R3-net-index-with-positive-norm",
+      "passed": true,
+      "detail": "the net count n(L;16) - n(L;16bar) = \u002B1 per real S\u002B is a statement about the module under spin(1,3)\u002Bspin(6,4); no bilinear form enters it, so the dressing cannot change it [proved]. Refined to spin(1,3)\u002Bso(6)\u002Bso(4) it is still chiral: among the L states one of (4,2,1), (4bar,2,1) occurs and not the other, likewise for (1,2) [computed]. H\u002B is the identity on S\u002B, so every counted state has positive norm [computed]. So in the abstract-bundle reading (base Lorentz kept, internal algebra reduced to its compact part) the phase660 net index per real field is a count of positive-norm states and is unchanged; the phase660 caveats (counting rule, assignment, accompanying higher-spin and 144-type content) are untouched by this study."
+    },
+    {
+      "checkId": "R4-mass-type-singlets-abstract-reading",
+      "passed": true,
+      "detail": "abstract-bundle reading. Under so(3)\u002Bso(6)\u002Bso(4) a real S\u002B carries 2 symmetric invariant bilinears (1, Pi_N: the positive cone) and 2 antisymmetric ones (Pi_P, J) (B3). For anticommuting real fields the antisymmetric ones are the candidate zeroth-order terms; both COMMUTE with every K^i, so w = \u002B-|k| \u002B- mu: a u-dependent frame-shift of the spectrum, no gap [proved from the computed relations]. With the base boosts restored none of the four is invariant: 0 symmetric and 0 antisymmetric singlets. In this reading no mass-type bilinear on a single handedness is permitted by the dressed structure. [computed]"
+    },
+    {
+      "checkId": "R5-soldered-reading-diagonal-so3",
+      "passed": true,
+      "detail": "soldered reading (internal = image of the Lorentz algebra; residual algebra = the diagonal so(3), whose Cartan element is the base rotation plus the rotation of the triplet of N_u plus the charge-(2,1) rotation of the quintet of P_u): real S\u002B = 4 x (dim 6) \u002B 8 x (dim 4) \u002B 4 x (dim 2), i.e. spins 5/2, 3/2, 1/2 with multiplicities 4, 8, 4; S- identical. Invariant bilinears: 40 symmetric (so the cone of so(3)-invariant positive forms is 40-dimensional) and 56 antisymmetric. [computed by characters; the Cartan charges derived from the 1\u002B1\u002B3\u002B5 content of S7]"
+    },
+    {
+      "checkId": "R6-soldered-reading-mass-type-singlets",
+      "passed": true,
+      "detail": "soldered reading with the FULL diagonal Lorentz algebra (no observer field needed for this statement), by formal sl2 x sl2 characters with the Cartan charges read off Sym^2 = (3,3) \u002B (1,1) [controls: the 10 decomposes as (3,3)\u002B(1,1), the 16 as (4,2)\u002B(2,4)]: complexified S\u002B = (1,4) \u002B (2,3) \u002B (2,5) \u002B (3,2) \u002B (3,4) \u002B (4,1) \u002B (4,3) \u002B (5,2), eight irreducibles, each once, all symplectic; S- identical; restriction to the diagonal so(3) reproduces R5. Hence 0 symmetric and 8 ANTISYMMETRIC Lorentz-invariant bilinears on a single real handedness. Explicit member: C Gamma(g), g the trace direction (invariant because the metric itself is an invariant vector of the fibre Sym^2): antisymmetric, handedness-preserving, square -1, invariant under all 6 base generators and the 36 fibre generators fixing g (42 in all), and it ANTICOMMUTES with every K^i, so with the positive form w^2 = |k|^2 \u002B mu^2: a gap-type term [proved from the computed relations]. A second, u-dependent one: e6 e5 (e5 the traceless singlet of P_u), also gap type. On the soldered branch a single real handedness is NOT protected against a mass-type bilinear, with or without the observer field. [characters computed; embedding charges derived by hand; explicit members computed]"
+    },
+    {
+      "checkId": "C1-compact-control",
+      "passed": true,
+      "detail": "the identity form is invariant under exactly the 42 generators of the maximal compact spin(7)\u002Bspin(7) of spin(7,7) and under none of the 49 non-compact ones; for the compact algebra spin(7) of the seven square-(\u002B1) generators alone the positive form is invariant with no dressing at all. The need for a dressing is exactly the non-compactness. [computed]"
+    },
+    {
+      "checkId": "C2-positivity-lost-with-a-wrong-splitting",
+      "passed": true,
+      "detail": "with one gamma of N_u exchanged for one of P_u (N\u0027 = f0, f1, f2, e5; P\u0027 = e0..e4, f3) the same two recipes, C gamma_t Pi_P\u0027 and (C Gamma_t J) Pi_N\u0027, give symmetric involutions of trace 0: inertia (64,64) on the full spinor and (32,32) on S\u002B. Positivity needs the 4-plane to be exactly a maximal negative subspace. [computed]"
+    },
+    {
+      "checkId": "C3-base-sector-control",
+      "passed": true,
+      "detail": "base-sector control: K^t = identity and K^i equals (up to sign) the base boost generator e6 f_i, the standard real form of the four-dimensional first-order operator with positive density and unit speed (K2). [computed]"
+    }
+  ]
+}

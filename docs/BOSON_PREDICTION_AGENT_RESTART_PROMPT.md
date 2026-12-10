@@ -82,7 +82,12 @@ indefinite fermion time form is NOT specific to one handedness; it is the
 standing positive-reference problem and affects the draft's own content
 equally. Requiring the draft-type action cross-coupling selects opposite
 handedness, i.e. net index of magnitude 3 (sum counting). See the addendum.
-NEXT FREE PHASE NUMBER: 661. Phase660 done 2026-12-10: one handedness on
+NEXT FREE PHASE NUMBER: 662. Phase661 done 2026-12-10: the observer field
+(OUR addition) supplies a positive-definite spinor time form up to two
+unfixed constants; the zero-form field then propagates healthily on the base;
+the one-form field is open and the soldered reading leaves a single handedness
+unprotected. See the journal entry "Positive spinor form: Phase661".
+Phase660 done 2026-12-10: one handedness on
 the total space gives a non-zero net family index but no rigid integer
 (counting- and assignment-dependent; covariant kinetic term forces doubling;
 unremovable net higher-spin content). See the journal entry "Single

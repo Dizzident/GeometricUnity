@@ -30501,3 +30501,21 @@ STANDING. Every line now ends at the same place: a positive reference
 structure for the non-compact internal group. With it, the conventional
 completion is consistent and the single-handedness index is well defined;
 without it, no spectrum is healthy. The draft does not supply it.
+
+### Positive spinor form: Phase661 (2026-12-10)
+
+Test of the shared obstacle. With an observer field (our addition) a
+positive-definite spinor time form exists and is unique among the sixteen
+natural candidates, but the negative four-plane behind it comes in a
+one-parameter family and a real half-spinor admits a second weight: two
+unfixed constants. With it, a real single-handed zero-form field propagates
+healthily on the base at unit speed, which Phase660 could not obtain. The cost
+is the internal non-compact symmetry; on the soldered branch that is local
+boost invariance.
+
+Two things do not close. The one-form field, on which the index of magnitude
+three depends, needs its index dressed too and its simplest operator is
+indefinite before gauge reduction, with the handedness tension unresolved. And
+the protection of the chiral families from mass-type terms holds only in the
+abstract-bundle reading; in the draft's soldered reading eight such invariants
+exist. Not promoted; no prediction.

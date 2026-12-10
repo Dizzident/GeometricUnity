@@ -124,7 +124,8 @@ back, NO new phase directory may be created outside this table.
 | 658 | Soldered observer field induced coefficient audit | DONE 2026-12-10 (our addition to the draft): minimal version gives one free parameter and two relations among three speeds; not robust to further contractions, not distinctive. |
 | 659 | Observer field symmetry-fixed action health audit | DONE 2026-12-10: NEGATIVE - the minimal action is a choice, not forced; the full dressed form is unhealthy; healthy only on one block slice. |
 | 660 | Single handedness total space family index audit | DONE 2026-12-10 (our departure from the draft): net index non-zero and odd but dependent on counting and assignment; no covariant kinetic term for a real half-spinor. |
-| 660+ | Unassigned - extend this registry before use | - |
+| 661 | Observer induced positive spinor form audit | DONE 2026-12-10 (our addition): a positive spinor time form exists up to a two-constant family; zero-form base propagation healthy; one-form sector open; soldered single handedness unprotected. |
+| 661+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
