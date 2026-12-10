@@ -53,3 +53,40 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification addendum (2026-12-10)
+
+A separate agent, forbidden to read the study source or to build or run
+anything in the repo, re-derived the claims with its own exact code
+(`independent_verification/` under the study root). No claim was refuted.
+Scope corrections, which take precedence over the text above:
+
+- "Closed" must be read as: the field CONTENT obtained by restriction is
+  non-chiral, which the draft itself states. The draft's own chirality claim is
+  effective decoupling of the two halves; this study does not address it.
+- The rank criterion quoted applies to scalar functions. It is not the
+  governing criterion for spinors. Two spinor theorems found in the literature
+  (requiring equal complex ranks) do not apply to this fibre, and no
+  non-existence theorem for spinors was found. "Ill-posed" stands; "ruled
+  out" does not.
+- The main session's suggestion that fibre-invariant fields reproduce the
+  soldered content was wrong: invariant spinors vanish identically.
+- In the covariant ("matched") localisation model the level-graded net
+  handedness is plus or minus one for every slope ratio, and the kernel is
+  one-dimensional for irrational ratios. The study stated this but
+  underweighted it.
+- The draft does name a reduction to a maximal compact subgroup (section
+  11.4), without a mechanism.
+
+New finding (verifier; partly proved). The fibre alone has explicit
+orientation-reversing isometries. The total fourteen-dimensional space carries
+a canonical orientation, and every diffeomorphism lifted from the base,
+parity included, preserves the fourteen-dimensional handedness; no symmetry
+exchanging the two half-spinor bundles was found (isometries not preserving
+the fibration: undetermined). So the mirror half comes from the draft's choice
+of full spinors, not from the geometry. A single complex half-spinor is
+four-dimensionally chiral by standard representation rules (not
+machine-checked). Using one is a departure from the draft.
+
+Not checked: the full isometry group of the total space, the (6,4) flat model,
+two original papers behind the rank criterion.

@@ -30449,3 +30449,22 @@ STANDING. The observer-field thread yields relations only by choice, in a
 construction added by us, with generic content. It is not a prediction of the
 draft's theory and is not promoted. With this the constructive attempts are
 exhausted as well as the audits: no valid prediction exists.
+
+### Independent verification of Phase657 and Phase659 (2026-12-10)
+
+Both studies reproduce under independent re-derivation; both verdicts, as
+summarised by the main session, were too strong.
+
+Phase657. "The last route is closed" is withdrawn in that form. What is shown
+is that restriction gives non-chiral content, as the draft itself says; the
+draft's decoupling claim is not addressed, and the quoted rank criterion does
+not govern spinors. New: the total space is canonically oriented and no
+symmetry exchanging its two half-spinor bundles was found, so the mirror half
+is the draft's choice of full spinors, not a consequence of the geometry.
+
+Phase659. "The full form is unhealthy" holds for the action as the study wrote
+it. With torsion-squared terms admitted, healthy points with a positive
+rotation block exist on a grid. "Exhausted" in the previous entry is therefore
+also too strong: the open questions are (a) a single-handedness spinor on the
+total space, and (b) the observer-field action with the complete set of
+two-derivative terms. Neither is a prediction, and both are our constructions.
