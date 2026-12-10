@@ -1,0 +1,993 @@
+{
+  "phaseId": "phase663-charged-vector-spinor-consistency-audit",
+  "terminalStatus": "charged-vector-spinor-consistency-audit-complete-massless-option-excluded-within-content-massive-option-needs-self-conjugate-16-and-eats-one-16-equivalent-construction-conditionally-viable-only",
+  "scope": "OUR single-handedness construction with the added positive structure, abstract-bundle reading. Not the author\u0027s theory. No prediction. No comparison with observation.",
+  "checks": [
+    {
+      "checkId": "A1-gamma-algebra-chirality-and-charge-conjugation",
+      "passed": true,
+      "detail": "Clifford relations (\u002B,-,-,-): True; gamma5 squares to 1 and anticommutes: True; C gamma^mu = -(gamma^mu)^T C: True; C antisymmetric: True; right-handed components: [2,3]"
+    },
+    {
+      "checkId": "A2-three-gamma-word-is-dual-vector-word",
+      "passed": true,
+      "detail": "gamma^(mu nu rho) = c eps^(mu nu rho sigma) gamma_sigma gamma5 holds for all 64 index triples with c = 1i (eps^0123 = \u002B1, gamma5 = i g0 g1 g2 g3)"
+    },
+    {
+      "checkId": "A3-minimal-coupling-variation-equals-field-strength-word",
+      "passed": true,
+      "detail": "operator model, 4 random anti-Hermitian quadruples M_mu (3x3 Gaussian rationals): kernel k*gamma0 gamma^(mu nu rho) M_nu is Hermitian with k = 1i; K (M eps) = (1/2) gamma0 gamma^(mu nu rho) [M_nu, M_rho] eps = c gamma0 Ft^(mu sigma) gamma_sigma gamma5 eps exactly, c = 1i; non-zero in every trial; rank of the 48x12 matrix in trial 0: 12"
+    },
+    {
+      "checkId": "A4-controls-variation-vanishes-for-commuting-derivatives",
+      "passed": true,
+      "detail": "A = 0 (M_mu = i p_mu): variation zero: True; uncharged field (T = 0, three independent momenta, M_mu diagonal): variation zero with non-zero kernel: True"
+    },
+    {
+      "checkId": "A5-explicit-su2-doublet-constant-potential",
+      "passed": true,
+      "detail": "D_mu = i p_mu \u002B A^a_mu T_a on a doublet (T_a = -i sigma_a/2, random rational A, p): F^a_(mu nu) = eps_abc A^b_mu A^c_nu and the variation equals c gamma0 Ft^(a mu sigma) gamma_sigma gamma5 T_a, non-zero"
+    },
+    {
+      "checkId": "A6-obstruction-has-full-rank-on-weyl-parameters",
+      "passed": true,
+      "detail": "psi-bar_mu Ft^(mu sigma) gamma_sigma eps between a right-handed vector-spinor and a right-handed parameter: rank [2,2,2] of 2 for three random rational CONSTANT F (no parameter escapes); blocks mixing the two handednesses vanish: True. A constant F solves the free gauge-field equation, so the obstruction is not proportional to that equation."
+    },
+    {
+      "checkId": "A7-obstruction-nonzero-on-free-solutions",
+      "passed": true,
+      "detail": "null momentum (5,3,4,0): solution space of the free right-handed equation has dimension 3 (2 pure gauge \u002B 1 helicity state), pure gauge inside it: True; the obstruction form restricted to solutions has rank 2, on the pure-gauge part alone rank 2. It does not vanish on free solutions; with 3 solutions against 2 parameters this test CANNOT isolate the helicity state, so it says nothing about amplitudes (that statement is taken from the literature)."
+    },
+    {
+      "checkId": "A8-control-vector-like-multiplet-lowest-order-pauli-condition-solvable",
+      "passed": true,
+      "detail": "Dirac (vector-like) vector-spinor, six Pauli-type words [F^(mu nu); gamma5 Ft^(mu nu); eta^(mu nu) F-slash; gamma^mu F-slash gamma^nu; gamma^mu F^(nu rho) gamma_rho; F^(mu rho) gamma_rho gamma^nu], shift delta psi_nu = gamma_nu eps: \u0027shift variation of the words = minus the obstruction\u0027 for all F has rank 2, augmented rank 2: solvable; one solution (0, 1i, 0, 0, 0, 0). Only this single condition is tested."
+    },
+    {
+      "checkId": "A9-weyl-vector-spinor-dirac-type-pauli-words-vanish-identically",
+      "passed": true,
+      "detail": "between two right-handed fields all six words vanish (P_R gamma0 X P_R = 0): True; so do their shift variations: True; system rank 0, augmented rank 1: NOT solvable. Any Pauli-type word on one Weyl field must be of Majorana type and needs an internal invariant (section B)."
+    },
+    {
+      "checkId": "A10-mass-type-lorentz-bilinears-require-symmetric-internal-matrix",
+      "passed": true,
+      "detail": "right-handed vector-spinor (8 components): psi^T C gamma_(mu nu) psi and psi^T C psi (index contracted) are invariant (vector-generator sign 1); explicit null space of the invariance equations: 2 invariants, antisymmetric part of dimension 2, symmetric part 0. Fields anticommute, so the internal mass matrix must be SYMMETRIC."
+    },
+    {
+      "checkId": "B1-oscillator-model-of-the-16",
+      "passed": true,
+      "detail": "ten generators satisfy the Clifford relations: True; J_(2k,2k\u002B1) = i s_k on the 16: True; 16 weights (\u002B-1/2)^5 with an even number of minus signs: True"
+    },
+    {
+      "checkId": "B2-subalgebra-dimensions-generator-spans-and-weyl-groups",
+      "passed": true,
+      "detail": "so(10) label (complexified spin(6,4)): dim 45, generator span 45, |W| 1920; so(6)\u002Bso(4) = su(4)\u002Bsu(2)\u002Bsu(2) (compact residual): dim 21, generator span 21, |W| 96; su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L): dim 15, generator span 15, |W| 24; su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L): dim 13, generator span 13, |W| 12; su(3)\u002Bsu(2)_A\u002Bu(1)_Y (hypercharge-type): dim 12, generator span 12, |W| 12; su(3)\u002Bu(1)_Q (colour-and-charge): dim 9, generator span 9, |W| 6; so(6)\u002Bso(3) = su(4)\u002Bsu(2)_diag (stabiliser of a fibre vector in the so(4) block): dim 18, generator span 18, |W| 48; so(5)\u002Bso(4) = sp(4)\u002Bsu(2)\u002Bsu(2) (stabiliser of a fibre vector in the so(6) block): dim 16, generator span 16, |W| 32"
+    },
+    {
+      "checkId": "B3-invariant-counts-agree-by-two-methods",
+      "passed": true,
+      "detail": "explicit null space of the invariance equations on the 16 vs Weyl-formula singlet counts (symmetric, antisymmetric, sesquilinear) agree for all 8 subalgebras: so(10): sym 0, antisym 0, sesq 1; so(6)\u002Bso(4): sym 0, antisym 0, sesq 2; su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L): sym 0, antisym 0, sesq 4; su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L): sym 0, antisym 0, sesq 6; su(3)\u002Bsu(2)_A\u002Bu(1)_Y: sym 1, antisym 0, sesq 6; su(3)\u002Bu(1)_Q: sym 6, antisym 4, sesq 10; so(6)\u002Bso(3): sym 1, antisym 1, sesq 2; so(5)\u002Bso(4): sym 2, antisym 0, sesq 2"
+    },
+    {
+      "checkId": "B4-maximal-mass-rank-exact-exhibited-matrix-attains-cartan-bound",
+      "passed": true,
+      "detail": "generic rank of the symmetric invariants equals the Cartan upper bound in every row: so(10): 0; so(6)\u002Bso(4): 0; su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L): 0; su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L): 0; su(3)\u002Bsu(2)_A\u002Bu(1)_Y: 1; su(3)\u002Bu(1)_Q: 16; so(6)\u002Bso(3): 16; so(5)\u002Bso(4): 16"
+    },
+    {
+      "checkId": "B5-no-mass-at-label-residual-and-left-right-levels",
+      "passed": true,
+      "detail": "maximal rank 0 at: label, residual, su(3)\u002Bsu(2)\u002Bsu(2)\u002Bu(1), su(3)\u002Bsu(2)\u002Bu(1)\u002Bu(1)"
+    },
+    {
+      "checkId": "B6-hypercharge-type-level-gaps-one-component-colour-and-charge-level-gaps-all",
+      "passed": true,
+      "detail": "hypercharge-type: sym 1, antisym 0, rank 1 (15 components stay massless and charged); colour-and-charge: sym 6, antisym 4, rank 16"
+    },
+    {
+      "checkId": "B7-full-rank-already-at-fibre-vector-stabilisers",
+      "passed": true,
+      "detail": "so(6)\u002Bso(3): sym 1, antisym 1, rank 16; so(5)\u002Bso(4): sym 2, antisym 0, rank 16. Full rank does NOT require breaking to the colour-and-charge subalgebra: a non-null fibre vector (10-type order parameter) suffices."
+    },
+    {
+      "checkId": "B8-16-self-conjugate-exactly-where-rank-is-16",
+      "passed": true,
+      "detail": "restricted weight multisets of 16 and 16bar coincide exactly in the rows with maximal rank 16: su(3)\u002Bu(1)_Q, so(6)\u002Bso(3), so(5)\u002Bso(4)"
+    },
+    {
+      "checkId": "B9-colour-and-charge-content-is-conjugate-pairs",
+      "passed": true,
+      "detail": "1 x [dim 3, (t1,t2,t3,Q) = (2/3,-1/3,-1/3,-1/3)] with conjugate multiplicity 1; 1 x [dim 1, (t1,t2,t3,Q) = (0,0,0,-1)] with conjugate multiplicity 1; 1 x [dim 1, (t1,t2,t3,Q) = (0,0,0,1)] with conjugate multiplicity 1; 1 x [dim 3, (t1,t2,t3,Q) = (1/3,1/3,-2/3,1/3)] with conjugate multiplicity 1; 2 x [dim 1, (t1,t2,t3,Q) = (0,0,0,0)] with conjugate multiplicity 2; 1 x [dim 3, (t1,t2,t3,Q) = (1/3,1/3,-2/3,-2/3)] with conjugate multiplicity 1; 1 x [dim 3, (t1,t2,t3,Q) = (2/3,-1/3,-1/3,2/3)] with conjugate multiplicity 1"
+    },
+    {
+      "checkId": "B10-goldstone-fermion-of-right-type-exists-exactly-for-gappable-components",
+      "passed": true,
+      "detail": "per subalgebra, sum over irreps of dim * min(multiplicity, conjugate multiplicity in one 16-type spin-1/2 field) equals the maximal mass rank: so(10): 0; so(6)\u002Bso(4): 0; su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L): 0; su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L): 0; su(3)\u002Bsu(2)_A\u002Bu(1)_Y: 1; su(3)\u002Bu(1)_Q: 16; so(6)\u002Bso(3): 16; so(5)\u002Bso(4): 16"
+    },
+    {
+      "checkId": "B11-order-g-routes-closed-at-label-and-residual-level",
+      "passed": true,
+      "detail": "Majorana-type Pauli invariants (16 x 16 x adjoint): label 0, residual 0; shift invariants (16 x 16): 0, 0; compensating gauge-field variation (16bar x 16 x adjoint): label 1, residual 4 (predicted 3: refuted; it exists, but its variation of the gauge-field term is proportional to D_mu F^(mu nu), which vanishes for constant F where the obstruction does not: see A6)"
+    },
+    {
+      "checkId": "B12-no-adjoint-type-and-no-parameter-type-spin-half-field-at-label-and-residual-level",
+      "passed": true,
+      "detail": "copies of the adjoint in the spin-1/2 content {16, 10 x 16bar}: label 0, residual 0; left-handed fields in the conjugate of the parameter type: none at either level. At the colour-and-charge level: adjoint-type pieces 12 (recorded)."
+    },
+    {
+      "checkId": "B13-control-content-reproduces-phase662",
+      "passed": true,
+      "detail": "10 x 16bar contains the 16 exactly 1 time(s) under the label algebra; under the residual algebra the 16 is two 8-dimensional classes, each contained 2,2 times in 10 x 16bar (so 3 spin-1/2 Weyl fields per class with nu); 10 x 16bar has 6 distinct irreducible types, dimensions [2x8,1x40,1x40,2x8,1x24,1x24]"
+    },
+    {
+      "checkId": "C1-counting-sixteen-generators-need-helicity-four",
+      "passed": true,
+      "detail": "parameter: 16 complex Weyl spinors = 64 real components; span N/2 = 8; minimal maximal helicity 4 \u003E 2; N \u003C= 8 is the bound for maximal helicity 2, with exactly 8 helicity-3/2 states there; ours: 16. [theorem recalled; arithmetic computed]"
+    },
+    {
+      "checkId": "C2-truncation-to-one-residual-class-does-not-match-the-eight-generator-multiplet",
+      "passed": true,
+      "detail": "eight generators need 28 helicity-1, 56 helicity-1/2, 70 helicity-0 states; ours: 21 compact gauge fields, 176 spin-1/2 Weyl components; and the second class of 8 vector-spinor components cannot be dropped"
+    },
+    {
+      "checkId": "D1-vector-like-16-plus-16bar-admits-invariant-full-rank-mass-pairing",
+      "passed": true,
+      "detail": "right-handed vector-spinor in 16 \u002B 16bar: symmetric invariants 1 (label), 2 (residual), both methods; maximal rank 32 with the internal algebra unbroken (a Dirac-type mass). Also the vector-like control of the task."
+    }
+  ],
+  "checksPassed": 26,
+  "checksTotal": 26,
+  "tables": {
+    "massRankBySubalgebra": [
+      {
+        "subalgebra": "so(10) label (complexified spin(6,4))",
+        "reading": "label",
+        "dimension": 45,
+        "rank": 5,
+        "symmetricInvariantsExplicit": 0,
+        "symmetricInvariantsCharacter": 0,
+        "antisymmetricInvariantsExplicit": 0,
+        "antisymmetricInvariantsCharacter": 0,
+        "commutantDimensionExplicit": 1,
+        "sesquilinearInvariantsCharacter": 1,
+        "maximalRankOfSymmetricInvariantMassMatrix": 0,
+        "cartanUpperBound": 0,
+        "irrepBound": 0,
+        "sixteenEquivalentToConjugate": false,
+        "componentsGappable": 0,
+        "componentsLeftMasslessAndCharged": 16,
+        "irreducibleContentOf16": [
+          "1 x dim 16 hw (1/2,1/2,1/2,1/2,1/2)"
+        ]
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(4) = su(4)\u002Bsu(2)\u002Bsu(2) (compact residual)",
+        "reading": "residual",
+        "dimension": 21,
+        "rank": 5,
+        "symmetricInvariantsExplicit": 0,
+        "symmetricInvariantsCharacter": 0,
+        "antisymmetricInvariantsExplicit": 0,
+        "antisymmetricInvariantsCharacter": 0,
+        "commutantDimensionExplicit": 2,
+        "sesquilinearInvariantsCharacter": 2,
+        "maximalRankOfSymmetricInvariantMassMatrix": 0,
+        "cartanUpperBound": 0,
+        "irrepBound": 0,
+        "sixteenEquivalentToConjugate": false,
+        "componentsGappable": 0,
+        "componentsLeftMasslessAndCharged": 16,
+        "irreducibleContentOf16": [
+          "1 x dim 8 hw (1/2,1/2,-1/2,1/2,-1/2)",
+          "1 x dim 8 hw (1/2,1/2,1/2,1/2,1/2)"
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L)",
+        "reading": "chain",
+        "dimension": 15,
+        "rank": 5,
+        "symmetricInvariantsExplicit": 0,
+        "symmetricInvariantsCharacter": 0,
+        "antisymmetricInvariantsExplicit": 0,
+        "antisymmetricInvariantsCharacter": 0,
+        "commutantDimensionExplicit": 4,
+        "sesquilinearInvariantsCharacter": 4,
+        "maximalRankOfSymmetricInvariantMassMatrix": 0,
+        "cartanUpperBound": 0,
+        "irrepBound": 0,
+        "sixteenEquivalentToConjugate": false,
+        "componentsGappable": 0,
+        "componentsLeftMasslessAndCharged": 16,
+        "irreducibleContentOf16": [
+          "1 x dim 2 hw (-1/2,-1/2,-1/2,1/2,-1/2)",
+          "1 x dim 6 hw (1/2,1/2,-1/2,1/2,-1/2)",
+          "1 x dim 6 hw (1/2,-1/2,-1/2,1/2,1/2)",
+          "1 x dim 2 hw (1/2,1/2,1/2,1/2,1/2)"
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L)",
+        "reading": "chain",
+        "dimension": 13,
+        "rank": 5,
+        "symmetricInvariantsExplicit": 0,
+        "symmetricInvariantsCharacter": 0,
+        "antisymmetricInvariantsExplicit": 0,
+        "antisymmetricInvariantsCharacter": 0,
+        "commutantDimensionExplicit": 6,
+        "sesquilinearInvariantsCharacter": 6,
+        "maximalRankOfSymmetricInvariantMassMatrix": 0,
+        "cartanUpperBound": 0,
+        "irrepBound": 0,
+        "sixteenEquivalentToConjugate": false,
+        "componentsGappable": 0,
+        "componentsLeftMasslessAndCharged": 16,
+        "irreducibleContentOf16": [
+          "1 x dim 1 hw (-1/2,-1/2,-1/2,1/2,-1/2)",
+          "1 x dim 3 hw (1/2,1/2,-1/2,1/2,-1/2)",
+          "1 x dim 1 hw (-1/2,-1/2,-1/2,-1/2,1/2)",
+          "1 x dim 3 hw (1/2,1/2,-1/2,-1/2,1/2)",
+          "1 x dim 6 hw (1/2,-1/2,-1/2,1/2,1/2)",
+          "1 x dim 2 hw (1/2,1/2,1/2,1/2,1/2)"
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bu(1)_Y (hypercharge-type)",
+        "reading": "chain",
+        "dimension": 12,
+        "rank": 4,
+        "symmetricInvariantsExplicit": 1,
+        "symmetricInvariantsCharacter": 1,
+        "antisymmetricInvariantsExplicit": 0,
+        "antisymmetricInvariantsCharacter": 0,
+        "commutantDimensionExplicit": 6,
+        "sesquilinearInvariantsCharacter": 6,
+        "maximalRankOfSymmetricInvariantMassMatrix": 1,
+        "cartanUpperBound": 1,
+        "irrepBound": 1,
+        "sixteenEquivalentToConjugate": false,
+        "componentsGappable": 1,
+        "componentsLeftMasslessAndCharged": 15,
+        "irreducibleContentOf16": [
+          "1 x dim 1 hw (0,0,0,0,1)",
+          "1 x dim 3 hw (1/3,1/3,-2/3,0,1/3)",
+          "1 x dim 1 hw (0,0,0,0,0)",
+          "1 x dim 3 hw (1/3,1/3,-2/3,0,-2/3)",
+          "1 x dim 6 hw (2/3,-1/3,-1/3,1/2,1/6)",
+          "1 x dim 2 hw (0,0,0,1/2,-1/2)"
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bu(1)_Q (colour-and-charge)",
+        "reading": "chain",
+        "dimension": 9,
+        "rank": 3,
+        "symmetricInvariantsExplicit": 6,
+        "symmetricInvariantsCharacter": 6,
+        "antisymmetricInvariantsExplicit": 4,
+        "antisymmetricInvariantsCharacter": 4,
+        "commutantDimensionExplicit": 10,
+        "sesquilinearInvariantsCharacter": 10,
+        "maximalRankOfSymmetricInvariantMassMatrix": 16,
+        "cartanUpperBound": 16,
+        "irrepBound": 16,
+        "sixteenEquivalentToConjugate": true,
+        "componentsGappable": 16,
+        "componentsLeftMasslessAndCharged": 0,
+        "irreducibleContentOf16": [
+          "1 x dim 3 hw (2/3,-1/3,-1/3,-1/3)",
+          "1 x dim 1 hw (0,0,0,-1)",
+          "1 x dim 1 hw (0,0,0,1)",
+          "1 x dim 3 hw (1/3,1/3,-2/3,1/3)",
+          "2 x dim 1 hw (0,0,0,0)",
+          "1 x dim 3 hw (1/3,1/3,-2/3,-2/3)",
+          "1 x dim 3 hw (2/3,-1/3,-1/3,2/3)"
+        ]
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(3) = su(4)\u002Bsu(2)_diag (stabiliser of a fibre vector in the so(4) block)",
+        "reading": "vector stabiliser",
+        "dimension": 18,
+        "rank": 4,
+        "symmetricInvariantsExplicit": 1,
+        "symmetricInvariantsCharacter": 1,
+        "antisymmetricInvariantsExplicit": 1,
+        "antisymmetricInvariantsCharacter": 1,
+        "commutantDimensionExplicit": 2,
+        "sesquilinearInvariantsCharacter": 2,
+        "maximalRankOfSymmetricInvariantMassMatrix": 16,
+        "cartanUpperBound": 16,
+        "irrepBound": 16,
+        "sixteenEquivalentToConjugate": true,
+        "componentsGappable": 16,
+        "componentsLeftMasslessAndCharged": 0,
+        "irreducibleContentOf16": [
+          "1 x dim 8 hw (1/2,1/2,-1/2,1/2)",
+          "1 x dim 8 hw (1/2,1/2,1/2,1/2)"
+        ]
+      },
+      {
+        "subalgebra": "so(5)\u002Bso(4) = sp(4)\u002Bsu(2)\u002Bsu(2) (stabiliser of a fibre vector in the so(6) block)",
+        "reading": "vector stabiliser",
+        "dimension": 16,
+        "rank": 4,
+        "symmetricInvariantsExplicit": 2,
+        "symmetricInvariantsCharacter": 2,
+        "antisymmetricInvariantsExplicit": 0,
+        "antisymmetricInvariantsCharacter": 0,
+        "commutantDimensionExplicit": 2,
+        "sesquilinearInvariantsCharacter": 2,
+        "maximalRankOfSymmetricInvariantMassMatrix": 16,
+        "cartanUpperBound": 16,
+        "irrepBound": 16,
+        "sixteenEquivalentToConjugate": true,
+        "componentsGappable": 16,
+        "componentsLeftMasslessAndCharged": 0,
+        "irreducibleContentOf16": [
+          "1 x dim 8 hw (1/2,1/2,1/2,-1/2)",
+          "1 x dim 8 hw (1/2,1/2,1/2,1/2)"
+        ]
+      }
+    ],
+    "orderGCancellationRoutesBySubalgebra": [
+      {
+        "subalgebra": "so(10) label (complexified spin(6,4))",
+        "majoranaTypePauliInvariants_16x16xAdj": 0,
+        "shiftInvariants_16x16": 0,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 1,
+        "adjointTypePiecesIn16TypeSpinHalf": 0,
+        "adjointTypePiecesInFibreIndexField": 0,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 0,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 0
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(4) = su(4)\u002Bsu(2)\u002Bsu(2) (compact residual)",
+        "majoranaTypePauliInvariants_16x16xAdj": 0,
+        "shiftInvariants_16x16": 0,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 4,
+        "adjointTypePiecesIn16TypeSpinHalf": 0,
+        "adjointTypePiecesInFibreIndexField": 0,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 0,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 0
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L)",
+        "majoranaTypePauliInvariants_16x16xAdj": 0,
+        "shiftInvariants_16x16": 0,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 10,
+        "adjointTypePiecesIn16TypeSpinHalf": 0,
+        "adjointTypePiecesInFibreIndexField": 0,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 0,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 0
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L)",
+        "majoranaTypePauliInvariants_16x16xAdj": 0,
+        "shiftInvariants_16x16": 0,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 17,
+        "adjointTypePiecesIn16TypeSpinHalf": 0,
+        "adjointTypePiecesInFibreIndexField": 0,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 0,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 0
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bu(1)_Y (hypercharge-type)",
+        "majoranaTypePauliInvariants_16x16xAdj": 1,
+        "shiftInvariants_16x16": 1,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 11,
+        "adjointTypePiecesIn16TypeSpinHalf": 1,
+        "adjointTypePiecesInFibreIndexField": 4,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 1,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 4
+      },
+      {
+        "subalgebra": "su(3)\u002Bu(1)_Q (colour-and-charge)",
+        "majoranaTypePauliInvariants_16x16xAdj": 14,
+        "shiftInvariants_16x16": 10,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 14,
+        "adjointTypePiecesIn16TypeSpinHalf": 2,
+        "adjointTypePiecesInFibreIndexField": 10,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 10,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 48
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(3) = su(4)\u002Bsu(2)_diag (stabiliser of a fibre vector in the so(4) block)",
+        "majoranaTypePauliInvariants_16x16xAdj": 4,
+        "shiftInvariants_16x16": 2,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 4,
+        "adjointTypePiecesIn16TypeSpinHalf": 0,
+        "adjointTypePiecesInFibreIndexField": 0,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 2,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 6
+      },
+      {
+        "subalgebra": "so(5)\u002Bso(4) = sp(4)\u002Bsu(2)\u002Bsu(2) (stabiliser of a fibre vector in the so(6) block)",
+        "majoranaTypePauliInvariants_16x16xAdj": 4,
+        "shiftInvariants_16x16": 2,
+        "compensatingGaugeFieldVariationInvariants_16barx16xAdj": 4,
+        "adjointTypePiecesIn16TypeSpinHalf": 0,
+        "adjointTypePiecesInFibreIndexField": 0,
+        "parameterTypeSpinHalfIn16TypeField_HomCount": 2,
+        "parameterTypeSpinHalfInFibreIndexField_HomCount": 6
+      }
+    ],
+    "goldstoneAvailabilityBySubalgebra": [
+      {
+        "subalgebra": "so(10) label (complexified spin(6,4))",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 0,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,1/2,1/2)",
+            "dimension": 16,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          }
+        ]
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(4) = su(4)\u002Bsu(2)\u002Bsu(2) (compact residual)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 0,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,-1/2,1/2,-1/2)",
+            "dimension": 8,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,1/2,1/2)",
+            "dimension": 8,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          }
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bsu(2)_B\u002Bu(1)_(B-L)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 0,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(-1/2,-1/2,-1/2,1/2,-1/2)",
+            "dimension": 2,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,-1/2,1/2,-1/2)",
+            "dimension": 6,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,-1/2,-1/2,1/2,1/2)",
+            "dimension": 6,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,1/2,1/2)",
+            "dimension": 2,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          }
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bu(1)_T3B\u002Bu(1)_(B-L)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 0,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(-1/2,-1/2,-1/2,1/2,-1/2)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,-1/2,1/2,-1/2)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(-1/2,-1/2,-1/2,-1/2,1/2)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,-1/2,-1/2,1/2)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,-1/2,-1/2,1/2,1/2)",
+            "dimension": 6,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,1/2,1/2)",
+            "dimension": 2,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          }
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bsu(2)_A\u002Bu(1)_Y (hypercharge-type)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 1,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(0,0,0,0,1)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/3,1/3,-2/3,0,1/3)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 1
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(0,0,0,0,0)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 2
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/3,1/3,-2/3,0,-2/3)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(2/3,-1/3,-1/3,1/2,1/6)",
+            "dimension": 6,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 0
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(0,0,0,1/2,-1/2)",
+            "dimension": 2,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 0,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 1
+          }
+        ]
+      },
+      {
+        "subalgebra": "su(3)\u002Bu(1)_Q (colour-and-charge)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 16,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(2/3,-1/3,-1/3,-1/3)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 6
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(0,0,0,-1)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 5
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(0,0,0,1)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 5
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/3,1/3,-2/3,1/3)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 6
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(0,0,0,0)",
+            "dimension": 1,
+            "multiplicityInVectorSpinor16": 2,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 2,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 8
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/3,1/3,-2/3,-2/3)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 5
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(2/3,-1/3,-1/3,2/3)",
+            "dimension": 3,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 5
+          }
+        ]
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(3) = su(4)\u002Bsu(2)_diag (stabiliser of a fibre vector in the so(4) block)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 16,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,-1/2,1/2)",
+            "dimension": 8,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 3
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,1/2)",
+            "dimension": 8,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 3
+          }
+        ]
+      },
+      {
+        "subalgebra": "so(5)\u002Bso(4) = sp(4)\u002Bsu(2)\u002Bsu(2) (stabiliser of a fibre vector in the so(6) block)",
+        "componentsWithGoldstoneOfRightTypeInOne16TypeField": 16,
+        "perIrrep": [
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,-1/2)",
+            "dimension": 8,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 3
+          },
+          {
+            "vectorSpinorIrrepHighestWeight": "(1/2,1/2,1/2,1/2)",
+            "dimension": 8,
+            "multiplicityInVectorSpinor16": 1,
+            "conjugateIrrepMultiplicityInOne16TypeSpinHalfField": 1,
+            "conjugateIrrepMultiplicityInFibreIndexField10x16bar": 3
+          }
+        ]
+      }
+    ],
+    "colourAndChargeLevelSpinHalfMultiplicities": [
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(2/3,-1/3,-1/3,-1/3)",
+        "dimension": 3,
+        "leftHandedWeylFieldsBefore_nu": 1,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 6,
+        "totalBefore": 7,
+        "eatenByVectorSpinor": 1,
+        "totalAfter": 6
+      },
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(0,0,0,-1)",
+        "dimension": 1,
+        "leftHandedWeylFieldsBefore_nu": 1,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 5,
+        "totalBefore": 6,
+        "eatenByVectorSpinor": 1,
+        "totalAfter": 5
+      },
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(0,0,0,1)",
+        "dimension": 1,
+        "leftHandedWeylFieldsBefore_nu": 1,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 5,
+        "totalBefore": 6,
+        "eatenByVectorSpinor": 1,
+        "totalAfter": 5
+      },
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(1/3,1/3,-2/3,1/3)",
+        "dimension": 3,
+        "leftHandedWeylFieldsBefore_nu": 1,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 6,
+        "totalBefore": 7,
+        "eatenByVectorSpinor": 1,
+        "totalAfter": 6
+      },
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(0,0,0,0)",
+        "dimension": 1,
+        "leftHandedWeylFieldsBefore_nu": 2,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 8,
+        "totalBefore": 10,
+        "eatenByVectorSpinor": 2,
+        "totalAfter": 8
+      },
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(1/3,1/3,-2/3,-2/3)",
+        "dimension": 3,
+        "leftHandedWeylFieldsBefore_nu": 1,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 5,
+        "totalBefore": 6,
+        "eatenByVectorSpinor": 1,
+        "totalAfter": 5
+      },
+      {
+        "irrepHighestWeight_t1_t2_t3_Q": "(2/3,-1/3,-1/3,2/3)",
+        "dimension": 3,
+        "leftHandedWeylFieldsBefore_nu": 1,
+        "leftHandedWeylFieldsBefore_fibreIndexField": 5,
+        "totalBefore": 6,
+        "eatenByVectorSpinor": 1,
+        "totalAfter": 5
+      }
+    ],
+    "optionACounting": {
+      "parameterComplexWeylSpinors": 16,
+      "parameterRealComponents": 64,
+      "generatorsInUsualCounting": 16,
+      "byNumberOfGenerators": [
+        {
+          "generators": 1,
+          "helicitySpan": "1/2",
+          "minimalMaximalHelicity": "1/2",
+          "allowedWithMaximalHelicityTwo": true
+        },
+        {
+          "generators": 2,
+          "helicitySpan": "1",
+          "minimalMaximalHelicity": "1/2",
+          "allowedWithMaximalHelicityTwo": true
+        },
+        {
+          "generators": 4,
+          "helicitySpan": "2",
+          "minimalMaximalHelicity": "1",
+          "allowedWithMaximalHelicityTwo": true
+        },
+        {
+          "generators": 8,
+          "helicitySpan": "4",
+          "minimalMaximalHelicity": "2",
+          "allowedWithMaximalHelicityTwo": true
+        },
+        {
+          "generators": 16,
+          "helicitySpan": "8",
+          "minimalMaximalHelicity": "4",
+          "allowedWithMaximalHelicityTwo": false
+        }
+      ],
+      "selfConjugateMultipletEightGenerators": [
+        "helicity 2: 1",
+        "helicity 3/2: 8",
+        "helicity 1: 28",
+        "helicity 1/2: 56",
+        "helicity 0: 70",
+        "helicity -1/2: 56",
+        "helicity -1: 28",
+        "helicity -3/2: 8",
+        "helicity -2: 1"
+      ],
+      "selfConjugateMultipletSixteenGenerators": [
+        "helicity 4: 1",
+        "helicity 7/2: 16",
+        "helicity 3: 120",
+        "helicity 5/2: 560",
+        "helicity 2: 1820",
+        "helicity 3/2: 4368",
+        "helicity 1: 8008",
+        "helicity 1/2: 11440",
+        "helicity 0: 12870",
+        "helicity -1/2: 11440",
+        "helicity -1: 8008",
+        "helicity -3/2: 4368",
+        "helicity -2: 1820",
+        "helicity -5/2: 560",
+        "helicity -3: 120",
+        "helicity -7/2: 16",
+        "helicity -4: 1"
+      ],
+      "masslessHelicityThreeHalvesFieldsOurs": 16,
+      "maximumWithHelicityAtMostTwo": 8,
+      "status": "arithmetic computed; the multiplet-structure theorem (each generator lowers helicity by 1/2; span N/2) is RECALLED, not read in this session"
+    },
+    "truncationToOneResidualClass": {
+      "requiredHelicityOne": 28,
+      "requiredHelicityHalf": 56,
+      "requiredHelicityZero": 70,
+      "oursHelicityOneCompactResidual": 21,
+      "oursSpinHalfWeylComponentsLabelReading": 176,
+      "note": "the other class of vector-spinor components is present in the field and needs its gauge symmetry too (phase662), so the truncation is not available in any case"
+    },
+    "fullSpinorVectorSpinorIn16Plus16bar": [
+      {
+        "subalgebra": "so(10) label (complexified spin(6,4))",
+        "symmetricInvariantsExplicit": 1,
+        "symmetricInvariantsCharacter": 1,
+        "antisymmetricInvariantsExplicit": 1,
+        "antisymmetricInvariantsCharacter": 1,
+        "maximalRankOfSymmetricInvariantMassMatrix": 32
+      },
+      {
+        "subalgebra": "so(6)\u002Bso(4) = su(4)\u002Bsu(2)\u002Bsu(2) (compact residual)",
+        "symmetricInvariantsExplicit": 2,
+        "symmetricInvariantsCharacter": 2,
+        "antisymmetricInvariantsExplicit": 2,
+        "antisymmetricInvariantsCharacter": 2,
+        "maximalRankOfSymmetricInvariantMassMatrix": 32
+      }
+    ],
+    "obstruction": {
+      "lagrangianWord": "L = k psi-bar_mu gamma^(mu nu rho) D_nu psi_rho, k = 1i, D anti-Hermitian",
+      "variation": "delta L = (k/2) psi-bar_mu gamma^(mu nu rho) F_(nu rho) eps \u002B conjugate, F_(nu rho) = [D_nu, D_rho] acting on eps",
+      "tensorForm": "(1/2) gamma^(mu nu rho) F_(nu rho) = c Ft^(mu sigma) gamma_sigma gamma5, c = 1i, Ft^(mu sigma) = (1/2) eps^(mu sigma nu rho) F_(nu rho), eps^0123 = \u002B1; on a right-handed parameter gamma5 = \u002B1",
+      "rankOnWeylParameter": 2,
+      "solutionSpaceRank": 2,
+      "pureGaugeRank": 2,
+      "diracControlPauliSolution": [
+        "(0, 1i, 0, 0, 0, 0)"
+      ],
+      "pauliWordsTested": [
+        "F^(mu nu)",
+        "gamma5 Ft^(mu nu)",
+        "eta^(mu nu) F-slash",
+        "gamma^mu F-slash gamma^nu",
+        "gamma^mu F^(nu rho) gamma_rho",
+        "F^(mu rho) gamma_rho gamma^nu"
+      ]
+    },
+    "massTermLorentzStructure": {
+      "lorentzInvariantBilinears": 2,
+      "antisymmetricAsMatrices": 2,
+      "requiredInternalSymmetry": "symmetric"
+    },
+    "familyCountsAfterGapping": {
+      "spinHalfWeylComponentsEaten": 16,
+      "sixteenEquivalentsEaten": 1,
+      "labelReading": "2 -\u003E 1",
+      "residualReading": "3 per class -\u003E 2 per class",
+      "caveat": "wherever all 16 components can be gapped the 16 is self-conjugate, so the remaining spin-1/2 fields are no longer protected from invariant mass terms either; the counts are counts of fields not removed by this mechanism, not of protected families"
+    },
+    "literature": [
+      {
+        "source": "Henneaux, Lucena Gomez, Rahman, JHEP 08 (2012) 093, arXiv:1206.1048",
+        "read": "abstract, introduction, the spin-3/2 section and the closing remark of the second-order section (full text extracted)",
+        "statement": "massless spin-3/2 in flat space: minimal coupling to a vector field is ruled out; the one-derivative Pauli-type vertex is non-abelian and is obstructed at second order unless a new dynamical field (the helicity-2 field) is added or locality is given up"
+      },
+      {
+        "source": "Rahman, lectures, PoS Modave VIII (2012) 004, arXiv:1307.3199",
+        "read": "sections 3.1.3, 3.2, 4 (opening), 5 (cutoff formula), 6 (opening) (full text extracted)",
+        "statement": "no massless particle of spin \u003E= 3/2 can have minimal coupling to a vector field in flat space; massive charged spin-3/2 with minimal coupling propagates superluminally for arbitrarily small background invariants and loses propagation at a critical field; cures: specific non-minimal terms, or a broken extended local fermionic symmetry with a helicity-2 field where charge and mass are tied; a local description has a cutoff bounded by mass over a power of the charge"
+      },
+      {
+        "source": "Boulanger, Julia, Traina, arXiv:1802.02966 (2018)",
+        "read": "first half of the full text, through an automated summary with short quotations (not read line by line)",
+        "statement": "coupling two or more real massless vector-spinors to vector gauge fields consistently requires the helicity-2 field; charge requires mass-like terms and a negative cosmological term; with three, one massless spin-1/2 field is also required"
+      },
+      {
+        "source": "Porrati, Rahman, Phys. Rev. D 80 (2009) 025009, arXiv:0906.1432",
+        "read": "abstract only",
+        "statement": "a Lagrangian with chosen non-minimal couplings propagates a massive charged spin-3/2 field causally in a CONSTANT external background, without extra fields"
+      },
+      {
+        "source": "Deser, Pascalutsa, Waldron, Phys. Rev. D 62 (2000) 105031, arXiv:hep-th/0003011",
+        "read": "abstract only (paraphrased by the fetch tool, one sentence quoted)",
+        "statement": "none of the non-minimal massive charged spin-3/2 models considered there is free of the acausality of the minimal model"
+      },
+      {
+        "source": "multiplet-structure theorem for N generators (span N/2, N \u003C= 8 for maximal helicity 2)",
+        "read": "not read in this session",
+        "statement": "RECALLED"
+      }
+    ],
+    "draftText": [
+      {
+        "section": "2.5",
+        "quote": "One of the goals of GU is to ensure that the bundles for spinors and Rarita-Schwinger matter do not vanish in the absence of a metric."
+      },
+      {
+        "section": "9.3, after eq. 9.17",
+        "quote": "where chi contains three generations of observed Fermions as well as [...] Rarita-Schwinger matter and more"
+      },
+      {
+        "section": "11.1, eq. 11.1",
+        "quote": "a second piece giving the pure Rarita-Schwinger spin 3/2 representation corresponding to the sum of the highest weights of the factors"
+      },
+      {
+        "section": "12.5, table 12.9",
+        "quote": "Naive Spin 1/2, 3/2 - \u0027Dirac-Rarita-Schwinger\u0027 - Lepton and Hadron Fields nu, zeta - Order 1"
+      },
+      {
+        "section": "12.8",
+        "quote": "(paraphrase) the fields nu and zeta are suggested as carriers of a fermionic symmetry acting on the space of connections rather than on space-time"
+      },
+      {
+        "section": "12.10",
+        "quote": "the so-called third generation of matter is instead part of pure Rarita-Schwinger Spin-3/2 matter on Y"
+      },
+      {
+        "section": "assessment",
+        "quote": "no passage discusses the consistency of a charged spin-3/2 field once the gauge field is switched on (search terms: Rarita, 3/2, imposter, acausal, Velo, consisten); document comparison only"
+      }
+    ],
+    "verdict": {
+      "optionA": "impossible within the content: obstruction non-zero; every order-g route needs an invariant or a field type that is absent at the label and residual levels; 16 parameters exceed the bound 8 (recalled theorem); literature read: needs a helicity-2 field in a theory whose content ours does not match",
+      "optionB": "representation-theoretically possible only when the unbroken algebra makes the 16 self-conjugate: first on the hypercharge chain at the colour-and-charge level, but already at the stabiliser of a non-null fibre vector (so(6)\u002Bso(3) or so(5)\u002Bso(4)); at the hypercharge-type level 15 of 16 components remain massless and charged",
+      "familiesEaten": "one 16-equivalent of spin-1/2 Weyl fields; label 2 -\u003E 1; residual 3 -\u003E 2 per class",
+      "ourConstruction": "conditionally viable only: (1) the internal algebra is broken at least to a subalgebra under which the 16 is self-conjugate, at the scale of the spin-3/2 mass; (2) the mass is of Majorana type with a symmetric order parameter (10-type or 126-type); (3) the massive charged spin-3/2 is treated as an effective description with non-minimal couplings (causality for general backgrounds unresolved) or completed by structure not in our content; (4) the massless phase with unbroken residual algebra does not exist as a consistent interacting theory",
+      "draftFullSpinor": "the same obstruction holds for each massless Weyl vector-spinor; but the content 16 \u002B 16bar is vector-like and admits an invariant Dirac-type mass with the algebra unbroken, so option B is open there without symmetry breaking, subject to the same massive-charged-spin-3/2 problems; whether the draft\u0027s operator contains that pairing is not determined here",
+      "rigidOutput": "in OUR construction the helicity-3/2 multiplet cannot stay massless and charged, and can be gapped only by a symmetric order parameter that makes the 16 self-conjugate, removing exactly 16 spin-1/2 Weyl components (one 16-equivalent)"
+    },
+    "predictions": [
+      {
+        "id": "P1",
+        "held": true,
+        "note": "c = 1i"
+      },
+      {
+        "id": "P2",
+        "held": true
+      },
+      {
+        "id": "P3",
+        "held": true
+      },
+      {
+        "id": "P4",
+        "held": false,
+        "note": "zeros held; the residual count of the compensating variation is 4, predicted 3"
+      },
+      {
+        "id": "P5",
+        "held": true
+      },
+      {
+        "id": "P6-chain-rows",
+        "held": true
+      },
+      {
+        "id": "P6-extra-rows",
+        "held": true,
+        "note": "so(6)\u002Bso(3): 1/1/16; so(5)\u002Bso(4): 2/0/16"
+      },
+      {
+        "id": "P7",
+        "held": true
+      },
+      {
+        "id": "P8",
+        "held": true
+      },
+      {
+        "id": "P9",
+        "held": true
+      },
+      {
+        "id": "P10",
+        "held": true
+      },
+      {
+        "id": "P11",
+        "held": true,
+        "note": "adjoint-type pieces at the colour-and-charge level: 12"
+      }
+    ]
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "elapsedSeconds": 0.9
+}

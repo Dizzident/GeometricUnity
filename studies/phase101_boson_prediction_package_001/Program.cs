@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase663ChargedVectorSpinorConsistencyAuditPath = "studies/phase663_charged_vector_spinor_consistency_audit_001/output/charged_vector_spinor_consistency_audit_summary.json";
 const string Phase662OneFormSpinorHealthyContentAuditPath = "studies/phase662_one_form_spinor_healthy_content_audit_001/output/one_form_spinor_healthy_content_audit_summary.json";
 const string Phase661ObserverInducedPositiveSpinorFormAuditPath = "studies/phase661_observer_induced_positive_spinor_form_audit_001/output/observer_induced_positive_spinor_form_audit_summary.json";
 const string Phase660SingleHandednessTotalSpaceFamilyIndexAuditPath = "studies/phase660_single_handedness_total_space_family_index_audit_001/output/single_handedness_total_space_family_index_audit_summary.json";
@@ -677,6 +678,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase663 = TryParseJson(Phase663ChargedVectorSpinorConsistencyAuditPath);
 using var phase662 = TryParseJson(Phase662OneFormSpinorHealthyContentAuditPath);
 using var phase661 = TryParseJson(Phase661ObserverInducedPositiveSpinorFormAuditPath);
 using var phase660 = TryParseJson(Phase660SingleHandednessTotalSpaceFamilyIndexAuditPath);
@@ -2323,6 +2325,15 @@ var package = new
             passedCheckCount = JsonInt(phase662.RootElement, "checksPassed"),
             checkCount = JsonInt(phase662.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase662.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    chargedVectorSpinorConsistencyAudit = phase663 is not null
+        ? new
+        {
+            status = JsonString(phase663.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase663.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase663.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase663.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null
