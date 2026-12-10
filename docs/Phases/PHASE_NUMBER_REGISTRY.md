@@ -118,7 +118,8 @@ back, NO new phase directory may be created outside this table.
 | 652 | Soldered branch induced gravity ratio audit | DONE 2026-12-09: NEGATIVE - scalar-curvature restriction gives only the four-dimensional scalar curvature plus an unfixed constant. |
 | 653 | Exotic number and reflection derivability audit | DONE 2026-12-09: NEGATIVE - both symmetries are imposed inputs; ledger eleven hand-made inputs for one or two relations. |
 | 654 | Soldered first-order Lagrangian health scan | DONE 2026-12-09: health region empty around the zero-displacement background; non-zero background not computed. |
-| 654+ | Unassigned - extend this registry before use | - |
+| 655 | Soldered displaced background first-order health scan | DONE 2026-12-10: chiral flat background gives an Einstein-type term; healthy set is the chirally projected subspace, equal to the linearised Einstein form at quadratic order; no rigid number. |
+| 655+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

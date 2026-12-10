@@ -72,7 +72,14 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 655. Phases 652-654 done 2026-12-09: the soldered
+NEXT FREE PHASE NUMBER: 656. Phase655 done 2026-12-10: around a chiral
+non-zero displacement background the draft's first-order Lagrangian contains an
+Einstein-type term, and the healthy members are exactly the chirally projected
+ones, where the quadratic theory is the linearised Einstein form and nothing
+else. First positive structural result on the draft's own branch; no rigid
+number. OPEN: independent re-derivation of its weakest links; cubic order and
+fermion coupling on that background.
+Phases 652-654 done 2026-12-09: the soldered
 branch's scalar curvature gives only ordinary gravity plus a constant (652);
 neither hand-made symmetry is derivable, ledger eleven inputs for one or two
 relations (653); the draft's first-order Lagrangian on the soldered branch has

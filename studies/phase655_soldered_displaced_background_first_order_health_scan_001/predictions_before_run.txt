@@ -1,0 +1,69 @@
+Phase655 predictions and health criteria, written before any code of this study was compiled or run.
+Hand reasoning only. Labels are assigned after the run in STUDY.md.
+
+SETTING (fixed here)
+  Draft eq. 9.4:  I = < T , *( O(F_B + (1/2) d_B T + (1/3)[T,T]) + (kappa/2) T ) >, eps gauge-fixed to 1,
+  forms restricted to X, connection = Levi-Civita on the tangent part plus the induced one on Sym^2 (phase654
+  choices C1-C4, C6-C10 unchanged). New: [T,T] is the graded bracket with F_{B+T} = F_B + d_B T + (1/2)[T,T],
+  i.e. [T,T]_{mu nu} = 2 [T_mu, T_nu] (Clifford commutator, the bracket of the real form used in phase632/654).
+  Fields: the metric g on X and the frame components T_a^J of T in a g-orthonormal frame (symmetric gauge).
+  Background: g of constant curvature K (R_{ab mu nu} = K (eta eta - eta eta), R = 12 K), T_0 = sum_i c_i Theta_i
+  with Theta_i the Lorentz-invariant algebra-valued one-forms of the reading; Theta_1 = theta = e^a gamma_a.
+  Background equations: dL/dT = 0 AND the metric equation (the action is taken as fundamental, so the metric is
+  varied too). On a maximally symmetric configuration the metric equation is proportional to g_ab and its trace is
+  the scaling equation 4 f - 2 K df/dK = 0 for the reduced Lagrangian f(K, c) at fixed frame components.
+
+HEALTH CRITERIA (identical to phase654, not to be changed after the run)
+  H1 off-shell kernel exactly 4 (diffeomorphisms);  H2 no spacelike and no non-real roots in u = xi^2;
+  H3 residues of one sign over all shells;  H4 no Jordan chains (no non-diagonalisable multiple root);
+  H5 null cone = exactly helicity +-2 with residue (2,0) (or (0,2) with every other residue of that sign).
+  For a pencil that is complex Hermitian (not real after the phase654 rescaling) the real doubled form is analysed
+  and every count is doubled (kernel 8, null cone (4,0), helicity +-2 with multiplicity 4).
+  K != 0 branches: frozen-coefficient (local) pencil only; verdicts there are labelled local.
+
+PREDICTIONS
+P1  The normal (Sym^2) part of the induced curvature never reaches the theta slot: <theta, O(F)> = A_1(m) R with
+    A_1 linear in the member, and [theta,theta] = (8/K) x (tangent part of F_K), so
+    <theta, O([theta,theta])> = 96 A_1(m) for EVERY member. The Einstein coefficient and the cubic self-coupling
+    of the pure theta background are locked together.
+P2  Pure theta background T_0 = c theta. Reduced Lagrangian f = A_1 c (12 K + 32 c^2) + (kappa/2) g_1 c^2,
+    g_1 = <theta,theta> = -4. T equation: A_1 (12 K + 96 c^2) + kappa g_1 c = 0 (this alone has the structure
+    the draft annotates at eq. 9.10: Einstein-type tensor = constant x metric). Metric (scaling) equation
+    minus c x (T equation): 32 A_1 c^3 = 0. Hence NO displaced pure-theta background with a non-zero Einstein
+    coefficient exists for any member, any kappa, any K. Solutions: c = 0 (phase654), or A_1(m) = 0 with
+    kappa c = 0 (then no Einstein term). In R3a (theta is the only invariant) the displaced branch is empty
+    or has no h-h term: health region EMPTY in R3a.
+P3  Invariant one-forms: R3a 1; R3b 3 (theta of degree 1; two of degree 2: e^a gamma_a gamma_trace and the
+    traceless one e^a N^i_ab gamma^b gamma_i); R1/R2 (degree 2 only): R1 0, R2 2, none of odd degree, so no
+    theta and (parity) still a vanishing Lagrangian. R4: a few hundred (guess 300, low confidence).
+P4  R3b mixed branch (theta plus even invariants c'). With Q(c') the member-dependent quadratic form from the
+    cubic term (f contains (1/3) c_1 Q(c')), g' the norms: c' is an eigenvector, (2/3) c_1 Q c' + kappa g' c' = 0,
+    so c_1 = -3 kappa / (2 lambda), lambda an eigenvalue of g'^-1 Q (member-fixed; c is FIXED by kappa and the
+    member, not free); the scaling equation gives Q(c') = -96 A_1 c_1^2, i.e. g'(c') = 64 A_1 c_1^3 / kappa (sign
+    condition for a real solution); K = -(16/3) c_1^2 - kappa g_1 c_1 / (12 A_1).  K / c_1^2 is a pure number of
+    the member (degree 0 in m, independent of kappa): the one scale-free output of the background.
+    Flat (K = 0) needs one further condition on the member, lambda = 32 A_1 / g_1 ... (the exact constant to be
+    read off the run); guess: real flat solutions exist only along the invariant whose norm has the sign
+    opposite to g_1 (the traceless one).
+P5  Gauge kernel on shell is exactly 4 (diffeomorphisms; T_0 is a scalar in frame components and Lorentz
+    invariant, so delta t = 0 and nothing is broken). Off the background equations the kernel drops below 4.
+P6  HEALTH on the mixed branch: guess NOT healthy for any member. Mechanism: the tangent degree-1 fluctuation
+    couples to h through the Einstein-type operator, exactly as the auxiliary field of a curvature-squared
+    system (control C3): a second spin-2 pole of the opposite sign, or (if it has no mass term) a double pole.
+    Plus residues of both signs in the other sectors because the trace form is neutral. Low-to-moderate
+    confidence; a healthy sub-variety is possible if the coupling degenerates to the trace channel only.
+P7  Selection verdict guess: none of (a)/(b)/(c) in the sense of a healthy set: the healthy set is empty; plain
+    first-order gravity is still not a point of the family.
+P8  Parity: around T_0 = c theta the terms <theta, O([t,t])> and <t, O([theta,t])> pair spin-valued (degree 2)
+    components with each other (degree: 2+2 -> 2 -> odd, paired with theta; 1+2 -> odd -> even output paired with
+    degree 2), so the Lagrangian no longer vanishes on spin-valued t: a mass-type term c x (member) appears, but
+    still no kinetic term (O(dt) stays of odd degree) and no coupling to h: R1/R2 fluctuations stay non-propagating,
+    and R1/R2 do not admit theta as a background in the first place.
+P9  R4: the pure theta background also sources other odd invariants (degree 3, 11, 13) through the
+    anticommutator- and Omega-type base operators unless the member is restricted (uncertain; could vanish by
+    the Bianchi-type identity gamma^a gamma_ab + gamma_ab gamma^a = 0).
+P10 Controls: frame-as-background first-order gravity (Tr(Omega T^T^F(w)) on Cl(1,3) expanded about T = c theta,
+    built with this study's Clifford/bracket code): kernel 10 = 6 + 4, null cone only, residue (2,0) or (0,2),
+    simple. T = 0 reproduction of phase654 for E3A on R3a: null-cone kernel 9 = 4 + 2 + 3 chains. Plain
+    first-order gravity (2,0). Curvature-squared auxiliary toy flagged.
+Wed 09 Dec 2026 10:35:59 PM EST
