@@ -72,6 +72,11 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
+Independent verification of Phase657 and Phase659 (2026-12-10): no computation
+refuted; two verdicts were too strong. Phase657 shows non-chiral CONTENT only
+(the draft's decoupling claim is untouched) and the total space has no known
+symmetry exchanging the two handednesses. Phase659's unhealthiness is
+contingent on omitting torsion-squared terms. See the implementation addenda.
 NEXT FREE PHASE NUMBER: 660. Phase659 done 2026-12-10: NEGATIVE - no
 symmetry principle forces the minimal observer-field action, and the full
 dressed form with an independent connection is unhealthy. The observer-field

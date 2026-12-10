@@ -53,3 +53,35 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification addendum (2026-12-10)
+
+A separate agent, forbidden to read the study source or to build or run
+anything in the repo, rebuilt the quadratic theory with its own symbolic code
+in the opposite signature (`independent_verification/` under the study root).
+All four headline claims reproduce as stated. Corrections that take precedence
+over the text above:
+
+- The unhealthiness for a non-zero rotation block is NOT ROBUST. It depends on
+  the study's omission of torsion-squared terms. With the three
+  Lorentz-invariant ones included the two massive shells shift independently
+  and healthy points exist with a positive rotation block and vanishing boost
+  block (84 of 500 pre-filtered grid points; one example checked on a denser
+  grid; no all-momenta proof; residue signs in floating point). With BOTH
+  blocks positive none was found (0 of 350, limited scan).
+- Parity-odd terms do not rescue the theory (0 of 471 across two scans).
+- The minimal term in first-order form is a FOUR-coefficient theory in
+  second-order language: eliminating the connection exactly gives effective
+  coefficients c1 = e(e+2)/(2(1+e)), c2 = e^2/((2-e)(1+e)),
+  c3 = -e^2/(2(1+e)), c4 = -e^3/(2(1+e)(2+e)), and the standard speed formulas
+  then return 1+e, 1+e/2 and 1 simultaneously. So "minimal term only" is
+  formalism-dependent; this is the stronger reason it is a choice.
+- "The only rule isolating the minimal term deletes the gravity term" holds
+  for symmetry-type rules only. Minimal coupling of a coset sigma model is a
+  conventional prescription that keeps gravity and excludes the other terms;
+  it is a convention, not a symmetry.
+- The relation 2 s1 - s2 - 1 = 0 persists with the parity-odd gravity partner
+  switched on; the unit spin-zero speed does not.
+
+Not checked: the torsion-constrained variant away from the limit, so(3)-only
+torsion terms, torsion times vector-derivative terms, non-linear order.
