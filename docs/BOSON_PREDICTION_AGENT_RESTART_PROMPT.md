@@ -77,6 +77,11 @@ refuted; two verdicts were too strong. Phase657 shows non-chiral CONTENT only
 (the draft's decoupling claim is untouched) and the total space has no known
 symmetry exchanging the two handednesses. Phase659's unhealthiness is
 contingent on omitting torsion-squared terms. See the implementation addenda.
+Independent verification of Phase660 (2026-12-10): all claims reproduce. The
+indefinite fermion time form is NOT specific to one handedness; it is the
+standing positive-reference problem and affects the draft's own content
+equally. Requiring the draft-type action cross-coupling selects opposite
+handedness, i.e. net index of magnitude 3 (sum counting). See the addendum.
 NEXT FREE PHASE NUMBER: 661. Phase660 done 2026-12-10: one handedness on
 the total space gives a non-zero net family index but no rigid integer
 (counting- and assignment-dependent; covariant kinetic term forces doubling;
