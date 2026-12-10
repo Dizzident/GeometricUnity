@@ -46,3 +46,22 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-09)
+
+A separate verifier (character arithmetic and an own exact construction, no
+study source read; scripts in `independent_verification/`) reproduced the
+decomposition table line for line. CONFIRMED WITH CAVEATS:
+
+- CORRECTION: the rule "a k-form spinor contributes min(k,4)+1" holds only for
+  k not exceeding the internal dimension. The exact count is the number of a
+  with max(0, k-n) <= a <= min(k,4). The case used here is unaffected.
+- "Three" is the multiplicity of the left-handed family representation in the
+  selected half, not a net index: the net left-handed excess there is larger
+  because of the 144-type block, with an anti-family at spin 3/2. Net three
+  needs the hand-picked conjugate sectors.
+- The count depends on pairing the zero-form and one-form with opposite
+  chirality; with equal chirality it is one family and two anti-families. The
+  draft describes both fields as non-chiral, so choosing this half is OUR
+  selection. The result therefore rests on two hand-made choices.
+- Not verified: pairing tables, the one-of-32 selection claim, texture ranks.

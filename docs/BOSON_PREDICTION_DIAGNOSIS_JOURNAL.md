@@ -30230,3 +30230,32 @@ each delegated study was: rerun, read the report, confirm controls and
 predictions-before-run. That does not catch a conceptual error shared by the
 brief and the study. At the user's instruction, independent verifiers with
 separate implementations were started for Phases 636, 640, 645 and 646.
+
+### Independent verification of four load-bearing studies (2026-12-09)
+
+At the user's instruction, Phases 636, 640, 645 and 646 were re-derived by
+separate verifiers: own implementations in a different language, from the
+written definitions only, different methods where possible, own known-answer
+controls, each with a named suspect to examine. Scripts are preserved under
+each study's `independent_verification/`; details are in the addenda to the
+four implementation documents.
+
+OUTCOME. No computation was found wrong. In three of four cases the main
+session's SUMMARIES claimed more than the study established:
+
+- 636: confirmed for the reading reproduced, and the negative directions are
+  physical. "Every reading" is unverified, and the tabulated counts are for
+  one coupling switched off.
+- 640: confirmed in full; no hidden sign choice. New defect: the written
+  fermion kinetic term needs symmetrising at cubic order.
+- 645: confirmed; one formula corrected at an edge. The three-family result
+  rests on TWO hand-made selections (which chiral half, which conjugate
+  sectors), and three is a multiplicity, not a net index.
+- 646: confirmed; but "only 51 (or 96) dimensions survive" is corrected to:
+  51 to 96 act consistently on matter, about 500 more are inert on a family and
+  not excluded by the test, 14330 are excluded outright (independently
+  certified).
+
+Every correction qualifies or weakens a claim; none reverses a conclusion. The
+remaining delegated studies of this session have NOT been independently
+verified and carry the same risk of overstated summaries.

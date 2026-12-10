@@ -52,3 +52,21 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-09)
+
+A separate verifier (own Python implementation from the written definitions,
+no study source read; scripts in `independent_verification/`) reproduced the
+principal reading and plain Yang-Mills at every tabulated point, including the
+full case, and showed the negative directions are not gauge. CONFIRMED WITH
+CAVEATS:
+
+- The tabulated counts are for the lower-order coupling switched off. With it
+  on, the shell moves and roots are double; a four-dimensional probe still
+  finds both signs but with different counts.
+- In the full case plain Yang-Mills with this group already has both signs
+  equally, so the count there cannot separately attribute the result to the
+  draft's operator.
+- Only one of the readings was reproduced. "Every reading" is the study's
+  claim, not independently verified.
+- A set of kernel directions with no principal kinetic term is unclassified.
