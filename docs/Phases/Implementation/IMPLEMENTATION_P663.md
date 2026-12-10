@@ -56,3 +56,34 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification addendum (2026-12-10)
+
+A separate agent re-derived the claims with its own code, without reading the
+study source (`independent_verification/` under the study root). Corrections
+that take precedence over the text above:
+
+- CONFIRMED: the gauge-variation obstruction; the absence in the content of
+  every invariant the known consistent couplings need (lowest-order routes
+  only, not a full classification); the whole mass-rank table, row by row.
+- The massless exclusion: the counting is confirmed against a source read
+  directly, and a more direct published argument that does not assume the
+  fermionic algebra was located (it assumes Poincare invariance, locality and
+  factorisation). The exclusion is therefore solid on the Lorentz-invariant
+  branch and UNPROVEN on the boost-broken (soldered, observer-field) branch,
+  which no source read covers.
+- REFUTED: "gapping the multiplet absorbs exactly one family-equivalent of
+  spin-half fields". A vector-spinor with the tuned mass alone already has
+  the four massive states and needs no extra spinor; with one extra spin-half
+  field the system is healthy with all states propagating on an open region,
+  and the extra field stops propagating only on a codimension-one boundary.
+  So the spin-half family count does NOT necessarily drop when the multiplet
+  is gapped. The statements "two become one" and "three per class become two"
+  are withdrawn.
+
+The research conclusion that a chiral charged vector-spinor is not allowed,
+so that chirality must sit in spin-half fields only, is unaffected on the
+Lorentz-invariant branch.
+
+Not checked: complex mass phases, interacting massive consistency, more than
+two extra spin-half fields numerically.

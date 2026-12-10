@@ -82,6 +82,10 @@ indefinite fermion time form is NOT specific to one handedness; it is the
 standing positive-reference problem and affects the draft's own content
 equally. Requiring the draft-type action cross-coupling selects opposite
 handedness, i.e. net index of magnitude 3 (sum counting). See the addendum.
+Independent verification of Phase662 and Phase663 (2026-12-10): seven of
+eight claims reproduce. REFUTED: gapping the vector-spinor does not
+necessarily absorb a spin-half family (withdrawn). The massless exclusion is
+solid only on the Lorentz-invariant branch. See the Phase663 addendum.
 NEXT FREE PHASE NUMBER: 665. Phase664 done 2026-12-10: with chirality
 confined to spin-half fields the content is consistent at free level, but two
 families arise only by choice on a tuned locus, the draft-type operator gives
