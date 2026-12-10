@@ -30347,3 +30347,28 @@ identified in this session has now been followed to an exact result, and none
 yields a prediction. What has been established is a set of structural
 statements about the draft, positive and negative, each with its listed
 choices and limits.
+
+### Phase656 independently verified, with two scope corrections (2026-12-10)
+
+A separate verifier confirmed that no healthy net-chiral fermion spectrum
+arises on the chiral background, and corrected the scope in both directions.
+
+Wider than recorded: the negative is not specific to that background. The
+draft's fermion content is self-conjugate under the Lorentz and internal
+algebras, so no CONSTANT background can produce a healthy net-chiral spectrum
+relative to the symmetry it leaves unbroken. Only backgrounds varying in the
+normal directions, or topology, could evade this; neither has been examined.
+
+Narrower than the main session's summary: the draft does not claim emergent
+net chirality in that sense. Its text says the fermion operator decouples into
+two Dirac-like operators when the linking field vanishes. That weaker
+statement holds trivially at zero linking field, leaves a complete mirror set
+of states in the spectrum, and is not refuted by Phase656. The main session's
+wording "the draft's central claim is not realised" overstated what the draft
+asserts and is withdrawn. The accurate statement: on the draft's own content
+the mirror states are always present; nothing found in this investigation
+removes them.
+
+Also recorded: the verifier found a chiral imprint of the background in
+zero-norm and negative-norm modes on a tuned locus, which the study's
+kernel-count criterion understated.

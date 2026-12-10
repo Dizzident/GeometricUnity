@@ -46,3 +46,38 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-10)
+
+A separate verifier (own exact Python in a six-dimensional analogue with the
+same pairing type as the fourteen-dimensional case; scripts in
+`independent_verification/`; no study source read) CONFIRMED the negative, with
+caveats and a correction of scope:
+
+- All couplings to the background are cross-half, with a proof by counting
+  gamma factors. The content is a representation plus its conjugate, with the
+  same 3 / 1 / 1 multiplicity pattern. No healthy net-chiral spectrum in 52
+  random members.
+- DISCREPANCY: on a tuned locus of single couplings the verifier finds a
+  chirally asymmetric kernel where the study reports none. There the residue
+  is indefinite, and off the locus the asymmetry survives only as a size-two
+  Jordan block. So the background does leave a chiral imprint, but only in
+  zero-norm or negative-norm modes. The study's kernel-count criterion is
+  fragile and its "artefact on one reference member only" understates this.
+- SCOPE, wider than the study claimed: the negative is NOT specific to this
+  background. Content that is self-conjugate under the Lorentz and internal
+  algebras stays self-conjugate under any subalgebra, so no constant background
+  gives a healthy net-chiral spectrum relative to what it leaves unbroken. An
+  explicit background that gives one half a mass and leaves the other massless
+  was exhibited; it breaks the internal symmetry to an algebra under which the
+  leftover is non-chiral. Only position-dependent backgrounds in the normal
+  directions, or topology, could evade this; neither was examined.
+- SCOPE, narrower than the main session's summary: the draft's own statement
+  (after its eq. 11.6 and in its section 12.9) is that the operator decouples
+  into two Dirac-like operators when the linking field vanishes, with the two
+  halves linked only at order zero. That is a weaker claim than emergent net
+  chirality, holds trivially at zero linking field with the mirror half still
+  light, and is not refuted by this study, which tests the opposite regime.
+
+Not checked by the verifier: the fourteen-dimensional case directly, the other
+two kinetic members, the draft-literal member, spectra and ratios.
