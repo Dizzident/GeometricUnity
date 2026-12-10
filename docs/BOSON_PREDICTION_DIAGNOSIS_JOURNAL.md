@@ -30590,3 +30590,33 @@ computation in the 629-664 series found wrong by a verifier, as opposed to a
 summary found too strong. The massless exclusion is established on the
 Lorentz-invariant branch only. The conclusion used by Phase664 (chirality in
 spin-half fields only) is unaffected there.
+
+### Reframing: Phase665 (2026-12-10)
+
+At the user's suggestion a fresh agent at maximum effort was given the
+blockers and told to trust the study records over the main session's
+narrative. Its central finding is about framing, not arithmetic: the studies
+labelled as the draft's soldered branch (654-656) replaced the draft's
+distinguished connection and restricted to the base, which on a flat base
+removes the soldering. They are studies of a different background. The labels
+"the draft's own branch", "soldered branch closed" and "every line ends at a
+positive reference structure" are withdrawn; the computations stand for the
+background they used.
+
+Its first proposed experiment was run by a second agent and re-implemented
+exactly by a third, with no disagreement. On the literal background the
+fibre parameter is not free of structure: the tautological metric is Einstein
+at exactly one value, where the curvature is parallel and the symmetry
+enlarges, and there the displacement equation has an exact solution on the
+tautological ansatz with pure-number coefficients. That point lies in the
+fibre signature the draft's text sets aside; the signature it adopts has no
+Einstein point. So the signature that allows complex internal spinors and the
+one that allows this symmetric solution exclude each other. Whether the
+solution is real depends on a Clifford sign convention, and nothing is known
+yet about what propagates on it.
+
+This is not a prediction. It is the first exact solution of the draft's
+equation on the draft's geometry, and it replaces "nothing distinctive"
+(Phase652), which is withdrawn. Four further claims of the reviewer are
+recorded as unverified in the implementation document, including a suspected
+factor of two in Phase655.

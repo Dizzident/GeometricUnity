@@ -128,7 +128,8 @@ back, NO new phase directory may be created outside this table.
 | 662 | One-form spinor healthy content audit | DONE 2026-12-10 (our construction, free level): health forces a gauge-type symmetry; rigid content of one helicity-three-halves multiplet plus two (label reading) or three per class (residual-group reading) spin-half families; interacting consistency not analysed. |
 | 663 | Charged vector-spinor consistency audit | DONE 2026-12-10: massless phase excluded within the content; massive route needs a self-conjugate 16 and absorbs one 16-equivalent; construction conditionally viable only. |
 | 664 | Mixed handedness content and mechanism audit | DONE 2026-12-10: two-family content realisable at free level only by choice on a tuned locus; the draft-type operator gives one family; no mechanism examined forces two. |
-| 664+ | Unassigned - extend this registry before use | - |
+| 665 | Total space Einstein point and literal vacuum audit | DONE 2026-12-10: unique Einstein point of the tautological metric at lambda = 1/5, in the signature sector the draft sets aside; exact solution of the displacement equation on the tautological ansatz; reality convention-dependent; spectrum unknown. |
+| 665+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
