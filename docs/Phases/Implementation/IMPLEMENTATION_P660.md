@@ -59,3 +59,35 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification addendum (2026-12-10)
+
+A separate agent, forbidden to read the study source or to build or run
+anything in the repo, rebuilt the algebra with a different construction (real
+matrices from Kronecker products) and its own code
+(`independent_verification/` under the study root). All five headline claims
+reproduce, including the full net-index table. Corrections that take
+precedence over the text above:
+
+- The health problem is NOT the opposite relative kinetic sign of the two
+  families in a complex half-spinor. The time form is indefinite INSIDE each
+  family (signature (16,16), from an internal form of signature (8,8)); the
+  split-only option gives equal relative signs and is still (32,32). Every
+  invariant Hermitian form sampled is indefinite.
+- This is not specific to one handedness. The draft's full-spinor content has
+  the same indefiniteness ((64,64)). It is forced by the non-compact internal
+  group for any content: the positive-reference problem of Phases 640 and 657.
+  One handedness is unhealthy exactly as the draft's own content is, no more.
+- "A covariant kinetic term forces doubling" is likewise not specific to one
+  handedness: a real full spinor has no covariant first-order term either. It
+  should not be counted as a cost of this construction.
+- Relative handedness of the two fields: an action-type cross-coupling of the
+  draft's kind requires OPPOSITE handedness; an operator of the
+  gauge-map/complex kind requires equal handedness. So the opposite-label,
+  sum-counting row (net index of magnitude 3) is selected exactly when the
+  draft-type action cross-coupling is required; the overall mirror sign is
+  never fixed.
+
+Not checked: symbol ranks, the background-coupling words, the index
+densities. Inertia over the spaces of invariant forms is by floating-point
+sampling; the named forms are exact.

@@ -30481,3 +30481,23 @@ of magnitude one always accompanies it. The only assignment-independent
 statements are that the index is odd and non-zero. The fourteen-dimensional
 index densities of the two fields do not cancel each other; what that means in
 this signature is unresolved. Not promoted; no prediction.
+
+### Independent verification of Phase660 (2026-12-10)
+
+All claims reproduce with a different construction of the algebra. Two
+readings are corrected. First, the indefinite time form is inside each family
+and is the same for the draft's full spinors: it is the positive-reference
+problem again, not a defect of one handedness, and the doubling is likewise
+general. Second, the eight-entry index table is less arbitrary than recorded:
+requiring an action cross-coupling of the draft's kind forces opposite
+handedness of the two fields, which with sum counting gives a net index of
+magnitude three; only the overall mirror sign and the counting convention
+remain. This is a property of OUR single-handedness construction and is not
+promoted: the net-chiral higher-spin and 144 content remains, the
+positive-reference problem is unsolved, and the index-density question is
+open.
+
+STANDING. Every line now ends at the same place: a positive reference
+structure for the non-compact internal group. With it, the conventional
+completion is consistent and the single-handedness index is well defined;
+without it, no spectrum is healthy. The draft does not supply it.
