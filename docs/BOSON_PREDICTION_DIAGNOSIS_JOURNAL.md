@@ -30318,3 +30318,32 @@ established on a sample, without a derived mechanism, and the sign of the
 Einstein block needs an independent check. Anything distinctive could only
 appear at cubic order or in the coupling of the fermions on this background;
 neither has been computed.
+
+### Soldered branch closed: Phase655 verified, Phase656 (2026-12-10)
+
+Phase655 independently verified (addendum in its implementation document). The
+verifier found the mechanism: under the chirality grading the projected
+operators, the curvature and the chiral background carry charges +1, 0, -1, so
+the displacement does not propagate and its elimination contributes nothing.
+One part of the displacement enters linearly at every order (argument from the
+charge structure): it is a Lagrange multiplier. The branch is plain gravity
+because the displacement is constrained away. The planned cubic-order study
+was dropped for that reason.
+
+Phase656 then asked the draft's central question on that background: does the
+chiral background make the fermion spectrum chiral? NEGATIVE. Every coupling
+to the background pairs one half of the non-chiral content with the other; the
+net index is zero for every member analysed. Not independently verified.
+
+STANDING (main session). On the draft's own branch, with its own first-order
+Lagrangian taken as fundamental:
+- the bosonic theory is ordinary gravity, reached by the mechanism the draft
+  describes, with consistency forcing a chirally projected operator (655,
+  verified);
+- no new bosonic content, no ratio, no rigid number (652, 655);
+- no emergent chirality for the fermions (656).
+Together with the closed conventional-completion line (637-653), every route
+identified in this session has now been followed to an exact result, and none
+yields a prediction. What has been established is a set of structural
+statements about the draft, positive and negative, each with its listed
+choices and limits.

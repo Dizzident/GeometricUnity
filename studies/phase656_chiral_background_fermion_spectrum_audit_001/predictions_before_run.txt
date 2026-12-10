@@ -1,0 +1,51 @@
+Phase656 - predictions and criteria, written BEFORE any code of this phase was compiled or run
+(2026-12-10; hand algebra only at this point).
+
+CRITERIA (fixed now; not to be changed after seeing output)
+K1  Net chirality: at the null momentum (1;0,0,1), for a class kappa of the internal centre and a
+    helicity h, n(kappa,h) = complex dimension of ker H(p) intersected with the (kappa,h) eigenspace,
+    minus the same number at a generic momentum (gauge directions). A member is NET CHIRAL iff some
+    class has n(kappa,-1/2) != n(kappa,+1/2) (or the same for 3/2). Labels "16-type left-handed" are
+    calibrated on the free field nu restricted to the even half-spinor.
+K2  Massless health: residue form (time kinetic matrix on the null kernel) one-signed, and its number
+    of zeros equal to the gauge corank at generic momentum (criterion of phase653).
+K3  Massive spectrum: roots of the rest-frame determinant det(E S^t + i A). Healthy only if all
+    roots are real; where a root is rational, the time kinetic form on its kernel must be definite
+    with the sign of the free Dirac control.
+K4  Genericity: every "generic" statement needs >= 5 random integer members agreeing; a special
+    member is one named in advance: single words, the draft-literal member, projected-only members.
+K5  Kinetic sector: the healthy members of phase653 (M-std main; M-nu-comp second), extended
+    verbatim to both half-spinors. Their health on the doubled content is itself to be checked.
+
+PREDICTIONS
+P1  [hand] Both Spin(7,7)-invariant forms C and C.Omega pair S+ with S- only, and exactly one of
+    them is antisymmetric. Hence nu^T C (a + b Omega) nu keeps ONE structure for anticommuting real
+    fields: the chiral projector drops out of the nu-nu term.
+P2  [hand] On T0 = theta (1 + s Omega): Gamma^a T0_a = 4 (1 + s Omega), T0_a Gamma^a = 4 (1 - s Omega).
+    After antisymmetrisation the two nu-nu words are proportional (rank 1).
+P3  [hand] Word family (T acting by plain Clifford multiplication, indices contracted with gammas
+    or the metric): 2 (nu nu) + 5 (nu zeta) + 5 (zeta nu) + 14 (zeta zeta) = 26 words. On the
+    background, after antisymmetrisation, their span has rank 10. Allowing the degree-reweighted
+    image theta (1 - s Omega) as well (52 words): rank 11. Upper bound from the residual symmetry
+    spin(1,3) x spin(6,4): 22 real invariant mass-type forms (9+9 family, 2 exotic, 2 spin-3/2).
+P4  [hand, main] NO member is net chiral: index zero in every class, for every kinetic member, for
+    generic and for special members, for both s. Reason expected: content = R + conjugate(R).
+P5  [hand] n(kappa,h) = n(conjugate kappa,-h) for every member (reality).
+P6  [guess] Generic member of the 26-word family with M-std: the fermionic gauge invariance is
+    broken (gauge corank 0 at generic momentum) and NO physical massless mode remains.
+P7  [guess] Draft-literal member (zeta^a T_a nu word + Gamma^{abc} T_b word): massless modes remain,
+    in equal numbers in both classes; gauge corank drops below 128.
+P8  [hand] Single projected nu-zeta word: pairs one 16-type multiplet of one half with one
+    conjugate-type multiplet of the other half; it never gaps one half and leaves the other.
+P9  [hand] Operator reading (independent barred fields, no symmetrisation) with the single word
+    nu-bar Gamma^a T0_a nu: no massive root at all (triangular, masses = product of the two
+    chirality coefficients = 0). Hermitian reading of the same word: all of nu massive, one mass.
+P10 [guess] Generic members have more than one mass value and at least one unhealthy feature
+    (non-real rest-frame roots or indefinite residues), because the gauge invariance is broken.
+P11 [hand] Mass ratios depend on the family parameters; no parameter-free ratio except inside
+    single-word members.
+P12 [controls] Dirac mass: one mass, 4 complex modes per sign pattern, index 0. Chirally projected
+    4D term: operator reading no massive root; Hermitian reading one massive Dirac fermion.
+    Weyl + Majorana mass: massive, nothing massless (apart from an untouched spectator).
+    Toy with a u(1): charges (+1,+1,-1) left-handed, any invariant mass: exactly one massless
+    left-handed +1 remains, index +1 unchanged.

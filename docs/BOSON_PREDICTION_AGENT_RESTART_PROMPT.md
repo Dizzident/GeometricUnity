@@ -72,7 +72,12 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 656. Phase655 done 2026-12-10: around a chiral
+NEXT FREE PHASE NUMBER: 657. Phase656 done 2026-12-10: NEGATIVE - the
+chiral background of Phase655 does not produce a net-chiral fermion spectrum;
+it pairs the two halves of the non-chiral content. Phase655 independently
+verified with a proved mechanism: the displacement is constrained away and the
+branch is plain gravity. See the journal entry "Soldered branch closed".
+Phase655 done 2026-12-10: around a chiral
 non-zero displacement background the draft's first-order Lagrangian contains an
 Einstein-type term, and the healthy members are exactly the chirally projected
 ones, where the quadratic theory is the linearised Einstein form and nothing
