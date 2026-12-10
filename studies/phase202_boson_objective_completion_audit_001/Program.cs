@@ -58,6 +58,7 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase664Path = "studies/phase664_mixed_handedness_content_and_mechanism_audit_001/output/mixed_handedness_content_and_mechanism_audit_summary.json";
 const string Phase663Path = "studies/phase663_charged_vector_spinor_consistency_audit_001/output/charged_vector_spinor_consistency_audit_summary.json";
 const string Phase662Path = "studies/phase662_one_form_spinor_healthy_content_audit_001/output/one_form_spinor_healthy_content_audit_summary.json";
 const string Phase661Path = "studies/phase661_observer_induced_positive_spinor_form_audit_001/output/observer_induced_positive_spinor_form_audit_summary.json";
@@ -507,6 +508,7 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase664 = File.Exists(Phase664Path) ? JsonDocument.Parse(File.ReadAllText(Phase664Path)) : null;
 using var phase663 = File.Exists(Phase663Path) ? JsonDocument.Parse(File.ReadAllText(Phase663Path)) : null;
 using var phase662 = File.Exists(Phase662Path) ? JsonDocument.Parse(File.ReadAllText(Phase662Path)) : null;
 using var phase661 = File.Exists(Phase661Path) ? JsonDocument.Parse(File.ReadAllText(Phase661Path)) : null;
@@ -1269,6 +1271,12 @@ var chargedVectorSpinorConsistencyAuditPassed = chargedVectorSpinorConsistencyAu
     && JsonInt(phase663.RootElement, "checksPassed") == 26
     && JsonInt(phase663.RootElement, "checksTotal") == 26
     && JsonInt(phase663.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var mixedHandednessContentAndMechanismAuditMaterialized = phase664 is not null;
+var mixedHandednessContentAndMechanismAuditPassed = mixedHandednessContentAndMechanismAuditMaterialized
+    && JsonString(phase664!.RootElement, "terminalStatus") == "mixed-handedness-content-and-mechanism-audit-complete-exploration-reproduced-two-family-content-only-by-choice-on-tuned-locus-draft-type-operator-gives-one-no-mechanism-forces-two"
+    && JsonInt(phase664.RootElement, "checksPassed") == 31
+    && JsonInt(phase664.RootElement, "checksTotal") == 31
+    && JsonInt(phase664.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11933,6 +11941,14 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase663!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase663.RootElement, "checksPassed")}; checkCount={JsonInt(phase663.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase663.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase663 artifact not materialized",
         Phase663Path),
+    new ObjectiveChecklistItem(
+        "mixed-handedness-content-and-mechanism-audit-materialized",
+        "Our construction with chirality confined to spin-half fields and a vector-like massive vector-spinor sector: representation facts, free-level health, and five candidate mechanisms for forcing the content; exact port of two exploratory computations, no comparison with observation, no physical claim.",
+        mixedHandednessContentAndMechanismAuditPassed ? "passed" : "failed",
+        mixedHandednessContentAndMechanismAuditMaterialized
+            ? $"terminalStatus={JsonString(phase664!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase664.RootElement, "checksPassed")}; checkCount={JsonInt(phase664.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase664.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase664 artifact not materialized",
+        Phase664Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

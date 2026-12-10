@@ -30559,3 +30559,21 @@ only, with none of the conditions established.
 For the draft's own full-spinor content the massless charged case fails the
 same way, but a mass is available without breaking anything; the draft's text
 is silent on the matter. Not promoted; no prediction.
+
+### Mixed handedness: Phase664 (2026-12-10)
+
+Phases 662 and 663 pulled in opposite directions, and the user asked whether
+that pointed to an upstream mistake. It did: the main session had applied one
+handedness to the whole one-form field, which makes its vector-spinor part
+chiral, and a chiral charged field of that kind can neither stay massless nor
+get a mass. Chirality has to sit in spin-half fields only.
+
+The corrected content was explored outside the repo and then re-implemented
+exactly here. It is consistent at free level: two massless chiral families, a
+massive vector-like vector-spinor multiplet, a massive vector-like 144-type
+multiplet. But it holds only by choice. The two families are massless only if
+one trace part is removed, the healthy members lie on a tuned locus, and none
+of five candidate mechanisms forces the arrangement. Requiring kinetic terms
+covariant in fourteen dimensions leaves no healthy member in the scan, and the
+draft's own operator gives one family in its one healthy reading. The forced
+two-plus-one reading of Phase662 is withdrawn. Not promoted; no prediction.
