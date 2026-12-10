@@ -30425,3 +30425,27 @@ same coset gives the same; (4) fourth-order terms the construction also
 contains were not analysed; (5) the construction breaks local boost invariance,
 with all speeds different from one. The main session checked the key algebra
 separately.
+
+### Observer field tested: Phase659 (2026-12-10)
+
+The main session proposed two fixes for the non-robustness of Phase658's
+relations. Both fail.
+
+The proposed principle (the action is fixed by the internal symmetry; soldering
+adds no invariants) does not isolate the minimal term: the frame makes the
+other contractions legitimate, and the only rule that excludes them also
+excludes the gravity term. The minimal action is a choice.
+
+Including the dressed gauge-kinetic term with an independent connection gives
+an unhealthy theory whenever the rotation block is present, with two massive
+shells of mass-squared ratio exactly -2. The positive dressing cures the
+kinetic sign but not the indefinite connection-squared part of the gravity
+term. A healthy slice exists with one block switched off; there one of the two
+Phase658 relations survives and the other is replaced. Selecting that slice is
+a further hand-made input. Ten such inputs in all; nothing specific to the
+draft enters.
+
+STANDING. The observer-field thread yields relations only by choice, in a
+construction added by us, with generic content. It is not a prediction of the
+draft's theory and is not promoted. With this the constructive attempts are
+exhausted as well as the audits: no valid prediction exists.

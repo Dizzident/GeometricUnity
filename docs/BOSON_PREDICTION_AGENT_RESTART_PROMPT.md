@@ -72,7 +72,12 @@ all three Phase192/203 promoted rows are demoted as not valid predictions;
 effectiveValidPredictionCount=0. Wired across generator (before Phase627), traversal,
 scanner exclusions, Phase101, Phase202 (now 407 passed/4 failed; the fourth failure is
 the closed Phase627 row) and the integrity verifier, which passes when run directly.
-NEXT FREE PHASE NUMBER: 659. Phase658 done 2026-12-10: adding an observer
+NEXT FREE PHASE NUMBER: 660. Phase659 done 2026-12-10: NEGATIVE - no
+symmetry principle forces the minimal observer-field action, and the full
+dressed form with an independent connection is unhealthy. The observer-field
+thread does not yield a principled relation. See the journal entry
+"Observer field tested: Phase659".
+Phase658 done 2026-12-10: adding an observer
 field (OUR addition) to the soldered branch gives, in its minimal version, two
 parameter-free relations among three propagation speeds; they do not survive
 further admissible contractions and are not distinctive. NOT a promoted claim.

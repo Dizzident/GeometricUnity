@@ -1,0 +1,77 @@
+Phase659 - predictions and health criteria written BEFORE any program of this study was compiled or run.
+(Hand reasoning or recollection as marked. No measured values; nothing here is a statement about nature.
+OUR construction: phase658's observer field with the action of the abstract-bundle completion, first-order.)
+
+CONVENTIONS (fixed now)
+ Signature (+,-,-,-) for both the coordinate and the internal index. Fields about the flat background
+ e = 1, omega = 0, u = (1,0,0,0): frame fluctuation f^I_mu (16), Lorentz connection omega_mu^{IJ} (24),
+ observer fluctuation v^i (3; v^0 = 0 by the internal unit constraint). Momentum along z.
+   L = sE * E * e e^mu_I e^nu_J R_mu nu^{IJ}(omega)                       (first-order gravity; sign sE fixed by control C1)
+     - (1/4) sum_AB m_AB F^A_mu nu F^B mu nu,  m = a_rot on (12,13,23), a_boost on (01,02,03), cross a_x = 0
+     + eps E eta^{mu nu} sum_i D_mu u^i D_nu u^i ,  D_mu u^I = d_mu u^I + omega_mu^I_J u^J
+ (the last line is -eps E g^{mu nu} eta_IJ D u^I D u^J, i.e. c1 = eps in phase658's convention).
+ Variant A (main line, "the action the principle gives"): omega independent.
+ Variant B (control / comparison): torsion constrained to zero by a multiplier (24 more fields).
+ Dressed positive form: a_rot > 0 and a_boost > 0. Invariant (indefinite) form: a_boost = -a_rot.
+ Analysis variable W = w^2 at fixed spatial momentum k (the pencil is made polynomial in W by rescaling the
+ time-reversal-odd fields by w; the spurious W = 0 kernel this creates is excluded and the true w = 0 kernel
+ is tested directly). Only a k^2/E matters, so k = 1 with a grid in a covers all momenta; k = 0 is run
+ separately for the rest-frame spectrum.
+
+HEALTH CRITERIA (fixed now, not to be changed after the run)
+ H1  generic kernel of the pencil = 10 (6 local Lorentz + 4 diffeomorphisms), no accidental extra kernel;
+ H2  no root with W < 0 (imaginary frequency) and no non-real root, at k = 1 for every grid value of a and at k = 0;
+ H3  every W > 0 shell has residue form positive on the kernel modulo gauge (rational shell: inertia (n,0);
+     irrational shell: inertia jump of the pencil across the shell = + multiplicity). The sign is anchored by the
+     controls (first-order gravity alone positive; compact gauge field with positive coefficient positive);
+ H4  no Jordan chain at any W != 0 shell and no physical kernel at w = 0 with k != 0;
+ healthy = H1..H4. Speeds squared above 1 are recorded and NOT counted as unhealthy.
+
+PREDICTIONS
+ Q1
+ P1  [hand] Under an internal Lorentz rotation of (u, Du, F) with the frame held fixed: K1 = g^{mu nu} eta(Du,Du)
+     and the dressed gauge-kinetic term are invariant; the three other two-derivative contractions (divergence
+     squared K2, transposed K3, u-contracted K4) are NOT, and the first-order gravity term e e F is NOT either.
+ P2  [hand] Under a simultaneous local Lorentz rotation of the frame and of (u, Du, F) all six are invariant.
+     Hence the answer to Q1 as posed is NO: the frame makes the extra contractions legitimate scalars, and the
+     naive principle would also delete the gravity term. "K1 only" is a choice (the phase642 dichotomy), not forced.
+ P3  [hand/recalled from 658] Counts: so(3)-invariant symmetric forms on so(1,3): 3 (2 parity even);
+     so(1,3)-invariant: 2 (1 even); invariant metrics on the 3 boosts: 1; so(3)-invariant quadratic forms on
+     Du (12 components): 5 (4 even); linear functionals of a general (no pair symmetry) curvature on
+     Lambda^2 (x) Lambda^2: so(1,3)-invariant 2 (1 even), so(3)-invariant 4 (2 even).
+     Torsion-squared and torsion-Du counts: not predicted (so(1,3)-invariant even torsion-squared: 3, recalled).
+ Q2
+ P4  [hand] Gauge kernel 10 at generic parameters, annihilated by the explicit local-Lorentz and diffeo vectors.
+ P5  [hand] Rest-frame (k = 0) spectrum of the rotation block of the connection: the first-order gravity term gives
+     the spatial rotation connection w_il a "mass" form proportional to (tr w)^2 - tr(w w^T)-type with OPPOSITE
+     signs on the pseudoscalar (trace) and the spin-2 (symmetric traceless) parts, in ratio -2. Both have the same
+     kinetic coefficient a_rot. So for EVERY a_rot != 0, of either sign, one of them has W < 0.
+     => the main-line theory (variant A) is UNHEALTHY at every grid point with a_rot != 0: healthy region EMPTY
+     for the dressed positive form. The dressed form cures the boost-block KINETIC sign only; the indefinite
+     algebraic form of the first-order gravity term is what fails. Parameter-free number: m2(0-)/m2(2-) = -2.
+ P6  [hand, less sure] Boost block at k = 0: m2(2+) and m2(0+) proportional to (s + eps) and (-2s + eps) times
+     E/a_boost with s = +1 or -1; not both positive unless eps > 1 or eps > 2.
+ P7  [guess, 55%] On the slice a_rot = 0, a_boost > 0 there is still no healthy point (boost block needs eps > 1
+     while the long-wavelength sector needs eps < 1).
+ P8  [recalled] Invariant-form case a_boost = -a_rot (Lorentz-invariant gauge theory of the Lorentz connection
+     plus first-order gravity, eps = 0): flagged unhealthy.
+ P9  [hand] Controls: first-order gravity alone: one shell, W = k^2, helicity 2 only, positive (2,0) in the native
+     Lorentz-invariant run of the linked phase637 model and of this study's own pencil; compact gauge field with
+     positive coefficient: positive residues, with negative coefficient: negative.
+ Relations
+ P10 [hand] Variant B at a = 0 reproduces phase658 exactly: W = s k^2 with s2 = 1/(1-eps),
+     s1 = (2-eps)/(2(1-eps)), s0 = (2-eps)/((1-eps)(2+eps)), all positive residue for 0 < eps < 1.
+ P11 [hand, 70%] Variant A at a = 0 does NOT reproduce phase658: with an independent connection the observer
+     field sources torsion; integrating the connection out shifts the four effective coefficients at second order
+     in eps, and because c1 + c4 is itself of order eps the spin-1 speed changes at relative order eps.
+     The relation 2 s1 - s2 - 1 = 0 FAILS for variant A; the second relation is expected to fail as well.
+     (The brief expected the a -> 0 limit to reproduce phase658; I predict it does so only for variant B.)
+ P12 [hand] Leading long-wavelength speeds are independent of a_rot, a_boost (the gauge-kinetic term is of
+     relative order a k^2 / E); the first correction to W is linear in (a_rot, a_boost) times k^4 / E.
+ P13 [guess, 65%] Variant B with a != 0 (fourth-order metric theory) is unhealthy at every grid point.
+ Trace item
+ P14 [hand] With gauge algebra so(1,3) only and no independent fibre field, the fibre form G_lambda does not enter
+     the bosonic quadratic action; the dressed adjoint form restricted to the image of so(1,3) is the same (6,0)
+     with or without the trace reflection, because the trace reflection commutes with the image of so(1,3).
+ Ledger
+ P15 [hand] Nothing specific to the draft enters (generic); no parameter-free output survives in a healthy theory.

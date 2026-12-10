@@ -1,0 +1,286 @@
+{
+  "phaseId": "phase659-observer-field-symmetry-fixed-action-health-audit",
+  "terminalStatus": "observer-field-symmetry-fixed-action-audit-complete-k1-only-is-a-choice-full-dressed-form-unhealthy-healthy-only-on-one-block-slice",
+  "checksPassed": 36,
+  "checksTotal": 36,
+  "promotedPhysicalMassClaimCount": 0,
+  "claimBoundary": "OUR construction (observer field added to the soldered branch, action of the abstract-bundle completion); not the author\u0027s theory; no measured value; no comparison with observation; nothing here is a validated prediction",
+  "calibratedGravitySign": -1,
+  "verdict": {
+    "q1": "CHOICE, not principle: with a frame every extra contraction is a local-Lorentz scalar; the only rule that keeps K1 alone (frame used solely through the metric) also deletes the first-order gravity term, so the minimal action is a mixed prescription, the phase642 dichotomy.",
+    "q2": "Independent connection: healthy region is the variety a_rot = 0 (with a_boost \u003E= 0, eps \u003E 0): five propagating massless-type modes, no massive shell. Any a_rot != 0, of either sign, gives an imaginary-frequency shell. The full dressed positive form (both blocks positive) is unhealthy at every grid point, in both the independent-connection and the torsion-free variant.",
+    "relations": "Independent connection, leading order: s2 = 1 \u002B eps, s1 = 1 \u002B eps/2, s0 = 1. 2 s1 - s2 - 1 = 0 survives; the second phase658 relation does not and is replaced by s0 = 1. Torsion-free variant: both phase658 relations at leading order. At finite momentum on the healthy slices only s0 = 1 (independent connection) stays exact.",
+    "ledger": "healthy slice: free = eps and one length scale a_boost/E; outputs = three long-wavelength speeds (two relations) and the ratio 2 of the two dispersion scales. Hand-made inputs: 9 (listed in STUDY.md).",
+    "distinctive": "generic: nothing specific to the draft enters; the fibre form, lambda and the representation content only rescale eps",
+    "symmetry": "the background u = (1,0,0,0) breaks local boost invariance spontaneously; every speed except s0 differs from one"
+  },
+  "predictions": [
+    {
+      "id": "P1",
+      "status": "held",
+      "note": "internal-only rotation: K1 and gauge-kinetic invariant; K2, K3, K4 and the gravity term not"
+    },
+    {
+      "id": "P2",
+      "status": "held",
+      "note": "simultaneous rotation: all invariant; Q1 answer is NO"
+    },
+    {
+      "id": "P3",
+      "status": "held",
+      "note": "invariant counts"
+    },
+    {
+      "id": "P4",
+      "status": "held",
+      "note": "gauge kernel 10"
+    },
+    {
+      "id": "P5",
+      "status": "held",
+      "note": "rotation-block shells with mass-squared ratio -2; dressed form unhealthy at every grid point"
+    },
+    {
+      "id": "P6",
+      "status": "refuted",
+      "note": "predicted boost-block rest-frame shells depending on eps; there are none: the frame equations freeze the boost connection at k = 0"
+    },
+    {
+      "id": "P7",
+      "status": "refuted",
+      "note": "predicted no healthy point on a_rot = 0; the whole slice with a_boost \u003E= 0 is healthy"
+    },
+    {
+      "id": "P8",
+      "status": "held",
+      "note": "invariant form flagged"
+    },
+    {
+      "id": "P9",
+      "status": "held",
+      "note": "controls"
+    },
+    {
+      "id": "P10",
+      "status": "held",
+      "note": "torsion-free a = 0 reproduces phase658"
+    },
+    {
+      "id": "P11a",
+      "status": "held",
+      "note": "independent connection at a = 0 does not reproduce the phase658 speeds"
+    },
+    {
+      "id": "P11b",
+      "status": "refuted",
+      "note": "predicted 2 s1 - s2 - 1 = 0 fails for the independent connection; it holds exactly"
+    },
+    {
+      "id": "P11c",
+      "status": "held",
+      "note": "second relation fails for the independent connection (replaced by s0 = 1)"
+    },
+    {
+      "id": "P12",
+      "status": "held",
+      "note": "leading speeds independent of a; first correction linear in (a_rot, a_boost)"
+    },
+    {
+      "id": "P13",
+      "status": "refuted",
+      "note": "predicted torsion-free a != 0 unhealthy everywhere; it is healthy on the slice a_boost = 0"
+    },
+    {
+      "id": "P14",
+      "status": "held",
+      "note": "fibre form does not enter"
+    },
+    {
+      "id": "P15",
+      "status": "refuted-in-part",
+      "note": "nothing specific to the draft enters (held, inferred); \u0027no parameter-free output survives in a healthy theory\u0027 refuted: the healthy slice has s0 = 1 and 2 s1 - s2 - 1 = 0"
+    }
+  ],
+  "checks": [
+    {
+      "checkId": "sector-decomposition-complete",
+      "passed": true,
+      "detail": "A[43]: (\u002B,0):10x1 (-,0):5x1 (\u002B,1):11x2 (\u002B,2):3x2 (\u002B,3):0x2; B[67]: (\u002B,0):14x1 (-,0):9x1 (\u002B,1):17x2 (\u002B,2):5x2 (\u002B,3):0x2"
+    },
+    {
+      "checkId": "quadratic-form-symmetric-real",
+      "passed": true,
+      "detail": "graded-real quadratic form symmetric at 10 random rational (parameter, covector) points [computed]"
+    },
+    {
+      "checkId": "gauge-vectors-annihilated",
+      "passed": true,
+      "detail": "6 local-Lorentz \u002B 4 diffeomorphism vectors annihilated, variants A and B, 5 random points each [computed]"
+    },
+    {
+      "checkId": "generic-rank",
+      "passed": true,
+      "detail": "generic rank A 33 = 43 - 10, B 57 = 67 - 10 [computed]"
+    },
+    {
+      "checkId": "rotation-reflection-time-reversal",
+      "passed": true,
+      "detail": "rotation about the momentum axis, reflection y -\u003E -y and time reversal (with u -\u003E -u) are symmetries of the form [computed]"
+    },
+    {
+      "checkId": "control-phase637-first-order-gravity",
+      "passed": true,
+      "detail": "linked phase637 model through the linked analyser: N=40 g=10 deg=2 nonreal=0 | u=0 [massless] ker=12 res=(2,0,10) jordan\u003E=2:0 jump=(\u002B2,-2) [computed]"
+    },
+    {
+      "checkId": "control-own-first-order-gravity",
+      "passed": true,
+      "detail": "this study\u0027s frame \u002B connection pencil, native Lorentz-invariant run, calibrated sign sE = -1: N=40 g=10 deg=2 nonreal=0 | u=0 [massless] ker=12 res=(2,0,10) jordan\u003E=2:0 jump=(\u002B2,-2) hel:phys{\u002B-2:1} radical{0:4} [computed]"
+    },
+    {
+      "checkId": "control-compact-gauge-sign",
+      "passed": true,
+      "detail": "three abelianised gauge fields: coefficient \u002B1 -\u003E residue (6,0); -1 -\u003E (0,6); boost block \u002B1 -\u003E (6,0) [computed]"
+    },
+    {
+      "checkId": "control-invariant-form-flagged-unhealthy",
+      "passed": true,
+      "detail": "native run: spacelike shell; residues of both signs :: N=40 g=10 deg=8 nonreal=0 | u=-2 [spacelike] ker=15 res=(2,3,10) jordan\u003E=2:0 jump=(-1,\u002B1) hel:phys{0:1,\u002B-1:1,\u002B-2:1} radical{0:4,\u002B-1:3} | u=0 [massless] ker=12 res=(2,0,10) jordan\u003E=2:0 jump=(\u002B2,-2) hel:phys{\u002B-2:1} radical{0:4} | u=4 [massive] ker=11 res=(1,0,10) jordan\u003E=2:0 jump=(\u002B1,-1) hel:phys{0:1} radical{0:1} spins:spin0x1 [computed]"
+    },
+    {
+      "checkId": "control-invariant-form-other-sign-flagged",
+      "passed": true,
+      "detail": "spacelike shell; residues of both signs :: N=40 g=10 deg=8 nonreal=0 | u=-4 [spacelike] ker=11 res=(1,0,10) jordan\u003E=2:0 jump=(\u002B1,-1) hel:phys{0:1} radical{0:1} | u=0 [massless] ker=12 res=(2,0,10) jordan\u003E=2:0 jump=(\u002B2,-2) hel:phys{\u002B-2:1} radical{0:4} | u=2 [massive] ker=15 res=(0,5,10) jordan\u003E=2:0 jump=(-5,\u002B5) hel:phys{0:1,\u002B-1:1,\u002B-2:1} radical{0:4,\u002B-1:3} spins:spin2x1 [computed]"
+    },
+    {
+      "checkId": "control-own-gravity-w-variable",
+      "passed": true,
+      "detail": "same pencil in the variable W = w^2 at k = 1: (\u002B,0): - | (-,0): - | (\u002B,1): - | (\u002B,2): W=1 x1 [positive] | (\u002B,3): - -\u003E healthy, positive modes 2 [computed]"
+    },
+    {
+      "checkId": "control-torsion-free-a0-reproduces-phase658",
+      "passed": true,
+      "detail": "eps=1/4: s2=4/3 s1=7/6 s0=28/27 [healthy]; eps=1/2: s2=2 s1=3/2 s0=6/5 [healthy]; eps=3/4: s2=4 s1=5/2 s0=20/11 [healthy] [computed]"
+    },
+    {
+      "checkId": "control-torsion-free-a0-unhealthy-outside-unit-interval",
+      "passed": true,
+      "detail": "eps = -1/2 and eps = 3/2 flagged unhealthy, as in phase658 [computed]"
+    },
+    {
+      "checkId": "variantA-a0-speeds-rational-functions",
+      "passed": true,
+      "detail": "independent connection, a = 0, 20 values of eps: s2 = (eps \u002B 1) / (1); s1 = ((1/2)eps \u002B 1) / (1); s0 = (1) / (1) [computed: exact shells, rational functions fitted through all samples]"
+    },
+    {
+      "checkId": "variantA-first-momentum-correction",
+      "passed": true,
+      "detail": "first-order shift of each long-wavelength shell computed from the kernel vector; exact inertia bracket within 5 per cent at a = 1/2000 in 72 cases; (\u002B,2): alpha = ((-1/2)eps^2 \u002B (-1/2)eps) / (1); beta = ((-1/2)eps) / (1) || (\u002B,1): alpha = ((-1/8)eps^2 \u002B (-1/8)eps) / (1); beta = ((-1/8)eps) / (1) || (\u002B,0): alpha = (0) / (1); beta = (0) / (1) [computed]"
+    },
+    {
+      "checkId": "variantA-dressed-positive-form-unhealthy-everywhere",
+      "passed": true,
+      "detail": "both blocks positive: 0/112 healthy grid points; rotation block alone (a_boost = 0): 0/28; invariant form: 0/28; other signs: 0/35 [computed]"
+    },
+    {
+      "checkId": "variantA-any-rotation-block-coefficient-unhealthy",
+      "passed": true,
+      "detail": "every healthy grid point has a_rot = 0 (including a_rot = \u002B-1/1024 unhealthy): the limit a_rot -\u003E 0 is discontinuous [computed]"
+    },
+    {
+      "checkId": "variantA-healthy-slice-arot-zero",
+      "passed": true,
+      "detail": "a_rot = 0, a_boost in {1/1024, 1/16, 1, 16}, eps in {0, 1/4, 1/2, 3/4, 3/2, 5/2, 4}: 28/28 healthy; propagating modes 2 (eps = 0) or 5 = 2 \u002B 2 \u002B 1 (eps \u003E 0); no massive shell [computed]"
+    },
+    {
+      "checkId": "variantA-slice-exact-dispersion",
+      "passed": true,
+      "detail": "a_rot = 0: W2 = k^2 [1 \u002B eps E/(E \u002B a_boost k^2/2)], W1 = k^2 [1 \u002B eps E/(2 (E \u002B a_boost k^2/4))], W0 = k^2 exactly at 66 grid points (both signs of a_boost and of eps; 3 of them have an expected W = 0, found as a static kernel) and 8/8 random rational (E, a_boost, eps, k) with all four positive [computed; closed forms read off the first run, then verified]"
+    },
+    {
+      "checkId": "variantA-slice-sign-of-aboost",
+      "passed": true,
+      "detail": "eps \u003E 0, a_rot = 0: a_boost \u003E 0 healthy at 25/25 grid points; a_boost \u003C 0 healthy at 15/30, and at 0/10 once |a_boost| k^2 \u003E= 8E (beyond the poles at a_boost k^2 = -2E, -4E). Since only a_boost k^2/E enters, every a_boost \u003C 0 is unhealthy at large momentum; the healthy slice is a_boost \u003E= 0 [computed on the grid; the all-momenta statement is inferred from the scaling]"
+    },
+    {
+      "checkId": "variantA-rest-frame-spectrum",
+      "passed": true,
+      "detail": "k = 0, 10 parameter sets (random E, both signs of a_rot): massive shells are exactly a spin-2 multiplet at W = -2E/a_rot (helicities 2, 1 and the reflection-odd helicity 0: parity odd) and a reflection-odd spin-0 at W = \u002B4E/a_rot; independent of a_boost and eps; none when a_rot = 0. Ratio m2(0-)/m2(2-) = -2: one of the two is at imaginary frequency for either sign of a_rot [computed; the spin and parity assignment from the sector content is inferred]"
+    },
+    {
+      "checkId": "variantB-dressed-positive-form-unhealthy-everywhere",
+      "passed": true,
+      "detail": "torsion-free variant, both blocks positive: 0/36 healthy [computed]"
+    },
+    {
+      "checkId": "variantB-healthy-slice-aboost-zero",
+      "passed": true,
+      "detail": "torsion-free variant: healthy grid points 15/96, all with a_boost = 0; a_boost = 0, a_rot \u003E 0, 0 \u003C= eps \u003C 1: 12/12 [computed]"
+    },
+    {
+      "checkId": "variantB-slice-spin2-dispersion",
+      "passed": true,
+      "detail": "torsion-free, a_boost = 0: W2 = k^2 / (1 - eps/(1 \u002B a_rot k^2/(2E))) at all slice grid points; relation 2 s1 - s2 - 1 = 0 holds only at leading order in k (fails at every slice point with a_rot \u003E 0, eps \u003E 0) [computed]"
+    },
+    {
+      "checkId": "eps-zero-limit-pure-gauge-plus-gravity",
+      "passed": true,
+      "detail": "eps = 0: with the observer fluctuation kept the kernel is 10 \u002B 3 and the shells equal those of the 40-field gauge-plus-gravity pencil; a_rot = 0, a_boost = 1: (\u002B,0): - | (-,0): - | (\u002B,1): - | (\u002B,2): W=1 x1 [positive] | (\u002B,3): - -\u003E healthy; a_rot = a_boost = 1: (\u002B,0): - | (-,0): W=~-1.82843 x1 [imaginary-frequency], W=~3.82843 x1 [positive] | (\u002B,1): W=-2 x1 [imaginary-frequency] | (\u002B,2): W=1 x1 [positive], W=-3 x1 [imaginary-frequency] | (\u002B,3): - -\u003E imaginary-frequency [computed]"
+    },
+    {
+      "checkId": "variantA-a0-differs-from-phase658",
+      "passed": true,
+      "detail": "independent connection, a = 0: s2 = 1 \u002B eps, s1 = 1 \u002B eps/2, s0 = 1; none of the three equals the phase658 (torsion-free) value at any sampled eps != 0 [computed]"
+    },
+    {
+      "checkId": "relation-one-survives-variantA",
+      "passed": true,
+      "detail": "2 s1 - s2 - 1 = 0 at 20/20 sampled eps (leading order in momentum; exact at a = 0) [computed]"
+    },
+    {
+      "checkId": "relation-two-replaced-variantA",
+      "passed": true,
+      "detail": "s0 (3 s2 - 1) - s2 (s2 \u002B 1) = 0 holds at 0/20 sampled eps; instead s0 = 1 exactly at all 20 [computed]"
+    },
+    {
+      "checkId": "variantA-a0-healthy-for-all-positive-eps",
+      "passed": true,
+      "detail": "a = 0, independent connection: healthy exactly at the sampled eps \u003E 0 (up to eps = 3; no upper bound at eps = 1): 1/10, 1/7, 1/5, 1/4, 1/3, 2/5, 1/2, 3/5, 2/3, 3/4, 4/5, 9/10, 5/4, 3/2, 7/3, 3, 5/2 [computed]"
+    },
+    {
+      "checkId": "variantA-first-correction-closed-form",
+      "passed": true,
+      "detail": "W2 = (1\u002Beps) k^2 - (eps/2)[(1\u002Beps) a_rot \u002B a_boost] k^4/E, W1 = (1\u002Beps/2) k^2 - (eps/8)[(1\u002Beps) a_rot \u002B a_boost] k^4/E, W0 = k^2 \u002B 0 k^4, at 12 values of eps; ratio of the k^4 coefficients spin-1 : spin-2 = 1/4 [computed; formal when a_rot != 0 because that theory is unhealthy]"
+    },
+    {
+      "checkId": "q1-invariant-counts",
+      "passed": true,
+      "detail": "so3InvariantFormsOnSo13 = 3 (2 parity even): rotation block 1, boost block 1, cross 1; so13InvariantFormsOnSo13 = 2 (1 parity even); invariantMetricsOnCoset = 1; so3InvariantQuadraticFormsOnDu = 5 (4 parity even); curvatureLinearSo13 = 2 (1 parity even); curvatureLinearSo3 = 4 (2 parity even); torsionSquaredSo13 = 5 (3 parity even); torsionSquaredSo3 = 16 (10 parity even); torsionTimesDuSo3 = 12 (6 parity even); torsionLinearSo3 = 2 (1 parity even); duLinearSo3 = 1 (1 parity even) [computed: exact ranks of the invariance equations]"
+    },
+    {
+      "checkId": "q1-simultaneous-local-lorentz-all-invariant",
+      "passed": true,
+      "detail": "frame and (u, Du, F) rotated together by a rational Lorentz matrix, 6 random samples: K1, K2 = (e.Du)^2, K3, K4, the first-order gravity scalar and the dressed gauge-kinetic scalar are ALL invariant [computed]"
+    },
+    {
+      "checkId": "q1-internal-only-rotation-pattern",
+      "passed": true,
+      "detail": "(u, Du, F) rotated with the frame held fixed (and conversely), 6 samples: invariant = K1 and the dressed gauge-kinetic scalar only; K2, K3, K4 AND the first-order gravity scalar change in every sample [computed]"
+    },
+    {
+      "checkId": "q1-phase658-contractions-reproduced",
+      "passed": true,
+      "detail": "with the frame converting the form index: P.P = 8 K1, P_abc P^bac = 4 (K3 \u002B K4), (P^a_ac)^2 = 4 (K2 \u002B K4) at every sample [computed]"
+    },
+    {
+      "checkId": "q1-dressed-form-positive-and-normalised",
+      "passed": true,
+      "detail": "dressed adjoint form: (6,0) at every sampled u for positive block coefficients; equals 2 diag(a_boost x3, a_rot x3) at u = (1,0,0,0) [computed]"
+    },
+    {
+      "checkId": "trace-item-fibre-form-does-not-enter",
+      "passed": true,
+      "detail": "the trace reflection commutes with the image of so(1,3) on the Sym^2 fibre (True); the dressed adjoint form restricted to that image is the same matrix with the vector-induced involution alone and with the trace reflection added, inertia (6,0,0) (6,0,0) (6,0,0) at 3 rational u [computed]. No field valued in the Sym^2 fibre occurs in this action, so the one negative trace direction of phase658 is not met here [proved from the field content]"
+    }
+  ]
+}
