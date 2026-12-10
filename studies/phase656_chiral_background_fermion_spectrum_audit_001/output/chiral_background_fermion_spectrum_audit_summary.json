@@ -1,0 +1,280 @@
+{
+  "phaseId": "phase656-chiral-background-fermion-spectrum-audit",
+  "terminalStatus": "chiral-background-fermion-spectrum-audit-complete-no-net-chirality",
+  "checksPassed": 29,
+  "checksTotal": 29,
+  "checks": [
+    {
+      "checkId": "clifford-model-and-volume-element",
+      "passed": true,
+      "detail": "Cl(7,7) on the 128-dimensional real Fock space (phase635/645 model, linked): Clifford relations and C Gamma_a = Gamma_a^T C hold (True, True); Omega = product of the 14 generators squares to \u002B1, anticommutes with every generator and equals minus the Fock parity: S\u002B (even states, the convention of phase653) is the Omega = -1 eigenspace. Tangent directions: time e6, space f4 f5 f6; normal: e0..e5 (\u002B), f0..f3 (-)"
+    },
+    {
+      "checkId": "invariant-forms-pair-opposite-half-spinors",
+      "passed": true,
+      "detail": "the two Spin(7,7)-invariant bilinear forms on S: C (block type -1, symmetry -1) and C Omega (block type -1, symmetry 1); block type -1 = pairs S\u002B with S- only. Exactly one is antisymmetric (C). For anticommuting real fields nu^T C (a \u002B b Omega) nu keeps only the antisymmetric structure: the chiral projector cannot survive in a nu-nu term"
+    },
+    {
+      "checkId": "background-identities",
+      "passed": true,
+      "detail": "T0_a = Gamma_a (1 \u002B s Omega) for the 4 tangent a (0 for normal a; the constant c of phase655 is absorbed in the family coefficients), s = \u002B-1: Gamma^a T0_a = 4 (1 \u002B s Omega); T0_a Gamma^a = 4 (1 - s Omega); T0_a T0_b = 0 for all a, b (the two opposite projectors multiply to zero, as in phase655); (1/2) ad_Omega T0 = -s T0 (charge -s under half the adjoint action of Omega, with this orientation of Omega). All as exact identities of 128 x 128 integer matrices"
+    },
+    {
+      "checkId": "word-family-counts",
+      "passed": true,
+      "detail": "bilinears linear in T with T acting on S by Clifford multiplication and every index contracted with a gamma or the metric, modulo the Clifford relations: nu-nu 2, nu-zeta 5, zeta-nu 5, zeta-zeta 14 (6 with one metric contraction \u002B 2^3 placements of three gammas around T): 26 words; index balance verified for each"
+    },
+    {
+      "checkId": "word-family-span-on-background",
+      "passed": true,
+      "detail": "exact rank of the span of the forms on the background (same for s = \u002B1 and s = -1: True): Hermitian reading 8 (26 words), 10 (52 words, both projectors); operator reading 16 and 20. By sector (Hermitian minimal/extended): nu-nu 1/1, nu-zeta with zeta-nu 3/4, zeta-zeta 4/5. The two nu-nu words are equal after antisymmetrisation although one carries (1 \u002B s Omega) and the other (1 - s Omega); every zeta-nu word is minus the transpose of a nu-zeta word (True), i.e. the same real bilinear. Upper bound from spin(1,3) x spin(6,4): 22 (hand count, not computed)"
+    },
+    {
+      "checkId": "every-background-term-pairs-the-two-halves",
+      "passed": true,
+      "detail": "half A = {nu\u002B, zeta-} (nu even, zeta odd Fock parity: the half above the dashed line of the draft\u0027s section 11 diagram), half B = {nu-, zeta\u002B}. Every one of the 26 words, antisymmetrised, has non-zero entries only between a half-A and a half-B component (True): the background is an odd Clifford element, so each term linear in it is a cross-half mass-type term; none acts inside one half. The projector decides WHICH cross pairing: for s = \u002B1 the nu-zeta words pair: nz1: nu-(B) with zetaT-(A), nz2: nu-(B) with zetaN-(A); nu-(B) with zetaT-(A), nz3: nu\u002B(A) with zetaN\u002B(B); nu\u002B(A) with zetaT\u002B(B), nz4: nu\u002B(A) with zetaN\u002B(B); nu\u002B(A) with zetaT\u002B(B), nz5: nu-(B) with zetaN-(A); nu-(B) with zetaT-(A), zn1: nu-(B) with zetaT-(A), zn2: nu-(B) with zetaN-(A); nu-(B) with zetaT-(A), zn3: nu\u002B(A) with zetaN\u002B(B); nu\u002B(A) with zetaT\u002B(B), zn4: nu\u002B(A) with zetaN\u002B(B); nu\u002B(A) with zetaT\u002B(B), zn5: nu-(B) with zetaN-(A); nu-(B) with zetaT-(A)"
+    },
+    {
+      "checkId": "residual-symmetry",
+      "passed": true,
+      "detail": "a generic member of the 52-word family (Hermitian form): annihilated by every tested generator of spin(1,3) (rotation, two boosts) and of spin(6,4) (two compact, two non-compact), NOT by mixed tangent-normal generators: the background breaks spin(7,7) to spin(1,3) x spin(6,4) and nothing internal. The time kinetic form of M-std (phase653; the dressed positive normal metric) is annihilated by the compact generators only (and by rotations): the symmetry of the whole quadratic action is the Lorentz algebra times K = spin(6) x spin(4). The six commuting order-4 elements used for the block decomposition preserve all forms (True)"
+    },
+    {
+      "checkId": "block-decomposition",
+      "passed": true,
+      "detail": "joint eigenspaces of e0e1, e2e3, e4e5, f0f1, f2f3 (rotations by pi in Spin(6) x Spin(4)) and f4f5 (rotation by pi about the momentum axis), each of square -1: 64 blocks of dimension 30 over the Gaussian rationals (1920 = 64 x 30), orthogonal basis vectors of equal norm 512; every projected operator is verified to map each block into itself. Class labels: c6 = product of the three Spin(6) signs (4 versus 4bar type), c4 = product of the two Spin(4) signs (which su(2) factor); helicity = eigenvalue of J along the momentum, computed on each kernel"
+    },
+    {
+      "checkId": "kinetic-sector-of-phase653-on-the-doubled-content",
+      "passed": true,
+      "detail": "phase653\u0027s members extended verbatim to both half-spinors (1920 real components), no background term: M-std: gauge corank 128, residue (768,0,128), massless helicity-1/2 modes 704, helicity-3/2 64; M-nu-comp: gauge corank 128, residue (768,0,128), massless helicity-1/2 modes 704, helicity-3/2 64; M-zf-comp: gauge corank 128, residue (768,0,128), massless helicity-1/2 modes 704, helicity-3/2 64; M-dirac: gauge corank 0, residue (896,64,0), massless helicity-1/2 modes 896, helicity-3/2 64. The three healthy members stay healthy (twice phase653\u0027s (384,0,64)); M-dirac is the unhealthy reference (wrong-sign modes) and is not used for any verdict. 704 = 2 x (32 \u002B 32 \u002B 288): two family-type multiplets and the exotic block per half; one family-type multiplet per half is pure gauge"
+    },
+    {
+      "checkId": "one-half-is-chiral-and-the-other-half-is-its-conjugate",
+      "passed": true,
+      "detail": "criterion K1 through the same code on a single half: free nu\u002B alone: c6=\u002B,c4=\u002B|2h=\u002B1: 8, c6=\u002B,c4=-|2h=-1: 8, c6=-,c4=\u002B|2h=-1: 8, c6=-,c4=-|2h=\u002B1: 8 (a 16-type left-handed multiplet: 16 modes \u002B 16 conjugate modes; in each class only ONE helicity occurs). Half A alone: c6=\u002B,c4=\u002B|2h=\u002B1: 88, c6=\u002B,c4=\u002B|2h=-3: 8, c6=\u002B,c4=-|2h=\u002B3: 8, c6=\u002B,c4=-|2h=-1: 88, c6=-,c4=\u002B|2h=\u002B3: 8, c6=-,c4=\u002B|2h=-1: 88, c6=-,c4=-|2h=\u002B1: 88, c6=-,c4=-|2h=-3: 8: index \u002B-88 = 8 x (1 \u002B 1 \u002B 9) per class in helicity 1/2 and -\u002B8 in helicity 3/2: half A is chiral and K1 detects it. Half B alone is the same table with every helicity reversed (True): as a representation of the Lorentz algebra times ANY internal subalgebra the content is R \u002B conjugate(R). This is the counting behind the no-go below"
+    },
+    {
+      "checkId": "conjugation-symmetry-of-every-massless-table",
+      "passed": true,
+      "detail": "n(class (c6, c4), helicity h) = n(class (-c6, c4), -h) for all 123 analysed members on the three healthy kinetic members (True): the reality of the fields, as it must be"
+    },
+    {
+      "checkId": "no-net-chirality-for-generic-members",
+      "passed": true,
+      "detail": "criterion K1 (fixed before running) on the three healthy kinetic members x (5 random 26-word members \u002B 1 at s = -1 \u002B 5 random 52-word members \u002B a nu-zeta-only and a zeta-zeta-only member), integer coefficients in \u002B-1..\u002B-7: net chiral in 0 of 39. In every class the numbers of massless modes of the two helicities are equal"
+    },
+    {
+      "checkId": "no-net-chirality-for-special-members",
+      "passed": true,
+      "detail": "each of the 26 words alone, and the draft-literal member for s = \u002B-1, on the three healthy kinetic members (84 analyses): net chiral in 0. A single chirally projected word does not leave a chiral remainder either"
+    },
+    {
+      "checkId": "generic-members-leave-nothing-massless",
+      "passed": true,
+      "detail": "for every generic 26-word and 52-word member (5 \u002B 1 \u002B 5 per kinetic member, 3 kinetic members): gauge corank 0 at a spacelike and at a timelike momentum (the fermionic gauge invariance of the one-form spinor is broken by the background terms) and the kernel at the null momentum is 0: no massless fermion at all. Restricted families: nu-zeta-only: M-std: gauge 0, massless 1/2 704, 3/2 64, residue (704,0,64) | M-nu-comp: gauge 0, massless 1/2 704, 3/2 64, residue (704,0,64) | M-zf-comp: gauge 128, massless 1/2 576, 3/2 64, residue (640,0,128); zeta-zeta-only: M-std: gauge 0, massless 1/2 64, 3/2 0, residue (64,0,0) | M-nu-comp: gauge 0, massless 1/2 64, 3/2 0, residue (0,64,0) | M-zf-comp: gauge 0, massless 1/2 64, 3/2 0, residue (64,0,0)"
+    },
+    {
+      "checkId": "draft-literal-member-leaves-one-conjugate-pair-massless",
+      "passed": true,
+      "detail": "draft-literal member on the three healthy kinetic members: gauge corank 0 (the gauge invariance is broken), kernel at the null momentum 64 = 2 x 32: massless table (M-std, s = \u002B1): c6=\u002B,c4=\u002B|2h=\u002B1: 8, c6=\u002B,c4=\u002B|2h=-1: 8, c6=\u002B,c4=-|2h=\u002B1: 8, c6=\u002B,c4=-|2h=-1: 8, c6=-,c4=\u002B|2h=\u002B1: 8, c6=-,c4=\u002B|2h=-1: 8, c6=-,c4=-|2h=\u002B1: 8, c6=-,c4=-|2h=-1: 8: 8 modes of EACH helicity in EACH of the four classes: exactly one 16-type multiplet and one conjugate multiplet, helicity 1/2, no massless helicity 3/2. Residues: M-std: (64,0,0); M-nu-comp: (0,64,0); M-zf-comp: (64,0,0)"
+    },
+    {
+      "checkId": "the-sign-of-the-background-selects-the-half-of-the-untouched-nu",
+      "passed": true,
+      "detail": "where the chirality of the background does show (M-std): of the 64 massless modes of the draft-literal member, the dimension of the subspace supported inside one half / on nu is, for s = \u002B1: half A 32, half B 0, nu 32 (nu\u002B 32, nu- 0); for s = -1: half A 0, half B 32, nu 32 (nu\u002B 0, nu- 32). One chirality of nu is left untouched (which one is fixed by s) and its massless partner is a conjugate-type multiplet mixing both halves: a vector-like pair, not a chiral remainder. This description is specific to M-std: M-nu-comp (nu is the compensator): s = \u002B1: half A 0, half B 0, nu 0 (nu\u002B 0, nu- 0); s = -1: half A 0, half B 0, nu 0 (nu\u002B 0, nu- 0); M-zf-comp: s = \u002B1: half A 32, half B 32, nu 32 (nu\u002B 32, nu- 0); s = -1: half A 32, half B 32, nu 32 (nu\u002B 0, nu- 32). The class-and-helicity table is the same vector-like one in all six cases"
+    },
+    {
+      "checkId": "gauge-invariance-scrutiny",
+      "passed": true,
+      "detail": "the background terms and the fermionic gauge invariance (M-std: delta zeta_mu = p_mu eps, gauge corank 128): the word nz1 (the draft\u0027s zeta-bar T nu coupling) alone keeps corank 64, gives no mass (massless helicity-1/2 modes 704, as free) and produces residue (736,0,96): 32 zero-norm on-shell solutions beyond the gauge kernel (K2 fails). Over the 78 single-word analyses K2 fails in 36. Any \u0027massless\u0027 count on such members is not a physical spectrum; no chirality claim rests on them"
+    },
+    {
+      "checkId": "draft-literal-member-rest-frame-spectrum",
+      "passed": true,
+      "detail": "M-std, draft-literal member, s = \u002B1 (identical for s = -1: True): rest-frame determinant: 128 roots at E = 0 (the 64 massless modes, both signs), 1536 non-zero roots, 256 at infinity (constraints); all 6 distinct non-zero roots real; values of E^2 (units of the background coefficient squared, kinetic normalisation of M-std; time form summed over the kernels at \u002BE and -E): 240/119 [64 modes, time form (0,128,0)], 4 [128 modes, time form (256,0,0)], 16 [576 modes, time form (1152,0,0)]. Reading (inferred from the multiplicities, not computed): 576 = the exotic 144-type pair (Z- with Z\u002B), 128 = a massive spin-3/2 16-type pair (64 helicity-3/2 \u002B 64 helicity-1/2 modes, the latter were gauge), 64 = one massive family-type pair. The time form is positive on the first two and NEGATIVE on the 64-mode family-type pair: criterion K3 FAILS, that pair is a wrong-sign state. Ratios of E^2 to the smallest: 1 : 119/60 : 119/15. The same member on the other kinetic members: M-nu-comp: rational E^2 1/64 [128 modes, time form (256,0,0)], 16 [576 modes, time form (1152,0,0)] of 4 distinct, all real True, massless residue (0,64,0); M-zf-comp: rational E^2 1/8836 [64 modes, time form (0,128,0)], 1/225 [512 modes, time form (1024,0,0)], 1/64 [128 modes, time form (256,0,0)] of 5 distinct, all real True, massless residue (64,0,0). On each of the three healthy kinetic members the draft-literal member has one 64-mode sector of the wrong sign (True): the background terms break the fermionic gauge invariance without the tuning a consistent massive one-form spinor needs"
+    },
+    {
+      "checkId": "generic-member-spectra-and-health",
+      "passed": true,
+      "detail": "M-std, the 10 generic members: more than one value of E^2 in 10 of 10; NON-REAL rest-frame roots in 4 of 10 (K3 fails), a negative time form on some rational-E^2 kernel in 0 of 10. First 26-word member: 10 distinct roots, 6 real; rational E^2: 676 [128 modes, time form (256,0,0)], 3600 [576 modes, time form (1152,0,0)]. First generic member on the other kinetic members: M-nu-comp: 26-word: 10 real of 10, rational E^2 169/64 [128 modes, time form (256,0,0)], 3600 [576 modes, time form (1152,0,0)]; 52-word: 10 real of 10, rational E^2 1/64 [128 modes, time form (256,0,0)], 144 [576 modes, time form (1152,0,0)]; M-zf-comp: 26-word: 12 real of 12, rational E^2 169/6724 [64 modes, time form (0,128,0)], 1 [512 modes, time form (1024,0,0)], 169/64 [128 modes, time form (256,0,0)]; 52-word: 12 real of 12, rational E^2 1/1156 [64 modes, time form (0,128,0)], 1/64 [128 modes, time form (256,0,0)], 1/25 [512 modes, time form (1024,0,0)]. Generic members are not healthy massive theories on M-std; health was not searched for systematically"
+    },
+    {
+      "checkId": "mass-ratios-depend-on-the-kinetic-normalisation-and-on-the-member",
+      "passed": true,
+      "detail": "the draft-literal member has E^2 values 240/119 [64 modes, time form (0,128,0)], 4 [128 modes, time form (256,0,0)], 16 [576 modes, time form (1152,0,0)] on M-std but 1/64 [128 modes, time form (256,0,0)], 16 [576 modes, time form (1152,0,0)] on M-nu-comp and 1/8836 [64 modes, time form (0,128,0)], 1/225 [512 modes, time form (1024,0,0)], 1/64 [128 modes, time form (256,0,0)] on M-zf-comp: the three healthy kinetic members normalise the sectors differently (K-level kinetic terms have one free normalisation per K-multiplet), so no ratio is an output of the construction. Within M-std (unit normalisation of every component): exotic : spin-3/2 = 16 : 4 for the draft-literal member, single word zz1: 4 [64 modes, time form (0,128,0)], 16 [768 modes, time form (1536,0,0)]; single word nn1: 16 [64 modes, time form (128,0,0)]"
+    },
+    {
+      "checkId": "health-scan-of-massive-members",
+      "passed": true,
+      "detail": "exploration: 34 further analyses (8 named members on the three healthy kinetic members, 10 random nu-nu \u002B zeta-zeta members on M-std): net chiral 0; certified healthy with massive states (K2 and K3, every E^2 rational and positive, every time form positive): 2. They are: nn1 alone on M-std: gauge 128, massless 1/2 640, 3/2 64, E^2 16 [64 modes, time form (128,0,0)] || nn1 alone on M-zf-comp: gauge 128, massless 1/2 640, 3/2 64, E^2 16 [64 modes, time form (128,0,0)]. A member that gives masses to the one-form spinor and is certified healthy was NOT found in this scan; the scan is not exhaustive"
+    },
+    {
+      "checkId": "hermiticity-of-the-projected-nu-term",
+      "passed": true,
+      "detail": "field nu alone (128 real components), form a nu^T C Gamma^a T0_a nu \u002B b nu^T C T0_a Gamma^a nu = 4 nu^T C (a (1 \u002B Omega) \u002B b (1 - Omega)) nu. OPERATOR reading (barred field independent, not symmetrised): E^2 = (a,b)=(1,0): none (all roots at E = 0); (a,b)=(0,1): none (all roots at E = 0); (a,b)=(1,1): 64; (a,b)=(2,3): 384; (a,b)=(1,4): 256; (a,b)=(3,-3): -576: the mass squared is 64 a b, the PRODUCT of the two chirality coefficients; a single projector (b = 0 or a = 0) gives no mass at all and leaves BOTH chiralities massless; opposite signs give a negative E^2. HERMITIAN reading (real fields): E^2 = (1,0): 16; (0,1): 16; (1,1): 64; (2,3): 400; (1,4): 400; (3,-3): none (all roots at E = 0): 16 (a \u002B b)^2: the projector drops out and all of nu gets one Dirac-type mass pairing nu\u002B with nu-. In neither reading does the projected term make one chirality heavy and leave the other light"
+    },
+    {
+      "checkId": "operator-reading-full-content",
+      "passed": true,
+      "detail": "full content, operator reading (non-Hermitian; kernel dimensions only, no residue form exists): draft-literal, operator reading (nz1 \u002B zn1 \u002B the zeta-zeta term) on M-std: gauge 64, kernel at null momentum 832, massless 1/2: 704, 3/2: 64, net chiral False; generic 26-word member #1, operator reading on M-std: gauge 0, kernel at null momentum 0, massless 1/2: 0, 3/2: 0, net chiral False; draft-literal, operator reading (nz1 \u002B zn1 \u002B the zeta-zeta term) on M-dirac: gauge 0, kernel at null momentum 832, massless 1/2: 768, 3/2: 64, net chiral False, rest-frame determinant: 1792 roots at 0, 128 non-zero, 2 real of 2 distinct; generic 26-word member #1, operator reading on M-dirac: gauge 0, kernel at null momentum 0, massless 1/2: 0, 3/2: 0, net chiral False, rest-frame determinant: 0 roots at 0, 1920 non-zero, 8 real of 12 distinct. No net chirality in the kernel count; the non-Hermitian reading is not a healthy theory and is reported for completeness only"
+    },
+    {
+      "checkId": "criterion-k1-flags-on-the-unhealthy-reference-member-are-jordan-artefacts",
+      "passed": true,
+      "detail": "M-dirac (phase653: wrong-sign modes, no gauge invariance; NOT a healthy member, used for no verdict), 29 members: K1 flags 10 (the ten single nu-zeta / zeta-nu words; the kernel asymmetry is 8 modes per class, 32 in all = the size of one 16-type multiplet, with the sign set by which projector the word carries). Flagged: single word nz1: residue (800,32,32), kernel table index c6=\u002B,c4=\u002B: 8, c6=\u002B,c4=-: -8, c6=-,c4=\u002B: -8, c6=-,c4=-: 8; algebraic multiplicities all equal (112 per class and rotation label) || single word nz2: residue (800,32,32), kernel table index c6=\u002B,c4=\u002B: 8, c6=\u002B,c4=-: -8, c6=-,c4=\u002B: -8, c6=-,c4=-: 8; algebraic multiplicities all equal (112 per class and rotation label) || single word nz3: residue (800,32,32), kernel table index c6=\u002B,c4=\u002B: -8, c6=\u002B,c4=-: 8, c6=-,c4=\u002B: 8, c6=-,c4=-: -8; algebraic multiplicities all equal (112 per class and rotation label) || ... (all in the output JSON). Scrutiny (every flagged member: True): on a flagged member the massless sector contains zero-norm solutions (the residue form has zeros without any gauge kernel) and the KERNEL at the null momentum is smaller than the algebraic multiplicity of the root, by different amounts for the two helicities; the algebraic multiplicity (root multiplicity of det H at the null momentum, block by block) is the same for both rotation labels in every class. The asymmetry is a non-diagonalisable (Jordan) structure (inferred cause: the word pairs a right-sign field with a wrong-sign one), not a chiral spectrum. Reported because K1 was fixed in advance and it fired"
+    },
+    {
+      "checkId": "control-dirac-mass",
+      "passed": true,
+      "detail": "16 internal copies of a 4D Dirac fermion (128 real components), form 3 psi^T beta q psi (the real form of m psibar psi; antisymmetric, u(1)-invariant): free: control: free Dirac [Dirac, real fields (Hermitian)]: gauge 0/0, null kernel 64, residue (64,0,0), massless 1/2: 64, 3/2: 0, net chiral False; massive: control: Dirac mass 3 [Dirac, real fields (Hermitian)]: gauge 0/0, null kernel 0, residue (0,0,0), massless 1/2: 0, 3/2: 0, net chiral False; rest: zero 0, nonzero 128, inf 0, distinct 2 (real 2), singular blocks 0, E^2 [9 x64 (128,0,0)] of 1 distinct. One value E^2 = 9, 64 complex modes per sign of E (4 per Dirac fermion), positive time form, nothing massless, no net index"
+    },
+    {
+      "checkId": "control-dirac-mass-with-phase",
+      "passed": true,
+      "detail": "forms 3 beta q \u002B 4 beta gamma5 (scalar and pseudoscalar mass): control: Dirac mass 3 \u002B 4 (pseudoscalar) [Dirac, real fields (Hermitian)]: gauge 0/0, null kernel 0, residue (0,0,0), massless 1/2: 0, 3/2: 0, net chiral False; rest: zero 0, nonzero 128, inf 0, distinct 2 (real 2), singular blocks 0, E^2 [25 x64 (128,0,0)] of 1 distinct. One value E^2 = 25 = 3^2 \u002B 4^2: a mass with a phase is an ordinary mass"
+    },
+    {
+      "checkId": "control-chirally-projected-term",
+      "passed": true,
+      "detail": "form 3 beta q (1 \u002B gamma5). Operator reading (not symmetrised, the barred field independent): control: projected term, operator reading [Dirac, independent barred fields (operator, not symmetrised)]: gauge 0/0, null kernel 64, residue n/a, massless 1/2: 64, 3/2: 0, net chiral False; rest: zero 128, nonzero 0, inf 0, distinct 0 (real 0), singular blocks 0, E^2 [] of 0 distinct: the rest-frame determinant is a pure power of E (128 roots at E = 0, none elsewhere) and the null kernel is the free one: the projected term alone gives NO mass (the mass squared is the product of the two chirality coefficients, one of which is zero). Hermitian reading (the term plus its transpose): control: projected term, Hermitian reading [Dirac, real fields (Hermitian)]: gauge 0/0, null kernel 0, residue (0,0,0), massless 1/2: 0, 3/2: 0, net chiral False; rest: zero 0, nonzero 128, inf 0, distinct 2 (real 2), singular blocks 0, E^2 [9 x64 (128,0,0)] of 1 distinct: one massive Dirac fermion per copy, E^2 = 9, no net chirality. The machinery symmetrises correctly"
+    },
+    {
+      "checkId": "control-weyl-majorana-mass",
+      "passed": true,
+      "detail": "the gamma5 = \u002B1 half (64 real components = 16 copies of a Weyl fermion), form 3 beta e0 e2 (antisymmetric, commutes with gamma5, anticommutes with the charge: a Majorana mass): free: control: free Weyl [Dirac, real fields (Hermitian)]: gauge 0/0, null kernel 32, residue (32,0,0), massless 1/2: 32, 3/2: 0, net chiral False; massive: control: Weyl with Majorana mass 3 [Dirac, real fields (Hermitian)]: gauge 0/0, null kernel 0, residue (0,0,0), massless 1/2: 0, 3/2: 0, net chiral False; rest: zero 0, nonzero 64, inf 0, distinct 2 (real 2), singular blocks 0, E^2 [9 x32 (64,0,0)] of 1 distinct. All 32 complex modes massive at E^2 = 9, nothing massless"
+    },
+    {
+      "checkId": "control-index-invariance-with-a-charge",
+      "passed": true,
+      "detail": "three Weyl fields with left-handed charges (\u002B1, \u002B1, -1) (192 real components, 16 copies each): free: massless 96, index (charge \u002B, helicity difference) -16 = 16 x (2 - 1), flagged net chiral by K1 as it must be. With the general invariant mass a psi_1 psi_3 \u002B b psi_2 psi_3 at 5 integer points: (1,0): massless 32, index -16, E^2 = 1/4; (2,3): massless 32, index -16, E^2 = 13/4; (-1,4): massless 32, index -16, E^2 = 17/4; (5,-2): massless 32, index -16, E^2 = 29/4; (3,7): massless 32, index -16, E^2 = 29/2: exactly one left-handed \u002B1 field stays massless (32 = 16 modes \u002B 16 conjugate modes), the other two fields form 16 massive Dirac fermions (64 complex modes per sign of E, positive time form), the index is unchanged, E^2 = (a^2 \u002B b^2)/4 in the normalisation K = B \u002B B^T"
+    }
+  ],
+  "predictions": [
+    {
+      "predictionId": "P1",
+      "statement": "C and C.Omega pair S\u002B with S- only; exactly one antisymmetric",
+      "outcome": "held",
+      "observed": "types -1, -1; symmetries -1, 1"
+    },
+    {
+      "predictionId": "P2",
+      "statement": "the two nu-nu words are proportional after antisymmetrisation (rank 1)",
+      "outcome": "held",
+      "observed": "rank 1; equal"
+    },
+    {
+      "predictionId": "P3",
+      "statement": "26 words; Hermitian span rank 10 (minimal), 11 (extended); bound 22",
+      "outcome": "refuted in part",
+      "observed": "26 words held; ranks 8 and 10 (predicted 10 and 11): the zeta-zeta sector has rank 4/5, not 5/6; the bound 22 was not computed"
+    },
+    {
+      "predictionId": "P5",
+      "statement": "n(kappa,h) = n(conjugate kappa,-h) for every member",
+      "outcome": "held",
+      "observed": "123 of 123"
+    },
+    {
+      "predictionId": "P4",
+      "statement": "no member is net chiral (healthy kinetic members; generic and special; both s)",
+      "outcome": "held",
+      "observed": "0 net-chiral of 123 analyses on the healthy kinetic members (the unhealthy reference member is reported separately)"
+    },
+    {
+      "predictionId": "P6",
+      "statement": "generic 26-word member with M-std: gauge corank 0 and no physical massless mode",
+      "outcome": "held",
+      "observed": "gauge 0, null kernel 0; gauge 0, null kernel 0; gauge 0, null kernel 0; gauge 0, null kernel 0; gauge 0, null kernel 0"
+    },
+    {
+      "predictionId": "P7",
+      "statement": "draft-literal member: massless modes remain, equal numbers in both classes; gauge corank below 128",
+      "outcome": "held",
+      "observed": "draft-literal (s = \u002B1) [M-std, real fields (Hermitian)]: gauge 0/0, null kernel 64, residue (64,0,0), massless 1/2: 64, 3/2: 0, net chiral False; rest: zero 128, nonzero 1536, inf 256, distinct 6 (real 6), singular blocks 0, E^2 [240/119 x64 (0,128,0); 4 x128 (256,0,0); 16 x576 (1152,0,0)] of 3 distinct"
+    },
+    {
+      "predictionId": "P8",
+      "statement": "a single projected nu-zeta word pairs one multiplet of one half with one conjugate-type multiplet of the other half; it never gaps one half and leaves the other",
+      "outcome": "held",
+      "observed": "all 26 words are cross-half; no single word is net chiral. Not anticipated: with M-std the word nz1 alone gives NO mass (it couples nu to the pure-gauge trace): single word nz1 [M-std, real fields (Hermitian)]: gauge 64/64, null kernel 832, residue (736,0,96), massless 1/2: 704, 3/2: 64, net chiral False; rest: zero 0, nonzero 0, inf 0, distinct 0 (real 0), singular blocks 64, E^2 [] of 0 distinct"
+    },
+    {
+      "predictionId": "P10",
+      "statement": "generic members have more than one mass value and at least one unhealthy feature",
+      "outcome": "held in part",
+      "observed": "M-std: several values in 10/10; non-real roots in 4/10; negative time form on a rational kernel in 0/10"
+    },
+    {
+      "predictionId": "P11",
+      "statement": "mass ratios depend on the family parameters; no parameter-free ratio except inside single-word members",
+      "outcome": "held",
+      "observed": "ratios change with the member and also with the kinetic member (not anticipated: the kinetic normalisation enters too)"
+    },
+    {
+      "predictionId": "P9",
+      "statement": "operator reading of the single nu-nu word: no massive root; Hermitian reading: all of nu massive with one mass",
+      "outcome": "held",
+      "observed": "operator (1,0): none (all roots at E = 0); Hermitian (1,0): E^2 = 16"
+    },
+    {
+      "predictionId": "P12",
+      "statement": "controls: Dirac mass; chirally projected term (operator: no mass; Hermitian: one massive Dirac); Weyl \u002B Majorana; toy index invariant",
+      "outcome": "held",
+      "observed": "control-dirac-mass: ok; control-dirac-mass-with-phase: ok; control-chirally-projected-term: ok; control-weyl-majorana-mass: ok; control-index-invariance-with-a-charge: ok"
+    },
+    {
+      "predictionId": "Q-main",
+      "statement": "is the net chiral index non-zero for some member on a healthy kinetic member (the question of the phase)?",
+      "outcome": "answered NO",
+      "observed": "0 of 123 (\u002B 0 of 34 in the health scan); 10 K1 flags on the unhealthy reference member, all Jordan artefacts: True"
+    }
+  ],
+  "verdict": {
+    "question": "does the chiral background T0 = c theta (1 \u002B s Omega) leave a net-chiral massless fermion spectrum?",
+    "answer": "NO",
+    "netChiralMembersOnHealthyKineticSector": 0,
+    "analysesOnHealthyKineticSector": 123,
+    "proof": "the field content is R \u002B conjugate(R) under the Lorentz algebra times any subalgebra of the internal spin(6,4) (computed: half B is half A with helicities reversed); a healthy quadratic action that is continuous in the background coefficients can only remove massless modes in conjugate pairs, so the index of every class stays at its free value, which is zero. Each background term is moreover cross-half (computed): no term can gap one half alone",
+    "whatTheBackgroundDoes": "pairs multiplets of half A with conjugate multiplets of half B; generic member: nothing massless; draft-literal member: one massless conjugate pair of 16-type multiplets (the nu of one half, selected by s, and a mixed partner), exotic pair and spin-3/2 pair and one family-type pair massive",
+    "k1FlagsOnTheUnhealthyReferenceKineticMember": 10,
+    "k1FlagsExplained": "single nu-zeta words on M-dirac: kernel asymmetry of one multiplet\u0027s size with zero-norm solutions; algebraic multiplicities symmetric; a non-diagonalisable structure on a kinetic member with wrong-sign modes, not a spectrum",
+    "choicesBeyondTheDraft": 12,
+    "status": "conditional on the bilinear family, the real-field reading, phase653\u0027s kinetic members and phase655\u0027s branch; flat background, quadratic order"
+  },
+  "wordFamilySpanOnBackground": {
+    "readings": "Hermitian = real anticommuting fields, form antisymmetrised (B - B^T); operator = independent barred fields, form not symmetrised",
+    "minimalFamily": "26 words on T0 = theta (1 \u002B s Omega)",
+    "extendedFamily": "the same 26 words also on theta (1 - s Omega), the image of T0 under the covariant degree-reweighting map X -\u003E Gamma^b X Gamma_b (= -12 theta (1 - s Omega)): 52",
+    "hermitianRankMinimal": 8,
+    "hermitianRankExtended": 10,
+    "operatorRankMinimal": 16,
+    "operatorRankExtended": 20,
+    "bySector_hMin_hExt_oMin_oExt": {
+      "nu-nu": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "nu-zeta\u002Bzeta-nu": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "zeta-zeta": [
+        4,
+        5,
+        8,
+        10
+      ]
+    },
+    "sameRanksForBothSignsOfS": true,
+    "upperBoundFromResidualSymmetry": "22 real invariant antisymmetric mass-type forms under spin(1,3) x spin(6,4) (9 \u002B 9 family, 2 exotic, 2 spin-3/2): counted by hand from the multiplicity table of phase645 (recalled), NOT computed here",
+    "nuNuWordsAfterAntisymmetrisation": "equal",
+    "everyZetaNuWordIsMinusTheTransposeOfANuZetaWord": true
+  },
+  "promotedPhysicalMassClaimCount": 0,
+  "runtimeSeconds": 41.6
+}

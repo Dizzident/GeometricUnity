@@ -60,3 +60,30 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification (2026-12-10)
+
+A separate verifier (own exact Python in a four-dimensional analogue; scripts
+in `independent_verification/`; read only a few lines of study source for one
+definition) CONFIRMED the background statements, the Einstein-type term and
+the health of chirally projected members, and found the MECHANISM, upgrading
+the sample-based claim:
+
+- Grade the algebra by half the adjoint action of the volume-type element,
+  with charges +1, 0, -1. Projected operators have charge +1, the curvature 0,
+  the chiral background -1 (the two opposite projectors multiply to zero).
+- Hence the displacement block is independent of momentum (it does not
+  propagate) and eliminating it contributes nothing: the metric sector is
+  exactly the Einstein form.
+- The action is linear in the charge +1 part of the displacement at every
+  order (the verifier's argument from the charge structure; only the charge
+  structure was computed). That part is a Lagrange multiplier: the branch is
+  plain gravity because the displacement is constrained away. "Healthy" here
+  means non-dynamical, so there is also no new bosonic content.
+
+Caveats: projection is necessary, not sufficient (three projected members are
+degenerate, with undetermined fields; generic ones are not). In the full
+algebra the non-degeneracy condition still rests on the study's five-member
+sample. Uniqueness of the projected set is unproven. The sign of the
+Einstein block is a free convention (the action's overall sign stays inside
+the family), fixed against scalar and vector controls.
