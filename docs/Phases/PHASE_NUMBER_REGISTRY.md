@@ -122,7 +122,8 @@ back, NO new phase directory may be created outside this table.
 | 656 | Chiral background fermion spectrum audit | DONE 2026-12-10: NEGATIVE - no net-chiral massless spectrum on the chiral background for any member analysed. |
 | 657 | Fibre-dependent chirality route audit | DONE 2026-12-10: closed for the draft as written (restriction preserves self-conjugate content); as a zero-mode count the question is ill-posed in indefinite fibre signature. |
 | 658 | Soldered observer field induced coefficient audit | DONE 2026-12-10 (our addition to the draft): minimal version gives one free parameter and two relations among three speeds; not robust to further contractions, not distinctive. |
-| 658+ | Unassigned - extend this registry before use | - |
+| 659 | Observer field symmetry-fixed action health audit | DONE 2026-12-10: NEGATIVE - the minimal action is a choice, not forced; the full dressed form is unhealthy; healthy only on one block slice. |
+| 659+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
