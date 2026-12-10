@@ -520,6 +520,7 @@
     <PhaseProject Include="../studies/phase663_charged_vector_spinor_consistency_audit_001/Phase663ChargedVectorSpinorConsistencyAudit.csproj" />
     <PhaseProject Include="../studies/phase664_mixed_handedness_content_and_mechanism_audit_001/Phase664MixedHandednessContentAndMechanismAudit.csproj" />
     <PhaseProject Include="../studies/phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Phase665TotalSpaceEinsteinPointAndLiteralVacuumAudit.csproj" />
+    <PhaseProject Include="../studies/phase666_literal_vacuum_fluctuation_audit_001/Phase666LiteralVacuumFluctuationAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

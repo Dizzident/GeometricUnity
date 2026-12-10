@@ -1,0 +1,62 @@
+PHASE666 PREDICTIONS, RECORDED BEFORE ANY C# CODE OF THIS PHASE EXISTED OR WAS RUN
+================================================================================
+Written 2026-12-10 after reading the exploration (label x667: its pre-run file,
+its scripts and its printed outputs) and before writing Program.cs. I have
+therefore SEEN the exploration's numbers; what follows is what I expect my own
+exact re-derivation to give, and where I expect it to differ. Nothing here is
+compared with any measurement. Status of every item: expectation only.
+
+Criteria K1-K5 are those of the exploration's pre-run file (kept verbatim as
+predictions_before_run_x667.txt). I do not change them.
+
+A  The splitting by Clifford degree (1,2 mod 4 against 0,3 mod 4) is a symmetric
+   pair; dimensions 8128 and 8256. I expect to identify the first summand with
+   the orthogonal algebra of a symmetric form of signature (64,64) ONLY for
+   eps = +1, where real 128 x 128 matrices exist. For eps = -1 on signature
+   (8,6) the algebra is of quaternionic type (recalled), so I expect to be able
+   to verify the abstract splitting but not that identification.
+B  The eigenvalue table of N, N' and H = (2N + N')/3 reproduces exactly on the
+   full 229376-dimensional space, for signatures (8,6), (6,8), (7,7) and for
+   both eps. 35 distinct values of H. N has no diagonal entries, so the hook
+   value follows from a trace: expected to agree with the closed formula.
+C  Symbol rank 122850 for all three causal types; kernel beyond the pure
+   gradient directions 90142.
+D  30 shells, 61425 states, 30290 of them in the first summand. EXPECTED
+   DIFFERENCE: the exploration's printed line "algebraic (non-propagating)
+   directions, total: 90158" does not add up with its own shells
+   (2 x 61425 + 90158 = 213008, not 229376). My count should be
+   229376 - 122850 = 106526; the missing 16368 are one leftover direction per
+   form-type state. I expect the shell functions themselves to agree.
+   Residues: I will compute them by a route the exploration did not use
+   (exact kernel of an integer pencil linear in u on full 28-dimensional
+   blocks, then the inertia of the derivative form on that kernel). I expect
+   the per-shell inertias to agree with the exploration's at c = 100
+   (eps = +1) and c = 700 (eps = -1).
+   Least sure: whether my totals in the first summand alone match
+   (15160, 15130) at c = 700, since the labelling of the two real forms is
+   easy to get wrong.
+E  dim of invariants 216 = 108 + 108 and 8; the eight values of H. Degree 60.
+   For eps = -1 I expect to PROVE the threshold (exact determinant polynomial
+   in rho, divisibility by the quartic, Sturm counts) where the exploration
+   bisected and then factored; I expect the same quartic. I will NOT recompute
+   residue signs by inertia jumps; I expect to obtain them from the
+   definiteness argument instead (one sign per class, 29 and 31).
+   For eps = +1 I expect the root counts at rho = 1/48, 1/45, 1/42, 1/12, 1 to
+   be (0,48,12), (7,29,24), (15,45,0), (4,52,4), (5,55,0)
+   (oscillatory, real exponent, non-real).
+F  Generic kernel zero; 16 tuned values with the listed kernel dimensions.
+G  N = H exactly on Clifford degrees 0, 1, 14.
+H  Verdict expected unchanged: the frozen fourteen-dimensional theory fails
+   the pre-fixed criteria (indefinite residues on every non-singlet shell;
+   for eps = +1 never all u > 0). Everything decisive flips with eps.
+
+Where I think I am most likely to find a disagreement: (i) the count in D
+above (expected), (ii) the "at most 15" statement for eps = +1, which in the
+exploration is a maximum over a grid and nothing more, (iii) the statement
+"gauge images never in the kernel", which can only be true for generic c.
+
+Not planned for porting (decided now): the exploration's full 43-point scans
+in rho, its inertia-jump residue computations in the curved sector, its
+comparison of exact against frozen roots in the homogeneous sector, its
+tuned-coupling table for the homogeneous sector, the so(3) dimension count,
+and the theory-II threshold polynomials.

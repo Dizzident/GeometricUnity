@@ -1,0 +1,2759 @@
+{
+  "phaseId": "phase666-literal-vacuum-fluctuation-audit",
+  "terminalStatus": "literal-vacuum-fluctuation-audit-complete-frozen-theory-not-healthy-by-prefixed-criteria",
+  "checksPassed": 35,
+  "checksTotal": 35,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnly": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-symmetric-pair-by-clifford-degree",
+      "passed": true,
+      "detail": "k := degrees 1,2 mod 4 (dim 8128), p := degrees 0,3 mod 4 (dim 8256); commutation sign (-1)^(ij-m) confirmed on 20000 random monomial pairs: True; over all 680 (degree, degree, overlap) triples: [k,k] in k, [k,p] in p, [p,p] in k: True; anticommutator with a degree-3 monomial keeps the class (so E3A maps k-valued two-forms to k-valued one-forms): True. Holds for both eps (degrees only). [proved by exhaustion]"
+    },
+    {
+      "checkId": "A2-so-64-64-for-eps-plus",
+      "passed": true,
+      "detail": "eps = \u002B1, signature (8,6): real 128 x 128 signed-permutation generators satisfy the Clifford relations: True; non-scalar monomials with nonzero trace: 0 (the 16384 monomials are trace-orthogonal, so the algebra is all of M(128,R)); C = product of the 8 positive generators is symmetric: True, C^2 = 1: True, trace 0 (signature (64,64)); X^T C \u002B C X = 0 for every monomial of degree 1,2 mod 4 (violations 0) and X^T C - C X = 0 for degree 0,3 mod 4 (violations 0). So k = so(C) = so(64,64) and p = the C-symmetric matrices. [computed, all 16384 monomials]. For eps = -1 the algebra on signature (8,6) is of quaternionic type [recalled, not computed]: the splitting of A1 holds, the identification with so(64,64) is NOT made there."
+    },
+    {
+      "checkId": "A3-operators-preserve-the-splitting-eps-plus",
+      "passed": true,
+      "detail": "eps=\u002B1: entries of N or N\u0027 changing the Clifford degree: 0; entries of the symbol (axes 0 and 1) changing the k/p class: 0; degree changes of the symbol: {-3,-1,1,3}. T0 has degree 1, so T0 is in k. With A1 (brackets, E3A, and the pairing being diagonal on monomials) the k-valued fields form a consistent truncation of the cubic action and of the printed equation. [computed on every entry; truncation statement proved from A1]"
+    },
+    {
+      "checkId": "A3-operators-preserve-the-splitting-eps-minus",
+      "passed": true,
+      "detail": "eps=-1: entries of N or N\u0027 changing the Clifford degree: 0; entries of the symbol (axes 0 and 1) changing the k/p class: 0; degree changes of the symbol: {-3,-1,1,3}. T0 has degree 1, so T0 is in k. With A1 (brackets, E3A, and the pairing being diagonal on monomials) the k-valued fields form a consistent truncation of the cubic action and of the printed equation. [computed on every entry; truncation statement proved from A1]"
+    },
+    {
+      "checkId": "B0-controls",
+      "passed": true,
+      "detail": "for signature (8,6) eps=\u002B1; signature (8,6) eps=-1; signature (6,8) eps=\u002B1; signature (7,7) eps=\u002B1: N T0 = 624 T0 and N\u0027 T0 = 624 T0: True; fast operators N, N\u0027, sigma equal the reference dictionary-algebra computation of E3A(T0^t \u002B t^T0), \u003CT0,E3A(s^t\u002Bt^s)\u003E, E3A(p^t) on 4 random sparse vectors each: True"
+    },
+    {
+      "checkId": "B1-scalar-on-each-component-full-space",
+      "passed": true,
+      "detail": "N and N\u0027 act as one scalar on the image of each of the two intertwiners Lambda^(k-1) -\u003E V_k, Lambda^(k\u002B1) -\u003E V_k (all 16384 monomials): True; the identity M = h_k \u002B (b_k - h_k) P_W \u002B (a_k - h_k) P_C holds on every one of the 229376 basis vectors, with h_k fixed by the vanishing trace (N and N\u0027 have no diagonal entry): True. Since P_W, P_C are the G-orthogonal projectors on the two form-type components (Schur norms nonzero, supports disjoint), the operators are scalar on hook, Lambda^(k\u002B1), Lambda^(k-1). [computed exactly on the full space, 4 conventions]"
+    },
+    {
+      "checkId": "B2-g-symmetry",
+      "passed": true,
+      "detail": "G N and G N\u0027 symmetric for both real forms of the pairing, every entry: True"
+    },
+    {
+      "checkId": "B3-table-equals-closed-formulas",
+      "passed": true,
+      "detail": "hook: N = -24 \u002B 4(-1)^k(7-k), N\u0027 = -48; Lambda^(k\u002B1): N = 4k(k-1) (k even), 4k(13-k) (k odd), N\u0027 = 48k; Lambda^(k-1): N = 4(k-1)(14-k) (even), 4(13-k)(14-k) (odd), N\u0027 = 48(14-k): all 41 components agree: True; multiplicities sum to 229376"
+    },
+    {
+      "checkId": "B4-hessian-hook-values-and-scalar-mode",
+      "passed": true,
+      "detail": "H = (2N\u002BN\u0027)/3 on hooks k=1..13 equals (8/3) * {-18,-7,-16,-9,-14,-11,-12,-13,-10,-15,-8,-17,-6}; scalar mode (Lambda^0 in V_1): 624"
+    },
+    {
+      "checkId": "B5-independent-of-signature-and-eps",
+      "passed": true,
+      "detail": "the six eigenvalue lists are identical for: signature (8,6) eps=\u002B1; signature (8,6) eps=-1; signature (6,8) eps=\u002B1; signature (7,7) eps=\u002B1: True"
+    },
+    {
+      "checkId": "B6-invertibility-and-gauge-images",
+      "passed": true,
+      "detail": "M = n_E x0 (H - c) is invertible unless c is one of 35 rationals: -48,-136/3,-128/3,-40,-112/3,-104/3,-32,-88/3,-80/3,-24,-64/3,-56/3,-16,0,16,112/3,48,64,272/3,96,128,400/3,160,176,560/3,208,224,704/3,240,832/3,336,400,1408/3,544,624. [T0, e_J] = 2 W e_J (|J| odd) or 2 C e_J (|J| even) for all 16383 non-scalar monomials: True; so M [T0,e_J] = n_E x0 (h - c) [T0,e_J] with h in {0,48,272/3,128,160,560/3,208,224,704/3,240}: the gauge images are in ker M only at those tuned c, all below 312 (never for eps = -1, where c \u003E 312; for eps = \u002B1 only at those values). The unqualified \u0027never\u0027 is true for generic c only."
+    },
+    {
+      "checkId": "C1-symbol-antisymmetric-and-rank-eps-plus",
+      "passed": true,
+      "detail": "G sigma(theta_c) antisymmetric for both real forms, c = 0, 1 (violations 0); exact rank over Q, summed over ALL multi-parity blocks (8192 of size 28, 8192 of size 28, 4096 of size 56): 122850, 122850, 122850; kernel 106526, of which pure gradients p (x) e_J 16384, beyond them 90142. [computed exactly; the three p are representatives of the three orbit types of nonzero covectors]"
+    },
+    {
+      "checkId": "C1-symbol-antisymmetric-and-rank-eps-minus",
+      "passed": true,
+      "detail": "G sigma(theta_c) antisymmetric for both real forms, c = 0, 1 (violations 0); exact rank over Q, summed over ALL multi-parity blocks (8192 of size 28, 8192 of size 28, 4096 of size 56): 122850, 122850, 122850; kernel 106526, of which pure gradients p (x) e_J 16384, beyond them 90142. [computed exactly; the three p are representatives of the three orbit types of nonzero covectors]"
+    },
+    {
+      "checkId": "G1-equation-first-equals-action-first-only-on-degrees-0-1-14",
+      "passed": true,
+      "detail": "H - N = (N\u0027 - N)/3 vanishes on all components of Clifford degree k exactly for k in {0,1,14}; the two readings have the same principal symbol (both are E3A(d_B t)) and differ at zeroth order on every other degree. [from the table of B]"
+    },
+    {
+      "checkId": "D1-reduction-to-stabiliser-types",
+      "passed": true,
+      "detail": "p along a positive axis (56 block types) and along a negative axis (54), eps = \u002B1 and -1: the spans of the (at most 6) form-type vectors and of every hook pair (h, Gamma_p h) are invariant under N, N\u0027, sigma(p) (2520\u002B2448 hook pairs per eps, all pairs of coordinates): True; reduced matrices depend only on the type index: True; no k/p mixing: True; every sub-block determinant is A(c) \u002B B(c) s^2 exactly: True; the two axes give the same A and the same coefficient of u = g(p,p): True. Shells: 30; states 61425 (30290 in k, 31135 in p); non-propagating directions 106526 = 229376 - 2*61425. DISAGREEMENT WITH THE EXPLORATION\u0027S PRINTED LINE: it reports \u0027algebraic directions, total: 90158\u0027 (and a sum 213008 that is not dim V); that number counts only the sub-blocks without a shell (here 90158) and omits one leftover direction per form-type state (16368)."
+    },
+    {
+      "checkId": "D2-thirty-simple-shells-closed-forms",
+      "passed": true,
+      "detail": "each of the 30 sub-blocks with a shell has determinant linear in u (a simple root, kernel of dimension one in the multiplicity space, no Jordan chain inside the sub-block: algebraic multiplicity 1) with u/x0^2 a rational function of c with rational zeros and a pole only at c = 0; all 30 agree with the exploration\u0027s closed forms (out_s3b_eps1): True; hook shells k = 1,3,..,11: A = (mu_k - c)(mu_(k\u002B1) - c), coefficient of u = 4 eps, i.e. u/x0^2 = -eps (mu_k - c)(mu_(k\u002B1) - c)/4, multiplicities 90, 2925, 14300, 19305, 7722, 715: True; the literal eps = -1 computation gives exactly the opposite sign of every shell function: True. [computed for all c; relies on the type reduction D1, cross-checked on full blocks in D4]"
+    },
+    {
+      "checkId": "D3-flat-limit-values",
+      "passed": true,
+      "detail": "c = 312 (flat displaced case, where the frozen pencil is exact): hook shells u/x0^2 = -eps * 29760 * {1, 931/930, 4192/4185, 559/558, 1397/1395, 1675/1674}; states with u/x0^2 \u003E 0 for eps = \u002B1: 1470, \u003C 0: 59955 (reversed for eps = -1)"
+    },
+    {
+      "checkId": "D5-signs-of-the-shells",
+      "passed": true,
+      "detail": "all zeros and poles of the 30 shell functions are among the 35 critical values (35 eigenvalues of H and 0): True, so signs are constant on the 36 open intervals. eps = \u002B1: no interval of c (in or out of the range c \u003C 312) has all u \u003E 0; maximum number of states with u \u003E 0 is 51532 of 61425. eps = -1 (signs reversed): all u \u003E 0 exactly on (-inf,-48) and (624,\u002Binf); the first interval is outside the range c \u003E 312 of eps = -1 with L \u003E 0, so in range: all u \u003E 0 iff c \u003E 624, i.e. rho = L x0^2 \u003C 15/624 = 5/208 (c = 312 \u002B 15/(2 rho)); at no critical value are all shells present with u \u003E 0 (0 exceptions). The same interval c \u003C -48 read for eps = \u002B1 (rho \u003C 1/48): all 61425 states have u \u003C 0 there (one common sign, the opposite one); in the rest of the range c \u003E 312 the O(13)-scalar shell (and up to 1470 states) has u \u003C 0. Spot values equal the exploration\u0027s: True. [proved from the closed forms]"
+    },
+    {
+      "checkId": "D4-full-block-kernels-no-kernel-off-shell-no-jordan-chain",
+      "passed": true,
+      "detail": "independent of the type reduction: on one full 28-dimensional block per type (56 \u002B 54 types, k and p parts separately), with the integer pencil H(u) linear in u, at c = -1000, -30, 100 (eps = \u002B1) and 313, 700, 5000 (eps = -1): exact kernel dimension at each of the 30 shell values equals the multiplicity, on both axes: True; the kernel dimensions add up to the exact rank of the odd-to-even symbol block in every block (total 61425), which bounds the degree of the determinant in u, so there is no other root, no kernel at any non-null p off the shells, and every root is semisimple: True; kernel at p = 0 is ker M = 0; kernel at a null p != 0 (56-dimensional blocks, full rank mod p): zero: True; kernel at u = 7/3 and u = -5/7: zero: True; derivative form nondegenerate on every kernel (no Jordan chain): True. [computed at the six couplings; for other generic c by D2. Blocks of one type are conjugate under signed permutations of equal-sign axes other than the axis of p.]"
+    },
+    {
+      "checkId": "D6-residues-indefinite-on-every-non-singlet-shell",
+      "passed": true,
+      "detail": "inertia of d/du of the Hermitian pencil on the kernel, on the axis where p is real: on every shell of multiplicity \u003E 1 both signs occur, at all six couplings: True. eps=\u002B1 c=-1000: residue totals u-form (30712,30713), k part (15096,15194), p part (15616,15519) | eps=\u002B1 c=-30: residue totals u-form (30701,30724), k part (15111,15179), p part (15590,15545) | eps=\u002B1 c=100: residue totals u-form (30714,30711), k part (15194,15096), p part (15520,15615) | eps=-1 c=313: residue totals u-form (30712,30713), k part (15160,15130), p part (15552,15583) | eps=-1 c=700: residue totals u-form (30711,30714), k part (15160,15130), p part (15551,15584), reflection rule True | eps=-1 c=5000: residue totals u-form (30711,30714), k part (15160,15130), p part (15551,15584), reflection rule True. Totals equal the exploration\u0027s (obtained there from reduced blocks and weight counts): True. The p-part signs are reversed in the other real form (p-valued fields real instead of imaginary). [sampled at six couplings; the general statement for every generic c is the exploration\u0027s Schur argument: the residue form is invariant under a non-compact stabiliser - recalled, not proved here]"
+    },
+    {
+      "checkId": "D7-eps-minus-residue-split-is-the-reflection-of-the-six-negative-directions",
+      "passed": true,
+      "detail": "eps = -1: the u-type form G equals the reflection of the six negative directions (G(theta_b e_J) = (-1)^(number of negative axes in J xor b) for every basis vector: True); at c = 700 and c = 5000 (\u003E 624, all u \u003E 0) the residue form is positive definite on the kernel in every reflection-even block and negative definite in every reflection-odd block, for all 30 shells: True. [computed at two couplings; constant on c \u003E 624 because no critical value lies there]"
+    },
+    {
+      "checkId": "D4b-every-block-not-only-type-representatives",
+      "passed": true,
+      "detail": "the computation of D4, D6, D7 repeated on ALL 8192 \u002B 8192 blocks of size 28 (no use of the conjugacy of blocks of one type) at one coupling per convention: kernel dimensions, completeness, nondegenerate derivative form, totals, and for eps = -1 the reflection rule: eps=\u002B1 c=100: 8192\u002B8192 blocks, residue totals (30714,30711), k part (15194,15096): True | eps=-1 c=700: 8192\u002B8192 blocks, residue totals (30711,30714), k part (15160,15130): True"
+    },
+    {
+      "checkId": "F1-no-excess-invariance-at-generic-c-sixteen-tuned-values",
+      "passed": true,
+      "detail": "exact kernel of the pencil at a generic non-null p (u = 7/3 and u = -5/7) at each of the 35 eigenvalues of H: nonzero at exactly 16 of them, with dimensions -136/3: 90, -128/3: 715, -40: 2925, -112/3: 7722, -104/3: 14300, -32: 19305, -88/3: 19305, -80/3: 14300, -24: 7722, -64/3: 2925, -56/3: 715, -16: 104, 0: 15, 16: 13, 208: 1, 544: 1; zero at the other 19 and (D4) at generic c; equal to the exploration\u0027s list and to the multiplicities of the shell-free sub-blocks: True. Fifteen of the sixteen lie in c \u003C 312 (eps = \u002B1 only); c = 544 lies in c \u003E 312 (eps = -1 only). At generic c there is no kernel, hence no gauge-type or excess invariance of the quadratic operator."
+    },
+    {
+      "checkId": "D8-jordan-chains-only-at-tuned-couplings",
+      "passed": true,
+      "detail": "eps = \u002B1, null p != 0 (48 block types of size 56, exact): c = 112/3: kernel 298, leaders of chains of length \u003E= 2 (radical of the derivative form on the kernel) 66, of which annihilated by the principal symbol 66 (constraint type in the sense of K5); c = 48: kernel 79, leaders 12, annihilated by the symbol 0 (NOT of constraint type: fails K5); both have zero kernel at generic p (0, 0); c = 100 (generic): null-cone kernel 0. Only the leaders were tested against the symbol, as in the exploration."
+    },
+    {
+      "checkId": "G2-norm-square-action-every-shell-is-a-dipole",
+      "passed": true,
+      "detail": "equation-first operator Lambda = i sigma \u002B n_E x0 (N - c): G-self-adjoint (G N symmetric, G sigma antisymmetric), so the quadratic form of |Lambda t|^2 is G Lambda^2. On each of its 30 shells at c = 101 and c = 250: rank Lambda = rank Lambda^2 = size - 1 in the reduced sub-block while det Lambda^2 = (det Lambda)^2 has a double root: one chain of length 2 per state: True. Fails K5 on every shell. [proved for generic c by these two facts; computed at two couplings.] OWN FINDING, not in the exploration: at c = 100 one shell is exceptional (form Lambda^7(W) [k; degrees 6,9]: rank 1, rank of square 0): there c is the midpoint of the two eigenvalues 80 and 120 of N, the reduced 2 x 2 block is nilpotent on the shell and Lambda^2 vanishes on it (a doubled kernel instead of a chain). My first run used c = 100 and failed for this reason."
+    },
+    {
+      "checkId": "E0-geometry-and-curved-operator-validated-against-curvature",
+      "passed": true,
+      "detail": "adapted frame e0..e3, S01..S23, D0..D2, I\u0027 = (5/4) I at lambda = 1/5, L = 1 (Nomizu data of phase665): Gram {1,-1,-1,-1,-8,-8,-8,8,8,8,8,24,48,5}; connection and isotropy matrices skew for it: True; fast operators in this non-orthonormal frame equal the reference algebra: True; N T0 = N\u0027 T0 = 624 T0: True. Validation of C = sum_m sigma(theta^m) rho(Lambda(e_m)) against d_B d_B = F_B, both eps: E3A(F_B)_j = -eps (15/2) Gamma_j (-15/2, 15/2); for the invariant test elements Gamma_I\u0027, G0 G1 G2 G3, G_I\u0027 G0 G1 G2 G3: A (dtau x e) = 0 and C (dtau x e) \u002B A (nabla e) = 0: True; C (nabla e) = E3A([F_B, e]): True (nonzero components on the right: 34, 104, 234); rho on the Clifford factor equals the commutator with the spin lift on random monomials: True."
+    },
+    {
+      "checkId": "E1-invariants-of-the-isotropy-algebra-216",
+      "passed": true,
+      "detail": "dim V^so(1,3) = 216: kernel of three generators mod p on 544 weight blocks of the 57344-dimensional candidate space (largest block 846) gives the upper bound 216; 216 vectors rationally reconstructed and verified exactly under all six generators (failures 0); by Clifford degree {1,3,3,7,20,31,30,26,30,31,20,7,3,3,1}, equal to the weight-formula count [recalled formula]: True; index-parity classes: 108 invariant under the reflections, 108 odd under both the time and the space reflection, 0 other."
+    },
+    {
+      "checkId": "E2a-parallel-modes-eight",
+      "passed": true,
+      "detail": "dim V^SO(2,3) = 8 (kernel of rho(Lambda(e_0)) on V^so(1,3) mod p: 8; verified exactly under all four Lambda(e_m): 8); Clifford degrees {1,4,5,6,8,9,10,13}; weight-formula count by degree agrees: True"
+    },
+    {
+      "checkId": "E3-homogeneous-mode-operator-structure",
+      "passed": true,
+      "detail": "modes t = f(tau) * (invariant tensor), e_I\u0027(tau) = 1 (tau proportional to log det g): L t = n_E [ f\u0027 A \u002B f (C \u002B x0 (H - c)) ] with A = sigma(dtau), restricted to the 216 invariants as bilinear forms. eps=\u002B1: G, B_N, B_N\u0027 symmetric True; B_A antisymmetric True; B_C - B_C^T = alpha B_A True with alpha = -5; B_Cs = B_C - (alpha/2) B_A symmetric True; block diagonal in (reflection class, k/p) True; G, M keep the Clifford parity and A, C_s reverse it True; blocks (even,odd): [0,k]=(27,32) [0,p]=(27,22) [15,k]=(27,36) [15,p]=(27,18) || eps=-1: G, B_N, B_N\u0027 symmetric True; B_A antisymmetric True; B_C - B_C^T = alpha B_A True with alpha = -5; B_Cs = B_C - (alpha/2) B_A symmetric True; block diagonal in (reflection class, k/p) True; G, M keep the Clifford parity and A, C_s reverse it True; blocks (even,odd): [0,k]=(27,32) [0,p]=(27,22) [15,k]=(27,36) [15,p]=(27,18). Hence with s~ = s \u002B alpha/2 the pencil s~ B_A \u002B B_Cs \u002B x0 B_M is (antisymmetric) * s~ \u002B symmetric, so its determinant is even in s~ = s - 5/2 [proved by transposition]. Box on exp(s tau) is (s^2 \u002B alpha s)/g_I\u0027 = (s~^2 - 25/4)/5: s~^2 \u003C 0 (oscillatory profile) iff the eigenvalue of minus box exceeds 5/4 in units 1/L (continuum threshold 5/(4L); the L-scaling is inferred, the run is at L = 1)."
+    },
+    {
+      "checkId": "E2b-parallel-modes-no-kinetic-term-and-eigenvalues",
+      "passed": true,
+      "detail": "on the eight parallel tensors (both eps): the kinetic form \u003Ctau_i, A tau_j\u003E vanishes identically, C annihilates them, G and H are diagonal, and H takes the values degree 1: 624, 4: 96, 5: -112/3, 6: 704/3, 8: 832/3, 9: -80/3, 10: 160, 13: 208, each an entry of the table of B in its degree: True. So phi * (parallel tensor) with constant phi solves the linearised equation only at the tuned c = that value; there is no kinetic term among these eight (derivatives of phi couple them to non-parallel directions, not analysed here beyond the homogeneous sector)."
+    },
+    {
+      "checkId": "E4-homogeneous-pencil-regular-degree-60",
+      "passed": true,
+      "detail": "det(s~ B_A \u002B B_Cs \u002B x0 B_M) per block as an exact polynomial in z = s~^2 (determinants by Chinese remaindering under the Hadamard bound, interpolation with two spare nodes): not identically zero, degrees (15, 14, 18, 13), total 60, at all 43 grid values of rho for each eps: True. Root counts with multiplicity by Sturm sequences on the squarefree parts (oscillatory z\u003C0, real exponent z\u003E0, non-real): eps = -1: (60,0,0) for the 7 grid values up to 1/55, (59,1,0) from 1/50 to 1/5, (55,3,2) at 1/4 and 3/10, (55,5,0) from 1/3 on: all 43 rows equal the exploration\u0027s scan: True. eps = \u002B1: rho=1/400: (0,60,0); rho=1/200: (0,60,0); rho=1/100: (0,60,0); rho=1/80: (0,60,0); rho=1/64: (0,60,0); rho=1/55: (0,60,0); rho=1/50: (0,58,2); rho=1/48: (0,48,12); rho=3/140: (3,39,18); rho=1/45: (7,29,24); rho=2/85: (15,41,4); rho=1/42: (15,45,0); rho=1/40: (0,56,4); rho=1/36: (0,60,0); rho=1/30: (0,60,0); rho=1/25: (4,56,0); rho=1/20: (7,51,2); rho=1/16: (4,56,0); rho=1/12: (4,52,4); rho=1/10: (4,54,2); rho=1/8: (5,53,2); rho=1/6: (9,51,0); (0,60,0) below and (5,55,0) from rho = 1/5 on: all 43 rows equal the exploration\u0027s scan: True."
+    },
+    {
+      "checkId": "E6-eps-plus-few-oscillatory-roots-and-non-real-roots",
+      "passed": true,
+      "detail": "eps = \u002B1 on the 43-point grid: the number of oscillatory roots is at most 15 of 60 and non-real roots occur (rho=1/50: 2, rho=1/48: 12, rho=3/140: 18, rho=1/45: 24, rho=2/85: 4, rho=1/40: 4, rho=1/20: 2, rho=1/12: 4, rho=1/10: 2, rho=1/8: 2). [sampled: \u0027at most 15\u0027 is the maximum over the 43 grid values (the exploration\u0027s grid, recomputed here), not a bound proved for all rho]"
+    },
+    {
+      "checkId": "E5a-eps-minus-invariant-form-definite-on-each-class",
+      "passed": true,
+      "detail": "eps = -1: exact inertia of G on the four blocks: [0,k]=(59, 0, 0) [0,p]=(49, 0, 0) [15,k]=(0, 63, 0) [15,p]=(0, 45, 0) (positive definite on the reflection-invariant class, 108 dimensions; negative definite on the class odd under both reflections, 108). For comparison eps = \u002B1: [0,k]=(27, 32, 0) [0,p]=(27, 22, 0) [15,k]=(36, 27, 0) [15,p]=(18, 27, 0) (indefinite on every block)."
+    },
+    {
+      "checkId": "E5b-eps-minus-mass-form-definite-below-rho-star",
+      "passed": true,
+      "detail": "eps = -1, K := B_Cs \u002B x0 B_M (zero-frequency form; congruent to [[M_ee, C],[C^T, rho M_oo]]): det of [[rho M_ee, rho C],[C^T, rho M_oo]] is an exact polynomial in rho of degrees 59, 49, 63, 45; on block [0,k] it is divisible by 17431265280 rho^4 \u002B 2190570496 rho^3 \u002B 37467520 rho^2 - 816900 rho - 16875 (remainder zero: True), which has exactly one positive root rho* (one sign change of coefficients), 0.0194436 \u003C rho* \u003C 0.0194437 (signs at the two rationals: True); Sturm counts of distinct roots in (0, 1/50]: 1, 0, 0, 0 (the single one is rho*); K is definite at rho = 1/100 on all four blocks (inertias (0, 59, 0) (0, 49, 0) (63, 0, 0) (45, 0, 0): negative on class 0, positive on class 15) and has inertia (1, 58, 0) on [0,k] at rho = 1/50. Hence K is definite on every block for all 0 \u003C rho \u003C rho* and not for rho* \u003C= rho \u003C= 1/50 [proved: inertia is constant where the determinant does not vanish]. Positive roots in total per block: 2, 1, 3, 0; at rho = 3/10: (2, 57, 0) (1, 48, 0) (60, 3, 0) (45, 0, 0)."
+    },
+    {
+      "checkId": "E5c-eps-minus-all-sixty-roots-oscillatory-semisimple-one-sign-per-class",
+      "passed": true,
+      "detail": "for K definite the Hermitian problem (i B_A) t = lambda K t is diagonalisable with real lambda, and the roots of the pencil are s~ = -i/lambda for lambda != 0: purely imaginary, semisimple, 2 rank(B_A_eo) of them per block, i.e. rank(B_A_eo) roots in z = s~^2, all negative. Exact ranks of the even-odd block of B_A: 15, 14, 18, 13 (sum 60 = degree). At a root with frequency w \u003E 0 the derivative form is t^\u002B (i B_A) t = -(t^\u002B K t)/w: sign opposite to that of K, so one sign per reflection class: \u002B on the 29 roots of class 0 (K negative), - on the 31 roots of class 15 (K positive). [proved by this argument from the exact definiteness for every 0 \u003C rho \u003C rho*; confirmed by the Sturm counts (60,0,0) at rho = 1/100, 1/64, 1/55 in E4. The exploration obtained the signs by inertia jumps at rho = 1/100; that computation is not ported.]"
+    }
+  ],
+  "tables": {
+    "algebraicOperatorTable": [
+      {
+        "cliffordDegree": 0,
+        "component": "Lambda^1",
+        "multiplicity": 14,
+        "n": "0",
+        "nPrime": "0",
+        "h": "0"
+      },
+      {
+        "cliffordDegree": 1,
+        "component": "hook H_1",
+        "multiplicity": 104,
+        "n": "-48",
+        "nPrime": "-48",
+        "h": "-48"
+      },
+      {
+        "cliffordDegree": 1,
+        "component": "Lambda^2",
+        "multiplicity": 91,
+        "n": "48",
+        "nPrime": "48",
+        "h": "48"
+      },
+      {
+        "cliffordDegree": 1,
+        "component": "Lambda^0",
+        "multiplicity": 1,
+        "n": "624",
+        "nPrime": "624",
+        "h": "624"
+      },
+      {
+        "cliffordDegree": 2,
+        "component": "hook H_2",
+        "multiplicity": 896,
+        "n": "-4",
+        "nPrime": "-48",
+        "h": "-56/3"
+      },
+      {
+        "cliffordDegree": 2,
+        "component": "Lambda^3",
+        "multiplicity": 364,
+        "n": "8",
+        "nPrime": "96",
+        "h": "112/3"
+      },
+      {
+        "cliffordDegree": 2,
+        "component": "Lambda^1",
+        "multiplicity": 14,
+        "n": "48",
+        "nPrime": "576",
+        "h": "224"
+      },
+      {
+        "cliffordDegree": 3,
+        "component": "hook H_3",
+        "multiplicity": 4004,
+        "n": "-40",
+        "nPrime": "-48",
+        "h": "-128/3"
+      },
+      {
+        "cliffordDegree": 3,
+        "component": "Lambda^4",
+        "multiplicity": 1001,
+        "n": "120",
+        "nPrime": "144",
+        "h": "128"
+      },
+      {
+        "cliffordDegree": 3,
+        "component": "Lambda^2",
+        "multiplicity": 91,
+        "n": "440",
+        "nPrime": "528",
+        "h": "1408/3"
+      },
+      {
+        "cliffordDegree": 4,
+        "component": "hook H_4",
+        "multiplicity": 11648,
+        "n": "-12",
+        "nPrime": "-48",
+        "h": "-24"
+      },
+      {
+        "cliffordDegree": 4,
+        "component": "Lambda^5",
+        "multiplicity": 2002,
+        "n": "48",
+        "nPrime": "192",
+        "h": "96"
+      },
+      {
+        "cliffordDegree": 4,
+        "component": "Lambda^3",
+        "multiplicity": 364,
+        "n": "120",
+        "nPrime": "480",
+        "h": "240"
+      },
+      {
+        "cliffordDegree": 5,
+        "component": "hook H_5",
+        "multiplicity": 24024,
+        "n": "-32",
+        "nPrime": "-48",
+        "h": "-112/3"
+      },
+      {
+        "cliffordDegree": 5,
+        "component": "Lambda^6",
+        "multiplicity": 3003,
+        "n": "160",
+        "nPrime": "240",
+        "h": "560/3"
+      },
+      {
+        "cliffordDegree": 5,
+        "component": "Lambda^4",
+        "multiplicity": 1001,
+        "n": "288",
+        "nPrime": "432",
+        "h": "336"
+      },
+      {
+        "cliffordDegree": 6,
+        "component": "hook H_6",
+        "multiplicity": 36608,
+        "n": "-20",
+        "nPrime": "-48",
+        "h": "-88/3"
+      },
+      {
+        "cliffordDegree": 6,
+        "component": "Lambda^7",
+        "multiplicity": 3432,
+        "n": "120",
+        "nPrime": "288",
+        "h": "176"
+      },
+      {
+        "cliffordDegree": 6,
+        "component": "Lambda^5",
+        "multiplicity": 2002,
+        "n": "160",
+        "nPrime": "384",
+        "h": "704/3"
+      },
+      {
+        "cliffordDegree": 7,
+        "component": "hook H_7",
+        "multiplicity": 42042,
+        "n": "-24",
+        "nPrime": "-48",
+        "h": "-32"
+      },
+      {
+        "cliffordDegree": 7,
+        "component": "Lambda^8",
+        "multiplicity": 3003,
+        "n": "168",
+        "nPrime": "336",
+        "h": "224"
+      },
+      {
+        "cliffordDegree": 7,
+        "component": "Lambda^6",
+        "multiplicity": 3003,
+        "n": "168",
+        "nPrime": "336",
+        "h": "224"
+      },
+      {
+        "cliffordDegree": 8,
+        "component": "hook H_8",
+        "multiplicity": 36608,
+        "n": "-28",
+        "nPrime": "-48",
+        "h": "-104/3"
+      },
+      {
+        "cliffordDegree": 8,
+        "component": "Lambda^9",
+        "multiplicity": 2002,
+        "n": "224",
+        "nPrime": "384",
+        "h": "832/3"
+      },
+      {
+        "cliffordDegree": 8,
+        "component": "Lambda^7",
+        "multiplicity": 3432,
+        "n": "168",
+        "nPrime": "288",
+        "h": "208"
+      },
+      {
+        "cliffordDegree": 9,
+        "component": "hook H_9",
+        "multiplicity": 24024,
+        "n": "-16",
+        "nPrime": "-48",
+        "h": "-80/3"
+      },
+      {
+        "cliffordDegree": 9,
+        "component": "Lambda^10",
+        "multiplicity": 1001,
+        "n": "144",
+        "nPrime": "432",
+        "h": "240"
+      },
+      {
+        "cliffordDegree": 9,
+        "component": "Lambda^8",
+        "multiplicity": 3003,
+        "n": "80",
+        "nPrime": "240",
+        "h": "400/3"
+      },
+      {
+        "cliffordDegree": 10,
+        "component": "hook H_10",
+        "multiplicity": 11648,
+        "n": "-36",
+        "nPrime": "-48",
+        "h": "-40"
+      },
+      {
+        "cliffordDegree": 10,
+        "component": "Lambda^11",
+        "multiplicity": 364,
+        "n": "360",
+        "nPrime": "480",
+        "h": "400"
+      },
+      {
+        "cliffordDegree": 10,
+        "component": "Lambda^9",
+        "multiplicity": 2002,
+        "n": "144",
+        "nPrime": "192",
+        "h": "160"
+      },
+      {
+        "cliffordDegree": 11,
+        "component": "hook H_11",
+        "multiplicity": 4004,
+        "n": "-8",
+        "nPrime": "-48",
+        "h": "-64/3"
+      },
+      {
+        "cliffordDegree": 11,
+        "component": "Lambda^12",
+        "multiplicity": 91,
+        "n": "88",
+        "nPrime": "528",
+        "h": "704/3"
+      },
+      {
+        "cliffordDegree": 11,
+        "component": "Lambda^10",
+        "multiplicity": 1001,
+        "n": "24",
+        "nPrime": "144",
+        "h": "64"
+      },
+      {
+        "cliffordDegree": 12,
+        "component": "hook H_12",
+        "multiplicity": 896,
+        "n": "-44",
+        "nPrime": "-48",
+        "h": "-136/3"
+      },
+      {
+        "cliffordDegree": 12,
+        "component": "Lambda^13",
+        "multiplicity": 14,
+        "n": "528",
+        "nPrime": "576",
+        "h": "544"
+      },
+      {
+        "cliffordDegree": 12,
+        "component": "Lambda^11",
+        "multiplicity": 364,
+        "n": "88",
+        "nPrime": "96",
+        "h": "272/3"
+      },
+      {
+        "cliffordDegree": 13,
+        "component": "hook H_13",
+        "multiplicity": 104,
+        "n": "0",
+        "nPrime": "-48",
+        "h": "-16"
+      },
+      {
+        "cliffordDegree": 13,
+        "component": "Lambda^14",
+        "multiplicity": 1,
+        "n": "0",
+        "nPrime": "624",
+        "h": "208"
+      },
+      {
+        "cliffordDegree": 13,
+        "component": "Lambda^12",
+        "multiplicity": 91,
+        "n": "0",
+        "nPrime": "48",
+        "h": "16"
+      },
+      {
+        "cliffordDegree": 14,
+        "component": "Lambda^13",
+        "multiplicity": 14,
+        "n": "0",
+        "nPrime": "0",
+        "h": "0"
+      }
+    ],
+    "hessianSpectrum": [
+      {
+        "value": "-48",
+        "multiplicity": 104
+      },
+      {
+        "value": "-136/3",
+        "multiplicity": 896
+      },
+      {
+        "value": "-128/3",
+        "multiplicity": 4004
+      },
+      {
+        "value": "-40",
+        "multiplicity": 11648
+      },
+      {
+        "value": "-112/3",
+        "multiplicity": 24024
+      },
+      {
+        "value": "-104/3",
+        "multiplicity": 36608
+      },
+      {
+        "value": "-32",
+        "multiplicity": 42042
+      },
+      {
+        "value": "-88/3",
+        "multiplicity": 36608
+      },
+      {
+        "value": "-80/3",
+        "multiplicity": 24024
+      },
+      {
+        "value": "-24",
+        "multiplicity": 11648
+      },
+      {
+        "value": "-64/3",
+        "multiplicity": 4004
+      },
+      {
+        "value": "-56/3",
+        "multiplicity": 896
+      },
+      {
+        "value": "-16",
+        "multiplicity": 104
+      },
+      {
+        "value": "0",
+        "multiplicity": 28
+      },
+      {
+        "value": "16",
+        "multiplicity": 91
+      },
+      {
+        "value": "112/3",
+        "multiplicity": 364
+      },
+      {
+        "value": "48",
+        "multiplicity": 91
+      },
+      {
+        "value": "64",
+        "multiplicity": 1001
+      },
+      {
+        "value": "272/3",
+        "multiplicity": 364
+      },
+      {
+        "value": "96",
+        "multiplicity": 2002
+      },
+      {
+        "value": "128",
+        "multiplicity": 1001
+      },
+      {
+        "value": "400/3",
+        "multiplicity": 3003
+      },
+      {
+        "value": "160",
+        "multiplicity": 2002
+      },
+      {
+        "value": "176",
+        "multiplicity": 3432
+      },
+      {
+        "value": "560/3",
+        "multiplicity": 3003
+      },
+      {
+        "value": "208",
+        "multiplicity": 3433
+      },
+      {
+        "value": "224",
+        "multiplicity": 6020
+      },
+      {
+        "value": "704/3",
+        "multiplicity": 2093
+      },
+      {
+        "value": "240",
+        "multiplicity": 1365
+      },
+      {
+        "value": "832/3",
+        "multiplicity": 2002
+      },
+      {
+        "value": "336",
+        "multiplicity": 1001
+      },
+      {
+        "value": "400",
+        "multiplicity": 364
+      },
+      {
+        "value": "1408/3",
+        "multiplicity": 91
+      },
+      {
+        "value": "544",
+        "multiplicity": 14
+      },
+      {
+        "value": "624",
+        "multiplicity": 1
+      }
+    ],
+    "symbolEpsPlus": [
+      {
+        "p": "positive-norm p = theta_0",
+        "gOfPP": 1,
+        "blocks": 8192,
+        "blockSize": 28,
+        "rank": 122850,
+        "kernel": 106526,
+        "kernelBeyondPureGradient": 90142,
+        "pureGradientAnnihilated": true
+      },
+      {
+        "p": "negative-norm p = theta_1",
+        "gOfPP": -1,
+        "blocks": 8192,
+        "blockSize": 28,
+        "rank": 122850,
+        "kernel": 106526,
+        "kernelBeyondPureGradient": 90142,
+        "pureGradientAnnihilated": true
+      },
+      {
+        "p": "null p = theta_0 \u002B theta_1",
+        "gOfPP": 0,
+        "blocks": 4096,
+        "blockSize": 56,
+        "rank": 122850,
+        "kernel": 106526,
+        "kernelBeyondPureGradient": 90142,
+        "pureGradientAnnihilated": true
+      }
+    ],
+    "symbolEpsMinus": [
+      {
+        "p": "positive-norm p = theta_0",
+        "gOfPP": 1,
+        "blocks": 8192,
+        "blockSize": 28,
+        "rank": 122850,
+        "kernel": 106526,
+        "kernelBeyondPureGradient": 90142,
+        "pureGradientAnnihilated": true
+      },
+      {
+        "p": "negative-norm p = theta_1",
+        "gOfPP": -1,
+        "blocks": 8192,
+        "blockSize": 28,
+        "rank": 122850,
+        "kernel": 106526,
+        "kernelBeyondPureGradient": 90142,
+        "pureGradientAnnihilated": true
+      },
+      {
+        "p": "null p = theta_0 \u002B theta_1",
+        "gOfPP": 0,
+        "blocks": 4096,
+        "blockSize": 56,
+        "rank": 122850,
+        "kernel": 106526,
+        "kernelBeyondPureGradient": 90142,
+        "pureGradientAnnihilated": true
+      }
+    ],
+    "shellTable": [
+      {
+        "sector": "hook H1(W) [k; degrees 1,2]",
+        "algebraPart": "k",
+        "multiplicity": 90,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B48)(c\u002B56/3)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-29760"
+      },
+      {
+        "sector": "hook H3(W) [p; degrees 3,4]",
+        "algebraPart": "p",
+        "multiplicity": 2925,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B128/3)(c\u002B24)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-29792"
+      },
+      {
+        "sector": "hook H5(W) [k; degrees 5,6]",
+        "algebraPart": "k",
+        "multiplicity": 14300,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B112/3)(c\u002B88/3)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-268288/9"
+      },
+      {
+        "sector": "hook H7(W) [p; degrees 7,8]",
+        "algebraPart": "p",
+        "multiplicity": 19305,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B104/3)(c\u002B32)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-89440/3"
+      },
+      {
+        "sector": "hook H9(W) [k; degrees 9,10]",
+        "algebraPart": "k",
+        "multiplicity": 7722,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B40)(c\u002B80/3)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-89408/3"
+      },
+      {
+        "sector": "hook H11(W) [p; degrees 11,12]",
+        "algebraPart": "p",
+        "multiplicity": 715,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B136/3)(c\u002B64/3)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-268000/9"
+      },
+      {
+        "sector": "form Lambda^0(W) [k; degrees 1,2,1]",
+        "algebraPart": "k",
+        "multiplicity": 1,
+        "uOverX0SquaredEpsPlus": "(-1/576)(c\u002B48)(c-224)(c-624)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "55"
+      },
+      {
+        "sector": "form Lambda^1(W) [k; degrees 2,1,1,2]",
+        "algebraPart": "k",
+        "multiplicity": 13,
+        "uOverX0SquaredEpsPlus": "(-1/48)(c\u002B48)(c\u002B56/3)(c-48)(c-224)/c^2",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-300080/507"
+      },
+      {
+        "sector": "form Lambda^1(W) [p; degrees 0,3]",
+        "algebraPart": "p",
+        "multiplicity": 13,
+        "uOverX0SquaredEpsPlus": "(-1/48)(c-0)(c-1408/3)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "3068/3"
+      },
+      {
+        "sector": "form Lambda^2(W) [k; degrees 1,2,2]",
+        "algebraPart": "k",
+        "multiplicity": 78,
+        "uOverX0SquaredEpsPlus": "(-1/4)(c\u002B56/3)(c-112/3)(c-48)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-2247872/117"
+      },
+      {
+        "sector": "form Lambda^2(W) [p; degrees 3,4,3]",
+        "algebraPart": "p",
+        "multiplicity": 78,
+        "uOverX0SquaredEpsPlus": "(-1/400)(c\u002B128/3)(c-240)(c-1408/3)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "31388/975"
+      },
+      {
+        "sector": "form Lambda^3(W) [k; degrees 2,5]",
+        "algebraPart": "k",
+        "multiplicity": 286,
+        "uOverX0SquaredEpsPlus": "(-1/120)(c-112/3)(c-336)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "824/15"
+      },
+      {
+        "sector": "form Lambda^3(W) [p; degrees 4,3,3,4]",
+        "algebraPart": "p",
+        "multiplicity": 286,
+        "uOverX0SquaredEpsPlus": "(-1/120)(c\u002B128/3)(c\u002B24)(c-128)(c-240)/c^2",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-342608/2535"
+      },
+      {
+        "sector": "form Lambda^4(W) [k; degrees 5,6,5]",
+        "algebraPart": "k",
+        "multiplicity": 715,
+        "uOverX0SquaredEpsPlus": "(-1/256)(c\u002B112/3)(c-704/3)(c-336)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "3799/468"
+      },
+      {
+        "sector": "form Lambda^4(W) [p; degrees 3,4,4]",
+        "algebraPart": "p",
+        "multiplicity": 715,
+        "uOverX0SquaredEpsPlus": "(-1/36)(c\u002B24)(c-96)(c-128)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-15456/13"
+      },
+      {
+        "sector": "form Lambda^5(W) [k; degrees 6,5,5,6]",
+        "algebraPart": "k",
+        "multiplicity": 1287,
+        "uOverX0SquaredEpsPlus": "(-1/160)(c\u002B112/3)(c\u002B88/3)(c-560/3)(c-704/3)/c^2",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-45709568/616005"
+      },
+      {
+        "sector": "form Lambda^5(W) [p; degrees 4,7]",
+        "algebraPart": "p",
+        "multiplicity": 1287,
+        "uOverX0SquaredEpsPlus": "(-1/160)(c-96)(c-224)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-594/5"
+      },
+      {
+        "sector": "form Lambda^6(W) [k; degrees 5,6,6]",
+        "algebraPart": "k",
+        "multiplicity": 1716,
+        "uOverX0SquaredEpsPlus": "(-1/100)(c\u002B88/3)(c-176)(c-560/3)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-1636352/8775"
+      },
+      {
+        "sector": "form Lambda^6(W) [p; degrees 7,8,7]",
+        "algebraPart": "p",
+        "multiplicity": 1716,
+        "uOverX0SquaredEpsPlus": "(-1/144)(c\u002B32)(c-208)(c-224)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-1892/27"
+      },
+      {
+        "sector": "form Lambda^7(W) [k; degrees 6,9]",
+        "algebraPart": "k",
+        "multiplicity": 1716,
+        "uOverX0SquaredEpsPlus": "(-1/168)(c-400/3)(c-176)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-9112/63"
+      },
+      {
+        "sector": "form Lambda^7(W) [p; degrees 8,7,7,8]",
+        "algebraPart": "p",
+        "multiplicity": 1716,
+        "uOverX0SquaredEpsPlus": "(-1/168)(c\u002B104/3)(c\u002B32)(c-208)(c-224)/c^2",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-37840/567"
+      },
+      {
+        "sector": "form Lambda^8(W) [k; degrees 9,10,9]",
+        "algebraPart": "k",
+        "multiplicity": 1287,
+        "uOverX0SquaredEpsPlus": "(-1/64)(c\u002B80/3)(c-400/3)(c-160)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-161671/351"
+      },
+      {
+        "sector": "form Lambda^8(W) [p; degrees 7,8,8]",
+        "algebraPart": "p",
+        "multiplicity": 1287,
+        "uOverX0SquaredEpsPlus": "(-1/196)(c\u002B104/3)(c-224)(c-832/3)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-22880/1323"
+      },
+      {
+        "sector": "form Lambda^9(W) [k; degrees 10,9,9,10]",
+        "algebraPart": "k",
+        "multiplicity": 715,
+        "uOverX0SquaredEpsPlus": "(-1/144)(c\u002B40)(c\u002B80/3)(c-160)(c-240)/c^2",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-424688/4563"
+      },
+      {
+        "sector": "form Lambda^9(W) [p; degrees 8,11]",
+        "algebraPart": "p",
+        "multiplicity": 715,
+        "uOverX0SquaredEpsPlus": "(-1/144)(c-64)(c-832/3)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-1612/27"
+      },
+      {
+        "sector": "form Lambda^10(W) [k; degrees 9,10,10]",
+        "algebraPart": "k",
+        "multiplicity": 286,
+        "uOverX0SquaredEpsPlus": "(-1/324)(c\u002B40)(c-240)(c-400)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "7744/351"
+      },
+      {
+        "sector": "form Lambda^10(W) [p; degrees 11,12,11]",
+        "algebraPart": "p",
+        "multiplicity": 286,
+        "uOverX0SquaredEpsPlus": "(-1/16)(c\u002B64/3)(c-64)(c-272/3)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-1286500/351"
+      },
+      {
+        "sector": "form Lambda^11(W) [k; degrees 10,13]",
+        "algebraPart": "k",
+        "multiplicity": 78,
+        "uOverX0SquaredEpsPlus": "(-1/88)(c-16)(c-400)",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "296"
+      },
+      {
+        "sector": "form Lambda^11(W) [p; degrees 12,11,11,12]",
+        "algebraPart": "p",
+        "multiplicity": 78,
+        "uOverX0SquaredEpsPlus": "(-1/88)(c\u002B136/3)(c\u002B64/3)(c-272/3)(c-704/3)/c^2",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "-322538000/1355211"
+      },
+      {
+        "sector": "form Lambda^12(W) [p; degrees 11,12,12]",
+        "algebraPart": "p",
+        "multiplicity": 13,
+        "uOverX0SquaredEpsPlus": "(-1/484)(c\u002B136/3)(c-704/3)(c-544)/c^1",
+        "epsMinus": "the same with the opposite overall sign",
+        "flatValueEpsPlus": "1803104/42471"
+      }
+    ],
+    "signChart": [
+      {
+        "cInterval": "(-inf,-48)",
+        "sampleC": "-58",
+        "statesWithUPositiveEpsPlus": 0,
+        "statesWithUNegativeEpsPlus": 61425,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(-48,-136/3)",
+        "sampleC": "-140/3",
+        "statesWithUPositiveEpsPlus": 104,
+        "statesWithUNegativeEpsPlus": 61321,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-136/3,-128/3)",
+        "sampleC": "-44",
+        "statesWithUPositiveEpsPlus": 910,
+        "statesWithUNegativeEpsPlus": 60515,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-128/3,-40)",
+        "sampleC": "-124/3",
+        "statesWithUPositiveEpsPlus": 4199,
+        "statesWithUNegativeEpsPlus": 57226,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-40,-112/3)",
+        "sampleC": "-116/3",
+        "statesWithUPositiveEpsPlus": 12922,
+        "statesWithUNegativeEpsPlus": 48503,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-112/3,-104/3)",
+        "sampleC": "-36",
+        "statesWithUPositiveEpsPlus": 29224,
+        "statesWithUNegativeEpsPlus": 32201,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-104/3,-32)",
+        "sampleC": "-100/3",
+        "statesWithUPositiveEpsPlus": 51532,
+        "statesWithUNegativeEpsPlus": 9893,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-32,-88/3)",
+        "sampleC": "-92/3",
+        "statesWithUPositiveEpsPlus": 32227,
+        "statesWithUNegativeEpsPlus": 29198,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-88/3,-80/3)",
+        "sampleC": "-28",
+        "statesWithUPositiveEpsPlus": 18356,
+        "statesWithUNegativeEpsPlus": 43069,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-80/3,-24)",
+        "sampleC": "-76/3",
+        "statesWithUPositiveEpsPlus": 11206,
+        "statesWithUNegativeEpsPlus": 50219,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-24,-64/3)",
+        "sampleC": "-68/3",
+        "statesWithUPositiveEpsPlus": 8710,
+        "statesWithUNegativeEpsPlus": 52715,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-64/3,-56/3)",
+        "sampleC": "-20",
+        "statesWithUPositiveEpsPlus": 8203,
+        "statesWithUNegativeEpsPlus": 53222,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-56/3,-16)",
+        "sampleC": "-52/3",
+        "statesWithUPositiveEpsPlus": 8178,
+        "statesWithUNegativeEpsPlus": 53247,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(-16,0)",
+        "sampleC": "-8",
+        "statesWithUPositiveEpsPlus": 8178,
+        "statesWithUNegativeEpsPlus": 53247,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(0,16)",
+        "sampleC": "8",
+        "statesWithUPositiveEpsPlus": 13,
+        "statesWithUNegativeEpsPlus": 61412,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(16,112/3)",
+        "sampleC": "80/3",
+        "statesWithUPositiveEpsPlus": 91,
+        "statesWithUNegativeEpsPlus": 61334,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(112/3,48)",
+        "sampleC": "128/3",
+        "statesWithUPositiveEpsPlus": 455,
+        "statesWithUNegativeEpsPlus": 60970,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(48,64)",
+        "sampleC": "56",
+        "statesWithUPositiveEpsPlus": 390,
+        "statesWithUNegativeEpsPlus": 61035,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(64,272/3)",
+        "sampleC": "232/3",
+        "statesWithUPositiveEpsPlus": 1391,
+        "statesWithUNegativeEpsPlus": 60034,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(272/3,96)",
+        "sampleC": "280/3",
+        "statesWithUPositiveEpsPlus": 1183,
+        "statesWithUNegativeEpsPlus": 60242,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(96,128)",
+        "sampleC": "112",
+        "statesWithUPositiveEpsPlus": 3185,
+        "statesWithUNegativeEpsPlus": 58240,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(128,400/3)",
+        "sampleC": "392/3",
+        "statesWithUPositiveEpsPlus": 2756,
+        "statesWithUNegativeEpsPlus": 58669,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(400/3,160)",
+        "sampleC": "440/3",
+        "statesWithUPositiveEpsPlus": 5759,
+        "statesWithUNegativeEpsPlus": 55666,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(160,176)",
+        "sampleC": "168",
+        "statesWithUPositiveEpsPlus": 5187,
+        "statesWithUNegativeEpsPlus": 56238,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(176,560/3)",
+        "sampleC": "544/3",
+        "statesWithUPositiveEpsPlus": 5187,
+        "statesWithUNegativeEpsPlus": 56238,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(560/3,208)",
+        "sampleC": "592/3",
+        "statesWithUPositiveEpsPlus": 4758,
+        "statesWithUNegativeEpsPlus": 56667,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(208,224)",
+        "sampleC": "216",
+        "statesWithUPositiveEpsPlus": 8190,
+        "statesWithUNegativeEpsPlus": 53235,
+        "scalarShellSignEpsPlus": -1
+      },
+      {
+        "cInterval": "(224,704/3)",
+        "sampleC": "688/3",
+        "statesWithUPositiveEpsPlus": 4746,
+        "statesWithUNegativeEpsPlus": 56679,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(704/3,240)",
+        "sampleC": "712/3",
+        "statesWithUPositiveEpsPlus": 4109,
+        "statesWithUNegativeEpsPlus": 57316,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(240,832/3)",
+        "sampleC": "776/3",
+        "statesWithUPositiveEpsPlus": 3472,
+        "statesWithUNegativeEpsPlus": 57953,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(832/3,336)",
+        "sampleC": "920/3",
+        "statesWithUPositiveEpsPlus": 1470,
+        "statesWithUNegativeEpsPlus": 59955,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(336,400)",
+        "sampleC": "368",
+        "statesWithUPositiveEpsPlus": 469,
+        "statesWithUNegativeEpsPlus": 60956,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(400,1408/3)",
+        "sampleC": "1304/3",
+        "statesWithUPositiveEpsPlus": 105,
+        "statesWithUNegativeEpsPlus": 61320,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(1408/3,544)",
+        "sampleC": "1520/3",
+        "statesWithUPositiveEpsPlus": 14,
+        "statesWithUNegativeEpsPlus": 61411,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(544,624)",
+        "sampleC": "584",
+        "statesWithUPositiveEpsPlus": 1,
+        "statesWithUNegativeEpsPlus": 61424,
+        "scalarShellSignEpsPlus": 1
+      },
+      {
+        "cInterval": "(624,\u002Binf)",
+        "sampleC": "634",
+        "statesWithUPositiveEpsPlus": 0,
+        "statesWithUNegativeEpsPlus": 61425,
+        "scalarShellSignEpsPlus": -1
+      }
+    ],
+    "scalarShellWindows": {
+      "shell": "form Lambda^0(W) [k; degrees 1,2,1]",
+      "uPositiveEpsPlus": [
+        "(-48,-136/3)",
+        "(-136/3,-128/3)",
+        "(-128/3,-40)",
+        "(-40,-112/3)",
+        "(-112/3,-104/3)",
+        "(-104/3,-32)",
+        "(-32,-88/3)",
+        "(-88/3,-80/3)",
+        "(-80/3,-24)",
+        "(-24,-64/3)",
+        "(-64/3,-56/3)",
+        "(-56/3,-16)",
+        "(-16,0)",
+        "(224,704/3)",
+        "(704/3,240)",
+        "(240,832/3)",
+        "(832/3,336)",
+        "(336,400)",
+        "(400,1408/3)",
+        "(1408/3,544)",
+        "(544,624)"
+      ],
+      "uPositiveEpsMinus": [
+        "(-inf,-48)",
+        "(0,16)",
+        "(16,112/3)",
+        "(112/3,48)",
+        "(48,64)",
+        "(64,272/3)",
+        "(272/3,96)",
+        "(96,128)",
+        "(128,400/3)",
+        "(400/3,160)",
+        "(160,176)",
+        "(176,560/3)",
+        "(560/3,208)",
+        "(208,224)",
+        "(624,\u002Binf)"
+      ]
+    },
+    "residueTotalsEpsPlusCMinus1000": {
+      "uForm": "(30712,30713)",
+      "kPart": "(15096,15194)",
+      "pPartUForm": "(15616,15519)",
+      "pPartOppositeRealForm": "(15519,15616)"
+    },
+    "residueTotalsEpsPlusCMinus30": {
+      "uForm": "(30701,30724)",
+      "kPart": "(15111,15179)",
+      "pPartUForm": "(15590,15545)",
+      "pPartOppositeRealForm": "(15545,15590)"
+    },
+    "residueTotalsEpsPlusC100": {
+      "uForm": "(30714,30711)",
+      "kPart": "(15194,15096)",
+      "pPartUForm": "(15520,15615)",
+      "pPartOppositeRealForm": "(15615,15520)"
+    },
+    "residueTotalsEpsMinusC313": {
+      "uForm": "(30712,30713)",
+      "kPart": "(15160,15130)",
+      "pPartUForm": "(15552,15583)",
+      "pPartOppositeRealForm": "(15583,15552)"
+    },
+    "residueTotalsEpsMinusC700": {
+      "uForm": "(30711,30714)",
+      "kPart": "(15160,15130)",
+      "pPartUForm": "(15551,15584)",
+      "pPartOppositeRealForm": "(15584,15551)"
+    },
+    "residueTotalsEpsMinusC5000": {
+      "uForm": "(30711,30714)",
+      "kPart": "(15160,15130)",
+      "pPartUForm": "(15551,15584)",
+      "pPartOppositeRealForm": "(15584,15551)"
+    },
+    "tunedCouplings": [
+      {
+        "c": "-48",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-136/3",
+        "kernelAtGenericPositiveU": 90,
+        "kernelAtGenericNegativeU": 90,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-128/3",
+        "kernelAtGenericPositiveU": 715,
+        "kernelAtGenericNegativeU": 715,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-40",
+        "kernelAtGenericPositiveU": 2925,
+        "kernelAtGenericNegativeU": 2925,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-112/3",
+        "kernelAtGenericPositiveU": 7722,
+        "kernelAtGenericNegativeU": 7722,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-104/3",
+        "kernelAtGenericPositiveU": 14300,
+        "kernelAtGenericNegativeU": 14300,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-32",
+        "kernelAtGenericPositiveU": 19305,
+        "kernelAtGenericNegativeU": 19305,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-88/3",
+        "kernelAtGenericPositiveU": 19305,
+        "kernelAtGenericNegativeU": 19305,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-80/3",
+        "kernelAtGenericPositiveU": 14300,
+        "kernelAtGenericNegativeU": 14300,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-24",
+        "kernelAtGenericPositiveU": 7722,
+        "kernelAtGenericNegativeU": 7722,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-64/3",
+        "kernelAtGenericPositiveU": 2925,
+        "kernelAtGenericNegativeU": 2925,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-56/3",
+        "kernelAtGenericPositiveU": 715,
+        "kernelAtGenericNegativeU": 715,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "-16",
+        "kernelAtGenericPositiveU": 104,
+        "kernelAtGenericNegativeU": 104,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "0",
+        "kernelAtGenericPositiveU": 15,
+        "kernelAtGenericNegativeU": 15,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "16",
+        "kernelAtGenericPositiveU": 13,
+        "kernelAtGenericNegativeU": 13,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "112/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "48",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "64",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "272/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "96",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "128",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "400/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "160",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "176",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "560/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "208",
+        "kernelAtGenericPositiveU": 1,
+        "kernelAtGenericNegativeU": 1,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "224",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "704/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "240",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "832/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": true,
+        "inRangeEpsMinus": false
+      },
+      {
+        "c": "336",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": false,
+        "inRangeEpsMinus": true
+      },
+      {
+        "c": "400",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": false,
+        "inRangeEpsMinus": true
+      },
+      {
+        "c": "1408/3",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": false,
+        "inRangeEpsMinus": true
+      },
+      {
+        "c": "544",
+        "kernelAtGenericPositiveU": 1,
+        "kernelAtGenericNegativeU": 1,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": false,
+        "inRangeEpsMinus": true
+      },
+      {
+        "c": "624",
+        "kernelAtGenericPositiveU": 0,
+        "kernelAtGenericNegativeU": 0,
+        "sameForEpsMinus": true,
+        "inRangeEpsPlus": false,
+        "inRangeEpsMinus": true
+      }
+    ],
+    "nullConeChains": [
+      {
+        "c": "112/3",
+        "nullConeKernel": 298,
+        "chainLeaders": 66,
+        "leadersAnnihilatedBySymbol": 66
+      },
+      {
+        "c": "48",
+        "nullConeKernel": 79,
+        "chainLeaders": 12,
+        "leadersAnnihilatedBySymbol": 0
+      },
+      {
+        "c": "100",
+        "nullConeKernel": 0,
+        "chainLeaders": 0,
+        "leadersAnnihilatedBySymbol": 0
+      }
+    ],
+    "parallelModes": [
+      {
+        "cliffordDegree": 1,
+        "h": "624",
+        "n": "624",
+        "signOfGEpsPlus": -1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 4,
+        "h": "96",
+        "n": "48",
+        "signOfGEpsPlus": 1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 5,
+        "h": "-112/3",
+        "n": "-32",
+        "signOfGEpsPlus": -1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 6,
+        "h": "704/3",
+        "n": "160",
+        "signOfGEpsPlus": 1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 8,
+        "h": "832/3",
+        "n": "224",
+        "signOfGEpsPlus": 1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 9,
+        "h": "-80/3",
+        "n": "-16",
+        "signOfGEpsPlus": -1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 10,
+        "h": "160",
+        "n": "144",
+        "signOfGEpsPlus": 1,
+        "reflectionClass": 0
+      },
+      {
+        "cliffordDegree": 13,
+        "h": "208",
+        "n": "0",
+        "signOfGEpsPlus": -1,
+        "reflectionClass": 0
+      }
+    ],
+    "homogeneousSectorRootCounts": [
+      {
+        "eps": -1,
+        "rho": "1/1000",
+        "c": "7812",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/400",
+        "c": "3312",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/200",
+        "c": "1812",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/100",
+        "c": "1062",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/80",
+        "c": "912",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/64",
+        "c": "792",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/55",
+        "c": "1449/2",
+        "degree": 60,
+        "oscillatory": 60,
+        "realExponent": 0,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/50",
+        "c": "687",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/48",
+        "c": "672",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "3/140",
+        "c": "662",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/45",
+        "c": "1299/2",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "2/85",
+        "c": "2523/4",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/42",
+        "c": "627",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/40",
+        "c": "612",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/36",
+        "c": "582",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/30",
+        "c": "537",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/25",
+        "c": "999/2",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/20",
+        "c": "462",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/16",
+        "c": "432",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/12",
+        "c": "402",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/10",
+        "c": "387",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/8",
+        "c": "372",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/6",
+        "c": "357",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/5",
+        "c": "699/2",
+        "degree": 60,
+        "oscillatory": 59,
+        "realExponent": 1,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/4",
+        "c": "342",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 3,
+        "zero": 0,
+        "nonReal": 2,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "3/10",
+        "c": "337",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 3,
+        "zero": 0,
+        "nonReal": 2,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/3",
+        "c": "669/2",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "2/5",
+        "c": "1323/4",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1/2",
+        "c": "327",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "3/5",
+        "c": "649/2",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "3/4",
+        "c": "322",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "1",
+        "c": "639/2",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "3/2",
+        "c": "317",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "2",
+        "c": "1263/4",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "3",
+        "c": "629/2",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "4",
+        "c": "2511/8",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "6",
+        "c": "1253/4",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "9",
+        "c": "1877/6",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "16",
+        "c": "9999/32",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "25",
+        "c": "3123/10",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "100",
+        "c": "12483/40",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "400",
+        "c": "49923/160",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": -1,
+        "rho": "10000",
+        "c": "1248003/4000",
+        "degree": 60,
+        "oscillatory": 55,
+        "realExponent": 5,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/1000",
+        "c": "-7188",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/400",
+        "c": "-2688",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/200",
+        "c": "-1188",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/100",
+        "c": "-438",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/80",
+        "c": "-288",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/64",
+        "c": "-168",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/55",
+        "c": "-201/2",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/50",
+        "c": "-63",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 58,
+        "zero": 0,
+        "nonReal": 2,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/48",
+        "c": "-48",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 48,
+        "zero": 0,
+        "nonReal": 12,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "3/140",
+        "c": "-38",
+        "degree": 60,
+        "oscillatory": 3,
+        "realExponent": 39,
+        "zero": 0,
+        "nonReal": 18,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/45",
+        "c": "-51/2",
+        "degree": 60,
+        "oscillatory": 7,
+        "realExponent": 29,
+        "zero": 0,
+        "nonReal": 24,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "2/85",
+        "c": "-27/4",
+        "degree": 60,
+        "oscillatory": 15,
+        "realExponent": 41,
+        "zero": 0,
+        "nonReal": 4,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/42",
+        "c": "-3",
+        "degree": 60,
+        "oscillatory": 15,
+        "realExponent": 45,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/40",
+        "c": "12",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 56,
+        "zero": 0,
+        "nonReal": 4,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/36",
+        "c": "42",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/30",
+        "c": "87",
+        "degree": 60,
+        "oscillatory": 0,
+        "realExponent": 60,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/25",
+        "c": "249/2",
+        "degree": 60,
+        "oscillatory": 4,
+        "realExponent": 56,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/20",
+        "c": "162",
+        "degree": 60,
+        "oscillatory": 7,
+        "realExponent": 51,
+        "zero": 0,
+        "nonReal": 2,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/16",
+        "c": "192",
+        "degree": 60,
+        "oscillatory": 4,
+        "realExponent": 56,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/12",
+        "c": "222",
+        "degree": 60,
+        "oscillatory": 4,
+        "realExponent": 52,
+        "zero": 0,
+        "nonReal": 4,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/10",
+        "c": "237",
+        "degree": 60,
+        "oscillatory": 4,
+        "realExponent": 54,
+        "zero": 0,
+        "nonReal": 2,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/8",
+        "c": "252",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 53,
+        "zero": 0,
+        "nonReal": 2,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/6",
+        "c": "267",
+        "degree": 60,
+        "oscillatory": 9,
+        "realExponent": 51,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/5",
+        "c": "549/2",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/4",
+        "c": "282",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "3/10",
+        "c": "287",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/3",
+        "c": "579/2",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "2/5",
+        "c": "1173/4",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1/2",
+        "c": "297",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "3/5",
+        "c": "599/2",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "3/4",
+        "c": "302",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "1",
+        "c": "609/2",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "3/2",
+        "c": "307",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "2",
+        "c": "1233/4",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "3",
+        "c": "619/2",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "4",
+        "c": "2481/8",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "6",
+        "c": "1243/4",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "9",
+        "c": "1867/6",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "16",
+        "c": "9969/32",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "25",
+        "c": "3117/10",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "100",
+        "c": "12477/40",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "400",
+        "c": "49917/160",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      },
+      {
+        "eps": 1,
+        "rho": "10000",
+        "c": "1247997/4000",
+        "degree": 60,
+        "oscillatory": 5,
+        "realExponent": 55,
+        "zero": 0,
+        "nonReal": 0,
+        "maxMultiplicity": 3,
+        "equalsExploration": true
+      }
+    ],
+    "massFormEpsMinus": {
+      "blocks": [
+        "[0,k]",
+        "[0,p]",
+        "[15,k]",
+        "[15,p]"
+      ],
+      "degreeOfDeterminantInRho": [
+        59,
+        49,
+        63,
+        45
+      ],
+      "positiveRootsUpToOneFiftieth": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "positiveRootsTotal": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "inertiaAtRho": [
+        {
+          "1/100": "(0, 59, 0)",
+          "1/50": "(1, 58, 0)",
+          "3/10": "(2, 57, 0)"
+        },
+        {
+          "1/100": "(0, 49, 0)",
+          "1/50": "(0, 49, 0)",
+          "3/10": "(1, 48, 0)"
+        },
+        {
+          "1/100": "(63, 0, 0)",
+          "1/50": "(63, 0, 0)",
+          "3/10": "(60, 3, 0)"
+        },
+        {
+          "1/100": "(45, 0, 0)",
+          "1/50": "(45, 0, 0)",
+          "3/10": "(45, 0, 0)"
+        }
+      ],
+      "quartic": "17431265280 rho^4 \u002B 2190570496 rho^3 \u002B 37467520 rho^2 - 816900 rho - 16875",
+      "rhoStarBracket": "0.0194436 \u003C rho* \u003C 0.0194437"
+    },
+    "verdict": {
+      "frozenFourteenDimensionalTheoryHealthyByK1toK5": false,
+      "reason": "K4 fails on every non-singlet shell (indefinite residue forms; the six negative directions act on generic states); for eps = \u002B1 K3 also fails for every c",
+      "sectorsPassing": [
+        "the O(13)-scalar shell (multiplicity 1) in windows of c",
+        "the exactly solved homogeneous sector for eps = -1 and rho \u003C rho* (with K3 read as \u0027oscillatory\u0027, a reading adopted after the fact)"
+      ],
+      "everyDecisiveSignFlipsWithEps": true,
+      "conventionIntendedByTheDraft": "unresolved",
+      "notAnalysed": [
+        "modes with non-zero base momentum",
+        "the metric equation (the metric of Y is fixed)",
+        "shell positions at finite rho outside the homogeneous sector"
+      ]
+    }
+  },
+  "scope": "OUR analysis of a quadratic fluctuation operator on a fixed background; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}
