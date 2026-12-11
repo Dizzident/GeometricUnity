@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase669FermionOddExtensionReadingAuditPath = "studies/phase669_fermion_odd_extension_reading_audit_001/output/fermion_odd_extension_reading_audit_summary.json";
 const string Phase668LorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditPath = "studies/phase668_lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_001/output/lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_summary.json";
 const string Phase667LiteralVacuumBaseMomentumSectorAuditPath = "studies/phase667_literal_vacuum_base_momentum_sector_audit_001/output/literal_vacuum_base_momentum_sector_audit_summary.json";
 const string Phase666LiteralVacuumFluctuationAuditPath = "studies/phase666_literal_vacuum_fluctuation_audit_001/output/literal_vacuum_fluctuation_audit_summary.json";
@@ -683,6 +684,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase669 = TryParseJson(Phase669FermionOddExtensionReadingAuditPath);
 using var phase668 = TryParseJson(Phase668LorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditPath);
 using var phase667 = TryParseJson(Phase667LiteralVacuumBaseMomentumSectorAuditPath);
 using var phase666 = TryParseJson(Phase666LiteralVacuumFluctuationAuditPath);
@@ -2389,6 +2391,15 @@ var package = new
             passedCheckCount = JsonInt(phase668.RootElement, "checksPassed"),
             checkCount = JsonInt(phase668.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase668.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    fermionOddExtensionReadingAudit = phase669 is not null
+        ? new
+        {
+            status = JsonString(phase669.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase669.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase669.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase669.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

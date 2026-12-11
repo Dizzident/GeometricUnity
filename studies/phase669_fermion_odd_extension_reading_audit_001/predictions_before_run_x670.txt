@@ -1,0 +1,228 @@
+[phase669 note: verbatim copy of the exploration's prediction file, except ONE word on one line (section F), replaced
+ and marked in square brackets for the repository's word hygiene. Nothing else was changed.]
+
+x670 - predictions written BEFORE any code was run (2026-12-10)
+====================================================================
+State at the time of writing: the draft text mirror has been read in full
+(task part A is a reading task and was done first, as instructed); phase662-665
+and phase668 STUDY.md and the P662-P664 addenda have been read; hand derivations
+below were made on paper. NO script has been written or run yet.
+Everything below is a statement about an algebraic setting or about a document.
+Nothing is compared with any measurement.
+
+Labels used later: [proved] [computed] [recalled] [inferred] [unresolved].
+
+--------------------------------------------------------------------
+0. CONVENTIONS FIXED NOW (not to be changed after the first run)
+--------------------------------------------------------------------
+C0  Cl(m,m), n = 2m in {4, 6, 14}; {G_a,G_b} = 2 g_ab, g = diag of +1 (m times)
+    and -1 (m times). Spinors S = R^N or C^N, N = 2^m. G_abc = antisymmetrised
+    product. n = 6 is the faithful small analogue (6 = 14 mod 8); n = 4 is the
+    analogue named in the task.
+C1  L(w)_j = sum_{a<b} G_jab w^ab,  R(w)_j = sum_{a<b} w^ab G_jab,
+    E3A = -(L+R), E3C' = -(L-R) (commutator type, real coefficients; the
+    u-real-form operator carries an extra i). Indices raised with g.
+    This is the phase665/668 convention (E3A(T^T)_j = 312 x^2 G_j at T = x G).
+C2  p(X,Y) = -tr(XY)/N, <T,S> = sum_j g^jj p(T_j,S_j).
+    I_B[T] = <T, nE E3A(F_B + (1/2) d_B T + (1/3) T^T)> + (kappa/2) <T,T>,
+    (T^T)_ab = [T_a,T_b]  (transgression coefficient; the doubled reading
+    "(1/3) graded bracket" = (2/3) T^T is run as a labelled side variant).
+    Unitary gauge eps = 1, flat B = d, F_B = 0.
+C3  Superalgebra: supermatrices [[A, psi],[chibar, a]]; str = tr A - a;
+    p_s(X,Y) = -str(XY)/N (the literal replacement tr -> str, normalisation
+    kept at 1/N). Ghat_jab = diag(G_jab, 0). Super-operator = the same
+    anticommutator with Ghat. TT = [[T, tau],[taubar, t]].
+C4  Odd entries anticommute (explicit Grassmann algebra, exact rationals).
+C5  Momentum model for quadratic terms on a CONSTANT bosonic background:
+    unbarred fermions ~ exp(u.x), barred ~ exp(-u.x), u in Q^n formal
+    (d_a -> +u_a on unbarred, -u_a on barred generators). Exact, no i needed.
+C6  Operator model for the supporting computation (part D): covariant
+    derivative D_a = M_a, arbitrary rational matrices on S (constant
+    non-abelian background, M_a = u_a + T_a), integration by parts rule
+    D_a(psibar) = -psibar M_a; F_ab = [M_a,M_b].
+
+--------------------------------------------------------------------
+1. READINGS OF AMBIGUOUS TEXT (each will be done)
+--------------------------------------------------------------------
+R1  Draft "Shiab on a spinor-valued 2-form" (eq 9.16 / 9.18 entries
+    "* shiab . d_A zeta"): (a) the degree-three one-sided Clifford contraction
+    G_jab xi^ab (the restriction of the E3A prescription to odd elements);
+    (b) the printed two-term form of eq 9.3 acting by Clifford multiplication
+    (Ricci-like minus half scalar-like). Expectation: (a) and (b) coincide up
+    to normalisation: G_jab xi^ab = -2 [ G^b xi_jb - (1/2) G_j G^ab xi_ab/2 ].
+R2  Eq 9.16 signs: the printed lower-left blocks carry "-d0* - ...". The bar
+    convention and the convention for "*" are not stated; the draft itself says
+    (line 2297) the four fields nubar, zetabar, nu, zeta are "four distinct
+    fields". Relative signs/phases between blocks are therefore treated as
+    UNDETERMINED unless they are invariant under rescaling of independent
+    barred fields compatible with the candidate structure.
+R3  The +/- labels of eq 9.16 conflict with the diagram of section 11.2
+    (which couples zeta_- with nu_+). Not resolved; the comparison is done on
+    the non-chiral (Dirac) operator.
+R4  kappa_2: only occurrence is diagram 10.10, label "(*kappa_2  0)" on the
+    arrow Omega^0(S + ad) -> Omega^d(S): a zeroth-order map nu -> nu-equation
+    (the "non-trivial map in the lower right quadrant" of line 2314-2315).
+R5  Cubic coefficient: (1/3) T^T (primary) / (2/3) T^T (side variant).
+
+--------------------------------------------------------------------
+2. PRE-DECLARED VARIANT LIST FOR PART C (no tuning beyond this list)
+--------------------------------------------------------------------
+V0  literal: sl(N|1) / gl(N|1), odd part S + S*, str, Ghat = diag(G,0),
+    anticommutator (E3A) type.
+V1  odd part S only (no dual): supermatrices with taubar = 0.
+V1' osp-type: single real spinor, taubar = tau^T C, even part sp(N).
+V2  statistics: (a) tr instead of str with anticommuting odd entries;
+    (b) str with commuting odd entries; (c) tr with commuting odd entries.
+V3  contraction side: (a) left only (-2 Lhat), (b) right only (-2 Rhat),
+    (c) commutator type -(Lhat - Rhat).
+V4  gl versus sl: lower-right one-form t independent / t = tr T / t = 0.
+V5  cubic coefficient doubled (R5).
+Nothing else will be tried.
+
+--------------------------------------------------------------------
+3. DECISION RULES (fixed now)
+--------------------------------------------------------------------
+Block comparison statuses: MATCH (same differential order and same algebraic
+type; coefficient equal or removable by a rescaling of nu that the candidate
+structure allows), MISMATCH (a term present on one side and structurally absent
+on the other, or different differential order), UNDETERMINED (garbled or
+convention-dependent).
+Supporting computation (D) is CONFIRMED only if, for generic algebra-valued
+curvature in the draft's setting (algebra = full matrix algebra on the same
+spinor index), the sum [variation of the kinetic term under delta zeta = d_A eta]
++ [variation of the bosonic action under delta varpi = c(eta zetabar - zeta etabar)]
+vanishes for the E3A-type Euler-Lagrange expression and for no other member of
+span{L(F), R(F)}. It is REFUTED if E3A fails for generic F or another member
+works equally.
+Overall: SUPPORTED needs text-permits + exact algebra + all structural blocks
+MATCH + D confirmed. REFUTED needs a text contradiction or structural
+MISMATCH in blocks that no declared variant repairs together with D refuted.
+PARTIALLY SUPPORTED otherwise (say which half). UNDECIDABLE if the decisive
+blocks are garbled.
+
+--------------------------------------------------------------------
+4. PREDICTIONS
+--------------------------------------------------------------------
+B (algebra)
+PB1 [expect: holds exactly] sl(N|1) super-Jacobi on random rational elements,
+    N = 4, 8, and on sparse integer elements for N = 128. Real form
+    u(N/2,N/2|1) with h = C_- (real symmetric, G_a in u(h)) closes.
+PB2 [hand-derived] The even part of sl(N|1) is EXACTLY gl(N) acting on S by the
+    DEFINING representation if the odd-odd bracket is taken as
+        {psi, chibar} = psi (x) chibar - (chibar psi) 1_N .
+    In the family psi (x) chibar + s (chibar psi) 1_N the Jacobi identity holds
+    iff s = -1 (s = 0, the bare tensor, FAILS). So no extra generator is needed:
+    the central element i.1 of u(64,64) (draft eq 3.27, "i Lambda^0") is the
+    "|1" generator. gl(N|1) = sl(N|1) + (decoupled centre).
+PB3 [hand-derived] Invariant form restricted to the even part in that
+    identification: tr(AB) - tr(A) tr(B)/(N-1): equals the draft's trace
+    pairing on su, differs on the centre (sign flipped, factor -1/(N-1)).
+PB4 [recalled, to be computed] With odd part a single copy of S (no dual) the
+    odd-odd bracket must vanish (no equivariant symmetric map S (x) S -> gl(N)).
+    With the orthogonal algebra so(4,4) (analogue of the draft's so(64,64)) and
+    a single real spinor: no nonzero equivariant symmetric map Sym^2 -> so.
+PB5 [hand-derived] C_- symmetric, C_+ antisymmetric for n = 6 and 14 (both
+    antisymmetric for n = 4). so(C_-) = Clifford degrees 1,2 mod 4 (dim 8128 at
+    n = 14); sp(C_+) = degrees 2,3 mod 4 (dim 8256). The draft's u(64,64)
+    pattern (3.27) is u(C_-). u(64,64) /\ sp(128,C) = Lambda^{2 mod 4} +
+    i Lambda^{3 mod 4} has exactly 4096 compact directions, i.e. it is
+    sp(128,R).
+PB6 [expect] osp(1|N) (N = 8, 128): Jacobi holds with even part sp(C_+) and
+    {psi,chi} = (psi chi^T + chi psi^T) C_+; its even part is NOT the draft's
+    algebra (it lacks G_a, the centre, degree 4, 5 mod 4...). On it both the
+    bosonic and the fermionic E3A kinetic terms vanish identically.
+    In signature (7,7) (and (3,3)) a single real spinor-valued one-form has NO
+    degree-three kinetic term for either invariant bilinear form.
+
+C (comparison); units: overall -nE/N removed where stated
+PC1 kinetic term of the literal extension:
+        -(nE/N) taubar^J G_JAB d^A tau^B      (Rarita-Schwinger operator).
+PC2 boson-fermion cubic term:
+        -(2 nE/(3N)) taubar^J ( {T^A, G_JAB} - t^A G_JAB ) tau^B
+    (NOT minimal coupling; N = 128: 1/192).
+PC3 mass term: +(kappa/N) taubar_J tau^J  (metric type, not G^JB type).
+PC4 aLhat + bRhat: fermion kinetic term proportional to (a+b); it vanishes
+    (total derivative) for the commutator type.
+PC5 dressing by g = exp[[0,nu],[nubar,0]]: tauhat = zeta - d_A nu + O(3),
+    That_even = varpi + (nu zetabar - zeta nubar) + O(nu^2) (signs to be
+    confirmed by the engine); on a background solving the bosonic equation the
+    quadratic fermion action is I_F[zeta - d_A nu] exactly.
+PC6 trivial background, kappa' = kappa/nE, block operator on (zeta, nu):
+        [[ G d - kappa' ,  kappa' d ],[ kappa' d^* , -kappa' d^* d ]]
+    against the draft's  [[ *shiab d , d ],[ -d^* , 0 ]].
+PC7 predicted table:
+      zeta-zeta principal part ............ MATCH (RS type, given R1)
+      zeta-zeta zeroth order (kappa) ...... MISMATCH (extension has it, draft not)
+      zeta-zeta varpi coupling ............ MISMATCH (2/3 symmetrised vs minimal)
+      zeta-nu  d_A ........................ MATCH in type; coefficient kappa'
+                                            (removable by nu -> nu/kappa')
+      nu-zeta  d_A^* ...................... MATCH in type; relative sign UNDETERMINED
+      nu-nu .............................. MISMATCH (second order -kappa' d^*d
+                                            against 0 / zeroth-order kappa_2)
+      source  shiab(zetabar zeta) ......... MATCH in type; coefficient 2/3 in the
+                                            true gradient (1 in the naive form)
+      source  nubar zeta + zetabar nu ..... MATCH in type; coefficient kappa
+      extra derivative sources ........... MISMATCH (extension has them)
+PC8 kappa_2: NOT an independent coefficient in the extension and NOT fixed to
+    a nonzero multiple of kappa_1 as a zeroth-order map; the block it sits in
+    is -kappa_1 d^* d at the trivial background.
+PC9 variants: V1 gives no fermion bilinear at all; V1' vanishing kinetic term;
+    V2(a),(b) vanishing kinetic term, V2(c) non-zero (wrong statistics);
+    V3(a),(b) the same quadratic terms as V0 up to normalisation, V3(c) no
+    kinetic term; V4, V5 change coefficients only. NONE reproduces "non-zero
+    cross blocks with zero nu-nu block and no zeta mass term".
+PC10 [hand-derived, decisive for the compensator half] The draft's printed
+    free operator  zetabar K zeta + alpha zetabar.d nu + beta d nubar.zeta
+    is invariant under delta nu = c eta, delta zeta = d eta only if
+    alpha = beta = 0. Invariance needs the complete square
+    m (zetabar - d nubar)(zeta - d nu).
+
+D (supporting computation)
+PD1 minimal kinetic term zetabar^j G_jab D^a zeta^b: the (zetabar, eta) part of
+    its variation is exactly (1/2) zetabar^j G_jab F^ab eta (one-sided, G left
+    of F). The (etabar, zeta) part is -(1/2) etabar G_jab F^ja zeta^b plus a
+    non-curvature remainder  - etabar [T^j, G_jab] D^a zeta^b.
+PD2 the compensating variation needs the one-sided L(F) (an equal mixture of
+    E3A and E3C'), not E3A: with E3A the residual is proportional to
+    sum [G_jab, F^ab] and is non-zero for generic F. With F commuting with
+    the Clifford algebra (internal-type model) E3C'(F) = 0, L = R, and E3A
+    works. So: CONFIRMED only in the commuting sub-case, REFUTED in the
+    draft's setting. Expect: generic rank test over span{L,R} singles out
+    (1,0), i.e. L alone, in the (zetabar,eta) channel; no member cancels the
+    remainder.
+PD3 in the compensated (Stueckelberg) form the odd invariance holds for ANY
+    contraction, so it cannot select E3A. What does select the anticommutator
+    type is PC4 (existence of a kinetic term at all).
+
+E (conditional consequences)
+PE1 T0 = x0 G_a e^a, flat background, n = 14, on-shell kappa = -312 nE x0:
+        K(p) = G_JAB p^A - 16 x0 G_JB + 312 x0 g_JB   (units -nE/N),
+    general n: a = -(4/3)(n-2) x0, b = 2(n-1)(n-2) x0.
+    Vector-like: the mass term pairs opposite 14D chiralities.
+PE2 shells: spin-3/2 type p^2 = (b-a)^2 = (328 x0)^2; spin-1/2 type
+    p^2 = mu^2, mu = (b-a)((n-1)a+b)/((n-2)b) = (2/9)(3n-1) x0 = 82 x0/9.
+    Trivial background: p^2 = kappa'^2 and (kappa'/(n-2))^2.
+    K(p) of full rank at p = 0 and at null p: ZERO massless modes of any spin
+    in unitary gauge whenever kappa != 0 (resp. x0 != 0).
+    At kappa = 0, trivial background: massless gauge-type zeta only, nu absent.
+PE3 [moderate confidence] the mass term is not of the tuned G^JB type (b != 0),
+    so the gamma-trace spin-1/2 mode propagates; in a Lorentzian analogue
+    (Cl(1,3)) its residue has the sign opposite to the helicity-3/2 one:
+    the literal extension is NOT healthy in unitary gauge.
+PE4 [argument] the compensator realisation evades the multiplet-counting
+    bound formally but not the charged-massive-spin-3/2 problems; honest
+    status expected: open/unfavourable.
+
+F (literature) expectation before reading: the "matter in the odd part of the
+connection, no [partner states; ONE WORD REPLACED IN THE REPOSITORY COPY]" constructions use osp(2|2), su(2,2|N)-type
+superalgebras (space-time AdS/conformal algebra plus internal), restrict the
+odd one-form to its gamma-trace part (spin 1/2 only), and their fermions are
+physical; a dressing-field reading of that restriction exists. To be read.
+
+OVERALL EXPECTATION: PARTIALLY SUPPORTED - algebraic skeleton yes
+(su(64,64|1) exists with exactly the right even and odd parts; the
+anticommutator-type operator gives the RS kinetic operator and the source
+types), compensator/dynamics half contradicted by the printed operator;
+supporting computation refuted as stated.
+What would change my mind: the engine showing a zero nu-nu block, or the
+(zetabar,eta) residual vanishing for E3A on generic F.

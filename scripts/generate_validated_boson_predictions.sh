@@ -577,6 +577,8 @@ dotnet run --no-build -c Release --project studies/phase666_literal_vacuum_fluct
 dotnet run --no-build -c Release --project studies/phase667_literal_vacuum_base_momentum_sector_audit_001/Phase667LiteralVacuumBaseMomentumSectorAudit.csproj
 # Phase668 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase668_lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_001/Phase668LorentzCommutantSymbolIncompatibilityAndCubicCoefficientAudit.csproj
+# Phase669 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase669_fermion_odd_extension_reading_audit_001/Phase669FermionOddExtensionReadingAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

@@ -132,7 +132,8 @@ back, NO new phase directory may be created outside this table.
 | 666 | Literal vacuum fluctuation audit | DONE 2026-12-10: fluctuations around the Phase665 solution; the frozen fourteen-dimensional theory is not healthy (indefinite residues); one exactly solved homogeneous sector is healthy for one sign convention; all decisive signs are convention-dependent. |
 | 667 | Literal vacuum base momentum sector audit | DONE 2026-12-10: no four-dimensional dispersion relation or discrete level in the sectors treated; no invariance protecting a massless helicity-two-type mode; helicity-carrying sectors not treated. |
 | 668 | Lorentz commutant, symbol incompatibility and cubic coefficient audit | DONE 2026-12-10: spinor commutant of the diagonal Lorentz algebra has no rank-two factor; formally self-adjoint members of the span never have gauge-only symbol kernel; Phase655 used twice the transgression cubic coefficient (corrected values recorded). |
-| 668+ | Unassigned - extend this registry before use | - |
+| 669 | Fermion odd extension reading audit | DONE 2026-12-11: the odd-extension reading of the fermion fields is refuted as a reading of the printed draft; the graded algebra itself exists. |
+| 669+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
