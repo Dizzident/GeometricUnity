@@ -1,0 +1,923 @@
+{
+  "phaseId": "phase672-adopted-signature-fluctuation-audit",
+  "terminalStatus": "adopted-signature-fluctuation-audit-complete-chiral-displacement-algebraic-and-non-propagating-commutator-member-fails-prefixed-criteria",
+  "checksPassed": 54,
+  "checksTotal": 54,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A0-own-tables-agree-with-reference-geometry",
+      "passed": true,
+      "detail": "own construction of the homogeneous geometry (general eta) at eta = (\u002B,-,-,-), lambda = 1/2 agrees entry by entry with the linked phase671 class (Gram, structure constants, Levi-Civita and isotropy matrices), is torsion-free and metric; O_s(F_B) computed with the tables of this study (own Clifford product, own spin lift, Wang curvature) equals the dictionary reference value for both signs: True"
+    },
+    {
+      "checkId": "A1-volume-element",
+      "passed": true,
+      "detail": "frame Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1), signature (7,7); Omega^2 = 2304 = 48^2 (table) and 2304 (dictionary reference); L_Omega L_a \u002B L_a L_Omega = 0 for all 14 generators: True; L_Omega^2 = R_Omega^2 = Omega^2: True"
+    },
+    {
+      "checkId": "A2-charge-grading",
+      "passed": true,
+      "detail": "X -\u003E Omega X Omega^-1 is the grade involution on all 16384 monomials: True; Pi_\u002B, Pi_0, Pi_- idempotent: True, mutually orthogonal: True, sum = 1: True; (1/2) ad Omega^ = Pi_\u002B - Pi_-: True (charges \u002B1, 0, -1; charge 0 = even Clifford degree, charge \u002B-1 = odd with Omega^ X = \u002B-X); dimensions on V (traces): 57344, 114688, 57344"
+    },
+    {
+      "checkId": "A3-operator-raises-charge-by-s",
+      "passed": true,
+      "detail": "symbols sigma_s(theta^a) of O_s = (1 \u002B s Omega^) E3A, s = \u002B-1, all 14 axes a (hence every covector and every Clifford-valued two-form): Pi_c\u0027 sigma Pi_c = 0 for the 7 pairs with c\u0027 != c \u002B s: 196 of 196 tables empty (0 not); the two allowed blocks (-s -\u003E 0, 0 -\u003E s) are non-zero: 56 of 56. So O_s annihilates charge-s input, maps charge -s to 0 and 0 to s, and never outputs charge -s."
+    },
+    {
+      "checkId": "A4-connection-preserves-charge",
+      "passed": true,
+      "detail": "rho(Lambda(e_a)) (14) and rho(K_k) (6) commute with left and with right multiplication by Omega and with the three charge projectors: True; d_B differentiates coefficients and acts through these, so d_B preserves charge"
+    },
+    {
+      "checkId": "A5-product-of-equal-charges-vanishes",
+      "passed": true,
+      "detail": "Pi_s X = (1 \u002B s Omega^) X_odd / 2 = X_odd (1 - s Omega^) / 2 as operators: True; (1 - s Omega^)(1 \u002B s Omega^) = 0: True; hence (Pi_s X)(Pi_s Y) = X_odd (1 - s Omega^)(1 \u002B s Omega^) Y_odd / 4 = 0 for all X, Y [associativity]. The grading is multiplicative because (1/2) ad Omega^ is a derivation."
+    },
+    {
+      "checkId": "A6-algebraic-term-structure",
+      "passed": true,
+      "detail": "A = O_s(T ^ . \u002B . ^ T) at T = T_s (17472 table entries per sign): A = Pi_s A Pi_-s and A != 0: True; A^2 = 0: True; A sigma_s(theta^a) = 0 = sigma_s(theta^a) A for all 14 axes: True. Pairing \u003Cs,t\u003E = sum_j g^jj (-scal(s_j t_j)): sigma_s adjoint = -sigma_s (all axes, both signs): True; A adjoint = A: True; Pi_\u002B adjoint = Pi_-, Pi_0 adjoint = Pi_0: True"
+    },
+    {
+      "checkId": "A7-solution-is-unique-and-algebraic",
+      "passed": true,
+      "detail": "PROVED from A2-A5 for ALL displacement fields T (no symmetry assumed, pointwise algebra): write T = T_s \u002B T_0 \u002B T_-s by charge and Upsilon_s(T) = n_E O_s(F_B \u002B d_B T \u002B T^T) \u002B kappa T. (1) O_s never outputs charge -s (A3), so the charge -s part of Upsilon_s is kappa T_-s: T_-s = 0. (2) Now F_B is even (charge 0), d_B T has charges 0 and s (A4), T^T has charges 0 and s (even x even, even x charge s; charge s x charge s vanishes, A5): no input of charge -s is left, and O_s outputs charge 0 only from charge -s (A3), so the charge 0 part of Upsilon_s is kappa T_0: T_0 = 0. (3) With T = T_s: d_B T_s has charge s and is annihilated by O_s (A3), T_s ^ T_s = 0 (A5), and the charge s part reads n_E O_s(F_B) \u002B kappa T_s = 0. For kappa != 0 the solution is UNIQUE, T = -(n_E/kappa) O_s(F_B), fixed algebraically by the background curvature; no boundary condition enters. The argument uses only that B takes values in the even part (true for the spin connection of any metric with Omega^2 \u003E 0; argued, computed here on the literal background). Comparison with phase655 (its recorded verification addendum): the SAME grading; there the background displacement sat in the charge opposite to the operator\u0027s and the metric was varied (action-first); here the literal equation forces the opposite-charge component to zero."
+    },
+    {
+      "checkId": "B1-operator-on-background-curvature",
+      "passed": true,
+      "detail": "lambda = 1/2, Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1); B = Levi-Civita spin connection (torsion-free, metric: True); F_B: 56 non-zero components, all of Clifford degree 2: True; E3A(F_B)_j = c_j Gamma_j with nothing else: True; c = (-21/4, -21/4, -21/4, -21/4, -15/4, -15/4, -15/4, -15/4, -15/4, -15/4, -15/4, -15/4, -15/4, -21/4) on (e0,e1,e2,e3,S01,S02,S03,S12,S13,S23,D0,D1,D2,I): -21/4 on the four horizontal legs and the trace leg, -15/4 on the nine traceless fibre legs: True; O_s(F_B)_j = (1 \u002B s Omega^) c_j Gamma_j"
+    },
+    {
+      "checkId": "B2-solution-data-plus",
+      "passed": true,
+      "detail": "s = 1: O_s(F_B) has Clifford degrees {1,13} and pure charge 1: True; isotropy-equivariant: True; d_B O_s(F_B): 21 non-zero components, leg types {hf} (h horizontal, f traceless fibre), degrees {1,13}, pure charge 1: True; (d_B c)[e0,S01] = (3/4) e[10] (-1/64) e[11111111111101]; O_s(d_B T) = 0: True; T ^ T = 0: True; every product T_a T_b = 0: True. At kappa = 3/7, -5, 100 with T = -(1/kappa) O_s(F_B) and the full Wang curvature of B \u002B T: Upsilon_s(T) = 0 exactly: True; F_(B\u002BT) = F_B \u002B d_B T exactly (a shift by a charge-s piece all of whose products vanish): True; \u003CT,T\u003E = 0: True; action functional S(T) = \u003CT,O_s(F_B)\u003E \u002B (1/2)\u003CT,O_s(d_B T)\u003E \u002B (1/3)\u003CT,O_s(T^T)\u003E \u002B (kappa/2)\u003CT,T\u003E: every term 0, density 0: True"
+    },
+    {
+      "checkId": "B3-stabiliser-plus",
+      "passed": true,
+      "detail": "s = 1: stabiliser of T_s in so(7,7) (91 generators E_ab - (g_a/g_b) E_ba acting on the form leg and on the algebra): dimension 91 - rank = 46; the 46 generators that preserve the splitting 5 \u002B 9 all annihilate T_s and no other generator does: True; metric signature (1,4) on the 5 legs (horizontal \u002B trace), (6,3) on the 9 traceless fibre legs: the stabiliser is so(1,4) \u002B so(6,3)"
+    },
+    {
+      "checkId": "B2-solution-data-minus",
+      "passed": true,
+      "detail": "s = -1: O_s(F_B) has Clifford degrees {1,13} and pure charge -1: True; isotropy-equivariant: True; d_B O_s(F_B): 21 non-zero components, leg types {hf} (h horizontal, f traceless fibre), degrees {1,13}, pure charge -1: True; (d_B c)[e0,S01] = (3/4) e[10] (1/64) e[11111111111101]; O_s(d_B T) = 0: True; T ^ T = 0: True; every product T_a T_b = 0: True. At kappa = 3/7, -5, 100 with T = -(1/kappa) O_s(F_B) and the full Wang curvature of B \u002B T: Upsilon_s(T) = 0 exactly: True; F_(B\u002BT) = F_B \u002B d_B T exactly (a shift by a charge-s piece all of whose products vanish): True; \u003CT,T\u003E = 0: True; action functional S(T) = \u003CT,O_s(F_B)\u003E \u002B (1/2)\u003CT,O_s(d_B T)\u003E \u002B (1/3)\u003CT,O_s(T^T)\u003E \u002B (kappa/2)\u003CT,T\u003E: every term 0, density 0: True"
+    },
+    {
+      "checkId": "B3-stabiliser-minus",
+      "passed": true,
+      "detail": "s = -1: stabiliser of T_s in so(7,7) (91 generators E_ab - (g_a/g_b) E_ba acting on the form leg and on the algebra): dimension 91 - rank = 46; the 46 generators that preserve the splitting 5 \u002B 9 all annihilate T_s and no other generator does: True; metric signature (1,4) on the 5 legs (horizontal \u002B trace), (6,3) on the 9 traceless fibre legs: the stabiliser is so(1,4) \u002B so(6,3)"
+    },
+    {
+      "checkId": "B4-other-fibre-parameters-same-signature",
+      "passed": true,
+      "detail": "lambda = 5/16 and 5/4 (signature (7,7)): lambda 5/16: Omega^2 = 2304, c = (-33/8, -15/8), same structure (pure charge, d_B T != 0, T^T = 0, exact solution, zero pairing and action, stabiliser 46 = blocks) for both signs: True; lambda 5/4: Omega^2 = 2304, c = (-177/32, -135/32), same structure (pure charge, d_B T != 0, T^T = 0, exact solution, zero pairing and action, stabiliser 46 = blocks) for both signs: True"
+    },
+    {
+      "checkId": "B5-fibre-parameter-one-fifth-no-real-projector",
+      "passed": true,
+      "detail": "lambda = 1/5: Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,5), signature (8,6); Omega^2 = -11520 \u003C 0: Omega has no real square root of unity multiple, (1 \u002B s Omega^) is not a real projector and the charge grading has no real eigenspaces of charge \u002B-1"
+    },
+    {
+      "checkId": "C1-algebraic-part",
+      "passed": true,
+      "detail": "A = Pi_s A Pi_-s (table identity, A6) has rank at most dim V_-s = 57344; rank modulo 2147483629 (a lower bound): 57344 (s = \u002B1), 57344 (s = -1): A is an isomorphism V_-s -\u003E V_s, rank exactly 57344. With A^2 = 0 the algebraic part kappa \u002B A has 57344 Jordan blocks of size 2 and 114688 of size 1 and is invertible for kappa != 0."
+    },
+    {
+      "checkId": "C2-symbol-at-non-null-covectors",
+      "passed": true,
+      "detail": "8 non-null covectors (both signs of the norm; horizontal, trace, traceless fibre, mixed, and the ray-gauge covector): sigma(p)(p (x) X) = 0 as a table: True, so the kernel on V_- contains the 4096 gauge directions and rank(sigma: V_- -\u003E V_0) \u003C= 53248; modulo 2147483629 the rank is 53248 for every covector: EXACT; rank(sigma: V_0 -\u003E V_\u002B) is the same by adjointness (A6): rank sigma = 106496 = 53248 \u002B 53248; rank sigma^2 = 53248 (lower bound mod p, upper bound rank on V_-); kernel beyond the 16384 gauge directions: 106496; rank(sigma \u002B A) = 106496 by verified kernels on blocks; Jordan type of the frozen nilpotent (sizes 3, 2, 1): (53248, 0, 69632) for every covector: True. cross-check at horizontal e0: rank sigma by verified kernels on blocks 106496, rank of sigma on V_0 modulo the prime 53248, rank sigma^2 by verified kernels 53248: True"
+    },
+    {
+      "checkId": "C3-symbol-at-null-covectors",
+      "passed": true,
+      "detail": "null covectors, exact ranks by verified kernels on blocks: rank sigma = 86016 and rank sigma^2 = 16384 for each: True; Jordan types (sizes 3, 2, 1): null e0 \u002B e1 (inside the 5): (16384, 53248, 73728); null S01 \u002B S12 (inside the 9): (16384, 53248, 73728); null e0 \u002B S01 \u002B S02 (mixed): (16384, 63488, 53248); null e1 \u002B S12 \u002B S13 (mixed): (16384, 63488, 53248) (the type depends on the direction only here)"
+    },
+    {
+      "checkId": "C4-frozen-pencil-has-no-shell",
+      "passed": true,
+      "detail": "sigma(p)^3 = 0 as a table for all 12 covectors: True; with A sigma = sigma A = A^2 = 0 (A6): (i sigma \u002B A)^2 = -sigma^2, (i sigma \u002B A)^3 = 0, so det(kappa \u002B i sigma(p) \u002B A) = kappa^229376 identically in p: no shell in any direction. Big-integer fallbacks used in the exact block ranks: 3573"
+    },
+    {
+      "checkId": "C5-nothing-propagates",
+      "passed": true,
+      "detail": "PROVED from the grading: the linearised operator at T_s is kappa \u002B N, N = O_s(d_B . \u002B T_s ^ . \u002B . ^ T_s). Give the charges -s, 0, s the levels 0, 1, 2. O_s(d_B .) raises the level by exactly one (A3, A4) and the algebraic term by two (A6); there are only three levels, so N^3 = 0 as a differential operator, on every field. Hence (kappa \u002B N)^-1 = (1/kappa)(1 - N/kappa \u002B N^2/kappa^2) is a differential operator: for kappa != 0 the linearised equation has only the zero solution, without any boundary condition. The displacement sector of the chirally projected members has no dynamics of its own: no characteristic variety, no dispersion relation, no exponent, no finite singular point (C4; I1; S3)."
+    },
+    {
+      "checkId": "D1-lifted-field-and-metric-variation",
+      "passed": true,
+      "detail": "control: the lifts of translations are Killing (Lie_Z g_tot = 0 at k = 0): True; h = Lie_Z g_tot for Z = lift of eps^mu e^(ik.x) d_mu: non-zero components (A \u003C= B) by block {hf: 36, ht: 4} (h horizontal, f traceless fibre, t trace), purely horizontal x fibre: True; homogeneous of degree {2} in the momentum; g-trace 0: True; h[mu, a] = k_a (i p_mu) Z^a for every fibre leg a with non-zero constants k_a (S01:-2 S02:-2 S03:-2 S12:2 S13:2 S23:2 D0:2 D1:6 D2:3 I:-1): True. Z^a on the fibre legs are the components of i Sym_eta(e (x) p), which vanishes only for e = 0 or p = 0 [if p_b != 0: the (b,b) entry gives e_b = 0, then the (a,b) entries give e_a = 0]: h != 0 for every non-affine field of this family"
+    },
+    {
+      "checkId": "D2-induced-variation-of-the-solution",
+      "passed": true,
+      "detail": "Pi = projector on the nine traceless fibre legs: Lie_Z Pi = Pi h^sharp (1 - Pi) exactly: True, non-zero: True; E_AB = c_A g_AB with c = -21/4 \u002B (3/2) Pi (part B): True; dE = Lie_Z E - (1/2) E g^-1 h has 80 non-zero components and dE_AB = r h_AB with r constant on each block (first index = form leg, second = Clifford leg): fh: -15/8, hf: -9/8, ht: -21/8, th: -21/8; dE = 0 exactly where h = 0: True. So delta T = -(1/kappa)(1 \u002B s Omega^) dE_AB theta^A Gamma^B is non-zero whenever h is (D1), with coefficients -9/8, -15/8, -21/8 times the metric variation"
+    },
+    {
+      "checkId": "D3-no-invariance-under-base-diffeomorphisms",
+      "passed": true,
+      "detail": "delta T is (1 \u002B s Omega^) times degree-one elements: pure charge s. The fluctuation operator is kappa \u002B N with N = O_s(d_B . \u002B T ^ . \u002B . ^ T); O_s annihilates charge-s input (A3, with A4) and the algebraic term is Pi_s A Pi_-s (A6): N delta T = 0 and L(delta T) = kappa delta T = -(1 \u002B s Omega^) dE_AB theta^A Gamma^B != 0. The lifted base diffeomorphisms do not generate a zero mode: no protected mode. Whether delta T is a gauge image d_B e \u002B [T, e] was NOT tested (neither here nor in the exploration); it could not be a zero mode in any case, since kappa \u002B N is invertible"
+    },
+    {
+      "checkId": "E1-commutator-member-is-conjugate-to-anticommutator-symbol",
+      "passed": true,
+      "detail": "U t := t Omega^ (right multiplication), U^2 = 1: True; sigma_C(theta^a) U = -U sigma_A(theta^a) as tables for all 14 axes (hence all covectors; the exploration tested 5): True; U commutes with rho(Lambda(e_a)) and rho(K_k): True, so U commutes with d_B and kappa \u002B E3C d_B = U (kappa - E3A d_B) U^-1 on the literal background. Pairing: sigma_A adjoint = -sigma_A: True; sigma_C adjoint = \u002Bsigma_C: True; (grade involution) sigma_C is anti-self-adjoint, i.e. sigma_C is antisymmetric only for the twisted pairing \u003Cs, alpha t\u003E: True"
+    },
+    {
+      "checkId": "E2-symbol-rank",
+      "passed": true,
+      "detail": "rank of sigma_A(p) (= rank of sigma_C(p) by E1), exact by verified kernels on blocks (0 big-integer fallbacks): horizontal e0 (u = 1): 122850; trace axis I (u = -1): 122850; mixed e0 \u002B 2 S12 (u = 3): 122850; null e0 \u002B e1 (u = 0): 122850; null e0 \u002B S01 \u002B S02 (u = 0): 122850; kernel 106526 = 16384 gauge directions \u002B 90142"
+    },
+    {
+      "checkId": "E3-frozen-pencil-seventeen-shells",
+      "passed": true,
+      "detail": "orthonormal (7,7) frame, Clifford sign \u002B1; sigma = sigma_A(p). On every block of sigma^2 the verified exact kernels of sigma^2 - k (k integer) add up to the block: semisimple with integer eigenvalues only: axis of norm \u002B1: True, axis of norm -1: True. Non-zero eigenvalues of sigma(p)^2 are mu u with mu = 4 x {1,4,9,12,16,22,25,30,36,40,42,49,64,81,100,121,144} (17 values) on both axes: True; multiplicities in pairs (45135,286,715,26,1287,156,1716,572,3146,2574,3432,1287,715,286,78,13,1), the same on both axes: True, sum 61425 = 122850/2; eigenvalue 0: 106526 = dim V - rank sigma, so ker sigma^2 = ker sigma. Hence det(kappa \u002B i sigma(p)) = kappa^106526 prod_mu (kappa^2 \u002B mu u)^(m_mu): 17 shells u = -kappa^2/mu, a function of u = g^-1(p,p) only [sigma(Lp) = L sigma(p) L^-1 for L in O(7,7)]; mixed covector with u = 3: eigenvalues 3 mu with the same multiplicities, semisimple: True. Multiplicities agree with the exploration\u0027s list: True. Blocks 49328 (1171 distinct, size up to 13); big-integer kernel fallbacks 0"
+    },
+    {
+      "checkId": "E4-shell-sign-flips-with-clifford-sign",
+      "passed": true,
+      "detail": "relation G_a G_b \u002B G_b G_a = -2 g_ab (Clifford sign -1), axis of norm -1: eigenvalues of sigma^2 are \u002Bmu = -mu u (same 17 values and multiplicities, semisimple): True; shells u = \u002Bkappa^2/mu there, against u = -kappa^2/mu for the sign \u002B1: the sign of u on the shells is a convention-dependent quantity"
+    },
+    {
+      "checkId": "E5-residue-signs-on-shells",
+      "passed": true,
+      "detail": "exact inertia of the pairing on ker(sigma^2 - mu u), axis of norm -1, in pairs (positive, negative): 4:(22539,22596) 16:(140,146) 36:(365,350) 48:(13,13) 64:(636,651) 88:(78,78) 100:(868,848) 120:(286,286) 144:(1563,1583) 160:(1287,1287) 168:(1716,1716) 196:(651,636) 256:(350,365) 324:(146,140) 400:(36,42) 484:(7,6) 576:(0,1); non-degenerate on every eigenspace: True; both signs on every shell except mu = 576 (one pair, inertia of the two-dimensional eigenspace (0,2)): True"
+    },
+    {
+      "checkId": "I0-operator-tables-agree-with-reference-implementation",
+      "passed": true,
+      "detail": "isotropy invariants: 216 (basis construction of phase671, 0 failures); on 6 basis invariants the table operators sum_a sigma(theta^a) rho(Lambda(e_a)) [chiral and commutator], O_s(T ^ . \u002B . ^ T) and sigma(tr) [chiral and commutator] reproduce O(d_B t), O(T ^ t \u002B t ^ T), O(tr ^ t) of the dictionary reference implementation (Wang formulas of phase671) exactly, component by component: True"
+    },
+    {
+      "checkId": "I1-chiral-member-invariant-sector",
+      "passed": true,
+      "detail": "s = \u002B1 on the 216 invariants (all images verified in the span: True); charges (\u002B1, 0, -1): 54 \u002B 108 \u002B 54; O_s(d_B T_s) = 0 and A T_s = 0 in coordinates: True; N = D \u002B A/kappa \u002B sig A_I: N^3 = 0 exactly at 3 rational points: True (it is an identity by A3, A4, A6); exact ranks: D 107, kappa A 54, A_I 92; (1/kappa, sig) = (1, 0): rank N = 107, rank N^2 = 53; (1/kappa, sig) = (-3/5, 7/3): rank N = 108, rank N^2 = 54; (1/kappa, sig) = (5, -2): rank N = 108, rank N^2 = 54; so det(kappa \u002B N) = kappa^216: no exponent in sig"
+    },
+    {
+      "checkId": "I2-commutator-member-unitary-shift",
+      "passed": true,
+      "detail": "twisted form Gt = (pairing) x (-1)^degree on the 216 invariants; D = E3C d_B, A_I = E3C(tr ^ .) (images in the span: True); Gt A_I antisymmetric: True; Gt D - (Gt D)^t = al Gt A_I exactly on all entries with al = -1: True; symmetric part K_s = Gt D - (al/2) Gt A_I symmetric: True; shifted exponent sig~ = sig \u002B (-1/2)"
+    },
+    {
+      "checkId": "I3-commutator-member-dilation-exponents",
+      "passed": true,
+      "detail": "det(sig~ Gt A_I \u002B K_s \u002B kappa Gt) by exact determinants at integer nodes and interpolation, block by block; even in sig~ on every block: True; q(z), z = sig~^2; exact Sturm counts. kappa = 100: 18 blocks of sizes (1,1,1,1,1,1,1,1,1,1,2,6,18,29,31,31,41,48); exponents 120; roots z of q counted with multiplicity: 60 negative (oscillatory exponents), 0 positive (real exponents), 0 non-real, 0 zero, largest multiplicity 1; index of K0 on the dynamical part (positive, negative) = (64,56); blocks with exponents: 8, of which with both signs: 6 | kappa = 5: 18 blocks of sizes (1,1,1,1,1,1,1,1,1,1,2,6,18,29,31,31,41,48); exponents 120; roots z of q counted with multiplicity: 52 negative (oscillatory exponents), 6 positive (real exponents), 2 non-real, 0 zero, largest multiplicity 1; index of K0 on the dynamical part (positive, negative) = (62,58); blocks with exponents: 8, of which with both signs: 8 | kappa = 1: 18 blocks of sizes (1,1,1,1,1,1,1,1,1,1,2,6,18,29,31,31,41,48); exponents 120; roots z of q counted with multiplicity: 47 negative (oscillatory exponents), 11 positive (real exponents), 2 non-real, 0 zero, largest multiplicity 1; index of K0 on the dynamical part (positive, negative) = (63,57); blocks with exponents: 8, of which with both signs: 8. Counts (negative, positive, non-real) equal to the exploration\u0027s (60, 0, 0), (52, 6, 2), (47, 11, 2) at kappa = 100, 5, 1 with 120 exponents each: True"
+    },
+    {
+      "checkId": "S0-stabiliser-invariant-basis-sideS-signplus",
+      "passed": true,
+      "detail": "side S (eta = (1,-1,-1,-1), ray along the base axis 3 of norm -1, stabiliser generators K_01, K_02, K_12), Clifford sign 1, Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1): 3904 invariants (modular upper bound 3904, failures 0); re-verified exactly in the lambda = 1/2 frame: rho(K_01), rho(K_02), rho(K_12) annihilate every basis vector (0 exceptions); sectors (Clifford part k/p, spatial class b): 944, 1036, 1008, 916; own geometry tables consistent (torsion-free, metric, closed): True"
+    },
+    {
+      "checkId": "S1-chiral-member-charges-on-the-sector-sideS-signplus",
+      "passed": true,
+      "detail": "forms of sigma_s(nu), sigma_s(tr), sigma_s(theta^3) antisymmetric: True; pairing and the form of A symmetric: True; entries coupling the two spatial classes: 0; the pairing is non-degenerate on V^stab (rank modulo p 3904 of 3904). Charge 0 = even Clifford degree: 1952; ranks modulo p of the forms of Pi_\u002B and Pi_- on the odd part: 976 \u002B 976 = 1952; lower bounds adding up to the whole: V^stab = 976 \u002B 1952 \u002B 976 by charge (\u002B1, 0, -1) EXACTLY. Stabiliser invariants of the algebra itself (basis vectors on the trace leg): 384, odd 192 = 96 \u002B 96 by charge (same argument)"
+    },
+    {
+      "checkId": "S2-chiral-member-leading-matrix-sideS-signplus",
+      "passed": true,
+      "detail": "leading matrix A_nu = sigma_s(nu) on V^stab: rank modulo p 1760 (lower bound). Upper bound: on V_- the kernel contains nu (x) X for X a charge -1 stabiliser invariant of the algebra (table identity sigma_s(nu)(nu (x) X) = 0 in this frame: True; nu = (-3/4) theta^D2 \u002B (1/4) theta^I lies on stabiliser-invariant legs: True), at least 96 dimensions, so rank(V_- -\u003E V_0) \u003C= 976 - 96; the block V_0 -\u003E V_\u002B is minus its transpose (antisymmetric form); V_\u002B is annihilated: rank \u003C= 1760. Hence rank A_nu = 1760 EXACTLY (the exploration: 1760 modulo two primes). rank A_nu^2 = 880 modulo p (= the rank on V_-, exact), A_nu^3 = 0 modulo p: True. Other ranks modulo p: sigma_s(tr) 1760, sigma_s(theta^3) 1760, C \u002B C_K 1951, A 976 (= dim V_-, exact)"
+    },
+    {
+      "checkId": "S3-chiral-member-sector-is-nilpotent-sideS-signplus",
+      "passed": true,
+      "detail": "N = s A_nu \u002B sig A_I \u002B i omega B \u002B C \u002B C_K \u002B A/kappa on V^stab, modulo p = 2147483629 with i -\u003E a square root of -1 (64-bit products of residues below 2^31 with Barrett reduction; no overflow possible): (s, sig, omega, kappa) = (3/7, 2/5, 5/3, 1): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976); (s, sig, omega, kappa) = (-11/4, 1/3, 7/2, 100): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976); (s, sig, omega, kappa) = (0, 0, 0, 5): rank N = 1951, rank N^2 = 975, N^3 = 0: True, Jordan (3,2,1) = (975, 1, 977). Rank N \u003C= 976 \u002B 976 and rank N^2 \u003C= 976 by the charge structure, so the generic values 1952 and 976 are EXACT. N^3 = 0 is an identity (A3, A4, A6 restricted to the invariant subspace): det(kappa \u002B N) = kappa^3904 for all (s, sig, omega): no exponent although the leading matrix has rank 1760, no finite singular point, and (kappa \u002B N) t = 0 is the chain kappa t_- = 0, kappa t_0 \u002B N t_- = 0, kappa t_\u002B \u002B N t_0 \u002B N t_- = 0: t_- = 0, then t_0 = 0, then t_\u002B = 0"
+    },
+    {
+      "checkId": "S4-commutator-member-reduced-operator-sideS-signplus",
+      "passed": true,
+      "detail": "forms of the reduced ray-gauge operator s A_nu \u002B sig A_I \u002B i omega B \u002B C \u002B C_K \u002B kappa on V^stab with the anticommutator symbol (the commutator member is conjugate to it, E1): G symmetric, A_nu, A_I, B antisymmetric: True; entries coupling different sectors: 0; violations of the Clifford-parity rule (G even, the others odd): 0; of the index-3 parity rule (only B flips it): 0; (C \u002B C_K) - (C \u002B C_K)^t = al_nu A_nu \u002B al_I A_I on all entries with al_nu = 4, al_I = -2: True; C_s = C \u002B C_K - (al_nu/2) A_nu - (al_I/2) A_I symmetric: True; shifted variables s~ = s \u002B 2, sig~ = sig \u002B (-1)"
+    },
+    {
+      "checkId": "S5-commutator-member-exponents-and-index-sideS-signplus",
+      "passed": true,
+      "detail": "sector (k,0) (dim 944, even 488, odd 456): rank A_nu = 249 \u002B 249 = 498, exact (verified integer kernels of dimensions 239 \u002B 207): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 239, 207 modulo p): True; pencil of full rank modulo p at two rational points: 944,944 | sector (k,1) (dim 1036, even 488, odd 548): rank A_nu = 290 \u002B 290 = 580, exact (verified integer kernels of dimensions 198 \u002B 258): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 198, 258 modulo p): True; pencil of full rank modulo p at two rational points: 1036,1036 | sector (p,0) (dim 1008, even 488, odd 520): rank A_nu = 283 \u002B 283 = 566, exact (verified integer kernels of dimensions 205 \u002B 237): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 205, 237 modulo p): True; pencil of full rank modulo p at two rational points: 1008,1008 | sector (p,1) (dim 916, even 488, odd 428): rank A_nu = 246 \u002B 246 = 492, exact (verified integer kernels of dimensions 242 \u002B 182): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 242, 182 modulo p): True; pencil of full rank modulo p at two rational points: 916,916. N = 498 \u002B 580 \u002B 566 \u002B 492 = 2136 of 3904. The compression of s~ A_nu \u002B sig~ A_I \u002B i omega B \u002B C_s \u002B kappa G to ker A_nu is kappa G_zz for all (sig~, omega) (the compression of A_I, not tested by the exploration, vanishes too): index one for every kappa != 0, the coefficient of s~^N is a non-zero constant times kappa^(dim ker), independent of omega: no finite singular point"
+    },
+    {
+      "checkId": "S6-commutator-member-forms-indefinite-sideS-signplus",
+      "passed": true,
+      "detail": "exact inertia certificates (integer congruence \u002B diagonal dominance, phase667 routine) of the u-type pairing G and of K0 = C_s \u002B kappa G at kappa = 1, 5, 100, per sector: (k,0): G (474,470) K0(kappa=1) (475,469) K0(kappa=5) (474,470) K0(kappa=100) (474,470) | (k,1): G (518,518) K0(kappa=1) (518,518) K0(kappa=5) (518,518) K0(kappa=100) (518,518) | (p,0): G (502,506) K0(kappa=1) (502,506) K0(kappa=5) (502,506) K0(kappa=100) (502,506) | (p,1): G (458,458) K0(kappa=1) (458,458) K0(kappa=5) (458,458) K0(kappa=100) (458,458); every certificate valid: True; every one of the 16 matrices also has diagonal entries of both signs; all indefinite: True. All 32 numbers equal to the exploration\u0027s log for this side and sign: True"
+    },
+    {
+      "checkId": "S0-stabiliser-invariant-basis-sideS-signminus",
+      "passed": true,
+      "detail": "side S (eta = (1,-1,-1,-1), ray along the base axis 3 of norm -1, stabiliser generators K_01, K_02, K_12), Clifford sign -1, Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1): 3904 invariants (modular upper bound 3904, failures 0); re-verified exactly in the lambda = 1/2 frame: rho(K_01), rho(K_02), rho(K_12) annihilate every basis vector (0 exceptions); sectors (Clifford part k/p, spatial class b): 944, 1036, 1008, 916; own geometry tables consistent (torsion-free, metric, closed): True"
+    },
+    {
+      "checkId": "S4-commutator-member-reduced-operator-sideS-signminus",
+      "passed": true,
+      "detail": "forms of the reduced ray-gauge operator s A_nu \u002B sig A_I \u002B i omega B \u002B C \u002B C_K \u002B kappa on V^stab with the anticommutator symbol (the commutator member is conjugate to it, E1): G symmetric, A_nu, A_I, B antisymmetric: True; entries coupling different sectors: 0; violations of the Clifford-parity rule (G even, the others odd): 0; of the index-3 parity rule (only B flips it): 0; (C \u002B C_K) - (C \u002B C_K)^t = al_nu A_nu \u002B al_I A_I on all entries with al_nu = 4, al_I = -2: True; C_s = C \u002B C_K - (al_nu/2) A_nu - (al_I/2) A_I symmetric: True; shifted variables s~ = s \u002B 2, sig~ = sig \u002B (-1)"
+    },
+    {
+      "checkId": "S5-commutator-member-exponents-and-index-sideS-signminus",
+      "passed": true,
+      "detail": "sector (k,0) (dim 944, even 488, odd 456): rank A_nu = 249 \u002B 249 = 498, exact (verified integer kernels of dimensions 239 \u002B 207): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 239, 207 modulo p): True; pencil of full rank modulo p at two rational points: 944,944 | sector (k,1) (dim 1036, even 488, odd 548): rank A_nu = 290 \u002B 290 = 580, exact (verified integer kernels of dimensions 198 \u002B 258): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 198, 258 modulo p): True; pencil of full rank modulo p at two rational points: 1036,1036 | sector (p,0) (dim 1008, even 488, odd 520): rank A_nu = 283 \u002B 283 = 566, exact (verified integer kernels of dimensions 205 \u002B 237): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 205, 237 modulo p): True; pencil of full rank modulo p at two rational points: 1008,1008 | sector (p,1) (dim 916, even 488, odd 428): rank A_nu = 246 \u002B 246 = 492, exact (verified integer kernels of dimensions 242 \u002B 182): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 242, 182 modulo p): True; pencil of full rank modulo p at two rational points: 916,916. N = 498 \u002B 580 \u002B 566 \u002B 492 = 2136 of 3904. The compression of s~ A_nu \u002B sig~ A_I \u002B i omega B \u002B C_s \u002B kappa G to ker A_nu is kappa G_zz for all (sig~, omega) (the compression of A_I, not tested by the exploration, vanishes too): index one for every kappa != 0, the coefficient of s~^N is a non-zero constant times kappa^(dim ker), independent of omega: no finite singular point"
+    },
+    {
+      "checkId": "S6-commutator-member-forms-indefinite-sideS-signminus",
+      "passed": true,
+      "detail": "exact inertia certificates (integer congruence \u002B diagonal dominance, phase667 routine) of the u-type pairing G and of K0 = C_s \u002B kappa G at kappa = 1, 5, 100, per sector: (k,0): G (474,470) K0(kappa=1) (474,470) K0(kappa=5) (473,471) K0(kappa=100) (474,470) | (k,1): G (518,518) K0(kappa=1) (522,514) K0(kappa=5) (518,518) K0(kappa=100) (518,518) | (p,0): G (502,506) K0(kappa=1) (501,507) K0(kappa=5) (501,507) K0(kappa=100) (502,506) | (p,1): G (458,458) K0(kappa=1) (460,456) K0(kappa=5) (458,458) K0(kappa=100) (458,458); every certificate valid: True; every one of the 16 matrices also has diagonal entries of both signs; all indefinite: True. All 32 numbers equal to the exploration\u0027s log for this side and sign: True"
+    },
+    {
+      "checkId": "S0-stabiliser-invariant-basis-sideT-signplus",
+      "passed": true,
+      "detail": "side T (eta = (-1,-1,-1,1), ray along the base axis 3 of norm 1, stabiliser generators K_01, K_02, K_12), Clifford sign 1, Gram (-1,-1,-1,1,2,2,-2,2,-2,-2,2,6,3,-1): 3904 invariants (modular upper bound 3904, failures 0); re-verified exactly in the lambda = 1/2 frame: rho(K_01), rho(K_02), rho(K_12) annihilate every basis vector (0 exceptions); sectors (Clifford part k/p, spatial class b): 944, 1036, 1008, 916; own geometry tables consistent (torsion-free, metric, closed): True"
+    },
+    {
+      "checkId": "S1-chiral-member-charges-on-the-sector-sideT-signplus",
+      "passed": true,
+      "detail": "forms of sigma_s(nu), sigma_s(tr), sigma_s(theta^3) antisymmetric: True; pairing and the form of A symmetric: True; entries coupling the two spatial classes: 0; the pairing is non-degenerate on V^stab (rank modulo p 3904 of 3904). Charge 0 = even Clifford degree: 1952; ranks modulo p of the forms of Pi_\u002B and Pi_- on the odd part: 976 \u002B 976 = 1952; lower bounds adding up to the whole: V^stab = 976 \u002B 1952 \u002B 976 by charge (\u002B1, 0, -1) EXACTLY. Stabiliser invariants of the algebra itself (basis vectors on the trace leg): 384, odd 192 = 96 \u002B 96 by charge (same argument)"
+    },
+    {
+      "checkId": "S2-chiral-member-leading-matrix-sideT-signplus",
+      "passed": true,
+      "detail": "leading matrix A_nu = sigma_s(nu) on V^stab: rank modulo p 1760 (lower bound). Upper bound: on V_- the kernel contains nu (x) X for X a charge -1 stabiliser invariant of the algebra (table identity sigma_s(nu)(nu (x) X) = 0 in this frame: True; nu = (-3/4) theta^D2 \u002B (1/4) theta^I lies on stabiliser-invariant legs: True), at least 96 dimensions, so rank(V_- -\u003E V_0) \u003C= 976 - 96; the block V_0 -\u003E V_\u002B is minus its transpose (antisymmetric form); V_\u002B is annihilated: rank \u003C= 1760. Hence rank A_nu = 1760 EXACTLY (the exploration: 1760 modulo two primes). rank A_nu^2 = 880 modulo p (= the rank on V_-, exact), A_nu^3 = 0 modulo p: True. Other ranks modulo p: sigma_s(tr) 1760, sigma_s(theta^3) 1760, C \u002B C_K 1951, A 976 (= dim V_-, exact)"
+    },
+    {
+      "checkId": "S3-chiral-member-sector-is-nilpotent-sideT-signplus",
+      "passed": true,
+      "detail": "N = s A_nu \u002B sig A_I \u002B i omega B \u002B C \u002B C_K \u002B A/kappa on V^stab, modulo p = 2147483629 with i -\u003E a square root of -1 (64-bit products of residues below 2^31 with Barrett reduction; no overflow possible): (s, sig, omega, kappa) = (3/7, 2/5, 5/3, 1): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976); (s, sig, omega, kappa) = (-11/4, 1/3, 7/2, 100): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976); (s, sig, omega, kappa) = (0, 0, 0, 5): rank N = 1951, rank N^2 = 975, N^3 = 0: True, Jordan (3,2,1) = (975, 1, 977). Rank N \u003C= 976 \u002B 976 and rank N^2 \u003C= 976 by the charge structure, so the generic values 1952 and 976 are EXACT. N^3 = 0 is an identity (A3, A4, A6 restricted to the invariant subspace): det(kappa \u002B N) = kappa^3904 for all (s, sig, omega): no exponent although the leading matrix has rank 1760, no finite singular point, and (kappa \u002B N) t = 0 is the chain kappa t_- = 0, kappa t_0 \u002B N t_- = 0, kappa t_\u002B \u002B N t_0 \u002B N t_- = 0: t_- = 0, then t_0 = 0, then t_\u002B = 0"
+    },
+    {
+      "checkId": "S4-commutator-member-reduced-operator-sideT-signplus",
+      "passed": true,
+      "detail": "forms of the reduced ray-gauge operator s A_nu \u002B sig A_I \u002B i omega B \u002B C \u002B C_K \u002B kappa on V^stab with the anticommutator symbol (the commutator member is conjugate to it, E1): G symmetric, A_nu, A_I, B antisymmetric: True; entries coupling different sectors: 0; violations of the Clifford-parity rule (G even, the others odd): 0; of the index-3 parity rule (only B flips it): 0; (C \u002B C_K) - (C \u002B C_K)^t = al_nu A_nu \u002B al_I A_I on all entries with al_nu = 4, al_I = -2: True; C_s = C \u002B C_K - (al_nu/2) A_nu - (al_I/2) A_I symmetric: True; shifted variables s~ = s \u002B 2, sig~ = sig \u002B (-1)"
+    },
+    {
+      "checkId": "S5-commutator-member-exponents-and-index-sideT-signplus",
+      "passed": true,
+      "detail": "sector (k,0) (dim 944, even 488, odd 456): rank A_nu = 249 \u002B 249 = 498, exact (verified integer kernels of dimensions 239 \u002B 207): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 239, 207 modulo p): True; pencil of full rank modulo p at two rational points: 944,944 | sector (k,1) (dim 1036, even 488, odd 548): rank A_nu = 290 \u002B 290 = 580, exact (verified integer kernels of dimensions 198 \u002B 258): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 198, 258 modulo p): True; pencil of full rank modulo p at two rational points: 1036,1036 | sector (p,0) (dim 1008, even 488, odd 520): rank A_nu = 283 \u002B 283 = 566, exact (verified integer kernels of dimensions 205 \u002B 237): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 205, 237 modulo p): True; pencil of full rank modulo p at two rational points: 1008,1008 | sector (p,1) (dim 916, even 488, odd 428): rank A_nu = 246 \u002B 246 = 492, exact (verified integer kernels of dimensions 242 \u002B 182): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 242, 182 modulo p): True; pencil of full rank modulo p at two rational points: 916,916. N = 498 \u002B 580 \u002B 566 \u002B 492 = 2136 of 3904. The compression of s~ A_nu \u002B sig~ A_I \u002B i omega B \u002B C_s \u002B kappa G to ker A_nu is kappa G_zz for all (sig~, omega) (the compression of A_I, not tested by the exploration, vanishes too): index one for every kappa != 0, the coefficient of s~^N is a non-zero constant times kappa^(dim ker), independent of omega: no finite singular point"
+    },
+    {
+      "checkId": "S6-commutator-member-forms-indefinite-sideT-signplus",
+      "passed": true,
+      "detail": "exact inertia certificates (integer congruence \u002B diagonal dominance, phase667 routine) of the u-type pairing G and of K0 = C_s \u002B kappa G at kappa = 1, 5, 100, per sector: (k,0): G (488,456) K0(kappa=1) (489,455) K0(kappa=5) (488,456) K0(kappa=100) (488,456) | (k,1): G (532,504) K0(kappa=1) (532,504) K0(kappa=5) (532,504) K0(kappa=100) (532,504) | (p,0): G (488,520) K0(kappa=1) (488,520) K0(kappa=5) (488,520) K0(kappa=100) (488,520) | (p,1): G (444,472) K0(kappa=1) (444,472) K0(kappa=5) (444,472) K0(kappa=100) (444,472); every certificate valid: True; every one of the 16 matrices also has diagonal entries of both signs; all indefinite: True. All 32 numbers equal to the exploration\u0027s log for this side and sign: True"
+    },
+    {
+      "checkId": "S0-stabiliser-invariant-basis-sideT-signminus",
+      "passed": true,
+      "detail": "side T (eta = (-1,-1,-1,1), ray along the base axis 3 of norm 1, stabiliser generators K_01, K_02, K_12), Clifford sign -1, Gram (-1,-1,-1,1,2,2,-2,2,-2,-2,2,6,3,-1): 3904 invariants (modular upper bound 3904, failures 0); re-verified exactly in the lambda = 1/2 frame: rho(K_01), rho(K_02), rho(K_12) annihilate every basis vector (0 exceptions); sectors (Clifford part k/p, spatial class b): 944, 1036, 1008, 916; own geometry tables consistent (torsion-free, metric, closed): True"
+    },
+    {
+      "checkId": "S4-commutator-member-reduced-operator-sideT-signminus",
+      "passed": true,
+      "detail": "forms of the reduced ray-gauge operator s A_nu \u002B sig A_I \u002B i omega B \u002B C \u002B C_K \u002B kappa on V^stab with the anticommutator symbol (the commutator member is conjugate to it, E1): G symmetric, A_nu, A_I, B antisymmetric: True; entries coupling different sectors: 0; violations of the Clifford-parity rule (G even, the others odd): 0; of the index-3 parity rule (only B flips it): 0; (C \u002B C_K) - (C \u002B C_K)^t = al_nu A_nu \u002B al_I A_I on all entries with al_nu = 4, al_I = -2: True; C_s = C \u002B C_K - (al_nu/2) A_nu - (al_I/2) A_I symmetric: True; shifted variables s~ = s \u002B 2, sig~ = sig \u002B (-1)"
+    },
+    {
+      "checkId": "S5-commutator-member-exponents-and-index-sideT-signminus",
+      "passed": true,
+      "detail": "sector (k,0) (dim 944, even 488, odd 456): rank A_nu = 249 \u002B 249 = 498, exact (verified integer kernels of dimensions 239 \u002B 207): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 239, 207 modulo p): True; pencil of full rank modulo p at two rational points: 944,944 | sector (k,1) (dim 1036, even 488, odd 548): rank A_nu = 290 \u002B 290 = 580, exact (verified integer kernels of dimensions 198 \u002B 258): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 198, 258 modulo p): True; pencil of full rank modulo p at two rational points: 1036,1036 | sector (p,0) (dim 1008, even 488, odd 520): rank A_nu = 283 \u002B 283 = 566, exact (verified integer kernels of dimensions 205 \u002B 237): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 205, 237 modulo p): True; pencil of full rank modulo p at two rational points: 1008,1008 | sector (p,1) (dim 916, even 488, odd 428): rank A_nu = 246 \u002B 246 = 492, exact (verified integer kernels of dimensions 242 \u002B 182): True; compressions to ker A_nu: B 0, C_s 0, A_I 0; kappa G on the kernels non-singular (ranks 242, 182 modulo p): True; pencil of full rank modulo p at two rational points: 916,916. N = 498 \u002B 580 \u002B 566 \u002B 492 = 2136 of 3904. The compression of s~ A_nu \u002B sig~ A_I \u002B i omega B \u002B C_s \u002B kappa G to ker A_nu is kappa G_zz for all (sig~, omega) (the compression of A_I, not tested by the exploration, vanishes too): index one for every kappa != 0, the coefficient of s~^N is a non-zero constant times kappa^(dim ker), independent of omega: no finite singular point"
+    },
+    {
+      "checkId": "S6-commutator-member-forms-indefinite-sideT-signminus",
+      "passed": true,
+      "detail": "exact inertia certificates (integer congruence \u002B diagonal dominance, phase667 routine) of the u-type pairing G and of K0 = C_s \u002B kappa G at kappa = 1, 5, 100, per sector: (k,0): G (488,456) K0(kappa=1) (470,474) K0(kappa=5) (485,459) K0(kappa=100) (488,456) | (k,1): G (532,504) K0(kappa=1) (518,518) K0(kappa=5) (532,504) K0(kappa=100) (532,504) | (p,0): G (488,520) K0(kappa=1) (503,505) K0(kappa=5) (487,521) K0(kappa=100) (488,520) | (p,1): G (444,472) K0(kappa=1) (460,456) K0(kappa=5) (446,470) K0(kappa=100) (444,472); every certificate valid: True; every one of the 16 matrices also has diagonal entries of both signs; all indefinite: True. All 32 numbers equal to the exploration\u0027s log for this side and sign: True"
+    }
+  ],
+  "tables": {
+    "backgroundOtherFibreParameters": [
+      {
+        "lambda": "5/16",
+        "gram": "1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1",
+        "omegaSquared": "2304",
+        "coefficientFiveLegs": "-33/8",
+        "coefficientNineLegs": "-15/8",
+        "stabiliserDimensions": [
+          46,
+          46
+        ],
+        "sameStructure": true
+      },
+      {
+        "lambda": "5/4",
+        "gram": "1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1",
+        "omegaSquared": "2304",
+        "coefficientFiveLegs": "-177/32",
+        "coefficientNineLegs": "-135/32",
+        "stabiliserDimensions": [
+          46,
+          46
+        ],
+        "sameStructure": true
+      }
+    ],
+    "backgroundCoefficients": {
+      "legs": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "S01",
+        "S02",
+        "S03",
+        "S12",
+        "S13",
+        "S23",
+        "D0",
+        "D1",
+        "D2",
+        "I"
+      ],
+      "coefficients": [
+        "-21/4",
+        "-21/4",
+        "-21/4",
+        "-21/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-15/4",
+        "-21/4"
+      ]
+    },
+    "fullSpaceChiralSymbolRanks": [
+      {
+        "covector": "horizontal e0",
+        "components": "theta^e0",
+        "normSquared": "1",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "horizontal e1",
+        "components": "theta^e1",
+        "normSquared": "-1",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "trace axis I",
+        "components": "theta^I",
+        "normSquared": "-1",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "traceless fibre S01",
+        "components": "theta^S01",
+        "normSquared": "-1/2",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "traceless fibre S12",
+        "components": "theta^S12",
+        "normSquared": "1/2",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "mixed e0 \u002B 2 S12",
+        "components": "theta^e0 \u002B 2 theta^S12",
+        "normSquared": "3",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "mixed 2 e1 \u002B S12",
+        "components": "2 theta^e1 \u002B theta^S12",
+        "normSquared": "-7/2",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "ray-gauge covector nu",
+        "components": "-3 theta^D2 \u002B theta^I",
+        "normSquared": "2",
+        "rankOnChargeMinus": 53248,
+        "rankSymbol": 106496,
+        "rankSymbolSquared": 53248,
+        "rankSymbolPlusAlgebraic": 106496,
+        "kernelBeyondGauge": 106496,
+        "jordanSizes321": [
+          53248,
+          0,
+          69632
+        ]
+      },
+      {
+        "covector": "null e0 \u002B e1 (inside the 5)",
+        "components": "theta^e0 \u002B theta^e1",
+        "normSquared": "0",
+        "rankSymbol": 86016,
+        "rankSymbolSquared": 16384,
+        "rankSymbolPlusAlgebraic": 86016,
+        "kernelBeyondGauge": 126976,
+        "jordanSizes321": [
+          16384,
+          53248,
+          73728
+        ]
+      },
+      {
+        "covector": "null S01 \u002B S12 (inside the 9)",
+        "components": "theta^S01 \u002B theta^S12",
+        "normSquared": "0",
+        "rankSymbol": 86016,
+        "rankSymbolSquared": 16384,
+        "rankSymbolPlusAlgebraic": 86016,
+        "kernelBeyondGauge": 126976,
+        "jordanSizes321": [
+          16384,
+          53248,
+          73728
+        ]
+      },
+      {
+        "covector": "null e0 \u002B S01 \u002B S02 (mixed)",
+        "components": "theta^e0 \u002B theta^S01 \u002B theta^S02",
+        "normSquared": "0",
+        "rankSymbol": 86016,
+        "rankSymbolSquared": 16384,
+        "rankSymbolPlusAlgebraic": 96256,
+        "kernelBeyondGauge": 126976,
+        "jordanSizes321": [
+          16384,
+          63488,
+          53248
+        ]
+      },
+      {
+        "covector": "null e1 \u002B S12 \u002B S13 (mixed)",
+        "components": "theta^e1 \u002B theta^S12 \u002B theta^S13",
+        "normSquared": "0",
+        "rankSymbol": 86016,
+        "rankSymbolSquared": 16384,
+        "rankSymbolPlusAlgebraic": 96256,
+        "kernelBeyondGauge": 126976,
+        "jordanSizes321": [
+          16384,
+          63488,
+          53248
+        ]
+      }
+    ],
+    "frozenShellsCommutatorMember": [
+      {
+        "mu": 4,
+        "pairs": 45135,
+        "formPositivePairs": 22539,
+        "formNegativePairs": 22596,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(45135,45135,0)"
+      },
+      {
+        "mu": 16,
+        "pairs": 286,
+        "formPositivePairs": 140,
+        "formNegativePairs": 146,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(286,286,0)"
+      },
+      {
+        "mu": 36,
+        "pairs": 715,
+        "formPositivePairs": 365,
+        "formNegativePairs": 350,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(715,715,0)"
+      },
+      {
+        "mu": 48,
+        "pairs": 26,
+        "formPositivePairs": 13,
+        "formNegativePairs": 13,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(26,26,0)"
+      },
+      {
+        "mu": 64,
+        "pairs": 1287,
+        "formPositivePairs": 636,
+        "formNegativePairs": 651,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(1287,1287,0)"
+      },
+      {
+        "mu": 88,
+        "pairs": 156,
+        "formPositivePairs": 78,
+        "formNegativePairs": 78,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(156,156,0)"
+      },
+      {
+        "mu": 100,
+        "pairs": 1716,
+        "formPositivePairs": 868,
+        "formNegativePairs": 848,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(1716,1716,0)"
+      },
+      {
+        "mu": 120,
+        "pairs": 572,
+        "formPositivePairs": 286,
+        "formNegativePairs": 286,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(572,572,0)"
+      },
+      {
+        "mu": 144,
+        "pairs": 3146,
+        "formPositivePairs": 1563,
+        "formNegativePairs": 1583,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(3146,3146,0)"
+      },
+      {
+        "mu": 160,
+        "pairs": 2574,
+        "formPositivePairs": 1287,
+        "formNegativePairs": 1287,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(2574,2574,0)"
+      },
+      {
+        "mu": 168,
+        "pairs": 3432,
+        "formPositivePairs": 1716,
+        "formNegativePairs": 1716,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(3432,3432,0)"
+      },
+      {
+        "mu": 196,
+        "pairs": 1287,
+        "formPositivePairs": 651,
+        "formNegativePairs": 636,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(1287,1287,0)"
+      },
+      {
+        "mu": 256,
+        "pairs": 715,
+        "formPositivePairs": 350,
+        "formNegativePairs": 365,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(715,715,0)"
+      },
+      {
+        "mu": 324,
+        "pairs": 286,
+        "formPositivePairs": 146,
+        "formNegativePairs": 140,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(286,286,0)"
+      },
+      {
+        "mu": 400,
+        "pairs": 78,
+        "formPositivePairs": 36,
+        "formNegativePairs": 42,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(78,78,0)"
+      },
+      {
+        "mu": 484,
+        "pairs": 13,
+        "formPositivePairs": 7,
+        "formNegativePairs": 6,
+        "signPatternsOverBlocks": "\u002B and -",
+        "positiveNormAxisInertia": "(13,13,0)"
+      },
+      {
+        "mu": 576,
+        "pairs": 1,
+        "formPositivePairs": 0,
+        "formNegativePairs": 1,
+        "signPatternsOverBlocks": "-",
+        "positiveNormAxisInertia": "(1,1,0)"
+      }
+    ],
+    "invariantSectorChiral": {
+      "charges": [
+        54,
+        108,
+        54
+      ],
+      "rankD": 107,
+      "rankAlgebraic": 54,
+      "rankTraceSymbol": 92,
+      "rankGenericN": 108,
+      "rankGenericNSquared": 54
+    },
+    "dilationSectorCommutatorMemberTotals": [
+      {
+        "kappa": "100",
+        "blockSizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          6,
+          18,
+          29,
+          31,
+          31,
+          41,
+          48
+        ],
+        "exponents": 120,
+        "negativeRoots": 60,
+        "positiveRoots": 0,
+        "nonRealRoots": 0,
+        "largestMultiplicity": 1,
+        "dynamicalIndexPositive": 64,
+        "dynamicalIndexNegative": 56
+      },
+      {
+        "kappa": "5",
+        "blockSizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          6,
+          18,
+          29,
+          31,
+          31,
+          41,
+          48
+        ],
+        "exponents": 120,
+        "negativeRoots": 52,
+        "positiveRoots": 6,
+        "nonRealRoots": 2,
+        "largestMultiplicity": 1,
+        "dynamicalIndexPositive": 62,
+        "dynamicalIndexNegative": 58
+      },
+      {
+        "kappa": "1",
+        "blockSizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          6,
+          18,
+          29,
+          31,
+          31,
+          41,
+          48
+        ],
+        "exponents": 120,
+        "negativeRoots": 47,
+        "positiveRoots": 11,
+        "nonRealRoots": 2,
+        "largestMultiplicity": 1,
+        "dynamicalIndexPositive": 63,
+        "dynamicalIndexNegative": 57
+      }
+    ],
+    "baseMomentumSectorChiral-sideS-signplus": {
+      "charges": [
+        976,
+        1952,
+        976
+      ],
+      "algebraInvariantsOddByCharge": [
+        96,
+        96
+      ],
+      "rankLeading": 1760,
+      "rankLeadingSquared": 880,
+      "rankTraceSymbol": 1760,
+      "rankBaseSymbol": 1760,
+      "rankConnection": 1951,
+      "rankAlgebraic": 976,
+      "points": [
+        "(s, sig, omega, kappa) = (3/7, 2/5, 5/3, 1): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976)",
+        "(s, sig, omega, kappa) = (-11/4, 1/3, 7/2, 100): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976)",
+        "(s, sig, omega, kappa) = (0, 0, 0, 5): rank N = 1951, rank N^2 = 975, N^3 = 0: True, Jordan (3,2,1) = (975, 1, 977)"
+      ]
+    },
+    "baseMomentumSectorCommutatorMemberExponents-sideS-signplus": [
+      {
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponents": 498
+      },
+      {
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponents": 580
+      },
+      {
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponents": 566
+      },
+      {
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponents": 492
+      }
+    ],
+    "baseMomentumSectorCommutatorMemberExponents-sideS-signminus": [
+      {
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponents": 498
+      },
+      {
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponents": 580
+      },
+      {
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponents": 566
+      },
+      {
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponents": 492
+      }
+    ],
+    "baseMomentumSectorChiral-sideT-signplus": {
+      "charges": [
+        976,
+        1952,
+        976
+      ],
+      "algebraInvariantsOddByCharge": [
+        96,
+        96
+      ],
+      "rankLeading": 1760,
+      "rankLeadingSquared": 880,
+      "rankTraceSymbol": 1760,
+      "rankBaseSymbol": 1760,
+      "rankConnection": 1951,
+      "rankAlgebraic": 976,
+      "points": [
+        "(s, sig, omega, kappa) = (3/7, 2/5, 5/3, 1): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976)",
+        "(s, sig, omega, kappa) = (-11/4, 1/3, 7/2, 100): rank N = 1952, rank N^2 = 976, N^3 = 0: True, Jordan (3,2,1) = (976, 0, 976)",
+        "(s, sig, omega, kappa) = (0, 0, 0, 5): rank N = 1951, rank N^2 = 975, N^3 = 0: True, Jordan (3,2,1) = (975, 1, 977)"
+      ]
+    },
+    "baseMomentumSectorCommutatorMemberExponents-sideT-signplus": [
+      {
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponents": 498
+      },
+      {
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponents": 580
+      },
+      {
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponents": 566
+      },
+      {
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponents": 492
+      }
+    ],
+    "baseMomentumSectorCommutatorMemberExponents-sideT-signminus": [
+      {
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponents": 498
+      },
+      {
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponents": 580
+      },
+      {
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponents": 566
+      },
+      {
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponents": 492
+      }
+    ],
+    "statement": {
+      "chiralMembers": "On the literal background in the adopted signature, for the chirally projected members O_s = (1 \u002B s Omega^) E3A the displacement is completely determined by the background curvature, T = -(n_E/kappa) O_s(F_B), and has no dynamics of its own: the linearised operator is kappa \u002B N with N^3 = 0, invertible for kappa != 0.",
+      "commutatorMember": "The commutator member at zero displacement propagates (17 shells in the frozen pencil, 120 exponents in the dilation sector, 2136 in the base-momentum sector per side) but fails the criteria fixed before the exploration: the sign of the shell variable is convention dependent, both signs of the form occur on the shells, the forms of the reduced sectors are indefinite, and the leading coefficient has no finite singular point.",
+      "both": "No four-dimensional dispersion relation, no finite singular point and no protected massless helicity-two-type mode appear for either. The linearised-Einstein structure recorded in phase655 does not reappear.",
+      "inferredNotComputed": "INFERRED by the exploration, not computed there or here: phase655\u0027s branch arose from the action-first multiplier structure together with varying the metric; with the metric of the total space fixed, as the draft\u0027s text describes (see the check against the original document recorded in IMPLEMENTATION_P665.md), the chiral displacement sector is simply invertible.",
+      "scope": "Pure mathematics of the stated setting. No statement about observation."
+    },
+    "notDone": [
+      "fluctuations around the anticommutator-type (E3A) solutions: the exploration found the linearised equation there not to be a symmetric operator for its pairing, so its pre-fixed criteria do not apply; an action-first substitute was started and abandoned without a result; not ported",
+      "helicity-carrying unitary sectors (only little-group scalars of the base momentum were treated)",
+      "the connection problem between the base-momentum exponents at the two ends of the fibre ray",
+      "action-first branches with a non-zero opposite-charge component on the literal background",
+      "whether the diffeomorphism-induced variation of the solution is a gauge image (D3)",
+      "every floating-point statement of the exploration (types of exponents in the base-momentum sector): not ported as a result",
+      "chiral member in the base-momentum sector with the Clifford sign -1 (the exploration did not run it either); s = -1 on V^stab and on the full-space ranks beyond the tables and the rank of the algebraic term"
+    ],
+    "disagreementsWithExploration": [
+      "numbers: none. Every ported number equals the exploration\u0027s (including all 4 x 32 inertia values of the base-momentum sector and all null-covector Jordan types)",
+      "wording: the exploration\u0027s summary says the index of K0 is mixed \u0027in every non-trivial block\u0027 of the dilation sector at kappa = 100; exactly (and in the exploration\u0027s own log) two of the eight blocks with exponents are definite, (2,0) and (0,4), and six are mixed; the totals (64,56) agree",
+      "status: several items the exploration had modulo two primes are exact here (see STUDY.md, section 6); the symbol identity of the commutator member holds for all covectors, not only the five tested"
+    ],
+    "method": {
+      "operatorTables": "operators on V as elements of M_14 (x) Cl (x) Cl^op (left/right multiplications by monomials); Cl(14) is central simple so the expansion is unique and an empty table means the zero operator on all of V; 128-bit checked integer coefficients",
+      "ranksOnV": "connected components of the bipartite pattern; per block a verified integer kernel (modular echelon form, rational reconstruction, exact verification) together with the modular rank, else fraction-free big-integer elimination; modular ranks alone only next to a structural upper bound",
+      "modularArithmetic": "prime 2147483629 (= 1 mod 4), 64-bit products of residues below 2^31 with Barrett reduction (linked phase667 routine); a rank modulo p is a lower bound for the rank over the rationals (over Q(i) when i is mapped to a square root of -1)",
+      "threads": 4
+    }
+  },
+  "scope": "OUR analysis of the linearised displacement equation on one fixed homogeneous background (total space of Lorentzian metrics over flat four-space, tautological metric, fibre parameter 1/2, signature (7,7)); pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}

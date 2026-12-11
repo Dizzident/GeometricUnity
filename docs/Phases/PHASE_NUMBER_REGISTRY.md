@@ -135,7 +135,8 @@ back, NO new phase directory may be created outside this table.
 | 669 | Fermion odd extension reading audit | DONE 2026-12-11: the odd-extension reading of the fermion fields is refuted as a reading of the printed draft; the graded algebra itself exists. |
 | 670 | Literal vacuum spin-two sector audit | DONE 2026-12-11: the transverse-traceless degree-one mode is present and dynamical on the Phase665 background but has no four-dimensional dispersion relation; no finite singular point in the spin-two sectors. |
 | 671 | Adopted signature homogeneous solution audit | DONE 2026-12-11: in the signature the draft adopts, affine-invariant solutions of the displacement equation exist for every value of the constant (certified); low symmetry, not flat, solution set not classified; zero displacement solves the commutator-type member. Corrects the earlier shorthand that this signature has no symmetric solution. |
-| 671+ | Unassigned - extend this registry before use | - |
+| 672 | Adopted signature fluctuation audit | DONE 2026-12-11: for chirally projected members the displacement is fixed algebraically by the background curvature and nothing propagates; the commutator-type member at zero displacement fails the pre-fixed criteria; the Phase655 structure does not reappear on the literal background. |
+| 672+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

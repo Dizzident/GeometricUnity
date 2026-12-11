@@ -1,0 +1,83 @@
+x673 PREDICTIONS AND FIXED READINGS, written 2026-12-11 BEFORE any script of this directory existed or ran.
+Hand reasoning plus reading of x666-x672 scripts/outputs and the phase655/665-668/670/671 study texts. Nothing is compared
+with any measurement. Status "inferred (hand)" unless marked [recalled].
+
+0. SETTING (fixed)
+ Y = Aff(4)/O(1,3), tautological metric, lambda = 1/2, L = n_E = 1, signature (7,7), frame/Gram of x672
+ (g = 1,-1,-1,-1 | -2,-2,-2,2,2,2 | 2,6,3 | -1), real Clifford algebra {G_a,G_b} = 2 g_ab (x672 convention, "eps = +1"),
+ B = Levi-Civita spin connection, pairing <s,t> = sum_j g^jj (-scal(s_j t_j)) ("gl form", real algebra).
+ E3A(w)_j = -sum_{a<b}{G_jab,w^ab}, E3C(w)_j = sum_{a<b}[G_jab,w^ab], O_pm: G_jab -> (1 +- Om^) G_jab, Om^ = Omega/48.
+ Charge grading: Q = (1/2) ad(Om^): even elements charge 0; odd X with Om^ X = +-X charge +-1.
+
+1. CRITERIA. K1-K5 and readings I1-I5, C1-C3 and the verdict rule are adopted VERBATIM from x668/predictions_before_run.txt
+ (section 2). Further readings fixed NOW:
+ R1 (vacuous case) If the determinant of a pencil is a non-zero constant (no shell / no exponent), the sector is recorded as
+    "non-dynamical (K2-K5 vacuous)". It is NOT counted as a healthy sector with content. "Healthy" in verdict (i) requires at
+    least one shell/exponent AND K1-K5 (I1-I5).
+ R2 (frozen pencil) E(p) = i sigma(p) + M_alg on V = m^* (x) Cl at one point, M_alg = kappa + O(T^. + .^T); connection terms
+    are DROPPED (B is not parallel-flat and the left-invariant frame fields do not commute; this is the leading short-wave
+    approximation, valid for |p| >> curvature scale 1/sqrt(L); it is not an exact statement about modes). Shell variable
+    u = g^-1(p,p); direction types tested: horizontal (+,-), trace axis, traceless fibre (+,-), mixed, null of several kinds.
+    Connection terms are kept only in the EXACT invariant sectors: (i) k = 0 dilation sector: t = |det A|^sig x (so(1,3)-
+    invariant), 216 dims, exact pencil sig A_I + C + M_alg; (ii) base-momentum sector V^stab (3904 per side), ray gauge of x668.
+ R3 (index) for a regular pencil P(s) = s A + K: N := deg_s det P(s) (number of exponents); index := size of the largest
+    Jordan block at s = infinity (1 = no hidden constraint). For P - kappa nilpotent the "nilpotency index" is reported instead.
+ R4 (residue/Krein sign for linear pencils) on a shell of i s G sigma + kappa G the K4 sign is the sign of G on
+    ker(sigma^2 + nu^2) (exact inertia); G = the real diagonal form for which G sigma is antisymmetric (to be identified by test).
+ R5 (action) S(T) = <T,O(F_B)> + (1/2)<T,O(d_B T)> + (1/3)<T,O(T^T)> + (kappa/2)<T,T>; "on-shell density" = this at T_pm.
+ R6 (diffeomorphism) Z = lift of eps^mu e^{ik.x} d_mu as in x668/s13; h = Lie_Z g_tot; delta T := first-order change of the
+    background solution under g -> g + h in symmetric frame gauge:
+    delta T_A = -(1/kappa)(1 +- Om^) [ (Lie_Z E)_AB - (1/2) E_A^C h_CB ] Gamma^B,  E_AB := coefficient tensor of E3A(F_B)
+    (E = -(Ric - R g/2)). Test: L(delta T) = 0 ?  and: is delta T in the span of gauge images d_B e + [T,e] ?
+ R7 (K3 sign) u > 0 means timelike with respect to the base time axis e_0 (g_00 = +1), as x667.
+
+2. PREDICTIONS
+ P1 [hand-proved] Omega anticommutes with every G_a (14 even), Omega^2 = -prod g_a = 2304 > 0 at lambda = 1/2; for general
+    lambda > 1/4 Omega^2 > 0 (seven negative axes) and Om^ is real (rational only when 4 lambda - 1 is a rational square up to
+    the frame scale); for lambda < 1/4 (8,6): Omega^2 < 0, no real chiral projector, the members (1 +- Om^)E3A are not real.
+ P2 [hand-proved; THE MAIN PREDICTION] O_+ kills the charge +1 part of its argument and maps charge -1 -> 0, 0 -> +1
+    (never produces charge -1). d_B and B preserve charge. Products of two charge +1 elements vanish. Hence
+    (a) T_+ = -(1/kappa) O_+(F_B) has charge +1, d_B T_+ is killed, T_+^T_+ = 0: exact solution; this is the same grading as
+        phase655's addendum (Q = ad Omega /2, charges +1,0,-1) BUT with the background in charge +1 (same as the operator),
+        not -1 as in phase655.
+    (b) STRONGER: for kappa != 0 the charge -1 component of Upsilon_+(T) is kappa T_-, then the charge 0 component is
+        kappa T_0, then T_+ = -O_+(F_B)/kappa: T_+ is the UNIQUE solution among ALL T (not only invariant ones), on any
+        background metric of signature with Omega^2 > 0.
+    (c) L_+ = kappa + N, N = D + A, D = O_+ d_B (raises charge by 1), A = O_+(T_+^. + .^T_+) (charge -1 -> +1 only);
+        N^3 = 0 identically as a differential operator. Hence ker L_+ = 0 for kappa != 0 on ALL fields (no boundary condition
+        needed): NOTHING PROPAGATES. det of every pencil (frozen, dilation sector, base-momentum sector) = kappa^dim, constant:
+        no shell, no exponent, no finite singular point, no direction dependence of the (empty) characteristic variety.
+    (d) on-shell action density 0 (charge +1 pairs only with charge -1); <T_+,T_+> = 0.
+    (e) S is linear in T_+ (Lagrange multiplier, as in phase655's addendum).
+ P3 [numbers] O_pm(F_B) = (1 +- Om^) x ( -(21/4) G_j on the 4 horizontal + trace legs, -(15/4) G_j on the 9 traceless legs )
+    [recalled x672 + P2]: degree 1 + degree 13 components. Stabiliser of T_pm in so(7,7): so(1,4) + so(6,3), dim 46 (guess 85%).
+    d_B T_+ != 0 (guess 70%): F_{B+T_+} = F_B + d_B T_+ differs from F_B by a charge +1 ("null") piece; O_+ of it = O_+(F_B).
+ P4 [symbol] rank sigma_+(p) = 106496 at non-null p [recalled x669], 86016 at null p [recalled x669];
+    by charge: V_- -> V_0 rank 53248 (kernel = gauge p (x) X_-, 4096), V_0 -> V_+ rank 53248 (kernel 61440 = gauge 8192 + 53248),
+    V_+ (57344) entirely in the kernel. sigma^2 (V_- -> V_+): guess non-zero (60%), rank unknown. So nilpotency index 3 (60%) or 2.
+    rank A unknown; guess: A non-zero, rank a multiple of 4096.
+    Jordan type of the frozen N(p) may depend on the direction of p relative to the 5 + 9 splitting through A (guess: yes, 55%).
+ P5 [base-momentum, chiral] leading matrix A_nu^+ has rank > 0 (guess about half of x668's 2136) but N = 0 exponents;
+    det P(s,om) = kappa^3904; no finite singular point; the system is purely algebraic of nilpotency index <= 3.
+ P6 [diffeo, chiral] L_+(delta T) = kappa delta T exactly (delta T has charge +1); delta T != 0 for non-affine fields
+    (h purely mixed base-fibre, quadratic in k, non-zero on traceless fibre legs); so NO protected helicity-two-type mode.
+    Not a gauge image either (not tested beyond ker L = 0).
+ P7 [E3C, T = 0] algebraic part exactly kappa. HAND IDENTITY: with U t := t Om^ (right multiplication),
+    E3C(w Om^) = -E3A(w) Om^, so kappa + E3C d_B = U (kappa - E3A d_B) U^-1 exactly on any background: the commutator member
+    at T = 0 is the anticommutator member's first-order part with a scalar algebraic term. Symbol rank 122850 at non-null and
+    null [recalled x669]. Frozen shells: det(kappa + i sigma) = kappa^n0 prod (kappa^2 + nu_i^2 u)^{m_i}... with a FEW distinct
+    values (guess 3-6 distinct shells), all real; guess both signs of u occur (K3 fails) and both Krein signs occur (K4 fails)
+    because G is indefinite on (7,7) (70%). Direction-independent (so(7,7)-covariant: M_alg = kappa is a scalar).
+    Dilation sector (216): det polynomial in sig non-constant; guess complex exponents occur.
+    Base-momentum sector: N = rank A_nu about 2136 (same symbol algebra as x668, 60%), no finite singular point (compression of
+    B to ker A_nu vanishes, as x668 P3), index 1 for generic kappa (75%).
+    Diffeo: E3C(F) = 0 for every metric, so T = 0 for every metric: delta T = 0; no mode is generated, nothing is protected.
+ P8 [E3A small-displacement root, kappa = 100] algebraic part kappa + O(1/kappa) x (non-scalar), frozen determinant is NOT a
+    function of u alone (direction-dependent through T, only so(1,3)-covariant) - if reached at all.
+ P9 [verdict expected] (i) no healthy sector with content: chiral members non-dynamical; E3C fails K3/K4. (ii) no 4D dispersion
+    relation, no finite singular point. (iii) no protected massless helicity-two-type mode. (iv) phase655's structure does NOT
+    reappear: there the metric is varied and the background sits in charge -1 against a charge +1 operator; on the literal
+    background with fixed metric of Y the kappa T term forces T_- = 0 and the T sector is invertible; the effective action of
+    the metric after eliminating T vanishes identically for the pure chiral member (inferred). (v) rigid numbers: ranks only.
+ Least sure: sigma^2 != 0; rank A; whether the Jordan type is direction dependent; E3C sector numbers; feasibility of the
+ 3904-dim rebuild at lambda = 1/2 within the time available.

@@ -86,7 +86,15 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 672. Phase671 done 2026-12-11, with a CORRECTION:
+NEXT FREE PHASE NUMBER: 673. Phase672 done 2026-12-11: on the literal
+background in the adopted signature, the displacement of a chirally projected
+member is fixed algebraically by the background curvature and nothing
+propagates; the commutator-type member at zero displacement propagates but
+fails the pre-fixed criteria. The linearised Einstein structure of Phase655
+does NOT reappear; Phase655 is a result about its own modified setting. Not
+done: fluctuations about the anticommutator-type solutions. See the journal
+entry "Adopted signature fluctuations: Phase672".
+Phase671 done 2026-12-11, with a CORRECTION:
 the shorthand used below and in the journal, that the signature the draft
 adopts "has no symmetric solution", is wrong as worded. It has no MAXIMALLY
 symmetric one; affine-invariant solutions of the displacement equation exist
