@@ -1,0 +1,36 @@
+x672 PREDICTIONS, written before any script in this directory was run (hand reasoning only).
+Setting: Y = Aff(4)/O(1,3), g_tot = g(dx,dx) + L G_lambda, L = 1, lambda = 1/2 (signature (7,7)) first.
+Clifford {G_a,G_b} = 2 g_ab; F_ab = (1/4) R_cdab G^c G^d; (T^T)_ab = [T_a,T_b]; E3A(w)_j = - sum_{a<b} {G_jab, w^ab}.
+Upsilon(T) = n_E E3A(F_B + d_B T + T^T) + kappa T.
+
+P1 [inferred, Wang's theorem] An invariant connection is A = B + T with A: m -> End(S) an so(1,3)-equivariant linear map,
+   B = sigma o Lambda (Nomizu), and F_A(X,Y) = [A(X),A(Y)] - A([X,Y]_m) - sigma(ad [X,Y]_h).  So Upsilon is an exactly
+   QUADRATIC polynomial map in A with rational coefficients (lambda fixed), plus kappa (A - B).
+P2 [expected] dim Hom_{so(1,3)}(m, Cl(m)) = 216 for every lambda (same character count as x667), by Clifford degree
+   [1,3,3,7,20,31,30,26,30,31,20,7,3,3,1]; tangent leg 80, fibre leg 136; P-even/P-odd 108/108.
+   k-part (Clifford degree = 1,2 mod 4; contains G_a and F_B): 3+3+31+30+31+20+3+1 = 122; p-part 94.   (I expect 122/94, NOT 108/108,
+   for the k/p split; the 108/108 is the spatial-parity split.)
+P3 [hand-derived from phase665 Ricci blocks + E3A(F) = -(Ric - R g/2).G]  at lambda = 1/2, L = 1:
+   Ric/g = +1/4 on the 4 horizontal + the trace direction, -5/4 on the 9 traceless fibre directions; R = -10;
+   E3A(F_B)_j = -(21/4) G_j  (j horizontal or trace),  -(15/4) G_j (j traceless fibre).
+   So the constant term lies in the 3-dim space of Clifford-degree-one invariants, with all three components non-zero.
+   lambda = 1/5 control: -(15/2) G_j on all 14.
+P4 [proved by hand] grade involution alpha (G -> -G inside Cl only): Upsilon_kappa(alpha T) = -alpha(Upsilon_{-kappa}(T)).
+   So solution sets at kappa and -kappa are in bijection: the SIGN of kappa is immaterial for existence.
+P5 [proved by hand] scaling: only kappa*sqrt(L)/n_E matters (L>0); take L = n_E = 1.
+P6 [guess] the smallest linear subspace W containing E3A(F_B) and stable under Upsilon has dimension well below 216 but
+   bigger than 3 (the 3-parameter degree-one ansatz is known not to close): guess 6..40; it must contain even-degree elements
+   because E3A(d_B T) flips Clifford parity, unless d_B kills it.
+P7 [proved, IFT] for |kappa| large there is a real root T = -(n_E/kappa) E3A(F_B) + O(kappa^-2)... (kappa^-3 next if the linear term
+   vanishes on degree one).  [guess] this branch does NOT persist to kappa = 0: it ends in a fold at |kappa| = O(10..100)
+   (Einstein-point analogue: there it persists for all kappa since disc = kappa^2 + 9360 > 0 with eps=+1; in the non-Einstein
+   case I am genuinely unsure: 50/50).
+P8 [guess] at kappa = 0 there ARE solutions: flat invariant connections = Lie algebra homomorphisms aff(4) -> gl(128) extending the
+   spin-lifted isotropy representation (e.g. translations -> 0, gl(4) -> some representation whose restriction to so(1,3) is S).
+   If such exist they come in positive-dimensional families (conjugation by the 32-dim Lorentz commutant) -> solution set at kappa=0
+   not discrete.  For kappa != 0 I guess the solution set is discrete (isolated points), number unknown (>= 2).
+P9 [hand-derived] E3C(F_B) = 0 for every Riemann-type curvature (degree-3 part of [G_jab, R_cd^ab G^cd] is G_jad Ric^ad + G_abd R_j^dab = 0
+   by symmetry of Ricci and the first Bianchi identity; degree-1 and 5 parts vanish in a commutator of odd with even... to be checked).
+   => T = 0 solves the E3C member at every lambda, kappa.  For (1 +- Omega) E3A: constant = (1 +- Omega) E3A(F_B) != 0, T = 0 is not a solution.
+P10 [guess] no solution with enhanced symmetry (so(2,3)-type) at lambda = 1/2; F_{B+T} not flat for kappa != 0.
+Unsure: P6 size, P7 persistence, whether full-system numerics will find non-perturbative roots.

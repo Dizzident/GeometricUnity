@@ -1,0 +1,949 @@
+{
+  "phaseId": "phase671-adopted-signature-homogeneous-solution-audit",
+  "terminalStatus": "adopted-signature-homogeneous-solution-audit-complete-invariant-solutions-exist-for-every-real-kappa-certified",
+  "checksPassed": 25,
+  "checksTotal": 25,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-geometry-at-four-fibre-parameters",
+      "passed": true,
+      "detail": "own geometry class with lambda as an argument: integral diagonal Gram frame, structure constants of aff(4) reconstructed exactly, Nomizu map torsion-free and metric, [h,m] in m, no trace component in [m,m], [sigma(A),G_f] = G_d A^d_f on the 6 isotropy and 14 Nomizu matrices, Ricci diagonal with the block values of phase665. lambda = 1/5: Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,5), signature (8,6), scale of the trace axis 5/4, Ric/g = -5/4 on the 4 horizontal legs and the trace leg, -5/4 on the 9 traceless fibre legs, R = -35/2 | lambda = 1/3: Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-3), signature (7,7), scale of the trace axis 3/4, Ric/g = 3/4 on the 4 horizontal legs and the trace leg, -5/4 on the 9 traceless fibre legs, R = -15/2 | lambda = 1/2: Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1), signature (7,7), scale of the trace axis 1/4, Ric/g = 1/4 on the 4 horizontal legs and the trace leg, -5/4 on the 9 traceless fibre legs, R = -10 | lambda = 1: Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-3), signature (7,7), scale of the trace axis 1/4, Ric/g = 1/12 on the 4 horizontal legs and the trace leg, -5/4 on the 9 traceless fibre legs, R = -65/6"
+    },
+    {
+      "checkId": "A2-invariants-216-with-splits-80-136-108-108-122-94",
+      "passed": true,
+      "detail": "so(1,3)-invariants in m (x) Cl(m): kernel dimension mod p (an upper bound for the candidate classes) 216, exactly verified under all six generators 216, lifting failures 0; candidate dimension 57344, 544 blocks (largest 846); by Clifford degree (1,3,3,7,20,31,30,26,30,31,20,7,3,3,1); weight formula tangent leg (0,1,2,4,7,9,11,12,11,9,7,4,2,1,0) = 80, fibre leg (1,2,1,3,13,22,19,14,19,22,13,3,1,2,1) = 136, agreeing with the basis degree by degree and leg by leg: True; legs: tangent 80, traceless fibre 104, trace 32; parity classes (T,P) = (0,0): 108, (1,1): 108; k-part (degree 1,2 mod 4) 122, p-part 94 (NOT 108/108); odd degree 108; k and P-even 59, k and P-odd 63; nonzero entries 36072, largest entry 81. Cross-check of the two implementations of the isotropy action: 216 of 216 basis vectors are equivariant in the dictionary reference algebra ([sigma(K), T_c] - K^b_c T_b = 0 for the six K). The isotropy matrices are identical at the four lambda (True), so this basis is the basis of invariants for each of them. The count 216 rests on the weight formula (classes outside the candidate set contain no invariant: rotation by pi, not re-proved) [computed \u002B recalled]"
+    },
+    {
+      "checkId": "A3-own-basis-coincides-with-the-exploration-basis",
+      "passed": true,
+      "detail": "pivot (leg, monomial), pivot value, Clifford degree and leg type of my basis vector i equal those recorded by the exploration for 216 of 216 vectors: the exploration\u0027s branch points can be used as Newton STARTING GUESSES in my coordinates (they enter no verdict)"
+    },
+    {
+      "checkId": "A4-homogeneous-calculus-validated",
+      "passed": true,
+      "detail": "lambda = 1/2, exact, dictionary reference implementation: d_B d_B T = [F_B ^ T] on sampled (basis invariant, triple) pairs: basis invariant 59 (degree 8): 29 triples, failures 0; basis invariant 151 (degree 9): 29 triples, failures 0; basis invariant 170 (degree 7): 29 triples, failures 0; basis invariant 168 (degree 5): 29 triples, failures 0; basis invariant 33 (degree 8): 29 triples, failures 0; basis invariant 203 (degree 9): 29 triples, failures 0 | Bianchi d_B F_B = 0 on all 364 triples, failures 0 | Wang curvature of B\u002BT = F_B \u002B d_B T \u002B T^T: True; Wang curvature of B = sigma(R(e_a,e_b)): True (56 nonzero components); B equivariant (T = basis invariant 59 \u002B 2 x basis invariant 151)"
+    },
+    {
+      "checkId": "A5-control-at-the-einstein-point-lambda-one-fifth",
+      "passed": true,
+      "detail": "lambda = 1/5 (the Einstein point of phase665), T0 = G_a e^a: equivariant True; d_B T0 = 0: True; E3A(F_B)_j = -(15/2) G_j on all 14 legs: True; E3A(T0^T0)_j = 312 G_j on all 14 legs: True; Bianchi d_B F_B = 0 on all 364 triples, failures 0; Wang curvature of B\u002BT = F_B \u002B d_B T \u002B T^T: True; Wang curvature of B = sigma(R(e_a,e_b)): True (56 nonzero components); B equivariant"
+    },
+    {
+      "checkId": "A6-tables-reproduce-the-reference-operator",
+      "passed": true,
+      "detail": "Upsilon(T) = c \u002B M T \u002B Q(T,T) \u002B kappa T on the 216 coordinates, tables built in checked 64-bit integer arithmetic. Full 14 x Cl comparisons with the dictionary reference: Q table = E3A(T^T) on 4-term invariant T with integer coefficients: lambda = 1/2: 6/6, lambda = 1/3: 2/2, lambda = 1: 2/2; tables reproduce E3A(F_(B\u002BT)) for a 3-term T with rational coefficients (through the raw tables and through c, M, Q): True, True, True (lambda = 1/3, 1/2, 1). B, the constant part and sampled columns of the linear part lie in the span of the basis (full checks): lambda = 1/3: 26 full span checks; lambda = 1/2: 26 full span checks; lambda = 1: 26 full span checks. Nonzero entries of the raw bilinear table at lambda = 1/2: 452712 of 10077696; nonzero b0 2, constant part 8"
+    },
+    {
+      "checkId": "B1-constant-term-at-lambda-one-half",
+      "passed": true,
+      "detail": "E3A(F_B)_j = -(21/4) G_j on the 4 horizontal legs and the trace leg, -(15/4) G_j on the 9 traceless fibre legs: True; equal to -(Ric_j/g_j - R/2) with Ric/g = \u002B1/4, -5/4 and R = -10: True; the constant of the table equals the coordinates of E3A(F_B): True; it is nonzero exactly on the three degree-one invariants (indices 0,80,185, legs 0,1,2; values 21/4,-5/8,21/4): True. T = 0 is therefore not a solution of the E3A member for any kappa"
+    },
+    {
+      "checkId": "C1-stable-sectors-122-108-59",
+      "passed": true,
+      "detail": "exact on the tables at lambda = 1/2: the two Z2 labels (k/p by Clifford degree mod 4; spatial parity class P) are gradings of the system: c lies in (k, P-even), M preserves both labels, Q adds them (violations: c 0, M 0, Q 0). Hence the coordinate subspaces k (122), P-even (108) and k and P-even (59) are stable under Upsilon (direct closure test of c, M, Q on each: True,True,True), and for T in (k, P-even) the Jacobian is block diagonal in the four sectors of dimensions 59,63,49,45"
+    },
+    {
+      "checkId": "C2-minimal-stable-subspace-W-has-dimension-55",
+      "passed": true,
+      "detail": "lambda = 1/2. Upper bound: the support closure of c under the sparsity patterns of M and Q is a coordinate subspace of dimension 55, and the system restricted to it is closed (no component of c, M, Q leaves it: True); W lies inside it. Lower bound: the exact rational echelon closure of c under v -\u003E M v and (u,v) -\u003E Q(u,v) inside it reaches dimension 55. So W is this coordinate subspace, dim W = 55; Clifford degrees 1:3 2:3 5:13 6:16 9:13 10:7; by (degree, leg) (1,0):1 (1,1):1 (1,2):1 (2,0):2 (2,1):1 (5,0):3 (5,1):7 (5,2):3 (6,0):6 (6,1):8 (6,2):2 (9,0):3 (9,1):7 (9,2):3 (10,0):2 (10,1):4 (10,2):1; W lies in (k, P-even): True; same 55 coordinates as the exploration\u0027s W: True; reduced system: nonzero c 3, M 312, Q 8219. Method differs from the exploration (which ran the echelon closure in all 216 coordinates)"
+    },
+    {
+      "checkId": "D1-grade-involution-makes-the-sign-of-kappa-immaterial",
+      "passed": true,
+      "detail": "exact on the tables at lambda = 1/2: c has odd Clifford degree (True), M flips the degree parity (violations 0), every nonzero Q entry has parity(i) \u002B parity(l) \u002B parity(k) odd (violations 0). With alpha = (-1)^degree this gives Upsilon_kappa(alpha T) = -alpha Upsilon_(-kappa)(T): the solution sets at kappa and -kappa are in bijection [proved]"
+    },
+    {
+      "checkId": "D2-no-component-of-the-operator-on-the-degree-13-14-invariants",
+      "passed": true,
+      "detail": "the 4 invariants of Clifford degree 13 and 14 (indices 79,183,214,215, sectors 0,0,0,0): the rows of the constant part, of the linear part and of the bilinear table vanish identically: True. So E3A(F_A) has no component on them for ANY invariant A; for kappa != 0 the equation forces these four coordinates of every solution to vanish, and at kappa = 0 there are 212 equations in 216 unknowns (other identically vanishing rows: 0) [proved, lambda = 1/2]"
+    },
+    {
+      "checkId": "D3-central-shift-leaves-the-curvature-unchanged",
+      "passed": true,
+      "detail": "the degree-0 invariant (index 184, sector 2) is theta^I (x) 1 (True); [m,m] has no component along I; its column is absent from the linear part and from the bilinear table (True); the Wang curvature of B \u002B T and of B \u002B T \u002B (7/5) theta^I (x) 1 coincide for a sample T (True). So Upsilon(T \u002B t theta^I (x) 1) = Upsilon(T) \u002B kappa t theta^I (x) 1. Its own equation (row 184): constant 0, linear entries 0, bilinear entries 206"
+    },
+    {
+      "checkId": "E1-perturbative-root-unique-in-an-explicit-box-for-kappa-at-least-603-over-8",
+      "passed": true,
+      "detail": "lambda = 1/2, kappa* = 603/8 = 75.375. Reduced system on W (55): self-map |c| \u002B |M| w \u002B |Q|(w,w) \u003C= kappa* w: True; contraction |M| v \u002B |Q|(w,v) \u002B |Q|(v,w) \u003C kappa* v: True (both componentwise, rational arithmetic; box max w = 0.11550). Full system (216, box of positive width in all coordinates): self-map True, contraction True (max w = 0.11550). The W-box lies inside the full box: True. Hence for every real kappa with |kappa| \u003E= 603/8 there is exactly one solution in the full box; it lies in W and is the perturbative root T = -E3A(F_B)/kappa \u002B O(kappa^-2) [certified]. Float only: the majorant iteration on W first converges near kappa = 74.5953"
+    },
+    {
+      "checkId": "E2-perturbative-branch-one-certified-curve-from-8224-over-1024-to-the-box",
+      "passed": true,
+      "detail": "lambda = 1/2, reduced system on W. Chain X: 125 exact interval certificates of my own cover [8224/1024 = 8.03125, 76] contiguously (exact: True; reached 77.501355); smallest half-width 6.943E-004. Every certificate: exactly one solution in a ball around a dyadic centre line for EVERY kappa of its interval, and the Jacobian is invertible there (radii re-checked from the stored exact data on all certificates of all chains: True). ONE continuous curve: at each of the 124 junctions of consecutive intervals the two certified solutions coincide (small ball of one inside the uniqueness ball of the other at a common kappa; exact): 124 directly, 0 through a bridging point certificate, 0 not shown. It IS the perturbative root: point certificates on the chain lie inside the box of E1 at kappa = 75.375: True, kappa = 75.75: True, kappa = 76: True. Determinant sign of the reduced Jacobian at the centres (float): 1. Starting guess at the lower end: float descent from kappa = 9 to 8.03125 in 992 steps: converged True, determinant sign 1 throughout (changes: 0), largest coordinate step 2.33E-004. Chunks: [8.03125,9]: 29 intervals, 1 retries, ok; [9,12]: 23 intervals, 0 retries, ok; [12,20]: 22 intervals, 0 retries, ok; [20,40]: 27 intervals, 0 retries, ok; [40,76]: 24 intervals, 0 retries, ok. The lower end 8.03125 is a choice of mine just above the first turning point of this curve (E6, float)"
+    },
+    {
+      "checkId": "E3-low-kappa-intervals-of-the-exploration-lie-on-a-different-curve-DISAGREEMENT",
+      "passed": true,
+      "detail": "DISAGREEMENT WITH THE EXPLORATION (its item \u0027certified continuation of the perturbative branch down to kappa = 7.6484, ending in a fold near 7.6471\u0027). Chain Y: 217 interval certificates cover [7830/1024 = 7.646484, 37/4] contiguously (exact: True), ONE continuous curve (216 junctions: 216 direct, 0 bridged, 0 not shown); determinant sign (float) -1. On the common range [8.03125, 9.25] the curves X and Y are DIFFERENT: certified balls disjoint at kappa = 8.03125: True, 8.5: True, 9: True (coordinate norms X/Y at 8.5: 0.54231/0.62459; at 9: 0.48360/0.64082). Both are continuous curves of regular solutions, so they coincide nowhere on that range. The solution the exploration lists as \u0027perturbative branch, kappa = 8\u0027 (coordinate norm 0.63849) is the point of Y at kappa = 8 (norm 0.63849); the perturbative root at kappa = 20 lies on X. Hence the exploration\u0027s chain of intervals from 7.6484 to 78 is NOT a continuation of one branch: it changes curve somewhere between kappa = 8 and 20 (consecutive certificates were never compared; its same-branch check was made near kappa = 76 only). Comparing the norms stored in its certificate files with my two chains places the change between its centres 8.03287 (on Y) and 8.03567 (on X), where the two curves differ by less than 1e-4 in norm [inferred, done outside this program]. What stands: its intervals certify EXISTENCE for each kappa. What does not: \u0027the perturbative branch continues down to 7.6484\u0027 and \u0027ends in a fold near 7.6471\u0027. Chunks Y: [7.6464844,7.6474609]: 5 intervals, 0 retries, ok; [7.6474609,7.6484375]: 4 intervals, 0 retries, ok; [7.6484375,7.6523438]: 11 intervals, 1 retries, ok; [7.6523438,7.65625]: 13 intervals, 4 retries, ok; [7.65625,7.6640625]: 13 intervals, 0 retries, ok; [7.6640625,7.671875]: 11 intervals, 3 retries, ok; [7.671875,7.6875]: 61 intervals, 27 retries, ok; [7.6875,7.75]: 30 intervals, 1 retries, ok; [7.75,8]: 18 intervals, 1 retries, ok; [8,9.25]: 51 intervals, 5 retries, ok"
+    },
+    {
+      "checkId": "E4-a-real-solution-in-W-exists-for-every-real-kappa",
+      "passed": true,
+      "detail": "lambda = 1/2. My own certificates: chain C1 (the low curve): 551 intervals cover [-1/1024, 3/2] (exact: True; one continuous curve: 550 junctions, 550 direct, 0 bridged, 0 not shown; determinant sign 1); chain C2 covers [3/2, 33/4] (exact: True); chain X covers [8.03125, 76]. Together they cover [0, 603/8] contiguously (exact: True; reached 77.501355) and overlap the box of E1, which holds from 603/8 on. With D1 (kappa -\u003E -kappa): for EVERY real kappa the displacement equation has a real Aff(4)-invariant solution in W [certified; no part of this statement rests on the exploration\u0027s certificates]. Second cover as in the exploration (C1 and C2 only, up to 603/8): True (reached 76.514234); chain C2 has 545 intervals on [3/2, 76] (contiguous: True) and is NOT one curve: 1 recorded changes of curve inside chunks, 11 junctions where the two certified solutions are not shown to coincide (near kappa = 12.462960 (det signs -1,1; norms 0.1222,0.1299); 12.477477 (det signs 1,-1; norms 0.1299,0.1218); 12.513127; 19.845740 (det signs 1,-1; norms 0.1697,0.1697); 19.845754 (det signs -1,1; norms 0.1697,0.1697); 19.845908 (det signs 1,-1; norms 0.1697,0.1697); 19.845909 (det signs -1,1; norms 0.1697,0.1697); 19.845913; 29.830749 (det signs -1,-1; norms 0.2608,0.2142); 29.903306 (det signs -1,-1; norms 0.2142,0.2626); 30.100278), determinant signs -1,1. For existence a change of curve is harmless. Chunks C1: [-0.0009765625,0.0625]: 11 intervals, 1 retries, ok; [0.0625,0.125]: 11 intervals, 0 retries, ok; [0.125,0.1875]: 14 intervals, 4 retries, ok; [0.1875,0.25]: 19 intervals, 7 retries, ok; [0.25,0.3125]: 24 intervals, 0 retries, ok; [0.3125,0.375]: 24 intervals, 3 retries, ok; [0.375,0.4375]: 26 intervals, 4 retries, ok; [0.4375,0.5]: 28 intervals, 4 retries, ok; [0.5,0.5625]: 25 intervals, 2 retries, ok; [0.5625,0.625]: 20 intervals, 2 retries, ok; [0.625,0.6875]: 19 intervals, 0 retries, ok; [0.6875,0.75]: 33 intervals, 20 retries, ok; [0.75,0.8125]: 73 intervals, 0 retries, ok; [0.8125,0.875]: 59 intervals, 0 retries, ok; [0.875,0.9375]: 29 intervals, 0 retries, ok; [0.9375,1]: 29 intervals, 1 retries, ok; [1,1.125]: 37 intervals, 5 retries, ok; [1.125,1.25]: 23 intervals, 0 retries, ok; [1.25,1.375]: 20 intervals, 0 retries, ok; [1.375,1.5]: 27 intervals, 10 retries, ok. Chunks C2: [1.5,2.5]: 25 intervals, 0 retries, ok; [2.5,5]: 17 intervals, 2 retries, ok; [5,8.25]: 12 intervals, 1 retries, ok; [8.25,11]: 12 intervals, 8 retries, ok; [11,12.5]: 167 intervals, 33 retries, ok; [12.5,16]: 16 intervals, 0 retries, ok; [16,20]: 76 intervals, 59 retries, ok, hops: kappa = 19.845914 (determinant sign 1 -\u003E -1, norm 0.16966 -\u003E 0.16967); [20,24]: 18 intervals, 9 retries, ok; [24,30]: 117 intervals, 27 retries, ok; [30,45]: 24 intervals, 0 retries, ok; [45,60]: 27 intervals, 1 retries, ok; [60,76]: 34 intervals, 0 retries, ok. The exploration used 1048 intervals on C1 and C2"
+    },
+    {
+      "checkId": "E5-spot-audit-of-interval-certificates-at-their-ends",
+      "passed": true,
+      "detail": "falsification test, not a proof: for 72 certificates (12 random, the 3 narrowest and the 3 with the largest quality number q on each chain) an independent point certificate with 100 fractional bits was computed at the grid points nearest to both ends of the interval; its certified ball must lie inside the SMALL ball of the interval certificate at that kappa (exact): 144 of 144. A wrong radius or a wrong second-order term in the interval certificate would show here first"
+    },
+    {
+      "checkId": "E6-turning-points-FLOAT-ONLY",
+      "passed": true,
+      "detail": "FLOAT ONLY, no certificate (pseudo-arclength following inside W, step at most 0.002, turning points located by step halving). The perturbative curve X, followed downward from kappa = 8.25, first turns back at kappa ~ 8.025159, turns again at ~ 8.026294, and then runs down to a third turning point at ~ 7.674254 (coordinate norms there 0.6351, 0.6381, 0.8048): as a function of kappa the perturbative branch ends at ~ 8.0252. The curve Y, followed downward from 7.75, turns back at ~ 7.645944 (norm 0.8642). The exploration\u0027s \u0027fold at 7.647061\u0027 (norm 0.879) is neither: it is consistent with the first accepted point AFTER the turning point of Y in a run with arclength steps up to 0.02 (norm above 0.8642) [inferred]; such steps also pass over the first two turning points of X (with a step bound of 0.004 my follower already misses them). Chain Y is certified to exist at 7830/1024 = 7.646484 \u003C 7.6471 (E3), so 7.6471 is not a turning point of the curve the exploration\u0027s low intervals lie on. Consistency required here: the float turning points lie below the certified lower ends of X and Y. DISAGREEMENT with the exploration in a float-only item"
+    },
+    {
+      "checkId": "F1-jacobian-invertible-at-four-certified-solutions-isolated",
+      "passed": true,
+      "detail": "lambda = 1/2, exact (certified ball in W around a dyadic centre with 100 fractional bits, exact Jacobian at the centre, exact perturbation bound 2 |Y| Qn |T* - T~|): perturbative curve X, kappa = 20 (|T| ~ 0.21356, certified radius 2.424E-022 in the weighted norm): largest exact residual of the full 216-variable system at the dyadic centre: 1.098E-028 (True); 216 x 216 Jacobian at the true solution invertible: True (|1 - Y J|_inf = 2.123E-014, |Y|_inf = 1.098E\u002B000, perturbation bound 8.138E-013, total 9.144E-013 \u003C 1); stabiliser of T in so(7,7) (acting on m and on Cl): dimension EXACTLY 6 = so(1,3): the six isotropy generators annihilate T (True), and the map X -\u003E X.T has rank \u003E= 85 at the true solution [certified: invertible 85 x 85 minor of X -\u003E X.T at the true solution: total 1.638E-013 \u003C 1: True]; curvature F_(B\u002BT): not flat [proved for EVERY solution with kappa != 0: F = 0 would give kappa T = 0, and T = 0 is not a solution since E3A(F_B) != 0]; rank of span{F_ab} at the rational centre = 91 of 91 (full rank mod p = 2^61 - 1 on 3000 monomial columns, hence over Q, at the centre) || curve Y, kappa = 8 (the exploration\u0027s \u0027perturbative branch, kappa = 8\u0027) (|T| ~ 0.63849, certified radius 2.729E-022 in the weighted norm): largest exact residual of the full 216-variable system at the dyadic centre: 8.788E-029 (True); 216 x 216 Jacobian at the true solution invertible: True (|1 - Y J|_inf = 2.498E-013, |Y|_inf = 1.594E\u002B001, perturbation bound 9.160E-013, total 1.485E-011 \u003C 1); stabiliser of T in so(7,7) (acting on m and on Cl): dimension EXACTLY 6 = so(1,3): the six isotropy generators annihilate T (True), and the map X -\u003E X.T has rank \u003E= 85 at the true solution [certified: invertible 85 x 85 minor of X -\u003E X.T at the true solution: total 1.478E-014 \u003C 1: True]; curvature F_(B\u002BT): not flat [proved for EVERY solution with kappa != 0: F = 0 would give kappa T = 0, and T = 0 is not a solution since E3A(F_B) != 0]; rank of span{F_ab} at the rational centre = 91 of 91 (full rank mod p = 2^61 - 1 on 3000 monomial columns, hence over Q, at the centre) || second branch C2, kappa = 5 (|T| ~ 0.06954, certified radius 2.480E-022 in the weighted norm): largest exact residual of the full 216-variable system at the dyadic centre: 7.653E-029 (True); 216 x 216 Jacobian at the true solution invertible: True (|1 - Y J|_inf = 1.516E-013, |Y|_inf = 1.922E\u002B001, perturbation bound 8.326E-013, total 1.616E-011 \u003C 1); stabiliser of T in so(7,7) (acting on m and on Cl): dimension EXACTLY 6 = so(1,3): the six isotropy generators annihilate T (True), and the map X -\u003E X.T has rank \u003E= 85 at the true solution [certified: invertible 85 x 85 minor of X -\u003E X.T at the true solution: total 3.631E-014 \u003C 1: True]; curvature F_(B\u002BT): not flat [proved for EVERY solution with kappa != 0: F = 0 would give kappa T = 0, and T = 0 is not a solution since E3A(F_B) != 0]; rank of span{F_ab} at the rational centre = 91 of 91 (full rank mod p = 2^61 - 1 on 3000 monomial columns, hence over Q, at the centre) || second branch C2, kappa = 20 (|T| ~ 0.17040, certified radius 2.571E-022 in the weighted norm): largest exact residual of the full 216-variable system at the dyadic centre: 1.635E-028 (True); 216 x 216 Jacobian at the true solution invertible: True (|1 - Y J|_inf = 7.468E-013, |Y|_inf = 5.049E\u002B001, perturbation bound 8.633E-013, total 4.433E-011 \u003C 1); stabiliser of T in so(7,7) (acting on m and on Cl): dimension EXACTLY 6 = so(1,3): the six isotropy generators annihilate T (True), and the map X -\u003E X.T has rank \u003E= 85 at the true solution [certified: invertible 85 x 85 minor of X -\u003E X.T at the true solution: total 3.147E-013 \u003C 1: True]; curvature F_(B\u002BT): not flat [proved for EVERY solution with kappa != 0: F = 0 would give kappa T = 0, and T = 0 is not a solution since E3A(F_B) != 0]; rank of span{F_ab} at the rational centre = 91 of 91 (full rank mod p = 2^61 - 1 on 3000 monomial columns, hence over Q, at the centre). Each of these four solutions is an isolated zero of Upsilon in the full 216-dimensional space of invariants, has stabiliser exactly so(1,3), and is not flat"
+    },
+    {
+      "checkId": "F2-kappa-zero-solutions-corank-five-kernel-not-gauge",
+      "passed": true,
+      "detail": "lambda = 1/2, two certified solutions in W at kappa = 0: low curve C1, kappa = 0 (|T| ~ 0.85672, certified radius 3.036E-022 in the weighted norm): largest exact residual of the full 216-variable system at the dyadic centre: 7.056E-027 (True); kappa = 0: rank of the 216 x 216 Jacobian at the true solution is EXACTLY 211, corank 5. Upper bound [proved for every T in W]: block diagonal in the four sectors (True), four identically vanishing rows in the sector (k, P-even) and the vanishing column of the central direction in the sector (p, P-even) (True, True, in different sectors: True): rank \u003C= 55 \u002B 63 \u002B 48 \u002B 45. Lower bound [certified]: an invertible 211 x 211 minor at the true solution (|1 - Y S|_inf = 3.934E-010, |Y|_inf = 1.771E\u002B004, perturbation bound 1.019E-012, total 1.844E-008 \u003C 1: True); directions [A, eps] for the 32 Lorentz-invariant constants eps, at the rational centre of the certified ball: span of dimension 31 (exact rational rank at the centre; at most 31 always, since eps = 1 gives 0); none has a scalar part (True; a commutator never has one), while the central direction theta^I (x) 1, which lies in the kernel of the Jacobian at kappa = 0 for every T, is purely scalar: the kernel is NOT contained in the span of these directions [proved]; stabiliser of T in so(7,7) (acting on m and on Cl): dimension EXACTLY 6 = so(1,3): the six isotropy generators annihilate T (True), and the map X -\u003E X.T has rank \u003E= 85 at the true solution [certified: invertible 85 x 85 minor of X -\u003E X.T at the true solution: total 6.852E-015 \u003C 1: True]; curvature F_(B\u002BT): not flat [certified: the largest coefficient of F_01 at the centre is 6.474E-002, the exact bound on its change inside the certified ball is 4.083E-016: True]; rank of span{F_ab} at the rational centre = 91 of 91 (full rank mod p = 2^61 - 1 on 3000 monomial columns, hence over Q, at the centre) || second solution in W at kappa = 0 (starting guess from the exploration\u0027s multi-start) (|T| ~ 0.14369, certified radius 4.058E-022 in the weighted norm): largest exact residual of the full 216-variable system at the dyadic centre: 3.204E-027 (True); kappa = 0: rank of the 216 x 216 Jacobian at the true solution is EXACTLY 211, corank 5. Upper bound [proved for every T in W]: block diagonal in the four sectors (True), four identically vanishing rows in the sector (k, P-even) and the vanishing column of the central direction in the sector (p, P-even) (True, True, in different sectors: True): rank \u003C= 55 \u002B 63 \u002B 48 \u002B 45. Lower bound [certified]: an invertible 211 x 211 minor at the true solution (|1 - Y S|_inf = 2.831E-010, |Y|_inf = 8.201E\u002B003, perturbation bound 1.362E-012, total 1.146E-008 \u003C 1: True); directions [A, eps] for the 32 Lorentz-invariant constants eps, at the rational centre of the certified ball: span of dimension 31 (exact rational rank at the centre; at most 31 always, since eps = 1 gives 0); none has a scalar part (True; a commutator never has one), while the central direction theta^I (x) 1, which lies in the kernel of the Jacobian at kappa = 0 for every T, is purely scalar: the kernel is NOT contained in the span of these directions [proved]; stabiliser of T in so(7,7) (acting on m and on Cl): dimension EXACTLY 6 = so(1,3): the six isotropy generators annihilate T (True), and the map X -\u003E X.T has rank \u003E= 85 at the true solution [certified: invertible 85 x 85 minor of X -\u003E X.T at the true solution: total 1.348E-014 \u003C 1: True]; curvature F_(B\u002BT): not flat [certified: the largest coefficient of F_01 at the centre is 1.703E-001, the exact bound on its change inside the certified ball is 3.533E-016: True]; rank of span{F_ab} at the rational centre = 91 of 91 (full rank mod p = 2^61 - 1 on 3000 monomial columns, hence over Q, at the centre). General statement [proved]: at kappa = 0 the corank is at least 4 at every T (four vanishing rows) and at least 5 at every T in W. The exploration reports (float) corank 4 at solutions outside W and 6 at one large solution in (k, P-even); those are NOT ported"
+    },
+    {
+      "checkId": "F3-stabiliser-so13-and-curvature-rank-91-versus-91-and-16",
+      "passed": true,
+      "detail": "at all 6 certified solutions examined (X at 20, Y at 8, C2 at 5 and 20, two at kappa = 0): stabiliser of T in so(7,7) exactly so(1,3), dimension 6 [certified], and span{F_ab} of full rank 91 at the rational centre: True. For comparison: at lambda = 1/5 the form T0 = G_a e^a is annihilated by all 91 of 91 generators of so(8,6) (stabiliser of dimension 91, exact); the components of F_B at lambda = 1/2 are bivectors (True) spanning a space of dimension 16 (exact rational rank). The sparse action of the so(7,7) generators used for the stabiliser equals the reference action [sigma(X), T_c] - X^b_c T_b on 32 (generator, invariant) samples: True"
+    },
+    {
+      "checkId": "F4-pairing-inertia-on-the-invariants-112-104",
+      "passed": true,
+      "detail": "pairing \u003CT,S\u003E = sum_j g^jj p(T_j,S_j), p(X,Y) = -scalar part of XY, on the 216 invariants at lambda = 1/2: exact integer Gram, symmetric True; EXACT inertia (fraction-free congruence on the connected blocks): (112, 104, 0); restricted to k: (63, 59, 0); to p: (49, 45, 0); to odd degree: (54, 54, 0). The exploration had these from floating-point spectra; here they are exact"
+    },
+    {
+      "checkId": "G1-commutator-type-member-zero-displacement-solves-it",
+      "passed": true,
+      "detail": "E3C(w)_j = sum_(a\u003Cb) [G_jab, w^ab]. E3C(F) = 0 for F_ab = (1/4) R_cdab G^c G^d on ALL Kulkarni-Nomizu products of elementary symmetric tensors, in each of the four Gram frames: lambda = 1/5: 5565 products, failures 0; lambda = 1/3: 5565 products, failures 0; lambda = 1/2: 5565 products, failures 0; lambda = 1: 5565 products, failures 0. These products span the algebraic curvature tensors [recalled], so by linearity E3C(F) = 0 for every Riemann-type curvature of these four metrics [proved]; directly, E3C(F_B) = 0 at lambda = 1/5, 1/3, 1/2, 1: True. Hence T = 0 solves n_E E3C(F_B \u002B d_B T \u002B T^T) \u002B kappa T = 0 for every kappa: whether the solution must be displaced from the background DEPENDS ON THE MEMBER of the operator family. The exploration had this at four lambda only; the spanning-set statement is an addition of this phase"
+    },
+    {
+      "checkId": "G2-chirally-projected-members-exact-solution-for-every-nonzero-kappa",
+      "passed": true,
+      "detail": "lambda = 1/2: Omega = G_0...G_13, Omega^2 = 2304 = 48^2 (True), Omega^ = Omega/48, members O = -(sum over a\u003Cb) g^a g^b {(1 \u002B- Omega^) G_jab, w_ab}. Checked in the Clifford algebra directly (not through tables): (1 \u002B Omega^) E3A: c = O(F_B) != 0 (True; Clifford degrees 1,13), so T = 0 is not a solution; O(d_B c) = 0: True; O(c ^ c) = 0: True; hence T = -(n_E/kappa) c solves the equation exactly for every kappa != 0 (also verified directly on the Wang curvature at kappa = 3/7 and -5: True) | (1 - Omega^) E3A: c = O(F_B) != 0 (True; Clifford degrees 1,13), so T = 0 is not a solution; O(d_B c) = 0: True; O(c ^ c) = 0: True; hence T = -(n_E/kappa) c solves the equation exactly for every kappa != 0 (also verified directly on the Wang curvature at kappa = 3/7 and -5: True) [proved]. The exploration\u0027s Brouwer boxes and multi-start searches for these members are not ported (superseded by the exact solution)"
+    },
+    {
+      "checkId": "G3-other-fibre-parameters-one-third-and-one",
+      "passed": true,
+      "detail": "lambda = 1/3: W has dimension 55 (support 55, same coordinates as at lambda = 1/2: True); box at kappa* = 553/8: W-system self-map True, contraction True; full system self-map True, contraction True | lambda = 1: W has dimension 55 (support 55, same coordinates as at lambda = 1/2: True); box at kappa* = 155/2: W-system self-map True, contraction True; full system self-map True, contraction True. Existence for small kappa at these two values is NOT ported (the exploration has pointwise certificates at kappa = 0, 1, 5, 20 only)"
+    }
+  ],
+  "tables": {
+    "continuation": {
+      "chainX_perturbativeCurve": {
+        "intervals": 125,
+        "from": "8224/1024",
+        "to": "76",
+        "contiguousExact": true,
+        "junctions": 124,
+        "junctionsDirect": 124,
+        "junctionsBridged": 0,
+        "junctionsNotShown": 0,
+        "junctionsNotShownNear": [],
+        "determinantSignsFloat": "1",
+        "smallestHalfWidth": 0.0006943132248125039
+      },
+      "chainY_curveOfTheExplorationsLowKappaIntervals": {
+        "intervals": 217,
+        "from": "7830/1024",
+        "to": "37/4",
+        "contiguousExact": true,
+        "junctions": 216,
+        "junctionsDirect": 216,
+        "junctionsBridged": 0,
+        "junctionsNotShown": 0,
+        "junctionsNotShownNear": [],
+        "determinantSignsFloat": "-1",
+        "smallestHalfWidth": 3.646567165560555E-05
+      },
+      "chainC1_lowCurve": {
+        "intervals": 551,
+        "from": "-1/1024",
+        "to": "3/2",
+        "contiguousExact": true,
+        "junctions": 550,
+        "junctionsDirect": 550,
+        "junctionsBridged": 0,
+        "junctionsNotShown": 0,
+        "junctionsNotShownNear": [],
+        "determinantSignsFloat": "1",
+        "smallestHalfWidth": 0.0003592129405660671
+      },
+      "chainC2_secondBranchWithChangesOfCurve": {
+        "intervals": 545,
+        "from": "3/2",
+        "to": "76",
+        "contiguousExact": true,
+        "junctions": 544,
+        "junctionsDirect": 528,
+        "junctionsBridged": 5,
+        "junctionsNotShown": 11,
+        "junctionsNotShownNear": [
+          "12.462960 (det signs -1,1; norms 0.1222,0.1299)",
+          "12.477477 (det signs 1,-1; norms 0.1299,0.1218)",
+          "12.513127",
+          "19.845740 (det signs 1,-1; norms 0.1697,0.1697)",
+          "19.845754 (det signs -1,1; norms 0.1697,0.1697)",
+          "19.845908 (det signs 1,-1; norms 0.1697,0.1697)",
+          "19.845909 (det signs -1,1; norms 0.1697,0.1697)",
+          "19.845913",
+          "29.830749 (det signs -1,-1; norms 0.2608,0.2142)",
+          "29.903306 (det signs -1,-1; norms 0.2142,0.2626)",
+          "30.100278"
+        ],
+        "determinantSignsFloat": "-1,1",
+        "smallestHalfWidth": 1.3989847502671182E-08
+      },
+      "existenceCover_C1_C2upTo33Over4_X": true,
+      "secondCover_C1_C2": true,
+      "tailFrom": "603/8",
+      "kappaRangeCoveredByThisPhasesCertificates": "[0, \u002Binfinity) and, by the grade involution, every real kappa",
+      "turningPointsFloatOnly": {
+        "perturbativeCurveFirst": 8.025159379035946,
+        "perturbativeCurveSecond": 8.026294094227946,
+        "perturbativeCurveThird": 7.674253661744988,
+        "curveY": 7.645944168207864,
+        "explorationValue": "7.647061 (not a turning point of either curve)"
+      },
+      "explorationIntervalCounts": "296 (\u0027perturbative\u0027), 1048 (two other branches)",
+      "chunks": [
+        {
+          "chain": "C1",
+          "from": -0.0009765625,
+          "to": 0.0625,
+          "intervals": 11,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.7
+        },
+        {
+          "chain": "C1",
+          "from": 0.0625,
+          "to": 0.125,
+          "intervals": 11,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.4
+        },
+        {
+          "chain": "C1",
+          "from": 0.125,
+          "to": 0.1875,
+          "intervals": 14,
+          "retries": 4,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.6
+        },
+        {
+          "chain": "C1",
+          "from": 0.1875,
+          "to": 0.25,
+          "intervals": 19,
+          "retries": 7,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.9
+        },
+        {
+          "chain": "C1",
+          "from": 0.25,
+          "to": 0.3125,
+          "intervals": 24,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.8
+        },
+        {
+          "chain": "C1",
+          "from": 0.3125,
+          "to": 0.375,
+          "intervals": 24,
+          "retries": 3,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.9
+        },
+        {
+          "chain": "C1",
+          "from": 0.375,
+          "to": 0.4375,
+          "intervals": 26,
+          "retries": 4,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1.1
+        },
+        {
+          "chain": "C1",
+          "from": 0.4375,
+          "to": 0.5,
+          "intervals": 28,
+          "retries": 4,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1.1
+        },
+        {
+          "chain": "C1",
+          "from": 0.5,
+          "to": 0.5625,
+          "intervals": 25,
+          "retries": 2,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1
+        },
+        {
+          "chain": "C1",
+          "from": 0.5625,
+          "to": 0.625,
+          "intervals": 20,
+          "retries": 2,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.8
+        },
+        {
+          "chain": "C1",
+          "from": 0.625,
+          "to": 0.6875,
+          "intervals": 19,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.6
+        },
+        {
+          "chain": "C1",
+          "from": 0.6875,
+          "to": 0.75,
+          "intervals": 33,
+          "retries": 20,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 2
+        },
+        {
+          "chain": "C1",
+          "from": 0.75,
+          "to": 0.8125,
+          "intervals": 73,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 2.4
+        },
+        {
+          "chain": "C1",
+          "from": 0.8125,
+          "to": 0.875,
+          "intervals": 59,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 2.1
+        },
+        {
+          "chain": "C1",
+          "from": 0.875,
+          "to": 0.9375,
+          "intervals": 29,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1.1
+        },
+        {
+          "chain": "C1",
+          "from": 0.9375,
+          "to": 1,
+          "intervals": 29,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1
+        },
+        {
+          "chain": "C1",
+          "from": 1,
+          "to": 1.125,
+          "intervals": 37,
+          "retries": 5,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1.4
+        },
+        {
+          "chain": "C1",
+          "from": 1.125,
+          "to": 1.25,
+          "intervals": 23,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.8
+        },
+        {
+          "chain": "C1",
+          "from": 1.25,
+          "to": 1.375,
+          "intervals": 20,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.7
+        },
+        {
+          "chain": "C1",
+          "from": 1.375,
+          "to": 1.5,
+          "intervals": 27,
+          "retries": 10,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1.3
+        },
+        {
+          "chain": "C2",
+          "from": 1.5,
+          "to": 2.5,
+          "intervals": 25,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.8
+        },
+        {
+          "chain": "C2",
+          "from": 2.5,
+          "to": 5,
+          "intervals": 17,
+          "retries": 2,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.6
+        },
+        {
+          "chain": "C2",
+          "from": 5,
+          "to": 8.25,
+          "intervals": 12,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.7
+        },
+        {
+          "chain": "C2",
+          "from": 8.25,
+          "to": 11,
+          "intervals": 12,
+          "retries": 8,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.6
+        },
+        {
+          "chain": "C2",
+          "from": 11,
+          "to": 12.5,
+          "intervals": 167,
+          "retries": 33,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 6.7
+        },
+        {
+          "chain": "C2",
+          "from": 12.5,
+          "to": 16,
+          "intervals": 16,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.5
+        },
+        {
+          "chain": "C2",
+          "from": 16,
+          "to": 20,
+          "intervals": 76,
+          "retries": 59,
+          "status": "ok",
+          "changesOfCurve": [
+            "kappa = 19.845914 (determinant sign 1 -\u003E -1, norm 0.16966 -\u003E 0.16967)"
+          ],
+          "seconds": 4.4
+        },
+        {
+          "chain": "C2",
+          "from": 20,
+          "to": 24,
+          "intervals": 18,
+          "retries": 9,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.7
+        },
+        {
+          "chain": "C2",
+          "from": 24,
+          "to": 30,
+          "intervals": 117,
+          "retries": 27,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 4
+        },
+        {
+          "chain": "C2",
+          "from": 30,
+          "to": 45,
+          "intervals": 24,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.7
+        },
+        {
+          "chain": "C2",
+          "from": 45,
+          "to": 60,
+          "intervals": 27,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.8
+        },
+        {
+          "chain": "C2",
+          "from": 60,
+          "to": 76,
+          "intervals": 34,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.9
+        },
+        {
+          "chain": "X",
+          "from": 8.03125,
+          "to": 9,
+          "intervals": 29,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.9
+        },
+        {
+          "chain": "X",
+          "from": 9,
+          "to": 12,
+          "intervals": 23,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1
+        },
+        {
+          "chain": "X",
+          "from": 12,
+          "to": 20,
+          "intervals": 22,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.7
+        },
+        {
+          "chain": "X",
+          "from": 20,
+          "to": 40,
+          "intervals": 27,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.8
+        },
+        {
+          "chain": "X",
+          "from": 40,
+          "to": 76,
+          "intervals": 24,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.6
+        },
+        {
+          "chain": "Y",
+          "from": 7.646484375,
+          "to": 7.6474609375,
+          "intervals": 5,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.2
+        },
+        {
+          "chain": "Y",
+          "from": 7.6474609375,
+          "to": 7.6484375,
+          "intervals": 4,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.1
+        },
+        {
+          "chain": "Y",
+          "from": 7.6484375,
+          "to": 7.65234375,
+          "intervals": 11,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.4
+        },
+        {
+          "chain": "Y",
+          "from": 7.65234375,
+          "to": 7.65625,
+          "intervals": 13,
+          "retries": 4,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.5
+        },
+        {
+          "chain": "Y",
+          "from": 7.65625,
+          "to": 7.6640625,
+          "intervals": 13,
+          "retries": 0,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.4
+        },
+        {
+          "chain": "Y",
+          "from": 7.6640625,
+          "to": 7.671875,
+          "intervals": 11,
+          "retries": 3,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.5
+        },
+        {
+          "chain": "Y",
+          "from": 7.671875,
+          "to": 7.6875,
+          "intervals": 61,
+          "retries": 27,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 3
+        },
+        {
+          "chain": "Y",
+          "from": 7.6875,
+          "to": 7.75,
+          "intervals": 30,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1
+        },
+        {
+          "chain": "Y",
+          "from": 7.75,
+          "to": 8,
+          "intervals": 18,
+          "retries": 1,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 0.6
+        },
+        {
+          "chain": "Y",
+          "from": 8,
+          "to": 9.25,
+          "intervals": 51,
+          "retries": 5,
+          "status": "ok",
+          "changesOfCurve": [],
+          "seconds": 1.8
+        }
+      ]
+    },
+    "structureOfCertifiedSolutions": [
+      {
+        "solution": "perturbative curve X, kappa = 20",
+        "kappa": "20",
+        "certifiedRadiusWeighted": "2.424E-022",
+        "coordinateNormOfT": 0.2135583790199205,
+        "jacobianInvertible": true,
+        "stabiliserDimension": 6,
+        "curvatureSpanRankAtCentre": 91
+      },
+      {
+        "solution": "curve Y, kappa = 8 (the exploration\u0027s \u0027perturbative branch, kappa = 8\u0027)",
+        "kappa": "8",
+        "certifiedRadiusWeighted": "2.729E-022",
+        "coordinateNormOfT": 0.6384920970104124,
+        "jacobianInvertible": true,
+        "stabiliserDimension": 6,
+        "curvatureSpanRankAtCentre": 91
+      },
+      {
+        "solution": "second branch C2, kappa = 5",
+        "kappa": "5",
+        "certifiedRadiusWeighted": "2.480E-022",
+        "coordinateNormOfT": 0.06954196797178246,
+        "jacobianInvertible": true,
+        "stabiliserDimension": 6,
+        "curvatureSpanRankAtCentre": 91
+      },
+      {
+        "solution": "second branch C2, kappa = 20",
+        "kappa": "20",
+        "certifiedRadiusWeighted": "2.571E-022",
+        "coordinateNormOfT": 0.17040128948180885,
+        "jacobianInvertible": true,
+        "stabiliserDimension": 6,
+        "curvatureSpanRankAtCentre": 91
+      },
+      {
+        "solution": "low curve C1, kappa = 0",
+        "kappa": "0",
+        "certifiedRadiusWeighted": "3.036E-022",
+        "coordinateNormOfT": 0.8567240386928844,
+        "jacobianRankAtKappaZero": 211,
+        "gaugeSpanDimensionAtCentre": 31,
+        "stabiliserDimension": 6,
+        "curvatureSpanRankAtCentre": 91
+      },
+      {
+        "solution": "second solution in W at kappa = 0 (starting guess from the exploration\u0027s multi-start)",
+        "kappa": "0",
+        "certifiedRadiusWeighted": "4.058E-022",
+        "coordinateNormOfT": 0.14368721667570294,
+        "jacobianRankAtKappaZero": 211,
+        "gaugeSpanDimensionAtCentre": 31,
+        "stabiliserDimension": 6,
+        "curvatureSpanRankAtCentre": 91
+      }
+    ],
+    "invariants": {
+      "total": 216,
+      "byCliffordDegree": [
+        1,
+        3,
+        3,
+        7,
+        20,
+        31,
+        30,
+        26,
+        30,
+        31,
+        20,
+        7,
+        3,
+        3,
+        1
+      ],
+      "kPart": 122,
+      "pPart": 94,
+      "sectorDimensions": [
+        59,
+        63,
+        49,
+        45
+      ],
+      "dimW": 55,
+      "wCoordinates": [
+        0,
+        1,
+        2,
+        11,
+        14,
+        17,
+        20,
+        21,
+        34,
+        44,
+        46,
+        48,
+        49,
+        63,
+        66,
+        69,
+        72,
+        80,
+        81,
+        86,
+        88,
+        90,
+        92,
+        104,
+        105,
+        108,
+        109,
+        110,
+        114,
+        115,
+        116,
+        120,
+        121,
+        122,
+        150,
+        151,
+        152,
+        156,
+        157,
+        160,
+        161,
+        164,
+        174,
+        176,
+        178,
+        185,
+        188,
+        189,
+        194,
+        196,
+        198,
+        202,
+        204,
+        206,
+        211
+      ],
+      "wDegrees": [
+        1,
+        2,
+        2,
+        5,
+        5,
+        6,
+        6,
+        6,
+        9,
+        5,
+        6,
+        6,
+        6,
+        9,
+        9,
+        10,
+        10,
+        1,
+        2,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        9,
+        9,
+        10,
+        1,
+        5,
+        6,
+        5,
+        5,
+        6,
+        9,
+        9,
+        10,
+        9
+      ]
+    },
+    "constantTermLambdaOneHalf": {
+      "horizontalAndTraceLegs": "-21/4",
+      "tracelessFibreLegs": "-15/4",
+      "ricciOverG": "\u002B1/4 and -5/4",
+      "scalarCurvature": "-10"
+    },
+    "verdict": {
+      "correctionOfEarlierShorthand": "This CORRECTS the earlier shorthand \u0027the signature the draft adopts has no symmetric solution\u0027. What is true: in the adopted sector (lambda \u003E 1/4) the tautological metric has no MAXIMALLY symmetric solution (no Einstein point; phase665). Aff(4)-invariant solutions of the displacement equation DO exist there, for every real kappa (certified here at lambda = 1/2).",
+      "existence": "lambda = 1/2, L = n_E = 1: for every real kappa there is a real Aff(4)-invariant T in the 55-dimensional stable subspace W with Upsilon(T) = 0: unique root in an explicit box for |kappa| \u003E= 603/8; certified intervals of this phase (low curve C1 on [0, 3/2], second branch C2 on [3/2, 33/4], perturbative curve X on [8.03125, 76]) cover [0, 603/8]; kappa -\u003E -kappa by the grade involution",
+      "perturbativeBranch": "the perturbative root is ONE certified continuous curve of regular solutions from the box down to kappa = 8.03125; in floating point it turns back at kappa ~ 8.0252. It does NOT continue to 7.6484 as a function of kappa: the exploration\u0027s intervals below about 8.03 lie on a different curve Y (certified distinct from X on [8.03125, 9.25])",
+      "structure": "at the solutions examined: isolated for kappa != 0 (216 x 216 Jacobian invertible at four certified solutions); stabiliser in so(7,7) exactly so(1,3) (only the Lorentz stabiliser; 91 at the Einstein point lambda = 1/5); not flat (proved for every solution with kappa != 0; certified at two kappa = 0 solutions); at kappa = 0 inside W the corank is exactly 5 and the kernel is not made of the directions [A, eps]",
+      "notKnown": [
+        "the complete solution set (numerical search in the exploration has a low hit rate; nothing here bounds the number of solutions)",
+        "solutions outside W for kappa != 0: neither found nor excluded",
+        "what propagates on these solutions: no fluctuation analysis of any kind was done",
+        "existence for small kappa at lambda = 1/3 and 1 (not ported)",
+        "anything at general lambda \u003E 1/4 (three values only)"
+      ],
+      "memberDependence": "whether zero displacement is a solution depends on the operator member: T = 0 solves the commutator-type member E3C for every kappa (E3C vanishes on every Riemann-type curvature); it does not solve E3A; the chirally projected members (1 \u002B- Omega^) E3A have the exact solution T = -(n_E/kappa) O(F_B) for every kappa != 0",
+      "scope": "only the displacement equation (the T-equation) is solved, with the metric of Y FIXED; the metric equation is not considered; a solution of this one equation is not a ground state in any dynamical sense",
+      "floatOnly": [
+        "the turning points of the curves X and Y (E6)",
+        "the majorant threshold quoted in E1",
+        "the determinant signs quoted for the chains (labels; no verdict rests on them: the distinctness of X and Y is certified by disjoint balls)"
+      ],
+      "notPorted": [
+        "multi-start searches (W, (k,P-even), full system) and their solution counts",
+        "floating-point spectra of the Jacobian, block singular values, inertia of P.J",
+        "the on-shell value of the action density",
+        "solutions outside W at kappa = 0 (corank 4) and the large-norm solution with corank 6",
+        "the \u0027stabiliser of A = B \u002B T\u0027 variant (B is not a tensor); the stabiliser of T is ported",
+        "the Noether-type test at random T (s17)",
+        "pointwise certificates at lambda = 1/3 and 1",
+        "Brouwer boxes and searches for the chirally projected members (superseded by the exact solution)",
+        "the further folds 2-6 of the exploration\u0027s arclength run"
+      ],
+      "explorationFailedFirstRun": "the exploration\u0027s first run used a helper for the symmetric bilinear form that halved the diagonal terms Q_k,ii; its reduced 55-variable system was not the restriction of the true system; detected by a residual check against the 216-variable system (residual of order one); everything computed from it was discarded and redone. Kept on record (exploration_scripts/failed_run1/README.txt)",
+      "explorationFailedPredictions": [
+        "P6: dim W guessed 6..40; it is 55",
+        "P8: flat invariant connections at kappa = 0 were guessed; none of the kappa = 0 solutions examined is flat, and the solutions examined inside W are isolated up to the central shift rather than forming the guessed positive-dimensional families under conjugation",
+        "P7: the 50/50 guess on the persistence of the perturbative branch: as a function of kappa it stops at a turning point (float: ~ 8.0252 here; the exploration said 7.6471)",
+        "P9\u0027s remark \u0027to be checked\u0027 on the degree-1 and degree-5 parts: settled here by the spanning-set computation"
+      ],
+      "ownFailedPredictions": [
+        "P-E: I expected the perturbative branch to be certified from about 7.65 upward: it is one curve only from about 8.03",
+        "P-E: I expected to reproduce the fold 7.6471 to three or four digits: the float turning points are ~ 8.0252 (perturbative curve) and ~ 7.6459 (curve Y)",
+        "P-E: I guessed the junction check would need a few bridging intervals: on X, Y and C1 every junction is shown directly; on C2 it FAILS at genuine changes of curve",
+        "P-H: I expected no disagreement with the exploration"
+      ],
+      "disagreementsWithTheExploration": [
+        "E(ii) of the exploration is WRONG as stated: its 296 \u0027perturbative branch\u0027 intervals from 7.6484 to 78 are not one branch. The perturbative root is a continuous certified curve only down to about 8.03 (first turning point ~ 8.0252, float); the intervals below lie on another curve Y, certified different from the perturbative curve at kappa = 8.03125, 8.5 and 9. The exploration compared its chain with the box near kappa = 76 only and never compared consecutive certificates. Existence is not affected",
+        "the \u0027fold near kappa_c = 7.6471\u0027 (float) is not a turning point of the perturbative curve (~ 8.0252) nor of the curve Y (~ 7.6459; Y is certified to exist at 7.646484 \u003C 7.6471)",
+        "consequently the exploration\u0027s \u0027perturbative branch, kappa = 8\u0027 solution (isolation, stabiliser, curvature) is a solution on Y, not on the perturbative curve; the statements about it hold for that solution",
+        "the exploration\u0027s \u0027second branch\u0027 C2 is not one curve either: my chain changes curve at recorded places (determinant sign changes; junctions not shown), see E4. Its coverage statement (iii) is unaffected and is reproduced",
+        "no disagreement in any other ported number"
+      ]
+    }
+  },
+  "scope": "OUR analysis of one algebraic equation (the displacement equation) on the invariant ansatz over a fixed homogeneous background; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}

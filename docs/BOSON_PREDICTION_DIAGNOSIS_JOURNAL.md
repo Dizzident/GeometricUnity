@@ -30714,3 +30714,25 @@ agrees with the quotes in Phase665 and adds that the draft calls its
 trace-sign choice anthropic and states that fluctuations of the total-space
 metric are not in play. The Clifford sign convention that decides the health
 statements of Phases 666, 667 and 670 is not settled by the text.
+
+### Adopted signature: Phase671 (2026-12-11)
+
+CORRECTION of the standing statements in the entries from Phase665 on. They
+said the signature the draft adopts has no symmetric solution. It has no
+maximally symmetric one. The part of the review's first experiment that had
+not been run, homogeneous solutions in the adopted signature, shows that
+affine-invariant solutions of the displacement equation exist there for every
+value of the constant; this is certified by exact interval arguments made in
+the recorded study. They have only Lorentz symmetry, are isolated at the
+tested points, are never flat, and are many: the set is not classified.
+
+Second point: the source term that displaces the solution vanishes
+identically for the commutator-type contraction, so zero displacement solves
+that member, and the chirally projected members have an exact closed-form
+solution. "The literal connection forces a displaced solution" is a statement
+about one member of the operator family.
+
+Standing, restated. Adopted signature: solutions exist, with low symmetry and
+no principle selecting one; what propagates on them is unknown. Signature set
+aside: one maximally symmetric solution, on which no wave equation on the
+base appears in the sectors treated. No prediction.
