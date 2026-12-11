@@ -1,0 +1,31 @@
+{
+  "label": "FLOAT numbers printed by the exploration x675 (2026-12-11). Not recomputed by this program, not exact, enter no check and no verdict. No measured value is involved.",
+  "trueRootOfTheAnticommutatorTypeMember": {
+    "what": "small-displacement root of the anticommutator-type member obtained by floating-point Newton iteration (continuation from kappa = 100), then the operator on values with that root",
+    "kappa100": {
+      "degreeOneCoefficientsTimesFourKappa": [13.135868, 19.24511, 19.246512],
+      "frozenLegValues": [0.43989186, 0.43989887, 0.47044508],
+      "ratioMinOverMaxOfFrozenLegValues": 0.935055,
+      "smallestSingularValueOfTheExactPencilAtTheFrozenLegValues_formCplus": [0.09591, 0.095911, 0.097409],
+      "smallestSingularValueOfTheFrozenPencilAtTheFrozenLegValues_formCplus": [1.735e-06, 1e-08, 0.0],
+      "censusOfExponentsOnAllValues_formCplus": { "total": 1920, "oscillatory": 0, "real": 872, "complex": 1048 },
+      "censusOfExponentsOnAllValues_formCminus": { "total": 1920, "oscillatory": 0, "real": 944, "complex": 976 },
+      "censusOfExponentsOnAllValues_control": { "total": 1920, "oscillatory": 256, "real": 1504, "complex": 160 }
+    },
+    "reading": "in floating point the frozen pencil is singular at the frozen leg values while the exact pencil is not (smallest singular value about 0.09 to 0.1)"
+  },
+  "chiralMemberTurningValuesTimesFourKappaSquaredOver3789_blockOneHalf": {
+    "kappa1over4": [0.99665, 0.99776, 1.00217, 1.0033],
+    "kappa1": [0.98633, 0.99062, 1.00832, 1.01287],
+    "kappa4": [0.94236, 0.95314, 1.02967, 1.04433],
+    "kappa16": [],
+    "kappa100": []
+  },
+  "kreinTypeSignsOfOscillatoryExponents_control_float": { "blockOneHalf": "8 / 8", "blockThreeHalves": "16 / 16", "blockFiveHalves": "8 / 8" },
+  "leastSureItemsOfTheExploration": [
+    "the operator on values as the canonical diagonal block of an infinite-dimensional sector rests on a hand argument",
+    "the floating-point signs of the flux form on oscillatory exponents",
+    "the identification of the floating-point root with the certified chain of phase671",
+    "the adjoint convention in the nu-row for the true root"
+  ]
+}

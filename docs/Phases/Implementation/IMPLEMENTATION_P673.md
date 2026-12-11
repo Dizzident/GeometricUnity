@@ -98,3 +98,12 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Superseding addendum (2026-12-11, from Phase674)
+
+Phase674 redid the fermionic problem without freezing. No exact
+mass-shell-type structure exists on the literal background, and the shell
+ratio 33 : 35 recorded here appears in no exact quantity: the frozen shells
+are the principal part of the exact characteristic polynomial. The ratio is a
+number of the frozen approximation only. The existence of the link between
+the chiral halves is unaffected.

@@ -1,0 +1,61 @@
+phase674 PORT - expectations and fixed criteria, written 2026-12-11 BEFORE the C# program of this folder existed or ran.
+Written after reading the exploration x675 (its predictions, outcomes, failure log, scripts and printed outputs) and the
+STUDY texts of phases 667, 670, 671, 672, 673. No number here is compared with any measured value; nothing is a statement
+about nature. Everything is a statement about OUR reduction of one reading of one operator on one fixed background.
+
+METHOD FIXED NOW (differs from the exploration where stated)
+ M1 Same rational orthonormal frame and the same slot assignment of the gamma matrices as the exploration (a frame is a
+    convention; this one makes the boost of the side-S stabiliser diagonal). Everything else is recomputed.
+ M2 Operators on the 1920 values as sparse integer matrices over a denominator. Side S (ray along the third space axis):
+    weight spaces of the boost, highest-weight spaces U_j as EXACT rational kernels (modular elimination, rational
+    reconstruction, exact verification of kernel and of closure of every operator).
+ M3 Every block polynomial det(s A + K) is an exact integer polynomial: residues modulo primes below 2^31 through a
+    Hessenberg characteristic polynomial, Chinese remaindering under the row-sum bound prod_i (|A_i|_1 + |K_i|_1).
+ M4 Root counts by Sturm chains over the integers. Greatest divisors of two polynomials: modular image fixes the degree
+    from above, an explicit exact division fixes it from below.
+ M5 UPGRADES ATTEMPTED (the exploration had these modular, sampled or float):
+    (a) det(s A_nu + y B) on V as an exact polynomial identity on side S (blocks) and for all momenta through exact
+        covariance under all 91 generators; (b) the chiral closed form of phase673 as an exact polynomial identity in s on
+        three lines (y, t); (c) the plain-link shell coranks on side T EXACTLY, through the decomposition of the operator
+        into the connected components of its zero pattern (method of phase673); (d) invariant forms: all entry equations,
+        not a sample; invariance under all 91 generators, not 5; (e) Jordan structure on the cone exactly: (N^2 - 8)^2 = 0
+        and exact rank of N^2 - 8, N = A_nu^-1 B (no square root of 2 needed); (f) the degree bound in t^2 of the chiral
+        polynomials from the exact rank of the small chirality block of M_T on U_j (then interpolation is a proof);
+        (g) semisimplicity of the control exponent matrix exactly (the exploration did not test it at all);
+        (h) kappa-independent exponents as an explicit exact common factor dividing every computed X_j(.; t);
+        (i) exact windows for the turning values of the chiral member: Sturm counts in [0.9, 1.1] x 3789/(4 kappa^2).
+    Kept modular and labelled: side T against the side-S polynomials (needs a square root of -1), one full 1920-dimensional
+    determinant on side S against the product of block determinants.
+    NOT ported: every float computation (Krein signs, formal exponents at infinity, the true root of the anticommutator
+    member, float turning-value positions for j >= 3/2). The exploration's float numbers for the true root are carried as a
+    labelled side note in a small input file; they enter no check.
+
+EXPECTATIONS (confidence)
+ E1 (97%) frame Gram diag(+,-)x7; Ricci/g = 1/4 on the five, -5/4 on the nine, R = -10; first Bianchi; spin-curvature
+    contraction (21/4, 15/4) gamma_j.
+ E2 (95%) multiplicities nu: 8, 16, 8; zeta + nu: 104, 160, 112, 40, 8; all weights half-odd; closure of all operators.
+ E3 (95%) g^-1(nu,nu) = 1/8 on both rays; block principal polynomials lead_j (s^2 - 8 y^2)^(m_j/2); product of the
+    leading coefficients with powers (2j+1) equal to 144^64 / 8^960.
+ E4 (90%) forms: none with G sigma symmetric, a 4-dimensional family with G sigma antisymmetric, shift (4, -2) on both rays.
+ E5 (90%) cone: rank of N^2 - 8 equal to 8, 16, 8, 0, 0 on the five blocks (4, 8, 4 blocks of size two per sign).
+ E6 (90%) control: even; rational z~ = 1/4, 9/4, 25/4, 49/4, 41/4 with multiplicities in {4, 8, 16}; counts of distinct z~
+    (negative / positive / non-real): 2/7/0, 4/10/2, 2/5/2, 0/2/0, 0/1/0; turning values 1/32 in every block and 9/32 for
+    j = 3/2; flux inertia (52,52), (80,80), (56,56), (20,20), (4,4) for the two nondegenerate forms.
+    (60%) the control exponent matrix is semisimple in every block. If it is NOT, that is reported as a disagreement with
+    the exploration's summary and asserted as found.
+    (70%) the irreducibility certificates by degree patterns succeed; the degree-12 cofactor of j = 3/2 splits into two
+    sextics found from three primes. If the search fails the check records "no factor of degree <= 5" instead.
+ E7 (85%) chiral: even in t, degree in t^2 exactly 4, 8, 4 (0 for j = 7/2, 9/2); leading coefficients C(r,k) 131616^k;
+    48, 48, 56 kappa-independent exponents; no exponent scaling like 1/kappa; not semisimple at kappa = 1/4 and 1 for
+    j = 1/2 .. 7/2; j = 1/2 turning polynomial: 4 positive real roots at kappa = 1/4, 1, 4 (all inside the window of M5 i),
+    none at 16 and 100.
+ E8 (85%) plain link at kappa = 100 and 603/8, both eps_C: no real root of the j = 1/2 turning polynomial; the turning and
+    exponent polynomials of all blocks do not vanish at the frozen shell values.
+ E9 (80%) plain-link coranks at the frozen shells on side T: 192 and 512 for eps_C = +1. For eps_C = -1: not asserted.
+ E10 Run time below six minutes on four threads, peak memory below 4 GB. (60%)
+
+CRITERIA (adopted from the exploration, unchanged): C1 finite singular point; C3 discrete level; verdict rule: a
+mass-shell-type structure = C1 or C3 on an open set of kappa. F4 turning value = real xi != 0 with X_j(s~ = 0; xi) = 0, a
+normalisation-dependent property of the diagonal block, not a shell. F5 exact survival of a frozen number = it appears in
+a finite singular point, an exponent, or an exact factor; appearing only in the top-weight part does not count.
+A check that fails stays failed in the output; a criterion changed after seeing a result is listed in STUDY.md.
