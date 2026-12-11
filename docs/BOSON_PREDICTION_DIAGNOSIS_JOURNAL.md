@@ -30786,3 +30786,22 @@ concerns fourteen-dimensional momentum with a five against nine split; and it
 rests on one reading of an equation the draft prints in two incompatible
 forms. It is the first number in this investigation that comes from the
 theory's stated ingredients with nothing added, and that is all it is.
+
+### Exact fermion reduction: Phase674 (2026-12-11)
+
+The frozen shell ratio of Phase673 was tested the only honest way, by not
+freezing. The background is exactly homogeneous, so the fermionic operator
+reduces exactly for modes with base momentum, as the bosonic one did. The
+result is the same as for the bosons: no finite singular point, the momentum
+drops out, no mass shell. The ratio 33 : 35 is in no exact quantity; the
+frozen shells are the leading part of the exact characteristic polynomial.
+For the chirally projected member a trace remains as turning values at small
+values of the constant; for the anticommutator-type member, where the ratio
+came from, there is nothing.
+
+So the one number that came out of the theory's stated ingredients was an
+artefact of an approximation. The mechanism the author describes, a
+curvature-set link between the chiral halves, exists on the literal
+background and does not give a shell there. For the fermions no finite closed
+sector exists at all, so nothing further can be said about health. No
+prediction.

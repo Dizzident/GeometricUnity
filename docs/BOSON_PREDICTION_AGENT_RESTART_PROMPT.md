@@ -86,7 +86,15 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 674. Phase673 done 2026-12-11, following a source
+NEXT FREE PHASE NUMBER: 675. Phase674 done 2026-12-11: the fermionic
+problem redone WITHOUT freezing. No exact mass-shell-type structure exists on
+the literal background; the base momentum drops out; the Phase673 shell ratio
+33 : 35 appears in no exact quantity and is a number of the frozen
+approximation only. The link between the chiral halves is real but produces
+no shell. No finite closed sector exists for the fermions, so no health
+verdict is possible. See the journal entry "Exact fermion reduction:
+Phase674".
+Phase673 done 2026-12-11, following a source
 audit of the author's other statements: the fibre parameter is fixed by the
 author (the value 1/2 of Phases 671-673). The zeroth-order link between the
 chiral halves, set by the Einstein tensor over the draft's constant, EXISTS

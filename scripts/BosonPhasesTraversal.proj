@@ -528,6 +528,7 @@
     <PhaseProject Include="../studies/phase671_adopted_signature_homogeneous_solution_audit_001/Phase671AdoptedSignatureHomogeneousSolutionAudit.csproj" />
     <PhaseProject Include="../studies/phase672_adopted_signature_fluctuation_audit_001/Phase672AdoptedSignatureFluctuationAudit.csproj" />
     <PhaseProject Include="../studies/phase673_fermion_chiral_link_and_frozen_shell_audit_001/Phase673FermionChiralLinkAndFrozenShellAudit.csproj" />
+    <PhaseProject Include="../studies/phase674_fermion_operator_exact_reduction_audit_001/Phase674FermionOperatorExactReductionAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

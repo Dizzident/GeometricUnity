@@ -1,0 +1,113 @@
+x675 PREDICTIONS AND FIXED CRITERIA - written 2026-12-11 BEFORE any script of this directory existed or ran.
+Hand reasoning + reading of phase667/670/671/672/673 STUDY texts and the x668/x672/x673/x674/chk674 scripts. No number here is
+compared with any measurement; nothing is a prediction about nature or a property of any particle. Labels used later:
+[proved] [computed] [sampled] [mod p] [float] [inferred] [unresolved].
+
+0. SETTING (fixed)
+ Y = Aff(4)/O(1,3), tautological metric, lambda = 1/2, L = n_E = 1, signature (7,7). Base eta = (+,-,-,-), e_0 timelike.
+ Fermion values V_F = (m^* (x) S) (+) S = zeta (14*128) + nu (128) = 1920, S = real 128-dim module of Cl(7,7),
+ {gamma_a,gamma_b} = 2 eta_ab (Clifford sign +1; -1 only as a control if cheap).
+ Operator ("eq. 9.18 read literally", phase673 conventions, now WITH the connection):
+     E_j  = gamma_j^{ab} (nabla_a + T_a) zeta_b + (nabla_j + T_j) nu,     E_nu = nabla^a zeta_a - eps_C T^a zeta_a,
+ gamma_j^{ab} = gamma_j gamma^a gamma^b for j,a,b distinct in an orthonormal frame. nabla = X^L + rho(Lambda(X)) on equivariant
+ functions Aff(4) -> V_F, Lambda the Nomizu map of the Levi-Civita connection; rho = spin representation on the spinor index
+ and the (dual) vector representation on the form index.
+ WHICH CONNECTION ON THE FORM INDEX (fixed now): in E_j the derivative enters only through the part antisymmetric in (a,b)
+ (gamma_j^{ab} is totally antisymmetric), i.e. the exterior covariant derivative d_B zeta: any torsion-free connection on the
+ form index gives the same operator; in E_nu the derivative is the divergence (the adjoint of d_B on zero-forms), which needs
+ the Levi-Civita connection on the form index. So: Levi-Civita on the form index throughout, and this is forced, not a choice.
+ I work in ONE rational orthonormal frame of m (exists: the hyperbolic planes <2,-2> are rationally <1,-1>, and <2,6,12> is
+ rationally <1,1,1>), integer gamma matrices, so every operator is a rational 1920 x 1920 matrix. The frame is adapted to the
+ 5|9 split only (trace leg I and e_0..e_3 are frame vectors), which is all the backgrounds need.
+
+1. REDUCTION (hand; to be validated exactly)
+ Mode phi(A,b) = e^{ik.b} |det A|^sig Psi(kA), p = kA. Reduced operator at general p:
+     L Psi = i sigma(p) Psi + sum_S sigma(theta^S) [ (pS).d/dp + sig tr S ] Psi + C Psi + M_T Psi,  C = sum_m sigma(theta^m) rho(Lambda(f_m)).
+ Coefficients depend on A only through p [proved by homogeneity]; k itself drops out (GL(4) is transitive on k != 0).
+ Ray p = om theta^r (r = 0: xi = +om^2 "side T", stabiliser so(3); r = 3: xi = -om^2 "side S", stabiliser so(1,2)).
+ Operator on values:  P(s,om) = s A_nu + sig A_I + i om B + C + C_K + M_T,   A_nu = sigma(nu), nu(S) = S^r_r, A_I = sigma(tr),
+ B = sigma(theta^r), C_K = - sum_{i != r} sigma(nu_i) rho(K_ir)/(K_ir)^r_i, nu_i(S) = S^r_i (from Psi(ph) = rho(h)^-1 Psi(p)).
+ Validations fixed now: (V1) Ricci = +1/4 on the five, -5/4 on the nine, R = -10; (V2) [s(A),gamma_d] = gamma_c A^c_d and
+ covariance of the symbol under so(7,7); (V3) spinor curvature identity gamma^b s(R(a,b)) proportional to Ric_a^c gamma_c;
+ (V4) equivariance replacement checked on the covector field Psi(p) = p; (V5) P(s,om) commutes with the stabiliser;
+ (V6) det of the principal part = 144^64 (P.P)^960 at P = s nu + y theta^r and, with T on and C, C_K, A_I dropped, phase673's
+ closed forms (chiral: 144^64 (P.P)^832 [(P.P)^2 + 4 m^2 W]^64; plain link: the 198^2/210^2 factors) at sample points.
+
+2. SECTOR STRUCTURE (hand, [proved] unless said)
+ (a) S restricted to the stabiliser has only half-integer spin: weights of m under a rotation are +-1 (x3), +-2 (x1), 0 (x6),
+     so the spinor weights (1/2)(+-1+-1+-1+-2) are half-odd. Predicted multiplicities: nu: m_1/2, m_3/2, m_5/2 = 8, 16, 8;
+     m = 3 D_0 + 2 D_1 + D_2;  zeta + nu:  m_j = 104, 160, 112, 40, 8 for j = 1/2 .. 9/2  (2*104+4*160+6*112+8*40+10*8 = 1920).
+ (b) There is NO little-group-scalar sector and NO finite-dimensional closed sector at all: a closed sector needs a
+     representation F of Stab(k) = GL(3) x| R^3 with Hom_stab-point(F, V_F) != 0; every finite-dimensional representation of
+     gl(3) restricts to so(3) with integer spins only (sl(3) irreducibles sit in tensor powers of the 3 and its dual; the
+     double cover of GL(3,R) has no finite-dimensional genuine representation). So, unlike the bosons (phase667: scalars;
+     phase670: Sym^2 W), the fermions have ONLY infinite-dimensional sectors. This is stronger than phase670's situation.
+ (c) What is computable exactly is therefore the "operator on values" (phase670's diagonal block), P(s,om) on the spin-j
+     multiplicity spaces U_j (dimension m_j), common to every sector containing spin j; a sector adds
+     - sum_a sigma(theta^a) (x) F(e_a) over the nine directions of gl(4) fixing p outside the point stabiliser; none of these
+     terms contains om d/dom. Statements about exponents of the diagonal block are NECESSARY-STRUCTURE statements, not spectra.
+ (d) The S-side and T-side diagonal blocks are related by a complexified Lorentz rotation: one polynomial X_j(s; xi) with
+     xi real of either sign. I compute on side S (boost weights are rational; frame chosen with the boost diagonal) and check
+     the T side modulo a prime with sqrt(-1).
+
+3. CRITERIA (K1-K5 and readings I1-I5, C1-C3 of x668/predictions_before_run.txt are adopted VERBATIM where applicable)
+ I1 pencil regular; I2 z~ = s~^2 real at sig~ = 0; I3 every exponent oscillatory in the unitary normalisation; I4 flux form
+ definite on each oscillatory eigenspace and sign(w*flux) constant in the sector; I5 semisimple. C1 finite singular point,
+ C2 confined solution, C3 discrete level.
+ NEW READINGS FIXED NOW, with reasons:
+ F1 (first order, fermionic) "invariant form": a real bilinear form G on V_F, invariant under so(7,7), with G sigma(theta)
+    all symmetric or all antisymmetric (the candidate family is 10-dimensional: C or C Omega on nu; eta^{ab}- and
+    gamma^a gamma^b-contractions on zeta; mixed gamma-trace terms). Flux form = G A_nu (times i if antisymmetric). If NO such G
+    exists, or G(M_T) has the wrong symmetry so that the pencil is not Hermitian in any shifted normalisation, I2-I4 are
+    NOT APPLICABLE for that background (phase670's reading B2) and only I1, I5, C1 and the exponent counts are reported.
+    Reason: the action has four independent fields, so self-adjointness is not automatic.
+ F2 "unitary normalisation": the real shifts s~ = s + al_nu/2, sig~ = sig + al_I/2 solving
+    wrong-symmetry part of G(C + C_K) = (al_nu/2) G A_nu + (al_I/2) G A_I exactly. If not solvable: not applicable.
+ F3 Standing fact (phases 660/661): every invariant fermion time form is indefinite in split signature. Consequence fixed
+    now: I4 can at best hold eigenspace by eigenspace; "healthy" is never declared for a fermionic block here; the strongest
+    possible positive statement is "no obstruction found in the diagonal block", and the diagonal block is not a sector (2c).
+    So the health item of the verdict is a list of necessary-structure facts, nothing more.
+ F4 "turning point" (not a singular point): a real xi != 0 with X_j(s~ = 0; xi) = 0. Reported as a property of the diagonal
+    block in the unitary normalisation; it is normalisation dependent and is NOT a mass shell (C1 is the shell criterion).
+ F5 "exact survival of a frozen number": the number appears in (i) a finite singular point, (ii) an exponent at xi -> 0,
+    (iii) a formal exponent at xi -> infinity (lambda or the power rho in e^{lambda om} om^rho), or (iv) an exact
+    factor of X_j. Appearing only in the top-weight part of X_j (weights: s, om, m = 1; connection = 0) is "survives only as
+    the principal part / small-kappa asymptotics" and is NOT counted as exact survival.
+ VERDICT RULE (a): mass-shell-type structure = C1 or C3 for an open set of kappa. A continuum on both sides = negative.
+
+4. PREDICTIONS
+ P1 [C1] g^-1(nu,nu) = 1/8 != 0 and (phase673) det sigma(P) = 144^64 (P.P)^960, so A_nu = sigma(nu) is INVERTIBLE on all of
+    V_F: N = 1920 exponents on values (N_j = m_j), NO algebraic part, no constraint and no gauge-type component in the reduced
+    system, index 0, for all three backgrounds and every kappa (T is of order zero). The system is an explicit ODE
+    om dPsi/dom = -A_nu^-1 (...) Psi with singular points only at xi = 0 (regular) and infinity (irregular): NO finite
+    singular point, in every sector including the infinite-dimensional ones (the extra terms carry no om-derivative), and at
+    PDE level: the hypersurfaces xi = const != 0 are non-characteristic because g^-1(d xi, d xi) = xi^2/2 != 0.
+    Confidence 95%. Hence C1 fails: no exact mass shell of the singular-point type. (Differs from the bosons: there N < dim.)
+ P2 [infinity] det(s A_nu + y B) = 144^64 (s^2/8 - xi)^960 with y^2 = xi: lambda = +-2 sqrt2 on side T (960 growing, 960
+    decaying), +-2 sqrt2 i on side S (oscillatory). Unchanged by T. 90%.
+ P3 [control, T = 0] an invariant form F1 exists (80%); unitary shift |al_nu| = 4-ish not predicted (lambda = 1/2 differs from
+    x668's 1/5). Exponents at xi -> 0: X_j(s~;0) even in s~ if G exists; mixed real / imaginary / complex z~ (I3 fails), 60%.
+    Turning points at |xi| = O(1) from curvature alone possible; no finite singular point.
+ P4 [chiral member] chi-grading (Omega on zeta, -Omega on nu): the connection part anticommutes, M_T commutes; M_T has rank
+    896 + 64 in the two chi-blocks, so X_j(s,xi;kappa) = sum_{k=0}^{r_j} m^{2k} X_{j,k}(s,xi), m = 1/(4 kappa), r_j <= (number of
+    nu_{-s} components in U_j) = m_j^nu/2 = 4, 8, 4 for j = 1/2, 3/2, 5/2: the single parameter is m^2 = n_E^2/(16 kappa^2 L),
+    even in kappa, not removable by rescaling (the product of the two link blocks is scale invariant). X_{j,0} = control.
+    deg_s X_{j,k} <= m_j - 2k: N unchanged. This is the exact analogue of "64 factors [(P.P)^2 + 4 m^2 W]": a determinant
+    det(1 - m^2 Q(s,xi)) of size m_j^nu/2 on top of the control. Not block triangular, not kappa + nilpotent. 85%.
+ P5 [fate of the chiral shell] No finite singular point, no exact factor. Frozen horizontal shell <-> turning points of the
+    diagonal block near xi = +3789/(4 kappa^2) (side T) for SMALL kappa only (relative error O(kappa^2)), r_j of them per
+    block j; at kappa >= ~10 no recognisable structure. 3789 and 4005 survive only in the principal part (F5: not exact).
+    70%. A candidate for an exact remnant at infinity: power exponents rho shifted by +-i 9 sqrt2/kappa (from
+    3*4005/2 - 3789*3/2... = 324 = 18^2 in the frozen quartic at large xi) for 64 of 1920; whether the connection spoils the
+    clean value: unknown (50%).
+ P6 [anticommutator member at kappa = 100 and 603/8] float T; frozen shell values squared (198/400)^2 ~ 0.245 are below the
+    curvature scale: no counterpart of 198 : 210 expected in exponents or turning points (90%). 33 : 35 survives only as the
+    principal-part ratio at leading order in 1/kappa.
+ P7 [health] flux form G A_nu neutral on V_F and on every U_j (F3). Both flux signs among oscillatory exponents (I4 fails
+    as a sector statement) 75%.
+ P8 [verdict expected] (a) no; (b) no exact survival; (c) frozen shells = principal part = small-kappa turning points of a
+    continuum problem; (d) no verdict possible; (e) unitary (infinite) sectors, connection problem, C3; (f) rigid: 1/8,
+    lambda^2 = 8, m_j, al_nu, exponent polynomials.
+
+5. Least sure before running: sign and normalisation of C_K; whether F1 exists; whether X_j is even in y (needed for the
+   one-polynomial statement 2d); cost of exact polynomials on the 160-dimensional block; the float frame match for (III).
