@@ -86,7 +86,13 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 670. Phase669 done 2026-12-11: the odd-extension
+NEXT FREE PHASE NUMBER: 671. Phase670 done 2026-12-11: the spin-two
+sector on the Phase665 background. The transverse-traceless degree-one mode
+is present and dynamical but obeys a fourteen-dimensional relation with no
+finite singular point: no wave equation on the base. This closes the gap
+left by Phase667. No prediction. Open: a consolidated write-up (not
+requested yet). See the journal entry "Spin-two sector: Phase670".
+Phase669 done 2026-12-11: the odd-extension
 reading of the fermion fields is refuted as a reading of the printed draft
 (the graded algebra exists; the text and the printed equations do not use
 it). All four experiments of the reviewer's stopping rule are now run

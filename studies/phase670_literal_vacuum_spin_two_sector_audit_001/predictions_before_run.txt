@@ -1,0 +1,98 @@
+PHASE670 PREDICTIONS, RECORDED BEFORE ANY C# CODE OF THIS PHASE EXISTED OR WAS RUN
+================================================================================
+Written 2026-12-11 after reading the exploration (label x671: its pre-run file,
+its scripts m1-m12 and its printed outputs and logs) and the phase667 study text
+and helper sources, and before writing any source file of this phase. I have
+therefore SEEN the exploration's numbers; what follows is what I expect my own
+exact re-derivation to give, and where I expect it to differ, fall short, or go
+further. Nothing here is compared with any measurement; nothing carries a unit.
+Status of every item: expectation only.
+
+The formulation A1-A5 and the readings B1-B5 are those of the exploration's
+pre-run file (kept verbatim as predictions_before_run_x671.txt). I do not change
+them. In particular B2 stands: NO health verdict for the non-unitary closed
+sector (criteria declared not applicable before the exploration ran).
+
+Plan fixed now (so that later deviations are visible):
+ * own class for the multiplicity spaces U_l (zero-weight slice of the compact
+   generator, Casimir eigenvalue -l(l+1)), own form builder; phase667's
+   geometry, sector container, modular algebra, exact-kernel code linked
+   read-only. The builder is to be controlled against phase667's own builder on
+   phase667's own invariant basis (entry by entry).
+ * own inertia certificate (same principle as phase667's: floating point only
+   proposes a congruence, the verdict is integer diagonal dominance), because
+   the blocks here are about 1400-dimensional and I expect phase667's routine
+   to be too slow; to be self-tested against phase667's routine.
+ * limits: 4 workers, 10 GB, about 6 minutes. I expect NOT to be able to repeat
+   the exploration's 29-step chains (116 certificate pairs) nor its bisections.
+
+P-A  Structure. The diagonal block (ray-gauge operator on values) maps U_2 into
+     U_2 (it commutes with the stabiliser), so "does not close" cannot be shown
+     on it; what can be shown exactly is (i) [S,S] has a non-zero so(3) part, so
+     no representation has the spatial symmetric directions acting by zero and
+     spin > 0; (ii) the traceless projection of the action on Sym^2(W) is not a
+     representation (I expect a non-zero defect for some pair of generators);
+     (iii) the coupling X_0 has a non-zero block from U_2 to U_0 in every
+     sector, and its images lie in U_0 resp. U_2. I expect all three.
+     COUNT: the statement "7 symmetric directions fixing p" does not match my
+     own count: 6 symmetric directions fix p (5 traceless spatial + the spatial
+     trace), plus the 3 mixed directions X_i = S_i3 +- K_i3 which are not
+     symmetric. I expect to report 6 + 3 and to say so.
+P-B  m_l = 3904, 9728, 11264, 9024, 5184, 2048, 512, 64 (character count; sum of
+     (2l+1) m_l = 229376); verified integer bases for l = 0, 1, 2 on side T and
+     l = 2 on side S agree with it; U_2 by sector 2784, 2856, 2848, 2776. l = 0
+     control through the new code path: 944/1036/1008/916 and N = 498/580/566/492.
+     Schur factor: sum over an orthogonal basis y_i of the traceless symmetric
+     tensors of G(M(y_i),M'(y_i))/|y_i|^2 equals (5/6) G(v,v') exactly (I will
+     test it on low Clifford degrees; expectation: holds).
+P-C  N = 1494/1556/1560/1500 as EXACT ranks on side T for eps = -1, and I expect
+     to make them exact for eps = +1 as well (same numbers) and on side S.
+     dim ker A_nu = 5154. Compressions of B, C_s, A_I to ker A_nu vanish.
+     Degree chain 1-2-5-6-9-10-13 in the k sectors and 0-3-4-7-8-11-12 or
+     3-..-12 in the p sectors; the single degree-14 vector of (k,P+) decoupled
+     from the first-order part. l = 1: N = 5308.
+P-D  Sym^2(W): dimensions 3728/3892/3856/3692; (1/3) X02 = -(5/6) X20^t and X22
+     antisymmetric, exactly; compression of X_0 to ker A_nu zero; N = N_0 + N_2 =
+     1992/2136/2126/1992 (my sum of the two tables; the exploration printed the
+     first two). Regularity of the pencil at one rational point modulo one prime
+     for all four sectors if a vectorised elimination fits; otherwise reported
+     as not done.
+P-E  v_TT: in (k,P+), index-3 even, degree one, H v = -48 v, G-norm 6 for
+     eps = -1 (and -6 for eps = +1), A_nu v != 0. Coefficients: on the
+     eigenvalue -56/3 of degree two <ss> = 2, <oo> = 4, <cc> = 245/26; on 224
+     <cc> = 144/13; nothing on 112/3; hence
+     xi - s~^2/2 = -eps rho (c+48)(c+56/3)/4 - 245/104 - (36/13)(c+56/3)/(c-224).
+     The ratio <ss>/<oo> = 1/2 equals g^-1(nu,nu).
+P-F  OWN EXPECTED STRENGTHENING (new argument, to be checked by the reviewer):
+     with F(x) = -s x K0(x) = (15/2)E - x s C_s - x^2 (sH + 48E) + 360 x^2 E and
+     the tangent-line bound 360 x^2 >= 360 (2 x x1 - x1^2), the function
+     R(x) = F(x) - 360 (x - x1)^2 E is concave, R(0) = (15/2 - 360 rho1) E > 0
+     iff rho1 < 1/48, R(x1) = F(x1). Hence ONE certificate of definiteness of K0
+     at one rho1 < 1/48 proves definiteness on all of (0, rho1]. I expect this
+     to replace the 29-step chains: one certificate pair per sector at
+     rho = 1/50. Beyond 1/48 the same bound with the tangent at the right end of
+     each step costs 360 (x_j - x_i)^2 at the left point only; I expect a few
+     steps per sector to reach the exploration's lower bracket ends, which would
+     turn its SAMPLED brackets into PROVED statements "definite on (0, lo], not
+     definite at hi". Expected signs -,+,-,+ ; expected inertia at rho = 1/10:
+     (11,2773), (2844,12), (5,2843), (2774,2); at rho = 1: (40,2744), (2808,48),
+     (5,2843), (2774,2); (p,P+) at 1/40: (1,2847).
+     If the margin near the thresholds is too small for few steps I will report
+     the brackets as end-point certificates only.
+     eps = +1: M = H - cG is block diagonal by Clifford degree and index-3
+     class, so the opposite-definite statement costs only small certificates;
+     expected to hold at rho = 1/400, 1/100, 1/64, 1/50.
+     Side S, eps = -1: K0 negative on the index-3-even class and positive on the
+     odd class in the P+ sectors (the exploration's table), opposite pattern or
+     same pattern in the P- sectors: NOT predicted; sampled at one or two rho.
+P-G  Not ported: every floating-point statement of the exploration (exponent
+     ranges of the Sym^2(W) sector, the invariant-subspace searches m11, m11b),
+     the cone statement m10, the end-block polynomials m9 (unless time allows).
+P-H  OWN POSSIBLE ADDITION, not promised: a direct test of the sign and
+     normalisation of the extra term on a polynomial test field with a
+     quadratic polarisation, through phase667's general operator. If not done,
+     the extra term stays "validated structurally only" as in the exploration.
+
+Least sure: the cost of 1400-dimensional exact certificates (decides how many
+samples fit); whether the pivoted factorisation proposal certifies the
+indefinite samples; the step sizes beyond 1/48; P-H.

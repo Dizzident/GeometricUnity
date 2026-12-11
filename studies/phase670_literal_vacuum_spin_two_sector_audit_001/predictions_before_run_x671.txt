@@ -1,0 +1,84 @@
+PREDICTIONS AND FIXED READINGS, RECORDED BEFORE ANY COMPUTATION (x671)   2026-12-10
+====================================================================================
+Written after reading x666/x667/x668 scripts+outputs and the phase665/666/667 study texts, before any script in this
+directory existed. Everything below is hand reasoning ("inferred") unless marked. No number is related to nature.
+Setting, operator, forms, frames, K1-K5 and readings I1-I5, C1-C3: exactly as fixed in x668/predictions_before_run.txt.
+
+A. FORMULATION OF "LITTLE-GROUP SPIN" (hand-derived; this is the resolution of the "non-unitary representation" remark)
+ A1 A mode with base momentum k is a function on the fibre GL(4)/O(eta); the symmetry that survives is Stab(k) =
+    {g : k g = k} = GL(3) x| R^3 acting on the left. It acts transitively on the level sets (xi, det) = const, with
+    isotropy the compact so(3) (side T). So the modes at fixed k decompose over representations pi of Stab(k), with
+    multiplicity space Hom_so(3)(pi, V), and the operator reduces to an ODE in xi on that space.
+ A2 Concretely Psi(A) = |det A|^sig M(kA) F(A)^-1 eps, eps a constant polarisation in a representation F of Stab(k),
+    M(p h) = rho(h)^-1 M(p) F(h); on the ray M(om theta^3) in Hom_so(3)(F, V). Left-invariant derivative along X:
+    (pX).dM/dp - M F(X). Result (ray gauge, S_i3 = -K_i3 + X_i with p X_i = 0):
+        P_F M = [A_nu om d/dom + sig A_I + i om B + C + C_K + x0(H - c)] M  -  sum_a sigma(theta^a) M F(e_a)
+    the sum over the 7 directions of Sym that fix p (five traceless spatial, the spatial trace, and X_i).
+    The bracket is the x668 ray-gauge operator acting on values; it commutes with so(3) and so acts on each
+    multiplicity space U_l = Hom_so(3)(D_l, V) ("DIAGONAL BLOCK D_l"). The extra term is NOT zero unless F is trivial:
+    [S,S] is in so(3), so no representation has all spatial S acting by zero while so(3) acts by D_l, l > 0.
+    => "the same ray-gauge form restricted to l = 2" is NOT a closed sector of the true operator. It is the
+       pi-independent diagonal part of every sector containing l = 2.
+ A3 The obstruction, precisely: (i) a finite-dimensional F with R^3 trivial is a representation of gl(3); none restricts
+    to so(3) as D_2 alone (sl(3) has no 5-dimensional representation). Smallest ones containing D_2:
+    Sym^2(W), W = ker k (contravariant transverse polarisations eps^{mu nu}, k_mu eps^{mu nu} = 0): D_0 + D_2, dim 6;
+    its dual Sym^2(W*) = Sym^2(R^4*)/(k . R^4*) (covariant h_{mu nu} modulo k_(mu xi_nu)): D_0 + D_2; sl(W): D_1 + D_2.
+    They are NON-UNITARY (spatial S act by real symmetric matrices). (ii) unitary pi containing D_2 are
+    infinite-dimensional and couple all l. So there is no finite closed unitary l = 2 problem at all.
+ A4 Real structure (replaces highest-weight vectors): D_2 is of real type; U_2 is identified with the REAL space
+    {v in V : rho(K_c) v = 0, Casimir v = 6 v}, K_c = K_01 (side T; K_12 on side S), v = M(z), z = diag(1,1,-2) the
+    K_c-fixed traceless tensor. An so(3)-commuting operator acts by v -> O v. The invariant form on Hom(D_2,V) is
+    (5/|z|^2) G(v,v') by Schur. On highest-weight vectors the BILINEAR G vanishes identically (weights add to 4); the
+    correct form pairs highest with lowest weight (= Hermitian form v^+ G v), and equals the real form on the zero-weight
+    slice up to a positive constant. That part of the "issue" is trivial; A2-A3 is the real one.
+ A5 F = Sym^2(W), M <-> (u = M(delta) in U_0, v = M(z) in U_2). Trace generator acts by the scalar 2/3:
+    extra term = -(2/3)(A_I - A_nu) - X_0,  X_0 M = sum_{a in S01,S02,S12,D0,D1} sigma(theta^a) M F_W(e_a).
+    With <M,M'> = G(u,u')/3 + (5/6) G(v,v'), X_0 is real ANTISYMMETRIC (to be verified exactly), so the exponent pencil
+    s~ A_nu + K0 - X_0 (s~ := s + 2 + 2/3, sig chosen so that the A_I coefficient vanishes) is real but NOT symmetric:
+    P_F(s~)^T = P_{F*}(-s~). Exponents of F are minus those of F*; within F they come in conjugate pairs only.
+
+B. READINGS (fixed now)
+ B1 Diagonal block D_2 on U_2 (and D_1, D_0): I1-I5, C1 are applied to it VERBATIM (same shifts al_nu = 4, al_I = -2,
+    same K0 = C_s + x0(H - c)), sector = (part k/p) x (spatial parity P = (-1)^b). Every statement is labelled
+    "diagonal block"; it is a necessary-structure statement, not the spectrum of a closed sector.
+ B2 Closed non-unitary sector F = Sym^2(W) on U_0 + U_2: I1 (regularity), C1 (finite singular point), N apply verbatim.
+    I2-I5 are NOT APPLICABLE as fixed (they presuppose a Hermitian pencil in a unitary normalisation, and no real shift
+    of s~ is canonical for a non-unitary F). Fixed replacement, for reporting only: in the normalisation of A5 I report
+    (float cross-check, not a verdict) how many exponents have |Re s~| < 1e-6 and the range of Re s~. NO "healthy"
+    verdict can be issued for a non-unitary sector; "healthy" would require a unitary sector, which is out of reach.
+ B3 Verdict rule (a) unchanged: particle-type interpretation only if C1 or C3 holds for an open set of rho.
+ B4 "Would-be spin-two mode" := v_TT = sum_{a,b<3} z_ab theta^a (x) Gamma^b (degree one, base-base, traceless,
+    transverse to p) in U_2. Decoupling analysis fixed as: eliminate Clifford degree 2 from the degree-1 equation at
+    leading order in 1/c (large |c|, i.e. rho -> 0), giving  -D_12 (x0 (H-c))_22^-1 D_21 + x0 (mu_1 - c) on degree 1,
+    D = first-order part. "Wave type in the base variables" means: the result contains om only through om^2 = xi and
+    NO fibre derivative om d/dom acting on the TT component. Otherwise: "14-dimensional, not four-dimensional".
+ B5 Samples: eps = -1: rho in {1/400, 1/100, 1/64, 1/55, 1/50, 1/40, 1/10, 1}; eps = +1: rho in {1/400, 1/100, 1/64,
+    1/50}. Theory I only. Reductions will be reported.
+
+C. PREDICTIONS
+ P1 m_0 = 3904 [recalled]; m_2 = 11264 (the hand estimate; 70%); m_1 about 10^4 (not derived). Sectors of U_2 about
+    2800 each. Multiplicity of D_2 in degree one: 15 (9 with P = +, of which 7 index-3-even and 2 odd; 6 with P = -).
+ P2 [proved in phase667 for all of V] eps = -1: G = (positive form) x P, so G is definite on each sector of U_2 on
+    side T, sign (-1)^b. Side S: indefinite.
+ P3 Compression of B (and of every sigma(theta)) to ker A_nu vanishes on ALL of V: the symbol has constant rank on
+    non-null covectors, so d/dt of sigma(nu + t theta) maps ker into range (first-order perturbation) [inferred; 90%].
+    Compression of C_s to ker A_nu vanishes on U_2 as on U_0 (75%). Hence index 1, NO finite singular point in D_2
+    and in F = Sym^2(W) (85%). C1 fails.
+ P4 N_2 = rank A_nu on U_2 about 0.54 x 11264 ~ 6000-6100; not derived.
+ P5 eps = -1: K0 is definite on every sector of U_2 for small rho (certain as rho -> 0). Threshold for l = 2: of the
+    same order (0.015-0.06); whether it lies below rho** = 0.0173267 (tightening): 50%. If it tightens, it is in
+    (k,0) again (the degree-1/2 end block).
+ P6 eps = +1, rho < 1/48: even/odd blocks of H - cG opposite-definite on U_2 (proved by phase667's argument, which is
+    for all of V); no oscillatory exponent in the diagonal block.
+ P7 v_TT lies in sector (k, b=0), index-3-even, pure hook (H = -48). Not closed: 1-2-5-6-9-10-13. Leading order in 1/c:
+    a SECOND-ORDER operator containing om d/dom (fibre derivative) as well as om^2: 14-dimensional Klein-Gordon type,
+    not a four-dimensional wave operator (85%). Frozen picture: on the hook-1 shell
+    u = -eps rho (c+48)(c+56/3)/4 (x 1/L), u > 0 for eps = -1 (all c > 312), u < 0 for eps = +1 with rho < 1/48;
+    u is the 14-dimensional norm of the total momentum, of which xi is only a part.
+ P8 F = Sym^2(W): pencil regular; N = N_0 + N_2 per sector; exponents generically have non-zero real parts in the
+    A5 normalisation (80%) - i.e. the polynomial fibre growth of a tensor polarisation, not an instability by itself.
+ P9 Verdict expected: (a) no dispersion relation, no finite singular point; (b) the would-be spin-two mode is part of
+    a continuum (fibre profile with turning point near the frozen shell value), not a pole; (c) diagonal-block health
+    as the scalar sector, threshold possibly tighter; no health verdict possible for the honest closed sectors.
+ Least sure: P5 (threshold), the C_s compression, feasibility of exact certificates at dimension ~1400-1500 per block
+ and of anything at dimension ~3800 (F-sector) beyond modular ranks.

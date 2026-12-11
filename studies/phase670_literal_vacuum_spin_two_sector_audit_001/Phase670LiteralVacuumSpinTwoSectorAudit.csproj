@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- memory discipline: the managed heap may not exceed 9 GiB; the collector is asked to favour a small footprint -->
+    <RuntimeHostConfigurationOption Include="System.GC.HeapHardLimit" Value="9663676416" />
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="6" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="exploration_scripts/**" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Exact.cs" Link="Linked/Exact.cs" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Hom.cs" Link="Linked/Hom.cs" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Cliff.cs" Link="Linked/Cliff.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Cl14.cs" Link="Linked/Cl14.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Curved.cs" Link="Linked/Curved.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/ExactLA.cs" Link="Linked/ExactLA.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/UPoly.cs" Link="Linked/UPoly.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Report.cs" Link="Linked/Report.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Geo.cs" Link="Linked/Geo.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/ModLA.cs" Link="Linked/ModLA.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Cert.cs" Link="Linked/Cert.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Inv.cs" Link="Linked/Inv.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Fields.cs" Link="Linked/Fields.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Checks.cs" Link="Linked/Checks.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Analysis.cs" Link="Linked/Analysis.cs" />
+  </ItemGroup>
+</Project>
