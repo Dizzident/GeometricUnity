@@ -1,0 +1,49 @@
+phase673 - expectations of the PORT, written on 2026-12-11 after reading the exploration (x674) and its independent
+verification, and BEFORE the C# program of this study existed or was run.  "Expectation" means: my guess of what my own
+program will print.  Nothing here is compared with any measurement, nothing is a statement about nature.
+
+METHOD FIXED NOW (differs from both sources)
+ M1. Gamma matrices: real signed permutations, seven "slots", each slot carrying one generator of square +1 and one of
+     square -1.  For a momentum whose support uses k slots, the axes are assigned to slots so that every unused slot carries
+     one unused axis of each sign.  Then the pi-rotations in those planes are DIAGONAL, and the operator is literally block
+     diagonal after a permutation of the index set: blocks = connected components of the zero pattern.  Expected: 64 blocks
+     of dimension 30 for a momentum on one axis of each sign, 128 blocks of 15 for the zeroth-order operator alone.
+ M2. Determinant of the 1920-dimensional operator = product of block determinants; each block determinant EXACT (residues
+     modulo 31-bit primes, Chinese remaindering under the Hadamard bound of that block).
+ M3. Polynomial identities: on the family x*e_p + y*e_q (p among the five legs, q among the nine) each block determinant is
+     a polynomial of total degree <= 30 in (x, y); it is recovered exactly from its values on the 496 integer nodes
+     i + j <= 30.  Passage to ALL momenta: exact commutation of the operator with the generators of so(1,4) + so(6,3)
+     (so(7,7) for the symbol) on the 1920-dimensional space, then the first fundamental theorem of invariant theory.
+ M4. Momenta with larger support directly (blocks of 60, 120, 240, possibly 480), exact, as a test of M3.
+
+EXPECTATIONS
+ E1 (A) Ricci/g = 1/4 (five legs), -5/4 (nine legs), R = -10, G = 21/4, 15/4; E3A(F_B)_j = -G_j Gamma_j: reproduced (95%).
+        |nabla Ric|^2 = 81/8 at fibre parameter 1/2 and 0 at 1/5: reproduced (90%; the contraction convention could differ).
+        With the opposite Clifford sign I expect E3A(F_B)_j = +G_j Gamma_j (70%).
+ E2 (B) one-way chiral link, rank 64 per leg, all products zero: reproduced (99%, it is a one-line identity).
+ E3 (C) det sigma = c (P.P)^960 for all P: reproduced, and PROVED through M3 (90%).  The halves {zeta_+, nu_-},
+        {zeta_-, nu_+}: reproduced (95%).
+ E4 (D) chiral member: the product of the 64 block polynomials equals c (P.P)^832 [(P.P)^2 + 4 m^2 W]^64 with the
+        coefficients 3789, 4005: reproduced (90%).  I do NOT know whether every single block carries one quartic factor
+        or whether the factors are distributed unevenly over the blocks by chirality (50/50).
+        Sub-block variants: as the verifier's table (85%).
+ E5 (E) plain link: shells 198^2 and 210^2 with 384 + 896 roots at generic mixed momentum and 1408 on the two special
+        loci: reproduced (85%).  The horizontal quartic z^4 - 83970 z^3 + ...: reproduced digit for digit (85%).
+        I expect the extra multiplicity on the special loci to appear as: cofactor(a, 0) divisible by (210^2 - a) and
+        cofactor(0, b) divisible by (198^2 - b).  Whether the cofactor meets a shell on any OTHER real locus I do not know;
+        the verifier says no (I give that 75%).
+        "A quarter of the roots complex or of opposite sign": the exploration's own count is 256 of 1920 (two of the four
+        roots of the quartic), which is 2/15, not a quarter; the cofactor as a whole is 512 of 1920 (4/15).  I expect to
+        have to record this as a wording correction (70%).
+ E6 (E) invariance table and degenerate-coefficient table: as the verifier's (85%); closed form of the shell ratio in the
+        fibre parameter: reproduced at the four values (95%).
+ E7 (F) endomorphism spectrum x^1024 (x-396)^256 (x-420)^512 (x^2+4944x-2168640)^64: reproduced exactly (90%); equal to
+        the spectrum of the zeta-zeta block alone padded with zeros (80%).
+ E8 Upgrades: everything the two sources had modulo primes becomes exact here except full-support momenta (all fourteen
+        components non-zero), which stay modular and are labelled.
+ E9 Disagreements in numbers with either source: none expected (80%); wording corrections: E5 above.
+
+WHAT WOULD COUNT AS A FAILURE OF THE PORT
+ any block decomposition that does not add up to 1920; any polynomial identity that holds on the canonical family but
+ fails at a momentum of larger support (that would falsify the invariance argument M3); any exact number differing from
+ the sources without an identified reason.

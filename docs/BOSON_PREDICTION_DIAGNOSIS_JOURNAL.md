@@ -30760,3 +30760,29 @@ Standing for the literal setup in the adopted signature, by operator member:
 chirally projected, no dynamics; commutator type, wrong-sign content;
 anticommutator type, many low-symmetry solutions with fluctuations not
 analysed. No prediction.
+
+### Chiral link: Phase673 (2026-12-11)
+
+A source audit of the author's other statements in the repo fixed one open
+choice (the fibre metric has no free parameter; it is the value used in
+Phases 671 and 672), confirmed the intended fermion structure, recorded that
+the author concedes the unbounded-spectrum problem has no known cure, and
+found no operator selection and no numerical claim. It also pointed to a
+mechanism stated in words and never computed here: the two chiral halves are
+linked by a vacuum value set by curvature.
+
+Computed on the literal background, the link exists, with strength the
+Einstein tensor over the draft's constant. What it does depends on which of
+the draft's two printed forms of the fermionic equation is used: one gives
+frozen-symbol shells, the other none. For the anticommutator-type member at
+leading order there are two exact shells in the ratio 33 : 35, a closed-form
+function of the two Einstein eigenvalues, unchanged by the sign and
+normalisation conventions. This was re-derived independently before being
+recorded.
+
+It is not promoted, and it is not a statement about any particle. The
+approximation behind it is not controlled in the regime where it applies; it
+concerns fourteen-dimensional momentum with a five against nine split; and it
+rests on one reading of an equation the draft prints in two incompatible
+forms. It is the first number in this investigation that comes from the
+theory's stated ingredients with nothing added, and that is all it is.
