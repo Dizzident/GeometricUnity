@@ -86,7 +86,15 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 667. Phase666 done 2026-12-10: fluctuations around
+NEXT FREE PHASE NUMBER: 669. Phases 667-668 done 2026-12-10. Phase667: on
+the Phase665 solution, modes with base momentum have no four-dimensional
+dispersion relation or discrete level in the sectors treated (helicity-two
+sector not treated). Phase668: three structural results, and a CORRECTION -
+Phase655 used twice the transgression cubic coefficient (kappa/16 there
+should read kappa/8; structural conclusions unchanged). Remaining untested
+reviewer proposal: the odd-extension reading of the fermion fields. See the
+journal entry "Literal background: Phases 667-668".
+Phase666 done 2026-12-10: fluctuations around
 the Phase665 solution. Frozen fourteen-dimensional theory not healthy
 (indefinite residues on every non-singlet shell); one exactly solved
 homogeneous sector healthy for one Clifford sign convention below an explicit

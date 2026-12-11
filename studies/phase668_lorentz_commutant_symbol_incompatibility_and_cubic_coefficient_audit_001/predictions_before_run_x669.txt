@@ -1,0 +1,57 @@
+x669 predictions, written BEFORE any computation (after reading phase632/636/655/666 STUDY.md, the draft text, and
+the reviewer's OUTPUT files only; reviewer code not reused). Date 2026-12-10.
+
+PART 1 (claims under test: diagonal so(1,3) commutant on the 128 has dim 32, eight 2x2 blocks, decomposition
+2 x [(2,1/2)+(3/2,1)+(3/2,0)+(1,3/2)+(1,1/2)+(1/2,2)+(1/2,1)+(0,3/2)], invariants by Clifford degree
+0,1,4,5,6,8,9,10,13,14 with mult 1,1,4,7,3,3,7,4,1,1; no simple factor of rank > 1).
+ My expectations:
+ P1.1 [expect] so(1,3) acts on Sym^2 by h -> -(A^T h + h A); preserves tr(eta^-1 h eta^-1 k) and tr(eta^-1 h) separately,
+      hence G_lambda for every lambda. Spinor character depends only on the weights of the 14, so lambda-independent.
+ P1.2 [expect] decomposition and dim 32 are right (character: 2*prod over 6 nonzero weight pairs).
+ P1.3 [expect] real commutant = M_2(C)^4 (irreps come in complex-conjugate pairs (j1,j2)/(j2,j1), j1 != j2), real dim 32;
+      Lie algebra gl(2,C)^4, semisimple part sl(2,C)^4 (real dim 24), maximal compact semisimple su(2)^4.
+      So "no simple factor of rank > 1" TRUE, and stronger: only sl(2,C)-type factors.
+ P1.4 [expect] each Weyl half (64) contains each of the 8 irreps once (guess; could instead be 2+0 pattern).
+ P1.5 [expect] internal 32 = 2 x [(3/2,1/2)+(1/2,3/2)].
+ P1.6 [expect] on 14 (x) 128 and 14 (x) 16384 multiplicities are large (tens; hundreds+), so the Lorentz-commutant alone
+      allows gl(m) with m >= 3: the character count does NOT exclude su(3) on reducible field spaces.
+ P1.7 [expect] commutant of {diag Lorentz, Gamma(p) for all p in R^14} on the 128 = scalars (dim 1); for p in the tangent 4
+      only: dim 8 (= commutant of fibre so(1,3) on the 32) ~ M_2(C); invariance algebra of a Dirac bilinear smaller.
+ P1.8 [expect] abstract tangent-only Lorentz: commutant dim 2048 = 2 x 1024 (C (x) M(32,R) = M(32,C)), contains sl(32,C).
+ Likely verdict: CONFIRMED-WITH-CAVEATS (the "hence ... any vacuum with finitely many field components" is too strong as worded).
+
+PART 2 (claims: rank 122850 for pure E3A, E3C at non-null p; generic real mixture 212992 = elliptic mod gauge;
+90142-dim kernel covector dependent, covector-independent part 119; variational <=> (alpha+beta Omega)E3A; hence
+gauge-perp+variational => non-elliptic).
+ P2.1 [expect] ranks reproduce (122850 / 212992), in (7,7) and (8,6).
+ P2.2 [hand derivation, to be tested] write O = cL*L + cR*R + cL'*L' + cR'*R' (L/R = left/right multiplication by Gamma_jab,
+      primes with Omega Gamma_jab). On the four chirality blocks the Omega-partners only rescale, and block rescalings
+      show the rank depends only on w = (cR^2 - s cR'^2)/(cL^2 - s cL'^2), s = Omega^2, when all four chiral
+      coefficients cL -+ sqrt(s) cL', cR +- sqrt(s) cR' are nonzero. Pure family: rank depends on (cR/cL)^2 only.
+      Expect degenerate locus exactly w = 1 (plus chiral strata where a coefficient vanishes). In the real u(64,64)-type
+      family c=-alpha+i gamma, c' = -beta + i delta: locus Im(c^2 - s c'^2) = 0, i.e. alpha*gamma = s*beta*delta. I am
+      not sure there are no further exceptional w (e.g. w = -1, 0, infinity): to be computed exactly.
+ P2.3 [expect] adjoint: L^T = -R w.r.t. the pairing, so G-antisymmetric symbol (formally self-adjoint first-order
+      operator) <=> cL = cR, cL' = cR' <=> (alpha+beta Omega)E3A; G-symmetric symbol <=> E3C-type. Both have w = 1 =>
+      neither can be elliptic mod gauge. In the 16-dim span: expect dim 2 antisymmetric (phase632 says so), symmetric: unknown (guess 2).
+ P2.4 [expect] at null p: mixtures still have kernel = gauge? UNSURE. If mixtures lose rank at null p then no member is
+      elliptic in the strict (all nonzero real covectors) sense in indefinite signature; guess: mixtures keep 212992 at null p.
+ P2.5 [expect] (1-Omega)E3A: 106496 non-null, 86016 null in (7,7) (phase636 known answers; tests my Omega convention).
+ P2.6 [expect] restriction to k (degrees 1,2 mod 4): E3C does not preserve k, so only (alpha+beta Omega)E3A exists there;
+      never elliptic. On u(64,64)-type and on real Cl the generic mixture is elliptic; answer unchanged.
+ P2.7 [expect] common kernel over all covectors: 119.
+ Likely verdict: CONFIRMED (possibly with caveat about null covectors / what "elliptic" means in signature (7,7)).
+
+PART 3 (claim: phase655 used (1/3)[T,T] with [T,T] = 2 T^T, i.e. (2/3) T^T; the draft's eq 12.4 prints (1/3) T^T;
+kappa=0 solution K=-8x^2 is not the flat Cartan connection K=-4x^2).
+ P3.1 [already read] draft prints "1/3 [T,T]" in eq 9.4 (twice) and at the head of 12.4, and "1/3 T ^ T" in eq 12.4 proper.
+      Phase655 Bg.cs: V = (1/3) Phi(T;T,T) with graded bracket [T,T]_{mu nu} = 2[T_mu,T_nu]. So the reviewer's reading of
+      phase655 is right.
+ P3.2 [expect] transgression: int_0^1 <T, F_{B+sT}> ds = <T, F_B + (1/2) d_B T + (1/3) T^T> = <T, F_B + (1/2)d_B T + (1/6)[T,T]>.
+      Only coefficient whose T-variation gives O(F_{B+T}) (what eq 9.7 states) is (1/3) T^T.
+ P3.3 [expect] theta^theta = 2 Gamma2, [theta,theta] = 4 Gamma2, F_B = (K/2) Gamma2, flat at K = -4 x^2 (sign convention
+      dependent; factor 4 robust). Phase655 kappa=0: K = -8x^2. Reviewer arithmetic right.
+ P3.4 [expect] coefficient-dependence: V(T0)=0 lemma, y = s x, K = 0, health classification of chiral members: independent;
+      c and Einstein coefficient: c = kappa/(48 c3 (a+sb)), A = kappa/(48 c3): kappa/16 -> kappa/8. Generic-member coupled
+      pencils need rerun.
+ Likely verdict: factor-2 CONFIRMED relative to the only internally consistent reading; the draft's print is ambiguous.

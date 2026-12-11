@@ -1,0 +1,93 @@
+PHASE667 PREDICTIONS, RECORDED BEFORE ANY C# CODE OF THIS PHASE EXISTED OR WAS RUN
+================================================================================
+Written 2026-12-10 after reading the exploration (label x668: its pre-run file,
+its 22 scripts and its printed outputs and logs) and the phase665 / phase666
+study texts and helper sources, and before writing any source file of this
+phase. I have therefore SEEN the exploration's numbers; what follows is what I
+expect my own exact re-derivation to give, and where I expect it to differ or to
+fall short. Nothing here is compared with any measurement; nothing carries a
+unit. Status of every item: expectation only.
+
+The criteria K1-K5 and their readings I1-I5, C1-C3 are those of the
+exploration's pre-run file (kept verbatim as predictions_before_run_x668.txt).
+I do not change them.
+
+Plan fixed now (so that later deviations are visible):
+ * own geometry class for a general diagonal eta (not phase665's, which fixes
+   eta = (+,-,-,-)); it is cross-checked against phase666's adapted frame on
+   that eta. Ray axis 3; side T: eta = (-,-,-,+); side S: eta = (+,-,-,-).
+ * the Clifford tables of phase666 (linked read-only) on the integer Gram
+   (eta, 2 eta eta, 2, 6, 12, 5).
+ * exact inertia by an integer congruence certificate (floating eigenvectors
+   only propose the congruence; the verdict is integer diagonal dominance), on
+   the blocks of fixed index-3 parity, which I expect to decouple at zero
+   frequency.
+ * no floating-point statement enters any check.
+
+A  dim V^stab = 3904 on both sides, by Clifford degree
+   3,14,42,122,285,488,646,704,646,488,285,122,42,14,3 (character count and
+   explicit verified basis agree). d_B d_B = F_B holds on the four polynomial
+   test fields for both sides and both eps; the ray-gauge operator needs the
+   coefficient +1/2 in front of the isotropy term in the scaled frame (I derive
+   the coefficient from equivariance as minus the ratio of the matrix entries
+   S^3_a / K^3_a and expect the same value). OWN ADDITION: the ray operator must
+   map stabiliser-invariant vectors to stabiliser-invariant vectors; I expect
+   this to hold with the coefficient 1/2 and to fail without the isotropy term.
+   The 216-dimensional fully invariant subspace reproduces phase666's
+   characteristic polynomials (computed here by phase666's own linked code) for
+   both eps on both sides.
+B  Sector dimensions 944, 1036, 1008, 916. Degree chain of the first sector
+   1-2-5-6-9-10-13-14. Exactly two base-base components among the degree-one
+   invariants, both symmetric.
+C  N = 498, 580, 566, 492 (sum 2136), as EXACT ranks (modular lower bound plus
+   an exactly verified kernel of complementary dimension). Compressions of B
+   and of C_s to ker A_nu vanish exactly. All 16 pencils regular (full rank mod
+   a prime at a rational point is a proof). Cone statement: I expect to
+   reproduce it only as the exploration has it (mod two primes at a handful of
+   rational directions); I do not expect to be able to prove the polynomial
+   identity within the time limit.
+D  G = sign x positive Gram exactly; side T sign (-1)^b, side S sign
+   (-1)^(index-3 parity). The 43-dimensional end block and its determinant
+   reproduce; the degree-8 polynomial divides it and has one positive root.
+   EXPECTED STRENGTHENING: by splitting the first sector into the end block and
+   its G-orthogonal complement, and running the exploration's concavity chain
+   only on the complement (where I expect a wide margin, because the
+   exploration's inertia stays (1,943) up to rho = 1/30), I expect to prove that
+   the first sector is definite EXACTLY for 0 < rho < rho**, not only up to a
+   12-digit rational below it. I expect the same for the third sector with the
+   83-dimensional end block (threshold = root of the degree-14 factor).
+   EXPECTED SHORTFALL: for the second sector there is no small invariant block;
+   I expect only a bracket (definite on an interval ending near 0.05, not
+   definite at a simple rational just above 0.0528), i.e. the exploration's
+   12-digit endpoint 0.052797629412 will NOT be reproduced to that precision.
+   The interval statements rest on spec(H) >= -48 on V^stab, which I will check
+   directly (three-factor polynomial identity per Clifford degree with
+   phase666's table values).
+   Side-S splits 254/244, 290/290, 276/290, 246/246 as exact ranks per
+   index-3 class.
+E  Opposite-definite even and odd mass blocks at six sampled rho below 1/48;
+   the all-rho statement follows from D's sign identity and the spectral bound.
+   I expect to be able to write the "no solution decaying at both ends"
+   argument as a monotone quantity (even part minus odd part of the kinetic
+   form) and will state it as an argument, not a computation.
+F  40 non-zero components of the Lie derivative, all base-fibre, quadratic in
+   the momentum, traceless; the variation is a pure degree-one hook with
+   H = -48, and its image under the kinetic part is non-zero of degree two.
+G  Not ported: every floating-point item (exponent ranges, turning points,
+   profiles, the real pair at rho = 1/50, confinement), the unitary
+   determinant-momentum mu != 0, the second ("equation-first") operator, and
+   the 37/84/37-step chains to the exploration's 12-digit endpoints.
+
+Least sure before running: (1) whether the certificate has enough precision at
+the chain points (the integer matrices may exceed 62 bits when rho is not a
+simple rational; I will choose simple rationals); (2) the run time of the
+modular cone test (I may have to reduce the number of directions or primes and
+will say so); (3) signs: every sign I assert is relative to the stated Clifford
+convention and to x0 > 0; (4) whether the end block of the third sector is
+graded by the index-3 parity in the way I assume.
+
+Where I expect to DISAGREE with the exploration: nowhere in a number. I expect
+to correct or qualify: its pre-run guesses that failed (N total about 2090; the
+sign of the unitary shift; "class b = 0 larger"), and the scope of its interval
+statements (they need the spectral bound, which it recalled rather than
+checked in this frame).

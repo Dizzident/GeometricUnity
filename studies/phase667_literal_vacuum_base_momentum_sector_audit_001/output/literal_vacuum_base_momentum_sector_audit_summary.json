@@ -1,0 +1,601 @@
+{
+  "phaseId": "phase667-literal-vacuum-base-momentum-sector-audit",
+  "terminalStatus": "literal-vacuum-base-momentum-sector-audit-complete-no-four-dimensional-dispersion-relation",
+  "checksPassed": 32,
+  "checksTotal": 32,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-two-geometries-einstein-point",
+      "passed": true,
+      "detail": "own geometry class for a general diagonal eta, scaled integer frame (S, D halved, I times 5/4); ray axis 3; nu = d log omega (nu(S) = S^3_3), tr = d log|det A|. side T: eta (-1,-1,-1,1), Gram (-1,-1,-1,1,2,2,-2,2,-2,-2,2,6,12,5), signature (8,6), torsion-free and metric: True, Ric = (-5/4) g, Lambda(S) = 0 for the ten fibre directions: True, g^-1(nu,nu) = 1/2, g^-1(nu,tr) = 5/4, g^-1(tr,tr) = 5 | side S: eta (1,-1,-1,-1), Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,12,5), signature (8,6), torsion-free and metric: True, Ric = (-5/4) g, Lambda(S) = 0 for the ten fibre directions: True, g^-1(nu,nu) = 1/2, g^-1(nu,tr) = 5/4, g^-1(tr,tr) = 5. Since g^-1(nu,nu) = 1/2 \u003E 0 for both signs of xi and xi = eta^33 omega^2, |d xi|^2 = 2 xi^2: the level set xi = 0 is a null hypersurface of the fibre metric [inferred from the computed norm]."
+    },
+    {
+      "checkId": "A1b-geometry-equals-phase666-frame-on-its-eta",
+      "passed": true,
+      "detail": "on eta = (\u002B,-,-,-) with phase666\u0027s scaling the Gram (1,-1,-1,-1,-8,-8,-8,8,8,8,8,24,48,5), all 14 Nomizu maps, the 6 isotropy maps and all 196 curvature operators of this phase\u0027s geometry class coincide entry by entry with phase666\u0027s linked Curved.Geom (which wraps phase665\u0027s Hom): True"
+    },
+    {
+      "checkId": "A3-stabiliser-invariants-3904-both-sides",
+      "passed": true,
+      "detail": "character count (multiplicity of weight 0 minus weight 1 of the complexified so(3) in m* (x) Lambda^k m): (3,14,42,122,285,488,646,704,646,488,285,122,42,14,3), total 3904. side T: candidate subspace (indices 0,1,2 of equal parity) 57344 in 4096 blocks (largest 111); kernel of rho(K_01), rho(K_12) mod p: 3904; rationally reconstructed and verified exactly under K_01, K_02, K_12: 3904; failures 0; by Clifford degree (3,14,42,122,285,488,646,704,646,488,285,122,42,14,3); max |entry| 10; inside it the invariants of the whole isotropy algebra (kernel of rho(K_03), verified under all six generators): 216 (upper bound 216) | side S: candidate subspace (indices 0,1,2 of equal parity) 57344 in 4096 blocks (largest 111); kernel of rho(K_01), rho(K_12) mod p: 3904; rationally reconstructed and verified exactly under K_01, K_02, K_12: 3904; failures 0; by Clifford degree (3,14,42,122,285,488,646,704,646,488,285,122,42,14,3); max |entry| 10; inside it the invariants of the whole isotropy algebra (kernel of rho(K_03), verified under all six generators): 216 (upper bound 216). The explicit bases are verified vector by vector (lower bound); the character count is the exact dimension, so nothing is missing [proved]."
+    },
+    {
+      "checkId": "A2-background-controls",
+      "passed": true,
+      "detail": "in the scaled frame, both sides and both signs: N T0 = 624 T0, N\u0027 T0 = 624 T0, rho(K) T0 = 0 for the six isotropy generators, rho(Lambda(e_m)) T0 = 0 (T0 parallel): True"
+    },
+    {
+      "checkId": "A4-dB-squared-equals-curvature-on-momentum-dependent-fields",
+      "passed": true,
+      "detail": "modes exp(ik.b) Psi(kA): e_m -\u003E i p_m, S -\u003E (pS).d/dp, nabla_m = i p_m \u002B rho(Lambda_m), nabla_S = (pS).d/dp. Exact polynomial identity in p on the whole 229376-component space (sparse; the test fields have few hundred non-zero coefficients), for the four equivariant Clifford-valued test fields, both sides, both signs. T eps=-1: p-slash: equivariant True; d_B eps0 has 66 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (236 coefficients) | p-slash Gamma_I: equivariant True; d_B eps0 has 74 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (50 coefficients) | Gamma(p.p): equivariant True; d_B eps0 has 217 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (518 coefficients) | xi p-slash: equivariant True; d_B eps0 has 281 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (944 coefficients) || T eps=\u002B1: p-slash: equivariant True; d_B eps0 has 66 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (236 coefficients) | p-slash Gamma_I: equivariant True; d_B eps0 has 74 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (50 coefficients) | Gamma(p.p): equivariant True; d_B eps0 has 217 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (518 coefficients) | xi p-slash: equivariant True; d_B eps0 has 281 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (944 coefficients) || S eps=-1: p-slash: equivariant True; d_B eps0 has 66 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (236 coefficients) | p-slash Gamma_I: equivariant True; d_B eps0 has 74 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (50 coefficients) | Gamma(p.p): equivariant True; d_B eps0 has 217 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (518 coefficients) | xi p-slash: equivariant True; d_B eps0 has 281 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (944 coefficients) || S eps=\u002B1: p-slash: equivariant True; d_B eps0 has 66 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (236 coefficients) | p-slash Gamma_I: equivariant True; d_B eps0 has 74 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (50 coefficients) | Gamma(p.p): equivariant True; d_B eps0 has 217 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (518 coefficients) | xi p-slash: equivariant True; d_B eps0 has 281 coefficients; sigma.nabla(d_B eps0) = E3A(rho(R) eps0): True (944 coefficients)"
+    },
+    {
+      "checkId": "A5-ray-gauge-operator-and-isotropy-term",
+      "passed": true,
+      "detail": "on the ray p = omega theta^3 the transverse derivatives follow from equivariance, giving C_K = (1/2) sigma(theta^S03) rho(K03); (1/2) sigma(theta^S13) rho(K13); (1/2) sigma(theta^S23) rho(K23) (side T; side S: (1/2) sigma(theta^S03) rho(K03); (1/2) sigma(theta^S13) rho(K13); (1/2) sigma(theta^S23) rho(K23)); the general operator restricted to the ray equals A_nu omega d/domega \u002B i omega B \u002B C \u002B C_K on the ray function for all four test fields, both sides, both signs: True; it fails for the coefficient multiplied by -1, 0 or 2 in every case: True. Limitation: the test functions are images d_B eps0 of four fields only."
+    },
+    {
+      "checkId": "A6-own-additional-tests-of-the-ray-gauge-operator",
+      "passed": true,
+      "detail": "OWN checks, not in the exploration. (i) Four V-valued equivariant polynomial fields that are NOT of the form d_B eps0: the general operator sum_A sigma(theta^A) nabla_A restricted to the ray equals the ray-gauge operator with the derived isotropy term, both sides, both signs: True; in every case at least 3 of the four fields reject the coefficient times -1, 0 and 2. Side T, eps = -1: p (x) 1: equivariant True, 4 coefficients, general operator on the ray has 0 coefficients, ray-gauge operator reproduces it: True; with the coefficient times -1, 0, 2: False,False,False | p (x) p-slash: equivariant True, 16 coefficients, general operator on the ray has 30 coefficients, ray-gauge operator reproduces it: True; with the coefficient times -1, 0, 2: False,False,False | xi T0: equivariant True, 56 coefficients, general operator on the ray has 39 coefficients, ray-gauge operator reproduces it: True; with the coefficient times -1, 0, 2: True,True,True | N_p (x) p-slash: equivariant True, 76 coefficients, general operator on the ray has 52 coefficients, ray-gauge operator reproduces it: True; with the coefficient times -1, 0, 2: False,False,False. (ii) Recorded negative findings about two whole-sector conditions I expected to fix the coefficient: for every one of the 3904 invariant basis vectors the covector (C \u002B C_K) T_j is stabiliser-invariant, but so is C T_j alone (violations with / without C_K: T eps=-1: 0 / 0 ; T eps=\u002B1: 0 / 0 ; S eps=-1: 0 / 0 ; S eps=\u002B1: 0 / 0); and the antisymmetric part of C_K alone is itself a combination of A_nu and A_I (True), so the symmetry identity of check C7 holds for any multiple of C_K with a different shift. Neither condition discriminates; the coefficient rests on the derivation from equivariance and on the eight test fields."
+    },
+    {
+      "checkId": "B1-four-closed-sectors-944-1036-1008-916",
+      "passed": true,
+      "detail": "sectors = (Clifford part k: degrees 1,2 mod 4 / p: degrees 0,3 mod 4) x (class b = common parity of the indices 0,1,2); each contains both parities of the index 3. T eps=-1: dims (944,1036,1008,916); entries coupling different sectors 0; entries violating the Clifford-parity grading (G, N, N\u0027 even; A_nu, A_I, B, C, C_K odd) 0; entries violating the index-3 grading (only B flips it) 0; G, N, H symmetric and A_nu, A_I, B antisymmetric: True | T eps=\u002B1: dims (944,1036,1008,916); entries coupling different sectors 0; entries violating the Clifford-parity grading (G, N, N\u0027 even; A_nu, A_I, B, C, C_K odd) 0; entries violating the index-3 grading (only B flips it) 0; G, N, H symmetric and A_nu, A_I, B antisymmetric: True | S eps=-1: dims (944,1036,1008,916); entries coupling different sectors 0; entries violating the Clifford-parity grading (G, N, N\u0027 even; A_nu, A_I, B, C, C_K odd) 0; entries violating the index-3 grading (only B flips it) 0; G, N, H symmetric and A_nu, A_I, B antisymmetric: True | S eps=\u002B1: dims (944,1036,1008,916); entries coupling different sectors 0; entries violating the Clifford-parity grading (G, N, N\u0027 even; A_nu, A_I, B, C, C_K odd) 0; entries violating the index-3 grading (only B flips it) 0; G, N, H symmetric and A_nu, A_I, B antisymmetric: True"
+    },
+    {
+      "checkId": "B2-clifford-degree-one-is-not-closed",
+      "passed": true,
+      "detail": "degrees coupled by the first-order part (A_nu, A_I, B, C, C_K) in sector (k,0): 1-2 2-5 5-6 6-9 9-10 10-13, a single path; G, N, N\u0027 preserve the degree. Hence the degree-one space (which contains the components h_ab theta^a Gamma^b) is NOT closed; the smallest closed sum of degree components containing it is the chain 1-2-5-6-9-10-13 (dimension 941), on both sides and for both signs. DISAGREEMENT WITH THE EXPLORATION\u0027S STATED CHAIN: it lists 1-2-5-6-9-10-13-14, but no entry of the first-order part couples degree 13 to degree 14 (the top-degree element anticommutes with every odd element in even dimension, so E3A annihilates the degree-14 components): the 3 degree-14 invariants form a separate closed block on which the operator is purely algebraic, x0 (H - c). The sector (k,0) of dimension 944 is closed but is the sum of these two closed pieces; no number of the exploration depends on this. Other sectors: T eps=-1 (k,1): 2-5 5-6 6-9 9-10 | T eps=-1 (p,0): 0-3 3-4 4-7 7-8 8-11 11-12 | T eps=-1 (p,1): 3-4 4-7 7-8 8-11 11-12"
+    },
+    {
+      "checkId": "B3-only-two-scalar-parts-of-the-symmetric-degree-one-field",
+      "passed": true,
+      "detail": "the stabiliser-invariant sector contains 14 degree-one vectors, all in sector (k,0); exactly 2 of them have both the form index and the Clifford index on the base (marked * in the list of isotypic pieces (form piece x Clifford piece): 4x5,5x5,4x4,5x4,3x3,2x2,1x1*,0x0*,1x5,1x4,0x3,4x1,5x1,3x0), and both are diagonal: theta^3 (x) Gamma_3 and sum_(i\u003C3) theta^i (x) Gamma_i up to frame weights, i.e. h = a (eta restricted to the transverse directions) \u002B b (p (x) p). THE HELICITY-TWO (TRANSVERSE-TRACELESS) PARTS OF h_ab ARE NOT IN THIS SECTOR AND ARE NOT TREATED IN THIS PHASE: they need covariants with values in a tensor representation of the stabiliser."
+    },
+    {
+      "checkId": "C7-unitary-shifts",
+      "passed": true,
+      "detail": "(C \u002B C_K) - (C \u002B C_K)^t = al_nu A_nu \u002B al_I A_I holds on every entry of every sector with al_nu = 4, al_I = -2 (solved from two entries, then verified on all; both sides, both signs): True. Unitary variables s~ = s \u002B al_nu/2, sig~ = sig \u002B al_I/2; C_s = C \u002B C_K - (al_nu/2) A_nu - (al_I/2) A_I is symmetric. Denominators: A_nu 8, A_I 1, B 1, C 24, C_K 12, C_s 24."
+    },
+    {
+      "checkId": "D1-G-is-a-sign-times-a-positive-gram-matrix",
+      "passed": true,
+      "detail": "G_ij = s_i E_ij exactly on every entry, and E_ij = 0 whenever s_i != s_j, where E is the Gram matrix of the (linearly independent, verified) invariant basis in the positive diagonal monomial form (hence positive definite) and s = (-1)^b on side T, s = (-1)^(index-3 parity) on side S for eps = -1 (times (-1)^degree for eps = \u002B1): True. On ALL 229376 monomial basis vectors of V the form is diagonal with sign equal to the product of the Gram signs of the indices carried (times (-1)^degree for eps = \u002B1), i.e. for eps = -1 it is (positive form) x (parity under reflection of the negative-norm frame directions): True. Signatures (\u002B,-) per sector, eps = -1: side T (k,0):(944,0) (k,1):(0,1036) (p,0):(1008,0) (p,1):(0,916) (definite on every sector); side S (k,0):(486,458) (k,1):(518,518) (p,0):(490,518) (p,1):(458,458) (indefinite on every sector). eps = \u002B1: side T (k,0):(488,456) (k,1):(548,488) (p,0):(488,520) (p,1):(428,488); side S (k,0):(458,486) (k,1):(518,518) (p,0):(518,490) (p,1):(458,458). [proved: exact identity on all entries]"
+    },
+    {
+      "checkId": "D2-spectrum-of-H-on-the-invariant-sector-is-at-least-minus-48",
+      "passed": true,
+      "detail": "for every invariant basis vector T_j of Clifford degree k, (H - h_k)(H - a_k)(H - b_k) T_j = 0 exactly in the full 229376-dimensional space, with the values of phase666\u0027s table for the components that exist (hook, Lambda^(k\u002B1), Lambda^(k-1); a single factor for k = 0 and k = 14); violations: side T eps=-1 0, side T eps=\u002B1 0, side S eps=-1 0. The least table value is -48 (the degree-one hook) and the largest 624. On side T, eps = -1, G = s E with E positive definite and G H symmetric, so H is E-self-adjoint, diagonalisable with spectrum inside the table: E (H \u002B 48) is positive semi-definite on every T-sector [proved]. This bound is what the interval statements D5-D7 and the all-rho statement E2 rest on; the exploration recalled it from the earlier phase."
+    },
+    {
+      "checkId": "A7-homogeneous-sector-reproduces-phase666",
+      "passed": true,
+      "detail": "inside V^stab sits the 216-dimensional space of invariants of the whole isotropy algebra; on it C_K = 0, A_nu restricts to A_I/4, and the pencil at s = 0 is sig A_I \u002B C \u002B x0 (H - c G) with A_I = 5 x (phase666\u0027s A). The monic characteristic polynomials in z = s~^2 are compared with those computed by phase666\u0027s OWN linked code (its frame, its Gram, its basis) at rho = 1/100 and 1/4: T eps=-1 (k,0): dim 59 (phase666 block 59), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 15) | T eps=-1 (k,1): dim 63 (phase666 block 63), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 18) | T eps=-1 (p,0): dim 49 (phase666 block 49), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 14) | T eps=-1 (p,1): dim 45 (phase666 block 45), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 13) | S eps=-1 (k,0): dim 59 (phase666 block 59), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 15) | S eps=-1 (k,1): dim 63 (phase666 block 63), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 18) | S eps=-1 (p,0): dim 49 (phase666 block 49), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 14) | S eps=-1 (p,1): dim 45 (phase666 block 45), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 13) | T eps=1 (k,0): dim 59 (phase666 block 59), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 15) | T eps=1 (k,1): dim 63 (phase666 block 63), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 18) | T eps=1 (p,0): dim 49 (phase666 block 49), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 14) | T eps=1 (p,1): dim 45 (phase666 block 45), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 13) | S eps=1 (k,0): dim 59 (phase666 block 59), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 15) | S eps=1 (k,1): dim 63 (phase666 block 63), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 18) | S eps=1 (p,0): dim 49 (phase666 block 49), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 14) | S eps=1 (p,1): dim 45 (phase666 block 45), C_K = 0 True, C - C^t = -A_I True, characteristic polynomial in z = s~^2 equal at rho = 1/100, 1/4: True,True (degree 13)"
+    },
+    {
+      "checkId": "C1-number-of-exponents-is-the-exact-rank-of-A-nu",
+      "passed": true,
+      "detail": "N = rank A_nu = 498, 580, 566, 492 (sum 2136 per k) in all 16 cases, as EXACT ranks: the rank modulo two primes is a lower bound, and a kernel of the complementary dimension is reconstructed over Q and verified in integers against the full A_nu (upper bound): True. T eps=-1 (k,0): N = 498 (index-3 classes 254/244), ker A_nu = 239 even \u002B 207 odd, max |entry| 300, compressions of B / C_s: 0 / 0 non-zero of 49473 | T eps=-1 (k,1): N = 580 (index-3 classes 290/290), ker A_nu = 198 even \u002B 258 odd, max |entry| 150, compressions of B / C_s: 0 / 0 non-zero of 51084 | T eps=-1 (p,0): N = 566 (index-3 classes 276/290), ker A_nu = 205 even \u002B 237 odd, max |entry| 300, compressions of B / C_s: 0 / 0 non-zero of 48585 | T eps=-1 (p,1): N = 492 (index-3 classes 246/246), ker A_nu = 242 even \u002B 182 odd, max |entry| 210, compressions of B / C_s: 0 / 0 non-zero of 44044 | S eps=-1 (k,0): N = 498 (index-3 classes 254/244), ker A_nu = 239 even \u002B 207 odd, max |entry| 300, compressions of B / C_s: 0 / 0 non-zero of 49473 | S eps=-1 (k,1): N = 580 (index-3 classes 290/290), ker A_nu = 198 even \u002B 258 odd, max |entry| 150, compressions of B / C_s: 0 / 0 non-zero of 51084 | S eps=-1 (p,0): N = 566 (index-3 classes 276/290), ker A_nu = 205 even \u002B 237 odd, max |entry| 300, compressions of B / C_s: 0 / 0 non-zero of 48585 | S eps=-1 (p,1): N = 492 (index-3 classes 246/246), ker A_nu = 242 even \u002B 182 odd, max |entry| 210, compressions of B / C_s: 0 / 0 non-zero of 44044"
+    },
+    {
+      "checkId": "C2-compressions-of-B-and-Cs-to-ker-A-nu-vanish",
+      "passed": true,
+      "detail": "Z_e^t B Z_o = 0 and Z_e^t C_s Z_o = 0 identically (exact integers) for the verified kernel bases, all 16 cases: True. Consequence [proved from the block form]: the coefficient of the highest power of s~ in det P(s~, omega) is det(A_nu on a complement) x det(x0 (H - c G) compressed to ker A_nu), independent of omega: the differential-algebraic system has index 1 wherever that compression is non-degenerate, and there is NO finite singular point xi*; the only singular points are xi = 0 (regular: omega d/domega with coefficients polynomial in omega) and xi = infinity (irregular)."
+    },
+    {
+      "checkId": "C3-pencil-regular-in-all-16-cases",
+      "passed": true,
+      "detail": "rank of P(s~, sig~, omega; x0) = dimension modulo 2^31 - 1 at (s~, sig~, omega, x0) = (3/7, 2/5, 5/3, 1/10) and (-11/4, 1/3, 7/2, 2), and modulo 2147483629 at the first point, for the 4 sectors x 2 sides x 2 signs: True. Full rank modulo a prime at a rational point proves det P is not identically zero: generic kernel 0, no unexplained invariance (K1 passes) [proved]."
+    },
+    {
+      "checkId": "C4-index-one-at-the-sampled-couplings",
+      "passed": true,
+      "detail": "det of (H - c G) compressed to ker A_nu is non-zero modulo 2^31 - 1 at x0 = 1/10 and x0 = 2 in all 16 cases (hence non-zero): True [computed at these two couplings; for eps = -1 on side T it follows for all rho from D1-D2 only where H - c is definite]."
+    },
+    {
+      "checkId": "C5-top-degree-part-of-det-P-sampled-modulo-primes",
+      "passed": true,
+      "detail": "along rays (s~, omega) = Lambda (a, b) the coefficient c(a,b) of Lambda^N in det P satisfies c(a,b) = c(1,0) (a^2 - 2 eta_33 b^2)^(N/2) with c(1,0) != 0, i.e. top part proportional to (s~^2 - 2 omega^2)^(N/2) on side T and (s~^2 \u002B 2 omega^2)^(N/2) on side S, at the 7 rational directions (3,5) (7,-2) (1,1) (2,1) (0,1) (10,7) (17,12): 48 of 48 (case, prime) combinations pass. Cases as in the exploration: x0 = 1/10: 4 sectors x 2 sides x 2 signs; x0 = 2: 4 sectors x 2 sides, eps = -1; each modulo 2^31 - 1 and modulo 2147483629. STATUS: [sampled modulo two primes at seven directions], exactly as the exploration has it; NOT a proof of the polynomial identity. (2 g^-1(P,P) = a^2 - 2 eta_33 b^2 for P = a nu \u002B i b theta^3, so the statement says that the cone at infinity is the undeformed one.)"
+    },
+    {
+      "checkId": "C6-two-sides-are-one-equation-sampled",
+      "passed": true,
+      "detail": "det P_T(s~, sig~, omega -\u003E i omega) / det P_S(s~, sig~, omega) takes one and the same non-zero value at 5 rational points, for x0 = 1/10 and x0 = 2, all 4 sectors, both signs, modulo 2^31 - 1 and modulo 2147483629 (32 cases): True. The two sides were built from two geometries (eta = (-,-,-,\u002B) and (\u002B,-,-,-)) and two invariant bases. STATUS: [sampled modulo primes], as in the exploration."
+    },
+    {
+      "checkId": "D0-certificate-self-test",
+      "passed": true,
+      "detail": "the congruence certificate (floating proposal, integer verdict) against exact fraction-free elimination on blocks small enough for the latter: rho = 1/100, leading 80 x 80 block of the first index-3 class: certificate (0,80) [cholesky], elimination (0,80) | rho = 1/55, leading 100 x 100 block of the first index-3 class: certificate (0,100) [cholesky], elimination (0,100) | rho = 1/4, leading 120 x 120 block of the first index-3 class: certificate (0,120) [cholesky], elimination (0,120) | end block at rho = 7/400: certificate (1,42) [eigen], elimination (1,42). A certificate that is not obtained is reported as such and never as an inertia."
+    },
+    {
+      "checkId": "D3-zero-frequency-form-sampled-inertia-side-T-eps-minus",
+      "passed": true,
+      "detail": "exact inertia (integer congruence certificate, on the two index-3 classes of each sector, which decouple at zero frequency) of Khat(rho) = [[M_ee, C_s],[C_s^t, rho M_oo]], congruent to K0 = C_s \u002B x0 (H - c) for x0 \u003E 0, at the 13 pre-fixed rho: all 104 certificates obtained: True; agreement with all 52 inertias reported by the exploration: True. Sector (p,1) is definite at all 13 samples; (k,0) is definite at 1/400, 1/100, 1/64 and has one wrong-sign direction from 1/55 on; (p,0) is definite up to 1/48; (k,1) up to 1/30. [sampled]"
+    },
+    {
+      "checkId": "D4-end-block-of-dimension-43-and-the-degree-8-polynomial",
+      "passed": true,
+      "detail": "sector (k,0), side T, eps = -1, low end of the degree chain: V_1 (dim 14), V_2 (dim 32), V_5 (dim 214); W = {v in V_2 : (C_s v)_5 = 0} has dimension 29; (C_s V_1)_2 inside W: True; H W inside W: True; so U = V_1 \u002B W (dimension 43, index-3 classes 22 \u002B 21) is invariant under K0 for every rho. rho^29 det(Khat|U) is an exact polynomial of degree 43 (interpolated over Q from 46 exact determinants); it is divisible by the degree-8 integer polynomial 3952161938649120768000 rho^8 \u002B ... - 854296875 (remainder zero: True); that polynomial has exactly 1 positive root (Sturm), rho** in (0.01732674963893, 0.01732674963894): True; the cofactor of degree 35 has 0 positive roots (Sturm on its squarefree parts; 19 negative, 16 non-real, counted with multiplicity). Inertia of Khat|U: (0, 43, 0) at rho = 1/100, (1, 42, 0) at rho = 7/400. rho** lies below phase666\u0027s rho* (root of its quartic in (0.0194436, 0.0194437): True). [proved]"
+    },
+    {
+      "checkId": "D5-sector-k0-definite-exactly-below-the-degree-8-root",
+      "passed": true,
+      "detail": "STRENGTHENING of the exploration (which proved definiteness for 0 \u003C rho \u003C= 0.017326749473 by a 37-step chain and located rho** as a root). With G = \u002BE on this sector and U the 43-dimensional invariant block, K0 is block-diagonal on U \u002B U\u0027 (U\u0027 the G-orthogonal complement) for every rho. (a) On U: Khat|U is negative definite at rho = 1/100 (D4) and rho^29 det(Khat|U) has exactly 1 root in (0, 1147/65536] (Sturm), namely rho**; inertia at the end point (1, 42, 0). (b) On U\u0027: the concavity chain is run for - Khat \u002B kappa [(1/rho) P_ee \u002B P_oo], P = sum over a basis of U of (E u)(E u)^t (positive semi-definite, zero exactly on U\u0027), kappa = 4: 8 steps 0 -\u003E 286/65536 -\u003E 515/65536 -\u003E 698/65536 -\u003E 844/65536 -\u003E 960/65536 -\u003E 1053/65536 -\u003E 1100/65536 -\u003E 1147/65536, each one exact positive-definiteness certificate on each index-3 class (16 certificates, all positive definite: True). Hence, for 0 \u003C rho \u003C= 1147/65536 = 0.017502...: K0 is definite on sector (k,0) if and only if rho \u003C rho** = 0.01732674963893...; it is singular at rho** and has exactly one wrong-sign direction above. Uses E (H \u002B 48) \u003E= 0 (check D2). [proved]"
+    },
+    {
+      "checkId": "D6-sector-p0-definite-exactly-below-the-degree-14-root",
+      "passed": true,
+      "detail": "STRENGTHENING of the exploration (definite for 0 \u003C rho \u003C= 0.022636268734 by a 37-step chain). High end of the chain of sector (p,0): V_12 (dim 32), V_11 (dim 58), V_8 (dim 342); W of dimension 51; U = V_12 \u002B W of dimension 83 is invariant (True, True) and splits by the index-3 parity into 36 \u002B 47 (True). The exact polynomial rho^e det(Khat|U) = (degree 36) x (degree 47) has exactly 2 roots in (0, 1484/65536] (Sturm): the smaller rho_3 = 0.0226362689662..., the larger 0.0226391557777... (13 decimals of exact rational brackets of relative width 2^-60 obtained by bisection on Sturm counts). The exploration\u0027s degree-14 integer polynomial divides the determinant (True), changes sign in the first bracket (True) and has 1 positive root. Inertia of Khat|U: (0, 83, 0) at 1/100, (1, 82, 0) between the two roots, (2, 81, 0) at the end point. Chain on the complement with kappa = 4096: 13 steps to 1484/65536 = 0.022644..., 26 certificates, all positive definite: True. Hence for 0 \u003C rho \u003C= 1484/65536: K0 is definite on sector (p,0) if and only if rho \u003C rho_3 = 0.0226362689...; above it there are one, then two wrong-sign directions. [proved]"
+    },
+    {
+      "checkId": "D7-sector-k1-bracket-and-sector-p1-interval",
+      "passed": true,
+      "detail": "sector (k,1) (G = -E): plain concavity chain, 59 steps from 0 to 221445/4194304 = 0.05279660... (the first 15 points on the grid 1/65536, the rest on the grid 1/4194304), 118 certificates, all positive definite: True: K0 is definite for all 0 \u003C rho \u003C= 221445/4194304 [proved]. At rho = 55363/1048576 = 0.05279827... the exact inertia is (1034,2): not definite [computed]. SHORTFALL: the exploration\u0027s statement \u0027definite for 0 \u003C rho \u003C= 0.052797629412\u0027 is reproduced only up to 0.0527966 (the grid and the downward rounding of c to multiples of 1/4096 stop the chain there; the next grid point is rejected); the threshold is bracketed in (221445/4194304, 55363/1048576), i.e. 0.05279660 \u003C threshold \u003C 0.05279828, consistent with the exploration\u0027s 0.0527976. No small invariant end block exists for this sector (the exploration found the low end not invariant and the high end of dimension 438), so no exact threshold polynomial is obtained. Sector (p,1) (G = -E): plain chain, 5 steps 0 -\u003E 1024/65536 -\u003E 1843/65536 -\u003E 2498/65536 -\u003E 3546/65536 -\u003E 4096/65536, 10 certificates, all positive definite: True: definite for all 0 \u003C rho \u003C= 1/16 [proved; own addition]; beyond that, definite at the sampled rho up to 4 (D3): True [sampled]."
+    },
+    {
+      "checkId": "D9-all-four-T-sectors-definite-exactly-below-rho-double-star",
+      "passed": true,
+      "detail": "eps = -1, side T: for every 0 \u003C rho \u003C rho** = 0.0173267496389... the zero-frequency form K0 is definite on all four sectors (negative on (k,0), (p,0); positive on (k,1), (p,1)): (k,0) by D5 (True); (p,0) by D6, since rho** \u003C rho_3 (True); (k,1) and (p,1) by D7 (True, True). At rho** definiteness is lost first in sector (k,0). With the argument of D8: for 0 \u003C rho \u003C rho** all 2136 exponents at xi -\u003E 0 are oscillatory and semisimple with one sign per sector on side T, i.e. the readings I1-I5 of the pre-fixed criteria hold on side T [proved, given the spectral bound D2 and x0 \u003E 0]."
+    },
+    {
+      "checkId": "D8-oscillatory-exponents-one-sign-on-side-T-both-signs-on-side-S",
+      "passed": true,
+      "detail": "ARGUMENT [proved, STUDY.md 3.D]: at xi -\u003E 0 the exponents are the roots of det(s~ A_nu \u002B K0); if K0 is definite, then for a root with vector v: v^\u002B K0 v = - s~ v^\u002B A_nu v, the left side is real and non-zero and v^\u002B A_nu v is imaginary, so s~ = i w is imaginary and non-zero, - K0^-1 A_nu is skew-adjoint for K0 (diagonalisable), the number of exponents is rank A_nu = N, and sign(w x flux) = sign(K0) with flux = v^\u002B (-i A_nu) v: all N exponents oscillatory, semisimple, one sign per sector. HYPOTHESIS VERIFIED EXACTLY on side T for eps = -1 by D3 (samples) and D5-D7, D9 (intervals; D9 is checked after this entry). Side S, eps = -1: G = E x (-1)^(index-3 parity) is indefinite on every sector; the zero-frequency form does not couple the two index-3 classes (only B does) and is definite with OPPOSITE signs on them: (k,0): index-3 classes of dimension 486/458, Khat negative definite on the first and positive definite on the second at rho = 1/400, 1/100, 1/64: True; exact rank of A_nu on the classes 254/244 | (k,1): index-3 classes of dimension 518/518, Khat negative definite on the first and positive definite on the second at rho = 1/400, 1/100, 1/64: True; exact rank of A_nu on the classes 290/290 | (p,0): index-3 classes of dimension 490/518, Khat negative definite on the first and positive definite on the second at rho = 1/400, 1/100, 1/64: True; exact rank of A_nu on the classes 276/290 | (p,1): index-3 classes of dimension 458/458, Khat negative definite on the first and positive definite on the second at rho = 1/400, 1/100, 1/64: True; exact rank of A_nu on the classes 246/246. So on side S all exponents are oscillatory but both signs occur inside every closed sector, in the numbers 254/244, 290/290, 276/290, 246/246 (True): criterion I4 fails on side S. [sampled at three rho for the signs; the ranks are exact]"
+    },
+    {
+      "checkId": "E1-eps-plus-even-and-odd-mass-blocks-opposite-definite-sampled",
+      "passed": true,
+      "detail": "side T, eps = \u002B1, the six sampled rho \u003C 1/48 (1/400 ... 1/50): on every sector the even block of M = H - c G is definite of sign (-1)^b and the odd block definite of the opposite sign (96 exact certificates on the (Clifford parity) x (index-3 parity) blocks): True [sampled]"
+    },
+    {
+      "checkId": "E2-eps-plus-below-one-forty-eighth-evanescent-for-all-rho",
+      "passed": true,
+      "detail": "ARGUMENT [proved given D1, D2]: for eps = \u002B1, c = 312 - 15/(2 rho) \u003C -48 exactly when rho \u003C 1/48. On side T, G = (-1)^b (-1)^degree E with E positive definite, H is E-self-adjoint with spectrum \u003E= -48 \u003E c, so E (H - c) is positive definite and M = G (H - c) is definite of sign (-1)^b on even and of the opposite sign on odd Clifford degree, for EVERY rho \u003C 1/48. Consequences: (1) for real w the form i w A_nu \u002B C_s \u002B x0 M has no kernel: eliminating the even part leaves x0 M_oo - X^\u002B M_ee^-1 X / x0 with X the even-odd block, which is definite; so no exponent at xi -\u003E 0 is oscillatory (I3 fails) and K0 is non-singular. (2) With S = \u002B1 on even, -1 on odd degree: S A_nu and S B are real symmetric, S C_s real antisymmetric, S M definite, hence along any solution of the ray equation omega d/domega (Psi^\u002B S A_nu Psi) = - 2 x0 Psi^\u002B S M Psi has one strict sign: a non-zero solution cannot tend to zero at both ends. There is no solution decaying at both ends on side T. The sampled check E1 confirms the hypothesis at six rho. Not claimed: anything for rho \u003E= 1/48, and the corresponding statement on side S (where G is indefinite on each parity class)."
+    },
+    {
+      "checkId": "F1-lifted-base-vector-field-is-not-a-killing-field",
+      "passed": true,
+      "detail": "Z = exp(ik.b) [e^a e_a \u002B i Sym_eta(e (x) p)], the lift of eps^mu exp(ik.x) d_mu (p = kA, e = A^-1 eps), exact polynomials in p and e: h = Lie_Z g_tot has 40 non-zero components (A \u003C= B) on side T and 40 on side S, all of base-fibre type, all homogeneous of degree 2 in the momentum (no term of first order: the affine part is Killing), trace zero; control: constant translations (k = 0) give h = 0: True. On the ray: h[e3,S03],h[e3,S13],h[e3,S23],h[e3,D2],h[e3,I]."
+    },
+    {
+      "checkId": "F2-no-gauge-type-invariance-from-base-diffeomorphisms",
+      "passed": true,
+      "detail": "the induced variation delta T = (x0/2) h_AB theta^A Gamma^B is equivariant, of Clifford degree 1 and a pure hook: H h = -48 h exactly; sum_A sigma(theta^A) nabla_A h is non-zero (3112 coefficients on side T) and of Clifford degree 2 only; both sides, both signs: True. Therefore L(delta T) = (x0/2) [ sigma.nabla h - x0 (48 \u002B c) h ] has a non-zero degree-2 part for every x0 != 0 and every c: the lifted base diffeomorphisms are NOT symmetries of the fluctuation operator on this fixed background, and no symmetry of this kind protects a massless helicity-two-type mode. [proved for plane-wave fields with constant polarisation]"
+    }
+  ],
+  "tables": {
+    "invariantsByDegree": [
+      3,
+      14,
+      42,
+      122,
+      285,
+      488,
+      646,
+      704,
+      646,
+      488,
+      285,
+      122,
+      42,
+      14,
+      3
+    ],
+    "sectorTable": [
+      {
+        "sector": "(k,0)",
+        "dimension": 944,
+        "cliffordEven": 488,
+        "cliffordOdd": 456,
+        "index3Even": 486,
+        "index3Odd": 458,
+        "byDegree": [
+          0,
+          14,
+          32,
+          0,
+          0,
+          214,
+          342,
+          0,
+          0,
+          214,
+          111,
+          0,
+          0,
+          14,
+          3
+        ]
+      },
+      {
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "cliffordEven": 488,
+        "cliffordOdd": 548,
+        "index3Even": 518,
+        "index3Odd": 518,
+        "byDegree": [
+          0,
+          0,
+          10,
+          0,
+          0,
+          274,
+          304,
+          0,
+          0,
+          274,
+          174,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "cliffordEven": 488,
+        "cliffordOdd": 520,
+        "index3Even": 490,
+        "index3Odd": 518,
+        "byDegree": [
+          3,
+          0,
+          0,
+          58,
+          111,
+          0,
+          0,
+          404,
+          342,
+          0,
+          0,
+          58,
+          32,
+          0,
+          0
+        ]
+      },
+      {
+        "sector": "(p,1)",
+        "dimension": 916,
+        "cliffordEven": 488,
+        "cliffordOdd": 428,
+        "index3Even": 458,
+        "index3Odd": 458,
+        "byDegree": [
+          0,
+          0,
+          0,
+          64,
+          174,
+          0,
+          0,
+          300,
+          304,
+          0,
+          0,
+          64,
+          10,
+          0,
+          0
+        ]
+      }
+    ],
+    "exponentCounts": [
+      {
+        "case": "T eps=-1",
+        "rankAnu": [
+          498,
+          580,
+          566,
+          492
+        ],
+        "rankByIndex3Class": [
+          "254/244",
+          "290/290",
+          "276/290",
+          "246/246"
+        ],
+        "total": 2136
+      },
+      {
+        "case": "T eps=\u002B1",
+        "rankAnu": [
+          498,
+          580,
+          566,
+          492
+        ],
+        "rankByIndex3Class": [
+          "254/244",
+          "290/290",
+          "276/290",
+          "246/246"
+        ],
+        "total": 2136
+      },
+      {
+        "case": "S eps=-1",
+        "rankAnu": [
+          498,
+          580,
+          566,
+          492
+        ],
+        "rankByIndex3Class": [
+          "254/244",
+          "290/290",
+          "276/290",
+          "246/246"
+        ],
+        "total": 2136
+      },
+      {
+        "case": "S eps=\u002B1",
+        "rankAnu": [
+          498,
+          580,
+          566,
+          492
+        ],
+        "rankByIndex3Class": [
+          "254/244",
+          "290/290",
+          "276/290",
+          "246/246"
+        ],
+        "total": 2136
+      }
+    ],
+    "zeroFrequencyInertiaSideTEpsMinus": [
+      {
+        "rho": "1/400",
+        "c": "3312",
+        "inertiaPosNegBySector": "0,944 1036,0 0,1008 916,0",
+        "explorationReported": "0,944 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/100",
+        "c": "1062",
+        "inertiaPosNegBySector": "0,944 1036,0 0,1008 916,0",
+        "explorationReported": "0,944 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/64",
+        "c": "792",
+        "inertiaPosNegBySector": "0,944 1036,0 0,1008 916,0",
+        "explorationReported": "0,944 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/55",
+        "c": "1449/2",
+        "inertiaPosNegBySector": "1,943 1036,0 0,1008 916,0",
+        "explorationReported": "1,943 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/52",
+        "c": "702",
+        "inertiaPosNegBySector": "1,943 1036,0 0,1008 916,0",
+        "explorationReported": "1,943 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/50",
+        "c": "687",
+        "inertiaPosNegBySector": "1,943 1036,0 0,1008 916,0",
+        "explorationReported": "1,943 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/48",
+        "c": "672",
+        "inertiaPosNegBySector": "1,943 1036,0 0,1008 916,0",
+        "explorationReported": "1,943 1036,0 0,1008 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/40",
+        "c": "612",
+        "inertiaPosNegBySector": "1,943 1036,0 2,1006 916,0",
+        "explorationReported": "1,943 1036,0 2,1006 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/30",
+        "c": "537",
+        "inertiaPosNegBySector": "1,943 1036,0 5,1003 916,0",
+        "explorationReported": "1,943 1036,0 5,1003 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/10",
+        "c": "387",
+        "inertiaPosNegBySector": "6,938 1030,6 7,1001 916,0",
+        "explorationReported": "6,938 1030,6 7,1001 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1/4",
+        "c": "342",
+        "inertiaPosNegBySector": "13,931 1014,22 7,1001 916,0",
+        "explorationReported": "13,931 1014,22 7,1001 916,0",
+        "certified": true
+      },
+      {
+        "rho": "1",
+        "c": "639/2",
+        "inertiaPosNegBySector": "16,928 1008,28 7,1001 916,0",
+        "explorationReported": "16,928 1008,28 7,1001 916,0",
+        "certified": true
+      },
+      {
+        "rho": "4",
+        "c": "2511/8",
+        "inertiaPosNegBySector": "16,928 1008,28 7,1001 916,0",
+        "explorationReported": "16,928 1008,28 7,1001 916,0",
+        "certified": true
+      }
+    ],
+    "thresholdPolynomialDegree8": {
+      "coefficientsLowToHigh": [
+        "-854296875",
+        "-191795343750",
+        "-14764810005000",
+        "-198507943392000",
+        "37284310521481216",
+        "2520927691801034752",
+        "70008946241191280640",
+        "893765489074687180800",
+        "3952161938649120768000"
+      ],
+      "positiveRoots": 1,
+      "rootInterval": [
+        "1732674963893/100000000000000",
+        "866337481947/50000000000000"
+      ],
+      "dividesEndBlockDeterminant": true,
+      "endBlockDeterminant": [
+        "-528868777137541289361162571367458440363407135009765625",
+        "-882660834291470910292205885109433438628911972045898437500",
+        "-716061624587386313662147784552388126030564308166503906250000",
+        "-376085498420570849006239833660246703801676630973815917968750000",
+        "-143690484706656263816240496003285722694120928645133972167968750000",
+        "-42540709910173060921697937581389788065635990977287292480468750000000",
+        "-10149741031032193004875483634033561494568452755603790283203125000000000",
+        "-2003557328588273506927891490538449586548352745361801147460937500000000000",
+        "-333292122323310204911957230927145269237188002239616396484375000000000000000",
+        "-47332553866417372384862482489384577044050838718658946879453125000000000000000",
+        "-5789782427954679031954309997760911632694841308159958154521487500000000000000000",
+        "-613258063976181374260314628216280777188904061007115711070366630000000000000000000",
+        "-56339580220726565700287857168798637383783718841068708682883522375200000000000000000",
+        "-4475281860170206090548297020177379869880276672992432609857866212459520000000000000000",
+        "-304043250526655231744514894219906506345631899267390378992659853227073536000000000000000",
+        "-17192384487187372567992537247060334127688908024058207072234669054239178752000000000000000",
+        "-751385473011268138375047895128173945372555900550401682363970275095395015065600000000000000",
+        "-18549412232519732502762693200473362064773103545158444290903741754164671236014080000000000000",
+        "632031452425606203257055468558731211967925905454937772765848191420034743462264832000000000000",
+        "123322890789747008725349999450644377694369975742432224337691374186750813182557054566400000000000",
+        "10233247827111985566964819727824668365452980053284329459585505404318806630766329336954880000000000",
+        "635617530120963027581447530341975634593765150249514261837377797327151037158106685320986624000000000",
+        "32795570887453368839857069528884165175600626403021006414030859786834226981583536881379877847040000000",
+        "1460455352377136930385192495114193308559007283738676647283748688642910009308862338405020209250304000000",
+        "57151065192251473804944013251947519994020868849920386104029139610215143207999597090605442746495795200000",
+        "1983898830786526269654090724607954912962571538307360932890123273551348534978192648564108251623325696000000",
+        "61399461013727449256578998503480648768990901600662001232810944292834323968901132703475027151230683054080000",
+        "1698295846914437237337916385406246378766630498073296357012340168087405353125736257894813278618463870595891200",
+        "42009385335136789768110613638364092204215478686480293314867009427489717271299805602122598556441225670552453120",
+        "928643596514695167867719772747122296090400708279172401778640487156738943271708583967694059559206509486335328256",
+        "18310246604857839049371882190794407693561970604740168460353010938537295553251609970197105991223648294743121592320",
+        "321043814609306807961031522017212298223782839569265863395149297055456643132993327877714628568725132307600263610368",
+        "4984611729285015748447737670569649185666940259823992816815515794162397281804302999357491880098536082135574363766784",
+        "68154670837305865564582421667655207747025429755800599610120988873445307151875262505232201144797966634056124366585856",
+        "814852956273712801647694130521663057669948811582031489505876093194208056877612201799229618788188699995699423091884032",
+        "8442249041402211141460518614425190400303391242806289044262806398739867011848635700557964576488675935605097522882674688",
+        "74920936084377383981503686062292649438896112571830753707925693894101769125583257511194595426343200581145794673398251520",
+        "561013157879818766105539195148806772739237968458795285711454215834175949410800644334231958862913339804976177959390937088",
+        "3474144643315847433089390235495930166928412511636960633291020874208829775778522493035100678939665957298088905970003476480",
+        "17304851010547114329088817630102726779698694365525255796193729248590355907354735209939396698406646386331421036838807142400",
+        "66576250603115302268865172801148687074715711547632229185844589032547404627752588257259504293862946764538548982034464768000",
+        "185493578082808238324130042166288252811520403492895630093439325949939987940520009527862689085128496422694150135967907840000",
+        "332688447894061278729600701188739483359500793127095982452596344799251515468190907599356513558281187066944566574710784000000",
+        "288029094903794760310219766978953173797409735085594612569106408930501309889550003707540998938517068125217467639267328000000"
+      ]
+    },
+    "thresholds": {
+      "sectorK0": "definite iff rho \u003C rho** on (0, 1147/65536]; rho** = unique positive root of the degree-8 polynomial, in (0.01732674963893, 0.01732674963894) [proved]",
+      "sectorP0": "definite iff rho \u003C rho_3 on (0, 1484/65536]; rho_3 = smallest positive root of the end-block determinant = positive root of the degree-14 polynomial, = 0.0226362689662... [proved]",
+      "sectorK1": "definite on (0, 221445/4194304] = (0, 0.05279660...] [proved]; not definite at 55363/1048576 = 0.05279827... [computed]; the exploration\u0027s value 0.052797629412 lies in between and is NOT reproduced to its precision",
+      "sectorP1": "definite on (0, 1/16] [proved]; definite at the sampled rho up to 4 [sampled]; no threshold found",
+      "degree14CoefficientsLowToHigh": [
+        "-9308590679915771484375",
+        "-4766246657201672753906250",
+        "-1094427600811699473632812500",
+        "-147118675444747224890551875000",
+        "-12562543532501218106772156000000",
+        "-672793126757832979309478873472000",
+        "-18065277807587092378297382790574080",
+        "284946695063240545780204181252603904",
+        "51042628290650106938332510619635286016",
+        "2473847578126652935862185487062636953600",
+        "70893052255257878011897240063731302400000",
+        "1306255573918995481488716601281740800000000",
+        "15117990424617057294948087575347200000000000",
+        "98670272536801110854997324595200000000000000",
+        "267666867787859183505558732800000000000000000"
+      ]
+    },
+    "zerothOrderBlocksEpsPlusSideT": [
+      {
+        "rho": "1/400",
+        "c": "-2688",
+        "inertiaPosNeg": "(k,0): M_ee (488,0) M_oo (0,456) ; (k,1): M_ee (0,488) M_oo (548,0) ; (p,0): M_ee (488,0) M_oo (0,520) ; (p,1): M_ee (0,488) M_oo (428,0)"
+      },
+      {
+        "rho": "1/100",
+        "c": "-438",
+        "inertiaPosNeg": "(k,0): M_ee (488,0) M_oo (0,456) ; (k,1): M_ee (0,488) M_oo (548,0) ; (p,0): M_ee (488,0) M_oo (0,520) ; (p,1): M_ee (0,488) M_oo (428,0)"
+      },
+      {
+        "rho": "1/64",
+        "c": "-168",
+        "inertiaPosNeg": "(k,0): M_ee (488,0) M_oo (0,456) ; (k,1): M_ee (0,488) M_oo (548,0) ; (p,0): M_ee (488,0) M_oo (0,520) ; (p,1): M_ee (0,488) M_oo (428,0)"
+      },
+      {
+        "rho": "1/55",
+        "c": "-201/2",
+        "inertiaPosNeg": "(k,0): M_ee (488,0) M_oo (0,456) ; (k,1): M_ee (0,488) M_oo (548,0) ; (p,0): M_ee (488,0) M_oo (0,520) ; (p,1): M_ee (0,488) M_oo (428,0)"
+      },
+      {
+        "rho": "1/52",
+        "c": "-78",
+        "inertiaPosNeg": "(k,0): M_ee (488,0) M_oo (0,456) ; (k,1): M_ee (0,488) M_oo (548,0) ; (p,0): M_ee (488,0) M_oo (0,520) ; (p,1): M_ee (0,488) M_oo (428,0)"
+      },
+      {
+        "rho": "1/50",
+        "c": "-63",
+        "inertiaPosNeg": "(k,0): M_ee (488,0) M_oo (0,456) ; (k,1): M_ee (0,488) M_oo (548,0) ; (p,0): M_ee (488,0) M_oo (0,520) ; (p,1): M_ee (0,488) M_oo (428,0)"
+      }
+    ],
+    "verdict": {
+      "fourDimensionalDispersionRelationInTheSectorsTreated": false,
+      "finiteSingularPoint": false,
+      "intrinsicDiscreteLevel": "none found: no finite singular point exists (exact); the confinement statements of the exploration are floating-point only and are not ported",
+      "reason": "the reduced equation does not contain k: every k != 0 gives the same ordinary differential-algebraic system in xi = g^-1(k,k) (regular singular at 0, irregular at infinity); 2136 exponents per k",
+      "epsMinus": "for rho \u003C rho** (sector (k,0); the other sectors have larger or no thresholds) the side xi \u003E 0 passes the pre-fixed readings I1-I5; the side xi \u003C 0 fails I4 (both signs in every sector)",
+      "epsPlus": "for rho \u003C 1/48 no exponent is oscillatory and no solution decays at both ends on the side xi \u003E 0: evanescent",
+      "pulledBackFieldOnASection": "obeys no closed four-dimensional equation [inferred: a general solution is a superposition over k with arbitrary amplitudes; not a machine check]",
+      "symmetryProtectingAMasslessHelicityTwoTypeMode": "none: base diffeomorphisms do not lift to symmetries on this background (F1, F2)",
+      "outOfReach": [
+        "helicity-carrying sectors (not in the stabiliser-invariant sector)",
+        "the connection problem between xi -\u003E 0 and xi -\u003E infinity",
+        "unitary determinant-momentum mu != 0 (the exploration\u0027s pre-fixed criterion failed as a formulation)"
+      ],
+      "caveats": [
+        "every sign statement depends on the Clifford sign convention eps and on x0 \u003E 0",
+        "the metric of the total space is fixed; only the displacement equation is solved",
+        "the cone statement C5 and the two-side relation C6 are sampled modulo primes"
+      ],
+      "disagreementsWithTheExploration": [
+        "degree chain: 13 and 14 are NOT coupled by the first-order part; the three degree-14 invariants form a separate closed algebraic block (B2)",
+        "none in a number; the second-sector threshold is reproduced only as a bracket of relative width 3e-5 (D7)"
+      ],
+      "strengthenings": [
+        "ranks of A_nu are exact, not modular (C1)",
+        "sector (k,0) and sector (p,0) thresholds proved as exact roots (D5, D6)",
+        "spectral bound checked in this frame (D2)"
+      ]
+    }
+  },
+  "scope": "OUR analysis of a quadratic fluctuation operator on a fixed background, restricted to the stabiliser-invariant base-momentum sector; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}
