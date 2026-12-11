@@ -1,0 +1,197 @@
+{
+  "phaseId": "phase668-lorentz-commutant-symbol-incompatibility-and-cubic-coefficient-audit",
+  "terminalStatus": "lorentz-commutant-symbol-incompatibility-and-cubic-coefficient-audit-completed-commutant-gl2c-to-the-fourth-self-adjoint-members-of-the-span-never-have-gauge-only-symbol-kernel-phase655-cubic-coefficient-is-twice-the-transgression-value",
+  "checksPassed": 37,
+  "checksTotal": 37,
+  "checks": [
+    {
+      "checkId": "P1-01-character-of-the-128",
+      "passed": true,
+      "detail": "128 (spinor of so(14,C)) restricted to the diagonal so(1,3), notation (2 j1 / 2, 2 j2 / 2): 2 x (4/2,1/2)[dim 10] \u002B 2 x (3/2,2/2)[dim 12] \u002B 2 x (3/2,0/2)[dim 4] \u002B 2 x (2/2,3/2)[dim 12] \u002B 2 x (2/2,1/2)[dim 6] \u002B 2 x (1/2,4/2)[dim 10] \u002B 2 x (1/2,2/2)[dim 6] \u002B 2 x (0/2,3/2)[dim 4]; i.e. 2 x [(2,1/2)\u002B(3/2,1)\u002B(3/2,0)\u002B(1,3/2)\u002B(1,1/2)\u002B(1/2,2)\u002B(1/2,1)\u002B(0,3/2)]; sum of squared multiplicities 32 [exact weight count]"
+    },
+    {
+      "checkId": "P1-02-each-half-spinor-contains-each-irreducible-once",
+      "passed": true,
+      "detail": "half-spinor 64 (\u002B): 1 x (4/2,1/2)[dim 10] \u002B 1 x (3/2,2/2)[dim 12] \u002B 1 x (3/2,0/2)[dim 4] \u002B 1 x (2/2,3/2)[dim 12] \u002B 1 x (2/2,1/2)[dim 6] \u002B 1 x (1/2,4/2)[dim 10] \u002B 1 x (1/2,2/2)[dim 6] \u002B 1 x (0/2,3/2)[dim 4]; 64 (-): 1 x (4/2,1/2)[dim 10] \u002B 1 x (3/2,2/2)[dim 12] \u002B 1 x (3/2,0/2)[dim 4] \u002B 1 x (2/2,3/2)[dim 12] \u002B 1 x (2/2,1/2)[dim 6] \u002B 1 x (1/2,4/2)[dim 10] \u002B 1 x (1/2,2/2)[dim 6] \u002B 1 x (0/2,3/2)[dim 4]; complex commutant dimension on a half: 8"
+    },
+    {
+      "checkId": "P1-03-internal-32",
+      "passed": true,
+      "detail": "spinor 32 of the fibre so(10,C) under the fibre so(1,3): 2 x (3/2,1/2)[dim 8] \u002B 2 x (1/2,3/2)[dim 8]; each 16: 1 x (3/2,1/2)[dim 8] \u002B 1 x (1/2,3/2)[dim 8]; sum of squared multiplicities on the 32: 8"
+    },
+    {
+      "checkId": "P1-04-invariants-by-clifford-degree-from-characters",
+      "passed": true,
+      "detail": "number of so(1,3)-invariants in Lambda^d(14), d = 0..14: [1,1,0,0,4,7,3,0,3,7,4,0,0,1,1], total 32 = dimension of the commutant in End(128) = Cl"
+    },
+    {
+      "checkId": "P1-05-tangent-only-lorentz-contrast",
+      "passed": true,
+      "detail": "so(1,3) acting on the tangent 4 only (trivially on the other ten axes): 128 = 32 x (1/2,0/2)[dim 2] \u002B 32 x (0/2,1/2)[dim 2]; commutant dimension 2048; invariants by degree [1,10,45,120,211,262,255,240,255,262,211,120,45,10,1], total 2048"
+    },
+    {
+      "checkId": "P1-06-multiplicity-tables-on-larger-field-spaces",
+      "passed": true,
+      "detail": "(max multiplicity, sum of squared multiplicities, number of irreducibles with multiplicity \u003E= 3): 14 (x) 128: (16, 1840, 16); 4 (x) 128: (6, 240, 8); 14 (x) 16384: (968, 8144192, 52). On these reducible field spaces Lorentz covariance alone leaves gl(m) blocks with m \u003E= 3"
+    },
+    {
+      "checkId": "P1-07-diagonal-embedding-and-g-lambda",
+      "passed": true,
+      "detail": "so(1,3) acts on the tangent 4 by v -\u003E A v and on Sym^2 by h -\u003E -(A^T h \u002B h A); G_lambda(h,k) = tr(eta h eta k) - lambda tr(eta h) tr(eta k) is invariant as a polynomial in lambda (both coefficients vanish, six generators, 10 x 10 basis pairs); the fibre basis [h01,h02,h03,h12,h13,h23,d1,d2,d3,eta] is orthogonal for every lambda with norms [-2, -2, -2, 2, 2, 2, 2, 6, 12, 4 - 16 lambda]; the six 14 x 14 matrices contain no lambda, preserve diag(q(lambda)) identically in lambda, and close with the structure constants of the 4 x 4 matrices"
+    },
+    {
+      "checkId": "P1-08-spin-lift",
+      "passed": true,
+      "detail": "lambda = 1/2: Clifford norms q = [1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,12,-4], signature (7,7); S(M) = (1/4) M^r_c gamma_r gamma^c satisfies [S(M), gamma_c] = sum_r M^r_c gamma_r for all six generators and all c (ad scaled by 12)"
+    },
+    {
+      "checkId": "P1-09-commutant-dimension-32-explicit",
+      "passed": true,
+      "detail": "common kernel of the six ad(S) on the degree-d monomials: dimension mod p = 2147483629 [1,1,0,0,4,7,3,0,3,7,4,0,0,1,1] (an upper bound for the rational kernel); exactly verified independent invariants (rational lift, integer check against all six generators) [1,1,0,0,4,7,3,0,3,7,4,0,0,1,1], total 32; equal to the character count; monomials per invariant: [0:1,1:1,4:1,4:25,4:25,4:17,5:57,5:57,5:17,5:1,5:25,5:25,5:17,6:57,6:57,6:17,8:17,8:57,8:57,9:17,9:25,9:25,9:1,9:17,9:57,9:57,10:17,10:25,10:25,10:1,13:1,14:1]"
+    },
+    {
+      "checkId": "P1-10-real-structure-M2(C)^4",
+      "passed": true,
+      "detail": "the 32 invariants close under Clifford multiplication (every product reconstructed exactly): True; trace form (scalar part of x y) inertia (16, 16, 0); centre dimension 8 with trace-form inertia (4, 4, 0) (so the centre is C^4, not R^8 or a mixture); derived Lie algebra dimension 24; Killing form on it: inertia (12, 12, 0). A semisimple real algebra of dimension 32 with centre C^4 and derived dimension 24 is M_2(C)^4; its Lie algebra is gl(2,C)^4 with semisimple part sl(2,C)^4"
+    },
+    {
+      "checkId": "P1-11-half-spinor-commutant-is-C^4",
+      "passed": true,
+      "detail": "even-degree invariants: 16, pairwise commuting: True; volume element squares to 36864 = 192^2 \u003E 0, so the even invariants split by the two half-spinor projectors into ideals of dimension 8 \u002B 8 (together 16); trace-form inertia on each: (4, 4, 0), (4, 4, 0): the commutant on a single half-spinor 64 is commutative of dimension 8 with inertia (4,4), i.e. C^4"
+    },
+    {
+      "checkId": "P1-12-commutant-with-the-dirac-type-symbol",
+      "passed": true,
+      "detail": "invariants commuting also with gamma(p) for all p in the tangent 4: dimension 8 (trace-form inertia (4, 4, 0), derived Lie algebra dimension 6, i.e. gl(2,C)); for all p in R^14: dimension 1 (scalars)"
+    },
+    {
+      "checkId": "P1-13-no-rank-two-or-higher-simple-factor",
+      "passed": true,
+      "detail": "PROVED from P1-10: the Lie algebra of the commutant of the diagonal Lorentz algebra in End(128) is gl(2,C)^4. A simple real Lie subalgebra projects injectively into one sl(2,C) factor, so it has real dimension \u003C= 6 and is su(2), sl(2,R) or sl(2,C) regarded as real; no real form of a complex simple Lie algebra of rank \u003E= 2 (dimension \u003E= 8) occurs. LIMITS: (i) on the reducible field spaces of P1-06 Lorentz covariance alone does NOT exclude larger commutants (multiplicities up to 16, 6, 968); excluding them there needs invariance of the kinetic operator, which is computed here only for the 128 (P1-12); (ii) the premise that the unbroken algebra is the diagonal one is geometric, taken from the earlier study of the literal connection, and is not computed here"
+    },
+    {
+      "checkId": "P1-14-second-lambda-same-counts",
+      "passed": true,
+      "detail": "lambda = 1/5: q = [1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,12,20], signature (8,6); invariants by degree [1,1,0,0,4,7,3,0,3,7,4,0,0,1,1]; trace inertia (16, 16, 0); centre 8 with inertia (4, 4, 0); derived 24, Killing inertia (12, 12, 0); symbol commutants 8 and 1. (In this signature the Clifford algebra is not a real matrix algebra on a 128; the counts are reported as properties of the invariant subalgebra only.)"
+    },
+    {
+      "checkId": "P2-01-symbol-ranks-mod-two-primes",
+      "passed": true,
+      "detail": "V = R^14 (x) Cl, dim 229376, gauge directions p (x) X: 16384, largest possible rank 212992. 95 (signature, covector, member) cases, each rank computed mod p1 = 2147483629 and mod p2 = 2147483549 (i -\u003E a square root of -1; a rank mod p is a LOWER bound for the rank over Q(i), so every value 212992 is exact, the others are exact where P2-02 says so): non-null covectors in (7,7), (8,6), (14,0), (0,14): E3A, E3C, OmegaE3A, OmegaE3C, (2\u002BOmega)E3A: 122850 (kernel beyond gauge 90142); mixtures E3A \u002B r E3C at 7 rational r: 212992 (kernel exactly gauge); (1 \u002B- Omega)E3A in (7,7): 106496. Null covector e0 \u002B e13 in (7,7) and (8,6): pure members 122850, mixtures and \u0027L alone\u0027 122880, (1 \u002B- Omega)E3A in (7,7): 86016. All as expected: True"
+    },
+    {
+      "checkId": "P2-02-exact-integer-ranks",
+      "passed": true,
+      "detail": "fraction-free elimination over Z on all blocks (identical blocks once): at e0 in each of the four signatures E3A, E3C/i, OmegaE3A, OmegaE3C/i, (2\u002BOmega)E3A have rank exactly 122850 and \u0027L alone\u0027 exactly 212992; (1 \u002B- Omega)E3A in (7,7): exactly 106496; at the null covector in (7,7): E3A exactly 122850, \u0027L alone\u0027 and L \u002B 2R exactly 122880. BigInteger fall-backs: 1817"
+    },
+    {
+      "checkId": "P2-03-null-covectors-every-member-degenerate",
+      "passed": true,
+      "detail": "at the null covector e0 \u002B e13 every member tested has kernel beyond gauge \u003E= 90112 (rank mod two primes; exact for E3A, \u0027L alone\u0027, L \u002B 2R): no member of the family is elliptic modulo gauge in signature (7,7) or (8,6) in the strict sense (all non-zero real covectors). Generic mixtures are elliptic modulo gauge only in definite signature. The exploration\u0027s prediction P2.4 (mixtures keep full rank at null covectors) stays refuted"
+    },
+    {
+      "checkId": "P2-04-exact-exceptional-locus-of-the-pure-pencil",
+      "passed": true,
+      "detail": "det(L_b \u002B z R_b) on all 16384 blocks of size 13 (exact integer determinants at 14 points, exact interpolation, exact division), (7,7) e0 and e13, (8,6) e0, (14,0) e0: every determinant is a constant times (z-1)^a (z\u002B1)^b times at most one quadratic; quadratics occurring: (1z^2-10z\u002B1), (1z^2-12z\u002B1), (1z^2-8z\u002B1), (1z^2\u002B10z\u002B1), (1z^2\u002B12z\u002B1), (1z^2\u002B8z\u002B1), (3z^2-16z\u002B3), (3z^2-34z\u002B3), (3z^2\u002B16z\u002B3), (3z^2\u002B34z\u002B3); all palindromic with positive non-square discriminant (irreducible, real roots, never on the unit circle); L alone and R alone are invertible on every block. For a real Cl member a {Gamma,.} \u002B b [Gamma,.] the exceptional ratios are (b/a)^2 in {10/7, 11/5, 2/3, 3/2, 3/5, 5/11, 5/3, 5/7, 7/10, 7/5}. For the u-type real family z = conj(c)/c is unimodular, so only z = \u002B-1 (E3A, E3C) are exceptional"
+    },
+    {
+      "checkId": "P2-05-u-type-family-locus-on-a-grid",
+      "passed": true,
+      "detail": "alpha E3A \u002B beta OmegaE3A \u002B gamma E3C \u002B delta OmegaE3C at e0: (7,7), 170 members of {-1,0,1,2}^4, two primes; (8,6), a smaller grid, one prime: the kernel exceeds gauge exactly when alpha gamma = Omega^2 beta delta (Omega^2 = \u002B1 in (7,7), -1 in (8,6)); ranks 122850 on the locus, 106496 on its chiral sub-locus (c\u0027 = \u002B- sqrt(Omega^2) c), 212992 off it. Null covector, (7,7), 15 members: all degenerate. Zero patterns of the four chiral coefficients at e0 in (7,7), 15 patterns: rank 106496 exactly when N_L = N_R = 0, full when only one chiral coefficient vanishes (the exploration\u0027s first labelling of this stratum was wrong and is not used) [SAMPLED; the dependence on the ratio N_L : N_R only is the exploration\u0027s hand-derived lemma]"
+    },
+    {
+      "checkId": "P2-06-coefficient-algebra-k",
+      "passed": true,
+      "detail": "coefficient degrees 1,2 mod 4 (k) and 0,3 mod 4 (p): E3A has no entry mixing the classes; exact rank on R^14 (x) k: 60580 of 113792 (gauge 8128, kernel beyond gauge 45084); on R^14 (x) p: 62270 of 115584 (gauge 8256, kernel beyond gauge 45058); same for (2\u002BOmega)E3A in (7,7); every entry of L - R maps k to p and p to k, so only E3A-type members exist on k; (7,7) and (8,6) at e0"
+    },
+    {
+      "checkId": "P2-07-self-adjoint-family-singular-on-a-block-for-all-parameters",
+      "passed": true,
+      "detail": "PROVED at the covector e0 in each of (7,7), (8,6), (14,0), (0,14): on each of 24 blocks (size 26) the integer matrices (L\u002BR) \u002B t (L\u0027\u002BR\u0027) and (L-R) \u002B t (L\u0027-R\u0027) are singular (exact rank) at t = 0..26 and at t = infinity; a determinant of degree \u003C= 26 in t with 27 zeros vanishes identically, so EVERY member (alpha \u002B beta Omega)E3A and (gamma \u002B delta Omega)E3C, real or complex parameters, has kernel beyond gauge at e0. This does not use the ratio lemma"
+    },
+    {
+      "checkId": "P2-08-covector-independent-kernel",
+      "passed": true,
+      "detail": "common kernel of sigma(e_a), a = 0..13 (exact; block diagonal in the label J xor {b}, blocks 196 x 14): E3A: 119, E3C: 119; L \u002B 2R, L alone and the u-type mixture E3A \u002B 2 E3C: 0; signatures (7,7), (8,6), (14,0). So of the 90142-dimensional kernel of E3A beyond gauge only 119 dimensions do not depend on the covector"
+    },
+    {
+      "checkId": "P2-09-adjoint-relations",
+      "passed": true,
+      "detail": "pairing \u003Cs,t\u003E = sum_j g^{jj} x (-scalar part of s_j t_j): L^T = -R and L\u0027^T = -R\u0027 entry by entry at all 14 axis covectors (hence for every covector) in (7,7), (8,6), (14,0). Therefore the symbol of c(L\u002BR) \u002B c\u0027(L\u0027\u002BR\u0027) is antisymmetric (formally self-adjoint first-order operator) and that of c(L-R) \u002B c\u0027(L\u0027-R\u0027) is symmetric"
+    },
+    {
+      "checkId": "P2-10-the-16-dimensional-span-and-its-self-adjoint-locus",
+      "passed": true,
+      "detail": "linked phase632 operator tables (read-only), symbols sigma(e_a) t = O(e_a ^ t) of the 20 base operators on the real basis, signatures (7,7) and (14,0): exactly 4 linear relations (each verified on ALL 229376 columns and all 14 axis covectors), span dimension 16. Conditions solved on a column sample (necessary conditions, so an upper bound for each solution space) and met by explicitly verified members (lower bound): symbols antisymmetric under the pairing: exactly 2 dimensions, (alpha \u002B beta Omega)E3A; symmetric: exactly 2, (gamma \u002B delta Omega)E3C; gauge-perpendicular: exactly 4, spanned by the four. In (7,7) the own operators equal, with factor 1, the members phase655 names E3A, E3C, OmegaE3A, OmegaE3C; in (14,0) they lie in the span with different coefficients (the named coefficient vectors are specific to (7,7)). Own operators in the linked ones, (7,7): E3A = -(L\u002BR) = 1 x first[G,C] \u002B -1 x second[outer OmegaG,C; inner iOmegaGamma2,A] \u002B -1 x second[outer OmegaG,A; inner iOmegaGamma2,C]  (modulo the 4 relations); equals 1 x phase655\u0027s named member E3A || E3C = i(L-R) = -1 x first[G,A] \u002B -1 x second[outer OmegaG,C; inner iOmegaGamma2,C] \u002B 1 x second[outer OmegaG,A; inner iOmegaGamma2,A]  (modulo the 4 relations); equals 1 x phase655\u0027s named member E3C || OmegaE3A = -(L\u0027\u002BR\u0027) = 1 x first[OmegaG,C] \u002B -1 x second[outer OmegaG,C; inner Gamma2,C] \u002B 1 x second[outer OmegaG,A; inner Gamma2,A]  (modulo the 4 relations); equals 1 x phase655\u0027s named member OmegaE3A || OmegaE3C = i(L\u0027-R\u0027) = -1 x first[OmegaG,A] \u002B 1 x second[outer OmegaG,C; inner Gamma2,A] \u002B 1 x second[outer OmegaG,A; inner Gamma2,C]  (modulo the 4 relations); equals 1 x phase655\u0027s named member OmegaE3C"
+    },
+    {
+      "checkId": "P2-11-self-adjoint-and-kernel-equals-gauge-is-empty-in-the-span",
+      "passed": true,
+      "detail": "inside the 16-dimensional span of the shape of draft eq. 9.3: an operator with antisymmetric symbol (formally self-adjoint first-order operator t -\u003E O(d t)) is (alpha \u002B beta Omega)E3A (P2-10), and every such operator has a symbol kernel strictly larger than gauge at e0, in Euclidean and in indefinite signature (P2-07, proved; rank 122850 at every covector sampled). The same holds for the symmetric ones. The set \u0027formally self-adjoint AND symbol kernel = gauge\u0027 is EMPTY in the span"
+    },
+    {
+      "checkId": "P3-01-draft-text-lines",
+      "passed": true,
+      "detail": "text mirror (3599 lines): all 22 quoted fragments found at the stated lines. The first-order form is printed with \u0027(1/3) [T,T]\u0027 at eq. 9.4 (lines 2170-2173), in its expanded form (2186/2190) and before eq. 12.4 (2962-2965), and with \u0027(1/3) T ^ T\u0027 in eq. 12.4 (2994-2996) aligned under \u0027(1/2) \u003C A, dA \u002B (2/3) A ^ A \u003E\u0027 (2990-2991); the only bracket the draft defines is the commutator of algebra elements (3457, eq. 12.26); kappa1 carries 1/2 at 2170-2173 and none at 2192; eq. 9.7 (2231-2232) states the variation as \u003C alpha, Shiab F_A \u002B * kappa1 T \u003E = \u003C alpha, Upsilon \u003E; summary item x (3399-3402) asserts an elliptic deformation complex in Euclidean signature for Upsilon = 0"
+    },
+    {
+      "checkId": "P2-12-statement-about-the-text",
+      "passed": true,
+      "detail": "COMPARISON WITH THE DRAFT\u0027S TEXT (a statement about this computation and the quoted lines, nothing else): lines 2212-2232 present Upsilon = 0 as Euler-Lagrange equations obtained \u0027by the calculus of variations\u0027, and lines 3399-3402 say Upsilon = 0 \u0027carries an elliptic deformation complex in Euclidean signature once the redundant Euler-Lagrange equations are discarded\u0027. For every operator in the 16-dimensional span of the shape of eq. 9.3 these two properties are incompatible at principal-symbol level (P2-11): a formally self-adjoint first-order operator in the span has a symbol kernel strictly larger than gauge at every covector tested, in signature (14,0) as well. CAVEATS (the exploration\u0027s own): whether the draft\u0027s deformation complex, with the group-valued field included, has exactly this symbol is not settled here; the statement that the rank depends only on a ratio of two quadratic combinations of the coefficients is hand-derived (P2-07 does not need it)"
+    },
+    {
+      "checkId": "P3-02-transgression-coefficient",
+      "passed": true,
+      "detail": "constant 3 x 3 integer-matrix-valued one-forms on a 3-dimensional base, trace pairing, 6 random triples (B, T, t), exact: \u003CT, F_(B\u002BsT)\u003E = \u003CT,F_B\u003E \u002B s \u003CT,d_B T\u003E \u002B s^2 \u003CT,T^T\u003E, so int_0^1 \u003CT, F_(B\u002BsT)\u003E ds = \u003CT, F_B \u002B (1/2) d_B T \u002B (1/3) T^T\u003E; with the graded bracket [T,T] = 2 T^T this is (1/6)[T,T]. First variation of I_c(T) = \u003CT, F_B \u002B (1/2) d_B T \u002B c T^T\u003E: dI_c[t] = \u003Ct, F_(B\u002BT)\u003E \u002B (3c - 1) \u003Ct, T^T\u003E; it equals the curvature of the displaced connection only at c = 1/3 (c = 1/3: dI[t] - \u003Ct, F_(B\u002BT)\u003E = 0 x \u003Ct, T^T\u003E = 0; c = 2/3: dI[t] - \u003Ct, F_(B\u002BT)\u003E = 1 x \u003Ct, T^T\u003E = -80; c = 1/2: dI[t] - \u003Ct, F_(B\u002BT)\u003E = 1/2 x \u003Ct, T^T\u003E = -40). The derivative part of d_B is not represented by constant forms (integration by parts: hand-derived)"
+    },
+    {
+      "checkId": "P3-03-cartan-check-in-cl(1,3)",
+      "passed": true,
+      "detail": "own Clifford code, Cl(1,3) with gamma_a^2 = eta_aa, theta = e^a gamma_a in an orthonormal frame: theta ^ theta = 2 Gamma2 (matrix-product wedge), hence [theta,theta] = 4 Gamma2 with the graded bracket; the spin lift of the constant-curvature two-form R_ab = K e_a ^ e_b is F_B = (K/2) Gamma2; so F_(B \u002B x theta) = (K/2 \u002B 2 x^2) Gamma2, zero iff K = -4 x^2 [uses d_B theta = 0 for the torsion-free connection: recalled, not computed here; the exploration checked it symbolically on a conformally flat metric]; \u003Ctheta, E3A(Gamma2)\u003E = -24, so \u003Ctheta, E3A(F_B)\u003E = -12 K and \u003Ctheta, E3A([theta,theta])\u003E = -96"
+    },
+    {
+      "checkId": "P3-04-what-phase655-used",
+      "passed": true,
+      "detail": "linked phase655 Bg.cs (read-only; source lines 12, 136, 168 read back): its bracket gives [theta,theta]_(mu nu) = 2 [theta_mu, theta_nu] (each component \u002B-4 on the real basis, twice the commutator), and [theta,theta] = 8 x (tangent part of its unit-curvature two-form F_1); its cubic functional is V = (1/3) Phi(T;T,T) (Euler contraction of its gradient with theta equals Phi for all 20 base operators); \u003Ctheta, O(F_1)\u003E = 12 a and Phi(theta;theta,theta) = 96 a for every base operator, a(E3A) = -1, matching the own values -24/2 x K and -96 of P3-03. V_655(theta) for E3A = -32 = 2/3 x \u003Ctheta, E3A(theta ^ theta)\u003E (own value -48): phase655 used the coefficient 2/3 of T ^ T, i.e. (1/3) of the graded bracket, twice the transgression value 1/3 of T ^ T = (1/6)[T,T]"
+    },
+    {
+      "checkId": "P3-05-flat-displaced-connection-versus-the-displacement-equation",
+      "passed": true,
+      "detail": "linked code: F_(B \u002B x theta) = K F_1 \u002B x d_B theta \u002B (x^2/2)[theta,theta]; its tangent (spin) part is (K \u002B 4 x^2) x F_1(tangent), zero iff K = -4 x^2. Displacement equation of the theta background at kappa = 0 (theta-contracted T equation, a != 0): 12 K \u002B 288 c3 x^2 = 0 with c3 the coefficient of the graded bracket: recorded c3 = 1/3 gives K = -8 x^2; the transgression value c3 = 1/6 gives K = -4 x^2, the flat value. NOTE beyond the exploration (which worked in Cl(1,3) only): the Sym^2 part of the induced curvature (42 components of F_1 outside the tangent Clifford algebra) is not cancelled by any x, so \u0027flat\u0027 holds for the tangent (spin) part only"
+    },
+    {
+      "checkId": "P3-06-lemma-V(T0)-vanishes-at-both-coefficients",
+      "passed": true,
+      "detail": "T0 = c theta (1 \u002B s Omega), s = \u002B-1: Phi(T0;T0,T0) = 0 for each of the 20 base operators, [T0,T0] = 0 and \u003CT0,T0\u003E = 0 (direct evaluation with the linked trilinear form). V(T0) = c3 Phi vanishes for every c3: UNCHANGED. The scaling argument behind it (V homogeneous of degree 3) does not involve c3 either"
+    },
+    {
+      "checkId": "P3-07-chiral-branch-amplitude-and-einstein-type-coefficient-at-both-coefficients",
+      "passed": true,
+      "detail": "linked gradient of (1/3) Phi at theta (1 \u002B s Omega) = -16 (a_op \u002B s b_op) x (metric dual of the background) in all 65536 components for each base operator (96 non-zero components); hence the T equation of V = c3 Phi at T0 = c theta (1 \u002B s Omega) on flat X reads (-48 c3 c^2 (a \u002B s b) \u002B kappa c) = 0: c = kappa / (48 c3 (a \u002B s b)). Recorded c3 = 1/3: c = kappa/(16 (a \u002B s b)), Einstein-type coefficient A = c (a \u002B s b) = kappa/16. Transgression c3 = 1/6: c = kappa/(8 (a \u002B s b)), A = kappa/8. K = 0 is forced at both; the amplitude of one coefficient does not solve the equations of the other. The exploration\u0027s scaling statement (kappa/16 becomes kappa/8 for both c and A) is CONFIRMED by direct evaluation"
+    },
+    {
+      "checkId": "P3-08-pencils-differ-only-in-the-metric-block",
+      "passed": true,
+      "detail": "Hessian of c3 Phi at c theta (1 \u002B s Omega) = 3 c3 c x (linked Hessian at the unit background), verified against a direct trilinear Taylor expansion at c3 = 1/6; on shell 3 c3 c = kappa / (16 (a \u002B s b)) at BOTH coefficients, so for all 14 (member, s) cases the T block (kinetic \u002B kappa G \u002B cubic Hessian) and the t-h coupling of the quadratic pencil are identical and the pencils differ exactly by (kappa/8 - kappa/16) x (Einstein block) in the h-h block (entry by entry at three generic covectors)"
+    },
+    {
+      "checkId": "P3-09-chirally-projected-members-at-both-coefficients",
+      "passed": true,
+      "detail": "6 random rational chirally projected members (3 per sigma; 1 further draw(s) had a(m) = b(m) = 0, hence no branch, and were redrawn), tangent Clifford sector \u002B h, rerun with the linked analyser at both coefficients: healthy at both (off-shell kernel 4, T block without shell or kernel, one shell: the null cone, helicity \u002B-2, simple); the correction -C^T K^-1 C of the exact elimination vanishes at five integer non-null covectors (exact rank criterion with an invertible T block; the linked elimination itself at one of them), so the metric sector is (kappa/16) x Einstein block at the recorded coefficient and (kappa/8) x Einstein block at the transgression value. The healthy set (chirally projected members) is UNCHANGED in this truncation. NOT recomputed: the 512-sector full-algebra analysis of phase655 (its T blocks are identical at both coefficients by P3-08\u0027s identity, which holds sector by sector; its metric-sector elimination does not involve the h-h coefficient)"
+    },
+    {
+      "checkId": "P3-10-on-shell-kernels-at-both-coefficients",
+      "passed": true,
+      "detail": "kernel of the tangent-sector pencil with h at five integer non-null covectors (three for the off-shell amplitude), exact, recorded / transgression: E3A s=\u002B1: on shell 6 / 6, amplitude x 3/2: 4 / 4; E3A s=-1: on shell 6 / 6, amplitude x 3/2: 4 / 4; OmegaE3A s=\u002B1: on shell 6 / 6, amplitude x 3/2: 4 / 4; OmegaE3A s=-1: on shell 6 / 6, amplitude x 3/2: 4 / 4; first[G,C] alone s=\u002B1: on shell 10 / 10, amplitude x 3/2: 4 / 4; first[G,C] alone s=-1: on shell 10 / 10, amplitude x 3/2: 4 / 4; first[OmegaG,C] alone s=\u002B1: on shell 10 / 10, amplitude x 3/2: 4 / 4; first[OmegaG,C] alone s=-1: on shell 10 / 10, amplitude x 3/2: 4 / 4. The on-shell kernels (6 for E3A-type, 10 for the first-type singles) are UNCHANGED; with the amplitude moved off its equation the kernel is 4 at both"
+    },
+    {
+      "checkId": "P3-11-non-chiral-named-members-at-both-coefficients",
+      "passed": true,
+      "detail": "8 named (member, s) cases with a branch, coupled h-t pencils rerun at both coefficients with the linked analyser: none healthy at either coefficient; identical structure (kernel, degree, failure list, per-shell kernel / residue inertia / Jordan chains / inertia jumps) at both: 4 of 8; identical shell positions: 0 of 8. E3A, s = \u002B1, recorded: u=-125/144 [spacelike] ker=11 res=(2,3,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(2,6,12) chains\u003E=2:6 | u=125/336 [massive] ker=11 res=(5,0,6) chains\u003E=2:0 [gauge-kernel 6 != 4; spacelike shell; non-diagonalisable multiple root; residues of both signs; massless sector is not a simple (2,0)]; transgression: u=-125/144 [spacelike] ker=11 res=(2,3,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(2,6,12) chains\u003E=2:6 | u=125/96 [massive] ker=11 res=(5,0,6) chains\u003E=2:0 [gauge-kernel 6 != 4; spacelike shell; non-diagonalisable multiple root; residues of both signs; massless sector is not a simple (2,0)]. Null cone (kernel, residue inertia, Jordan chains) identical at both coefficients: 8 of 8. Direct cross-check not through the analyser (exact kernel dimension of each pencil at every rational shell value found at either coefficient, recorded / transgression; a value is a shell iff the kernel exceeds the generic one) agrees with the analyser: True: E3A s=\u002B1: generic 6 / 6; u=-125/144: 11 / 11, u=0: 20 / 20, u=125/336: 11 / 6, u=125/96: 6 / 11 || E3A s=-1: generic 6 / 6; u=-125/144: 11 / 11, u=0: 20 / 20, u=125/336: 11 / 6, u=125/96: 6 / 11 || OmegaE3A s=\u002B1: generic 6 / 6; u=-125/336: 11 / 6, u=-125/96: 6 / 11, u=0: 20 / 20, u=125/144: 11 / 11 || OmegaE3A s=-1: generic 6 / 6; u=-125/336: 11 / 6, u=-125/96: 6 / 11, u=0: 20 / 20, u=125/144: 11 / 11 || first[G,C] alone s=\u002B1: generic 10 / 10; u=-17/24: 10 / 11, u=-17/48: 11 / 10, u=-3/16: 15 / 15, u=-9/16: 16 / 16, u=0: 22 / 22, u=3/16: 15 / 10 || first[G,C] alone s=-1: generic 10 / 10; u=-17/24: 10 / 11, u=-17/48: 11 / 10, u=-3/16: 15 / 15, u=-9/16: 16 / 16, u=0: 22 / 22, u=3/16: 15 / 10 || first[OmegaG,C] alone s=\u002B1: generic 10 / 10; u=-3/16: 15 / 10, u=0: 22 / 22, u=17/24: 10 / 11, u=17/48: 11 / 10, u=3/16: 15 / 15, u=9/16: 16 / 16 || first[OmegaG,C] alone s=-1: generic 10 / 10; u=-3/16: 15 / 10, u=0: 22 / 22, u=17/24: 10 / 11, u=17/48: 11 / 10, u=3/16: 15 / 15, u=9/16: 16 / 16. Differences: E3A s=\u002B1: recorded [u=-125/144 [spacelike] ker=11 res=(2,3,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(2,6,12) chains\u003E=2:6 | u=125/336 [massive] ker=11 res=(5,0,6) chains\u003E=2:0] -\u003E transgression [u=-125/144 [spacelike] ker=11 res=(2,3,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(2,6,12) chains\u003E=2:6 | u=125/96 [massive] ker=11 res=(5,0,6) chains\u003E=2:0] || E3A s=-1: recorded [u=-125/144 [spacelike] ker=11 res=(2,3,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(2,6,12) chains\u003E=2:6 | u=125/336 [massive] ker=11 res=(5,0,6) chains\u003E=2:0] -\u003E transgression [u=-125/144 [spacelike] ker=11 res=(2,3,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(2,6,12) chains\u003E=2:6 | u=125/96 [massive] ker=11 res=(5,0,6) chains\u003E=2:0] || OmegaE3A s=\u002B1: recorded [u=-125/336 [spacelike] ker=11 res=(3,2,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(6,2,12) chains\u003E=2:6 | u=125/144 [massive] ker=11 res=(0,5,6) chains\u003E=2:0] -\u003E transgression [u=-125/96 [spacelike] ker=11 res=(3,2,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(6,2,12) chains\u003E=2:6 | u=125/144 [massive] ker=11 res=(0,5,6) chains\u003E=2:0] || OmegaE3A s=-1: recorded [u=-125/336 [spacelike] ker=11 res=(3,2,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(6,2,12) chains\u003E=2:6 | u=125/144 [massive] ker=11 res=(0,5,6) chains\u003E=2:0] -\u003E transgression [u=-125/96 [spacelike] ker=11 res=(3,2,6) chains\u003E=2:0 | u=0 [massless] ker=20 res=(6,2,12) chains\u003E=2:6 | u=125/144 [massive] ker=11 res=(0,5,6) chains\u003E=2:0] || first[G,C] alone s=\u002B1: recorded [u=-17/48 [spacelike] ker=11 res=(0,1,10) chains\u003E=2:0 | u=-3/16 [spacelike] ker=15 res=(2,3,10) chains\u003E=2:0 | u=-9/16 [spacelike] ker=16 res=(2,4,10) chains\u003E=2:0 | u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8 | u=3/16 [massive] ker=15 res=(5,0,10) chains\u003E=2:0] -\u003E transgression [u=-17/24 [spacelike] ker=11 res=(0,1,10) chains\u003E=2:0 | u=-3/16 [spacelike] ker=15 res=(2,3,10) chains\u003E=2:0 | u=-9/16 [spacelike] ker=16 res=(2,4,10) chains\u003E=2:0 | u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8] || first[G,C] alone s=-1: recorded [u=-17/48 [spacelike] ker=11 res=(0,1,10) chains\u003E=2:0 | u=-3/16 [spacelike] ker=15 res=(2,3,10) chains\u003E=2:0 | u=-9/16 [spacelike] ker=16 res=(2,4,10) chains\u003E=2:0 | u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8 | u=3/16 [massive] ker=15 res=(5,0,10) chains\u003E=2:0] -\u003E transgression [u=-17/24 [spacelike] ker=11 res=(0,1,10) chains\u003E=2:0 | u=-3/16 [spacelike] ker=15 res=(2,3,10) chains\u003E=2:0 | u=-9/16 [spacelike] ker=16 res=(2,4,10) chains\u003E=2:0 | u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8] || first[OmegaG,C] alone s=\u002B1: recorded [u=-3/16 [spacelike] ker=15 res=(3,2,10) chains\u003E=2:0 | u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8 | u=17/48 [massive] ker=11 res=(0,1,10) chains\u003E=2:0 | u=3/16 [massive] ker=15 res=(0,5,10) chains\u003E=2:0 | u=9/16 [massive] ker=16 res=(6,0,10) chains\u003E=2:0] -\u003E transgression [u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8 | u=17/24 [massive] ker=11 res=(0,1,10) chains\u003E=2:0 | u=3/16 [massive] ker=15 res=(0,5,10) chains\u003E=2:0 | u=9/16 [massive] ker=16 res=(6,0,10) chains\u003E=2:0] || first[OmegaG,C] alone s=-1: recorded [u=-3/16 [spacelike] ker=15 res=(3,2,10) chains\u003E=2:0 | u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8 | u=17/48 [massive] ker=11 res=(0,1,10) chains\u003E=2:0 | u=3/16 [massive] ker=15 res=(0,5,10) chains\u003E=2:0 | u=9/16 [massive] ker=16 res=(6,0,10) chains\u003E=2:0] -\u003E transgression [u=0 [massless] ker=22 res=(2,2,18) chains\u003E=2:8 | u=17/24 [massive] ker=11 res=(0,1,10) chains\u003E=2:0 | u=3/16 [massive] ker=15 res=(0,5,10) chains\u003E=2:0 | u=9/16 [massive] ker=16 res=(6,0,10) chains\u003E=2:0]"
+    }
+  ],
+  "promotedPhysicalMassClaimCount": 0,
+  "runtimeSeconds": 114,
+  "peakWorkingSetMegabytes": 955,
+  "maxDegreeOfParallelism": 4
+}

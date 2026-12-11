@@ -1,0 +1,47 @@
+phase668 predictions, written BEFORE the first run of this study's program (after reading the x669 exploration
+scripts, outputs and outcome file, the phase655 sources, and the draft text mirror). Date 2026-12-10.
+The x669 predictions are kept verbatim in predictions_before_run_x669.txt; this file records what the port expects
+of its OWN re-derivation, including the items where it goes beyond the exploration.
+
+PART 1
+ Q1.1 [expect] every Part 1 number of the exploration reproduces from the port's own code: characters (128, 64+64, 32),
+      commutant 32 with degrees [1,1,0,0,4,7,3,0,3,7,4,0,0,1,1], trace inertia (16,16), centre 8 with (4,4), derived 24
+      with Killing (12,12), symbol commutants 8 (derived 6) and 1, tangent-only 2048, tables (16;1840), (6;240), (968;8144192).
+ Q1.2 [expect] even invariants: 16, commutative; they split 8 + 8 under the volume element; trace inertia (4,4) on a half
+      (so C^4, not R^8). Not computed explicitly by the exploration (it used characters only for this item).
+ Q1.3 [note] "no simple Lie algebra of rank >= 2" will need a precise wording: sl(2,C) regarded as a real Lie algebra is
+      simple and present; what is excluded is every real form of a complex simple algebra of rank >= 2 (dimension >= 8).
+
+PART 2
+ Q2.1 [expect] all ranks reproduce (122850 / 212992 / 106496; null 122850 / 122880 / 86016), signatures (7,7), (8,6), (14,0), (0,14).
+ Q2.2 [expect] det(L + zR) on the 13x13 blocks: exactly the ten quadratics of the exploration plus (z-1), (z+1).
+ Q2.3 [expect] with phase632's OWN operator tables linked (the exploration rebuilt the operators from the verbal
+      definitions instead): 4 relations among the 20, span 16; antisymmetric locus dimension 2, symmetric 2,
+      gauge-perpendicular 4; the port's E3A, E3C and their volume-element partners lie in the span and equal phase655's
+      named members up to a rational factor (guess: factor +-1 or +-2). Guess: -(L'+R') is real on the real basis
+      without an extra factor i in signature (7,7).
+ Q2.4 [expect, new] exact pencil certificate: on single blocks at an axis covector the pencil (L+R) + t (L'+R') has
+      rank < full at 27 integer t and at t = infinity, in all four signatures; same for (L-R) + t (L'-R'). This would
+      turn "the self-adjoint family is never elliptic modulo gauge" from sampled-plus-lemma into a proof at that covector.
+ Q2.5 [expect] common kernel 119 (E3A, E3C), 0 (mixtures); k: 60580 of 113792; p: 62270 of 115584.
+ Q2.6 [unsure] exact (integer) rank at the null covector for the real members E3A and "L alone": expect 122850 and 122880.
+
+PART 3
+ Q3.1 [expect] draft line numbers as listed in the task verify (2172/2173, 2186/2190, 2192, 2212, 2231/2232, 2964/2965,
+      2990/2991, 2994-2996, 3399-3402, 3457).
+ Q3.2 [expect] transgression coefficients 1, 1/2, 1/3 (wedge) = 1/6 (graded bracket); gradient equals F_{B+T} only at 1/3.
+ Q3.3 [expect] linked phase655 code: [theta,theta] = 8 x (tangent part of the unit-curvature two-form), so the tangent
+      part of F_{B + x theta} vanishes iff K = -4 x^2 (sign as in phase655's convention), while its kappa = 0
+      displacement equation gives K = -8 x^2. I expect the Sym^2 (normal) part of the induced curvature NOT to be
+      cancelled by any x: "flat" can only mean the tangent (spin) part. The exploration worked in Cl(1,3) only.
+ Q3.4 [expect] rerun with the cubic coefficient as a parameter c3' (coefficient of the graded bracket; recorded 1/3,
+      transgression 1/6): V(T0) = 0 unchanged; c = kappa/(48 c3' (a + s b)): kappa/16 -> kappa/8; Einstein-type
+      coefficient kappa/(48 c3'): kappa/16 -> kappa/8; the T-block pencil (kinetic + kappa G + cubic Hessian at T0)
+      is IDENTICAL at both coefficients; the t-h coupling is identical; only the h-h block doubles.
+ Q3.5 [expect] chirally projected members: healthy at both coefficients; eliminated metric sector = (kappa/8) x Einstein block.
+ Q3.6 [expect] on-shell kernels 6 (E3A-type) and 10 (first-type singles) UNCHANGED, because phase655 records that the
+      extra null directions have no h component, so they cannot see the h-h block. Off shell: 4.
+ Q3.7 [guess] non-chiral members (E3A etc.): same shell positions? The T-block shells are unchanged, but the coupled
+      determinant changes; I guess the set of shells and the Jordan counts are unchanged and at most residue
+      inertias move. Low confidence.
+ Likely verdict: as the exploration, with the rerun replacing its scaling argument.

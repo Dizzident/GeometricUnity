@@ -87,3 +87,17 @@ algebra the non-degeneracy condition still rests on the study's five-member
 sample. Uniqueness of the projected set is unproven. The sign of the
 Einstein block is a free convention (the action's overall sign stays inside
 the family), fixed against scalar and vector controls.
+
+## Correction addendum (2026-12-10, from Phase668)
+
+This study used twice the transgression value of the cubic coefficient
+(choice C12). Phase668 reran the chiral-branch computation at both values
+with this study's sources linked read-only. Unchanged: the vanishing
+potential lemma, forced flatness, the healthy set, the kernel dimensions.
+Changed: the two coefficients recorded here as kappa/16 are kappa/8 at the
+transgression value, and shell values of non-chiral members move. The full
+512-sector analysis and the scan were not recomputed. In addition, Phase665
+records that the background connection used here (choices inherited from
+Phase654) is not the draft's distinguished connection, so this study is not
+an analysis of the draft-literal background. The recorded outputs are left
+unchanged.

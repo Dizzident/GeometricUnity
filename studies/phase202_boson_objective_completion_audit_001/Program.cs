@@ -58,6 +58,8 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase668Path = "studies/phase668_lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_001/output/lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_summary.json";
+const string Phase667Path = "studies/phase667_literal_vacuum_base_momentum_sector_audit_001/output/literal_vacuum_base_momentum_sector_audit_summary.json";
 const string Phase666Path = "studies/phase666_literal_vacuum_fluctuation_audit_001/output/literal_vacuum_fluctuation_audit_summary.json";
 const string Phase665Path = "studies/phase665_total_space_einstein_point_and_literal_vacuum_audit_001/output/total_space_einstein_point_and_literal_vacuum_audit_summary.json";
 const string Phase664Path = "studies/phase664_mixed_handedness_content_and_mechanism_audit_001/output/mixed_handedness_content_and_mechanism_audit_summary.json";
@@ -510,6 +512,8 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase668 = File.Exists(Phase668Path) ? JsonDocument.Parse(File.ReadAllText(Phase668Path)) : null;
+using var phase667 = File.Exists(Phase667Path) ? JsonDocument.Parse(File.ReadAllText(Phase667Path)) : null;
 using var phase666 = File.Exists(Phase666Path) ? JsonDocument.Parse(File.ReadAllText(Phase666Path)) : null;
 using var phase665 = File.Exists(Phase665Path) ? JsonDocument.Parse(File.ReadAllText(Phase665Path)) : null;
 using var phase664 = File.Exists(Phase664Path) ? JsonDocument.Parse(File.ReadAllText(Phase664Path)) : null;
@@ -1293,6 +1297,18 @@ var literalVacuumFluctuationAuditPassed = literalVacuumFluctuationAuditMateriali
     && JsonInt(phase666.RootElement, "checksPassed") == 35
     && JsonInt(phase666.RootElement, "checksTotal") == 35
     && JsonInt(phase666.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var literalVacuumBaseMomentumSectorAuditMaterialized = phase667 is not null;
+var literalVacuumBaseMomentumSectorAuditPassed = literalVacuumBaseMomentumSectorAuditMaterialized
+    && JsonString(phase667!.RootElement, "terminalStatus") == "literal-vacuum-base-momentum-sector-audit-complete-no-four-dimensional-dispersion-relation"
+    && JsonInt(phase667.RootElement, "checksPassed") == 32
+    && JsonInt(phase667.RootElement, "checksTotal") == 32
+    && JsonInt(phase667.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var lorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditMaterialized = phase668 is not null;
+var lorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditPassed = lorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditMaterialized
+    && JsonString(phase668!.RootElement, "terminalStatus") == "lorentz-commutant-symbol-incompatibility-and-cubic-coefficient-audit-completed-commutant-gl2c-to-the-fourth-self-adjoint-members-of-the-span-never-have-gauge-only-symbol-kernel-phase655-cubic-coefficient-is-twice-the-transgression-value"
+    && JsonInt(phase668.RootElement, "checksPassed") == 37
+    && JsonInt(phase668.RootElement, "checksTotal") == 37
+    && JsonInt(phase668.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -11981,6 +11997,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase666!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase666.RootElement, "checksPassed")}; checkCount={JsonInt(phase666.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase666.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase666 artifact not materialized",
         Phase666Path),
+    new ObjectiveChecklistItem(
+        "literal-vacuum-base-momentum-sector-audit-materialized",
+        "Fluctuations with non-zero base momentum around the exact displacement solution at the Einstein point: reduction to a fibre equation, exponent counts, definiteness thresholds and the base-diffeomorphism question; exact, no comparison with observation, no physical claim.",
+        literalVacuumBaseMomentumSectorAuditPassed ? "passed" : "failed",
+        literalVacuumBaseMomentumSectorAuditMaterialized
+            ? $"terminalStatus={JsonString(phase667!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase667.RootElement, "checksPassed")}; checkCount={JsonInt(phase667.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase667.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase667 artifact not materialized",
+        Phase667Path),
+    new ObjectiveChecklistItem(
+        "lorentz-commutant-symbol-incompatibility-and-cubic-coefficient-audit-materialized",
+        "Three structural audits: the commutant of the diagonal Lorentz algebra on the spinor, symbol ranks versus formal self-adjointness in the operator span, and the cubic coefficient used in Phase655 against the transgression value; exact, no comparison with observation, no physical claim.",
+        lorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditPassed ? "passed" : "failed",
+        lorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditMaterialized
+            ? $"terminalStatus={JsonString(phase668!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase668.RootElement, "checksPassed")}; checkCount={JsonInt(phase668.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase668.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase668 artifact not materialized",
+        Phase668Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

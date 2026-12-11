@@ -1,0 +1,140 @@
+PREDICTIONS AND FIXED CRITERIA, RECORDED BEFORE ANY COMPUTATION (x668)
+=====================================================================
+Written 2026-12-10 before any script in this directory existed or was run. Hand reasoning plus reading of the
+x666/x667 scripts and outputs and of the phase665/phase655 study texts. Status of every item below is "inferred"
+(hand argument) unless marked [recalled from x667 output]. Nothing here is compared with any measurement.
+One action before this file: an attempt to install an exact-arithmetic library was refused by the harness; nothing
+was installed, nothing was computed. All arithmetic will be numpy / python integers / Fractions / sympy.
+
+0. SETTING (fixed)
+   Y = Aff(4)/O(1,3), lambda = 1/5, L = 1 (lengths in units sqrt(L)), signature (8,6), B = Levi-Civita.
+   V = m^* (x) Cl(m), dim 229376. Clifford {G_a,G_b} = 2 eps g_ab. T0 = x0 G_a e^a, rho = L x0^2,
+   c = 312 - eps*15/(2 rho).  Operator (n_E = 1):   L t = E3A(d_B t) + x0 (H - c) t ,
+   H = Hess1 = (2 N1 + N1')/3 (theory I, primary);  H = N1 (theory II, secondary, only where cheap).
+   Forms as in x667: G = u-form pairing; sigma(theta) t = E3A(theta ^ t).
+
+1. FORMULATION (fixed before the run; all of it hand-derived, to be verified by exact identities)
+   (a) Sections of the fluctuation bundle = functions phi: Aff(4) -> V, phi(a h) = rho(h)^-1 phi(a).
+       nabla_X phi = X^L phi + rho(Lambda(X)) phi, Lambda = Nomizu map; Lambda(S) = 0 for S in Sym (hand; x667 output agrees).
+   (b) Mode with base momentum k and little-group character:  phi(A,b) = e^{i k.b} |det A|^sig Psi(kA),
+       p := kA = frame components of k,  Psi: R^4*\{0} -> V with Psi(p h) = rho(h)^-1 Psi(p), h in O(1,3).
+       sig = 0 is the strictly Stab(k)-invariant sector; Stab(k) = GL(3) x| R^3 has only these one-dimensional characters
+       as finite-dimensional unitary representations (so there is NO finite-dimensional unitary "spin" label: the
+       helicity-2 / transverse-traceless polarisations are NOT in this sector; they need Hom(F,V)-valued covariants
+       with F a tensor representation, multiplicity space of dimension >> 3904).
+   (c) Reduced operator on covariant functions of p (k itself drops out; every k != 0 gives the same problem):
+          L Psi = i sigma(p) Psi + sum_{S in basis of Sym} sigma(theta^S) [(pS).d/dp + sig tr S] Psi
+                  + C Psi + x0 (H - c) Psi ,       C = sum_m sigma(theta^m) rho(Lambda(e_m))   (x667's C).
+       Closure: the coefficients depend on A only through p = kA.   [proved by this remark]
+   (d) Ray gauge. xi := g^-1(k,k) = eta^{ab} p_a p_b is the only invariant of (g,k) under Stab(k). On xi > 0 put
+       p = om theta^3 with eta_33 = +1 (geometry "T", eta = (-,-,-,+)), stabiliser so(3) on axes 0,1,2;
+       on xi < 0 put p = om theta^3 with eta_33 = -1 (geometry "S", eta = (+,-,-,-)), stabiliser so(1,2).
+       Psi(om theta^3) lies in V^{stab} (3904 dims [recalled from x667 output: weight formula]) and
+          [ A_nu om d/dom + sig A_I + i om B + C + C_K + x0 (H - c) ] Psi = 0 ,
+          A_nu = sigma(nu), nu(S) = S^3_3 (= d log om),  A_I = sigma(tr),  B = sigma(theta^3),
+          C_K  = sum_{i<3} sigma(theta^{S_i3}) rho(K_i3)  (from equivariance; sign/normalisation to be fixed by the
+                 exact identity d_B d_B = F_B on p-dependent test fields and by an equivariance test).
+       g^-1(nu,nu) = 1/(2L) > 0 for both signs of xi; |d xi|^2 = 2 xi^2 / L: the level set xi = 0 is a null
+       (characteristic) hypersurface of the fibre metric, and xi = 0 is a regular singular point of the ODE.
+   (e) Unitary normalisation: antisymmetric part of G(C + C_K) = (al_nu/2) G A_nu + (al_I/2) G A_I  (to be solved
+       exactly);  s~ := s + al_nu/2, sig~ := sig + al_I-shift; unitary plane s~ = i w, sig~ = i mu (w, mu real).
+       Then H(w,mu,om) = i (w GA_nu + mu GA_I + om GB) + GK0 is Hermitian, K0 := C_s + x0 (H - c), C_s the symmetrised C + C_K.
+   (f) Closed sectors of the reduced operator: (side T or S) x (Clifford part k: degrees 1,2,5,6,9,10,13,14 /
+       part p: degrees 0,3,4,7,8,11,12) x (class b = common parity of the indices 0,1,2), each containing both
+       parities of the index 3 (B flips it). The Clifford-degree-1 space (which contains h_ab theta^a Gamma^b) is NOT
+       closed: sigma maps degree 1 -> 2 -> {1,5} -> ...; the smallest sector closed by degree is the whole k-chain.
+       In the Stab(k)-invariant sector only the so(3)-scalar parts of h_ab occur (h = a eta + b p p): two of the
+       14 degree-1 invariants.
+
+2. DIAGNOSTIC CRITERIA K1-K5 OF x667, VERBATIM, AND THEIR INTERPRETATION HERE (FIXED NOW; will not be changed)
+   Verbatim from x667/predictions_before_run.txt:
+   "K1  generic-p kernel of the pencil is zero (the field t is gauge-fixed: eps = 1 has used up the
+        tilted gauge group; any kernel present for all p is an unexplained invariance and is reported
+        as "excess").
+    K2  all roots u = g(p,p) of the reduced characteristic polynomial are real.
+    K3  every root has the sign of the X-time direction: u > 0 (metric g_tot, e_0 timelike +).
+        u = 0 roots are reported separately.
+    K4  on each shell the residue form (d/du of the Hermitian pencil restricted to the kernel) is
+        definite, and the sign is the same on all shells of the sector.
+    K5  no Jordan chain of length >= 2 (root multiplicity > kernel dimension), EXCEPT a chain lying
+        entirely in directions annihilated by the principal symbol (constraint/multiplier pair);
+        such a chain is reported and classified, not counted as a failure by itself.
+    A sector is "healthy" iff K1-K5 all hold."
+   Interpretation on this curved background (the ODE in xi has no shells; the only exact constant-coefficient
+   characteristic polynomial is the one of the regular singular point xi = 0, i.e. chi_0(s~) = det(s~ A_nu + i mu A_I + K0)):
+   I1 (K1)  the pencil P(s,om) = s A_nu + i om B + (sig A_I + C + C_K + x0(H-c)) is regular on the sector: full rank at
+            a generic rational point (reported mod two primes). A rank deficit at generic points is "excess".
+   I2 (K2)  mu = 0: every exponent at xi = 0 has z~ = s~^2 real.  mu != 0: no exponent has both Re s~ != 0 and Im s~ != 0.
+   I3 (K3)  every exponent at xi = 0 is oscillatory in the unitary normalisation: s~ = i w, w real, w != 0
+            (z~ < 0). This is the reading x667 adopted AFTER its run; here it is fixed BEFORE. s~ = 0 reported separately.
+            It is the statement "eigenvalue of -box on the asymptotic profile above the continuum threshold".
+   I4 (K4)  for every oscillatory exponent the flux form v^+ (i G A_nu) v is definite on the eigenspace and
+            sign(w_j * flux_j) is the same for all exponents of the sector, where "sector" means a block closed under
+            the FULL reduced operator (item 1f), on each side T and S separately.
+   I5 (K5)  every exponent is semisimple (no logarithmic solutions from Jordan structure at xi -> 0).
+   A side-sector is healthy iff I1-I5 hold. Signs are meaningful up to one overall sign per sector.
+   EXTRA DEFINITIONS (fixed now):
+   C1  finite singular point: a real xi* not in {0, infinity} at which the coefficient l(om) of the highest power of s
+       in det P(s,om) vanishes (the algebraic part of the differential-algebraic system degenerates there).
+       A delta-type or logarithmic solution supported at xi* would be a mass-shell in the fibre.
+   C2  confined solution: a non-zero solution on one side which tends to zero at BOTH ends in the unitary
+       normalisation; "normalisable" if in addition the unitary norm integral converges.
+   C3  discrete level: C2 holds only for isolated values of a continuous label (mu, or rho), intrinsically, i.e.
+       without a boundary condition chosen by hand at an end that is at finite distance.
+   VERDICT RULE for (a): a four-dimensional particle-type interpretation is declared only if C1 or C3 holds for an
+       open set of rho in some sector; a continuous family on every side is the negative result.
+   SAMPLE (fixed now): eps = -1 and +1; rho in {1/400, 1/100, 1/64, 1/55, 1/52, 1/50, 1/48, 1/40, 1/30, 1/10, 1/4, 1, 4};
+       mu in {0, 1, 5}; theory I everywhere, theory II for the inertia table only. If run time forces a reduction it
+       will be reported as a reduction, not silently.
+
+3. PREDICTIONS
+ P1 [dims] dim V^{so(3)} = dim V^{so(1,2)} = 3904, by Clifford degree
+    [3,14,42,122,285,488,646,704,646,488,285,122,42,14,3] [recalled: x667 weight formula]. k-part 1980, p-part 1924.
+    Four blocks per side of roughly 950-1000; class b = 0 larger than b = 1 (not derived).
+ P2 [form] The metric sign on m equals the parity under P = reflection of the three spatial axes relative to the
+    time axis (+: e_time, S_spatial-spatial, diagonals; -: e_space, S_time-space). For eps = -1 the u-form is
+    G = (Euclidean form of the monomial basis) x P on ALL of V, every Clifford degree (hand: pnorm_u = product of
+    Gram signs for eps = -1). For eps = +1 it is (-1)^degree x P. Hence: side T, eps = -1: G definite on every
+    sector (sign = P = (-1)^b); side S: G = E x (-1)^(parity of index 3), indefinite in every sector, B mixing the signs.
+ P3 [no finite singular point] the compression of G B to ker A_nu vanishes identically (hand argument from the
+    frozen determinant being a polynomial in g(P,P) with constant degree), so l(om) is constant whenever K0 is
+    non-degenerate on ker A_nu: singular points of the ODE are xi = 0 (regular) and infinity (irregular) only. C1 fails.
+ P4 [dynamical dimension] N = number of exponents per sector = rank A_nu (when K0 definite). Guess N_total ~ 2090
+    (0.5356 x 3904, the rank fraction of the symbol on V); not derived.
+ P5 [measure] al_nu = -4 (unitary profile Psi ~ om^(2+iw); quotient measure xi^-2 d xi), unitary sig_0 = 1 in the
+    convention |det A|^sig (hand, from the invariant measure of Sym(3)). Sign conventions may flip signs; |al_nu| = 4.
+ P6 [eps = -1, small rho, side T] K0 is definite on each sector for rho < rho**, rho** <= rho* = 0.0194436...
+    (x667's quartic root; the inequality is proved: the quadratic form restricted to V^{so(1,3)} is x667's).
+    Guess: rho** < rho* strictly (60%). Inside the window: all N exponents oscillatory and semisimple, flux sign
+    x sign(w) constant per sector and opposite between b = 0 and b = 1 (I1-I5 pass on side T per sector).
+    No solution decays at xi -> 0+, hence NO confined solution (C2 fails) on side T: total reflection off the wall.
+ P7 [behaviour at infinity] exponents e^(lam om): top part of det P(s,om) proportional to (s^2 - 2 om^2)^(N/2) on
+    side T (lam = +-sqrt(2/L): N/2 decaying, N/2 growing) and (s^2 + 2 om^2)^(N/2) on side S (all oscillatory,
+    amplitude ~ |xi|^(-1/4): the end xi -> -infinity is at finite distance, limit-circle type). Confidence 65%: a
+    deformation of the cone by the connection term (Velo-Zwanziger type) is not excluded by hand.
+    chi_S(s,om) = const x chi_T(s, i om) (complexified Lorentz rotation) - used as a cross-check of the two geometries.
+ P8 [side S, eps = -1] same exponents at xi -> 0 as side T (complexification), all oscillatory in the window, but both
+    flux signs occur inside every sector (I4 fails on side S): spacelike k relative to the fibre point is unhealthy.
+ P9 [eps = +1] for rho < 1/48 (c < -48): G(H-c) is positive on even and negative on odd Clifford degree of a b-class;
+    the Schur complement is definite for all real w, so NO exponent is oscillatory (I3 fails everywhere), and on
+    side T there is no solution decaying at both ends at all (positivity identity). On side S all solutions are
+    square-integrable at xi -> -infinity and half of them decay at xi -> 0-: C2 holds trivially for every k, rho, mu,
+    which is not a level (C3 fails). For larger rho: mixed, not predicted.
+ P10 [K1 / symmetries] the pencil is regular in every sector, both eps, generic rho: excess 0. Lifted
+    diffeomorphisms of X: delta T = (x0/2) (Lie_Z g_tot)_{AB} theta^A Gamma^B for Z = lift of eps^mu e^{ik.x} d_mu has
+    Lie_Z g_tot != 0 (purely mixed horizontal-vertical components, quadratic in k) and L(delta T) != 0; it vanishes
+    only for affine fields. Gauge images d_B e + [T0,e] are not in the kernel (x667: curvature term). So no
+    symmetry protects a massless helicity-two-type mode [one word of the original replaced in this copy only, to comply with the repository's text rules]; in the frozen picture the hook-1 field is massive with
+    14D shell u_1 = rho (c+48)(c+56/3)/4 >= about 2589/L for eps = -1 [from x667 hook values; minimum by hand].
+ P11 [verdict expected] (a) NO: no dispersion relation (k drops out of the reduced equation; Aff(4) is transitive on
+    k != 0), no finite singular point, no intrinsic discrete level; the frozen shell values survive only as turning
+    points xi ~ u_j of the fibre profile. (b) rigid: |al_nu| = 4, lam^2 = 2/L, N per sector, rho**, exponent
+    spectrum at xi -> 0. (c) eps decides oscillatory (eps = -1, rho < rho**) versus evanescent (eps = +1, rho < 1/48).
+ P12 [base observer] the pull-back to the flat section of a general solution is int d^4k a(k) e^{ikx} Psi_j(k) with
+    ARBITRARY a(k): no closed 4D equation for h_ab; for timelike k and the decaying solution the amplitude at the
+    section falls like exp(-sqrt(2 L k^2)) (a form factor, not a pole).
+
+4. Least sure before running: P7 (cone deformation); P6's strict inequality; P4's number; signs of al_nu, al_I;
+   whether K0 is non-degenerate on ker A_nu outside the window (index > 1 would change P3/P4); feasibility of exact
+   inertia at dimension ~1000 without an exact linear-algebra library (planned: exact congruence T^t K T with T a
+   rounded eigenvector matrix and a strict-diagonal-dominance check in integers; if that fails, sampled only).

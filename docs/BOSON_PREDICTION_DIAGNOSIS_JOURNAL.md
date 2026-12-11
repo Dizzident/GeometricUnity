@@ -30638,3 +30638,32 @@ convention under which that sector is healthy is the one Phase665 found less
 natural. The port corrected four statements of the exploration. Not a
 prediction. Next: modes with non-zero base momentum, where the mass-shell
 quantity is not constant along the fibre.
+
+### Literal background: Phases 667-668 (2026-12-10)
+
+Phase667. On the exact solution of Phase665, modes carrying base momentum
+reduce exactly to one equation along the fibre, the same for every momentum.
+It has no finite singular point, so nothing singles out a mass shell; in the
+sectors treated there is no four-dimensional dispersion relation and no
+discrete level, and a field restricted to a section obeys no closed equation
+on the base. Base diffeomorphisms give no gauge-type invariance, so nothing
+protects a massless helicity-two-type mode. For one sign convention the
+time-like-type sectors are proved healthy below an explicit threshold. The
+helicity-two sector itself was not solved.
+
+Phase668. Three claims of the independent reviewer, each tested with separate
+code and then re-implemented exactly. (1) On the spinor, nothing of rank two
+or more commutes with the Lorentz algebra as it sits in the literal geometry;
+proved for the spinor only. (2) Within the operator span, formally
+self-adjoint members always have a symbol kernel larger than gauge, so the
+draft's two assertions (variational; elliptic complex) cannot both hold for
+operators of that shape. (3) CORRECTION: Phase655 used twice the
+transgression value of the cubic coefficient. Rerun at both values: its
+structural conclusions stand, two recorded coefficients change from kappa/16
+to kappa/8, and shell values of non-chiral members move.
+
+Standing after the review. For the draft-literal geometry: the signature the
+draft adopts has no symmetric solution of this type; the one it sets aside
+has an exact one, on which no base particle interpretation appears in the
+solvable sectors. No prediction. Of the reviewer's proposed experiments, the
+odd-extension reading of the fermion fields remains untested.
