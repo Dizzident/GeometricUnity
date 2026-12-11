@@ -1,0 +1,738 @@
+{
+  "phaseId": "phase670-literal-vacuum-spin-two-sector-audit",
+  "terminalStatus": "literal-vacuum-spin-two-sector-audit-complete-no-finite-singular-point-no-four-dimensional-dispersion-relation",
+  "checksPassed": 32,
+  "checksTotal": 32,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-geometry-of-phase667-both-sides",
+      "passed": true,
+      "detail": "phase667\u0027s geometry class (linked): scaled integer frame, ray axis 3, side T eta = (-,-,-,\u002B), side S eta = (\u002B,-,-,-). side T: eta (-1,-1,-1,1), Gram (-1,-1,-1,1,2,2,-2,2,-2,-2,2,6,12,5), signature (8,6), Ric = (-5/4) g, g^-1(nu,nu) = 1/2 | side S: eta (1,-1,-1,-1), Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,12,5), signature (8,6), Ric = (-5/4) g, g^-1(nu,nu) = 1/2"
+    },
+    {
+      "checkId": "A2-stabiliser-of-the-ray-and-why-spin-needs-the-extra-term",
+      "passed": true,
+      "detail": "side T, p = omega theta^3: frame directions of Sym with p S = 0: S01,S02,S12,D0,D1 (5 traceless spatial), and the kernel of S -\u003E p S on Sym has dimension 6 (the sixth is the spatial trace D2 \u002B (6/5) I = 2 diag(1,1,1,0): True); the three remaining directions fixing p are the MIXED X_i = S03 \u002B (1/2) K03; S13 \u002B (1/2) K13; S23 \u002B (1/2) K23, not symmetric, non-zero only in column 3, hence zero on W = ker p and on every tensor power of W: True. COUNT: 6 symmetric \u002B 3 mixed (the hand-over text said \u00227 symmetric directions\u0022; the exploration\u0027s pre-run file lists \u0022five traceless spatial, the spatial trace, and X_i\u0022). Commutators of spatial symmetric directions lie in so(3) and are non-zero: [S01,S02] = (1/4) K12; [S01,S12] = (1/4) K02; [S02,S12] = (1/4) K01; [S01,D0] = (-1/2) K01: True. Hence no representation of the stabiliser has all spatial symmetric directions acting by zero while so(3) acts with spin \u003E 0: the sum over the directions fixing p of sigma(theta^a) M F(e_a) cannot vanish for spin \u003E 0 [proved]."
+    },
+    {
+      "checkId": "A3-no-finite-dimensional-representation-restricting-to-spin-two-alone",
+      "passed": true,
+      "detail": "RECALLED: finite-dimensional representations of sl(3) are completely reducible with irreducible dimensions (p\u002B1)(q\u002B1)(p\u002Bq\u002B2)/2; COMPUTED: those of dimension at most 5 are 1,3 (trivial and the two 3-dimensional ones, restricting to so(3) as D_0 and D_1), so no representation of dimension 5 restricts to D_2 alone: True. Smallest ones containing D_2 with the mixed directions trivial: Sym^2(W) and its dual (D_0 \u002B D_2, dimension 6), traceless End(W) (D_1 \u002B D_2, dimension 8); they are non-unitary (the spatial symmetric directions act by real symmetric matrices). RECALLED, not checked here: unitary representations of the stabiliser containing D_2 are infinite-dimensional and contain infinitely many spins."
+    },
+    {
+      "checkId": "S0-own-sparse-routines-equal-the-linked-ones",
+      "passed": true,
+      "detail": "this phase\u0027s delegate-free column routines for rho(A) and for the tilde maps N, N\u0027, sigma reproduce phase666\u0027s linked Curved.RhoColumn and Cl.TildeColumn on pseudo-random basis vectors (10 matrices x 500 and 3000 x 3 columns): True, True"
+    },
+    {
+      "checkId": "B1-multiplicities-by-characters",
+      "passed": true,
+      "detail": "multiplicity of D_l in V = m* (x) Lambda(m) (dimension 229376) by a weight count of the complexified stabiliser so(3): m_l = (3904,9728,11264,9024,5184,2048,512,64) for l = 0..7; sum (2l\u002B1) m_l = 229376. By sector (k,P\u002B),(k,P-),(p,P\u002B),(p,P-): l=0: 944,1036,1008,916; l=1: 2456,2368,2408,2496; l=2: 2784,2856,2848,2776; l=3: 2264,2204,2248,2308; l=4: 1272,1308,1320,1284; l=5: 512,488,512,536; l=6: 120,128,136,128; l=7: 16,12,16,20. l = 2 by Clifford degree: (1,15,85,299,751,1397,1979,2210,1979,1397,751,299,85,15,1); degree one: 15 = 7 (P\u002B, index-3 even) \u002B 4 (P\u002B, index-3 odd) \u002B 4 (P-) [proved: character count]"
+    },
+    {
+      "checkId": "B2-verified-integer-bases-of-the-multiplicity-spaces",
+      "passed": true,
+      "detail": "U_l = { v : rho(K_c) v = 0, Cas v = -l(l\u002B1) v } (zero-weight slice of the compact generator K_c = K_01 on side T, K_12 on side S; Cas = sum eta_i eta_j rho(K_ij)^2 over the stabiliser), restricted to the index classes on which the rotations by pi act as on the zero-weight vector of D_l; kernel modulo 2^31-1 block by block, rational reconstruction, EVERY vector verified in exact integers under K_c and the Casimir (lower bound); the character count is the exact dimension (upper bound) [proved]. OWN EXTENSION: bases for all l = 0..7 on side T (the exploration built l = 0, 1, 2) and l = 0, 2 on side S. side T l=0: classes (0,7), candidates 57344 in 4096 blocks (largest 111), kernel mod p 3904, verified exactly 3904, failures 0, max |entry| 10, non-zeros 81392, sectors (944,1036,1008,916), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=1: classes (4,3), candidates 57344 in 4416 blocks (largest 113), kernel mod p 9728, verified exactly 9728, failures 0, max |entry| 20, non-zeros 151904, sectors (2456,2368,2408,2496), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=2: classes (0,7), candidates 57344 in 4096 blocks (largest 111), kernel mod p 11264, verified exactly 11264, failures 0, max |entry| 9, non-zeros 147568, sectors (2784,2856,2848,2776), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=3: classes (4,3), candidates 57344 in 4416 blocks (largest 113), kernel mod p 9024, verified exactly 9024, failures 0, max |entry| 90, non-zeros 174688, sectors (2264,2204,2248,2308), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=4: classes (0,7), candidates 57344 in 4096 blocks (largest 111), kernel mod p 5184, verified exactly 5184, failures 0, max |entry| 75, non-zeros 141104, sectors (1272,1308,1320,1284), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=5: classes (4,3), candidates 57344 in 4416 blocks (largest 113), kernel mod p 2048, verified exactly 2048, failures 0, max |entry| 72, non-zeros 85248, sectors (512,488,512,536), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=6: classes (0,7), candidates 57344 in 4096 blocks (largest 111), kernel mod p 512, verified exactly 512, failures 0, max |entry| 16, non-zeros 31360, sectors (120,128,136,128), agrees with the characters by degree / sector / index-3 class: True/True/True | side T l=7: classes (4,3), candidates 57344 in 4416 blocks (largest 113), kernel mod p 64, verified exactly 64, failures 0, max |entry| 12, non-zeros 6784, sectors (16,12,16,20), agrees with the characters by degree / sector / index-3 class: True/True/True | side S l=2: classes (0,7), candidates 57344 in 4096 blocks (largest 111), kernel mod p 11264, verified exactly 11264, failures 0, max |entry| 9, non-zeros 164544, sectors (2784,2856,2848,2776), agrees with the characters by degree / sector / index-3 class: True/True/True | side S l=0: classes (0,7), candidates 57344 in 4096 blocks (largest 111), kernel mod p 3904, verified exactly 3904, failures 0, max |entry| 10, non-zeros 81392, sectors (944,1036,1008,916), agrees with the characters by degree / sector / index-3 class: True/True/True"
+    },
+    {
+      "checkId": "B0-form-builder-equals-phase667-on-its-own-basis",
+      "passed": true,
+      "detail": "control of this phase\u0027s builder: on phase667\u0027s own basis of the 3904 stabiliser invariants (linked StabInv) the forms G, H, A_nu, A_I, B, C_s built here coincide entry by entry (22917312 entries, as rationals) with phase667\u0027s linked Build, where al_nu = 4 and al_I = -2 were SOLVED for; here they are inserted and the symmetry of C_s is checked: True"
+    },
+    {
+      "checkId": "C0-diagonal-block-closes-on-U_l-operator-level",
+      "passed": true,
+      "detail": "the ray-gauge operator of phase667 ACTING ON VALUES (A_nu, A_I, B, H, C_s) maps U_l into U_l: for every basis vector and every operator the image, raised to upper components, is annihilated by rho(K_c) and by Cas \u002B l(l\u002B1) in exact integers, and has the sector labels of its source. This is the DIAGONAL BLOCK D_l: it commutes with the stabiliser, so it is a well-defined operator on U_l, but it is the true operator of a closed sector only for l = 0 (A2). G, H even and A_nu, A_I, B, C_s odd under the Clifford parity; only B changes the index-3 parity; G and H preserve the Clifford degree. l=0 T eps=-1: images outside U_l (per operator H,A_nu,A_I,B,C_s): (0,0,0,0,0); entries between different sectors (0,0,0,0,0,0); Clifford-parity violations (0,0,0,0,0,0); index-3-parity violations (0,0,0,0,0,0); degree-changing entries of G, H (0,0); G, H symmetric and A_nu, A_I, B antisymmetric: True; C_s = C \u002B C_K - 2 A_nu \u002B A_I symmetric: True (stored over 24) | l=1 T eps=-1: images outside U_l (per operator H,A_nu,A_I,B,C_s): (0,0,0,0,0); entries between different sectors (0,0,0,0,0,0); Clifford-parity violations (0,0,0,0,0,0); index-3-parity violations (0,0,0,0,0,0); degree-changing entries of G, H (0,0); G, H symmetric and A_nu, A_I, B antisymmetric: True; C_s = C \u002B C_K - 2 A_nu \u002B A_I symmetric: True (stored over 24) | l=2 T eps=-1: images outside U_l (per operator H,A_nu,A_I,B,C_s): (0,0,0,0,0); entries between different sectors (0,0,0,0,0,0); Clifford-parity violations (0,0,0,0,0,0); index-3-parity violations (0,0,0,0,0,0); degree-changing entries of G, H (0,0); G, H symmetric and A_nu, A_I, B antisymmetric: True; C_s = C \u002B C_K - 2 A_nu \u002B A_I symmetric: True (stored over 24)"
+    },
+    {
+      "checkId": "B3-l0-control-through-the-new-code-path",
+      "passed": true,
+      "detail": "U_0 built by the zero-weight / Casimir route (a different basis of the space of phase667) and this phase\u0027s builder: sector dimensions (944,1036,1008,916), N = rank A_nu = (498,580,566,492), total 2136 [phase667: 498, 580, 566, 492, total 2136]. (k,P\u002B): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 198916; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (k,P-): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 207936; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (p,P\u002B): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 195364; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (p,P-): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 179776; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True"
+    },
+    {
+      "checkId": "C1-spin-two-diagonal-block-ranks-exact-side-T-eps-minus",
+      "passed": true,
+      "detail": "N = rank A_nu on U_2 as EXACT ranks (rank modulo two primes = lower bound; exactly verified integer kernel of complementary dimension = upper bound): (k,P\u002B): dim 2784, N = 1494 = 748 \u002B 746 by index-3 class (ok), dim ker = 1290 (max |entry| 486); (k,P-): dim 2856, N = 1556 = 778 \u002B 778 by index-3 class (ok), dim ker = 1300 (max |entry| 972); (p,P\u002B): dim 2848, N = 1560 = 778 \u002B 782 by index-3 class (ok), dim ker = 1288 (max |entry| 300); (p,P-): dim 2776, N = 1500 = 750 \u002B 750 by index-3 class (ok), dim ker = 1276 (max |entry| 504). Total N = 6110 of 11264; algebraic part dim ker A_nu = 5154"
+    },
+    {
+      "checkId": "C2-spin-two-diagonal-block-compressions-vanish-no-finite-singular-point",
+      "passed": true,
+      "detail": "side T, eps = -1, U_2: (k,P\u002B): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1664100; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (k,P-): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1690000; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (p,P\u002B): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1658944; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (p,P-): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1628176; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True. Hence in the diagonal block the coefficient of s~^N in det(s~ A_nu \u002B sig~ A_I \u002B i omega B \u002B C_s \u002B x0 (H - cG)) is det(A_nu on its range) x det(x0 (H - cG) on ker A_nu), independent of omega and sig~: index 1 wherever (H - cG) is non-degenerate on ker A_nu, exactly N exponents at every omega, and NO finite singular point; omega = 0 regular singular, infinity irregular [proved for the compressions; the determinant argument is phase667\u0027s, inferred]"
+    },
+    {
+      "checkId": "C5-l1-diagonal-block",
+      "passed": true,
+      "detail": "U_1 (dimension 9728): (k,P\u002B): dim 2456, N = 1352 = 668 \u002B 684 by index-3 class (ok), dim ker = 1104 (max |entry| 600); (k,P-): dim 2368, N = 1276 = 638 \u002B 638 by index-3 class (ok), dim ker = 1092 (max |entry| 640); (p,P\u002B): dim 2408, N = 1304 = 660 \u002B 644 by index-3 class (ok), dim ker = 1104 (max |entry| 720); (p,P-): dim 2496, N = 1376 = 688 \u002B 688 by index-3 class (ok), dim ker = 1120 (max |entry| 720); total N = 5308. (k,P\u002B): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1218816; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (k,P-): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1192464; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (p,P\u002B): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1218816; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True; (p,P-): non-zero entries of the compressions of B, C_s, A_I to ker A_nu: 0, 0, 0 of 1254400; (H - cG) non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1): True, True; pencil of full rank at two rational points (mod 2^31-1): True"
+    },
+    {
+      "checkId": "C4-degree-chain-of-the-first-order-part",
+      "passed": true,
+      "detail": "Clifford degrees coupled by A_nu, A_I, B, C_s (exact): (k,P\u002B): degrees (dims) 1(11) 2(49) 5(677) 6(1005) 9(677) 10(353) 13(11) 14(1); coupled pairs 1-2 2-5 5-6 6-9 9-10 10-13 | (k,P-): degrees (dims) 1(4) 2(36) 5(720) 6(974) 9(720) 10(398) 13(4); coupled pairs 1-2 2-5 5-6 6-9 9-10 10-13 | (p,P\u002B): degrees (dims) 0(1) 3(147) 4(353) 7(1146) 8(1005) 11(147) 12(49); coupled pairs 0-3 3-4 4-7 7-8 8-11 11-12 | (p,P-): degrees (dims) 3(152) 4(398) 7(1064) 8(974) 11(152) 12(36); coupled pairs 3-4 4-7 7-8 8-11 11-12. Sector (k,P\u002B): chain 1-2-5-6-9-10-13; the single degree-14 vector is NOT coupled to anything by the first-order part (as phase667 found for l = 0) and H vanishes on it (True): a separate algebraic 1 x 1 block x0 (0 - c) G"
+    },
+    {
+      "checkId": "F1-sign-of-G-and-spectral-bound-on-U_2",
+      "passed": true,
+      "detail": "eps = -1, side T: on all 229376 monomials theta_b (x) e_J the sign of G is (-1)^(number of indices 0,1,2 carried) (violations 0); every basis vector of U_l lies in one index class, so G = s E on each sector with E a positive-definite Gram matrix and s = \u002B1 on P\u002B, -1 on P- (diagonal signs uniform: True) [proved]. Spectral bound: for every basis vector of U_2 and of U_1 the product over the table values of phase666 for its Clifford degree (existing components only) of (H - value) vanishes in the full space (violations 0, 0); least table value -48 (= -48 required: True); so E (H \u002B 48) \u003E= 0 on every sector of U_2 and U_1 [proved]. Table (degree: values): 0: 0; 1: -48,48,624; 2: -56/3,112/3,224; 3: -128/3,128,1408/3; 4: -24,96,240; 5: -112/3,560/3,336; 6: -88/3,176,704/3; 7: -32,224,224; 8: -104/3,832/3,208; 9: -80/3,240,400/3; 10: -40,400,160; 11: -64/3,704/3,64; 12: -136/3,544,272/3; 13: -16,208,16; 14: 0"
+    },
+    {
+      "checkId": "A4-naive-restriction-to-spin-two-is-not-closed-the-construction-on-Sym2W-is",
+      "passed": true,
+      "detail": "(i) representation level: X -\u003E (y -\u003E X y \u002B y X^t) is a representation of gl(3) on the 6-dimensional Sym^2(W) (all 81 commutators on 6 basis tensors: True); its traceless projection on the 5-dimensional traceless part is NOT a representation of the spatial symmetric directions (True; first defect: [F~(S00),F~(S01)] - F~([S00,S01]) on a traceless tensor has entries (0,0,0,4/3,0,0)); the trace parts e_a z \u002B z e_a = c_a delta \u002B y_a are c_a = {D1: 2} (scaled frame). (ii) operator level: the coupling X_0 has non-zero blocks U_2 -\u003E U_0 and U_0 -\u003E U_2 in every sector (non-zero entries X02: 23311,24809,25029,23531; X20: 23311,24809,25029,23531; X22: 58964,61924,65268,62308), so the true operator of a mode whose polarisation has a spin-two part does NOT preserve the spin-two part: \u0022the ray-gauge operator restricted to spin two\u0022 is not a closed sector, it is the polarisation-independent diagonal part (C0). (iii) the corrected construction closes: for every basis vector of U_2 the image (X_0 M)(delta) lies in U_0 (failures 0) and the part of (X_0 M)(z) coming from v lies in U_2 (failures 0); for every basis vector of U_0 the part of (X_0 M)(z) coming from u lies in U_2 (failures 0); entries between different sectors: 0. Convention: rho(K_ij) acts on the axes e_0, e_1, e_2 as E_ij - E_ji (True); M(y) for traceless y from v = M(z) through five words in the generators; four redundant words reproduce the same M on every basis vector (failures 0), i.e. every basis vector of U_2 generates a copy of D_2 with the stated intertwiner. [all exact]"
+    },
+    {
+      "checkId": "B4-real-zero-weight-slice-and-the-schur-factor",
+      "passed": true,
+      "detail": "U_2 is identified with the REAL space of zero-weight vectors v = M(z), z = diag(1,1,-2), |z|^2 = 6; the invariant form on Hom(D_2, V) is sum_i G(M(y_i), M\u0027(y_i)) / |y_i|^2 over an orthogonal basis y_i of the traceless symmetric tensors, and equals (5/6) G(v, v\u0027) by Schur\u0027s lemma [recalled]; VERIFIED exactly on all 5151 pairs of basis vectors of U_2 of Clifford degree at most 2 (failures 0). For U_0, u = M(delta), |delta|^2 = 3: G(u,u\u0027)/3. Weighted form of the closed sector: \u003CM,M\u0027\u003E = G(u,u\u0027)/3 \u002B (5/6) G(v,v\u0027)."
+    },
+    {
+      "checkId": "D1-sym2W-closed-sector-coupling-antisymmetric",
+      "passed": true,
+      "detail": "F = Sym^2(W), M \u003C-\u003E (u, v) in U_0 \u002B U_2, side T, eps = -1. Operator: diagonal blocks minus the extra term -(2/3)(A_I - A_nu) - X_0 (the spatial trace acts on F by the scalar 2 and its dual covector is (tr - nu)/3), i.e. s~ = s \u002B 2 \u002B 2/3, sig~ = sig - 1 - 2/3, and the coupling X_0. Dimensions (3728,3892,3856,3692). For the weighted form G(u,u\u0027)/3 \u002B (5/6) G(v,v\u0027) the coupling is EXACTLY antisymmetric: (1/3) X02 = -(5/6) X20^t and X22 = -X22^t in all four sectors: True (integer scales L02, L20, L22 = 12, 3, 12). So the pencil s~ A_nu \u002B K0 - X_0 is real but NOT symmetric: the sector is non-unitary in this normalisation."
+    },
+    {
+      "checkId": "D2-sym2W-compression-vanishes-N-adds-no-finite-singular-point",
+      "passed": true,
+      "detail": "(k,P\u002B): dim 944 \u002B 2784 = 3728; ker A_nu 446 \u002B 1290; non-zero entries of the compressions of X_0 (blocks 02, 20, 22): 0, 0, 0; N = 498 \u002B 1494 = 1992; (k,P-): dim 1036 \u002B 2856 = 3892; ker A_nu 456 \u002B 1300; non-zero entries of the compressions of X_0 (blocks 02, 20, 22): 0, 0, 0; N = 580 \u002B 1556 = 2136; (p,P\u002B): dim 1008 \u002B 2848 = 3856; ker A_nu 442 \u002B 1288; non-zero entries of the compressions of X_0 (blocks 02, 20, 22): 0, 0, 0; N = 566 \u002B 1560 = 2126; (p,P-): dim 916 \u002B 2776 = 3692; ker A_nu 424 \u002B 1276; non-zero entries of the compressions of X_0 (blocks 02, 20, 22): 0, 0, 0; N = 492 \u002B 1500 = 1992. With C2 and B3 (compressions of B, C_s, A_I vanish and (H - cG) is non-degenerate on ker A_nu in both blocks): the leading coefficient in s~ is independent of omega, N = N_0 \u002B N_2 exponents at every omega, NO finite singular point in the closed sector either [compressions proved; determinant argument inferred]"
+    },
+    {
+      "checkId": "D3-sym2W-pencil-regular",
+      "passed": true,
+      "detail": "rank of s~ A_nu \u002B sig~ A_I \u002B i omega B \u002B C_s \u002B x0 (H - cG) - X_0 on U_0 \u002B U_2 at (s~, sig~, omega, x0) = (3/7, 2/5, 5/3, 1/10) modulo 2^31 - 1: (3728,3892,3856,3692) of (3728,3892,3856,3692): generic kernel 0, the pencil is regular (a full rank modulo a prime proves a full rank) [proved; the exploration used two primes at the same point]"
+    },
+    {
+      "checkId": "E1-transverse-traceless-degree-one-mode-located",
+      "passed": true,
+      "detail": "v_TT = sum_{a,b\u003C3} z_ab theta^a (x) Gamma^b, z = diag(1,1,-2) (Clifford degree one, both indices on the base, traceless, transverse to p), eps = -1: degree-one part of (k,P\u002B): dim 11 (index-3 even 7, odd 4), degree two 49, degree five 677; v_TT in the span: True (1 non-zero coefficient(s)), index-3 class(es) {0}; H on degree one: (H\u002B48)(H-48) = 0: True, multiplicities 7 at -48 and 4 at 48; H v_TT = -48 v_TT: True; G(v_TT,v_TT) = 6; first-order part couples degree one only to degree two: True; degree two is coupled to degrees {1,5}; H on degree two annihilated by (H\u002B56/3)(H-112/3)(H-224): True, multiplicities 37,11,1; images of v_TT in the H-eigenspaces (-56/3, 112/3, 224) of degree two, G-norm^2 / G(v_TT,v_TT): A_nu (2,0,0), B (4,0,0), C_s (245/26,0,144/13). It lies in U_2, sector (k,P\u002B), index-3-even class, is a pure hook vector (algebraic value -48), and A_nu v_TT != 0 (True): it is NOT in the algebraic part, it is a dynamical component of the system [computed, exact rationals]"
+    },
+    {
+      "checkId": "F0-certificate-self-test",
+      "passed": true,
+      "detail": "this phase\u0027s congruence certificate (pivoted factorisation proposal, exact 128-bit verification of scaled diagonal dominance) on the index-3-even block of the l = 0 sector (k,P\u002B) of phase667, definite and indefinite cases: rho = 1/100: dim 486: (0,486) (pivot swaps 483) against phase667\u0027s certificate (0,486) (cholesky); dim 23: (0,23) against fraction-free elimination (0,23,0); rho = 1/40: dim 486: (1,485) (pivot swaps 480) against phase667\u0027s certificate (1,485) (eigen); dim 23: (1,22) against fraction-free elimination (1,22,0); rho = 1/10: dim 486: (2,484) (pivot swaps 476) against phase667\u0027s certificate (2,484) (eigen); dim 23: (1,22) against fraction-free elimination (1,22,0)"
+    },
+    {
+      "checkId": "F0b-full-size-cross-check-against-the-phase667-certificate",
+      "passed": true,
+      "detail": "sector (p,P\u002B), index-3-even block (dimension 1416), rho = 74289/3276800 (just above the first loss of definiteness): this phase\u0027s certificate (1,1415) (pivot swaps 1408, working precision 40 bits) and phase667\u0027s linked certificate (1,1415) (independent proposal by an eigen-decomposition, independent exact verification) agree"
+    },
+    {
+      "checkId": "F2-K0-definite-on-all-four-spin-two-sectors-for-rho-up-to-one-fiftieth",
+      "passed": true,
+      "detail": "eps = -1, side T, diagonal block on U_2. ARGUMENT (own variant of phase667\u0027s concavity argument, tangent line instead of a constant): with G = s E, E \u003E 0, x = x0, rho = x^2, F(x) := - s x K0(x) = (15/2) E - x s C_s - x^2 (sH \u002B 48 E) \u002B 360 x^2 E, and sH \u002B 48 E \u003E= 0 (F1). For any x1 the function R(x) := F(x) - 360 (x - x1)^2 E = (15/2 - 360 x1^2) E - x s C_s - x^2 (sH \u002B 48E) \u002B 720 x x1 E is concave in x; R(0) = (15/2 - 360 rho1) E \u003E 0 iff rho1 \u003C 1/48, and R(x1) = F(x1). Hence: if K0 is definite at ONE rho1 \u003C 1/48 then F \u003E= R \u003E 0 on [0, x1], i.e. K0 is definite on all of (0, rho1], with sign -s. Certificates at rho1 = 1/50 (exact inertia of the congruent form Khat on the two index-3 classes): (k,P\u002B): Khat(1/50), c = 687: (0,1400) \u002B (0,1384) -\u003E negative definite: True; (k,P-): Khat(1/50), c = 687: (1428,0) \u002B (1428,0) -\u003E positive definite: True; (p,P\u002B): Khat(1/50), c = 687: (0,1416) \u002B (0,1432) -\u003E negative definite: True; (p,P-): Khat(1/50), c = 687: (1388,0) \u002B (1388,0) -\u003E positive definite: True. Signs -, \u002B, -, \u002B. Since rho** = 0.0173267... of phase667 (sector (k,0) of l = 0) is below 1/50, the spin-two diagonal block does NOT tighten the phase667 threshold [proved]. The exploration proved the same by 29-step chains per sector (116 certificate pairs); here one certificate pair per sector suffices."
+    },
+    {
+      "checkId": "F3-first-loss-of-definiteness-certified-brackets",
+      "passed": true,
+      "detail": "ARGUMENT: for a step [x_i, x_j] take the tangent at the right end: R(x) = F(x) - 360 (x - x_j)^2 E is concave, R(x_j) = F(x_j), R(x_i) = F(x_i) - 360 (x_j - x_i)^2 E; in terms of Khat(rho_i) this is c lowered by 360 (sqrt(rho_j/rho_i) - 1)^2, bounded above with a rational q \u003E= sqrt(rho_j/rho_i) (q^2 \u003E= rho_j/rho_i checked exactly) and then rounded DOWN to a multiple of 1/1024; both only weaken the matrix. Each certificate at rho_i (lowered c) also proves F(x_i) \u003E 0. The first step starts from F2. End points lo, hi are the exploration\u0027s bisection end points (inputs); every verdict is a certificate of this phase. RESULT: (k,P\u002B): definite on (0, 0.052943038940] (2 certificate pairs: rho = 1/50 (0.020000000000), c lowered by 141.530273: (0,1400) \u002B (0,1384) | rho = 138787/2621440 (0.052943038940), c lowered by 0.000000: (0,1400) \u002B (0,1384)): True; at rho = 13879/262144 = 0.052944183349: (0,1400) \u002B (1,1383), total (1,2783), not definite: True || (k,P-): definite on (0, 0.051033020019] (2 certificate pairs: rho = 1/50 (0.020000000000), c lowered by 128.474609: (1428,0) \u002B (1428,0) | rho = 6689/131072 (0.051033020019), c lowered by 0.000000: (1428,0) \u002B (1428,0)): True; at rho = 133783/2621440 = 0.051034164428: (1427,1) \u002B (1427,1), total (2854,2), not definite: True || (p,P\u002B): definite on (0, 0.022671198844] (2 certificate pairs: rho = 1/50 (0.020000000000), c lowered by 1.506835: (0,1416) \u002B (0,1432) | rho = 950899/41943040 (0.022671198844), c lowered by 0.000000: (0,1416) \u002B (0,1432)): True; at rho = 74289/3276800 = 0.022671203613: (1,1415) \u002B (0,1432), total (1,2847), not definite: True || (p,P-): definite on (0, 0.032704162597] (2 certificate pairs: rho = 1/50 (0.020000000000), c lowered by 27.973632: (1388,0) \u002B (1388,0) | rho = 21433/655360 (0.032704162597), c lowered by 0.000000: (1388,0) \u002B (1388,0)): True; at rho = 17147/524288 = 0.032705307006: (1387,1) \u002B (1387,1), total (2774,2), not definite: True. So the FIRST loss of definiteness of K0 lies in (lo, hi) in each sector [proved; a strengthening: the exploration had these brackets from a sampled bisection, with certificates only at the points visited]."
+    },
+    {
+      "checkId": "F4-sampled-exact-inertia-side-T-eps-minus",
+      "passed": true,
+      "detail": "exact inertia (pos,neg) of Khat(rho) (congruent to K0 for x0 \u003E 0), direct certificates on the two index-3 classes, at the exploration\u0027s eight rho: (k,P\u002B): 1/400: (0,2784) = (0,1400) \u002B (0,1384); 1/100: (0,2784) = (0,1400) \u002B (0,1384); 1/64: (0,2784) = (0,1400) \u002B (0,1384); 1/55: (0,2784) = (0,1400) \u002B (0,1384); 1/50: (0,2784) = (0,1400) \u002B (0,1384); 1/40: (0,2784) = (0,1400) \u002B (0,1384); 1/10: (11,2773) = (4,1396) \u002B (7,1377); 1: (40,2744) = (19,1381) \u002B (21,1363) || (k,P-): 1/400: (2856,0) = (1428,0) \u002B (1428,0); 1/100: (2856,0) = (1428,0) \u002B (1428,0); 1/64: (2856,0) = (1428,0) \u002B (1428,0); 1/55: (2856,0) = (1428,0) \u002B (1428,0); 1/50: (2856,0) = (1428,0) \u002B (1428,0); 1/40: (2856,0) = (1428,0) \u002B (1428,0); 1/10: (2844,12) = (1422,6) \u002B (1422,6); 1: (2808,48) = (1404,24) \u002B (1404,24) || (p,P\u002B): 1/400: (0,2848) = (0,1416) \u002B (0,1432); 1/100: (0,2848) = (0,1416) \u002B (0,1432); 1/64: (0,2848) = (0,1416) \u002B (0,1432); 1/55: (0,2848) = (0,1416) \u002B (0,1432); 1/50: (0,2848) = (0,1416) \u002B (0,1432); 1/40: (1,2847) = (1,1415) \u002B (0,1432); 1/10: (5,2843) = (3,1413) \u002B (2,1430); 1: (5,2843) = (3,1413) \u002B (2,1430) || (p,P-): 1/400: (2776,0) = (1388,0) \u002B (1388,0); 1/100: (2776,0) = (1388,0) \u002B (1388,0); 1/64: (2776,0) = (1388,0) \u002B (1388,0); 1/55: (2776,0) = (1388,0) \u002B (1388,0); 1/50: (2776,0) = (1388,0) \u002B (1388,0); 1/40: (2776,0) = (1388,0) \u002B (1388,0); 1/10: (2774,2) = (1387,1) \u002B (1387,1); 1: (2774,2) = (1387,1) \u002B (1387,1). All 64 certificates obtained: True; disagreements with the exploration\u0027s 32 sector inertias: 0; indefinite in every sector at rho = 1/10 and at rho = 1: True [sampled]"
+    },
+    {
+      "checkId": "F5-own-addition-l1-diagonal-block-definite-up-to-one-fiftieth",
+      "passed": true,
+      "detail": "by the argument of F2 (spectral bound on U_1: F1) one certificate pair at rho = 1/50 per sector proves that K0 of the l = 1 diagonal block is definite on (0, 1/50], signs -, \u002B, -, \u002B: (k,P\u002B) (dim 2456): (0,1212) \u002B (0,1244): True; (k,P-) (dim 2368): (1184,0) \u002B (1184,0): True; (p,P\u002B) (dim 2408): (0,1220) \u002B (0,1188): True; (p,P-) (dim 2496): (1248,0) \u002B (1248,0): True [proved; the exploration sampled four rho]"
+    },
+    {
+      "checkId": "C3-spin-two-diagonal-block-other-three-cases-ranks-exact",
+      "passed": true,
+      "detail": "the same construction for (side T, eps = \u002B1), (side S, eps = -1), (side S, eps = \u002B1) on U_2; closure and gradings: l=2 T eps=1: images outside U_l (per operator H,A_nu,A_I,B,C_s): (0,0,0,0,0); entries between different sectors (0,0,0,0,0,0); Clifford-parity violations (0,0,0,0,0,0); index-3-parity violations (0,0,0,0,0,0); degree-changing entries of G, H (0,0); G, H symmetric and A_nu, A_I, B antisymmetric: True; C_s = C \u002B C_K - 2 A_nu \u002B A_I symmetric: True (stored over 24) | l=2 S eps=-1: images outside U_l (per operator H,A_nu,A_I,B,C_s): (0,0,0,0,0); entries between different sectors (0,0,0,0,0,0); Clifford-parity violations (0,0,0,0,0,0); index-3-parity violations (0,0,0,0,0,0); degree-changing entries of G, H (0,0); G, H symmetric and A_nu, A_I, B antisymmetric: True; C_s = C \u002B C_K - 2 A_nu \u002B A_I symmetric: True (stored over 24) | l=2 S eps=1: images outside U_l (per operator H,A_nu,A_I,B,C_s): (0,0,0,0,0); entries between different sectors (0,0,0,0,0,0); Clifford-parity violations (0,0,0,0,0,0); index-3-parity violations (0,0,0,0,0,0); degree-changing entries of G, H (0,0); G, H symmetric and A_nu, A_I, B antisymmetric: True; C_s = C \u002B C_K - 2 A_nu \u002B A_I symmetric: True (stored over 24). EXACT ranks: T eps=\u002B1: (k,P\u002B): dim 2784, N = 1494 = 748 \u002B 746 by index-3 class (ok), dim ker = 1290 (max |entry| 486); (k,P-): dim 2856, N = 1556 = 778 \u002B 778 by index-3 class (ok), dim ker = 1300 (max |entry| 972); (p,P\u002B): dim 2848, N = 1560 = 778 \u002B 782 by index-3 class (ok), dim ker = 1288 (max |entry| 300); (p,P-): dim 2776, N = 1500 = 750 \u002B 750 by index-3 class (ok), dim ker = 1276 (max |entry| 504) || S eps=-1: (k,P\u002B): dim 2784, N = 1494 = 748 \u002B 746 by index-3 class (ok), dim ker = 1290 (max |entry| 480); (k,P-): dim 2856, N = 1556 = 778 \u002B 778 by index-3 class (ok), dim ker = 1300 (max |entry| 540); (p,P\u002B): dim 2848, N = 1560 = 778 \u002B 782 by index-3 class (ok), dim ker = 1288 (max |entry| 240); (p,P-): dim 2776, N = 1500 = 750 \u002B 750 by index-3 class (ok), dim ker = 1276 (max |entry| 420) || S eps=\u002B1: (k,P\u002B): dim 2784, N = 1494 = 748 \u002B 746 by index-3 class (ok), dim ker = 1290 (max |entry| 480); (k,P-): dim 2856, N = 1556 = 778 \u002B 778 by index-3 class (ok), dim ker = 1300 (max |entry| 540); (p,P\u002B): dim 2848, N = 1560 = 778 \u002B 782 by index-3 class (ok), dim ker = 1288 (max |entry| 240); (p,P-): dim 2776, N = 1500 = 750 \u002B 750 by index-3 class (ok), dim ker = 1276 (max |entry| 420). Compressions of B, C_s, A_I to ker A_nu vanish and (H - cG) is non-degenerate on ker A_nu at x0 = 1/10, 2 (mod 2^31-1) in all twelve sectors: True. N = 1494, 1556, 1560, 1500 in all sixteen cases (4 sectors, 2 sides, 2 signs). STRENGTHENING: the exploration had the eps = \u002B1 ranks modulo two primes only and did not treat (S, \u002B1). The full-pencil regularity is checked for (T, -1) only (C2)."
+    },
+    {
+      "checkId": "F6-eps-plus-even-and-odd-blocks-opposite-definite",
+      "passed": true,
+      "detail": "eps = \u002B1, side T, U_2: on all monomials the sign of G is (-1)^(number of indices 0,1,2 carried) (-1)^(Clifford degree) (violations 0); spectral table holds on U_2 (violations 0). 216 certificates on the blocks of fixed Clifford degree and index-3 class (M = H - cG couples neither; largest block 576): (k,P\u002B) rho=1/400 (c = -2688): M_ee (1408,0), M_oo (0,1376); (k,P\u002B) rho=1/100 (c = -438): M_ee (1408,0), M_oo (0,1376); (k,P\u002B) rho=1/64 (c = -168): M_ee (1408,0), M_oo (0,1376); (k,P\u002B) rho=1/50 (c = -63): M_ee (1408,0), M_oo (0,1376); (k,P-) rho=1/400 (c = -2688): M_ee (0,1408), M_oo (1448,0); (k,P-) rho=1/100 (c = -438): M_ee (0,1408), M_oo (1448,0); (k,P-) rho=1/64 (c = -168): M_ee (0,1408), M_oo (1448,0); (k,P-) rho=1/50 (c = -63): M_ee (0,1408), M_oo (1448,0); (p,P\u002B) rho=1/400 (c = -2688): M_ee (1408,0), M_oo (0,1440); (p,P\u002B) rho=1/100 (c = -438): M_ee (1408,0), M_oo (0,1440); (p,P\u002B) rho=1/64 (c = -168): M_ee (1408,0), M_oo (0,1440); (p,P\u002B) rho=1/50 (c = -63): M_ee (1408,0), M_oo (0,1440); (p,P-) rho=1/400 (c = -2688): M_ee (0,1408), M_oo (1368,0); (p,P-) rho=1/100 (c = -438): M_ee (0,1408), M_oo (1368,0); (p,P-) rho=1/64 (c = -168): M_ee (0,1408), M_oo (1368,0); (p,P-) rho=1/50 (c = -63): M_ee (0,1408), M_oo (1368,0). So at the sampled rho the even and odd blocks of M = H - cG are definite of opposite signs in every sector [sampled], as for l = 0 in phase667. With F1-type facts (G = s (-1)^deg E, spec(H) \u003E= -48 \u003E c exactly when rho \u003C 1/48) the statement holds for every rho \u003C 1/48 [proved given the two facts just checked; phase667\u0027s argument]. Consequence [proved from the block signs]: Khat = [[M_ee, C_s],[C_s^t, rho M_oo]] has inertia exactly (number of even, number of odd) or the reverse, strongly indefinite; no exponent of the diagonal block is oscillatory (phase667, section 3.E, argument unchanged)."
+    },
+    {
+      "checkId": "F7-space-like-type-side-opposite-signs-on-the-two-index-3-classes",
+      "passed": true,
+      "detail": "eps = -1, side S (xi \u003C 0), U_2: on all monomials the sign of G is (-1)^(number of indices 1,2,3 carried) (violations 0); on the index classes of U_2 (indices 1 and 2 of equal parity) this is (-1)^(index-3 parity), so G is indefinite on every sector. Exact inertia of Khat on the two index-3 classes at rho = 1/400, 1/100, 1/64: (k,P\u002B) rho=1/400: index-3 even (0,1400), odd (1384,0); (k,P\u002B) rho=1/100: index-3 even (0,1400), odd (1384,0); (k,P\u002B) rho=1/64: index-3 even (0,1400), odd (1384,0); (k,P-) rho=1/400: index-3 even (0,1428), odd (1428,0); (k,P-) rho=1/100: index-3 even (0,1428), odd (1428,0); (k,P-) rho=1/64: index-3 even (0,1428), odd (1428,0); (p,P\u002B) rho=1/400: index-3 even (0,1416), odd (1432,0); (p,P\u002B) rho=1/100: index-3 even (0,1416), odd (1432,0); (p,P\u002B) rho=1/64: index-3 even (0,1416), odd (1432,0); (p,P-) rho=1/400: index-3 even (0,1388), odd (1388,0); (p,P-) rho=1/100: index-3 even (0,1388), odd (1388,0); (p,P-) rho=1/64: index-3 even (0,1388), odd (1388,0). In every sector the zero-frequency form is negative definite on the index-3-even class and positive definite on the odd class [sampled; 24 certificates]: both signs occur inside every closed sector of the diagonal block."
+    },
+    {
+      "checkId": "E2-leading-order-effective-relation-for-the-transverse-traceless-mode",
+      "passed": true,
+      "detail": "eliminate Clifford degree two from the degree-one equation with (x0 (H - c))^-1 on degree two only (leading order in 1/c, i.e. rho -\u003E 0; the coupling of degree two to degree five and every off-diagonal coupling inside degree one are IGNORED): diagonal element on v_TT of rho (H - cG)_11 - sum_mu Q_mu/(mu - c), Q_mu = - s~^2 [ss] \u002B xi [oo] \u002B [cc] \u002B s~ [s] \u002B i omega [o] - i s~ omega [so], xi = omega^2. eps = -1: G(v_TT,v_TT) = 6; diagonal elements / G(v_TT,v_TT) on the eigenvalues (-56/3, 112/3, 224): ss (2,0,0), oo (4,0,0), cc (245/26,0,144/13), s (0,0,0), o (0,0,0), so (0,0,0); R_mu symmetric: True; couplings of v_TT to the G-orthogonal complement of degree one present: ss (False,False,False), oo (False,False,False), cc (True,False,True), s (True,False,True), o (True,False,True), so (False,False,False); relation: xi - (1/2) s~^2 = (1/4) rho (c\u002B48)(c\u002B56/3) - (245/104) - (36/13) (c\u002B56/3)/(c-224): True || eps = 1: G(v_TT,v_TT) = -6; diagonal elements / G(v_TT,v_TT) on the eigenvalues (-56/3, 112/3, 224): ss (-2,0,0), oo (-4,0,0), cc (-245/26,0,-144/13), s (0,0,0), o (0,0,0), so (0,0,0); R_mu symmetric: True; couplings of v_TT to the G-orthogonal complement of degree one present: ss (False,False,False), oo (False,False,False), cc (True,False,True), s (True,False,True), o (True,False,True), so (False,False,False); relation: xi - (1/2) s~^2 = (-1/4) rho (c\u002B48)(c\u002B56/3) - (245/104) - (36/13) (c\u002B56/3)/(c-224): True. RESULT (both signs): xi - s~^2/2 = u_TT = -eps rho (c\u002B48)(c\u002B56/3)/4 - 245/104 - (36/13)(c\u002B56/3)/(c-224). It is ASYMPTOTIC in 1/c, it is not the equation of a closed sector (off-diagonal couplings present: see above), and it contains the fibre derivative (s~ \u003C-\u003E omega d/domega \u002B 2) with the non-zero coefficient 1/2: it is a relation on the 14-dimensional total space, NOT an equation on the base [computed, exact rationals]."
+    },
+    {
+      "checkId": "E3-second-order-part-agrees-with-the-phase666-hook-one-shell",
+      "passed": true,
+      "detail": "phase666 (frozen coefficients, section on hook shells): u = -eps rho (mu_1 - c)(mu_2 - c)/4 with the hook values mu_1 = -48, mu_2 = -56/3 (phase667\u0027s linked table), u the norm of the total 14-dimensional momentum. Here: the second-order part of the relation is xi - (ss/oo) s~^2 with ss/oo = 1/2 = g^-1(nu,nu) (1/2), i.e. the same quadratic form restricted to the ray, and the leading term -eps rho (c\u002B48)(c\u002B56/3)/4 is the hook-1 shell value: agreement of the second-order part and of the leading term; the terms -245/104 and -(36/13)(c\u002B56/3)/(c-224) are curvature corrections absent from the frozen picture [computed]"
+    },
+    {
+      "checkId": "A5-own-addition-extra-term-tested-on-polarised-test-fields",
+      "passed": true,
+      "detail": "phase667\u0027s general operator sum_A sigma(theta^A) nabla_A (linked Calc, exact Gaussian-rational polynomial arithmetic on the full 229376-component space) applied to four V-valued equivariant fields of degree two in a constant vector eps (frame components e = A^-1 eps), restricted to the ray p = omega theta^3 and to the transverse surface e^3 = 0 (multiplication by the invariant p.e commutes with the operator, so the restriction is legitimate), and compared with the reduced operator of the closed sector F = Sym^2(W) evaluated on (u, v) = (M(delta), M(z)): diagonal ray-gauge operator on values minus (2/3)(A_I - A_nu) minus X_0 (M(y) for traceless y from v through the so(3) words). theta(e) (x) Gamma(e): equivariant under the six isotropy generators True; 16 coefficients; general operator on the ray: 303 coefficients; u has 3, v has 3 coefficients; delta-component reproduced True, z-component reproduced True; wrong variants (X_0 with the opposite sign; X_0 dropped; trace scalar 2/3 replaced by 0; trace scalar with the opposite sign; isotropy term dropped) reproduce (delta,z): (False,False) (False,False) (False,False) (False,False) (False,False) | xi theta(e) (x) Gamma(e): equivariant under the six isotropy generators True; 64 coefficients; general operator on the ray: 303 coefficients; u has 3, v has 3 coefficients; delta-component reproduced True, z-component reproduced True; wrong variants (X_0 with the opposite sign; X_0 dropped; trace scalar 2/3 replaced by 0; trace scalar with the opposite sign; isotropy term dropped) reproduce (delta,z): (False,False) (False,False) (False,False) (False,False) (False,False) | theta(e) (x) Gamma(p)^Gamma(e): equivariant under the six isotropy generators True; 48 coefficients; general operator on the ray: 86 coefficients; u has 3, v has 3 coefficients; delta-component reproduced True, z-component reproduced True; wrong variants (X_0 with the opposite sign; X_0 dropped; trace scalar 2/3 replaced by 0; trace scalar with the opposite sign; isotropy term dropped) reproduce (delta,z): (True,False) (True,False) (False,True) (False,True) (False,True) | N_e (x) p-slash (N_e = e e^t eta as a fibre vector): equivariant under the six isotropy generators True; 76 coefficients; general operator on the ray: 296 coefficients; u has 2, v has 1 coefficients; delta-component reproduced True, z-component reproduced True; wrong variants (X_0 with the opposite sign; X_0 dropped; trace scalar 2/3 replaced by 0; trace scalar with the opposite sign; isotropy term dropped) reproduce (delta,z): (True,False) (True,False) (False,False) (False,False) (False,False). The v-component of the first field is v_TT itself: True. Fields on which ALL five wrong variants fail: 4 of 4. LINK to the sector forms: for all 160 basis vectors of U_2 and U_0 of Clifford degree at most 2 the same polynomial routine for X_0 reproduces the corresponding columns of the integer forms X02, X22, X20 used in D1-D3 (548384 entries, failures 0). So the sign and the normalisation of the extra term (coupling X_0, trace scalar 2/3, isotropy term) are validated on these test fields, for the components f = delta and f = z [computed; four fields, not a proof for all fields; the exploration had only the structural validation]."
+    }
+  ],
+  "tables": {
+    "multiplicities": [
+      3904,
+      9728,
+      11264,
+      9024,
+      5184,
+      2048,
+      512,
+      64
+    ],
+    "multiplicitiesBySector": [
+      [
+        944,
+        1036,
+        1008,
+        916
+      ],
+      [
+        2456,
+        2368,
+        2408,
+        2496
+      ],
+      [
+        2784,
+        2856,
+        2848,
+        2776
+      ],
+      [
+        2264,
+        2204,
+        2248,
+        2308
+      ],
+      [
+        1272,
+        1308,
+        1320,
+        1284
+      ],
+      [
+        512,
+        488,
+        512,
+        536
+      ],
+      [
+        120,
+        128,
+        136,
+        128
+      ],
+      [
+        16,
+        12,
+        16,
+        20
+      ]
+    ],
+    "basisDimensions": {
+      "T l=0": [
+        944,
+        1036,
+        1008,
+        916
+      ],
+      "T l=1": [
+        2456,
+        2368,
+        2408,
+        2496
+      ],
+      "T l=2": [
+        2784,
+        2856,
+        2848,
+        2776
+      ],
+      "T l=3": [
+        2264,
+        2204,
+        2248,
+        2308
+      ],
+      "T l=4": [
+        1272,
+        1308,
+        1320,
+        1284
+      ],
+      "T l=5": [
+        512,
+        488,
+        512,
+        536
+      ],
+      "T l=6": [
+        120,
+        128,
+        136,
+        128
+      ],
+      "T l=7": [
+        16,
+        12,
+        16,
+        20
+      ]
+    },
+    "rankAnu": {
+      "T eps=-1 l=0": [
+        498,
+        580,
+        566,
+        492
+      ],
+      "T eps=-1 l=1": [
+        1352,
+        1276,
+        1304,
+        1376
+      ],
+      "T eps=-1 l=2": [
+        1494,
+        1556,
+        1560,
+        1500
+      ]
+    },
+    "sym2WSector": {
+      "dimensions": [
+        3728,
+        3892,
+        3856,
+        3692
+      ],
+      "N": [
+        1992,
+        2136,
+        2126,
+        1992
+      ]
+    },
+    "firstLossOfDefinitenessSideTEpsMinus": [
+      {
+        "sector": "(k,P\u002B)",
+        "definiteOnZeroTo": "138787/2621440",
+        "definiteOnZeroToDecimal": "0.052943038940",
+        "notDefiniteAt": "13879/262144",
+        "notDefiniteAtDecimal": "0.052944183349",
+        "inertiaAtUpperEnd": [
+          1,
+          2783
+        ],
+        "chain": [
+          "1/50",
+          "138787/2621440"
+        ]
+      },
+      {
+        "sector": "(k,P-)",
+        "definiteOnZeroTo": "6689/131072",
+        "definiteOnZeroToDecimal": "0.051033020019",
+        "notDefiniteAt": "133783/2621440",
+        "notDefiniteAtDecimal": "0.051034164428",
+        "inertiaAtUpperEnd": [
+          2854,
+          2
+        ],
+        "chain": [
+          "1/50",
+          "6689/131072"
+        ]
+      },
+      {
+        "sector": "(p,P\u002B)",
+        "definiteOnZeroTo": "950899/41943040",
+        "definiteOnZeroToDecimal": "0.022671198844",
+        "notDefiniteAt": "74289/3276800",
+        "notDefiniteAtDecimal": "0.022671203613",
+        "inertiaAtUpperEnd": [
+          1,
+          2847
+        ],
+        "chain": [
+          "1/50",
+          "950899/41943040"
+        ]
+      },
+      {
+        "sector": "(p,P-)",
+        "definiteOnZeroTo": "21433/655360",
+        "definiteOnZeroToDecimal": "0.032704162597",
+        "notDefiniteAt": "17147/524288",
+        "notDefiniteAtDecimal": "0.032705307006",
+        "inertiaAtUpperEnd": [
+          2774,
+          2
+        ],
+        "chain": [
+          "1/50",
+          "21433/655360"
+        ]
+      }
+    ],
+    "zeroFrequencyInertiaSideTEpsMinusSpinTwoDiagonalBlock": {
+      "(k,P\u002B)": {
+        "1/400": [
+          0,
+          2784
+        ],
+        "1/100": [
+          0,
+          2784
+        ],
+        "1/64": [
+          0,
+          2784
+        ],
+        "1/55": [
+          0,
+          2784
+        ],
+        "1/50": [
+          0,
+          2784
+        ],
+        "1/40": [
+          0,
+          2784
+        ],
+        "1/10": [
+          11,
+          2773
+        ],
+        "1": [
+          40,
+          2744
+        ]
+      },
+      "(k,P-)": {
+        "1/400": [
+          2856,
+          0
+        ],
+        "1/100": [
+          2856,
+          0
+        ],
+        "1/64": [
+          2856,
+          0
+        ],
+        "1/55": [
+          2856,
+          0
+        ],
+        "1/50": [
+          2856,
+          0
+        ],
+        "1/40": [
+          2856,
+          0
+        ],
+        "1/10": [
+          2844,
+          12
+        ],
+        "1": [
+          2808,
+          48
+        ]
+      },
+      "(p,P\u002B)": {
+        "1/400": [
+          0,
+          2848
+        ],
+        "1/100": [
+          0,
+          2848
+        ],
+        "1/64": [
+          0,
+          2848
+        ],
+        "1/55": [
+          0,
+          2848
+        ],
+        "1/50": [
+          0,
+          2848
+        ],
+        "1/40": [
+          1,
+          2847
+        ],
+        "1/10": [
+          5,
+          2843
+        ],
+        "1": [
+          5,
+          2843
+        ]
+      },
+      "(p,P-)": {
+        "1/400": [
+          2776,
+          0
+        ],
+        "1/100": [
+          2776,
+          0
+        ],
+        "1/64": [
+          2776,
+          0
+        ],
+        "1/55": [
+          2776,
+          0
+        ],
+        "1/50": [
+          2776,
+          0
+        ],
+        "1/40": [
+          2776,
+          0
+        ],
+        "1/10": [
+          2774,
+          2
+        ],
+        "1": [
+          2774,
+          2
+        ]
+      }
+    },
+    "rankAnuSpinTwoAllCases": {
+      "T eps=-1": [
+        1494,
+        1556,
+        1560,
+        1500
+      ],
+      "T eps=\u002B1": [
+        1494,
+        1556,
+        1560,
+        1500
+      ],
+      "S eps=-1": [
+        1494,
+        1556,
+        1560,
+        1500
+      ],
+      "S eps=\u002B1": [
+        1494,
+        1556,
+        1560,
+        1500
+      ]
+    },
+    "zeroFrequencyInertiaSideSEpsMinusByIndex3Class": {
+      "(k,P\u002B)": {
+        "1/400": [
+          [
+            0,
+            1400
+          ],
+          [
+            1384,
+            0
+          ]
+        ],
+        "1/100": [
+          [
+            0,
+            1400
+          ],
+          [
+            1384,
+            0
+          ]
+        ],
+        "1/64": [
+          [
+            0,
+            1400
+          ],
+          [
+            1384,
+            0
+          ]
+        ]
+      },
+      "(k,P-)": {
+        "1/400": [
+          [
+            0,
+            1428
+          ],
+          [
+            1428,
+            0
+          ]
+        ],
+        "1/100": [
+          [
+            0,
+            1428
+          ],
+          [
+            1428,
+            0
+          ]
+        ],
+        "1/64": [
+          [
+            0,
+            1428
+          ],
+          [
+            1428,
+            0
+          ]
+        ]
+      },
+      "(p,P\u002B)": {
+        "1/400": [
+          [
+            0,
+            1416
+          ],
+          [
+            1432,
+            0
+          ]
+        ],
+        "1/100": [
+          [
+            0,
+            1416
+          ],
+          [
+            1432,
+            0
+          ]
+        ],
+        "1/64": [
+          [
+            0,
+            1416
+          ],
+          [
+            1432,
+            0
+          ]
+        ]
+      },
+      "(p,P-)": {
+        "1/400": [
+          [
+            0,
+            1388
+          ],
+          [
+            1388,
+            0
+          ]
+        ],
+        "1/100": [
+          [
+            0,
+            1388
+          ],
+          [
+            1388,
+            0
+          ]
+        ],
+        "1/64": [
+          [
+            0,
+            1388
+          ],
+          [
+            1388,
+            0
+          ]
+        ]
+      }
+    },
+    "transverseTracelessRelation": {
+      "eps=-1": {
+        "kineticCoefficient": "1/4",
+        "constant": "-245/104",
+        "poleCoefficient": "-36/13",
+        "ratioOfFibreToBaseSecondOrderPart": "1/2",
+        "offDiagonalCouplingsPresent": true
+      },
+      "eps=1": {
+        "kineticCoefficient": "-1/4",
+        "constant": "-245/104",
+        "poleCoefficient": "-36/13",
+        "ratioOfFibreToBaseSecondOrderPart": "1/2",
+        "offDiagonalCouplingsPresent": true
+      }
+    },
+    "verdict": {
+      "spinTwoDiagonalBlock": "no finite singular point and no four-dimensional dispersion relation: the leading coefficient of the determinant in s~ does not depend on omega; N = 1494, 1556, 1560, 1500 exponents per sector at every omega (C1, C2)",
+      "closedSectorOnSym2W": "the smallest finite-dimensional closed sector containing spin two (spin 0 \u002B spin 2, dimensions 3728, 3892, 3856, 3692) has no finite singular point and no four-dimensional dispersion relation either (D1-D3); it is non-unitary: the coupling is antisymmetric for the natural form, the pencil is real but not symmetric",
+      "transverseTracelessMode": "present in U_2, sector (k,P\u002B), and dynamical (A_nu v != 0); it is one component of a first-order system with N = 1494 exponents, coupled along the degree chain 1-2-5-6-9-10-13: part of a continuum in the fibre variable, not an isolated level; its leading-order relation contains the fibre derivative and is not an equation on the base (E1, E2)",
+      "healthVerdictForTheClosedSector": "NONE POSSIBLE: the criteria I2-I5 of phase667 presuppose a Hermitian pencil in a unitary normalisation; the closed sector is non-Hermitian and no real shift of s~ is canonical for a non-unitary polarisation space. This was declared by the exploration BEFORE its run (reading B2) and is kept",
+      "signStatementsDiagonalBlock": "eps = -1, side T: K0 definite on all four spin-two sectors for 0 \u003C rho \u003C= 1/50 (signs -,\u002B,-,\u002B), no tightening of the phase667 threshold; first loss of definiteness in certified brackets (F2, F3). eps = \u002B1: even/odd blocks opposite-definite (F6). Side S: both signs in every sector (F7). These are statements about the DIAGONAL BLOCK, a necessary-structure statement, not the spectrum of a closed sector",
+      "extraTerm": "the sign and normalisation of the extra term are validated structurally (closure, antisymmetry: A4, D1) and, as an own addition of this phase, directly on polarised polynomial test fields through phase667\u0027s general operator (A5)",
+      "outOfReach": [
+        "unitary sectors containing spin two (infinite-dimensional polarisation spaces, infinitely many spins coupled)",
+        "exact thresholds of the spin-two diagonal block (only certified brackets)",
+        "the connection problem between xi -\u003E 0 and xi -\u003E infinity",
+        "any health verdict for the closed non-unitary sector"
+      ],
+      "caveats": [
+        "every sign statement depends on the Clifford sign convention eps and on x0 \u003E 0",
+        "the background is that of phase665 (lambda = 1/5, metric of the total space fixed), in the fibre signature (8,6) that the draft sets aside",
+        "theory I (H = (2N \u002B N\u0027)/3) only",
+        "the relation E2 is asymptotic in 1/c and ignores off-diagonal couplings"
+      ],
+      "floatOnlyItemsOfTheExplorationNotPorted": [
+        "exponent ranges and histograms of the Sym^2(W) sector (m6b part c)",
+        "invariant-subspace searches (m11, m11b)"
+      ],
+      "notPorted": [
+        "cone statement at the irregular point (m10, modular, sampled)",
+        "end-block determinant polynomials (m9)",
+        "zero-frequency inertia of the full Khat for eps = \u002B1 (follows from F6)",
+        "regularity of the pencil for the cases other than (T, -1)"
+      ],
+      "disagreementsWithTheExploration": [
+        "none in any ported number",
+        "wording only: the exploration\u0027s pre-run text speaks of \u0022the 7 directions of Sym that fix p (five traceless spatial, the spatial trace, and X_i)\u0022; exactly 6 symmetric directions fix p, and the three X_i are mixed (not symmetric): 6 \u002B 3 = 9 generators besides so(3); the formula is unaffected (A2)",
+        "the exploration\u0027s pre-run multiplicities of D_2 in Clifford degree one (9 \u002B 6) are not what it and this phase compute (11 \u002B 4, of which 7 \u002B 4 by index-3 class)"
+      ],
+      "strengthenings": [
+        "one certificate below rho = 1/48 proves definiteness on the whole interval down to 0 (tangent-line variant of the concavity argument): 4 certificate pairs replace the exploration\u0027s 4 x 29 (F2)",
+        "the brackets for the first loss of definiteness are PROVED (definite on (0, lo], not definite at hi), not only sampled (F3)",
+        "ranks exact for eps = \u002B1 and for side S with eps = \u002B1 as well: all 16 cases (C3)",
+        "verified integer bases for every l = 0..7 on side T (B2)",
+        "the extra term tested directly on four polarised test fields and tied to the sector forms (A5)",
+        "l = 1 diagonal block definite on (0, 1/50] (F5)"
+      ],
+      "recalled": [
+        "classification and dimension formula of the finite-dimensional representations of sl(3)",
+        "unitary representations of the stabiliser containing spin two are infinite-dimensional",
+        "Schur\u0027s lemma for the factor 5/6 (also verified on a subset, B4)"
+      ]
+    }
+  },
+  "scope": "OUR analysis of a quadratic fluctuation operator on a fixed background, at fixed base momentum, for polarisations carrying spin two of the stabiliser; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}

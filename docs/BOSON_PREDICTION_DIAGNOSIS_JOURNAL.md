@@ -30687,3 +30687,19 @@ of the draft's shape; the fermion fields are not an odd gauge structure as
 printed. No prediction exists. What exists is a set of exact structural
 statements, each derived twice with separate code. The helicity-two sector on
 the Phase665 background remains unsolved.
+
+### Spin-two sector: Phase670 (2026-12-11)
+
+The sector Phase667 left out, where a massless spin-two-type mode would have
+to appear. The main session asked for the earlier operator restricted to
+spin two; that is not a closed problem, and the exploration replaced it with
+the spin-two diagonal block and the smallest closed sector containing it.
+The transverse-traceless degree-one mode is there and it is dynamical. Its
+equation involves the derivative along the fibre and has no finite singular
+point, so, as in the scalar sector, the momentum drops out and no mass shell
+is singled out. For one sign convention the diagonal block is proved definite
+on the same window as before.
+
+Standing. On the draft-literal background in the signature that has an exact
+solution, the fourteen-dimensional dynamics yields no wave equation on the
+base in any sector that can be treated, spin two included. No prediction.
