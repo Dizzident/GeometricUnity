@@ -85,3 +85,33 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Check against the original document (main session, 2026-12-11)
+
+The signature passage was read on page 22 of the original PDF (hash as
+recorded in the reference file). It reads as the study quotes it: the trace
+component may be given either sign; the draft selects one, giving a (4,6)
+fibre, and lists the total signatures (4,10) or (8,6) for the cases it sets
+aside and (5,9) or (7,7) for the cases it keeps, saying it does not know how
+to choose among these and that this is one of the few places where choices
+are not yet forced. It then assumes (7,7) as more balanced.
+
+Two further points from the same page, relevant to Phases 665 to 670:
+
+- The draft gives two reasons for its trace-sign choice: compatibility with
+  the known forces, and keeping room for complex techniques. Neither is a
+  derivation. Our result that the only Einstein point of the tautological
+  metric lies in the sector set aside is therefore in tension with a choice
+  the draft itself calls anthropic, not with a derived statement.
+- Immediately before, the draft states that most metrics on the total space
+  are never in play: the relevant metrics are only those determined from the
+  base, so that the question of which fluctuations of the total-space metric
+  are possible "doesn't arise". This supports treating the total-space metric
+  as fixed by the section, as Phases 665 to 670 do, and it is consistent with
+  the absence of a metric equation noted in the review.
+
+The Clifford sign convention on which the health statements of Phases 666,
+667 and 670 depend is NOT settled by the text: the draft states the real
+matrix type only for its adopted (7,7) signature, where the two conventions
+coincide, and it treats the mirror of the base signature as not meaningfully
+distinguished.

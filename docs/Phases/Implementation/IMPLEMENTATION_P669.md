@@ -62,3 +62,32 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Check against the original document (main session, 2026-12-11)
+
+The main residual risk recorded above was that exploration and port shared a
+reading of two equations that are garbled in the text mirror. The main
+session downloaded the original PDF from the address in
+`docs/Reference/ExperimentReferences/GU-DRAFT-2021.md`, confirmed that its
+SHA-256 equals the one recorded there, rendered pages 46 and 49, and read the
+two equations directly.
+
+- Eq. 9.16 as printed: the one-form/one-form block has the contraction
+  applied to (d_0 + connection block) off the diagonal and the contraction
+  applied to a connection block on the diagonal; the one-form/zero-form block
+  has (d_0 + connection block) and a bare connection block; the
+  zero-form/one-form block has minus the adjoints of these; the
+  zero-form/zero-form block is ZERO. The sentence after it says other
+  versions exist with a non-trivial map in the lower right quadrant.
+- Eq. 10.10 as printed: the only arrow out of the zero-form algebra
+  parameters into the one-forms is the pair (one-form spinor, d_A), that is
+  the ordinary gauge action; the second constant appears once, in a
+  zeroth-order map from the zero-forms to the top-degree spinor forms. The
+  draft adds a note that the diagram is carried over from an older version
+  and may contain inconsistencies.
+
+This agrees with the reading used in the study in every block relevant to
+the comparison (kinetic term with the contraction; minimal coupling;
+derivative cross blocks with opposite signs; zero lower-right block; a
+zeroth-order second constant; no odd parameter among the symmetries). The
+verdict is unchanged. The PDF is not stored in the repo.
