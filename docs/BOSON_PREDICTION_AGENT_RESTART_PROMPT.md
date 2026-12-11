@@ -86,7 +86,14 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 669. Phases 667-668 done 2026-12-10. Phase667: on
+NEXT FREE PHASE NUMBER: 670. Phase669 done 2026-12-11: the odd-extension
+reading of the fermion fields is refuted as a reading of the printed draft
+(the graded algebra exists; the text and the printed equations do not use
+it). All four experiments of the reviewer's stopping rule are now run
+(Phases 665-669). No prediction. Open: the helicity-two sector on the
+Phase665 background; a consolidated write-up. See the journal entry "Odd
+extension: Phase669".
+Phases 667-668 done 2026-12-10. Phase667: on
 the Phase665 solution, modes with base momentum have no four-dimensional
 dispersion relation or discrete level in the sectors treated (helicity-two
 sector not treated). Phase668: three structural results, and a CORRECTION -

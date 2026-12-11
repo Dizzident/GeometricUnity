@@ -523,6 +523,7 @@
     <PhaseProject Include="../studies/phase666_literal_vacuum_fluctuation_audit_001/Phase666LiteralVacuumFluctuationAudit.csproj" />
     <PhaseProject Include="../studies/phase667_literal_vacuum_base_momentum_sector_audit_001/Phase667LiteralVacuumBaseMomentumSectorAudit.csproj" />
     <PhaseProject Include="../studies/phase668_lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_001/Phase668LorentzCommutantSymbolIncompatibilityAndCubicCoefficientAudit.csproj" />
+    <PhaseProject Include="../studies/phase669_fermion_odd_extension_reading_audit_001/Phase669FermionOddExtensionReadingAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

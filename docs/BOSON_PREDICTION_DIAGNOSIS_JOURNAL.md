@@ -30667,3 +30667,23 @@ draft adopts has no symmetric solution of this type; the one it sets aside
 has an exact one, on which no base particle interpretation appears in the
 solvable sectors. No prediction. Of the reviewer's proposed experiments, the
 odd-extension reading of the fermion fields remains untested.
+
+### Odd extension: Phase669 (2026-12-11)
+
+The reviewer's last proposal, and the one that went against it. A graded
+algebra with the draft's algebra as even part and one complex spinor as odd
+part exists, and the draft itself remarks that such charges may already be
+present in its two fermion fields. But the draft does not use it: the text
+treats the zero-form spinor as matter, lists no odd symmetry, and its printed
+fermionic pattern is not invariant under the odd shift. The reviewer's
+supporting computation was wrong as stated.
+
+STANDING. The four experiments the reviewer named as a stopping rule are
+done. On the draft-literal geometry: no symmetric solution in the signature
+the draft adopts; an exact one in the signature it sets aside, with no base
+particle interpretation in the solvable sectors; no rank-two internal factor
+on the spinor; variational and elliptic assertions incompatible for operators
+of the draft's shape; the fermion fields are not an odd gauge structure as
+printed. No prediction exists. What exists is a set of exact structural
+statements, each derived twice with separate code. The helicity-two sector on
+the Phase665 background remains unsolved.

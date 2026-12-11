@@ -58,6 +58,7 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase669Path = "studies/phase669_fermion_odd_extension_reading_audit_001/output/fermion_odd_extension_reading_audit_summary.json";
 const string Phase668Path = "studies/phase668_lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_001/output/lorentz_commutant_symbol_incompatibility_and_cubic_coefficient_audit_summary.json";
 const string Phase667Path = "studies/phase667_literal_vacuum_base_momentum_sector_audit_001/output/literal_vacuum_base_momentum_sector_audit_summary.json";
 const string Phase666Path = "studies/phase666_literal_vacuum_fluctuation_audit_001/output/literal_vacuum_fluctuation_audit_summary.json";
@@ -512,6 +513,7 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase669 = File.Exists(Phase669Path) ? JsonDocument.Parse(File.ReadAllText(Phase669Path)) : null;
 using var phase668 = File.Exists(Phase668Path) ? JsonDocument.Parse(File.ReadAllText(Phase668Path)) : null;
 using var phase667 = File.Exists(Phase667Path) ? JsonDocument.Parse(File.ReadAllText(Phase667Path)) : null;
 using var phase666 = File.Exists(Phase666Path) ? JsonDocument.Parse(File.ReadAllText(Phase666Path)) : null;
@@ -1309,6 +1311,12 @@ var lorentzCommutantSymbolIncompatibilityAndCubicCoefficientAuditPassed = lorent
     && JsonInt(phase668.RootElement, "checksPassed") == 37
     && JsonInt(phase668.RootElement, "checksTotal") == 37
     && JsonInt(phase668.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var fermionOddExtensionReadingAuditMaterialized = phase669 is not null;
+var fermionOddExtensionReadingAuditPassed = fermionOddExtensionReadingAuditMaterialized
+    && JsonString(phase669!.RootElement, "terminalStatus") == "odd-extension-reading-refuted-as-reading-of-printed-draft-algebraic-skeleton-exists"
+    && JsonInt(phase669.RootElement, "checksPassed") == 75
+    && JsonInt(phase669.RootElement, "checksTotal") == 75
+    && JsonInt(phase669.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -12013,6 +12021,14 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase668!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase668.RootElement, "checksPassed")}; checkCount={JsonInt(phase668.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase668.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase668 artifact not materialized",
         Phase668Path),
+    new ObjectiveChecklistItem(
+        "fermion-odd-extension-reading-audit-materialized",
+        "Test of a reading of the draft in which its fermion fields form a compensator and connection for an odd extension of its algebra: document test with machine-checked quotes, the graded algebra, a term-by-term comparison and conditional consequences; exact, no comparison with observation, no physical claim.",
+        fermionOddExtensionReadingAuditPassed ? "passed" : "failed",
+        fermionOddExtensionReadingAuditMaterialized
+            ? $"terminalStatus={JsonString(phase669!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase669.RootElement, "checksPassed")}; checkCount={JsonInt(phase669.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase669.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase669 artifact not materialized",
+        Phase669Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

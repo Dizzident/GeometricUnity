@@ -1,0 +1,74 @@
+phase669 - predictions of the PORT, written before the C# program was first built or run
+=========================================================================================
+Written 2026-12-10 after reading the exploration x670 (its prediction file, outcome file,
+scripts and outputs), the STUDY.md of phases 662-665 and 668, and the cited draft lines
+(viewed by eye in the text mirror). No line of the C# program had been compiled or run.
+Everything below is a statement about an algebraic setting or about a document. Nothing is
+compared with any observation; no units appear.
+
+What the port will do differently from the exploration (decided now)
+  D1  Draft fragments are read from a delimited table in STUDY.md, not from source code;
+      the program pins the table by a SHA-256 and checks every fragment at its line.
+      Fragments carrying words on the repository's hygiene list are dropped unless they are
+      on the task's load-bearing list.
+  D2  Graded Jacobi: full enumeration over ALL basis triples at N = 4 and N = 8 (the
+      exploration used random elements); integer samples at N = 128.
+  D3  Part E at n = 14: exact rank over Q through the block decomposition in a light-cone
+      vector basis (as the exploration), PLUS a determinant identity in s = u.u for every
+      block (the exploration had this only at n = 4, 6), so that "no other shell" is exact
+      at n = 14 along the one-parameter family u(s), and extends to all u by covariance
+      (hand argument, labelled).
+  D4  Lorentzian four-dimensional analogue: Gaussian rationals, determinant identity by
+      evaluation at more points than the degree, exact inertia by Hermitian congruence;
+      a larger sample grid in (a, b) than the exploration's seven points.
+  D5  Compensated-shift invariance of the printed block pattern: exact rational linear
+      algebra on samples of (c, cbar, u) instead of a computer-algebra solve.
+  D6  Not ported (decided now): the symmetrised kinetic variants K1p, K2, K3 and the
+      post-hoc decomposition D2 of part D; the curved Einstein-point coefficient of part E;
+      the floating-point cross-check E4; the internal model at n = 14; the literature part.
+
+Predictions (P = expected to pass as stated; numbers are what my own hand algebra gives)
+  A   Every ported fragment sits at the exploration's line number (I viewed the load-bearing
+      ones: 1158, 1556, 1687-1690, 2002-2003, 2221-2223, 2314-2315, 2389-2391, 2504,
+      2873-2876, 3158-3159, 3392-3393, 3537). "superalgebra" 0 times, "kinetic" 0 times.
+      EXPECTED DIFFERENCE IN WORDING: the string kappa-with-subscript-2 occurs on TWO lines
+      (2280 and 2504); at 2280 it is part of a garbled "kappa 2 1" in eq. 9.13. So "printed
+      once" is true only as "once as a symbol of its own". I will record both lines.
+  B1  s = -1: zero graded-Jacobi violations over all 24^3 and 80^3 basis triples; s = 0:
+      violations exist, all of odd-odd-odd type; an explicit triple will be exhibited.
+  B2  phi is an injective homomorphism into (N|1) supermatrices; the invariant form on the
+      even part is tr(AB) - trA trB/(N-1); on the centre -N/(N-1) = -128/127 against 128.
+  B3  C_- symmetric and C_+ antisymmetric at n = 6, 14; anti-self-adjoint degrees 1,2 mod 4
+      (8128 at n = 14) and 2,3 mod 4 (8256); compact count 8192 for the u-pattern, 4096 for
+      the intersection with the symplectic algebra.
+  B4  single real spinor: Jacobi holds with C_+ over all N^3 basis triples (N = 4, 8, 128);
+      with C_- (n = 6, 14) the bracket leaves the algebra and Jacobi fails; equivariant
+      symmetric maps at n = 6: rank 1008 of 1008 modulo two primes.
+  B5  {G_abc, X} is trace-orthogonal to the symplectic algebra for every monomial X in it
+      (n = 6 and n = 14, full enumeration).
+  C1  engine = formula for the zeta-zeta block (kinetic, cubic, kappa parts separately),
+      n = 4 and 6; cubic block is NOT the minimal coupling.
+  C2  a Lhat + b Rhat: kinetic block = ((a+b)/2) x the anticommutator one; zero for (1,-1).
+  C3  dressing formulas as in the exploration (odd part zeta - d_A nu).
+  C4  on the two on-shell backgrounds I2(zeta, nu) = I_F[zeta - d_A nu]; fails off shell.
+  C5  source coefficient 2/3.
+  C6  the nu-nu slot at u = 0: zero at T = 0; (2/3) n(n-1)(n-2) nE x0^3/N at T0; at n = 14
+      the constant is 1456/128 = 91/8, i.e. -(7/192) kappa_1 x0^2.
+  C7  printed pattern invariant only with both cross blocks zero (for every sampled c, cbar,
+      including c = 0 when u.u != 0); invariant family is the complete square.
+  D   P1 = L(F) exactly; L, R independent for generic data; the remainder is non-zero and
+      P2 is not in span{L, R}; internal model: L = R, remainder zero, literal normalisation
+      leaves (nE/N) R(F).
+  E1  a = -(4/3)(n-2) x0, b = 2(n-1)(n-2) x0: -16 x0 and 312 x0 at n = 14 (E3A constant 312,
+      middle term 156).
+  E2  n = 14, x0 = 9: blocks 384 of size 2 and 64 of size 16; determinant of each small
+      block proportional to (s - s1), of each large block to (s - s1)^6 (s - s2), with
+      s1 = 2952^2, s2 = 82^2; kernels 768 and 64; full rank at u = 0.
+      LEAST SURE: the exponents (6, 1) in the large blocks. I infer them from the kernel
+      dimensions; if the geometric and algebraic multiplicities differ the identity will
+      fail and I will report what the determinant actually is.
+  E3  Lorentzian analogue: det Q(E) = C (E^2 - (b-a)^2)^4 (E^2 - mu^2)^2, mu = (b-a)(3a+b)/(2b);
+      kernel dimensions 4 and 2; the two shells have definite norms of opposite sign for every
+      non-degenerate sample with b != 0; one sign only when b = 0.
+  Overall: I expect NO numerical disagreement with the exploration. What would change my mind:
+  a failing determinant identity in E2/E3, or a non-zero Jacobi count at s = -1.

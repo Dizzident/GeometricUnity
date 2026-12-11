@@ -1,0 +1,2499 @@
+{
+  "phaseId": "phase669-fermion-odd-extension-reading-audit",
+  "title": "Test of the odd-extension (compensator plus connection) reading of the draft's fermion fields",
+  "statusOfThisStudy": "OUR test of a reading of the April 2021 draft. Comparison is with the draft's text only. No external data, no units, nothing validated.",
+  "terminalStatus": "odd-extension-reading-refuted-as-reading-of-printed-draft-algebraic-skeleton-exists",
+  "checksPassed": 75,
+  "checksTotal": 75,
+  "promotedPhysicalMassClaimCount": 0,
+  "verdict": {
+    "hypothesis": "the draft's fermion fields (spinor zero-form nu, spinor-valued one-form zeta) together with its bosonic fields form a compensator plus connection for an odd extension of the draft's algebra, with nu a pure compensator",
+    "byThePreDeclaredRulesOfTheExploration": "REFUTED as a reading of the printed draft",
+    "reasons": [
+      "the text treats nu as matter (one family of Fermions from its branching rules; first generation located in nu)",
+      "the deformation complex lists only the even gauge symmetries; no odd symmetry is listed anywhere",
+      "the printed fermionic block pattern is not invariant under the compensated odd shift: invariance needs the complete square",
+      "the reviewer's supporting computation is refuted as stated (part D)"
+    ],
+    "whatStands": "the algebraic skeleton exists exactly as stated in part B: even part u(64,64) in its defining action on the 128-dimensional spinor, odd part one complex spinor, bracket psi (x) chibar - (chibar psi) 1, no new even generator",
+    "postHocObservationOfTheExploration": "the printed pattern [[K, d],[-d*, 0 or kappa_2]] is that of a gauge-type operator K together with nu acting as a multiplier enforcing d_A^* zeta = 0. This was noticed after the runs; it is NOT a pre-registered result and is not tested here.",
+    "conditionalConsequences": "IF the literal extension were adopted (it is not the draft's): nu is pure gauge at every background (by construction of the dressing), and for kappa_1 != 0 there is no massless mode of any spin at either background: zero massless families. In a four-dimensional Lorentzian analogue the spin-1/2-type shell has norm opposite to the spin-3/2-type shell whenever the kappa_1 term is present.",
+    "explorationLeastSure": [
+      "its reading of the garbled eqs. 9.16 and 10.10 (bar, star and sign conventions; the placement of kappa_2)",
+      "health judged on a four-dimensional Lorentzian analogue, not in the 14-dimensional split-signature setting",
+      "the literature was read only through automated page summaries, not line by line"
+    ]
+  },
+  "comparisonTable": [
+    {
+      "block": "zeta-zeta, first order",
+      "extension": "G_JAB d^A (vector-spinor operator), coefficient 1",
+      "draft": "'* shiab d' of eqs. 9.16/9.18 (reading R1: the degree-three one-sided contraction)",
+      "status": "MATCH",
+      "checks": [
+        "c-engine-equals-formula-n=4",
+        "c-engine-equals-formula-n=6",
+        "c-einstein-form-n=14"
+      ]
+    },
+    {
+      "block": "zeta-zeta, coupling to the displacement",
+      "extension": "(2/3)({T, G} - t G)",
+      "draft": "minimal '* shiab (varpi zeta)'",
+      "status": "MISMATCH",
+      "checks": [
+        "c-displacement-coupling-not-minimal-n=4",
+        "c-displacement-coupling-not-minimal-n=6"
+      ]
+    },
+    {
+      "block": "zeta-zeta, zeroth order",
+      "extension": "-(kappa_1/nE) g (metric type)",
+      "draft": "absent",
+      "status": "MISMATCH",
+      "checks": [
+        "c-engine-equals-formula-n=4",
+        "c-engine-equals-formula-n=6"
+      ]
+    },
+    {
+      "block": "zeta-nu cross term",
+      "extension": "+(kappa_1/nE) d_A",
+      "draft": "d_A, coefficient 1",
+      "status": "MATCH in type (coefficient removable by rescaling nu)",
+      "checks": [
+        "c-trivial-background-blocks-n=4",
+        "c-trivial-background-blocks-n=6"
+      ]
+    },
+    {
+      "block": "nu-zeta cross term",
+      "extension": "+(kappa_1/nE) d_A^*",
+      "draft": "-d_A^*",
+      "status": "MATCH in type; relative sign UNDETERMINED (bar and star conventions of eq. 9.16 not stated)",
+      "checks": [
+        "c-trivial-background-blocks-n=4",
+        "c-trivial-background-blocks-n=6"
+      ]
+    },
+    {
+      "block": "nu-nu",
+      "extension": "-(kappa_1/nE) d_A^* d_A (second order)",
+      "draft": "0 in eq. 9.16; a zeroth-order kappa_2 in diagram 10.10",
+      "status": "MISMATCH",
+      "checks": [
+        "c-trivial-background-blocks-n=4",
+        "c-trivial-background-blocks-n=6",
+        "c-kappa2-slot-n=14"
+      ]
+    },
+    {
+      "block": "source of the bosonic equation, shiab(zeta zetabar) type",
+      "extension": "coefficient 2/3 in the true gradient",
+      "draft": "coefficient 1",
+      "status": "MATCH in type",
+      "checks": [
+        "c-source-coefficient-n=4",
+        "c-source-coefficient-n=6"
+      ]
+    },
+    {
+      "block": "source (nu zetabar - zeta nubar)",
+      "extension": "coefficient kappa_1",
+      "draft": "'nubar zeta + zetabar nu', coefficient 1",
+      "status": "MATCH in type",
+      "checks": [
+        "c-dressing-n=4",
+        "c-dressing-n=6"
+      ]
+    },
+    {
+      "block": "sources with derivatives, nu-nubar sources",
+      "extension": "present",
+      "draft": "absent",
+      "status": "MISMATCH",
+      "checks": [
+        "c-dressing-n=4",
+        "c-dressing-n=6"
+      ]
+    },
+    {
+      "block": "invariance under delta nu = c eta, delta zeta = d eta",
+      "extension": "exact (complete square)",
+      "draft": "printed pattern invariant only if both cross blocks vanish",
+      "status": "MISMATCH (decisive)",
+      "checks": [
+        "c-printed-pattern-not-invariant-n=4",
+        "c-printed-pattern-not-invariant-n=6"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "checkId": "a-quote-table-pinned",
+      "passed": true,
+      "detail": "quote table of STUDY.md: 92 fragments (expected 92), sha256 725805e438d7b3a5d206027cffec4b26fc0a7dcbb00d4946df79d66e2dbf454b (expected 725805e438d7b3a5d206027cffec4b26fc0a7dcbb00d4946df79d66e2dbf454b)"
+    },
+    {
+      "checkId": "a-every-fragment-at-its-line",
+      "passed": true,
+      "detail": "92 of 92 fragments found at their 1-based line of docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt after the stated normalisation"
+    },
+    {
+      "checkId": "a-fragments-for-the-reading",
+      "passed": true,
+      "detail": "present and verified: L2002-2003 (the half-integral spin fields give a version of the inhomogeneous group of the kind the draft itself likens to a graded space); L1687-1690 (nubar.zeta can be given meaning directly as an element of N, zetabar.zeta does not initially land there); L3158-3159 (the relevant charges may already be present in the form of the nu and zeta fields)"
+    },
+    {
+      "checkId": "a-fragments-against-the-reading",
+      "passed": true,
+      "detail": "present and verified: L3392-3393 (the branching rules of nu lead to one family of Fermions) and L3537 (first generation located in nu): nu is treated as matter, not as a compensator; L2314-2315 with eq. 9.16 (other versions have a non-trivial map in the lower right quadrant: the nu-nu slot is a model choice); L2504 (kappa_2 printed as a zeroth-order map in diagram 10.10); L2389-2391 (the deformation complex lists only the even gauge symmetries T_e H under 'Symmetries'); L2221-2223 (the epsilon-equation is called redundant while the nu-equation is kept)"
+    },
+    {
+      "checkId": "a-silences",
+      "passed": true,
+      "detail": "occurrences in the whole mirror (case-insensitive): 'superalgebra' or 'super-algebra' 0, 'kinetic' 0; L2873-2876 (the theory of sections involving graded spaces is 'not entered into') and L1556 (only epsilon is non-linear: the gauge group acts on nu and zeta linearly, no inhomogeneous shift of nu is printed) present and verified: True"
+    },
+    {
+      "checkId": "a-kappa2-occurrences",
+      "passed": true,
+      "detail": "the string kappa-2 occurs on lines [2280, 2504]: at L2504 as a symbol of its own inside the label '( *kappa_2 0 )' of diagram 10.10 (zeroth-order map nu -> nu-equation); at L2280 only as part of a garbled 'kappa 2 1' in eq. 9.13 (an index/exponent of kappa_1). So kappa_2 is printed once as a coupling of its own. The exploration's count (2 occurrences) is the same; its prose said 'printed once'."
+    },
+    {
+      "checkId": "b-clifford-relations",
+      "passed": true,
+      "detail": "{G_a, G_b} = 2 g_ab, g = diag(+^m, -^m), for Cl(2,2), Cl(3,3), Cl(7,7) in the real 2^m-dimensional representation (all generators signed permutations)"
+    },
+    {
+      "checkId": "b-graded-jacobi-all-basis-triples",
+      "passed": true,
+      "detail": "even part gl(N) in the DEFINING action on S, odd part S + S*, {psi, chibar} = psi (x) chibar - (chibar psi) 1: zero graded-Jacobi violations over ALL ordered basis triples, 24^3 = 13824 at N = 4 (n = 4) and 80^3 = 512000 at N = 8 (n = 6). By trilinearity this is a proof at these N."
+    },
+    {
+      "checkId": "b-bare-tensor-bracket-fails",
+      "passed": true,
+      "detail": "family psi (x) chibar + s (chibar psi) 1 with s = 0 (bare tensor), 1, -2: Jacobi fails, every violation is of odd-odd-odd type. Exhibit at N = 4, s = 0: x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = -2 psi[0]. Hand identity: the defect on (psi, chibar, psi') is -(1+s)[(chibar psi) psi' + (chibar psi') psi], zero iff s = -1."
+    },
+    {
+      "checkId": "b-graded-jacobi-samples-N=128",
+      "passed": true,
+      "detail": "N = 128 (the draft's spinor): 2 even integer samples (Clifford monomials + diagonal + identity multiple + dense rows; traces 112, 360, so the centre is exercised) and 3 odd integer samples; 125 ordered triples: violations 0 at s = -1, 27 at s = 0. [sampled; integer data, equivalent to rational data by multilinearity]"
+    },
+    {
+      "checkId": "b-supermatrix-image-and-invariant-form",
+      "passed": true,
+      "detail": "phi: (A, psi, chibar) -> [[A - trA/(N-1), psi],[chibar, -trA/(N-1)]] over all basis pairs at N = 4 and 8: injective homomorphism into supertraceless (N|1) supermatrices for s = -1 (N=4: True; N=8: True); str(phi(A) phi(B)) = tr(AB) - trA trB/(N-1) on all even basis pairs (N=4: True; N=8: True). No generator beyond gl(N), S, S* is needed."
+    },
+    {
+      "checkId": "b-centre-constant",
+      "passed": true,
+      "detail": "invariant form on the centre: str(phi(1) phi(1)) = -128/127 at N = 128 (explicit 129 x 129 product) against tr(1.1) = 128; -N/(N-1) also at N = 4, 8. On two N = 128 even samples str(phi(A) phi(B)) = tr(AB) - trA trB/127 = -51623/127: True. On the traceless part the form equals the trace form."
+    },
+    {
+      "checkId": "b-degree-patterns-and-real-forms",
+      "passed": true,
+      "detail": "n = 6 and 14, all 2^n monomials: C_- (product of the negative generators) symmetric with square 1 and trace 0 [inertia (N/2, N/2)], C_+ (product of the positive generators) antisymmetric; anti-self-adjoint degrees: 1,2 mod 4 for C_- (8128 monomials at n = 14), 2,3 mod 4 for C_+ (8256). The unitary algebra of C_- is real on degrees 1,2 mod 4 and i times degrees 0,3 mod 4 (the pattern of draft eq. 3.27, which contains i times the identity); compact directions 8192 = 2 x 64^2 [u(64,64), identification by compact count: recalled criterion]. Its intersection with the complex symplectic algebra of C_+: dimension 8256, compact directions 4096 = 64^2 [sp(128,R)]. At n = 4 both forms are antisymmetric (C_- antisymmetric: True)."
+    },
+    {
+      "checkId": "b-real-form-closure-n=6",
+      "passed": true,
+      "detail": "real form with h = C_- (Gaussian-integer samples): even X with X^dagger h + h X = 0, odd (psi, chibar = i psi^dagger h); odd-odd brackets land in the unitary algebra of h: True; even-odd brackets stay of the form (psi', i psi'^dagger h): True; i.1 lies in it: True; all G_a lie in it: True. [sampled; the closure is also a two-line hand identity]"
+    },
+    {
+      "checkId": "b-real-form-closure-n=14",
+      "passed": true,
+      "detail": "real form with h = C_- (Gaussian-integer samples): even X with X^dagger h + h X = 0, odd (psi, chibar = i psi^dagger h); odd-odd brackets land in the unitary algebra of h: True; even-odd brackets stay of the form (psi', i psi'^dagger h): True; i.1 lies in it: True; all G_a lie in it: True. [sampled; the closure is also a two-line hand identity]"
+    },
+    {
+      "checkId": "b-single-real-spinor",
+      "passed": true,
+      "detail": "single real spinor, {p, q} = (p q^T + q p^T) C, all N^3 ordered basis triples of the odd Jacobi identity: n=4: C_+ violations 0/64, lands True; C_- (antisymmetric) violations 0/64, lands True; n=6: C_+ violations 0/512, lands True; C_- (symmetric) violations 168/512, lands False; n=14: C_+ violations 0/2097152, lands True; C_- (symmetric) violations 48768/2097152, lands False. With the antisymmetric C_+ the bracket closes on the algebra of C_+ (Clifford degrees 2, 3 mod 4: it contains neither the generators G_a nor the centre, so it is not the draft's algebra); with the symmetric C_- (the draft's orthogonal form, n = 6, 14) the bracket leaves the algebra and Jacobi fails."
+    },
+    {
+      "checkId": "b-anticommutator-form-vanishes-on-symplectic",
+      "passed": true,
+      "detail": "for every a<b<c and every monomial X in the algebra of C_+ (n = 6: 36, n = 14: 8256): whenever {G_abc, X} != 0 it is C_+-self-adjoint, hence trace-orthogonal to the algebra: the anticommutator-type kinetic form vanishes identically there (non-zero anticommutators inspected: 320 at n = 6, 1490944 at n = 14)"
+    },
+    {
+      "checkId": "b-anticommutator-preserves-draft-algebra",
+      "passed": true,
+      "detail": "control on the draft's algebra: {G_abc, .} preserves the unitary algebra of C_- (all 2^n monomials, n = 6, 14: 2981888 non-zero anticommutators at n = 14), while the commutator [G_abc, .] maps it to i times itself (the real commutator-type operator leaves the real form)"
+    },
+    {
+      "checkId": "b-no-equivariant-map-orthogonal-n=6",
+      "passed": true,
+      "detail": "n = 6 analogue of so(64,64): so(C_-)-equivariant symmetric bilinear maps R^8 x R^8 -> so(C_-) (dimension 28): 1008 unknowns, constraint rank 1008 modulo 2147483629 and 1008 modulo 2147483587 [mod p: lower bound; equal to the number of unknowns, hence exact]: only the zero map. At n = 14 the same statement is recalled (Sym^2 of the defining representation has no constituent in common with the adjoint), not computed."
+    },
+    {
+      "checkId": "c-engine-equals-formula-n=4",
+      "passed": true,
+      "detail": "random dense T, t, u; nE=3, kappa=5: zeta-zeta block of the engine equals -(nE/N) taubar^J [G_JAB d^A + (2/3)({T^A,G_JAB} - t^A G_JAB)] tau^B + (kappa/N) taubar_J tau^J: all=True, kinetic=True, cubic=True, kappa=True; no other bilinear and no degree-1 term: True; non-zero entries 196 of 256"
+    },
+    {
+      "checkId": "c-displacement-coupling-not-minimal-n=4",
+      "passed": true,
+      "detail": "cubic block differs from minimal coupling -(nE/N) taubar^J G_JAB (T^A - t^A) tau^B and is not proportional to it: first distinct entrywise ratios {7/6, 2/9, 1/3, inf}"
+    },
+    {
+      "checkId": "c-contraction-side-family-n=4",
+      "passed": true,
+      "detail": "T=0: kinetic block for O = -(cL Lhat + cR Rhat) equals ((cL+cR)/2) x the anticommutator-type block; it vanishes for the commutator type (1,-1). Non-zero entries per (cL,cR): (1,1):80 (1,-1):0 (2,0):80 (0,2):80 (1,0):80 (3,-1):80"
+    },
+    {
+      "checkId": "c-dressing-n=4",
+      "passed": true,
+      "detail": "That = g Pi g^-1 - dg g^-1, g = exp[[0,nu],[nubar,0]], random T, t, u (degree <= 2): odd part zeta - d_A nu: True; zetabar - d_A nubar: True; even part T + (nu zetabar - zeta nubar) - (1/2)(nu d_A nubar - d_A nu nubar): True; lower-right t + (nubar zeta - zetabar nu) - (1/2)(nubar d_A nu - d_A nubar nu): True. The even part carries derivative terms and nu-nubar terms: the bosonic equation of the extension has such sources."
+    },
+    {
+      "checkId": "c-trivial-background-blocks-n=4",
+      "passed": true,
+      "detail": "T=0, nE=3, kappa=5, u.u=7: I2(zeta,nu) = I_F[zeta - d_A nu] exactly: True; bosonic gradient non-zero components 0 of 68; blocks K_zn = -(kappa/N) zetabar^J u_J nu, K_nz = +(kappa/N) nubar u_J zeta^J, K_nn = -(kappa/N) u.u (second order): True. In units -nE/N: [[G d - kappa', kappa' d],[kappa' d*, -kappa' d* d]], kappa' = kappa/nE."
+    },
+    {
+      "checkId": "c-kappa-zero-nu-absent-n=4",
+      "passed": true,
+      "detail": "T=0, kappa=0: the blocks zeta-nu, nu-zeta, nu-nu vanish identically and the zeta-zeta block has 76 non-zero entries"
+    },
+    {
+      "checkId": "c-compensator-square-on-shell-n=4",
+      "passed": true,
+      "detail": "T0 = x0 G, x0=1/2, nE=3: with kappa = -2(n-1)(n-2) nE x0 = -18 the bosonic gradient vanishes (0 of 68 components) and I2(zeta,nu) = I_F[zeta - d_A nu]: True; with kappa = 7 (not a solution; 16 gradient components non-zero) the identity fails: True"
+    },
+    {
+      "checkId": "e-mass-operator-at-displaced-background-n=4",
+      "passed": true,
+      "detail": "T0 = x0 G on shell: zeta-zeta block = -(nE/N) [G_JAB u^A + a G_JB + b g_JB] with a = -(4/3)(n-2) x0 = -4/3, b = 2(n-1)(n-2) x0 = 6 (x0 = 1/2): True"
+    },
+    {
+      "checkId": "c-true-bosonic-gradient-n=4",
+      "passed": true,
+      "detail": "generic constant T: gradient of the literal bosonic action = (2/3) nE [E3A(T^T) + mid] + kappa T, mid_j = -sum T^a G_jab T^b: True; it is NOT nE E3A(T^T) + kappa T: True"
+    },
+    {
+      "checkId": "c-source-coefficient-n=4",
+      "passed": true,
+      "detail": "boson-fermion cubic term == c nE <T, E3A(tau ^ taubar)> holds for c = 2/3 among {1, 2/3, 1/3, 4/3, 1/2} (the draft prints the source with coefficient 1)"
+    },
+    {
+      "checkId": "c-declared-variants-n=4",
+      "passed": true,
+      "detail": "V1 (no dual) no fermion bilinear: True; statistics [V0 anticommuting+str: kinetic 80, kappa-term 16; V2a anticommuting+tr: kinetic 0, kappa-term 0; V2b commuting+str: kinetic 0, kappa-term 0; V2c commuting+tr: kinetic 80, kappa-term 16]: True; contraction side [(1,1): zz 96, zn 16, nz 16, nn 4; (2,0): zz 96, zn 16, nz 16, nn 4; (0,2): zz 96, zn 16, nz 16, nn 4; (1,-1): zz 16, zn 16, nz 16, nn 4] left-only and right-only identical to the anticommutator type, commutator type has no kinetic block: True; V4 (t = tr T, t = 0) formula holds: True; V5 (cubic coefficient doubled) gives coupling 4/3: True; V1' single real spinor [C_+ (antisymmetric): kinetic bilinears 0, kappa-term bilinears 8; C_- (antisymmetric): kinetic bilinears 0, kappa-term bilinears 8] kinetic term zero: True. None gives non-zero cross blocks with zero nu-nu block and no zeta kappa-term."
+    },
+    {
+      "checkId": "c-kappa2-slot-n=4",
+      "passed": true,
+      "detail": "zeroth-order nubar-nu term at u=0: zero at T=0 (0 entries); at T0 on shell (2/3) n(n-1)(n-2) nE x0^3/N = -(n/(3N)) kappa x0^2: x0=1/2, nE=3, kappa=-18: K_nn = 3/2 x 1: True; x0=-2/3, nE=5/7, kappa=40/7: K_nn = -160/189 x 1: True"
+    },
+    {
+      "checkId": "c-printed-pattern-not-invariant-n=4",
+      "passed": true,
+      "detail": "u.u = 15: gauge-type kinetic part invariant by itself: True; for c, cb != 0 the invariant quadratic forms are exactly the one-parameter family (mm, al, be, ga) = mm (1, -1/c, -1/cb, 1/(c cb)), the complete square: rank 3 of 4: True, family verified: True; with mm = ga = 0 (the printed pattern) the two cross-block variations are linearly independent, so invariance forces al = be = 0: True [(c,cb)=(1,1): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(2,-3): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(1/2,5): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(0,1): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(0,0): rank over (mm,al,be,ga) 3, rank over (al,be) 2]"
+    },
+    {
+      "checkId": "c-printed-pattern-not-invariant-n=4-second-u",
+      "passed": true,
+      "detail": "u.u = -15: gauge-type kinetic part invariant by itself: True; for c, cb != 0 the invariant quadratic forms are exactly the one-parameter family (mm, al, be, ga) = mm (1, -1/c, -1/cb, 1/(c cb)), the complete square: rank 3 of 4: True, family verified: True; with mm = ga = 0 (the printed pattern) the two cross-block variations are linearly independent, so invariance forces al = be = 0: True [(c,cb)=(1,1): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(2,-3): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(1/2,5): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(0,1): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(0,0): rank over (mm,al,be,ga) 3, rank over (al,be) 2]"
+    },
+    {
+      "checkId": "c-engine-equals-formula-n=6",
+      "passed": true,
+      "detail": "random dense T, t, u; nE=3, kappa=5: zeta-zeta block of the engine equals -(nE/N) taubar^J [G_JAB d^A + (2/3)({T^A,G_JAB} - t^A G_JAB)] tau^B + (kappa/N) taubar_J tau^J: all=True, kinetic=True, cubic=True, kappa=True; no other bilinear and no degree-1 term: True; non-zero entries 1836 of 2304"
+    },
+    {
+      "checkId": "c-displacement-coupling-not-minimal-n=6",
+      "passed": true,
+      "detail": "cubic block differs from minimal coupling -(nE/N) taubar^J G_JAB (T^A - t^A) tau^B and is not proportional to it: first distinct entrywise ratios {3/2, 1, -1, 6/5}"
+    },
+    {
+      "checkId": "c-contraction-side-family-n=6",
+      "passed": true,
+      "detail": "T=0: kinetic block for O = -(cL Lhat + cR Rhat) equals ((cL+cR)/2) x the anticommutator-type block; it vanishes for the commutator type (1,-1). Non-zero entries per (cL,cR): (1,1):672 (1,-1):0 (2,0):672 (0,2):672 (1,0):672 (3,-1):672"
+    },
+    {
+      "checkId": "c-dressing-n=6",
+      "passed": true,
+      "detail": "That = g Pi g^-1 - dg g^-1, g = exp[[0,nu],[nubar,0]], random T, t, u (degree <= 2): odd part zeta - d_A nu: True; zetabar - d_A nubar: True; even part T + (nu zetabar - zeta nubar) - (1/2)(nu d_A nubar - d_A nu nubar): True; lower-right t + (nubar zeta - zetabar nu) - (1/2)(nubar d_A nu - d_A nubar nu): True. The even part carries derivative terms and nu-nubar terms: the bosonic equation of the extension has such sources."
+    },
+    {
+      "checkId": "c-trivial-background-blocks-n=6",
+      "passed": true,
+      "detail": "T=0, nE=3, kappa=5, u.u=-27: I2(zeta,nu) = I_F[zeta - d_A nu] exactly: True; bosonic gradient non-zero components 0 of 390; blocks K_zn = -(kappa/N) zetabar^J u_J nu, K_nz = +(kappa/N) nubar u_J zeta^J, K_nn = -(kappa/N) u.u (second order): True. In units -nE/N: [[G d - kappa', kappa' d],[kappa' d*, -kappa' d* d]], kappa' = kappa/nE."
+    },
+    {
+      "checkId": "c-kappa-zero-nu-absent-n=6",
+      "passed": true,
+      "detail": "T=0, kappa=0: the blocks zeta-nu, nu-zeta, nu-nu vanish identically and the zeta-zeta block has 672 non-zero entries"
+    },
+    {
+      "checkId": "c-compensator-square-on-shell-n=6",
+      "passed": true,
+      "detail": "T0 = x0 G, x0=1/2, nE=3: with kappa = -2(n-1)(n-2) nE x0 = -60 the bosonic gradient vanishes (0 of 390 components) and I2(zeta,nu) = I_F[zeta - d_A nu]: True; with kappa = 7 (not a solution; 48 gradient components non-zero) the identity fails: True"
+    },
+    {
+      "checkId": "e-mass-operator-at-displaced-background-n=6",
+      "passed": true,
+      "detail": "T0 = x0 G on shell: zeta-zeta block = -(nE/N) [G_JAB u^A + a G_JB + b g_JB] with a = -(4/3)(n-2) x0 = -8/3, b = 2(n-1)(n-2) x0 = 20 (x0 = 1/2): True"
+    },
+    {
+      "checkId": "c-true-bosonic-gradient-n=6",
+      "passed": true,
+      "detail": "generic constant T: gradient of the literal bosonic action = (2/3) nE [E3A(T^T) + mid] + kappa T, mid_j = -sum T^a G_jab T^b: True; it is NOT nE E3A(T^T) + kappa T: True"
+    },
+    {
+      "checkId": "c-source-coefficient-n=6",
+      "passed": true,
+      "detail": "boson-fermion cubic term == c nE <T, E3A(tau ^ taubar)> holds for c = 2/3 among {1, 2/3, 1/3, 4/3, 1/2} (the draft prints the source with coefficient 1)"
+    },
+    {
+      "checkId": "c-declared-variants-n=6",
+      "passed": true,
+      "detail": "V1 (no dual) no fermion bilinear: True; statistics [V0 anticommuting+str: kinetic 624, kappa-term 48; V2a anticommuting+tr: kinetic 0, kappa-term 0; V2b commuting+str: kinetic 0, kappa-term 0; V2c commuting+tr: kinetic 624, kappa-term 48]: True; contraction side [(1,1): zz 672, zn 48, nz 48, nn 8; (2,0): zz 672, zn 48, nz 48, nn 8; (0,2): zz 672, zn 48, nz 48, nn 8; (1,-1): zz 48, zn 48, nz 48, nn 8] left-only and right-only identical to the anticommutator type, commutator type has no kinetic block: True; V4 (t = tr T, t = 0) formula holds: True; V5 (cubic coefficient doubled) gives coupling 4/3: True; V1' single real spinor [C_+ (antisymmetric): kinetic bilinears 0, kappa-term bilinears 24; C_- (symmetric): kinetic bilinears 0, kappa-term bilinears 0] kinetic term zero: True. None gives non-zero cross blocks with zero nu-nu block and no zeta kappa-term."
+    },
+    {
+      "checkId": "c-kappa2-slot-n=6",
+      "passed": true,
+      "detail": "zeroth-order nubar-nu term at u=0: zero at T=0 (0 entries); at T0 on shell (2/3) n(n-1)(n-2) nE x0^3/N = -(n/(3N)) kappa x0^2: x0=1/2, nE=3, kappa=-60: K_nn = 15/4 x 1: True; x0=-2/3, nE=5/7, kappa=400/21: K_nn = -400/189 x 1: True"
+    },
+    {
+      "checkId": "c-printed-pattern-not-invariant-n=6",
+      "passed": true,
+      "detail": "u.u = -2: gauge-type kinetic part invariant by itself: True; for c, cb != 0 the invariant quadratic forms are exactly the one-parameter family (mm, al, be, ga) = mm (1, -1/c, -1/cb, 1/(c cb)), the complete square: rank 3 of 4: True, family verified: True; with mm = ga = 0 (the printed pattern) the two cross-block variations are linearly independent, so invariance forces al = be = 0: True [(c,cb)=(1,1): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(2,-3): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(1/2,5): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(0,1): rank over (mm,al,be,ga) 3, rank over (al,be) 2; (c,cb)=(0,0): rank over (mm,al,be,ga) 3, rank over (al,be) 2]"
+    },
+    {
+      "checkId": "c-einstein-form-n=4",
+      "passed": true,
+      "detail": "sum_{a<b} G_jab xi^ab = -[rho_j - (1/2) G_j sigma], rho_j = G^b xi_jb, sigma = G^j rho_j, on a random integer spinor-valued two-form: the degree-three one-sided contraction is the 'Ricci-like minus half scalar-like' shape of the draft's eq. 9.3 acting by Clifford multiplication"
+    },
+    {
+      "checkId": "c-einstein-form-n=6",
+      "passed": true,
+      "detail": "sum_{a<b} G_jab xi^ab = -[rho_j - (1/2) G_j sigma], rho_j = G^b xi_jb, sigma = G^j rho_j, on a random integer spinor-valued two-form: the degree-three one-sided contraction is the 'Ricci-like minus half scalar-like' shape of the draft's eq. 9.3 acting by Clifford multiplication"
+    },
+    {
+      "checkId": "c-einstein-form-n=14",
+      "passed": true,
+      "detail": "sum_{a<b} G_jab xi^ab = -[rho_j - (1/2) G_j sigma], rho_j = G^b xi_jb, sigma = G^j rho_j, on a random integer spinor-valued two-form: the degree-three one-sided contraction is the 'Ricci-like minus half scalar-like' shape of the draft's eq. 9.3 acting by Clifford multiplication"
+    },
+    {
+      "checkId": "d-grassmann-channels-n=4",
+      "passed": true,
+      "detail": "explicit Grassmann algebra: delta_eta(zetabar^j G_jab M^a zeta^b) = zetabar^j L(F)_j eta + etabar P2_b zeta^b with L(F)_j = sum_(a<b) G_jab F^ab (one-sided, G left of F): True; compensating term -(1/N) g^jj tr(c (eta zetabar_j - zeta_j etabar) X_j) = (c/N)[zetabar^j X_j eta - etabar X_j zeta^j]: True"
+    },
+    {
+      "checkId": "d-grassmann-channels-n=6",
+      "passed": true,
+      "detail": "explicit Grassmann algebra: delta_eta(zetabar^j G_jab M^a zeta^b) = zetabar^j L(F)_j eta + etabar P2_b zeta^b with L(F)_j = sum_(a<b) G_jab F^ab (one-sided, G left of F): True; compensating term -(1/N) g^jj tr(c (eta zetabar_j - zeta_j etabar) X_j) = (c/N)[zetabar^j X_j eta - etabar X_j zeta^j]: True"
+    },
+    {
+      "checkId": "d-kinetic-variation-is-one-sided",
+      "passed": true,
+      "detail": "all draft-setting samples (n = 4, 6 and two dense samples on Cl(7,7)): the (zetabar, eta) channel of the variation of the minimal vector-spinor kinetic term under delta zeta = d_A eta is exactly L(F)_j = sum_(a<b) G_jab F^ab, non-zero"
+    },
+    {
+      "checkId": "d-cancelling-member-is-L-alone",
+      "passed": true,
+      "detail": "all draft-setting samples: L(F) and R(F) are linearly independent and the unique member a L + b R equal to the (zetabar, eta) channel is (a, b) = (1, 0): L alone = -(1/2)(E3A + E3C'), an equal mixture of the anticommutator-type and commutator-type contractions, NOT the anticommutator type. Non-zero entries of L - R: 64/64, 250/256, 378/384, 229169/229376, 229124/229376"
+    },
+    {
+      "checkId": "d-no-member-cancels-both-channels",
+      "passed": true,
+      "detail": "all draft-setting samples: the (etabar, zeta) channel is -L(F) - sum [T^j, G_jab] M^a exactly; the remainder is non-zero and the channel is not in span{L, R} (rank of {L, R, P2} = 3). Since the compensating variation feeds +EL into one channel and -EL into the other, no member of span{L, R} cancels both. Non-zero remainder entries: 62/64, 247/256, 382/384, 229179/229376, 229126/229376"
+    },
+    {
+      "checkId": "d-anticommutator-type-only-in-commuting-case",
+      "passed": true,
+      "detail": "internal model (M_a = 1 (x) m_a, n = 4, 6): L = R, the commutator-type contraction vanishes, the remainder is zero, so the anticommutator type does cancel there; but with the literal normalisations (kinetic -nE/N, EL = nE E3A(F), delta varpi = -(eta zetabar - zeta etabar)) the (zetabar, eta) channel sum is (nE/N) R(F), non-zero: off by a factor 2. In the draft setting the same literal sum is (nE/N) R(F) as well, non-zero"
+    },
+    {
+      "checkId": "e-contraction-identities-n=4",
+      "passed": true,
+      "detail": "sum_A {G^A, G_JAB} = -2(n-2) G_J G_B: True; sum_A G_JAB G^A = -(n-2) G_J G_B: True. Hence (2/3){T^A, G_JAB} at T = x0 G gives a = -(4/3)(n-2) x0 = -8/3 x0; minimal coupling would give -2 x0"
+    },
+    {
+      "checkId": "e-on-shell-kappa-n=4",
+      "passed": true,
+      "detail": "on T = x G: E3A(T^T)_j = 12 x^2 G_j, mid_j = 6 x^2 G_j, so the bosonic equation (2/3) nE [E3A(T^T) + mid] + kappa T = 0 holds iff kappa = -12 nE x0; in units -nE/N the kappa term of the fermion block is b g_JB with b = 12 x0"
+    },
+    {
+      "checkId": "e-contraction-identities-n=6",
+      "passed": true,
+      "detail": "sum_A {G^A, G_JAB} = -2(n-2) G_J G_B: True; sum_A G_JAB G^A = -(n-2) G_J G_B: True. Hence (2/3){T^A, G_JAB} at T = x0 G gives a = -(4/3)(n-2) x0 = -16/3 x0; minimal coupling would give -4 x0"
+    },
+    {
+      "checkId": "e-on-shell-kappa-n=6",
+      "passed": true,
+      "detail": "on T = x G: E3A(T^T)_j = 40 x^2 G_j, mid_j = 20 x^2 G_j, so the bosonic equation (2/3) nE [E3A(T^T) + mid] + kappa T = 0 holds iff kappa = -40 nE x0; in units -nE/N the kappa term of the fermion block is b g_JB with b = 40 x0"
+    },
+    {
+      "checkId": "e-contraction-identities-n=14",
+      "passed": true,
+      "detail": "sum_A {G^A, G_JAB} = -2(n-2) G_J G_B: True; sum_A G_JAB G^A = -(n-2) G_J G_B: True. Hence (2/3){T^A, G_JAB} at T = x0 G gives a = -(4/3)(n-2) x0 = -16 x0; minimal coupling would give -12 x0"
+    },
+    {
+      "checkId": "e-on-shell-kappa-n=14",
+      "passed": true,
+      "detail": "on T = x G: E3A(T^T)_j = 312 x^2 G_j, mid_j = 156 x^2 G_j, so the bosonic equation (2/3) nE [E3A(T^T) + mid] + kappa T = 0 holds iff kappa = -312 nE x0; in units -nE/N the kappa term of the fermion block is b g_JB with b = 312 x0"
+    },
+    {
+      "checkId": "c-kappa2-slot-n=14",
+      "passed": true,
+      "detail": "sum_JB G^J (a G_JB + b g_JB) G^B = 1456 x 1 with (a,b) = (-16,312); zeroth-order nubar-nu coefficient at T0 (flat, on shell) = (1456/128) nE x0^3 = 91/8 nE x0^3 = -7/192 kappa_1 x0^2; zero at T = 0. It is not an independent coupling and sits in a pure-gauge sector."
+    },
+    {
+      "checkId": "e-vector-like-pairing-n=6",
+      "passed": true,
+      "detail": "h = C_-: the two zeroth-order terms (G_JB and g_JB, even Clifford elements) pair OPPOSITE chiralities of the 6-dimensional spinor, the kinetic term (G_JAB, odd) pairs equal chiralities: even True, odd True. The mass-type operator is of Dirac (vector-like) type."
+    },
+    {
+      "checkId": "e-vector-like-pairing-n=14",
+      "passed": true,
+      "detail": "h = C_-: the two zeroth-order terms (G_JB and g_JB, even Clifford elements) pair OPPOSITE chiralities of the 14-dimensional spinor, the kinetic term (G_JAB, odd) pairs equal chiralities: even True, odd True. The mass-type operator is of Dirac (vector-like) type."
+    },
+    {
+      "checkId": "e-shells-displaced-background-n=4",
+      "passed": true,
+      "detail": "T0 x0=9: a = -24, b = 108; exact ranks over Q by blocks [2 of size 2x2, 2 of size 6x6]: kernel 0 at u = 0, 0 at null u, 0 at u.u = 5 and -7; kernel 4 at u.u = (b-a)^2 = 17424 [(n-2)N/2 = 4], kernel 2 at u.u = mu^2 = 484 [N/2 = 2]; determinant identity along u(s) for every block [2 block(s) of size 2: (s - s1)^1 (s - s2)^0; 2 block(s) of size 6: (s - s1)^1 (s - s2)^1]: True; total degree 6 = (n-1)N/2 = 6. So the operator is invertible unless u.u is one of the two shells: no massless mode of any spin when kappa_1 != 0."
+    },
+    {
+      "checkId": "e-shells-displaced-background-n=6",
+      "passed": true,
+      "detail": "T0 x0=9: a = -48, b = 360; exact ranks over Q by blocks [8 of size 2x2, 4 of size 8x8]: kernel 0 at u = 0, 0 at null u, 0 at u.u = 5 and -7; kernel 16 at u.u = (b-a)^2 = 166464 [(n-2)N/2 = 16], kernel 4 at u.u = mu^2 = 1156 [N/2 = 4]; determinant identity along u(s) for every block [8 block(s) of size 2: (s - s1)^1 (s - s2)^0; 4 block(s) of size 8: (s - s1)^2 (s - s2)^1]: True; total degree 20 = (n-1)N/2 = 20. So the operator is invertible unless u.u is one of the two shells: no massless mode of any spin when kappa_1 != 0."
+    },
+    {
+      "checkId": "e-shells-displaced-background-n=14",
+      "passed": true,
+      "detail": "T0 x0=9: a = -144, b = 2808; exact ranks over Q by blocks [64 of size 16x16, 384 of size 2x2]: kernel 0 at u = 0, 0 at null u, 0 at u.u = 5 and -7; kernel 768 at u.u = (b-a)^2 = 8714304 [(n-2)N/2 = 768], kernel 64 at u.u = mu^2 = 6724 [N/2 = 64]; determinant identity along u(s) for every block [64 block(s) of size 16: (s - s1)^6 (s - s2)^1; 384 block(s) of size 2: (s - s1)^1 (s - s2)^0]: True; total degree 832 = (n-1)N/2 = 832. So the operator is invertible unless u.u is one of the two shells: no massless mode of any spin when kappa_1 != 0."
+    },
+    {
+      "checkId": "e-shells-trivial-background-n=4",
+      "passed": true,
+      "detail": "trivial: a = 0, b = 2; exact ranks over Q by blocks [2 of size 2x2, 2 of size 6x6]: kernel 0 at u = 0, 0 at null u, 0 at u.u = 5 and -7; kernel 4 at u.u = (b-a)^2 = 4 [(n-2)N/2 = 4], kernel 2 at u.u = mu^2 = 1 [N/2 = 2]; determinant identity along u(s) for every block [2 block(s) of size 2: (s - s1)^1 (s - s2)^0; 2 block(s) of size 6: (s - s1)^1 (s - s2)^1]: True; total degree 6 = (n-1)N/2 = 6. So the operator is invertible unless u.u is one of the two shells: no massless mode of any spin when kappa_1 != 0."
+    },
+    {
+      "checkId": "e-shells-trivial-background-n=6",
+      "passed": true,
+      "detail": "trivial: a = 0, b = 4; exact ranks over Q by blocks [8 of size 2x2, 4 of size 8x8]: kernel 0 at u = 0, 0 at null u, 0 at u.u = 5 and -7; kernel 16 at u.u = (b-a)^2 = 16 [(n-2)N/2 = 16], kernel 4 at u.u = mu^2 = 1 [N/2 = 4]; determinant identity along u(s) for every block [8 block(s) of size 2: (s - s1)^1 (s - s2)^0; 4 block(s) of size 8: (s - s1)^2 (s - s2)^1]: True; total degree 20 = (n-1)N/2 = 20. So the operator is invertible unless u.u is one of the two shells: no massless mode of any spin when kappa_1 != 0."
+    },
+    {
+      "checkId": "e-shells-trivial-background-n=14",
+      "passed": true,
+      "detail": "trivial: a = 0, b = 12; exact ranks over Q by blocks [64 of size 16x16, 384 of size 2x2]: kernel 0 at u = 0, 0 at null u, 0 at u.u = 5 and -7; kernel 768 at u.u = (b-a)^2 = 144 [(n-2)N/2 = 768], kernel 64 at u.u = mu^2 = 1 [N/2 = 64]; determinant identity along u(s) for every block [64 block(s) of size 16: (s - s1)^6 (s - s2)^1; 384 block(s) of size 2: (s - s1)^1 (s - s2)^0]: True; total degree 832 = (n-1)N/2 = 832. So the operator is invertible unless u.u is one of the two shells: no massless mode of any spin when kappa_1 != 0."
+    },
+    {
+      "checkId": "e-kappa-zero-gauge-kernel",
+      "passed": true,
+      "detail": "kappa = 0, T = 0 (a = b = 0): n = 14 kernel 128 = N at generic u (the gauge directions u_J eta), 832 at null u, 1792 at u = 0; n = 6: 8 at generic u, 20 at null u. Massless gauge-type zeta only; nu absent (part C)."
+    },
+    {
+      "checkId": "e-tuned-control-n=6",
+      "passed": true,
+      "detail": "control with b = 0, a = 5 (tuned G_JB term only), n = 6: kernel 16 at u.u = a^2, 0 at u = 0, null and generic u: a single shell"
+    },
+    {
+      "checkId": "e-modular-cross-check-n=14",
+      "passed": true,
+      "detail": "rank modulo 2147483629 of the untransformed 1792 x 1792 matrix (no change of basis, no block decomposition), T0 x0 = 9: u = 0: 1792; null u: 1792; shell (b-a)^2: 1024; shell mu^2: 1728 [mod p: lower bound for the rank over Q, exact where it equals 1792; consistent with the exact block ranks]"
+    },
+    {
+      "checkId": "e-lorentzian-analogue-determinant",
+      "passed": true,
+      "detail": "Cl(3,1) rest frame, 48 samples with b != 0 and 3 controls with b = 0: Q(E) Hermitian and det Q(E) = C (E^2 - (b-a)^2)^4 (E^2 - mu^2)^2 with mu = (b-a)(3a+b)/(2b) [b = 0: C (E^2 - a^2)^4], verified at 19 rational points (degree at most 16): True"
+    },
+    {
+      "checkId": "e-lorentzian-analogue-opposite-norms",
+      "passed": true,
+      "detail": "non-degenerate samples with b != 0 (kappa_1 term present): 32 of 48 (degenerate = shells coincide or sit at E = 0); in 32 of 32 the spin-1/2-type shell (kernel 2) has a definite norm of sign OPPOSITE to the definite norm of the spin-3/2-type shell (kernel 4), at both signs of E. Includes the extension's values (a,b) = (0,2) [trivial], (-24,108) [T0, n = 4, x0 = 9]. Controls with b = 0: one shell, one sign: True [(3,0): 3/2-type -; (-24,0): 3/2-type -; (7,0): 3/2-type -]"
+    }
+  ],
+  "recalledNotComputed": [
+    "classification statement: a simple Lie superalgebra with odd part a single real spinor has symplectic even part (orthosymplectic type); nothing exists with orthogonal even part so(64,64). The explicit checks (Jacobi with C_+, failure with C_-, no equivariant map at n = 6) are computed here; the classification itself is recalled.",
+    "identification of real forms by the count of compact directions (u(64,64): 8192; sp(128,R): 4096)",
+    "covariance under Spin(7,7) used to pass from the one-parameter family u(s) to all momenta in part E (hand argument)",
+    "literature (authors, year, arXiv number only): Alvarez, Pais, Zanelli 2013, arXiv:1306.1247; Francois, Ravera 2024, arXiv:2412.01898 and arXiv:2405.04379; Alvarez, Villavicencio, Zanelli 2026, arXiv:2606.06221; Troncoso, Zanelli 1997, arXiv:hep-th/9710180; Kallosh, Kofman, Linde, Van Proeyen 2000, arXiv:hep-th/0006179 (first half); Buchbinder, Snegirev, Zinoviev 2014, arXiv:1405.7781. Read by the exploration through summaries only; not used in any check."
+  ],
+  "notPorted": [
+    "symmetrised kinetic variants K1p, K2, K3 and the post-hoc decomposition of part D",
+    "internal model at n = 14",
+    "curved Einstein-point coefficient of part E",
+    "floating-point cross-check of the Lorentzian analogue in a second representation",
+    "ten draft fragments carrying words on the repository hygiene list (not load-bearing)"
+  ],
+  "runInfo": {
+    "elapsedSeconds": 4.7,
+    "peakWorkingSetMiB": 911,
+    "workerThreads": 4
+  },
+  "partAFragments": [
+    {
+      "line": 1130,
+      "role": "CONTEXT",
+      "topic": "eq 3.24 spinor form",
+      "fragment": "< ψ L + ψ R , σ L + σ R >= ψ L (σ R ) + σ L (ψ R )                   (3.24)",
+      "foundAtLine": true
+    },
+    {
+      "line": 1158,
+      "role": "CONTEXT",
+      "topic": "u(64,64) contains i Lambda^0",
+      "fragment": "u(64, 64)“ = ”         Λ4i+2          iΛ4i         Λ4i+1         iΛ4i+3 ⊂ ClR(7,7) ⊗ C (3.27)",
+      "foundAtLine": true
+    },
+    {
+      "line": 1162,
+      "role": "CONTEXT",
+      "topic": "adjoint operation",
+      "fragment": "in the Clifford Algebra is given by the operation of composing the canonical",
+      "foundAtLine": true
+    },
+    {
+      "line": 1519,
+      "role": "CONTEXT",
+      "topic": "title of section 5",
+      "fragment": "Unified Field Content: The Inhomogeneous",
+      "foundAtLine": true
+    },
+    {
+      "line": 1520,
+      "role": "CONTEXT",
+      "topic": "title of section 5",
+      "fragment": "Gauge Group and Fermionic Extension",
+      "foundAtLine": true
+    },
+    {
+      "line": 1540,
+      "role": "CONTEXT",
+      "topic": "5.1.2 unified field",
+      "fragment": "There is a single unified field ω native to Y . Here our interpretation of Unified",
+      "foundAtLine": true
+    },
+    {
+      "line": 1541,
+      "role": "CONTEXT",
+      "topic": "5.1.2 unified field",
+      "fragment": "field is interpreted to mean unified in an algebraic sense of indecomposible.",
+      "foundAtLine": true
+    },
+    {
+      "line": 1542,
+      "role": "CONTEXT",
+      "topic": "5.1.2 sub-sectors",
+      "fragment": "With that said, we should say at the outset that ω is comprised of interlock-",
+      "foundAtLine": true
+    },
+    {
+      "line": 1552,
+      "role": "CONTEXT",
+      "topic": "eq 5.1",
+      "fragment": "ω = (β, χ) = ( ( ε , ( $ ), ( ν , ζ ))",
+      "foundAtLine": true
+    },
+    {
+      "line": 1554,
+      "role": "CONTEXT",
+      "topic": "eq 5.1 labels",
+      "fragment": "Bosons β          Fermions χ",
+      "foundAtLine": true
+    },
+    {
+      "line": 1556,
+      "role": "SILENT",
+      "topic": "only eps non-linear",
+      "fragment": "Of the four sub-component fields, only one, ε is non-linear at the level of",
+      "foundAtLine": true
+    },
+    {
+      "line": 1558,
+      "role": "CONTEXT",
+      "topic": "table 5.2",
+      "fragment": "neatly within the following simple table of tensor products:",
+      "foundAtLine": true
+    },
+    {
+      "line": 1560,
+      "role": "CONTEXT",
+      "topic": "table 5.2 header",
+      "fragment": "⊗           ad    S",
+      "foundAtLine": true
+    },
+    {
+      "line": 1562,
+      "role": "CONTEXT",
+      "topic": "table 5.2 row 0",
+      "fragment": "ε̄   ν   (5.2)",
+      "foundAtLine": true
+    },
+    {
+      "line": 1563,
+      "role": "CONTEXT",
+      "topic": "table 5.2 row 1",
+      "fragment": "$     ζ",
+      "foundAtLine": true
+    },
+    {
+      "line": 1654,
+      "role": "CONTEXT",
+      "topic": "5.5 title",
+      "fragment": "Fermions and SUSY",
+      "foundAtLine": true
+    },
+    {
+      "line": 1657,
+      "role": "SILENT",
+      "topic": "5.5 not a true symmetry",
+      "fragment": "by others. It is not a true symmetry, its ‘integrals’ are not real integrals, and",
+      "foundAtLine": true
+    },
+    {
+      "line": 1669,
+      "role": "FOR",
+      "topic": "5.5 square roots",
+      "fragment": "Galilean transformations gives us an interpretation for super-symmetric charges",
+      "foundAtLine": true
+    },
+    {
+      "line": 1670,
+      "role": "FOR",
+      "topic": "5.5 square roots",
+      "fragment": "as the square roots of affine translations.",
+      "foundAtLine": true
+    },
+    {
+      "line": 1677,
+      "role": "FOR",
+      "topic": "5.5 nu, zeta as square roots of N",
+      "fragment": "appealing to see Fermionic ν and ζ as potential square roots of the as-if Galilean",
+      "foundAtLine": true
+    },
+    {
+      "line": 1678,
+      "role": "FOR",
+      "topic": "5.5 nu, zeta as square roots of N",
+      "fragment": "group N = Ω1 (Y, ad). This is also theoretically appealing as the concept of",
+      "foundAtLine": true
+    },
+    {
+      "line": 1687,
+      "role": "FOR",
+      "topic": "5.5 nubar zeta in N",
+      "fragment": "general rubric here is that expressions like (ν̄ · ζ) can be given meaning directly",
+      "foundAtLine": true
+    },
+    {
+      "line": 1688,
+      "role": "FOR",
+      "topic": "5.5 nubar zeta in N",
+      "fragment": "as elements of N while expressions like ζ̄a · ζb are harder to directly interpret as",
+      "foundAtLine": true
+    },
+    {
+      "line": 1689,
+      "role": "FOR",
+      "topic": "5.5 zetabar zeta",
+      "fragment": "translations without more machinery as they do not initially land in the proper",
+      "foundAtLine": true
+    },
+    {
+      "line": 1690,
+      "role": "FOR",
+      "topic": "5.5 zetabar zeta",
+      "fragment": "space N and would have to be moved in gauge-covariant fashion.",
+      "foundAtLine": true
+    },
+    {
+      "line": 1691,
+      "role": "SILENT",
+      "topic": "5.5 no more said",
+      "fragment": "We may return to this in future work but do not wish to say much more as",
+      "foundAtLine": true
+    },
+    {
+      "line": 2002,
+      "role": "FOR",
+      "topic": "7.2 graded-space-like version",
+      "fragment": "with respect to the integral spin fields. The addition of the half-integral spin",
+      "foundAtLine": true
+    },
+    {
+      "line": 2003,
+      "role": "FOR",
+      "topic": "7.2 graded-space-like version",
+      "fragment": "fields leads to a sort of super-space like version of the above.",
+      "foundAtLine": true
+    },
+    {
+      "line": 2084,
+      "role": "CONTEXT",
+      "topic": "8.2 eps sigma field",
+      "fragment": "the inhomogeneous gauge group G as a non-linear sigma-field of sorts.",
+      "foundAtLine": true
+    },
+    {
+      "line": 2105,
+      "role": "CONTEXT",
+      "topic": "9 Lagrangians: list of topics",
+      "fragment": "ties, cohomological considerations for deformation complexes, so-called Super-",
+      "foundAtLine": true
+    },
+    {
+      "line": 2221,
+      "role": "AGAINST",
+      "topic": "eq 9.6 redundancy of eps equation",
+      "fragment": "Ξ = Dω Υω                                           (9.6)",
+      "foundAtLine": true
+    },
+    {
+      "line": 2223,
+      "role": "AGAINST",
+      "topic": "eq 9.6 redundancy of eps equation",
+      "fragment": "considered if Υω = 0 by the redundant nature of the second equation.",
+      "foundAtLine": true
+    },
+    {
+      "line": 2280,
+      "role": "CONTEXT",
+      "topic": "eq 9.13: second line carrying the kappa-2 string",
+      "fragment": "κ21 Tω",
+      "foundAtLine": true
+    },
+    {
+      "line": 2296,
+      "role": "AGAINST",
+      "topic": "9.3 four distinct fields",
+      "fragment": "In the case of the Fermionic content we can at the classical level take fields",
+      "foundAtLine": true
+    },
+    {
+      "line": 2297,
+      "role": "AGAINST",
+      "topic": "9.3 four distinct fields",
+      "fragment": "ν̄, ζ̄, ν, ζ on Y to be four distinct fields when ultimately we will wish to integrate",
+      "foundAtLine": true
+    },
+    {
+      "line": 2298,
+      "role": "AGAINST",
+      "topic": "9.3 Berezinian",
+      "fragment": "out the Dirac like operator to take a Berezinian ‘integral’ in the quantum theory.",
+      "foundAtLine": true
+    },
+    {
+      "line": 2299,
+      "role": "CONTEXT",
+      "topic": "9.3 bundles",
+      "fragment": "For ν, ν̄ ∈ Ω0 (Y, S",
+      "foundAtLine": true
+    },
+    {
+      "line": 2300,
+      "role": "CONTEXT",
+      "topic": "9.3 bundles",
+      "fragment": "/ ) and ζ, ζ̄ ∈ Ω1 (Y, S/ ) we can begin with operators like:",
+      "foundAtLine": true
+    },
+    {
+      "line": 2302,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row 1",
+      "fragment": "∗}· $++       ∗} · (d0 + $+− )    $++      d0 + $+−     ζ+",
+      "foundAtLine": true
+    },
+    {
+      "line": 2303,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row 2",
+      "fragment": "∗}   · (d0 + $−+ )          ∗}· $−−    d0 + $−+       $−−     ζ− ",
+      "foundAtLine": true
+    },
+    {
+      "line": 2304,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row vector",
+      "fragment": "ζ̄− ζ̄+ ν̄− ν̄+ ρ(ε) ·",
+      "foundAtLine": true
+    },
+    {
+      "line": 2306,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row 3",
+      "fragment": "−$̄++           −d0 − $̄+−         0            0     ν+ ",
+      "foundAtLine": true
+    },
+    {
+      "line": 2307,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row 4 (first entry)",
+      "fragment": "−d∗0 − $̄−+∗",
+      "foundAtLine": true
+    },
+    {
+      "line": 2308,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row 4 (second entry)",
+      "fragment": "−$̄−−∗",
+      "foundAtLine": true
+    },
+    {
+      "line": 2309,
+      "role": "CONTEXT",
+      "topic": "eq 9.16 row 4 (zeros)",
+      "fragment": "0            0       ν− ρ(ε−1 )",
+      "foundAtLine": true
+    },
+    {
+      "line": 2314,
+      "role": "AGAINST",
+      "topic": "eq 9.16 other versions",
+      "fragment": "noting that other versions of the theory exist including one with a non-trivial",
+      "foundAtLine": true
+    },
+    {
+      "line": 2315,
+      "role": "AGAINST",
+      "topic": "eq 9.16 other versions",
+      "fragment": "map in the lower right quadrant of the operator. This two can be made to look",
+      "foundAtLine": true
+    },
+    {
+      "line": 2320,
+      "role": "CONTEXT",
+      "topic": "eq 9.17",
+      "fragment": "/ω                  =D / ω χε−1 = 0                  (9.17)",
+      "foundAtLine": true
+    },
+    {
+      "line": 2323,
+      "role": "AGAINST",
+      "topic": "after 9.17: chi is matter",
+      "fragment": "where χ contains three generations of observed Fermions as well as Looking-",
+      "foundAtLine": true
+    },
+    {
+      "line": 2328,
+      "role": "CONTEXT",
+      "topic": "before 9.18",
+      "fragment": "Let us compile the Bosonic and Fermionic variations of the Spinorial La-",
+      "foundAtLine": true
+    },
+    {
+      "line": 2331,
+      "role": "CONTEXT",
+      "topic": "eq 9.18 row 1",
+      "fragment": "dAω ν + ∗} · dAω ζ",
+      "foundAtLine": true
+    },
+    {
+      "line": 2336,
+      "role": "CONTEXT",
+      "topic": "eq 9.18 row 2",
+      "fragment": "d Aω ζ",
+      "foundAtLine": true
+    },
+    {
+      "line": 2339,
+      "role": "CONTEXT",
+      "topic": "eq 9.18 row 3",
+      "fragment": "ν̄ζ + ζ̄ν + ·",
+      "foundAtLine": true
+    },
+    {
+      "line": 2340,
+      "role": "CONTEXT",
+      "topic": "eq 9.18 row 3",
+      "fragment": "}ζ̄ζ",
+      "foundAtLine": true
+    },
+    {
+      "line": 2341,
+      "role": "FOR",
+      "topic": "after 9.18 one-form on a graded-space-like structure",
+      "fragment": "as a kind of 1-form on some SuperSpace-like structure over A:",
+      "foundAtLine": true
+    },
+    {
+      "line": 2343,
+      "role": "CONTEXT",
+      "topic": "eq 9.19 row 1",
+      "fragment": "Ω (Y, S   /)",
+      "foundAtLine": true
+    },
+    {
+      "line": 2351,
+      "role": "CONTEXT",
+      "topic": "eq 9.19 row 3",
+      "fragment": "Ωd−1 (Y, ad)",
+      "foundAtLine": true
+    },
+    {
+      "line": 2389,
+      "role": "AGAINST",
+      "topic": "eq 10.1 symmetries",
+      "fragment": "Symmetries:            Fields:                 Equations:",
+      "foundAtLine": true
+    },
+    {
+      "line": 2391,
+      "role": "AGAINST",
+      "topic": "eq 10.1 symmetries",
+      "fragment": "Te H                 Tω G                    Tω∗ Gd−1",
+      "foundAtLine": true
+    },
+    {
+      "line": 2423,
+      "role": "CONTEXT",
+      "topic": "eq 10.5",
+      "fragment": "}ω FAω + ∗kTω + σ(}",
+      "foundAtLine": true
+    },
+    {
+      "line": 2456,
+      "role": "CONTEXT",
+      "topic": "eq 10.9 kappa_1",
+      "fragment": "}ω ◦ dAω (·) + κ1 ∗ (·)                  (10.9)",
+      "foundAtLine": true
+    },
+    {
+      "line": 2503,
+      "role": "CONTEXT",
+      "topic": "eq 10.10 symmetry slot",
+      "fragment": "Ω0 (ad)                         / Ω0  ⊕                                           / Ωd (/S)",
+      "foundAtLine": true
+    },
+    {
+      "line": 2504,
+      "role": "AGAINST",
+      "topic": "eq 10.10 kappa_2",
+      "fragment": "ν                              (   ∗κ2       0   )",
+      "foundAtLine": true
+    },
+    {
+      "line": 2507,
+      "role": "AGAINST",
+      "topic": "eq 10.10 caveat",
+      "fragment": "[Note: This diagram is carried over from an older version and may contain",
+      "foundAtLine": true
+    },
+    {
+      "line": 2568,
+      "role": "CONTEXT",
+      "topic": "11.1 zeta, nu types",
+      "fragment": "To apply the above to our situation we recognize that ζ represents a spinor",
+      "foundAtLine": true
+    },
+    {
+      "line": 2569,
+      "role": "CONTEXT",
+      "topic": "11.1 zeta, nu types",
+      "fragment": "valued 1-form and ν a spinor on Y with U representing the Horizontal and V",
+      "foundAtLine": true
+    },
+    {
+      "line": 2603,
+      "role": "CONTEXT",
+      "topic": "11.2 rolled up complex",
+      "fragment": "To this, our rolled up Fermionic complex looks quite different under the",
+      "foundAtLine": true
+    },
+    {
+      "line": 2873,
+      "role": "SILENT",
+      "topic": "12 theory of sections not entered",
+      "fragment": "We recall that there is a theory of sections above the infinite dimensional con-",
+      "foundAtLine": true
+    },
+    {
+      "line": 2874,
+      "role": "SILENT",
+      "topic": "12 theory of sections not entered",
+      "fragment": "structions on the right hand side involved with superspaces and so-called ‘in-",
+      "foundAtLine": true
+    },
+    {
+      "line": 2876,
+      "role": "SILENT",
+      "topic": "12 theory of sections not entered",
+      "fragment": "theory and so have not entered into it here and may do so in further work if",
+      "foundAtLine": true
+    },
+    {
+      "line": 3065,
+      "role": "AGAINST",
+      "topic": "table 12.9",
+      "fragment": "2, 2      ‘Dirac-Rarita-Schwinger’      Lepton and Hadron Fields ν, ζ       1",
+      "foundAtLine": true
+    },
+    {
+      "line": 3147,
+      "role": "FOR",
+      "topic": "table 12.11",
+      "fragment": "Fermionic Extension             Space-Time SUSY        (ν, ζ) ∈ Ω0 (/",
+      "foundAtLine": true
+    },
+    {
+      "line": 3153,
+      "role": "FOR",
+      "topic": "12.8 charges as square roots",
+      "fragment": "then in the context of a ‘superspace’ built not on M 1,3 but on A, supercharges",
+      "foundAtLine": true
+    },
+    {
+      "line": 3155,
+      "role": "FOR",
+      "topic": "12.8 charges as square roots",
+      "fragment": "pear as square roots of operators or gauge potentials. This would also allow a",
+      "foundAtLine": true
+    },
+    {
+      "line": 3158,
+      "role": "FOR",
+      "topic": "12.8 charges as square roots",
+      "fragment": "to materialize at expected energies. In this framework, the supercharges may",
+      "foundAtLine": true
+    },
+    {
+      "line": 3159,
+      "role": "FOR",
+      "topic": "12.8 charges as square roots",
+      "fragment": "already be here in the form of the ν and ζ fields as this would not be space-time",
+      "foundAtLine": true
+    },
+    {
+      "line": 3245,
+      "role": "CONTEXT",
+      "topic": "12.9 mass from gauge potential",
+      "fragment": "playing the role of the fundamental mass for the generalized Dirac equations is",
+      "foundAtLine": true
+    },
+    {
+      "line": 3246,
+      "role": "CONTEXT",
+      "topic": "12.9 mass from gauge potential",
+      "fragment": "actually part of the gauge potential. This sets up a three way linkage:",
+      "foundAtLine": true
+    },
+    {
+      "line": 3295,
+      "role": "AGAINST",
+      "topic": "12.10 zeta second generation",
+      "fragment": "Thus, part of the field ζ ∈ Ω1 (Y, S",
+      "foundAtLine": true
+    },
+    {
+      "line": 3296,
+      "role": "AGAINST",
+      "topic": "12.10 zeta second generation",
+      "fragment": "/ R ) is an ordinary second generation spinor",
+      "foundAtLine": true
+    },
+    {
+      "line": 3297,
+      "role": "AGAINST",
+      "topic": "12.10 zeta second generation",
+      "fragment": "in Ω0 (Y, S/ L ) via the Dirac gamma matrix contraction while the complement",
+      "foundAtLine": true
+    },
+    {
+      "line": 3363,
+      "role": "AGAINST",
+      "topic": "12.11 iii",
+      "fragment": "are pullbacks ‫( ∗ג‬ν) and ‫( ∗ג‬ζ) of unadorned non-chiral Dirac spinors",
+      "foundAtLine": true
+    },
+    {
+      "line": 3364,
+      "role": "AGAINST",
+      "topic": "12.11 iii",
+      "fragment": "ν ∈ Ω0 (Y, S/ ) and 1-form valued spinors, ζ ∈ Ω1 (Y, S   / ) on Y . In low",
+      "foundAtLine": true
+    },
+    {
+      "line": 3372,
+      "role": "FOR",
+      "topic": "12.11 iv",
+      "fragment": "light in low gravity regimes. iv) If Super-symmetry is considered,",
+      "foundAtLine": true
+    },
+    {
+      "line": 3373,
+      "role": "FOR",
+      "topic": "12.11 iv",
+      "fragment": "it lives on the inhomogeneous gauge group and not the inhomoge-",
+      "foundAtLine": true
+    },
+    {
+      "line": 3392,
+      "role": "AGAINST",
+      "topic": "12.11 viii",
+      "fragment": "second order theory. viii) The branching rules of ν leads to the ap-",
+      "foundAtLine": true
+    },
+    {
+      "line": 3393,
+      "role": "AGAINST",
+      "topic": "12.11 viii-ix",
+      "fragment": "pearance of one family of Fermions. ix) ζ branches as a second family",
+      "foundAtLine": true
+    },
+    {
+      "line": 3400,
+      "role": "CONTEXT",
+      "topic": "12.11 x elliptic",
+      "fragment": "solutions and Υ = 0 carries an elliptic deformation complex in Eu-",
+      "foundAtLine": true
+    },
+    {
+      "line": 3462,
+      "role": "CONTEXT",
+      "topic": "symmetric product on u(n)",
+      "fragment": "{a, b} = i(a · b + b · a)                (12.27)",
+      "foundAtLine": true
+    },
+    {
+      "line": 3537,
+      "role": "AGAINST",
+      "topic": "locations table",
+      "fragment": "SM 1st Generation Fermions                    ‫( ∗ג‬νL )",
+      "foundAtLine": true
+    },
+    {
+      "line": 3540,
+      "role": "AGAINST",
+      "topic": "locations table",
+      "fragment": "SM 2nd Generation Fermions                     ‫( ∗ג‬ζR )",
+      "foundAtLine": true
+    },
+    {
+      "line": 3543,
+      "role": "AGAINST",
+      "topic": "locations table",
+      "fragment": "SM 3rd Generation Fermions                     ‫( ∗ג‬ζR )",
+      "foundAtLine": true
+    }
+  ],
+  "partAOccurrenceCounts": [
+    {
+      "pattern": "superalgebra",
+      "occurrences": 0
+    },
+    {
+      "pattern": "super-algebra",
+      "occurrences": 0
+    },
+    {
+      "pattern": "graded",
+      "occurrences": 1
+    },
+    {
+      "pattern": "compensat",
+      "occurrences": 3
+    },
+    {
+      "pattern": "kinetic",
+      "occurrences": 0
+    },
+    {
+      "pattern": "pure gauge",
+      "occurrences": 0
+    },
+    {
+      "pattern": "superconnection",
+      "occurrences": 0
+    },
+    {
+      "pattern": "super-connection",
+      "occurrences": 0
+    },
+    {
+      "pattern": "supergroup",
+      "occurrences": 0
+    },
+    {
+      "pattern": "super-group",
+      "occurrences": 0
+    },
+    {
+      "pattern": "Berezin",
+      "occurrences": 1
+    },
+    {
+      "pattern": "Rarita",
+      "occurrences": 8
+    },
+    {
+      "pattern": "κ1",
+      "occurrences": 9
+    },
+    {
+      "pattern": "κ2",
+      "occurrences": 2
+    }
+  ],
+  "partAKappa2Lines": [
+    2280,
+    2504
+  ],
+  "partATableSha256": "725805e438d7b3a5d206027cffec4b26fc0a7dcbb00d4946df79d66e2dbf454b",
+  "partBJacobiEnumeration": [
+    {
+      "spinorDimension": 4,
+      "s": -1,
+      "basisElements": 24,
+      "orderedTriples": 13824,
+      "violations": 0,
+      "violationsOddOddOdd": 0,
+      "firstViolation": null
+    },
+    {
+      "spinorDimension": 4,
+      "s": 0,
+      "basisElements": 24,
+      "orderedTriples": 13824,
+      "violations": 168,
+      "violationsOddOddOdd": 168,
+      "firstViolation": "x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = -2 psi[0]"
+    },
+    {
+      "spinorDimension": 4,
+      "s": 1,
+      "basisElements": 24,
+      "orderedTriples": 13824,
+      "violations": 168,
+      "violationsOddOddOdd": 168,
+      "firstViolation": "x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = -4 psi[0]"
+    },
+    {
+      "spinorDimension": 4,
+      "s": -2,
+      "basisElements": 24,
+      "orderedTriples": 13824,
+      "violations": 168,
+      "violationsOddOddOdd": 168,
+      "firstViolation": "x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = 2 psi[0]"
+    },
+    {
+      "spinorDimension": 8,
+      "s": -1,
+      "basisElements": 80,
+      "orderedTriples": 512000,
+      "violations": 0,
+      "violationsOddOddOdd": 0,
+      "firstViolation": null
+    },
+    {
+      "spinorDimension": 8,
+      "s": 0,
+      "basisElements": 80,
+      "orderedTriples": 512000,
+      "violations": 720,
+      "violationsOddOddOdd": 720,
+      "firstViolation": "x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = -2 psi[0]"
+    },
+    {
+      "spinorDimension": 8,
+      "s": 1,
+      "basisElements": 80,
+      "orderedTriples": 512000,
+      "violations": 720,
+      "violationsOddOddOdd": 720,
+      "firstViolation": "x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = -4 psi[0]"
+    },
+    {
+      "spinorDimension": 8,
+      "s": -2,
+      "basisElements": 80,
+      "orderedTriples": 512000,
+      "violations": 720,
+      "violationsOddOddOdd": 720,
+      "firstViolation": "x = 1 chibar[0], y = 1 psi[0], z = 1 psi[0]: defect = 2 psi[0]"
+    }
+  ],
+  "partBCentre": {
+    "spinorDimension": 128,
+    "superFormOnCentre": "-128/127",
+    "traceFormOnCentre": "128"
+  },
+  "partBDegreePatterns": [
+    {
+      "n": 4,
+      "spinorDimension": 4,
+      "cMinusGenerators": [
+        0,
+        1
+      ],
+      "cPlusGenerators": [
+        2,
+        3
+      ],
+      "cMinusSymmetric": false,
+      "cMinusAntisymmetric": true,
+      "cPlusSymmetric": false,
+      "cPlusAntisymmetric": true,
+      "adjointnessDependsOnDegreeOnly": true,
+      "antiSelfAdjointDegreesCMinus": "1,2",
+      "antiSelfAdjointDegreesCPlus": "2,3",
+      "dimOrthogonalOrSymplecticOfCMinus": 10,
+      "dimOfCPlusAlgebra": 10,
+      "compactDirectionsOfUnitaryPattern": 8,
+      "intersectionDimension": 10,
+      "intersectionCompactDirections": 4
+    },
+    {
+      "n": 6,
+      "spinorDimension": 8,
+      "cMinusGenerators": [
+        3,
+        4,
+        5
+      ],
+      "cPlusGenerators": [
+        0,
+        1,
+        2
+      ],
+      "cMinusSymmetric": true,
+      "cMinusAntisymmetric": false,
+      "cPlusSymmetric": false,
+      "cPlusAntisymmetric": true,
+      "adjointnessDependsOnDegreeOnly": true,
+      "antiSelfAdjointDegreesCMinus": "1,2,5,6",
+      "antiSelfAdjointDegreesCPlus": "2,3,6",
+      "dimOrthogonalOrSymplecticOfCMinus": 28,
+      "dimOfCPlusAlgebra": 36,
+      "compactDirectionsOfUnitaryPattern": 32,
+      "intersectionDimension": 36,
+      "intersectionCompactDirections": 16
+    },
+    {
+      "n": 14,
+      "spinorDimension": 128,
+      "cMinusGenerators": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cPlusGenerators": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cMinusSymmetric": true,
+      "cMinusAntisymmetric": false,
+      "cPlusSymmetric": false,
+      "cPlusAntisymmetric": true,
+      "adjointnessDependsOnDegreeOnly": true,
+      "antiSelfAdjointDegreesCMinus": "1,2,5,6,9,10,13,14",
+      "antiSelfAdjointDegreesCPlus": "2,3,6,7,10,11,14",
+      "dimOrthogonalOrSymplecticOfCMinus": 8128,
+      "dimOfCPlusAlgebra": 8256,
+      "compactDirectionsOfUnitaryPattern": 8192,
+      "intersectionDimension": 8256,
+      "intersectionCompactDirections": 4096
+    }
+  ],
+  "partCBlockCounts": [
+    {
+      "n": 4,
+      "background": "T=0",
+      "nonZeroZz": 92,
+      "nonZeroZn": 16,
+      "nonZeroNz": 16,
+      "nonZeroNn": 4
+    },
+    {
+      "n": 4,
+      "background": "T0 on shell",
+      "nonZeroZz": 140,
+      "nonZeroZn": 44,
+      "nonZeroNz": 44,
+      "nonZeroNn": 10
+    },
+    {
+      "n": 6,
+      "background": "T=0",
+      "nonZeroZz": 720,
+      "nonZeroZn": 48,
+      "nonZeroNz": 48,
+      "nonZeroNn": 8
+    },
+    {
+      "n": 6,
+      "background": "T0 on shell",
+      "nonZeroZz": 960,
+      "nonZeroZn": 192,
+      "nonZeroNz": 192,
+      "nonZeroNn": 32
+    }
+  ],
+  "partDSamples": [
+    {
+      "label": "n=4, W=1, draft setting (dense integer M_a)",
+      "n": 4,
+      "dimension": 4,
+      "p1EqualsL": true,
+      "p1Coefficients": "(1, 0)",
+      "rankLR": 2,
+      "rankLRP1": 2,
+      "rankLRP2": 3,
+      "lEqualsR": false,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 62,
+      "lMinusRNonZero": 64,
+      "entries": 64,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    },
+    {
+      "label": "n=4, W=2, draft setting (dense integer M_a)",
+      "n": 4,
+      "dimension": 8,
+      "p1EqualsL": true,
+      "p1Coefficients": "(1, 0)",
+      "rankLR": 2,
+      "rankLRP1": 2,
+      "rankLRP2": 3,
+      "lEqualsR": false,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 247,
+      "lMinusRNonZero": 250,
+      "entries": 256,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    },
+    {
+      "label": "n=6, W=1, draft setting (dense integer M_a)",
+      "n": 6,
+      "dimension": 8,
+      "p1EqualsL": true,
+      "p1Coefficients": "(1, 0)",
+      "rankLR": 2,
+      "rankLRP1": 2,
+      "rankLRP2": 3,
+      "lEqualsR": false,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 382,
+      "lMinusRNonZero": 378,
+      "entries": 384,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    },
+    {
+      "label": "n=14, W=1, draft setting (dense integer M_a on Cl(7,7))",
+      "n": 14,
+      "dimension": 128,
+      "p1EqualsL": true,
+      "p1Coefficients": "(1, 0)",
+      "rankLR": 2,
+      "rankLRP1": 2,
+      "rankLRP2": 3,
+      "lEqualsR": false,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 229179,
+      "lMinusRNonZero": 229169,
+      "entries": 229376,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    },
+    {
+      "label": "n=14, W=1, draft setting, second sample",
+      "n": 14,
+      "dimension": 128,
+      "p1EqualsL": true,
+      "p1Coefficients": "(1, 0)",
+      "rankLR": 2,
+      "rankLRP1": 2,
+      "rankLRP2": 3,
+      "lEqualsR": false,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 229126,
+      "lMinusRNonZero": 229124,
+      "entries": 229376,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    },
+    {
+      "label": "n=4, W=2, internal model",
+      "n": 4,
+      "dimension": 8,
+      "p1EqualsL": true,
+      "p1Coefficients": "L and R dependent",
+      "rankLR": 1,
+      "rankLRP1": 1,
+      "rankLRP2": 1,
+      "lEqualsR": true,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 0,
+      "lMinusRNonZero": 0,
+      "entries": 256,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    },
+    {
+      "label": "n=6, W=2, internal model",
+      "n": 6,
+      "dimension": 16,
+      "p1EqualsL": true,
+      "p1Coefficients": "L and R dependent",
+      "rankLR": 1,
+      "rankLRP1": 1,
+      "rankLRP2": 1,
+      "lEqualsR": true,
+      "remainderEqualsCommutatorFormula": true,
+      "remainderNonZero": 0,
+      "lMinusRNonZero": 0,
+      "entries": 1536,
+      "literalNormalisationLeavesR": true,
+      "literalNormalisationVanishes": false
+    }
+  ],
+  "onShellN4": {
+    "n": 4,
+    "e3aConstant": 12,
+    "middleConstant": 6,
+    "kappaOverNEx0": "-12",
+    "a": "-8/3",
+    "b": "12"
+  },
+  "onShellN6": {
+    "n": 6,
+    "e3aConstant": 40,
+    "middleConstant": 20,
+    "kappaOverNEx0": "-40",
+    "a": "-16/3",
+    "b": "40"
+  },
+  "onShellN14": {
+    "n": 14,
+    "e3aConstant": 312,
+    "middleConstant": 156,
+    "kappaOverNEx0": "-312",
+    "a": "-16",
+    "b": "312"
+  },
+  "kappa2Slot": {
+    "sum": 1456,
+    "coefficientOfNEx0Cubed": "91/8",
+    "coefficientOfKappa1x0Squared": "-7/192",
+    "atTrivialBackground": "0"
+  },
+  "partEShells": [
+    {
+      "background": "T0 x0=9",
+      "n": 4,
+      "a": "-24",
+      "b": "108",
+      "dimension": 16,
+      "shell1": "17424",
+      "shell2": "484",
+      "blocks": "2 of size 2x2, 2 of size 6x6",
+      "blocksAtZeroMomentum": "4 of size 1x1, 4 of size 3x3",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 4,
+      "kernelAtShell2": 2,
+      "determinantIdentity": true,
+      "determinantFactorisation": "2 block(s) of size 2: (s - s1)^1 (s - s2)^0; 2 block(s) of size 6: (s - s1)^1 (s - s2)^1",
+      "totalDegree": 6
+    },
+    {
+      "background": "T0 x0=9",
+      "n": 6,
+      "a": "-48",
+      "b": "360",
+      "dimension": 48,
+      "shell1": "166464",
+      "shell2": "1156",
+      "blocks": "8 of size 2x2, 4 of size 8x8",
+      "blocksAtZeroMomentum": "16 of size 1x1, 8 of size 4x4",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 16,
+      "kernelAtShell2": 4,
+      "determinantIdentity": true,
+      "determinantFactorisation": "8 block(s) of size 2: (s - s1)^1 (s - s2)^0; 4 block(s) of size 8: (s - s1)^2 (s - s2)^1",
+      "totalDegree": 20
+    },
+    {
+      "background": "T0 x0=9",
+      "n": 14,
+      "a": "-144",
+      "b": "2808",
+      "dimension": 1792,
+      "shell1": "8714304",
+      "shell2": "6724",
+      "blocks": "64 of size 16x16, 384 of size 2x2",
+      "blocksAtZeroMomentum": "768 of size 1x1, 128 of size 8x8",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 768,
+      "kernelAtShell2": 64,
+      "determinantIdentity": true,
+      "determinantFactorisation": "64 block(s) of size 16: (s - s1)^6 (s - s2)^1; 384 block(s) of size 2: (s - s1)^1 (s - s2)^0",
+      "totalDegree": 832
+    },
+    {
+      "background": "trivial",
+      "n": 4,
+      "a": "0",
+      "b": "2",
+      "dimension": 16,
+      "shell1": "4",
+      "shell2": "1",
+      "blocks": "2 of size 2x2, 2 of size 6x6",
+      "blocksAtZeroMomentum": "16 of size 1x1",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 4,
+      "kernelAtShell2": 2,
+      "determinantIdentity": true,
+      "determinantFactorisation": "2 block(s) of size 2: (s - s1)^1 (s - s2)^0; 2 block(s) of size 6: (s - s1)^1 (s - s2)^1",
+      "totalDegree": 6
+    },
+    {
+      "background": "trivial",
+      "n": 6,
+      "a": "0",
+      "b": "4",
+      "dimension": 48,
+      "shell1": "16",
+      "shell2": "1",
+      "blocks": "8 of size 2x2, 4 of size 8x8",
+      "blocksAtZeroMomentum": "48 of size 1x1",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 16,
+      "kernelAtShell2": 4,
+      "determinantIdentity": true,
+      "determinantFactorisation": "8 block(s) of size 2: (s - s1)^1 (s - s2)^0; 4 block(s) of size 8: (s - s1)^2 (s - s2)^1",
+      "totalDegree": 20
+    },
+    {
+      "background": "trivial",
+      "n": 14,
+      "a": "0",
+      "b": "12",
+      "dimension": 1792,
+      "shell1": "144",
+      "shell2": "1",
+      "blocks": "64 of size 16x16, 384 of size 2x2",
+      "blocksAtZeroMomentum": "1792 of size 1x1",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 768,
+      "kernelAtShell2": 64,
+      "determinantIdentity": true,
+      "determinantFactorisation": "64 block(s) of size 16: (s - s1)^6 (s - s2)^1; 384 block(s) of size 2: (s - s1)^1 (s - s2)^0",
+      "totalDegree": 832
+    },
+    {
+      "background": "kappa=0",
+      "n": 6,
+      "a": "0",
+      "b": "0",
+      "dimension": 48,
+      "shell1": "0",
+      "shell2": "",
+      "blocks": "16 of size 1x1, 8 of size 4x4",
+      "blocksAtZeroMomentum": "",
+      "kernelAtZeroMomentum": 48,
+      "kernelAtNullMomentum": 20,
+      "kernelAtGenericPlus5": 8,
+      "kernelAtGenericMinus7": 8,
+      "kernelAtShell1": 20,
+      "kernelAtShell2": -1,
+      "determinantIdentity": false,
+      "determinantFactorisation": "",
+      "totalDegree": 0
+    },
+    {
+      "background": "kappa=0",
+      "n": 14,
+      "a": "0",
+      "b": "0",
+      "dimension": 1792,
+      "shell1": "0",
+      "shell2": "",
+      "blocks": "768 of size 1x1, 128 of size 8x8",
+      "blocksAtZeroMomentum": "",
+      "kernelAtZeroMomentum": 1792,
+      "kernelAtNullMomentum": 832,
+      "kernelAtGenericPlus5": 128,
+      "kernelAtGenericMinus7": 128,
+      "kernelAtShell1": 832,
+      "kernelAtShell2": -1,
+      "determinantIdentity": false,
+      "determinantFactorisation": "",
+      "totalDegree": 0
+    },
+    {
+      "background": "tuned control",
+      "n": 6,
+      "a": "5",
+      "b": "0",
+      "dimension": 48,
+      "shell1": "25",
+      "shell2": "",
+      "blocks": "8 of size 2x2, 4 of size 8x8",
+      "blocksAtZeroMomentum": "16 of size 1x1, 8 of size 4x4",
+      "kernelAtZeroMomentum": 0,
+      "kernelAtNullMomentum": 0,
+      "kernelAtGenericPlus5": 0,
+      "kernelAtGenericMinus7": 0,
+      "kernelAtShell1": 16,
+      "kernelAtShell2": -1,
+      "determinantIdentity": false,
+      "determinantFactorisation": "",
+      "totalDegree": 0
+    }
+  ],
+  "partELorentzianAnalogue": [
+    {
+      "a": "0",
+      "b": "2",
+      "mu": "1",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (2)^2)^4 (E^2 - (1)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -1 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-24",
+      "b": "108",
+      "mu": "22",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (2176782336) (E^2 - (132)^2)^4 (E^2 - (22)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 132 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -132 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 22 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -22 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-144",
+      "b": "2808",
+      "mu": "16236/13",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (994737284775936) (E^2 - (2952)^2)^4 (E^2 - (16236/13)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 2952 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -2952 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 16236/13 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -16236/13 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-1",
+      "b": "2",
+      "mu": "-3/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (3)^2)^4 (E^2 - (-3/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -3/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 3/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "2",
+      "b": "1",
+      "mu": "-7/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (-1)^2)^4 (E^2 - (-7/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -7/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 7/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "5",
+      "b": "-3",
+      "mu": "16",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-8)^2)^4 (E^2 - (16)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -8 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 8 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 16 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -16 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "0",
+      "b": "-5",
+      "mu": "-5/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (10000) (E^2 - (-5)^2)^4 (E^2 - (-5/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -5/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 5/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-3",
+      "b": "-3",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (0)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-3",
+      "b": "-2",
+      "mu": "11/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (1)^2)^4 (E^2 - (11/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 11/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -11/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-3",
+      "b": "-1",
+      "mu": "10",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (2)^2)^4 (E^2 - (10)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 10 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -10 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-3",
+      "b": "1",
+      "mu": "-16",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (4)^2)^4 (E^2 - (-16)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 4 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -4 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -16 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 16 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-3",
+      "b": "2",
+      "mu": "-35/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (5)^2)^4 (E^2 - (-35/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -35/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 35/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-3",
+      "b": "3",
+      "mu": "-6",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (6)^2)^4 (E^2 - (-6)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-2",
+      "b": "-3",
+      "mu": "-3/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-1)^2)^4 (E^2 - (-3/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-2",
+      "b": "-2",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (0)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-2",
+      "b": "-1",
+      "mu": "7/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (1)^2)^4 (E^2 - (7/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 7/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -7/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-2",
+      "b": "1",
+      "mu": "-15/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (3)^2)^4 (E^2 - (-15/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -15/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 15/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-2",
+      "b": "2",
+      "mu": "-4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (4)^2)^4 (E^2 - (-4)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-2",
+      "b": "3",
+      "mu": "-5/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (5)^2)^4 (E^2 - (-5/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -5/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 5/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-1",
+      "b": "-3",
+      "mu": "-2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-2)^2)^4 (E^2 - (-2)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-1",
+      "b": "-2",
+      "mu": "-5/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (-1)^2)^4 (E^2 - (-5/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -5/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 5/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-1",
+      "b": "-1",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (0)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-1",
+      "b": "1",
+      "mu": "-2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (2)^2)^4 (E^2 - (-2)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "-1",
+      "b": "3",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (4)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "0",
+      "b": "-3",
+      "mu": "-3/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-3)^2)^4 (E^2 - (-3/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "0",
+      "b": "-2",
+      "mu": "-1",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (-2)^2)^4 (E^2 - (-1)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 1 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "0",
+      "b": "-1",
+      "mu": "-1/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (-1)^2)^4 (E^2 - (-1/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 1/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "0",
+      "b": "1",
+      "mu": "1/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (1)^2)^4 (E^2 - (1/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -1/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "0",
+      "b": "3",
+      "mu": "3/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (3)^2)^4 (E^2 - (3/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "1",
+      "b": "-3",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-4)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "1",
+      "b": "-2",
+      "mu": "3/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (-3)^2)^4 (E^2 - (3/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -3/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "1",
+      "b": "-1",
+      "mu": "2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (-2)^2)^4 (E^2 - (2)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "1",
+      "b": "1",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (0)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "1",
+      "b": "2",
+      "mu": "5/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (1)^2)^4 (E^2 - (5/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 5/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -5/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "1",
+      "b": "3",
+      "mu": "2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (2)^2)^4 (E^2 - (2)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "2",
+      "b": "-3",
+      "mu": "5/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-5)^2)^4 (E^2 - (5/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 5/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -5/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "2",
+      "b": "-2",
+      "mu": "4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (-4)^2)^4 (E^2 - (4)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "2",
+      "b": "-1",
+      "mu": "15/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (-3)^2)^4 (E^2 - (15/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 15/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -15/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "2",
+      "b": "2",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (0)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "2",
+      "b": "3",
+      "mu": "3/2",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (1)^2)^4 (E^2 - (3/2)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -3/2 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "3",
+      "b": "-3",
+      "mu": "6",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (-6)^2)^4 (E^2 - (6)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "3",
+      "b": "-2",
+      "mu": "35/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (-5)^2)^4 (E^2 - (35/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 5 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 35/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -35/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "3",
+      "b": "-1",
+      "mu": "16",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (-4)^2)^4 (E^2 - (16)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -4 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 4 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 16 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = -16 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "3",
+      "b": "1",
+      "mu": "-10",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (16) (E^2 - (-2)^2)^4 (E^2 - (-10)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 2 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -10 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 10 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "3",
+      "b": "2",
+      "mu": "-11/4",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256) (E^2 - (-1)^2)^4 (E^2 - (-11/4)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 1 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -11/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 11/4 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "3",
+      "b": "3",
+      "mu": "0",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (1296) (E^2 - (0)^2)^4 (E^2 - (0)^2)^2",
+      "degenerate": true,
+      "shells": [],
+      "signs": ""
+    },
+    {
+      "a": "1/2",
+      "b": "-7/3",
+      "mu": "-85/168",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (38416/81) (E^2 - (-17/6)^2)^4 (E^2 - (-85/168)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = -17/6 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 17/6 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -85/168 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 85/168 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "-5/4",
+      "b": "2/9",
+      "mu": "-6731/576",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (256/6561) (E^2 - (53/36)^2)^4 (E^2 - (-6731/576)^2)^2",
+      "degenerate": false,
+      "shells": [
+        "E = 53/36 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -53/36 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -6731/576 (1/2-type): kernel 2, inertia (+2, -0, 0:0)",
+        "E = 6731/576 (1/2-type): kernel 2, inertia (+2, -0, 0:0)"
+      ],
+      "signs": "3/2-type -, 1/2-type +"
+    },
+    {
+      "a": "3",
+      "b": "0",
+      "mu": "none",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (531441) (E^2 - (-3)^2)^4",
+      "degenerate": false,
+      "shells": [
+        "E = -3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 3 (3/2-type): kernel 4, inertia (+0, -4, 0:0)"
+      ],
+      "signs": "3/2-type -"
+    },
+    {
+      "a": "-24",
+      "b": "0",
+      "mu": "none",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (8916100448256) (E^2 - (24)^2)^4",
+      "degenerate": false,
+      "shells": [
+        "E = 24 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = -24 (3/2-type): kernel 4, inertia (+0, -4, 0:0)"
+      ],
+      "signs": "3/2-type -"
+    },
+    {
+      "a": "7",
+      "b": "0",
+      "mu": "none",
+      "hermitian": true,
+      "determinantIdentity": true,
+      "determinant": "det Q(E) = (466948881) (E^2 - (-7)^2)^4",
+      "degenerate": false,
+      "shells": [
+        "E = -7 (3/2-type): kernel 4, inertia (+0, -4, 0:0)",
+        "E = 7 (3/2-type): kernel 4, inertia (+0, -4, 0:0)"
+      ],
+      "signs": "3/2-type -"
+    }
+  ]
+}
