@@ -1,0 +1,79 @@
+PHASE671 PREDICTIONS, RECORDED BEFORE ANY C# CODE OF THIS PHASE EXISTED OR WAS RUN
+================================================================================
+Written 2026-12-11 after reading the exploration (label x672: its pre-run file,
+its scripts, its printed outputs and logs, and the record of its failed first
+run) and the phase665 study text, and before writing any source file of this
+phase. I have therefore SEEN the exploration's numbers; what follows is what I
+expect my own exact re-derivation to give, and where I expect it to differ,
+fall short, or go further. Nothing here is compared with any measurement;
+nothing carries a unit. Status of every item: expectation only.
+
+Plan fixed now (so that later deviations are visible):
+ * own geometry class with the fibre parameter lambda as an argument (the linked
+   phase667 class is fixed at lambda = 1/5), own Clifford reference
+   implementation, own invariant basis, own tables, own certificates. Linked
+   read-only: the rational type and exact linear algebra of phases 665-667.
+ * the invariant basis is to be built by the same recipe as the exploration
+   (blocks by leg type, Clifford tri-degree and parity class; reduced kernel of
+   three isotropy generators per block), so that the exploration's branch points
+   can be used as Newton STARTING GUESSES. A starting guess is not a result:
+   every solution statement is to rest on my own exact certificate.
+ * limits: 4 workers, 10 GB, about 6 minutes.
+
+P-A  Invariants. 216 = 80 + 136; by Clifford degree
+     1,3,3,7,20,31,30,26,30,31,20,7,3,3,1; parity classes 108/108; k/p split
+     122/94; k and P-even 59. The homogeneous calculus identities hold. I expect
+     to reproduce all of it. lambda = 1/5 control: -15/2 and 312.
+P-B  Constant term at lambda = 1/2: -21/4 on 5 legs, -15/4 on 9 legs; R = -10.
+     Expect exact agreement (it follows from the Ricci blocks of phase665).
+P-C  W. I expect dimension 55, a COORDINATE subspace of my basis, Clifford
+     degrees 1,2,5,6,9,10 with multiplicities 3,3,13,16,13,7. My method differs:
+     support closure (an exact upper bound) plus an exact echelon closure inside
+     it (a lower bound); I expect the two to meet at 55. The sectors k (122),
+     P-even (108), k and P-even (59) are expected to be stable.
+P-D  Grade involution, the four degree-13/14 rows identically zero, the
+     degree-0 column absent: expected to hold exactly on my tables.
+P-E  (i) tail box: I expect the exact majorant and contraction inequalities to
+     hold at kappa* = 603/8 with my own box (the box is proposed by floating
+     point; the threshold found by the exploration was about 74.6, so 603/8
+     should work; if my proposal fails I will say so and report the kappa* that
+     does work).
+     (ii)/(iii) continuation: I expect my own certificates to cover [0, 603/8]
+     contiguously, using the low branch on about [0, 1.5], the second branch
+     from about 1.49 upward and the perturbative branch from about 7.65 upward.
+     My interval counts will differ from 296 and 1048 (own step rule). Unsure:
+     whether the run time allows all three branches in full; whether the low
+     branch (step about 1e-3 in the exploration) is as slow for me.
+     Own addition, outcome genuinely unsure: an exact check at every junction of
+     two consecutive intervals that the two certified solutions coincide there
+     (small ball of one inside the uniqueness ball of the other), which would
+     make each branch ONE continuous certified curve. I guess it works on most
+     junctions and needs a few bridging intervals.
+     Fold near 7.6471: float only; I expect to reproduce the first three or
+     four digits with a simple arclength follower.
+P-F  Jacobian invertible at the four tested solutions: expect yes (exact bound).
+     kappa = 0, solutions inside W: I PREDICT corank EXACTLY 5, from structure:
+     four identically vanishing rows in the block k and P-even, plus the
+     vanishing degree-0 column in the block p and P-even; and I expect to be
+     able to certify "at most 5" by an invertible 211 x 211 minor at the true
+     solution. The exploration's "4 to 6" includes solutions outside W (4) and a
+     large-norm one (6) that I do not plan to port. The central direction has a
+     scalar part and commutators have none, so the kernel is not inside the
+     span of the directions [A, eps]: expected to be an exact structural check.
+     Stabiliser 6, rank of span{F_ab} = 91 (16 for F_B), inertia (112,104):
+     expect agreement.
+P-G  E3C(F) = 0 on all 5565 Kulkarni-Nomizu products of elementary symmetric
+     tensors: I expect it to hold (the commutator of a degree-three element
+     with a bivector has degree three only, and the two contractions vanish by
+     the symmetry of Ricci and the first Bianchi identity). Chirally projected
+     members: expect the exact statements M c = 0, Q(c,c) = 0 to hold when
+     checked directly in the Clifford algebra (I do not plan to build the
+     tables for those members). lambda = 1/3 and 1: W of dimension 55, tails
+     at 553/8 and 155/2 with my own boxes.
+P-H  I expect NO disagreement with the exploration in any ported number.
+     Most likely places for a problem of my own: the sign and normalisation
+     conventions of the tables (to be caught by full comparisons with the
+     reference implementation), and the run-time budget of the certificates.
+Not planned to be ported: multi-start searches, the float spectra of the
+Jacobian, the action density, pointwise certificates at lambda = 1/3 and 1, the
+Brouwer boxes of the chirally projected members, solutions outside W.

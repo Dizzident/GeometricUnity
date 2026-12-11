@@ -86,7 +86,16 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 671. Phase670 done 2026-12-11: the spin-two
+NEXT FREE PHASE NUMBER: 672. Phase671 done 2026-12-11, with a CORRECTION:
+the shorthand used below and in the journal, that the signature the draft
+adopts "has no symmetric solution", is wrong as worded. It has no MAXIMALLY
+symmetric one; affine-invariant solutions of the displacement equation exist
+there for every value of the constant (certified), with only Lorentz
+symmetry, and the solution set is not classified. Whether zero displacement
+is a solution depends on the operator member. Nothing is known about what
+propagates on these solutions. See the journal entry "Adopted signature:
+Phase671".
+Phase670 done 2026-12-11: the spin-two
 sector on the Phase665 background. The transverse-traceless degree-one mode
 is present and dynamical but obeys a fourteen-dimensional relation with no
 finite singular point: no wave equation on the base. This closes the gap
