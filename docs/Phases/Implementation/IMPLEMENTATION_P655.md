@@ -101,3 +101,15 @@ records that the background connection used here (choices inherited from
 Phase654) is not the draft's distinguished connection, so this study is not
 an analysis of the draft-literal background. The recorded outputs are left
 unchanged.
+
+## Scope addendum (2026-12-11, from Phase672)
+
+Phase672 analyses the chirally projected members on the draft-literal
+background in the adopted signature with the total-space metric fixed. There
+the displacement is fixed algebraically by the background curvature, nothing
+propagates, and the linearised Einstein structure recorded in this study does
+not reappear: this study's background lies in the charge component that the
+literal equation forces to zero. This study's result is therefore a statement
+about the setting it used (a different background connection, the
+displacement as a multiplier in an action, and the metric varied), and should
+not be quoted as a property of the draft's literal setup.

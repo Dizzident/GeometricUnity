@@ -30736,3 +30736,27 @@ Standing, restated. Adopted signature: solutions exist, with low symmetry and
 no principle selecting one; what propagates on them is unknown. Signature set
 aside: one maximally symmetric solution, on which no wave equation on the
 base appears in the sectors treated. No prediction.
+
+### Adopted signature fluctuations: Phase672 (2026-12-11)
+
+What propagates on the solutions of Phase671. For the chirally projected
+members the answer is exact and structural: a three-charge grading by the
+volume element makes the displacement equation triangular, its solution is
+unique and is a fixed multiple of the member applied to the background
+curvature, and the linearised operator is the constant plus a nilpotent
+operator. Nothing propagates. For the commutator-type member at zero
+displacement there are seventeen frozen shells with both residue signs, and
+it fails the pre-fixed criteria.
+
+SCOPE CORRECTION for Phase655. Its linearised Einstein structure, recorded
+earlier as the best positive result of the investigation, does not reappear
+on the literal background: its background sat in the charge component that
+the literal equation forces to zero. It is a result about a modified setting
+(another background connection, the displacement as a multiplier in an
+action, the metric varied), and the draft's text says fluctuations of the
+total-space metric are not in play.
+
+Standing for the literal setup in the adopted signature, by operator member:
+chirally projected, no dynamics; commutator type, wrong-sign content;
+anticommutator type, many low-symmetry solutions with fluctuations not
+analysed. No prediction.

@@ -1,0 +1,48 @@
+phase672 PORT PREDICTIONS, written 2026-12-11 before Program.cs of this study existed or ran.
+Written after reading the exploration's predictions, outcomes, scripts and logs (so these are predictions about the
+PORT, not blind predictions of the results). Nothing here is compared with any measurement.
+
+Method fixed now
+ M1 Operators on V = m* (x) Cl(m) are written as elements of M_14 (x) Cl (x) Cl^op (left and right multiplications by
+    monomials). Cl(14) is central simple, so this expansion is unique: an operator is zero iff its coefficient table is
+    empty. Every structural identity is tested as an identity of such tables (equivalent to a test on all of V).
+ M2 Ranks on V: block decomposition (connected components of the bipartite pattern), per block a verified exact
+    kernel (modular echelon form, rational reconstruction, exact verification) or a fraction-free elimination.
+    Where a structural upper bound exists, a rank modulo one prime (a lower bound) closes the count exactly.
+ M3 Frozen pencil of the commutator member: only exact kernel dimensions of sigma^2 - mu u on blocks; semisimplicity
+    is certified by "the kernel dimensions add up to dim V".
+ M4 Base-momentum sector: side S only (base axis 3 of negative norm, eta = (+,-,-,-)), Clifford sign +1 only,
+    stabiliser invariants from the linked phase667 class re-verified in the lambda = 1/2 frame. Stated as a
+    restriction; the other side and the other sign are not ported.
+
+Predictions
+ Q1 (95%) Every structural identity of the exploration's section A holds as an identity of coefficient tables for
+    BOTH signs s and for all 14 axes: Omega^2 = 2304; Omega anticommutes with the generators; the three charge
+    projectors; the symbol of O_s maps charge c to charge c + s only; rho(Lambda_a), rho(K_k) commute with left and
+    right multiplication by Omega; A_T = Pi_s A_T Pi_-s; A_T^2 = 0 = A_T sigma = sigma A_T; sigma^3 = 0.
+ Q2 (95%) Background numbers reproduce: c = -21/4 (five legs), -15/4 (nine legs); 21 components of d_B T;
+    stabiliser 46 = so(1,4) + so(6,3); lambda = 5/16 and 5/4 as stated; lambda = 1/5: Omega^2 = -11520.
+ Q3 (90%) Full V, non-null covectors: rank 53248 + 53248, sigma^2 53248, rank(sigma + A) 106496, rank A 57344.
+    My covectors are written in the integer (non-orthonormal) frame and differ from the exploration's; I expect the
+    same numbers. Null covectors: 86016 and 16384; Jordan types (16384, 53248, 73728) inside one block and
+    (16384, 63488, 53248) for mixed null covectors (80%: my mixed null covectors are different ones).
+ Q4 (85%) The verified-kernel route succeeds on every block (no fallback to big-integer elimination needed);
+    if not, the fallback gives the same ranks.
+ Q5 (90%) sigma_C(p) U = -U sigma_A(p) holds for all 14 axes (hence all p); rank 122850 exact at one non-null axis
+    of each sign and one null covector.
+ Q6 (85%) 17 values mu, pair multiplicities as in the exploration (sum 61425), semisimple; on the negative-norm
+    axis both signs of the form on every eigenspace except mu = 576. With Clifford sign -1 the eigenvalues change
+    sign on the same axis.
+ Q7 (85%) Dilation sector: 120 exponents; Sturm counts (z < 0, z > 0, non-real) = (60, 0, 0), (52, 6, 2),
+    (47, 11, 2) at kappa = 100, 5, 1; the unitary shift is -1/2.
+ Q8 (80%) Base-momentum sector, side S: dimensions 944, 1036, 1008, 916; N = 498 + 580 + 566 + 492; shifts 4, -2;
+    compressions of B and C_s to ker A_nu vanish. NOT tested by the exploration and open: the compression of A_I
+    (guess: vanishes too, 60%). K0 indefinite in every sector at kappa = 1, 5, 100.
+ Q9 (80%) Chiral member on V^stab: charges 976 + 1952 + 976; leading matrix rank 1760 = 2 (976 - 96) with 96 the
+    dimension of the charge -s part of the stabiliser invariants of the algebra (my guess of the mechanism: the
+    kernel on V_-s is exactly the gauge directions nu (x) X); generic N rank 1952, N^2 rank 976, N^3 = 0.
+ Q10 (70%) Diffeomorphism coefficients -9/8, -15/8, -21/8; h vanishes only for e = 0 or p = 0.
+ Q11 Run time: about 4 to 6 minutes on 4 cores; memory under 6 GB. Least sure: run time of the 3904-dimensional
+    part and of the exact kernels on the blocks of mixed covectors.
+
+Expected disagreements with the exploration: none in the numbers; possibly in which statements are exact.

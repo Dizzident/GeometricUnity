@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase672AdoptedSignatureFluctuationAuditPath = "studies/phase672_adopted_signature_fluctuation_audit_001/output/adopted_signature_fluctuation_audit_summary.json";
 const string Phase671AdoptedSignatureHomogeneousSolutionAuditPath = "studies/phase671_adopted_signature_homogeneous_solution_audit_001/output/adopted_signature_homogeneous_solution_audit_summary.json";
 const string Phase670LiteralVacuumSpinTwoSectorAuditPath = "studies/phase670_literal_vacuum_spin_two_sector_audit_001/output/literal_vacuum_spin_two_sector_audit_summary.json";
 const string Phase669FermionOddExtensionReadingAuditPath = "studies/phase669_fermion_odd_extension_reading_audit_001/output/fermion_odd_extension_reading_audit_summary.json";
@@ -686,6 +687,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase672 = TryParseJson(Phase672AdoptedSignatureFluctuationAuditPath);
 using var phase671 = TryParseJson(Phase671AdoptedSignatureHomogeneousSolutionAuditPath);
 using var phase670 = TryParseJson(Phase670LiteralVacuumSpinTwoSectorAuditPath);
 using var phase669 = TryParseJson(Phase669FermionOddExtensionReadingAuditPath);
@@ -2422,6 +2424,15 @@ var package = new
             passedCheckCount = JsonInt(phase671.RootElement, "checksPassed"),
             checkCount = JsonInt(phase671.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase671.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    adoptedSignatureFluctuationAudit = phase672 is not null
+        ? new
+        {
+            status = JsonString(phase672.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase672.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase672.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase672.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null
