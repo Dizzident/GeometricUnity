@@ -30703,3 +30703,14 @@ on the same window as before.
 Standing. On the draft-literal background in the signature that has an exact
 solution, the fourteen-dimensional dynamics yields no wave equation on the
 base in any sector that can be treated, spin two included. No prediction.
+
+### Checks against the original PDF (2026-12-11)
+
+The main session fetched the original draft PDF (hash equal to the recorded
+one) and read three passages directly: eq. 9.16, eq. 10.10 and the signature
+discussion on page 22. The first two agree with the reading Phase669 used, so
+the residual risk recorded there is removed and its verdict stands. The third
+agrees with the quotes in Phase665 and adds that the draft calls its
+trace-sign choice anthropic and states that fluctuations of the total-space
+metric are not in play. The Clifford sign convention that decides the health
+statements of Phases 666, 667 and 670 is not settled by the text.
