@@ -58,6 +58,7 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase673Path = "studies/phase673_fermion_chiral_link_and_frozen_shell_audit_001/output/fermion_chiral_link_and_frozen_shell_audit_summary.json";
 const string Phase672Path = "studies/phase672_adopted_signature_fluctuation_audit_001/output/adopted_signature_fluctuation_audit_summary.json";
 const string Phase671Path = "studies/phase671_adopted_signature_homogeneous_solution_audit_001/output/adopted_signature_homogeneous_solution_audit_summary.json";
 const string Phase670Path = "studies/phase670_literal_vacuum_spin_two_sector_audit_001/output/literal_vacuum_spin_two_sector_audit_summary.json";
@@ -516,6 +517,7 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase673 = File.Exists(Phase673Path) ? JsonDocument.Parse(File.ReadAllText(Phase673Path)) : null;
 using var phase672 = File.Exists(Phase672Path) ? JsonDocument.Parse(File.ReadAllText(Phase672Path)) : null;
 using var phase671 = File.Exists(Phase671Path) ? JsonDocument.Parse(File.ReadAllText(Phase671Path)) : null;
 using var phase670 = File.Exists(Phase670Path) ? JsonDocument.Parse(File.ReadAllText(Phase670Path)) : null;
@@ -1341,6 +1343,12 @@ var adoptedSignatureFluctuationAuditPassed = adoptedSignatureFluctuationAuditMat
     && JsonInt(phase672.RootElement, "checksPassed") == 54
     && JsonInt(phase672.RootElement, "checksTotal") == 54
     && JsonInt(phase672.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var fermionChiralLinkAndFrozenShellAuditMaterialized = phase673 is not null;
+var fermionChiralLinkAndFrozenShellAuditPassed = fermionChiralLinkAndFrozenShellAuditMaterialized
+    && JsonString(phase673!.RootElement, "terminalStatus") == "fermion-chiral-link-and-frozen-shell-audit-complete-link-exists-shell-reading-dependent-ratio-not-promoted"
+    && JsonInt(phase673.RootElement, "checksPassed") == 30
+    && JsonInt(phase673.RootElement, "checksTotal") == 30
+    && JsonInt(phase673.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -12077,6 +12085,14 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase672!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase672.RootElement, "checksPassed")}; checkCount={JsonInt(phase672.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase672.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase672 artifact not materialized",
         Phase672Path),
+    new ObjectiveChecklistItem(
+        "fermion-chiral-link-and-frozen-shell-audit-materialized",
+        "The zeroth-order term linking the two chiral halves of the draft's fermionic operator on the literal background in the adopted signature, and the frozen-symbol shells it produces under one reading; exact, independently re-derived, not promoted, no comparison with observation, no physical claim.",
+        fermionChiralLinkAndFrozenShellAuditPassed ? "passed" : "failed",
+        fermionChiralLinkAndFrozenShellAuditMaterialized
+            ? $"terminalStatus={JsonString(phase673!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase673.RootElement, "checksPassed")}; checkCount={JsonInt(phase673.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase673.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase673 artifact not materialized",
+        Phase673Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

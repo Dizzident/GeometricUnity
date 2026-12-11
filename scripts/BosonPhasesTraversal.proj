@@ -527,6 +527,7 @@
     <PhaseProject Include="../studies/phase670_literal_vacuum_spin_two_sector_audit_001/Phase670LiteralVacuumSpinTwoSectorAudit.csproj" />
     <PhaseProject Include="../studies/phase671_adopted_signature_homogeneous_solution_audit_001/Phase671AdoptedSignatureHomogeneousSolutionAudit.csproj" />
     <PhaseProject Include="../studies/phase672_adopted_signature_fluctuation_audit_001/Phase672AdoptedSignatureFluctuationAudit.csproj" />
+    <PhaseProject Include="../studies/phase673_fermion_chiral_link_and_frozen_shell_audit_001/Phase673FermionChiralLinkAndFrozenShellAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

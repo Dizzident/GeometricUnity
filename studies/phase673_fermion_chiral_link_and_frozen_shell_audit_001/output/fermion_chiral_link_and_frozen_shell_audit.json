@@ -1,0 +1,1450 @@
+{
+  "phaseId": "phase673-fermion-chiral-link-and-frozen-shell-audit",
+  "terminalStatus": "fermion-chiral-link-and-frozen-shell-audit-complete-link-exists-shell-reading-dependent-ratio-not-promoted",
+  "checksPassed": 30,
+  "checksTotal": 30,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "Q1-draft-fragments-at-their-lines",
+      "passed": true,
+      "detail": "41 of 41 fragments of the quote table of STUDY.md (expected 41; sha256 of the table 1dfbb6c632ed52e8f52c769fd4b0bcad1d73c41b1e964cf8e2a7197f3dc3d8ad) found at their 1-based line of docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt after the normalisation of phase669 (NFKC, private-use glyphs and control characters removed, blanks collapsed). Passages: L2296-2315 (eq. 9.16 and the remark on other versions), L2331/L2336 (eq. 9.18), L2705-2708 (decoupling into two operators when no sub-field of the connection-type field is pulled away from zero), L3162-3197 (section 12.9: the stylised two-by-two system with the scalar curvature as the zeroth-order link), L3241-3246 (the spinless part of the ad-valued one-form plays the role of the zeroth-order term), L3252-3253, L3365-3372 (summary item). The interview transcript of 2025 is NOT quoted in this study."
+    },
+    {
+      "checkId": "Q2-labels-printed-in-eq-9-16-pair-zeta-and-nu-of-equal-sign",
+      "passed": true,
+      "detail": "machine-read from the text mirror: the normalised lines L2302 and L2303 are exactly the two upper rows of eq. 9.16 with four entries each and the column labels zeta_\u002B, zeta_-, nu_\u002B, nu_- read off the right-hand vector (L2302, L2303, L2306, L2309): True. In row 1 the derivative d_0 stands in the columns of zeta_- and nu_-; in row 2 in the columns of zeta_\u002B and nu_\u002B. So the PRINTED labels pair zeta with nu of the same sign. (The symbol rendered \u0027$\u0027 in the mirror is the draft\u0027s letter for the connection-type field. The same reading of the rows is recorded in the transcription table of phase669/STUDY.md and in the check against the original PDF in docs/Phases/Implementation/IMPLEMENTATION_P669.md: \u0027the one-form/zero-form block has (d_0 \u002B connection block) and a bare connection block\u0027 in the same order as the one-form/one-form block. Those two files were read by the porting agent, not by this program.)"
+    },
+    {
+      "checkId": "A1-ricci-and-einstein-eigenvalues-split-five-nine",
+      "passed": true,
+      "detail": "EXACT (own run of the Nomizu construction linked from phase671, fibre parameter 1/2, L = 1): Gram of the frame (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1), signature (7,7), signs equal to the eta of the orthonormal frame used below: True; connection torsion-free and metric: True; Ricci diagonal with Ric/g = 1/4 on the FIVE legs (e0..e3 and the fibre trace I) and -5/4 on the NINE traceless fibre legs; R = -10; Einstein-tensor eigenvalues G = Ric/g - R/2 = 21/4 and 15/4. The split is 5 | 9 (four horizontal legs TOGETHER WITH the fibre trace | nine traceless fibre legs), not 4 | 10."
+    },
+    {
+      "checkId": "A2-e3a-of-background-curvature-is-minus-einstein-tensor",
+      "passed": true,
+      "detail": "EXACT on the actual curvature of the background (non-normalised orthogonal frame, no square roots; F_ab = (1/(4 eps)) R^d_e,ab Gamma_d Gamma^e, E3A(w)_j = -sum_(a\u003Cb) {Gamma_jab, w^ab}, E3C(w)_j = sum_(a\u003Cb) [Gamma_jab, w^ab]): Clifford sign \u002B1: E3A(F_B)_j = -(Ric - R/2 g)_j^k Gamma_k, coefficients (-21/4,-15/4); E3C(F_B) = 0: True | Clifford sign -1: E3A(F_B)_j = \u002B(Ric - R/2 g)_j^k Gamma_k, coefficients (21/4,15/4); E3C(F_B) = 0: True. So for the anticommutator-type and chirally projected members the leading displacement is T_j = -(n_E/kappa) E3A(F_B)_j = \u002B(n_E/kappa) G_j Gamma_j (Clifford sign \u002B1): in the ORTHONORMAL frame T(e^_a) = (n_E/kappa) G_a gamma_a times (1 \u002B s Omega^) for the chiral members (exact solution for every kappa, phase671/672, recalled), and the commutator-type member has T = 0 (no zeroth-order term at all)."
+    },
+    {
+      "checkId": "B3-commutator-type-member-has-no-link",
+      "passed": true,
+      "detail": "EXACT on the actual curvature of the background, both Clifford signs: E3C(F_B)_j = sum_(a\u003Cb) [Gamma_jab, F_B^ab] = 0 for all 14 legs, so T = 0 solves the commutator-type member for every kappa (phase671 proved E3C(F) = 0 on a spanning set of curvature tensors; recomputed here on the background only) and that member has NO zeroth-order term in the fermionic operator: no link at all."
+    },
+    {
+      "checkId": "A3-ricci-tensor-is-not-parallel-at-one-half",
+      "passed": true,
+      "detail": "EXACT: (nabla_Z Ric)^# = [Lambda(Z), Ric^#] for the invariant tensor; contraction with the metric of signature (7,7) (indefinite, so this is not a norm): |nabla Ric|^2 = 81/8 against Ric_ab Ric^ab = 115/8 at fibre parameter 1/2; at 1/5 (Einstein point of phase665): 0 against 175/8. The curvature of the background is NOT covariantly constant at 1/2 with derivative of the same order as the curvature itself: this is what limits the frozen-coefficient approximation used in parts C-F."
+    },
+    {
+      "checkId": "A4-fibre-parameter-dependence-of-the-two-eigenvalues",
+      "passed": true,
+      "detail": "EXACT at each listed fibre parameter (own Nomizu runs), closed form between them INFERRED from these seven values: with u = 1/(4 lambda - 1): Ric/g = u/4 on the five legs, -5/4 on the nine, G_h = (45 - 3u)/8, G_f = (35 - 5u)/8, and (3 G_h \u002B 9 G_f)/(5 G_h \u002B 7 G_f) = (27u - 225)/(25u - 235). lambda 1/2: G = (21/4, 15/4), ratio 33/35; lambda 1/3: G = (9/2, 5/2), ratio 9/10; lambda 1: G = (11/2, 25/6), ratio 81/85; lambda 1/5: G = (15/2, 15/2), ratio 1; lambda 2/5: G = (5, 10/3), ratio 27/29; lambda 3/4: G = (87/16, 65/16), ratio 423/445; lambda 2: G = (39/7, 30/7), ratio 43/45"
+    },
+    {
+      "checkId": "B1-chiral-member-link-is-a-one-way-map",
+      "passed": true,
+      "detail": "EXACT (128-dimensional real representation, Omega^ = gamma_0...gamma_13, Omega^2 = 1, trace 0, anticommuting with every gamma_a: True). T(e^_a) = (n_E/kappa) G_a (1 \u002B s Omega^) gamma_a = m tau_a (1 \u002B s Omega^) gamma_a with m = n_E/(4 kappa), tau = 4G = 21 (five legs), 15 (nine legs). s = \u002B1: Omega^ T_a = s T_a and T_a Omega^ = -s T_a for all 14 legs (so T_a = P_s T_a P_-s: it maps S_-s to S_s and kills S_s): True; rank of every T_a: 64 (each row and column has at most one entry: True); all 196 products T_a T_b vanish: True | s = -1: Omega^ T_a = s T_a and T_a Omega^ = -s T_a for all 14 legs (so T_a = P_s T_a P_-s: it maps S_-s to S_s and kills S_s): True; rank of every T_a: 64 (each row and column has at most one entry: True); all 196 products T_a T_b vanish: True. Of the four chirality blocks only ONE is non-zero: a one-way map, nilpotent as an endomorphism of S."
+    },
+    {
+      "checkId": "B2-plain-link-is-two-way",
+      "passed": true,
+      "detail": "EXACT: the plain link t_a gamma_a (t_a = G_a n_E/kappa: the leading structure, as kappa -\u003E infinity, of the small-displacement root of the anticommutator-type member, by A2; the true root has further parts of order 1/kappa^2, float only in the exploration) anticommutes with Omega^: True; sums of squared entries of the chirality blocks (to,from), all legs, units m^2: (\u002B,-) 270720, (-,\u002B) 270720, (\u002B,\u002B) 0, (-,-) 0: both off-diagonal blocks present with equal weight (two-way), no chirality-preserving part."
+    },
+    {
+      "checkId": "C1-symbol-is-covariant-under-so-7-7",
+      "passed": true,
+      "detail": "EXACT on the 1920-dimensional space: for each of the 91 generators of so(7,7) and each of the 14 basis momenta, sigma(e_c)(2u) - (2u)sigma(e_c) = 2 sigma(l e_c), u = (1/2) gamma_a gamma_b on the spinor index minus the rotation l on the leg index: True (negative control: with the sign of l reversed the identity fails: True). The symbol is linear in P, so sigma(P) u - u sigma(P) = sigma(l P) for all P; hence det sigma(P) is invariant under the identity component of SO(7,7) and, being a polynomial, is a polynomial in P.P (first fundamental theorem for the orthogonal group); it is homogeneous of degree 1920, so det sigma(P) = c (P.P)^960 for ALL P, with c fixed by one momentum."
+    },
+    {
+      "checkId": "C2-symbol-determinant-is-c-times-norm-to-the-960",
+      "passed": true,
+      "detail": "EXACT: P = x e0 \u002B y S01: 64 blocks of dimension 30..30, every block determinant = k (P.P)^15 as a polynomial in (x,y): True (k in {-144}), product of the constants = 144^64: True | P = x e1 \u002B y S12: 64 blocks of dimension 30..30, every block determinant = k (P.P)^15 as a polynomial in (x,y): True (k in {-144}), product of the constants = 144^64: True. Direct exact determinants (product of exact block determinants, representation adapted to the support) at 10 integer momenta of different types, including supports (2,2) and (3,3) and three null momenta: every one equals 144^64 (P.P)^960 (zero exactly at the null ones). With C1 this is PROVED for all P: det sigma(P) = 144^64 (P.P)^960. In particular sigma(P) is invertible if and only if P.P is non-zero (limit G1)."
+    },
+    {
+      "checkId": "C3-link-off-two-decoupled-halves",
+      "passed": true,
+      "detail": "EXACT pattern for all 14 basis momenta (hence all P): with the inputs split as I = {zeta_\u002B, nu_-}, II = {zeta_-, nu_\u002B} and the outputs as I\u0027 = {E_zeta,-, E_nu,\u002B}, II\u0027 = {E_zeta,\u002B, E_nu,-} (signs = Omega^-chirality), sigma(P) has entries only in I-\u003EI\u0027 and II-\u003EII\u0027 (pattern found: I-\u003EI\u0027,II-\u003EII\u0027); each half has 960 inputs and 960 outputs (960, 960), so sigma = sigma_I \u002B sigma_II with det sigma = \u002B-det sigma_I det sigma_II, and by C2 both halves are invertible exactly off the null cone: two first-order operators whose characteristic set is the null cone of the (7,7) metric (\u0027Dirac-like\u0027 in that sense only). Reason: the derivative flips chirality in the zeta-zeta block (three gammas) and preserves it in the zeta-nu and nu-zeta blocks (no gamma). The pairing of the LABELS printed in eq. 9.16 (zeta_- with nu_-, zeta_\u002B with nu_\u002B: d_0 stands in the same column in the one-form and zero-form blocks of each printed row; see the quote check Q2 and the transcription recorded in phase669) is NOT this pairing: grouping the inputs by their own chirality does not split the literal symbol (1792 of the 1792 zeta-output rows receive from inputs of BOTH chiralities)."
+    },
+    {
+      "checkId": "D1-chiral-zeroth-order-operator-pattern-and-ranks",
+      "passed": true,
+      "detail": "EXACT (ranks: sum of exact fraction-free ranks over the blocks of the zero pattern; the exploration and the verifier had them modulo a prime). M^ = M/m for T_a = m tau_a (1 \u002B s Omega^) gamma_a, reading 9.18-literal: E_j \u002B= gamma_j^{ab} T_a zeta_b \u002B T_j nu, E_nu \u002B= -eps_C T^a zeta_a. s = \u002B1, eps_C = \u002B1: zeta-zeta block II-\u003EI\u0027 (rank 896), zeta-nu block I-\u003EII\u0027 (rank 64), nu-zeta block II-\u003EI\u0027 (rank 64); whole M^ rank 960; 960 zero columns, all of input chirality s: True (kernel = all chirality-s inputs zeta_s, nu_s, dimension 960) | s = -1, eps_C = -1: zeta-zeta block I-\u003EII\u0027 (rank 896), zeta-nu block II-\u003EI\u0027 (rank 64), nu-zeta block I-\u003EII\u0027 (rank 64); whole M^ rank 960; 960 zero columns, all of input chirality s: True (kernel = all chirality-s inputs zeta_s, nu_s, dimension 960). Relative to the halves of the link-off operator the zeta-zeta and nu-zeta blocks point one way and the zeta-nu block the OTHER way: T_s is one-way on S, but M is NOT one-way on the halves."
+    },
+    {
+      "checkId": "D2-chiral-determinant-identity-on-canonical-families",
+      "passed": true,
+      "detail": "EXACT polynomial identities in (x, y) (each block determinant recovered from its exact values at the 496 integer nodes i \u002B j \u003C= 30; m = 1): with W(P) = 3789 P_h.P_h \u002B 4005 P_f.P_f (P_h on the five legs, P_f on the nine; 3789 = 4*21^2 \u002B 9*15^2, 4005 = 5*21^2 \u002B 8*15^2), EVERY one of the 64 blocks carries (P.P)^13 and ONE quartic factor: x e0 \u002B y S01, s = \u002B1, eps_C = \u002B1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True | x e0 \u002B y S01, s = \u002B1, eps_C = -1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True | x e0 \u002B y S01, s = -1, eps_C = \u002B1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True | x e0 \u002B y S01, s = -1, eps_C = -1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True | x e1 \u002B y S12, s = \u002B1, eps_C = \u002B1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True | x e1 \u002B y S12, s = -1, eps_C = -1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True | x I \u002B y S12, s = \u002B1, eps_C = \u002B1: 64 blocks of 30, each = k (P.P)^13 [(P.P)^2 \u002B 4 W] with k in {-144}: True, product of constants 144^64: True. By homogeneity (P -\u003E P/m): det(sigma(P) \u002B m M^) = 144^64 (P.P)^832 [(P.P)^2 \u002B 4 m^2 W(P)]^64 on these families, for both s and both eps_C."
+    },
+    {
+      "checkId": "D3-chiral-identity-holds-for-all-momenta",
+      "passed": true,
+      "detail": "EXACT on the 1920-dimensional space: M^ (both s, both eps_C) commutes with all 46 generators of so(1,4) \u002B so(6,3) (rotations among the five legs and among the nine): True; it does NOT commute with the rotation in the mixed plane (e0, S01): True. With C1, det(sigma(P) \u002B m M^) is invariant under the identity component of SO(1,4) x SO(6,3), hence a polynomial in (P_h.P_h, P_f.P_f, m); the families of D2 cover a Zariski-dense set of values of the two invariants, so the identity of D2 is PROVED for ALL momenta P."
+    },
+    {
+      "checkId": "D4-chiral-determinant-identity-direct-at-momenta-of-larger-support",
+      "passed": true,
+      "detail": "EXACT, independent of the invariance argument of D3: the determinant of the 1920-dimensional integer matrix sigma(P) \u002B M^ (m = 1) computed as the product of exact block determinants (Chinese remaindering under the Hadamard bound of each block; blocks of dimension 30, 60, 120, 240 and 480) equals 144^64 (P.P)^832 [(P.P)^2 \u002B 4 W(P)]^64 at 10 non-null integer momenta of different types (up to nine non-zero components) and vanishes at 3 null momenta."
+    },
+    {
+      "checkId": "D5-general-coefficients-closed-form-of-w",
+      "passed": true,
+      "detail": "EXACT on samples (no rotation symmetry is left, so this is NOT proved for all momenta): with fourteen distinct integer coefficients tau = (3,5,7,11,13,17,19,23,29,31,37,41,43,47) the block determinants are k (P.P)^13 [(P.P)^2 \u002B 4 W], W(P) = sum_j (sum_{a != j} tau_a^2) eta_j P_j^2, as polynomials in (x, y) on seven two-axis families covering all fourteen legs: (e0,e1): True, (S12,e2): True, (S13,e3): True, (S23,S01): True, (D0,S02): True, (D1,S03): True, (D2,I): True, direct at 2*e0 -e2 3*S01 S12 2*D1 -I (support (3,3), s = -1, eps_C = -1): True. Covariantly, with tau = 4G: (P.P)^2 \u002B 4 m^2 W = (P.P)^2 \u002B (n_E/kappa)^2 4 [tr(G^2) P.P - P.G^2.P], G the Einstein tensor of the background."
+    },
+    {
+      "checkId": "D6-sixty-four-factors-move-and-the-moved-factor-depends-on-direction",
+      "passed": true,
+      "detail": "From D2/D3 (exact). Link off: (P.P)^960. Link on: (P.P)^832 times 64 copies of the quartic Q = (P.P)^2 \u002B 4 m^2 W(P), one per block. For momentum in a single class Q = (P.P)(P.P \u002B 4 alpha m^2) with alpha = 3789 (five legs) or 4005 (nine legs): 4 alpha = 15156 or 16020, so 896 of the 960 light-cone factors stay null and 64 are moved. As a polynomial in the two invariants Q is irreducible (its quadratic part is the square (a \u002B b)^2 and its linear part 4 m^2 (3789 a \u002B 4005 b) is not a multiple of a \u002B b because 3789 != 4005), so for mixed momenta the moved factor cannot be separated from a null one; along any fixed ray P = n p it is n^2 [n^2 (p.p)^2 \u002B 4 m^2 W(p)], i.e. the pencil has the root n = 0 with multiplicity 1792 and 128 roots n^2 = -4 m^2 W(p)/(p.p)^2 (the exploration\u0027s characteristic polynomial x^1792 (x^2 \u002B 4W/(p.p)^2)^64). It is NOT a pairing of two null factors into one squared shell: per block one of two null roots moves, the other stays. The moved factor is NOT invariant under the orthogonal group of the (7,7) metric: its shell value depends on the direction of P between the 3789-type and the 4005-type values (e0 and S12 both have P.P = 1 and different determinants: True). Sign: the moved factor vanishes at P.P = -15156 m^2 (horizontal) for formal real momentum with Clifford sign \u002B1, the opposite sign to the plain-link shells of part E; the sign flips with the Clifford sign (D8)."
+    },
+    {
+      "checkId": "D7-moved-factor-needs-the-product-of-two-blocks-and-depends-on-the-reading",
+      "passed": true,
+      "detail": "EXACT polynomial identities on the family x e0 \u002B y S01 (hence, by the invariance of each block separately, for all momenta), for (s, eps_C) = (\u002B1,\u002B1) and (-1,-1): keeping the zeta-zeta block alone, the zeta-nu block alone, the nu-zeta block alone, zeta-zeta \u002B nu-zeta, or zeta-nu \u002B nu-zeta gives det = 144^64 (P.P)^960 (nothing moves); zeta-zeta \u002B zeta-nu gives the full moved factor, the same as all three. So the moved factor comes ONLY from the product of the zeta-zeta and zeta-nu blocks (through nu). With all three T-blocks oriented the same way on the halves, as the block pattern of the labels printed in eq. 9.16 suggests (two emulations), det = 144^64 (P.P)^960: no moved factor. As the verifier remarked this last statement is trivial: M then maps one input half into the matching output half only, sigma^-1 M maps half II to half I and kills half I, its square vanishes, and det(sigma \u002B M) = det sigma. Whether the chiral member moves anything therefore depends on the reading of the zeta-nu slot: eq. 9.18 literal -\u003E moved factor; block pattern of eq. 9.16 -\u003E none (limit G4)."
+    },
+    {
+      "checkId": "D8-chiral-moved-factor-conventions",
+      "passed": true,
+      "detail": "EXACT polynomial identities on x e0 \u002B y S01: Clifford sign -1 (same coefficients; W is quadratic in them, so their sign is immaterial): blocks = k (P.P)^13 [(P.P)^2 - 4 W]: True (k in {144}) - the sign of the moved shell value FLIPS | contraction normalisation 2 (the zeta-zeta block of symbol and link multiplied by 2): same polynomial up to the constant: True (k in {-9663676416}) | contraction normalisation -3 (the zeta-zeta block of symbol and link multiplied by -3): same polynomial up to the constant: True (k in {-366028679279376}). The moved factor does not depend on s, on eps_C (D2) or on the normalisation of the contraction; its sign depends on the Clifford sign convention."
+    },
+    {
+      "checkId": "E1-plain-link-leg-by-leg-reduction",
+      "passed": true,
+      "detail": "EXACT identity of 1920-dimensional integer matrices, checked on a basis of the momenta and of the coefficients (140 matrix comparisons over 5 combinations of Clifford sign, contraction normalisation and eps_C; the operator is linear in (P, t), so this is a PROOF for all P and all t): with c1 = sum_b gamma^b zeta_b, c2 = sum_b t_b gamma^b zeta_b, c3 = P.zeta, Pslash = P_a gamma^a, s1 = sum_a t_a, mu_j = s1 - 2 t_j,  E_j = cnorm[(Pslash \u002B mu_j) zeta_j \u002B (gamma_j Pslash - P_j - (s1 - t_j) gamma_j) c1 \u002B gamma_j c2 - cs gamma_j c3] \u002B (P_j \u002B t_j gamma_j) nu,  E_nu = c3 - eps_C cs c2: True. Hence on the subspace nu = 0, gamma^b zeta_b = 0, sum t_b gamma^b zeta_b = 0, P.zeta = 0 the operator is (Pslash \u002B mu_j) zeta_j leg by leg. (gamma^a)^2 = cs eta_a and anticommutation: True, so (Pslash \u002B mu)(Pslash - mu) = cs P.P - mu^2 and det_S(Pslash \u002B mu) = (mu^2 - cs P.P)^64 (Clifford sign \u002B1: det_S(Pslash \u002B 5) at P.P = 7 equals (25 - cs P.P)^64: True; Clifford sign -1: det_S(Pslash \u002B 5) at P.P = 7 equals (25 - cs P.P)^64: True). When t takes one value on a class of legs, zeta supported on that class with gamma^b zeta_b = 0 and P.zeta = 0 makes c2 vanish too, and (Pslash \u002B mu_class) zeta_j = 0 has solutions exactly on cs P.P = mu_class^2: momentum-independent shell values mu_5 = sum tau - 2 tau_h = 198 and mu_9 = sum tau - 2 tau_f = 210 (units m)."
+    },
+    {
+      "checkId": "E2-plain-link-determinant-in-closed-form",
+      "passed": true,
+      "detail": "EXACT polynomial identities in (x, y) on three two-axis families and both eps_C: each of the 64 blocks of dimension 30 equals k (198^2 - P.P)^3 (210^2 - P.P)^7 C(a, b) with a polynomial C of degree 5 in (a, b) = (P_h.P_h, P_f.P_f), monic in a, and the constants multiply to 144^64: x e0 \u002B y S01, eps_C = \u002B1: True | x e0 \u002B y S01, eps_C = -1: True | x e1 \u002B y S12, eps_C = \u002B1: True | x e1 \u002B y S12, eps_C = -1: True | x I \u002B y S12, eps_C = \u002B1: True | x I \u002B y S12, eps_C = -1: True. The cofactor C found on the three families is the SAME polynomial in (a, b) for each eps_C: True (C_\u002B has 21 terms, C_- 21; both are recorded in the output). M^ commutes with all 46 generators of so(1,4) \u002B so(6,3) on the 1920-dimensional space: True; so, as in D3, PROVED for all momenta: det(sigma(P) \u002B m M^) = 144^64 [(198^2 m^2 - P.P)^3 (210^2 m^2 - P.P)^7 C(P_h.P_h, P_f.P_f; m)]^64. The two shell factors do not depend on eps_C; the cofactor does."
+    },
+    {
+      "checkId": "E3-plain-link-shell-multiplicities",
+      "passed": true,
+      "detail": "EXACT, from the closed form of E2 (roots counted in the pencil parameter n of det(n sigma(p) - M^), i.e. z = n^2 p.p; each power of a shell factor is two roots; 64 blocks): at generic momentum (both invariants non-zero) the shell z = 198^2 has 2*3*64 = 384 roots and z = 210^2 has 2*7*64 = 896, together 1280 of 1920; when P_f.P_f = 0 the cofactor supplies one more factor of the 210-shell (1024, total 1408) and when P_h.P_h = 0 one more of the 198-shell (512 \u002B 896 = 1408). eps_C = \u002B1: C not divisible by either shell factor: True; C(a, 0) = (a - 210^2) Q_h(a) exactly once: True; C(0, b) = (b - 198^2) Q_f(b) exactly once: True; restricted to the shell P.P = 210^2 the cofactor is b^1 times a polynomial of degree 0 with 0 further real roots in b; restricted to P.P = 198^2 it is a^1 times a polynomial of degree 0 with 0 further real roots in a | eps_C = -1: C not divisible by either shell factor: True; C(a, 0) = (a - 210^2) Q_h(a) exactly once: True; C(0, b) = (b - 198^2) Q_f(b) exactly once: True; restricted to the shell P.P = 210^2 the cofactor is b^1 times a polynomial of degree 1 with 1 further real roots in b (root b = -1871541225/6874, i.e. P_h.P_h = 2174684625/6874); restricted to P.P = 198^2 it is a^1 times a polynomial of degree 1 with 1 further real roots in a (root a = -8862327133/47534, i.e. P_f.P_f = 10725850069/47534). The exploration\u0027s \u00271408\u0027 therefore belongs to single-class (or class-null) momenta only; the verifier\u0027s correction (1280 at generic mixed momentum) is confirmed. REFINEMENT found by this port: for eps_C = \u002B1 the two loci P_f.P_f = 0 and P_h.P_h = 0 are the ONLY ones where a shell gains multiplicity; for eps_C = -1 there is on each shell exactly ONE further value of the invariants (listed above, both invariants non-zero, real momenta of the (7,7) metric exist for it) where the cofactor vanishes on the shell and the multiplicity also rises by 128. Neither source reported this."
+    },
+    {
+      "checkId": "E4-plain-link-cofactor-polynomials-and-root-types",
+      "passed": true,
+      "detail": "EXACT (z = n^2 p.p; real roots counted by Sturm sequences): eps_C = \u002B1: horizontal quartic z^4 - 83970 z^3 \u002B 1733961249 z^2 \u002B 646386731100 z \u002B 61478144640000: 2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1); nine-leg quartic z^4 - 83514 z^3 \u002B 1713674025 z^2 \u002B 689008477500 z \u002B 69155856000000: 2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1) | eps_C = -1: horizontal quartic z^4 - 68814 z^3 \u002B 1216937601 z^2 - 565816630500 z \u002B 61478144640000: 2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1); nine-leg quartic z^4 - 67494 z^3 \u002B 1173285225 z^2 - 720304042500 z \u002B 69155856000000: 2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1). Both quartics equal the polynomials reported by exploration and verifier digit for digit. At mixed directions the cofactor is a quintic in z (five directions per eps_C in the output table): three simple positive real roots and EITHER a non-real pair OR two negative real roots (negative pair at: e0 \u002B 2 S01, eps_C = \u002B1; e1 \u002B 2 S12, eps_C = \u002B1). At the verifier\u0027s direction \u0027mixed1\u0027 the exact quintic equals the one the verifier obtained by rational reconstruction from four primes (flagged there as uncertain): True. Consequence (limit G6), exact counts: at single-class momentum 512 of the 1920 roots (4/15) belong to the cofactor and 256 (2/15) are non-real; at generic mixed momentum 640 (1/3) belong to the cofactor and 256 (2/15) are non-real or of the opposite sign. The summary phrase \u0027a quarter of the roots are complex or of opposite sign\u0027 is recorded as a WORDING correction: the exact share of non-real or opposite-sign roots is 2/15 at every direction examined; about a quarter (4/15) is the share of the cofactor as a whole at single-class momentum."
+    },
+    {
+      "checkId": "E5-plain-link-direct-determinants-and-invertibility",
+      "passed": true,
+      "detail": "EXACT, independent of the invariance argument: the determinant of the 1920-dimensional integer matrix sigma(P) \u002B M^ equals the closed form of E2 at 13 integer momenta (single axes, supports up to (4,5), a momentum whose fibre part is null but non-zero, two momenta on the shells where it vanishes, and a null momentum where it does NOT vanish). det M^ = closed form at P = 0 is non-zero for both eps_C, so M^ is invertible and, with C2, sigma^-1 M^ is invertible at every non-null momentum: all 1920 roots of the pencil are non-zero (nothing stays on the null cone, unlike the chiral member)."
+    },
+    {
+      "checkId": "E6-shell-ratio-invariance-table",
+      "passed": true,
+      "detail": "EXACT polynomial identities on the family x e0 \u002B y S01 for each row (table in the output): the shell ratio of the construction 198 : 210 = 33 : 35 = (3 G_h \u002B 9 G_f)/(5 G_h \u002B 7 G_f) survives the Clifford sign convention (all shell values flip sign together), eps_C, the normalisation of the contraction and L; it does NOT survive a change of the fibre parameter (9/10 at 1/3, 81/85 at 1, a single shell at 1/5), and not finite kappa (E7)."
+    },
+    {
+      "checkId": "E7-exact-shells-need-degenerate-coefficients",
+      "passed": true,
+      "detail": "EXACT polynomial identities (table in the output): with THREE distinct coefficients (horizontal, trace, traceless: the situation of the true root at finite kappa, limit G5) the shell of the trace leg is absent, the horizontal shell keeps exponent 2 per block instead of 3 at momentum with a horizontal component (3 when the horizontal part vanishes), the traceless one keeps 7; with fourteen distinct coefficients NO factor (mu_j^2 - P.P) divides the determinant (no exact momentum-independent shell at all; the cofactor is then the whole block determinant, of degree 15 in the two invariants of that family, not factored here); with a uniform coefficient there is one shell with exponent 12. The two exact shells of E2 are a consequence of the two-valued degeneracy of the leading-order coefficients, which holds at leading order in 1/kappa only."
+    },
+    {
+      "checkId": "F1-endomorphism-spectrum-of-the-zeroth-order-operator",
+      "passed": true,
+      "detail": "EXACT characteristic polynomial (product of exact block polynomials, 128 blocks of dimension 15; the two sources had it modulo a prime or by Chinese remaindering): identifying the output E_j with zeta_j, M^ (chiral member, units m = n_E/(4 kappa)) has characteristic polynomial x^1024 (x - 396)^256 (x - 420)^512 (x^2 \u002B 4944 x - 2168640)^64 for both s and both eps_C; the quadratic has 1 positive real, 1 negative real, 0 zero, 0 non-real (largest multiplicity 1). The verifier\u0027s points are confirmed: (1) it is the spectrum of the zeta-zeta block ALONE (the same polynomial is obtained with the zeta-nu and nu-zeta blocks deleted: the nu row and column contribute only zeros); (2) it depends on the identification of outputs with inputs and on the normalisation of the contraction (with the contraction doubled every root doubles: (x - 792)^256 (x - 840)^512 (x^2 \u002B 9888 x - 8674560)^64); (3) it is NOT a statement about shells: no momentum enters. Only det(sigma(P) \u002B M) is independent of the choice of bases for inputs and outputs. Note 396 = 2*198, 420 = 2*210."
+    },
+    {
+      "checkId": "G2-frozen-approximation-is-not-controlled-where-the-plain-link-applies",
+      "passed": true,
+      "detail": "EXACT comparisons (n_E = L = 1): the plain-link shell values squared are (198/4)^2 = 9801/4 and (210/4)^2 = 11025/4 times (n_E/kappa)^2, about 2450 and 2756; the background curvature is R = -10, Ric/g in {1/4, -5/4}, Ric_ab Ric^ab = 115/8, and it is not covariantly constant (A3). The shell value squared exceeds |R| = 10 only for kappa^2 \u003C 9801/40 (kappa below about 15.7) and exceeds the largest |Ric/g| = 5/4 only for kappa^2 \u003C 9801/5 (kappa below about 44.3): \u0027roughly 15 to 30\u0027 in the units kappa sqrt(L)/n_E. The small-displacement root, whose leading structure the plain link is, is certified only for kappa \u003E= 603/8 (phase671, recalled, not recomputed here); there the shell value squared is at most 1936/4489 = (44/67)^2, below every curvature scale just listed. So the frozen-coefficient analysis of part E is NOT controlled in the regime where its input is known to exist. The chirally projected solution is exact for every kappa (phase671/672, recalled) and can be placed at small kappa, but its moved factor is direction dependent (D6) and exists only under one reading (D7)."
+    },
+    {
+      "checkId": "X1-modular-cross-check-at-full-support-momentum",
+      "passed": true,
+      "detail": "MODULAR, labelled, enters no verdict beyond agreement: at P = (3,1,-2,5,1,4,2,-1,4,1,1,-3,2,1) (all fourteen components non-zero, P.P = -11; no block structure) the determinant of the full 1920-dimensional matrix modulo two 31-bit primes equals the closed forms of C2, D2 and D5 reduced modulo the same primes: symbol mod 2147483647: True; symbol mod 2147483629: True; chiral s = \u002B1, eps_C = \u002B1 mod 2147483647: True; chiral s = \u002B1, eps_C = \u002B1 mod 2147483629: True; chiral, fourteen distinct coefficients, s = -1, eps_C = -1 mod 2147483647: True; chiral, fourteen distinct coefficients, s = -1, eps_C = -1 mod 2147483629: True. For the two-valued coefficients the closed form is PROVED for this momentum by D3; for fourteen distinct coefficients this is the only evidence at full support."
+    }
+  ],
+  "tables": {
+    "draftFragments": [
+      {
+        "line": 2296,
+        "role": "CONTEXT",
+        "topic": "fields of the fermionic sector",
+        "fragment": "In the case of the Fermionic content we can at the classical level take fields",
+        "foundAtLine": true
+      },
+      {
+        "line": 2297,
+        "role": "CONTEXT",
+        "topic": "fields of the fermionic sector",
+        "fragment": "\u03BD\u0304, \u03B6\u0304, \u03BD, \u03B6 on Y to be four distinct fields when ultimately we will wish to integrate",
+        "foundAtLine": true
+      },
+      {
+        "line": 2302,
+        "role": "EQ916",
+        "topic": "eq 9.16 row 1",
+        "fragment": "\u2217}\u00B7 $\u002B\u002B \u2217} \u00B7 (d0 \u002B $\u002B\u2212 ) $\u002B\u002B d0 \u002B $\u002B\u2212 \u03B6\u002B",
+        "foundAtLine": true
+      },
+      {
+        "line": 2303,
+        "role": "EQ916",
+        "topic": "eq 9.16 row 2",
+        "fragment": "\u2217} \u00B7 (d0 \u002B $\u2212\u002B ) \u2217}\u00B7 $\u2212\u2212 d0 \u002B $\u2212\u002B $\u2212\u2212 \u03B6\u2212",
+        "foundAtLine": true
+      },
+      {
+        "line": 2306,
+        "role": "EQ916",
+        "topic": "eq 9.16 row 3",
+        "fragment": "\u2212$\u0304\u002B\u002B \u2212d0 \u2212 $\u0304\u002B\u2212 0 0 \u03BD\u002B",
+        "foundAtLine": true
+      },
+      {
+        "line": 2309,
+        "role": "EQ916",
+        "topic": "eq 9.16 row 4",
+        "fragment": "0 0 \u03BD\u2212 \u03C1(\u03B5\u22121 )",
+        "foundAtLine": true
+      },
+      {
+        "line": 2314,
+        "role": "EQ916",
+        "topic": "other versions",
+        "fragment": "noting that other versions of the theory exist including one with a non-trivial",
+        "foundAtLine": true
+      },
+      {
+        "line": 2315,
+        "role": "EQ916",
+        "topic": "other versions",
+        "fragment": "map in the lower right quadrant of the operator.",
+        "foundAtLine": true
+      },
+      {
+        "line": 2331,
+        "role": "EQ918",
+        "topic": "eq 9.18 row 1",
+        "fragment": "dA\u03C9 \u03BD \u002B \u2217} \u00B7 dA\u03C9 \u03B6",
+        "foundAtLine": true
+      },
+      {
+        "line": 2336,
+        "role": "EQ918",
+        "topic": "eq 9.18 row 2",
+        "fragment": "d A\u03C9 \u03B6",
+        "foundAtLine": true
+      },
+      {
+        "line": 2705,
+        "role": "MECHANISM",
+        "topic": "decoupling",
+        "fragment": "depicted decouples effectively into two separate Dirac like operators, when there",
+        "foundAtLine": true
+      },
+      {
+        "line": 2706,
+        "role": "MECHANISM",
+        "topic": "decoupling",
+        "fragment": "is no vacuum expectation value pulling the various sub-fields of $ to values",
+        "foundAtLine": true
+      },
+      {
+        "line": 2707,
+        "role": "MECHANISM",
+        "topic": "decoupling",
+        "fragment": "significantly above zero. Thus we assert that a non-chiral total theory splits",
+        "foundAtLine": true
+      },
+      {
+        "line": 2708,
+        "role": "MECHANISM",
+        "topic": "decoupling",
+        "fragment": "at the emergent level into two separate chiral theories",
+        "foundAtLine": true
+      },
+      {
+        "line": 3162,
+        "role": "STYLISED",
+        "topic": "section 12.9 title",
+        "fragment": "12.9 Chirality Is Merely Effective and Results From De-",
+        "foundAtLine": true
+      },
+      {
+        "line": 3163,
+        "role": "STYLISED",
+        "topic": "section 12.9 title",
+        "fragment": "coupling a Fundamentally Non-Chiral Theory",
+        "foundAtLine": true
+      },
+      {
+        "line": 3164,
+        "role": "STYLISED",
+        "topic": "stylised system",
+        "fragment": "Consider a stylized system of equations for a world Y with metric g, having",
+        "foundAtLine": true
+      },
+      {
+        "line": 3165,
+        "role": "STYLISED",
+        "topic": "stylised system",
+        "fragment": "scalar curvature R(y), and endowed with a non-chiral Dirac operator operating",
+        "foundAtLine": true
+      },
+      {
+        "line": 3166,
+        "role": "STYLISED",
+        "topic": "stylised system",
+        "fragment": "on full Dirac Spinors,",
+        "foundAtLine": true
+      },
+      {
+        "line": 3171,
+        "role": "STYLISED",
+        "topic": "eq 12.12 label",
+        "fragment": "(12.12)",
+        "foundAtLine": true
+      },
+      {
+        "line": 3189,
+        "role": "STYLISED",
+        "topic": "stylised first-order equation",
+        "fragment": "leading to a stylized massive Dirac Equation with mass m = R(y)",
+        "foundAtLine": true
+      },
+      {
+        "line": 3191,
+        "role": "STYLISED",
+        "topic": "stylised first-order equation",
+        "fragment": "background metric for which the scalar curvature R(y) is approximately con-",
+        "foundAtLine": true
+      },
+      {
+        "line": 3192,
+        "role": "STYLISED",
+        "topic": "stylised first-order equation",
+        "fragment": "stant in a region under study.",
+        "foundAtLine": true
+      },
+      {
+        "line": 3193,
+        "role": "STYLISED",
+        "topic": "decoupling at zero scalar curvature",
+        "fragment": "However, in any region where the scalar curvature was zero or sufficiently",
+        "foundAtLine": true
+      },
+      {
+        "line": 3194,
+        "role": "STYLISED",
+        "topic": "decoupling at zero scalar curvature",
+        "fragment": "close to zero,",
+        "foundAtLine": true
+      },
+      {
+        "line": 3196,
+        "role": "STYLISED",
+        "topic": "decoupling at zero scalar curvature",
+        "fragment": "the differential equations would decouple as they are only linked by the scalar",
+        "foundAtLine": true
+      },
+      {
+        "line": 3197,
+        "role": "STYLISED",
+        "topic": "decoupling at zero scalar curvature",
+        "fragment": "curvature term of order zero.",
+        "foundAtLine": true
+      },
+      {
+        "line": 3241,
+        "role": "MECHANISM",
+        "topic": "spinless part of the one-form",
+        "fragment": "Thus, for example, our bundle \u03A91 (Y, ad) of ad-valued 1-forms has naive spin",
+        "foundAtLine": true
+      },
+      {
+        "line": 3242,
+        "role": "MECHANISM",
+        "topic": "spinless part of the one-form",
+        "fragment": "one, but this disguises the fact that it also contains an invariant subspace that",
+        "foundAtLine": true
+      },
+      {
+        "line": 3243,
+        "role": "MECHANISM",
+        "topic": "spinless part of the one-form",
+        "fragment": "derives from \u039B1 \u2297 \u039B1 \u2282 \u039B1 \u2297 \u039B\u2217 . This space of naive spin 1 would appear to",
+        "foundAtLine": true
+      },
+      {
+        "line": 3244,
+        "role": "MECHANISM",
+        "topic": "spinless part of the one-form",
+        "fragment": "be truly spinless from the point of view of Y . Thus, in some sense, the field",
+        "foundAtLine": true
+      },
+      {
+        "line": 3245,
+        "role": "MECHANISM",
+        "topic": "spinless part of the one-form",
+        "fragment": "playing the role of the fundamental mass for the generalized Dirac equations is",
+        "foundAtLine": true
+      },
+      {
+        "line": 3246,
+        "role": "MECHANISM",
+        "topic": "spinless part of the one-form",
+        "fragment": "actually part of the gauge potential.",
+        "foundAtLine": true
+      },
+      {
+        "line": 3252,
+        "role": "STYLISED",
+        "topic": "effective chirality",
+        "fragment": "In essence here, a fundamentally non-chiral world of Dirac Spinors in this",
+        "foundAtLine": true
+      },
+      {
+        "line": 3253,
+        "role": "STYLISED",
+        "topic": "effective chirality",
+        "fragment": "simplified example would appear chiral in regions of low scalar gravity.",
+        "foundAtLine": true
+      },
+      {
+        "line": 3365,
+        "role": "MECHANISM",
+        "topic": "summary item",
+        "fragment": "gravitational regimes, the equations governing the fractional spin",
+        "foundAtLine": true
+      },
+      {
+        "line": 3366,
+        "role": "MECHANISM",
+        "topic": "summary item",
+        "fragment": "fields decouple leading to emergent effective chirality that disguises",
+        "foundAtLine": true
+      },
+      {
+        "line": 3367,
+        "role": "MECHANISM",
+        "topic": "summary item",
+        "fragment": "the non-chiral fundamental theory",
+        "foundAtLine": true
+      },
+      {
+        "line": 3370,
+        "role": "MECHANISM",
+        "topic": "summary item",
+        "fragment": "tually the Vacuum Expectation Value (VEV) of a Field which plays",
+        "foundAtLine": true
+      },
+      {
+        "line": 3371,
+        "role": "MECHANISM",
+        "topic": "summary item",
+        "fragment": "the role of a fundamental mass, leading to the light Fermions being",
+        "foundAtLine": true
+      },
+      {
+        "line": 3372,
+        "role": "MECHANISM",
+        "topic": "summary item",
+        "fragment": "light in low gravity regimes.",
+        "foundAtLine": true
+      }
+    ],
+    "draftFragmentTableSha256": "1dfbb6c632ed52e8f52c769fd4b0bcad1d73c41b1e964cf8e2a7197f3dc3d8ad",
+    "geometryByFibreParameter": [
+      {
+        "lambda": "1/2",
+        "u": "1",
+        "ricOverGFive": "1/4",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-10",
+        "einsteinFive": "21/4",
+        "einsteinNine": "15/4",
+        "nablaRicSquared": "81/8",
+        "ricSquared": "115/8",
+        "shellRatioOfTheConstruction": "33/35"
+      },
+      {
+        "lambda": "1/3",
+        "u": "3",
+        "ricOverGFive": "3/4",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-15/2",
+        "einsteinFive": "9/2",
+        "einsteinNine": "5/2",
+        "nablaRicSquared": "18",
+        "ricSquared": "135/8",
+        "shellRatioOfTheConstruction": "9/10"
+      },
+      {
+        "lambda": "1",
+        "u": "1/3",
+        "ricOverGFive": "1/12",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-65/6",
+        "einsteinFive": "11/2",
+        "einsteinNine": "25/6",
+        "nablaRicSquared": "8",
+        "ricSquared": "1015/72",
+        "shellRatioOfTheConstruction": "81/85"
+      },
+      {
+        "lambda": "1/5",
+        "u": "-5",
+        "ricOverGFive": "-5/4",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-35/2",
+        "einsteinFive": "15/2",
+        "einsteinNine": "15/2",
+        "nablaRicSquared": "0",
+        "ricSquared": "175/8",
+        "shellRatioOfTheConstruction": "1"
+      },
+      {
+        "lambda": "2/5",
+        "u": "5/3",
+        "ricOverGFive": "5/12",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-55/6",
+        "einsteinFive": "5",
+        "einsteinNine": "10/3",
+        "nablaRicSquared": "25/2",
+        "ricSquared": "1075/72",
+        "shellRatioOfTheConstruction": "27/29"
+      },
+      {
+        "lambda": "3/4",
+        "u": "1/2",
+        "ricOverGFive": "1/8",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-85/8",
+        "einsteinFive": "87/16",
+        "einsteinNine": "65/16",
+        "nablaRicSquared": "1089/128",
+        "ricSquared": "905/64",
+        "shellRatioOfTheConstruction": "423/445"
+      },
+      {
+        "lambda": "2",
+        "u": "1/7",
+        "ricOverGFive": "1/28",
+        "ricOverGNine": "-5/4",
+        "scalarCurvature": "-155/14",
+        "einsteinFive": "39/7",
+        "einsteinNine": "30/7",
+        "nablaRicSquared": "729/98",
+        "ricSquared": "5515/392",
+        "shellRatioOfTheConstruction": "43/45"
+      }
+    ],
+    "symbolDirectDeterminants": [
+      {
+        "momentum": "e0",
+        "type": "horizontal, P.P \u003E 0",
+        "pDotP": 1,
+        "blocks": "192 x 26",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "e1",
+        "type": "horizontal, P.P \u003C 0",
+        "pDotP": -1,
+        "blocks": "192 x 26",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "I",
+        "type": "trace leg",
+        "pDotP": -1,
+        "blocks": "192 x 26",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "S01",
+        "type": "nine legs, P.P \u003C 0",
+        "pDotP": -1,
+        "blocks": "192 x 26",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "S12",
+        "type": "nine legs, P.P \u003E 0",
+        "pDotP": 1,
+        "blocks": "192 x 26",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "2*e0 e1 S01 3*S12",
+        "type": "mixed, support (2,2)",
+        "pDotP": 11,
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "2*e0 -e2 3*S01 S12 2*D1 -I",
+        "type": "mixed, support (3,3)",
+        "pDotP": -2,
+        "blocks": "16 x 120",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "e0 e1",
+        "type": "null horizontal",
+        "pDotP": 0,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": true
+      },
+      {
+        "momentum": "e0 S01",
+        "type": "null mixed",
+        "pDotP": 0,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": true
+      },
+      {
+        "momentum": "5*e0 3*e1 4*S01",
+        "type": "null mixed, three axes",
+        "pDotP": 0,
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": true
+      }
+    ],
+    "chiralDirectDeterminants": [
+      {
+        "momentum": "e0",
+        "type": "horizontal, P.P \u003E 0",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": 1,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": 0,
+        "W": "3789",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 406
+      },
+      {
+        "momentum": "e1",
+        "type": "horizontal, P.P \u003C 0",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": -1,
+        "pHorizontalSquared": -1,
+        "pFibreSquared": 0,
+        "W": "-3789",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 406
+      },
+      {
+        "momentum": "2*I",
+        "type": "trace leg",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": -4,
+        "pHorizontalSquared": -4,
+        "pFibreSquared": 0,
+        "W": "-15156",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 946
+      },
+      {
+        "momentum": "S01",
+        "type": "nine legs, P.P \u003C 0",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": -1,
+        "pHorizontalSquared": 0,
+        "pFibreSquared": -1,
+        "W": "-4005",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 408
+      },
+      {
+        "momentum": "3*S12",
+        "type": "nine legs, P.P \u003E 0",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": 9,
+        "pHorizontalSquared": 0,
+        "pFibreSquared": 9,
+        "W": "36045",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 1263
+      },
+      {
+        "momentum": "3*e0 e1 -2*I",
+        "type": "horizontal mixed, support (1,2)",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": 4,
+        "pHorizontalSquared": 4,
+        "pFibreSquared": 0,
+        "W": "15156",
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 946
+      },
+      {
+        "momentum": "2*e0 e1 S01 3*S12",
+        "type": "mixed, support (2,2)",
+        "s": 1,
+        "epsC": -1,
+        "pDotP": 11,
+        "pHorizontalSquared": 3,
+        "pFibreSquared": 8,
+        "W": "43407",
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 1340
+      },
+      {
+        "momentum": "2*e0 -e2 3*S01 S12 2*D1 -I",
+        "type": "mixed, support (3,3)",
+        "s": -1,
+        "epsC": 1,
+        "pDotP": -2,
+        "pHorizontalSquared": 2,
+        "pFibreSquared": -4,
+        "W": "-8442",
+        "blocks": "16 x 120",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 679
+      },
+      {
+        "momentum": "e0 -2*e1 e3 4*S02 -S12 2*S13 D0 2*I",
+        "type": "mixed, support (4,4)",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": -18,
+        "pHorizontalSquared": -8,
+        "pFibreSquared": -10,
+        "W": "-70362",
+        "blocks": "8 x 240",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 1532
+      },
+      {
+        "momentum": "2*e0 e1 -e3 S01 2*S03 S12 S23 3*D0 I",
+        "type": "mixed, support (4,5) [the verifier\u0027s \u0027mixed1\u0027]",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": 7,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": 6,
+        "W": "27819",
+        "blocks": "4 x 480",
+        "detEqualsClosedForm": true,
+        "detIsZero": false,
+        "decimalDigitsOfDet": 1165
+      },
+      {
+        "momentum": "e0 e1",
+        "type": "null horizontal",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": 0,
+        "pHorizontalSquared": 0,
+        "pFibreSquared": 0,
+        "W": "0",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": true,
+        "decimalDigitsOfDet": 0
+      },
+      {
+        "momentum": "e0 S01",
+        "type": "null mixed",
+        "s": 1,
+        "epsC": 1,
+        "pDotP": 0,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": -1,
+        "W": "-216",
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": true,
+        "decimalDigitsOfDet": 0
+      },
+      {
+        "momentum": "5*e0 3*e1 4*S01",
+        "type": "null mixed, three axes",
+        "s": -1,
+        "epsC": -1,
+        "pDotP": 0,
+        "pHorizontalSquared": 16,
+        "pFibreSquared": -16,
+        "W": "-3456",
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": true,
+        "decimalDigitsOfDet": 0
+      }
+    ],
+    "chiralWhichBlocksAreNeeded": [
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "zeta-zeta alone",
+        "halfPattern": "II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "zeta-nu alone",
+        "halfPattern": "I-\u003EII\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "nu-zeta alone",
+        "halfPattern": "II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "zeta-zeta \u002B nu-zeta",
+        "halfPattern": "II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "zeta-nu \u002B nu-zeta",
+        "halfPattern": "I-\u003EII\u0027,II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "zeta-zeta \u002B zeta-nu",
+        "halfPattern": "I-\u003EII\u0027,II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^832 [(P.P)^2 \u002B 4 W]^64 (moved factor present)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "all three (9.18 literal)",
+        "halfPattern": "I-\u003EII\u0027,II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^832 [(P.P)^2 \u002B 4 W]^64 (moved factor present)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "pattern of the labels of 9.16, emulation 1 (zeta-nu block taken from the member -s)",
+        "halfPattern": "II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "zerothOrderBlocksKept": "pattern of the labels of 9.16, emulation 2 (zeta-zeta and nu-zeta blocks taken from the member -s)",
+        "halfPattern": "I-\u003EII\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "zeta-zeta alone",
+        "halfPattern": "I-\u003EII\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "zeta-nu alone",
+        "halfPattern": "II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "nu-zeta alone",
+        "halfPattern": "I-\u003EII\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "zeta-zeta \u002B nu-zeta",
+        "halfPattern": "I-\u003EII\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "zeta-nu \u002B nu-zeta",
+        "halfPattern": "I-\u003EII\u0027,II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "zeta-zeta \u002B zeta-nu",
+        "halfPattern": "I-\u003EII\u0027,II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^832 [(P.P)^2 \u002B 4 W]^64 (moved factor present)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "all three (9.18 literal)",
+        "halfPattern": "I-\u003EII\u0027,II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^832 [(P.P)^2 \u002B 4 W]^64 (moved factor present)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "pattern of the labels of 9.16, emulation 1 (zeta-nu block taken from the member -s)",
+        "halfPattern": "I-\u003EII\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "zerothOrderBlocksKept": "pattern of the labels of 9.16, emulation 2 (zeta-zeta and nu-zeta blocks taken from the member -s)",
+        "halfPattern": "II-\u003EI\u0027",
+        "determinant": "144^64 (P.P)^960 (no moved factor)"
+      }
+    ],
+    "plainLinkCofactor": {
+      "meaning": "det(sigma(P) \u002B m M^) = 144^64 [ (198^2 m^2 - P.P)^3 (210^2 m^2 - P.P)^7 C(a, b) ]^64 at m = 1, a = P_h.P_h (five legs), b = P_f.P_f (nine legs), Clifford sign \u002B1; C is homogeneous of degree 5 when m^2 is given weight 1",
+      "epsCPlus": "(1)*a^5 \u002B (5)*a^4*b \u002B (-128070)*a^4 \u002B (10)*a^3*b^2 \u002B (-506928)*a^3*b \u002B (5437038249)*a^3 \u002B (10)*a^2*b^3 \u002B (-752364)*a^2*b^2 \u002B (15861833379)*a^2*b \u002B (-75821304349800)*a^2 \u002B (5)*a*b^4 \u002B (-496224)*a*b^3 \u002B (15412552011)*a*b^2 \u002B (-142315172348400)*a*b \u002B (-28444176696870000)*a \u002B (1)*b^5 \u002B (-122718)*b^4 \u002B (4987756881)*b^3 \u002B (-66493867998600)*b^2 \u002B (-26942732495910000)*b \u002B (-2711186178624000000)",
+      "epsCMinus": "(1)*a^5 \u002B (5)*a^4*b \u002B (-112914)*a^4 \u002B (10)*a^3*b^2 \u002B (-445440)*a^3*b \u002B (4251635001)*a^3 \u002B (10)*a^2*b^3 \u002B (-658836)*a^2*b^2 \u002B (12297874419)*a^2*b \u002B (-54232764834600)*a^2 \u002B (5)*a*b^4 \u002B (-433008)*a*b^3 \u002B (11865559419)*a*b^2 \u002B (-99946109142000)*a*b \u002B (25013991549690000)*a \u002B (1)*b^5 \u002B (-106698)*b^4 \u002B (3819320001)*b^3 \u002B (-46717778003400)*b^2 \u002B (28307955538170000)*b \u002B (-2711186178624000000)"
+    },
+    "plainLinkShellMultiplicityLoci": [
+      {
+        "epsC": 1,
+        "cofactorOn210ShellAsPolynomialInB": "-1905230419200000 b",
+        "cofactorOn198ShellAsPolynomialInA": "867051621596160 a",
+        "furtherRealRootsOn210Shell": 0,
+        "furtherRealRootsOn198Shell": 0
+      },
+      {
+        "epsC": -1,
+        "cofactorOn210ShellAsPolynomialInB": "85523558400 b^2 \u002B 23284967304960000 b",
+        "cofactorOn198ShellAsPolynomialInA": "-35483940864 a^2 - 6615691755475968 a",
+        "furtherRealRootsOn210Shell": 1,
+        "furtherRealRootsOn198Shell": 1
+      }
+    ],
+    "plainLinkCofactorByDirection": [
+      {
+        "epsC": 1,
+        "direction": "horizontal or trace leg (P_f.P_f = 0)",
+        "polynomialInZ": "z^4 - 83970 z^3 \u002B 1733961249 z^2 \u002B 646386731100 z \u002B 61478144640000",
+        "degree": 4,
+        "roots": "2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": 1,
+        "direction": "nine legs (P_h.P_h = 0)",
+        "polynomialInZ": "z^4 - 83514 z^3 \u002B 1713674025 z^2 \u002B 689008477500 z \u002B 69155856000000",
+        "degree": 4,
+        "roots": "2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": 1,
+        "direction": "the verifier\u0027s \u0027mixed1\u0027 (a, b) = (1, 6)",
+        "polynomialInZ": "z^5 - 864378/7 z^4 \u002B 35363579535/7 z^3 - 474784512341400/7 z^2 - 190100571672330000/7 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": 1,
+        "direction": "the verifier\u0027s \u0027mixed2\u0027 (a, b) = (-17, -1)",
+        "polynomialInZ": "z^5 - 383318/3 z^4 \u002B 5412078173 z^3 - 75303113441400 z^2 - 28360763130150000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": 1,
+        "direction": "e0 \u002B 2 S01",
+        "polynomialInZ": "z^5 - 120934 z^4 \u002B 4837996425 z^3 - 63384722548200 z^2 - 26442251095590000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 2 negative real, 0 zero, 0 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": 1,
+        "direction": "e1 \u002B 2 S12",
+        "polynomialInZ": "z^5 - 120934 z^4 \u002B 4837996425 z^3 - 63384722548200 z^2 - 26442251095590000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 2 negative real, 0 zero, 0 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": 1,
+        "direction": "2 e0 \u002B S12",
+        "polynomialInZ": "z^5 - 634998/5 z^4 \u002B 26735909877/5 z^3 - 73955817079560 z^2 - 28143887856678000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "horizontal or trace leg (P_f.P_f = 0)",
+        "polynomialInZ": "z^4 - 68814 z^3 \u002B 1216937601 z^2 - 565816630500 z \u002B 61478144640000",
+        "degree": 4,
+        "roots": "2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "nine legs (P_h.P_h = 0)",
+        "polynomialInZ": "z^4 - 67494 z^3 \u002B 1173285225 z^2 - 720304042500 z \u002B 69155856000000",
+        "degree": 4,
+        "roots": "2 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "the verifier\u0027s \u0027mixed1\u0027 (a, b) = (1, 6)",
+        "polynomialInZ": "z^5 - 107586 z^4 \u002B 190024591545/49 z^3 - 333678489687000/7 z^2 \u002B 194861724778710000/7 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "the verifier\u0027s \u0027mixed2\u0027 (a, b) = (-17, -1)",
+        "polynomialInZ": "z^5 - 337706/3 z^4 \u002B 12678962087/3 z^3 - 53762563798200 z^2 \u002B 25196989549050000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "e0 \u002B 2 S01",
+        "polynomialInZ": "z^5 - 104626 z^4 \u002B 3686199705 z^3 - 44659197369000 z^2 \u002B 29405943534330000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "e1 \u002B 2 S12",
+        "polynomialInZ": "z^5 - 104626 z^4 \u002B 3686199705 z^3 - 44659197369000 z^2 \u002B 29405943534330000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      },
+      {
+        "epsC": -1,
+        "direction": "2 e0 \u002B S12",
+        "polynomialInZ": "z^5 - 558354/5 z^4 \u002B 104030437689/25 z^3 - 52569058077000 z^2 \u002B 25672784347386000 z - 2711186178624000000",
+        "degree": 5,
+        "roots": "3 positive real, 0 negative real, 0 zero, 2 non-real (largest multiplicity 1)"
+      }
+    ],
+    "plainLinkDirectDeterminants": [
+      {
+        "momentum": "e0",
+        "type": "horizontal",
+        "epsC": 1,
+        "pDotP": 1,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": 0,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "e1",
+        "type": "horizontal",
+        "epsC": -1,
+        "pDotP": -1,
+        "pHorizontalSquared": -1,
+        "pFibreSquared": 0,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "I",
+        "type": "trace leg",
+        "epsC": 1,
+        "pDotP": -1,
+        "pHorizontalSquared": -1,
+        "pFibreSquared": 0,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "S01",
+        "type": "nine legs",
+        "epsC": 1,
+        "pDotP": -1,
+        "pHorizontalSquared": 0,
+        "pFibreSquared": -1,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "S12",
+        "type": "nine legs",
+        "epsC": -1,
+        "pDotP": 1,
+        "pHorizontalSquared": 0,
+        "pFibreSquared": 1,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "3*e0 e1 -2*I",
+        "type": "horizontal mixed, support (1,2)",
+        "epsC": 1,
+        "pDotP": 4,
+        "pHorizontalSquared": 4,
+        "pFibreSquared": 0,
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "e0 S03 S12",
+        "type": "fibre part null, non-zero [the verifier\u0027s \u0027mixed3\u0027]",
+        "epsC": 1,
+        "pDotP": 1,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": 0,
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "2*e0 e1 S01 3*S12",
+        "type": "mixed, support (2,2)",
+        "epsC": -1,
+        "pDotP": 11,
+        "pHorizontalSquared": 3,
+        "pFibreSquared": 8,
+        "blocks": "32 x 60",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "2*e0 -e2 3*S01 S12 2*D1 -I",
+        "type": "mixed, support (3,3)",
+        "epsC": 1,
+        "pDotP": -2,
+        "pHorizontalSquared": 2,
+        "pFibreSquared": -4,
+        "blocks": "16 x 120",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "2*e0 e1 -e3 S01 2*S03 S12 S23 3*D0 I",
+        "type": "mixed, support (4,5) [the verifier\u0027s \u0027mixed1\u0027]",
+        "epsC": 1,
+        "pDotP": 7,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": 6,
+        "blocks": "4 x 480",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      },
+      {
+        "momentum": "198*e0",
+        "type": "on the 198-shell: 198 e0",
+        "epsC": 1,
+        "pDotP": 39204,
+        "pHorizontalSquared": 39204,
+        "pFibreSquared": 0,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": true
+      },
+      {
+        "momentum": "210*S12",
+        "type": "on the 210-shell: 210 S12",
+        "epsC": 1,
+        "pDotP": 44100,
+        "pHorizontalSquared": 0,
+        "pFibreSquared": 44100,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": true
+      },
+      {
+        "momentum": "e0 S01",
+        "type": "null",
+        "epsC": 1,
+        "pDotP": 0,
+        "pHorizontalSquared": 1,
+        "pFibreSquared": -1,
+        "blocks": "64 x 30",
+        "detEqualsClosedForm": true,
+        "detIsZero": false
+      }
+    ],
+    "plainLinkInvarianceTable": [
+      {
+        "change": "Clifford sign -1, eps_C = \u002B1",
+        "shellRatio33To35Survives": true,
+        "found": "shell factors (198^2 \u002B P.P)^3 (210^2 \u002B P.P)^7: every shell value changes sign, the ratio is unchanged; cofactor = C_\u002B(-a, -b) up to sign; link coefficients recomputed for this sign in A2: T_j = -(n_E/kappa) G_j Gamma_j",
+        "checkPassed": true
+      },
+      {
+        "change": "Clifford sign -1, eps_C = -1",
+        "shellRatio33To35Survives": true,
+        "found": "shell factors (198^2 \u002B P.P)^3 (210^2 \u002B P.P)^7: every shell value changes sign, the ratio is unchanged; cofactor = C_-(-a, -b) up to sign; link coefficients recomputed for this sign in A2: T_j = -(n_E/kappa) G_j Gamma_j",
+        "checkPassed": true
+      },
+      {
+        "change": "contraction normalisation 2 (zeta-zeta block of symbol and link doubled), eps_C = \u002B1",
+        "shellRatio33To35Survives": true,
+        "found": "same shell exponents (3, 7) and the same cofactor C_\u002B: True",
+        "checkPassed": true
+      },
+      {
+        "change": "contraction normalisation -3, eps_C = -1",
+        "shellRatio33To35Survives": true,
+        "found": "same shell exponents (3, 7) and the same cofactor C_-: True",
+        "checkPassed": true
+      },
+      {
+        "change": "eps_C",
+        "shellRatio33To35Survives": true,
+        "found": "E2: the shell factors are the same for eps_C = \u002B1 and -1; only the cofactor changes",
+        "checkPassed": true
+      },
+      {
+        "change": "L (fibre scale)",
+        "shellRatio33To35Survives": true,
+        "found": "PROVED by homogeneity, not computed at another L: all curvatures, hence all t_a, scale by the same power of L, and mu_5, mu_9 are linear in t (E1), so mu_5/mu_9 is unchanged",
+        "checkPassed": true
+      },
+      {
+        "change": "fibre parameter 1/3 (coefficients proportional to (18, 10) by A4)",
+        "shellRatio33To35Survives": false,
+        "found": "shells at 144^2 and 160^2 with exponents (3, 7): ratio 9/10 instead of 33/35",
+        "checkPassed": true
+      },
+      {
+        "change": "fibre parameter 1 (coefficients proportional to (33, 25) by A4)",
+        "shellRatio33To35Survives": false,
+        "found": "shells at 324^2 and 340^2 with exponents (3, 7): ratio 81/85 instead of 33/35",
+        "checkPassed": true
+      },
+      {
+        "change": "fibre parameter 1/5 (coefficients proportional to (30, 30) by A4)",
+        "shellRatio33To35Survives": false,
+        "found": "one shell only, (mu^2 - P.P)^12 per block with mu = 360: ratio 1",
+        "checkPassed": true
+      }
+    ],
+    "plainLinkDegeneracyTable": [
+      {
+        "coefficients": "three values: horizontal 19, trace 23, traceless fibre 13",
+        "family": "x e0 \u002B y S01",
+        "shellExponentsPerBlock": "horizontal mu = 178: 2; trace mu = 170: 0; traceless mu = 190: 7",
+        "cofactorDegreeInTheInvariants": 6,
+        "checkPassed": true
+      },
+      {
+        "coefficients": "three values: horizontal 19, trace 23, traceless fibre 13",
+        "family": "x I \u002B y S12",
+        "shellExponentsPerBlock": "horizontal mu = 178: 3; trace mu = 170: 0; traceless mu = 190: 7",
+        "cofactorDegreeInTheInvariants": 5,
+        "checkPassed": true
+      },
+      {
+        "coefficients": "fourteen distinct values (3,5,7,11,13,17,19,23,29,31,37,41,43,47)",
+        "family": "x e0 \u002B y S01",
+        "shellExponentsPerBlock": "0 for each of the fourteen candidates mu_j = sum t - 2 t_j",
+        "cofactorDegreeInTheInvariants": 15,
+        "checkPassed": true
+      },
+      {
+        "coefficients": "uniform value 7",
+        "family": "x e0 \u002B y S01",
+        "shellExponentsPerBlock": "mu = 84: 12",
+        "cofactorDegreeInTheInvariants": 3,
+        "checkPassed": true
+      }
+    ],
+    "endomorphismSpectrum": [
+      {
+        "s": 1,
+        "epsC": 1,
+        "contractionNormalisation": 1,
+        "characteristicPolynomialOfMHat": "(x)^1024 (x - 396)^256 (x - 420)^512 (x^2 \u002B 4944 x - 2168640)^64",
+        "sameForTheZetaZetaBlockAlone": true,
+        "checkPassed": true
+      },
+      {
+        "s": 1,
+        "epsC": -1,
+        "contractionNormalisation": 1,
+        "characteristicPolynomialOfMHat": "(x)^1024 (x - 396)^256 (x - 420)^512 (x^2 \u002B 4944 x - 2168640)^64",
+        "sameForTheZetaZetaBlockAlone": true,
+        "checkPassed": true
+      },
+      {
+        "s": -1,
+        "epsC": 1,
+        "contractionNormalisation": 1,
+        "characteristicPolynomialOfMHat": "(x)^1024 (x - 396)^256 (x - 420)^512 (x^2 \u002B 4944 x - 2168640)^64",
+        "sameForTheZetaZetaBlockAlone": true,
+        "checkPassed": true
+      },
+      {
+        "s": -1,
+        "epsC": -1,
+        "contractionNormalisation": 1,
+        "characteristicPolynomialOfMHat": "(x)^1024 (x - 396)^256 (x - 420)^512 (x^2 \u002B 4944 x - 2168640)^64",
+        "sameForTheZetaZetaBlockAlone": true,
+        "checkPassed": true
+      },
+      {
+        "s": 1,
+        "epsC": 1,
+        "contractionNormalisation": 2,
+        "characteristicPolynomialOfMHat": "(x)^1024 (x - 792)^256 (x - 840)^512 (x^2 \u002B 9888 x - 8674560)^64",
+        "sameForTheZetaZetaBlockAlone": true,
+        "checkPassed": true
+      }
+    ],
+    "floatOnlyFiniteKappa": {
+      "label": "FLOAT ONLY, from the exploration\u0027s Newton solution at kappa = 100 (input file exploration_float_coefficients_kappa100.json); enters no check",
+      "fourKappaT": {
+        "horizontal": 19.2451,
+        "trace": 19.2465,
+        "tracelessFibre": 13.1359
+      },
+      "muHorizontal": 175.9598,
+      "muTrace": 175.957,
+      "muTracelessFibre": 188.1782,
+      "ratioHorizontalToTraceless": 0.9351,
+      "leadingOrderRatio": "33/35 = 0.942857...",
+      "remark": "horizontal and trace coefficients differ at finite kappa, so by E7 the trace leg drops out of the 198-type shell and the ratio drifts"
+    },
+    "verdict": {
+      "mechanism": "The mechanism the draft describes in words - a zeroth-order term linking the two chiral halves of the fermionic operator, set by curvature - EXISTS on the literal background in the adopted signature for the chirally projected members and for the anticommutator-type member of the displacement equation (none for the commutator-type member, whose displacement is zero). Its strength is (n_E/kappa) times the EINSTEIN TENSOR of the total space (eigenvalues 21/4 on five legs, 15/4 on nine), not the scalar curvature of the draft\u0027s stylised sketch (section 12.9).",
+      "shellOrNoShell": "Whether the link produces a shell of the frozen symbol depends on which printed form of the fermionic equation is used: eq. 9.18 read literally gives, for the chiral members, a moved factor (64 of 960 light-cone factors, direction dependent); the block pattern of the labels printed in eq. 9.16 gives none. For the plain two-way link (leading structure of the anticommutator-type root as kappa -\u003E infinity) eq. 9.18 read literally gives two exact momentum-independent shells.",
+      "shellRatio": "The shell ratio 33 : 35 (= 198 : 210 = (3 G_h \u002B 9 G_f)/(5 G_h \u002B 7 G_f)) is a parameter-free number of OUR frozen analysis of ONE member under ONE reading at LEADING order in 1/kappa, in a regime where that approximation is not controlled. It is NOT promoted, it is not a four-dimensional statement and it is not a statement about nature.",
+      "vocabulary": "All shell values are mass-type shell values of the frozen symbol on the fourteen-dimensional space, in units m = n_E/(4 kappa) with L = 1; the ratio is the shell ratio of the construction.",
+      "promotedPhysicalMassClaimCount": 0
+    },
+    "limits": [
+      "G1 (proved, C1-C2): the symbol sigma(P) is invertible if and only if P.P is non-zero; every statement about sigma^-1 M is a statement off the null cone.",
+      "G2 (exact comparisons, check G2; orders of magnitude inferred): the frozen-coefficient approximation is NOT controlled in the regime where the plain link applies. The shell value squared is about 2450 (n_E/kappa)^2 against curvature of order 1 to 10 (R = -10, Ric/g = 1/4 and -5/4, Ric_ab Ric^ab = 115/8, and the Ricci tensor is not parallel: |nabla Ric|^2 = 81/8). It dominates the curvature only for kappa sqrt(L)/n_E below roughly 15 to 30, while the small-displacement root is certified only from kappa \u003E= 603/8 (phase671), where the shell value squared is at most (44/67)^2, far below the curvature scale. The chirally projected solution is exact for all kappa and can be placed at small kappa, but its moved factor is direction dependent.",
+      "G3: every shell here is a statement about FOURTEEN-dimensional momentum in signature (7,7) with a 5 | 9 split of the legs (four horizontal legs together with the fibre trace | nine traceless fibre legs), not a four-dimensional statement. Earlier phases found no dispersion relation on the base (phase672 and its predecessors, recalled).",
+      "G4 (exact, D7): everything depends on the reading of the zeta-nu slot: eq. 9.18 literal versus the block pattern of the labels of eq. 9.16 - shell versus none. The pairing of the halves of the literal operator ({zeta_\u002B, nu_-}, {zeta_-, nu_\u002B}) is not the pairing of the labels printed in eq. 9.16 (C3, Q2).",
+      "G5 (exact for the mechanism, E7; float for the numbers): at finite kappa the true root\u0027s coefficients on the horizontal legs and on the trace leg differ. Then the trace leg drops out of the 198-type shell (exact, with three distinct integer coefficients) and the ratio drifts: 0.9351 at kappa = 100 from the exploration\u0027s FLOAT coefficients, against 33/35 = 0.942857 at leading order.",
+      "G6 (exact, E4): in the plain-link case the cofactor of the two shells has non-real roots or roots of the opposite sign: 256 of 1920 roots (2/15) at every direction examined; the cofactor as a whole is 512 of 1920 (4/15) at single-class momentum and 640 (1/3) at generic mixed momentum. For eps_C = -1 the cofactor also meets each shell at one further isolated value of the invariants (E3).",
+      "G7: the moved factor of the chiral member has, for formal real momentum, the opposite sign to the plain-link shells, and every sign flips with the Clifford sign convention (D8, E6); no sign is called admissible here (signature (7,7), no time orientation chosen)."
+    ],
+    "labels": {
+      "proved": [
+        "det sigma(P) = 144^64 (P.P)^960 for all P (exact covariance on 1920 dimensions \u002B invariant theory \u002B exact constant)",
+        "det(sigma(P) \u002B m M^) = 144^64 (P.P)^832 [(P.P)^2 \u002B 4 m^2 (3789 P_h.P_h \u002B 4005 P_f.P_f)]^64 for the chiral members, all P, both s, both eps_C (exact polynomial identity on families covering a Zariski-dense set of the two invariants \u002B exact covariance under so(1,4) \u002B so(6,3))",
+        "the plain-link determinant 144^64 [(198^2 m^2 - P.P)^3 (210^2 m^2 - P.P)^7 C]^64 with the recorded cofactor C(P_h.P_h, P_f.P_f), all P, both eps_C (same argument)",
+        "the leg-by-leg reduction of the plain-link operator (exact identity on a basis of momenta and coefficients; the operator is linear in both)",
+        "the no-shell statement for the block pattern of the labels of eq. 9.16 (square of sigma^-1 M vanishes; also exact polynomial identity)",
+        "invariance of the shell ratio under L (homogeneity)"
+      ],
+      "exact": [
+        "curvature data at seven fibre parameters; E3A and E3C of the background curvature for both Clifford signs; |nabla Ric|^2",
+        "chirality blocks, ranks 896 / 64 / 64 / 960, patterns on the halves",
+        "direct determinants at momenta with up to nine non-zero components (blocks up to dimension 480; Chinese remaindering under Hadamard bounds)",
+        "which-blocks table, invariance table, degeneracy table (polynomial identities on one two-axis family each)",
+        "cofactor polynomials and Sturm root counts; the endomorphism spectrum"
+      ],
+      "exactOnSamplesOnly": [
+        "the closed form of W for fourteen distinct coefficients (seven two-axis families, one momentum of support (3,3))",
+        "root types of the mixed-direction quintics (five directions per eps_C)"
+      ],
+      "modular": [
+        "check X1 only: full-support momentum, two 31-bit primes"
+      ],
+      "floatOnly": [
+        "the coefficients of the true root at kappa = 100 and the ratio 0.9351 derived from them (exploration; table floatOnlyFiniteKappa)"
+      ],
+      "inferred": [
+        "the closed form of the Einstein eigenvalues in the fibre parameter BETWEEN the seven computed values",
+        "the range \u0027roughly 15 to 30\u0027 in limit G2",
+        "that the plain link is the leading structure of the anticommutator-type root (from the equation and A2; the root itself is not recomputed here)"
+      ],
+      "recalled": [
+        "phase671: existence of the small-displacement root for kappa \u003E= 603/8; the chiral solutions are exact for every kappa",
+        "phase672 and its predecessors: no dispersion relation on the base",
+        "phase669 and its implementation note: transcription of eq. 9.16 and its check against the original PDF"
+      ]
+    },
+    "disagreements": [
+      "NUMBERS: none. Every number of the exploration and of the verifier that is ported here is reproduced exactly: 21/4, 15/4, -10, 81/8, 115/8; ranks 896/64/64/960; 3789, 4005 (15156, 16020); the which-blocks table; shells 198^2, 210^2 with 384/512 and 1024/896 roots; both horizontal quartics and both nine-leg quartics digit for digit; the verifier\u0027s reconstructed quintic at \u0027mixed1\u0027; the invariance and degeneracy tables; the endomorphism spectrum and its doubled version.",
+      "REFINEMENT (new, neither source): for eps_C = -1 the cofactor of the plain-link determinant vanishes on each shell at ONE further isolated value of the invariants besides P_f.P_f = 0 (resp. P_h.P_h = 0); the verifier\u0027s statement \u00271408 only when P_f.P_f = 0 or P_h.P_h = 0\u0027 is exact for eps_C = \u002B1 and has this one exception per shell for eps_C = -1 (check E3).",
+      "CORRECTION of the exploration (already made by the verifier, confirmed): \u00271408 roots on the two shells\u0027 holds only at single-class or class-null momentum; at generic mixed momentum the count is 1280.",
+      "WORDING: \u0027a quarter of the roots complex or of opposite sign\u0027 (summary of the verification) - the exact share of non-real or opposite-sign roots is 2/15 (256 of 1920); 4/15 is the share of the whole cofactor at single-class momentum (check E4).",
+      "WORDING: the exploration\u0027s \u0027896 of 960 factors stay null\u0027 is exact for single-class momenta; for mixed momenta the 64 quartics are irreducible in the two invariants and only 832 null factors can be split off as polynomial factors (along each ray the pencil still has 1792 zero roots) (check D6).",
+      "STATUS: what both sources had modulo primes or on samples is exact or proved here (table upgradesFromModularToExact)."
+    ],
+    "upgradesFromModularToExact": [
+      "det sigma(P) = c (P.P)^960: exploration modulo one prime at 5 momenta, verifier modulo one prime at 3 -\u003E PROVED for all P with the exact constant 144^64",
+      "chiral determinant identity: verifier modulo one prime at about 20 momenta, exploration exact characteristic polynomials at 6 momenta plus a hand derivation -\u003E exact polynomial identity, proved for all momenta, plus 13 direct exact determinants",
+      "ranks of the zeroth-order blocks: modular in both sources -\u003E exact",
+      "which-blocks table: modular (verifier), traces at one momentum (exploration) -\u003E exact polynomial identities",
+      "plain link: characteristic polynomials at single momenta (exploration exact at 6, verifier modulo four primes with rational reconstruction) -\u003E one closed form in the two invariants for each eps_C, proved for all momenta; multiplicity loci exact",
+      "E3A(F) = -(Einstein tensor) Gamma: verifier on two random curvature tensors of Kulkarni-Nomizu type -\u003E exact on the actual background curvature at fibre parameter 1/2, both Clifford signs",
+      "invariance and degeneracy tables: modulo four primes -\u003E exact",
+      "endomorphism spectrum: verifier modulo one prime -\u003E exact (the exploration had it exact as well)"
+    ],
+    "stillModularOrFloat": [
+      "MODULAR: momenta with all fourteen components non-zero (check X1): for the two-valued coefficients the closed forms are proved there by covariance; for fourteen distinct coefficients the modular agreement is the only evidence at full support",
+      "FLOAT: everything about the true root at finite kappa (coefficients, the ratio 0.9351); nothing of it enters a check"
+    ],
+    "notDone": [
+      "Jordan structure of sigma^-1 M (ranks of its powers, the identity N^2 (N^2 \u002B w) = 0, traces of the spectral projector by chirality): in the exploration, not ported",
+      "the exploration\u0027s part on the coupled system with a bilinear source (charge rules, slaved solution): not ported",
+      "the non-invariant transpose reading and the spectra with the true root at kappa = 100 (float in the exploration): not ported as results",
+      "anything beyond frozen coefficients: connection terms and curvature of the background in the fermionic operator, the reduction to base momentum on the curved fibre, residues or norms of any branch",
+      "factorisation over the rationals of the mixed-direction quintics and of the degree-15 cofactor with fourteen distinct coefficients",
+      "the Einstein eigenvalues as rational functions of the fibre parameter (only seven values computed)",
+      "the interview transcript of 2025: not quoted, not analysed here (the author\u0027s stated mechanism: see the IMPLEMENTATION notes of this phase)"
+    ],
+    "failuresAndRedefinitions": [
+      "PORT 1: first build failed with two compile errors (a name clash and an out-parameter used in a lambda); nothing had run.",
+      "PORT 2: the first run of part E stopped with an exception in the invariance table (fibre parameter 1/3): the cofactor was normalised by dividing by its leading coefficient, which is not an integer division for other coefficient pairs. REDEFINED: the cofactor is the primitive integer polynomial with positive top coefficient. Checks E1-E5 had passed before the stop and were unaffected.",
+      "PORT 3 (criterion changed after seeing a result): the first form of check E4 required every mixed-direction quintic to have exactly two non-real roots; at the direction e0 \u002B 2 S01 with eps_C = \u002B1 the pair is real and negative instead. The criterion now reads \u0027three positive real roots and a pair that is non-real or negative\u0027, and the directions with a negative pair are listed.",
+      "PORT 4 (criterion sharpened after seeing a result): check E3 first only required the cofactor to vanish on each shell at the special locus; after the run showed one further root per shell for eps_C = -1 the check now asserts the exact structure found (order one at the special locus; no further root for eps_C = \u002B1, exactly one for eps_C = -1).",
+      "PORT 5: the first reading of the line numbers of the draft passages was off by one (a display offset); corrected before the quote check was first run. The table was then generated from the mirror itself.",
+      "PORT 6: the wording of D6 was corrected after the first run (an unproved remark on factorisation over the rationals was replaced by the proved irreducibility in the two invariants).",
+      "PORT expectations that failed: \u0027no further locus where the cofactor meets a shell\u0027 (given 75% before the run) is false for eps_C = -1.",
+      "EXPLORATION (from its own record): first launch exited at once (a missing timing utility); second launch correct but far too slow and stopped by its process id; criterion C4 evaluated through traces of an oblique projector instead of dimensions (redefinition); cases \u0027printed\u0027 and \u0027endo\u0027 and the Clifford-sign switch added after first results; the hand derivation of W done after the float run; its expectation of real shells throughout for the plain link failed (non-real or opposite-sign roots).",
+      "VERIFICATION (from its outputs): rational reconstruction of several cofactor polynomials from three versus four primes disagreed and was flagged in its own output (the four-prime values are confirmed here where compared); its first pass over mixed momenta did not find a perfect 64th power and was repeated with a corrected procedure."
+    ],
+    "inputFiles": [
+      "STUDY.md (study folder): the quote table between the two markers",
+      "exploration_float_coefficients_kappa100.json (study folder): three float coefficients of the exploration, used only for the labelled float table",
+      "docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt (repo, outside the study folder): the text mirror of the draft, read only to check each quoted fragment at its line"
+    ],
+    "method": {
+      "operator": "E_j = cnorm gamma_j gamma^a gamma^b X_a zeta_b (j, a, b distinct) \u002B X_j nu, E_nu = Y^a zeta_a; symbol: X_a = P_a, Y^a = P^a; zeroth order: X_a = T_a, Y^a = -eps_C T^a; gamma^a = cs eta_a gamma_a; eta = (\u002B,-,-,-,-,-,-,\u002B,\u002B,\u002B,\u002B,\u002B,\u002B,-) on (e0..e3, S01, S02, S03, S12, S13, S23, D0, D1, D2, I); 1920 = 14*128 \u002B 128 components",
+      "representation": "real signed-permutation gamma matrices on seven two-dimensional slots, each slot carrying one generator of square \u002B1 and one of square -1; the axes of the support of the momentum are placed in the first slots, so that the pi-rotations in the planes of the remaining slots are diagonal and the operator is block diagonal after a permutation of the index set (blocks = connected components of the zero pattern). All such assignments are equivalent representations of the same simple algebra, so determinants do not depend on the assignment.",
+      "determinants": "exact integer determinants: residues modulo primes just below 2^31, Chinese remaindering with as many primes as the Hadamard bound of the block requires",
+      "polynomialIdentities": "on a family x e_p \u002B y e_q every block determinant is a polynomial of total degree at most 30 in (x, y); it is recovered from its exact values at the 496 integer nodes i \u002B j \u003C= 30 (Newton form) and compared as a polynomial",
+      "allMomenta": "exact infinitesimal covariance of the operator on the 1920-dimensional space (so(7,7) for the symbol, so(1,4) \u002B so(6,3) for the zeroth-order operators) and the first fundamental theorem of invariant theory",
+      "threads": 4
+    }
+  },
+  "scope": "OUR frozen-coefficient analysis of one reading of the fermionic operator of the April 2021 draft on one fixed homogeneous background (total space of Lorentzian metrics over flat four-space, tautological metric, fibre parameter 1/2, signature (7,7)); pure mathematics of the stated setting on the fourteen-dimensional space; no measured value, no unit, no comparison with observation, nothing validated as a property of any observed particle; the shell ratio of the construction is not promoted"
+}

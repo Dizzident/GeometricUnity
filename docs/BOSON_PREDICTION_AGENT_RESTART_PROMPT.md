@@ -86,7 +86,17 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 673. Phase672 done 2026-12-11: on the literal
+NEXT FREE PHASE NUMBER: 674. Phase673 done 2026-12-11, following a source
+audit of the author's other statements: the fibre parameter is fixed by the
+author (the value 1/2 of Phases 671-673). The zeroth-order link between the
+chiral halves, set by the Einstein tensor over the draft's constant, EXISTS
+on the literal background. Under one printed form of the fermionic equation
+it gives frozen-symbol shells, with a parameter-free ratio 33 : 35 for the
+anticommutator-type member at leading order; under the other printed form it
+gives none. NOT PROMOTED: the frozen approximation is uncontrolled there, the
+statement is fourteen-dimensional, and it is reading-dependent. See the
+journal entry "Chiral link: Phase673".
+Phase672 done 2026-12-11: on the literal
 background in the adopted signature, the displacement of a chirally projected
 member is fixed algebraically by the background curvature and nothing
 propagates; the commutator-type member at zero displacement propagates but

@@ -1,0 +1,82 @@
+x674 - predictions and criteria, written BEFORE any computation of this exploration (2026-12-11).
+Nothing here is compared with any measurement; nothing is a prediction about nature; "prediction" below
+means "my guess of what the computation will print".
+
+SETTING (taken over from phases 671/672, not re-derived here unless stated)
+ Y^14, lambda = 1/2, L = n_E = 1, signature (7,7).  Orthonormal frame e^_a = e_a/sqrt|g_a| of the phase671 frame
+ (axes e0..e3, S01,S02,S03,S12,S13,S23, D0,D1,D2, I), eta = (+,-,-,-,-,-,-,+,+,+,+,+,+,-).
+ gamma_a real 128x128 signed permutations, {gamma_a,gamma_b} = 2 eta_ab, Om^ = gamma_0...gamma_13 (Om^2 = 1).
+ Chiral member s: T(e^_a) = (tau_a/(4 kappa)) (1 + s Om^) gamma_a, tau = 21 on the "5" (e0..e3, I), 15 on the "9".
+ (c = -21/4, -15/4 of phase671; in an orthonormal frame no square root appears.)  I TAKE the coefficients from
+ phase671/672 [recalled]; I will re-check them only through the x672 invariant data (float) if cheap.
+
+READINGS (fixed now)
+ R-A (main): d0 = d_B, varpi = T, T_a in End(S) acting by matrix multiplication.  Concrete operator on
+   psi = (zeta_b (one-form valued spinor, 14*128), nu (128)):
+     (D psi)_j   = sum_ab eta_a eta_b gamma_j gamma_a gamma_b (j,a,b distinct) (d_a + T_a) zeta_b + (d_j + T_j) nu
+     (D psi)_nu  = + d^a zeta_a - eps_C T^a zeta_a          ("-d0* - varpibar*"; d0* = -d^a)
+   eps_C = +1 or -1: the two Spin(7,7)-invariant bilinear forms C (C gamma_a = +-gamma_a^T C) give
+   adjoint(T_s) = +-T_s (same one-way direction).  BOTH signs are run.  eps_C = -1 is "the covariant divergence
+   with the full connection".  Extra, labelled NON-INVARIANT: R-T = plain matrix transpose (reverses direction).
+   Contraction: gamma_jab (totally antisymmetric triple product) = the phase669 "minimal vector-spinor" L.
+   Printed labels of eq. 9.16: I read varpi_{xy} as (output chirality, input chirality) of the BLOCK of the
+   total operator; alternative Lb = labels of T_a itself as an endomorphism.  I report the true block pattern of
+   the concrete operator and compare with the printed pattern under both.
+ R-B: varpi = full connection difference from a chirality-preserving reference.  B is in spin(7,7) (even), so
+   nothing changes in the linking blocks [by hand]; only the split "d0 vs varpi" of the even part moves.
+ Frozen operator: d_a -> lam*p_a (real formal momentum, no i), B dropped (zeroth-order connection term of the
+   Levi-Civita connection is not a tensor; it is even and belongs to the derivative blocks).  With d -> i k:
+   (i lam sigma(p) + m Mhat) psi = 0, m = 1/(4 kappa).  N := sigma(p)^-1 Mhat (p non-null).  Roots lam = i m n,
+   n eigenvalue of N.
+
+CRITERIA (fixed now)
+ C1 "link": a block of the zeroth-order operator that maps between the two halves into which the T = 0 operator splits.
+ C2 "decouples into two Dirac-like operators at zero link": the frozen T = 0 operator is block diagonal for a
+    Z2 labelling of inputs and outputs by Om^-chirality (possibly with opposite convention for nu), each block
+    square and invertible at non-null p.
+ C3 "masses generated": det(lam sigma(p) + m Mhat) is NOT of the form const * lam^1920 for non-null p, i.e. N is not
+    nilpotent.  "No mass generated": N nilpotent (characteristic polynomial x^1920).
+ C4 "massless count": algebraic multiplicity of the eigenvalue 0 of N.  "Chiral massless remainder": the
+    generalised 0-eigenspace of N has different dimensions in the two Om^-chiralities of zeta (and of nu).
+ C5 "real shell": n^2 real and n^2 * (p.p) of one sign for both signs of p.p (then k.k = -m^2 n^2 p.p has a fixed
+    sign); I report the sign, I do not call either sign physical (signature (7,7), no time orientation chosen).
+ Exactness: integer matrices; ranks/char polys mod two primes labelled as such, upgraded to exact where an exact
+    polynomial identity or exact trace argument closes them; floating point only as labelled cross-check.
+
+PREDICTIONS
+ Q1 [by hand, proved before running]: (1+s Om^) gamma_a = 2 P_s gamma_a = gamma_a 2 P_-s.  T_s = P_s T P_-s only:
+    maps S_-s -> S_s, kills S_s.  One-way.  T_s T_s = 0.  Blocks ++, -- (even) vanish; of the two odd blocks one vanishes.
+ Q2: commutator member: T = 0, no zeroth-order term at all.
+ Q3: E3A root at kappa = 100: T = -(1/kappa) c_a gamma_a + O(1/kappa^2): leading part odd, BOTH directions with equal
+    weight (two-way link, P_+ T P_- and P_- T P_+ both present); even parts (degrees 2, 6, 10) at order 1/kappa^2.
+ Q4: Mhat for T_s annihilates all chirality-s inputs (zeta_s, nu_s): kernel >= 960.  Guess: rank exactly 960
+    (injective on the -s inputs), 70%.
+ Q5: zeta-zeta block gamma_jab T_a = 2 P_-s gamma_jab gamma_a: it maps zeta_-s to the -s OUTPUT, whereas the derivative
+    maps zeta_-s to the +s output.  So inside the spin-3/2 block the T_s term is "mass-like, one chirality only".
+ Q6 (scaling argument done by hand before running): rescaling the four chirality components shows that
+    det(lam sigma + m Mhat) depends on the three T-blocks (zz, z-nu, nu-z) only through the products
+    (z-nu)*(zz) and (z-nu)*(nu-z).  Hence: with the nu-couplings of T switched off, NO mass is generated, exactly
+    (triangular).  With all three on, the operator is NOT obviously triangular: the task's expectation
+    "one-way link => nilpotent => no shells" is not automatic for this operator, because T_j nu maps half I to half II
+    while gamma_jab T_a zeta_b and T^a zeta_a map half II to half I.
+    My guess: N is NOT nilpotent for the full R-A operator (60%); if so the nonzero n^2 are proportional to
+    products of the tau's / (p.p) with small rational factors, m-dependence starts at order m^2 = 1/(16 kappa^2),
+    and the sign of n^2 flips with eps_C (70%).  If N is nilpotent (40%): no mass generation for the chiral members.
+ Q7: for the unprojected leading E3A link T = (tau_a/(4kappa)) gamma_a (two-way): N not nilpotent (90%);
+    nonzero eigenvalues for all or almost all of the 1920 dimensions (70%).
+ Q8: zero link: C2 holds with halves I = {zeta_+, nu_-}, II = {zeta_-, nu_+} for the concrete operator (by hand);
+    this differs from the printed pairing (zeta_- with nu_-) of eq. 9.16: a labelling mismatch that I expect to be
+    a convention for nu (cannot be decided from the text; 9.16 is schematic).
+ Q9 (part D, by hand from phase672 A3-A6): with a fermion bilinear source J the slaved solution acquires all three
+    charges: T_-s = -J_-s/kappa, T_0 = -(1/kappa)[J_0 + O_s(d_B T_-s) + ...], T_s = -(1/kappa)[O_s(F_B) + J_s + ...].
+    No new LINEAR term in the fermion equation; cubic terms in all chirality channels, including derivative
+    cubic terms at order 1/kappa^2.  I will check the charge rules on random matrices (exact integers).
+ Q10: curvature/kappa scaling: T in an orthonormal frame = (n_E/kappa) * (Einstein tensor eigenvalue) * (1+sOm^) gamma,
+    Einstein eigenvalues 21/(4L), 15/(4L); so the link is proportional to (n_E/kappa) x curvature, linear in
+    curvature, vanishing as L -> infinity [recalled coefficients + dimensional argument; not recomputed at other L].
+
+WHAT WOULD COUNT AS A NEGATIVE RESULT FOR THE STATED MECHANISM
+ (a) N nilpotent for the chiral members in every reading: the link exists but generates no shell.
+ (b) nonzero n^2 but of indefinite sign / non-real: shells not real.
+ (c) a chirality-asymmetric massless remainder.
+All are reported as found.

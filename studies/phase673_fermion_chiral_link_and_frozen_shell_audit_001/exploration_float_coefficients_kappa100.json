@@ -1,0 +1,7 @@
+{
+  "source": "exploration x674 (2026-12-11), file out_s4_e3a_float.txt: degree-one part of the Newton solution of the anticommutator-type member at kappa = 100, orthonormal normalisation",
+  "label": "FLOAT ONLY; four decimal places as printed by the exploration; not recomputed in this study; enters no check",
+  "kappa": 100,
+  "fourKappaTimesDegreeOneCoefficient": { "horizontal": 19.2451, "trace": 19.2465, "tracelessFibre": 13.1359 },
+  "leadingOrder": { "fiveLegs": 21, "nineLegs": 15 }
+}
