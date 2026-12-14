@@ -140,7 +140,9 @@ back, NO new phase directory may be created outside this table.
 | 674 | Fermion operator exact reduction audit | DONE 2026-12-11: without freezing there is no exact mass-shell-type structure for the fermions on the literal background; the Phase673 shell ratio appears in no exact quantity. |
 | 675 | Turning value invariance audit | DONE 2026-12-14: the turning values of the exact reductions are not invariant (curves in the second exponent, moved or removed by equivalence transformations); no threshold for a section observer; the only invariant locus is the cone. |
 | 676 | Fibre normalisability audit | DONE 2026-12-14: square-integrability along the fibre alone is not a self-adjoint condition in the reduced sectors (one end is limit-circle); it admits a continuum; with an added boundary condition every level moves with a free phase; no level is a value of squared base momentum. |
-| 676+ | Unassigned - extend this registry before use | - |
+| 677 | Lecture desiderata, operator and chirality audit | DONE 2026-12-14: the author's lecture requirements exclude the commutator-type member and are consistent with the two-dimensional anticommutator-type family (proportion free); nilpotency alone selects nothing; the 2025 chirality assignment favours eq. 9.18. |
+| 678 | Round base, total space and displacement audit | DONE 2026-12-14: over a round sphere the radius is not a parameter of the total space; the displacement tends to the flat-base value, not zero; no relation between base harmonic labels and a mass-type quantity. |
+| 678+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

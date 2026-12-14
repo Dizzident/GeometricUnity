@@ -147,6 +147,8 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase678RoundBaseTotalSpaceAndDisplacementAuditPath = "studies/phase678_round_base_total_space_and_displacement_audit_001/output/round_base_total_space_and_displacement_audit_summary.json";
+const string Phase677LectureDesiderataOperatorAndChiralityAuditPath = "studies/phase677_lecture_desiderata_operator_and_chirality_audit_001/output/lecture_desiderata_operator_and_chirality_audit_summary.json";
 const string Phase676FibreNormalisabilityAuditPath = "studies/phase676_fibre_normalisability_audit_001/output/fibre_normalisability_audit_summary.json";
 const string Phase675TurningValueInvarianceAuditPath = "studies/phase675_turning_value_invariance_audit_001/output/turning_value_invariance_audit_summary.json";
 const string Phase674FermionOperatorExactReductionAuditPath = "studies/phase674_fermion_operator_exact_reduction_audit_001/output/fermion_operator_exact_reduction_audit_summary.json";
@@ -691,6 +693,8 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase678 = TryParseJson(Phase678RoundBaseTotalSpaceAndDisplacementAuditPath);
+using var phase677 = TryParseJson(Phase677LectureDesiderataOperatorAndChiralityAuditPath);
 using var phase676 = TryParseJson(Phase676FibreNormalisabilityAuditPath);
 using var phase675 = TryParseJson(Phase675TurningValueInvarianceAuditPath);
 using var phase674 = TryParseJson(Phase674FermionOperatorExactReductionAuditPath);
@@ -2477,6 +2481,24 @@ var package = new
             passedCheckCount = JsonInt(phase676.RootElement, "checksPassed"),
             checkCount = JsonInt(phase676.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase676.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    lectureDesiderataOperatorAndChiralityAudit = phase677 is not null
+        ? new
+        {
+            status = JsonString(phase677.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase677.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase677.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase677.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    roundBaseTotalSpaceAndDisplacementAudit = phase678 is not null
+        ? new
+        {
+            status = JsonString(phase678.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase678.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase678.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase678.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

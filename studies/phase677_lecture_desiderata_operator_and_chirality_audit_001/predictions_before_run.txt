@@ -1,0 +1,55 @@
+phase677 expectations of the PORT, written 2026-12-14 before the C# program was built or run.
+What was known when this was written: the exploration x678 (its notes, scripts and outputs) had been read in full, so the
+items marked [reproduce] are not blind; the items marked [new] are upgrades or additions of the port and ARE blind.
+Nothing below is a statement about nature. "Expectation" means: expected outcome of an exact computation.
+
+CONVENTIONS (fixed before the run)
+ n = 14, eta = diag(+1 x7, -1 x7); g_a g_b + g_b g_a = 2 eta_ab; Om = g_0 ... g_13.
+ Operators on algebra-valued two-forms are stored as coefficient tensors of two-sided multiplications
+   O(F)_j = sum_{a<b} sum c e_I F_ab e_K, key (j,a,b,I,K); this representation is faithful (the algebra is a full matrix algebra).
+ L(F)_j = sum_{a<b, j not in {a,b}} g_j g^a g^b F_ab, R = F g_j g^a g^b, L' = Om g F, R' = F Om g.
+ E3A = -(L+R), E3C = i(L-R), OmE3A = -(L'+R'), OmE3C = i(L'-R').
+ The 20 raw operators are taken from the linked phase632 tables (true value = table value / 2) and converted exactly.
+
+[reproduce] R1  the 20 raw operators: complex rank 16, 4 identities, span = span of the 16 two-sided multiplications; all 20 real.
+[reproduce] R2  gauge-perpendicular subspace of the span: constraint rank 12, dimension 4 = span{L,R,L',R'}; none of the 20 raw.
+[reproduce] R3  left-only subspace: complex dimension 4; real span intersected with left-only: 0; left-only and gauge-perpendicular: span{L,L'}.
+[reproduce] R4  identity-leg family W = left-only + span{R,R'}: complex dimension 6; real span intersected with W: real dimension 4.
+[reproduce] R5  tied operator: s = +1 gives (alpha + beta Om)E3A, s = -1 gives (gamma + delta Om)E3C, each of real dimension 2.
+[reproduce] R6  rolled composite: constraint rank 2 on the four spinor intertwiners; solutions (a + b Om) g_j^{ab}.
+[reproduce] R7  symbol ranks 128 / 1664 / 128 at non-null covectors and 960 at null ones for the member L; 128 for "g" alone.
+[reproduce] R8  Riemann-type coefficients (x, y, x', y'): c_left[1] (1/2,0,0,0), c_right[1] (-1/2,0,0,0), LL[1], RR[1], LR[1;1], RL[1;1] (0,-1/4,0,0),
+                L and R (1/2,-1/4,0,0), L' and R' (0,0,1/2,-1/4); E3A = -(Ric - R g/2) g; E3C = 0 = OmE3C.
+[reproduce] R9  9.16: exactly 2 of 16 label conventions consistent, both with b = -a.
+[reproduce] R10 det of the frozen 1920-symbol on both axis classes: (k2 s - k1 c)^128 (s - k1^2)^768 (144 s - k1^2)^64 (the exploration's FAILED
+                first formula with an extra k1^128 is not expected).
+
+[new] N1  the conversion of the phase632 tables into two-sided multiplications (20 operators, calibrated at one input per
+          (operator, pair, component)) agrees on ALL 91 x 16384 x 14 inputs. If it does not, part A cannot use the linked tables.
+[new] N2  in the phase632 normalisation E3A = first[G,C] - second[G,C;Gamma2,C] + second[G,A;Gamma2,A] exactly (phase632 STUDY).
+          I am NOT sure of the factor: the tables store twice the value for the second-type operators. FAIL -> report the computed expression.
+[new] N3  dim Hom(Lam^2 (x) S, Lam^1 (x) S) at n = 14 by the Weyl-group multiplicity sum: 4 = 2 (S+ -> S-) + 2 (S- -> S+), 0 chirality-preserving.
+          Controls of the same routine: Hom(S+,S+) = 1, Hom(S+,S-) = 0, Hom(V (x) S+, S-) = 1; n = 4 total 4 (brute force gives 4).
+[new] N4  all 91 generators: every one of the 16 two-sided multiplications and L, R, L', R' is equivariant.
+[new] N5  Kulkarni-Nomizu products of the symmetric basis tensors: exact rank 3185 = n^2 (n^2 - 1)/12 (block by block over index multisets).
+          The Riemann-type coefficients of R8 hold on ALL 5565 products, hence on every algebraic curvature tensor.
+[new] N6  literal derivation O([F,phi]) = [O(F),phi] + [F ^ O0(phi)]:
+          inside the gauge-perpendicular family (x in span{L,R,L',R'}, O0 of the same shape): dimension 2 = commutator type.
+          inside the WHOLE 16-dimensional span (O0 of the same 16 shapes): I expect dimension 4 for the operator part:
+             [g_j^{ab}, F_ab], [Om g_j^{ab}, F_ab]  AND  [g^a, F_aj], [Om g^a, F_aj].
+          The last two are NOT zero on Riemann-type curvature (they give the Ricci contraction, x = 1, y = 0).
+          If so, "literal derivation contradicts the Einstein requirement" is true only (i) inside the gauge-perpendicular family, or
+          (ii) when the Einstein requirement is read as proportionality to Ric - R g/2; it is NOT true in the whole span if the
+          requirement is read as "the Einstein tensor can be recovered". This would be a qualification of the commissioned statement.
+          mixed-bracket variant: 2 (anticommutator type) in the family; 4 in the whole span.
+[new] N7  antisymmetric symbol under the scalar-part pairing (formally self-adjoint first-order operator) in the whole span: dimension 2
+          = (alpha + beta Om)E3A; symmetric symbol: 2 = (gamma + delta Om)E3C (phase668 P2-10 found the same on a column sample).
+[new] N8  exact (not modular) ranks at the three orbit representatives e_0, e_7, e_0 + e_7: 1664, 1664, 960 for L.
+          c alone: 1664 / 960; g alone: 128; c + 2g: 1664 / 960 (the exploration had one prime).
+[new] N9  frozen determinant at n = 4 and n = 6 (same code): (k2 s - k1 c)^N (s - k1^2)^((n-2)N/2) ((n-2)^2 s - k1^2)^(N/2), N = 2^(n/2).
+          I am not sure of the exponents for n = 4 (the hand count assumes the n = 14 pattern).
+[new] N10 the sign of the determinant in my conventions is + on both axis classes (the block permutation is the same on rows and columns).
+[new] N11 two-axis integer covectors, including a null one: exact determinants equal the formula with the same sign.
+
+WHAT WOULD COUNT AS A DISAGREEMENT WITH THE EXPLORATION
+ any different rank, dimension, coefficient or factor in R1-R10; any of its "inferred" items contradicted by N3, N5, N8.

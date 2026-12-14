@@ -1,0 +1,63 @@
+x678 predictions_before_run  (written 2026-12-14 BEFORE any computation of this exploration; only sources were read)
+Nothing below is a statement about nature. Exact arithmetic for verdicts.
+
+CONVENTIONS
+ n = 14, eta = diag(+1 x7, -1 x7); g_a g_b + g_b g_a = 2 eta_ab; Om = g_0...g_13 (Om^2 = +1, anticommutes with every g_a).
+ g_j^{ab} = totally antisymmetric triple product, indices raised by eta.
+ Four "gauge-perpendicular" elementary operators on ad-valued (matrix-valued) two-forms F = (F_ab):
+     L(F)_j = sum_{a,b} g_j^{ab} F_ab ,  R(F)_j = sum F_ab g_j^{ab} ,  L' = Om g F ,  R' = F Om g .
+ Program names (phase668 conventions): E3A = -(L+R), E3C = i(L-R), OmE3A = -(L'+R'), OmE3C = i(L'-R').
+ 16 "elementary two-sided" operators: g^a F_aj, F_aj g^a (x 1,Om: 4);  P g_j g^{ab} F_ab (2);  P g_j F_ab Q g^{ab} (4);
+     Q g^{ab} F_ab P g_j (4);  F_ab g^{ab} g_j P (2).  20 raw operators = brackets C(X,Y)=XY-YX, A(X,Y)=i(XY+YX) as in phase632
+     (reconstructed up to Hodge signs/normalisation from its STUDY.md; only SPANS are compared).
+ Spinor-valued forms: an operator U F W acts on a spinor-valued two-form chi only if W = 1 (a column has no right action).
+
+READINGS TO BE TESTED
+ Somatic complex (2013), three readings of the spaces/maps (slide diagrams were not downloaded; reconstructed from narration):
+  C-A "plain two-step":   Om^0(S) --d_A--> Om^1(S) --shiab_S o d_A--> Om^{d-1}(S).
+  C-B "identity leg" (OX:537, OX:564, draft 10.3/10.7-10.9):
+        delta1 psi = (d_A psi, c' psi) in Om^1(S)+Om^0(S);
+        delta2(zeta,nu) = shiab_S(d_A zeta) + k1 *zeta + s F_A ^ shiab_0(nu) + k2 * d_B nu,   s = +-1 (author: signs not kept straight).
+  C-C "rolled" (2025; draft 11.6):  Om^0 --d_A--> Om^1 --shiab_S o d_A--> Om^{13} --d_A--> Om^{14}.
+ Spinor action of a span member: (S1) keep the left-multiplication part only; (S2) the spinor Shiab is an independent
+  equivariant map Lam^2(x)S -> Lam^1(x)S.
+ "Exactly the Einstein equation": (N1) operator identity delta2 delta1 psi = O_ad(F) . psi for ALL matrix-valued F;
+  (N2) the same only on Riemann-type F (displacement zero); (N3) with identity leg and Leibniz sign s.
+ Derivation: (D1) Lie-Leibniz  O([F,phi]) = [O(F),phi] + [F,O0(phi)];  (D2) module-Leibniz with sign s:
+  O_S(F psi) = O(F) psi - s F O0(psi)  with O0 the same member on zero-forms (tied) or independent (untied).
+ Fermion equations: OX:576 as  d^a zeta_a + c nu = 0;  OX:579 at F = 0 = T as  g_j^{ab} p_a zeta_b + k1 zeta_j + k2 p_j nu = 0
+  ("*nu" on the right read as "* d nu", the author says the derivative was not written; alternative reading "*nu" literal is
+  degree-inconsistent (Om^d vs Om^{d-1}) and is recorded as such, not computed).
+
+PREDICTIONS (P) with pass/fail criteria
+ P1  rank of the 20 raw operators = 16 = number of elementary two-sided operators, and the complex span of the 20 equals the
+     span of the 16.  FAIL if rank != 16 or spans differ.
+ P2  gauge-perpendicular subspace (p^j O(p^alpha)_j = 0 for all p, alpha) of the 16-span is 4-dimensional = span{L,R,L',R'}.
+ P3  left-multiplication-only subspace of the complexified 16-span: dimension 4 (g^aF_aj, g_j g^{ab}F_ab and Om partners);
+     intersected with gauge-perp: 2 (L, L').  Intersection with the REAL span (operators preserving the anti-involution
+     X -> X^dagger-type with g_a -> -g_a): 0.   =>  under (N1)+(S1) NO member of the program's real span qualifies.
+ P4  second-order part of delta2 delta1 vanishes for EVERY algebraic Shiab (p^p = 0): selects nothing.
+     Rolled third composition d_A o shiab_S o d_A: symbol vanishes iff member is a multiple (a + b Om) of g_j^{ab}
+     within the 4-dim equivariant spinor family {P1 g^a chi_aj + P2 g_j g^{ab} chi_ab}: solution dimension 2 (over C[Om]-coefficients: 1).
+ P5  Hom_Spin(Lam^2(x)S, Lam^1(x)S) for Dirac S has dimension 4, all chirality-FLIPPING (checked exactly in n = 4, 6; n = 14 inferred).
+ P6  symbol sequence of C-C with shiab_S = g_j^{ab} at non-null p: ranks 128, 1664, 128 (exact sequence). At null p: ranks drop (no number predicted).
+ P7  On Riemann-type curvature F_ab = (1/4) R_abcd g^c g^d:  L(F) = R(F) = c0 (Ric - R g/2)_j^k g_k with c0 != 0 (I expect |c0| = 1/2),
+     E3C(F) = OmE3C(F) = 0.  On pure-Weyl R all 16 elementary operators vanish.
+ P8  (N3)/(D2): with tied O0, solution space is 2-dimensional for each sign: s = -1 (true Leibniz) gives the COMMUTATOR type
+     span{L-R, L'-R'} = span{E3C, OmE3C};  s = +1 gives span{L+R, L'+R'} = (alpha + beta Om) E3A.  With untied O0: all 4.
+     (D1) Lie-Leibniz: exactly the commutator type (dimension 2).
+     => "derivation" (literal) and "contains Einstein's tensor at zero displacement" are INCOMPATIBLE inside the gauge-perp family;
+     the Einstein desideratum plus (N3) with s = +1 leaves the 2-dim family (alpha + beta Om)E3A (the formally self-adjoint family
+     of phase668), not a unique member; beta/alpha fixed only by a further reading (OX:470 "I'm not going to deal with them").
+     FAIL of P8 if computed solution spaces differ.
+ P9  Chirality: every member acts on spinor-valued two-forms by a chirality-flipping map; with (nu in S+, zeta in Om^1(S-)) eq. 9.18
+     read literally closes on a 960-dimensional half {zeta-, nu+}; the Oxford zeroth-order terms (*zeta, identity leg, F shiab nu)
+     land in the opposite chirality (they are cross terms); eq. 9.16's printed labels are not consistent under any of the
+     pairing conventions unless the nu (and nubar) labels are swapped.
+ P10 Frozen symbol with identity leg, F = 0 = T, M(p) = [[g_j^{ab}p_a + k1 delta_j^b, k2 p_j],[p^b, c]] on 1920 components, s := p.p:
+        det M = (nonzero rational constant) * k1^128 * (k2 s - k1 c)^128 * (s - k1^2)^768 * (144 s - k1^2)^64   (signs inside factors
+        up to my Clifford convention; hand derivation). With the complex's first-order cancellation k2 = -k1/c' the first shell is
+        s = -c c' (independent of k1).  At k1 = 0: det = const * (k2 s)^128 * s^(832)-type pure power of s (no shell);
+        i.e. the lower-right identity term ALONE gives no shell; a shell needs k1 != 0 (the "*zeta" term).
+     FAIL if the factorisation differs (then report the computed one).
+ P11 Overall: no unique member is forced by the nilpotency principle alone; I expect "family of dimension 2" as the best case.

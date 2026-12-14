@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- memory discipline: the managed heap may not exceed 7 GiB; the collector is asked to favour a small footprint -->
+    <RuntimeHostConfigurationOption Include="System.GC.HeapHardLimit" Value="7516192768" />
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="6" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="exploration_scripts/**" />
+    <!-- read-only helpers of earlier studies (linked, not copied) -->
+    <!-- phase632: the coefficient tables of the 20 raw operators of the printed shape (Geo, Ops) and its integer rank routine (Lin) -->
+    <Compile Include="../phase632_shiab_full_two_form_domain_uniqueness_audit_001/Core.cs" Link="Linked/P632_Core.cs" />
+    <!-- phase665: exact rationals (Q) and the rational echelon form -->
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Exact.cs" Link="Linked/P665_Exact.cs" />
+    <!-- phase666: the check recorder -->
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Report.cs" Link="Linked/P666_Report.cs" />
+  </ItemGroup>
+</Project>
