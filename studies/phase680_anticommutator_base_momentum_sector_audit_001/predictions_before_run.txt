@@ -1,0 +1,102 @@
+PHASE680 - PREDICTIONS AND FIXED READINGS, WRITTEN BEFORE ANY SOURCE FILE OF THIS PHASE EXISTED
+=================================================================================================
+Written 2026-12-14, before any C# or Python of this phase was written or run. Nothing has been computed.
+OUR analysis; pure mathematics of one fixed homogeneous background; no measured value, no unit, nothing here
+is compared with observation, nothing is a prediction about nature. "Prediction" below means: my expectation
+of what the exact computation will return.
+
+0. WHAT I HAVE AND HAVE NOT READ (honest)
+   Read in full: the study texts of phases 679, 672, 667; the file
+   phase667/predictions_before_run_x668.txt (criteria K1-K5 and readings I1-I5, C1-C3);
+   the code of phase672 Stab.cs, Vop.cs, GeoData.cs, Program.cs and the head of Mechanism.cs;
+   phase679 Tables.cs, PartsAB.cs, Frozen.cs, PartsCD.cs, PartC.cs, Curves.cs, Program.cs, head of Pencil.cs;
+   phase667 Inv.cs, Geo.cs, Cert.cs.
+   Only skimmed (result summaries and definitions, a few dozen lines each): the study texts of phases 670,
+   675, 676. NOT read: phase674's text (I take "the method of phases 667/674" for the unitary shift to be the
+   one coded in phase667 Inv.cs and phase672 Stab.cs: solve (C + C_K) - (C + C_K)^t = al_nu A_nu + al_I A_I
+   from two entries, verify on all entries); phase671's text and Cert.cs beyond its signatures; phase677, 678.
+   I know the results of phase679 and phase672, so the items below are informed, not blind.
+
+1. SETTING (fixed)
+   Y = Aff(4)/O(1,3), tautological metric, fibre parameter 1/2, signature (7,7), L = n_E = 1, B = Levi-Civita
+   spin connection, Clifford relation {G_a,G_b} = 2 g_ab (sign +1). Family O_r = (1 + r Omega^) E3A.
+   Action-first theory of phase679: G(T) = c + D T + (1/3) N(T) + kappa T, N = pairing-gradient of
+   <T, O_r(T^T)>. Fluctuation operator at a critical point T*, on all fields:
+       L t = O_r(d_B t) + (1/3) dN(T*) t + kappa t,
+   with, on the full space (to be derived and VALIDATED against phase679's tables on the 216 invariants),
+       (dN(T) t)_j = -2 sum_{a != b, both != j} g^a g^b ( Gam T_a t_b - Gam t_b T_a + T_a t_b Gam - t_b T_a Gam
+                                                         + T_a Gam t_b - t_b Gam T_a ),  Gam = (1 + r Omega^) G_j G_a G_b.
+   Pairing <s,t> = sum_j g^jj (-scal(s_j t_j)).
+   Backgrounds (fixed now): r = 0: X(100), X(20) on the perturbative branch, M(100) = the first stored
+   non-perturbative zero of phase679's input at kappa = 100 (if cheap); r = 2: X(400). r = 1/2 only if time.
+
+2. REDUCTION (fixed now, as phase667/672)
+   Modes e^{ik.b} |det A|^sig Psi(kA); ray gauge p = omega theta^3; side S: eta = (+,-,-,-), axis 3 of norm -1
+   (xi < 0, stabiliser so(1,2)); side T: eta = (-,-,-,+), axis 3 of norm +1 (xi > 0, stabiliser so(3)).
+       [ s A_nu + sig A_I + i omega B + C + C_K + (1/3) dN(T*) + kappa ] Psi = 0 on V^stab (3904).
+   Unitary shift: al_nu, al_I from (C + C_K) - (C + C_K)^t = al_nu A_nu + al_I A_I, all entries; s~ = s + al_nu/2,
+   sig~ = sig + al_I/2. K0 := C_s + G (kappa + (1/3) dN(T*)) (the mass form), C_s the symmetrised C + C_K.
+   The critical point T* is transported to the side-T frame by the linear isometry induced by exchanging the
+   base axes 0 and 3 (a group automorphism), to be verified by invariance under the six isotropy generators
+   of that frame and by equality of all forms on the 216 invariants with side S.
+
+3. CRITERIA: K1-K5 with their curved-background readings I1-I5 and the definitions C1-C3 exactly as recorded
+   in phase667/predictions_before_run_x668.txt, section 2. Adopted unchanged. FURTHER READINGS FIXED NOW:
+   R1  "definite mass form" = exact inertia of K0 on a closed sector has one sign only, at the TRUE critical
+       point (centre value plus an exact perturbation bound). Only then do I2-I5 follow by phase667's argument
+       (D8 there). If K0 is indefinite on a sector, that sector is recorded as NOT passing by this route; I do
+       not then claim that I3/I4 fail unless exponents are actually computed.
+   R2  "Krein-type index of the dynamical part" of a sector := inertia(K0) - inertia(K0 compressed to ker A_nu)
+       (phase679's definition with A_nu in place of A_I), reported only where both inertias are certified.
+       Mixed index = I4 cannot hold with all exponents oscillatory (a definite flux sign on all of them would
+       need a one-signed dynamical part). This is the reading; it is weaker than computing the exponents.
+   R3  finite singular point (C1): real xi0 not 0 where the coefficient of the highest power of s in
+       det P(s, omega) vanishes. If the compressions of B, A_I and C_s to ker A_nu vanish and the compression
+       of G (kappa + dN/3) is non-singular, that coefficient is a non-zero constant: C1 fails, index one.
+       If the compression of the algebraic part is singular, the index is higher and the question is reopened
+       (to be reported as such, not decided by fiat).
+   R4  a sector is "closed" if no form couples it to its complement. Sectors are reported as found, not as
+       assumed.
+   R5  invariance: a singular point of the system (C1) is invariant under changes of the independent variable
+       and under invertible changes of the dependent variables that are regular there; a turning value in the
+       sense of phase675 is not. If a finite singular point is found, this is to be proved for it, not asserted.
+
+4. PREDICTIONS
+   Q1 [closure, 90%] V^stab = 3904 per side, sectors (k,0), (k,1), (p,0), (p,1) of dimensions 944, 1036, 1008,
+      916 stay closed at T*: T* lies in the -1 eigenspace of Clifford conjugation (degrees 1,2 mod 4) and
+      dN(T) t is built from products with one factor T, one factor t and one degree-three factor; applying
+      the conjugation gives the same expression, so the k/p part of t is preserved. T* is invariant under the
+      full O(1,3) (the source is), so the spatial class and the index-3 parity rule survive.
+      WHAT IS LOST [85%]: the grading by Clifford parity. T* has components of even degree (2, 6, 10, 14),
+      so the algebraic part maps even to even+odd; K0 is no longer block-off-diagonal/diagonal in parity.
+   Q2 [N] r = 0: the leading matrix does not depend on T: N = 498 + 580 + 566 + 492 = 2136 (phase672), both
+      sides. r = 2: same N (60%; (1 + r Omega^) is invertible for r^2 != 1, but the symbol is not that factor
+      times the r = 0 symbol on odd arguments).
+   Q3 [no finite singular point, 85% for r = 0, 65% for r = 2] the compressions of B, A_I, C_s to ker A_nu
+      vanish (for r = 0 this is phase672's statement, independent of T); the compression of the algebraic
+      Hessian is non-singular at the perturbative points (it is kappa G_zz + O(1/kappa)). Index one. C1 fails.
+      At M(100): not predicted.
+   Q4 [shift, 90%] al_nu = 4, al_I = -2 as in phase672 (the identity does not involve T; G dN is symmetric).
+   Q5 [signs, 85%] the pairing is indefinite on every sector on both sides (phase672: e.g. (488,456)); K0 is
+      indefinite on every sector, side and background. At kappa = 100 and 400 inertia(K0) = inertia(G) (70%).
+      No sector passes R1. r = 2 does not differ from r = 0 in this respect (75%) - the difference seen in
+      phase679 (sign of the exponents' squares) lives in the exponents, not in the inertia of K0.
+   Q6 [k drops out] by the formulation: the coefficients depend on A only through p = kA. Not a computation.
+   Q7 [216] restricted to the invariants of the whole isotropy algebra my full-space forms reproduce phase679:
+      A_nu = A_I / 4 as forms there, C_K = 0, 120 exponents in blocks 45, 49, 59, 63 (90%).
+   Q8 [T = 0 control] with the algebraic part replaced by kappa alone and r = 0 my reduction returns phase672's
+      S4/S5 (it uses the same linked tables, so this tests my assembly, not the tables).
+   Q9 [dynamical index, 70%] mixed in every sector at every background (as in the dilation sector).
+   Q10 [Clifford sign -1] not planned; if cheap, sides exchange roles as in phase672.
+   Q11 [overall] the base-momentum sector REPEATS phases 667/670/672: no finite singular point, no definite
+      sector, continuum in xi with regular singular point at 0 and irregular at infinity. What could be new:
+      the loss of the parity grading, and (not predicted) a singular compression at the non-perturbative point.
+
+5. LEAST SURE
+   - cost: the form of dN(T*) on 3904 vectors with a T* of many monomials may be too slow within the limits;
+     if so the scope will be cut (fewer backgrounds, one side) and that is to be reported as a reduction.
+   - whether inertia certificates survive the perturbation bound at the true point (planned: a rounded centre
+     T~ with about 36 fractional bits, an entrywise bound E of |K0(T*) - K0(T~)|, and certificates for
+     K0(T~) - W and K0(T~) + W with W = diag(row sums of E): equal inertias give the inertia at T*).
+   - the transport to side T.
+   - r = 2 leading matrix.
