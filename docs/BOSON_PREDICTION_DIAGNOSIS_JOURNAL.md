@@ -30908,3 +30908,17 @@ Standing by operator on the literal background in the adopted signature:
 chirally projected, no dynamics; commutator type, excluded by the author's
 Einstein requirement and of mixed sign anyway; anticommutator family,
 dynamics of mixed sign. No prediction.
+
+### Anticommutator base momentum: Phase680 (2026-12-14)
+
+The remaining computation whose outcome earlier results did not fix. About
+true critical points of the action for the anticommutator-type family, with
+base momentum, on both sides of the cone and for three proportions: the
+exponent counts and shifts are those of the zero-displacement control, there
+is no finite singular point, the base momentum drops out, and the mass form
+is indefinite in every sector. No sector passes the pre-fixed criteria. One
+study, with controls, and no second derivation.
+
+With this, each operator of the family that the author's requirements allow
+has been examined on the literal background in the homogeneous sector, the
+frozen approximation and the base-momentum sector. No prediction.

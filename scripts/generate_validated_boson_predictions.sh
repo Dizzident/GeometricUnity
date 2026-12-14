@@ -599,6 +599,8 @@ dotnet run --no-build -c Release --project studies/phase677_lecture_desiderata_o
 dotnet run --no-build -c Release --project studies/phase678_round_base_total_space_and_displacement_audit_001/Phase678RoundBaseTotalSpaceAndDisplacementAudit.csproj
 # Phase679 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase679_anticommutator_action_critical_point_audit_001/Phase679AnticommutatorActionCriticalPointAudit.csproj
+# Phase680 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase680_anticommutator_base_momentum_sector_audit_001/Phase680AnticommutatorBaseMomentumSectorAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

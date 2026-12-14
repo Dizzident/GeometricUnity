@@ -86,7 +86,13 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 680. Phase679 done 2026-12-14: for the
+NEXT FREE PHASE NUMBER: 681. Phase680 done 2026-12-14: the base-momentum
+sector about true critical points for the anticommutator-type family repeats
+the earlier cases: no finite singular point, the base momentum drops out, no
+definite sector, index mixed in all forty sector-backgrounds, for the
+proportions 0, 1/2 and 2. Not independently verified. See the journal entry
+"Anticommutator base momentum: Phase680".
+Phase679 done 2026-12-14: for the
 anticommutator-type operator family (the one the author's stated requirements
 are consistent with) critical points of the action exist on the literal
 background for every value of the constant (certified), differing from the
