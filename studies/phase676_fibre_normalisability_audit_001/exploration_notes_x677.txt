@@ -1,0 +1,97 @@
+[Copy of the exploration notes x677 kept in the phase676 study folder. Two marked replacements were made for the word rules of the repository: one title removed, one word replaced. Nothing else was changed.]
+x677 notes (2026-12-14). Pure mathematics on Y=Aff(4)/O(1,3); no measured value; nothing is a prediction.
+Files: predictions_before_run.txt (written first), c1_checks.py/.out, c2_chain.py/.out, lit/*.txt (pdftotext of two sources).
+Conventions: gamma=g^-1, k=e4^*, xi=gamma(k,k)=gamma_44, metric L[tr(g^-1dg)^2 - lam (tr g^-1dg)^2] + h g(db,db), mu'=lam/(1-4lam).
+
+A. FORMULATION [proved, Mackey]
+ A1 L^2(Y)=Ind_{O(1,3)}^{Aff(4)} 1. Fourier in b; GL(4) has orbits {0} (null) and k!=0 on R^4*. Stabiliser of k: P=Aff(3).
+    P-orbits on F = O(1,3)-orbits on covectors: xi>0, xi<0 (open, 9-dim), xi=0 (null). ONLY invariant: xi. det g is not P-invariant.
+    Orbits: P/O(3) and P/O(1,2) = Aff(3)/O(3), Aff(3)/O(1,2): same structure one dimension down. Recursion ends at Aff(1)/O(1).
+    Result: L^2(Y) = (infinite multiple of) the single generic irreducible pi_4 = Ind(chi (x) pi_3). No label, continuous or discrete.
+    Same for Ind tau, tau unitary. Multiplicity space M ~ L^2 in the four chain variables (xi,xi',xi'',xi''') ; spectral content is the
+    action of invariant differential operators on M. Literature (abstract read): Milad-Taylor arXiv 2112.10839: regular rep of Aff(n)
+    is a multiple of one square-integrable irreducible, all n.
+ A2 Coordinates gamma = n d n^T: ds^2 = sum(dd_i/d_i)^2 - lam(sum dd_i/d_i)^2 + 2 sum_{i<j}(d_j/d_i) theta_ij^2 [exact, c1].
+    det (log d, n coords) = 64(1-4lam) prod d_j/d_i [exact]; signature (6,4) at lam=1/2 in every chamber [exact].
+    Y: same with index 5, t5=0, coefficient h instead of 2 (i.e. N_5, the R^4 directions are the roots e_i-e_5).
+ A3 Chain operator [proved by recursion + exact checks; direct symbolic check on Y_2]: on (N,psi)-type pieces, t_i=log|d_i|,
+       T = G^{ab} d_a d_b + rho.G.d  - (1/2) sum_{i=1..3} s_i s_{i+1} kappa_i^2 e^{t_i-t_{i+1}} - (1/h) s_4 k^2 e^{t_4},
+    G^{-1}=1+mu' 11^T, rho_Y=(-2,-1,0,1); after half-density shift constant c0=(3-10lam)/(2(1-4lam)) (=1 at 1/2; 5/2 at 1/5).
+    Exponent Gram: tridiagonal diag (2,2,2,(1-3lam)/(1-4lam)), off-diagonal -1, det 1/(1-4lam): A_4 Dynkin shape, last root short
+    (norm 1/2 at lam=1/2, =2 exactly at lam=1/5). t-space kinetic form indefinite (3,1) at lam=1/2.
+    Signs eps_i=s_i s_{i+1} (s_5=+1): Lorentzian fibre => every chamber has at least one eps=-1 (table in c1 out).
+    eps=-1 at t_i-t_{i+1}->+inf for i<=3 is a chamber wall (interior of F); eps_4=-1 (xi<0) at t_4->+inf is a true infinity.
+    CAVEAT: chambers are glued across walls; T chamber-by-chamber is not the whole operator.
+ A4 lam=1/5,h=2L [exact c1 C2 + hand]: Gamma=[[gamma+bb^T,b],[b^T,1]] embeds Y as the open Aff(4)-orbit {Gamma(e5,e5)>0} of
+    X5=SL(5,R)/SO(2,3) (or SO(4,1) with the other sign convention); box_Y = Casimir restricted. General lam:
+    box_{Y,lam} = Casimir|_Y - c Z^2, c=(1-5lam)/(1-4lam) (3/2 at lam=1/2), Z = fibre dilation (the R_{>0} right action commuting with Aff(4)).
+    h is removable by b->cb. So Y is a "Poincare-patch" of a symmetric space at lam=1/5; at lam=1/2 it is not one.
+ A5 Meaning of a discrete level: Aff(4) is transitive on k!=0 => the fixed-k operators are all unitarily equivalent; a level would be
+    an eigenvalue E of box_Y (14-dim, units 1/L), or an allowed value of a constant in the equation; never a value of k^2.
+
+B. SCALAR
+ B1 [proved] modes |det g|^(sig/2)F(xi) are invariant under P1=SL^{+-}(3)|xR^3: constant on 8-dim non-compact orbits of infinite
+    invariant volume => never in L^2(F); they sit over kappa=0, a null set of A1. They carry no L^2 information either way.
+ B2 [exact, c1 C6] reduced measure on (tau=log|xi|, log|det g|): xi^2 |det g| dtau dlog|det g| (fibre part xi^2|det g|^(1/2), times
+    |det g|^(1/2) from d^4b). Re-derives phase675's symbol and shift (2,1) independently. Completed square at general lam.
+ B3 [exact] at lam=1/2, sig~=i tau', E:=eigenvalue of box: (z d_z)^2 G = (nu^2 +- z^2) G, z=sqrt(8|xi|), nu^2=8E+4-12tau'^2.
+    xi>0: I_nu,K_nu: no solution square-integrable in dz/z. xi<0: J_nu,Y_nu: ALL solutions square-integrable at z->inf (limit-circle
+    end); J_nu square-integrable at 0 iff nu^2>0. int_0^inf J_nu^2 dz/z = 1/(2nu) [exact, sympy]. One-sided (xi<0) solutions are
+    distributional solutions across the cone (homogeneous distribution, exponent nu/2-1>-1).
+    => in the reduced sector with reduced measure: normalisable solutions of (box-E)phi=0 exist for EVERY real E>-1/2 (E=0 included,
+    needs |tau'|<1/sqrt3), infinite-dimensional each. For lam<1/4: every real E. Threshold -(3lam-1)/(4lam-1) = phase675's frame zero.
+    A continuum, not a discrete set: the reduced operator is not essentially self-adjoint.
+ B4 Toy, exact by hand: half-plane with ds^2=(dy^2-dx^2)/y^2 (Aff(1), one sign flipped): y^2(d_y^2+k^2)phi=E phi, phi=sqrt(y)J_nu(|k|y),
+    nu^2=E+1/4; packets int g(k)e^{ikx}phi have norm^2 = int|g|^2/(2nu): L^2 solutions for every E>-1/4. Same mechanism (horizon at
+    finite distance), where the complete space would have a discrete list.
+ B5 THEOREM A [proved here, modulo van den Ban 1987 Prop 1.4 read only as a search summary]: at lam=1/5 box_Y on C_c^inf(Y) is NOT
+    essentially self-adjoint. Proof: if it were, L^2(Y) would reduce the self-adjoint Casimir C of X5; so would L^2(gY), g in SL(5).
+    Resolvent kernel then supported on pairs (x,y) with {Gamma_x>0} subset {Gamma_y>=0} and conversely; S-lemma gives
+    Gamma_y - a Gamma_x >= 0 and Gamma_x - a' Gamma_y >= 0, indefiniteness forces Gamma_y=Gamma_x. Kernel on the diagonal =>
+    resolvent is an invariant differential operator D with (C-z)D=1: impossible by orders. Deficiency spaces are Aff(4)-invariant,
+    hence infinite-dimensional. (For a positive-definite fibre the argument fails, as it should: Y is then all of X.)
+    By Krein's dichotomy [recalled]: each real E is either an L^2 eigenvalue of the maximal operator with infinite multiplicity or
+    lies in the spectrum of every self-adjoint extension. NOT proved at lam=1/2 (no embedding); inferred there from A3 (same
+    attractive end xi->-inf, asymptotically decoupled since e^{t3-t4}->0) and B3.
+ B6 [proved for the free region, domain technicalities not written out] at lam=1/2 the t-kinetic form is indefinite, so Weyl
+    sequences in the region where all four exponentials are small give every real E: no gap, no threshold, for any closed realisation.
+ B7 virial: [T, v.d] = sum eps_i alpha_i(v) c_i e^{alpha_i}; v with alpha_i(v)=eps_i gives a positive commutator in each chamber, which
+    formally excludes L^2 eigenfunctions - but boundary terms at chamber walls and at the limit-circle end do not vanish (the toy B4
+    violates the formal identity). Recorded as a FAILED proof route.
+
+C. LITERATURE (what was read)
+ C1 Kobayashi, [title removed in this copy] arXiv 2204.08854, full text read (lit/kobayashi_conjectures.txt):
+    eq.(2) Disc(G/H) nonempty <=> rank G/H = rank K/(H cap K), "proved by Flensted-Jensen for <= and Matsuki-Oshima for =>";
+    Def 3.2 (discrete series = irreducible closed subrepresentation of L^2(X)); Example 3.3: X(p,q)=O(p+1,q)/O(p,q) has point
+    spectrum of the Laplacian for all p>=1 (so discrete series of G/H exist for G without discrete series, e.g. p+1,q both odd
+    [the parity remark is mine]); "very little is known" on Disc=empty for non-symmetric spaces; Problem 4.5(1) (Z acts properly
+    iff rank_R G > rank_R H); "cocompact discontinuous groups for G/H are much smaller than cocompact lattices of G".
+ C2 van den Ban, slides RTNC 2021 part 2 (text read): Plancherel identity ||f||^2 = sum_P int_{i a_P^*} ||F_P f(nu)||^2 d lambda_P(nu)
+    for tau-spherical functions, tau a K-type, chi a unitary character of H; A_{2,P} finite-dimensional. The bundle there is over
+    K-types and H-characters, NOT finite-dimensional representations of non-compact H.
+ C3 van den Ban 1987 (Ark. Mat. 25) Prop 1.4 essential self-adjointness of formally self-adjoint invariant operators on C_c^inf(G/H):
+    search-engine summary only; the PDF is a scan, statement NOT read.
+ C4 Milad-Taylor arXiv 2112.10839: abstract read.
+ C5 Bundle-valued search: only unitary/line-bundle and Riemannian vector-bundle results surfaced (summaries only). Nothing found for
+    non-unitary finite-dimensional tau of non-compact H. No governing statement found.
+ Rank numbers 3 vs 1 for SL(4,R)/SO(1,3): taken from phase657 (computed there, verified there); not recomputed.
+ Consequence for scalars on F alone: no joint L^2 eigenfunction; for the single Casimir: each Plancherel piece carries a continuous
+    parameter of dimension >= 2 on which the eigenvalue is a non-constant quadratic => no point spectrum [inferred from C2's form].
+    This says NOTHING directly about the fixed-k operator box_F - xi/h + const, which is not GL(4)-invariant.
+
+D. BUNDLES: finite-dim unitary reps of O(1,3) are characters trivial on the identity component => scalar theory on G/H_e.
+   Vector/spinor tau: Ind is not unitary; an L^2 norm needs a reduction O(1,3)->O(3) at every point of Y (a field of unit time-like
+   directions: 3 functions on Y); no invariant choice; norms from different choices are not comparable (boost factor unbounded);
+   the operator is symmetric for the invariant indefinite form, not for the chosen norm. Status: ill-posed before the choice; after
+   a choice, same principal part and same horizon end => expected not discrete, but OPEN.
+
+E. LATTICE: GL(4,Z) acts ergodically on the Lorentzian fibre (Moore; recalled) - no quotient space. Proper quotients need much
+   smaller groups (C1); compact ones for SL(4,R)/SO(1,3): unresolved here. For a positive-definite fibre: finite-volume
+   GL(4,Z)\GL(4,R)/O(4): cusp-form Laplace eigenvalues (no closed form known; recalled) plus continuous spectrum; 14-dim spectral
+   values in units of L, not four-dimensional [word replaced in this copy: base-space quantities]. Structure absent from the draft.
+
+FAILURES / REDEFINITIONS: (1) first derivation forgot the |det g|^(1/2) of d^4b; caught by disagreement with phase675's shift (2,1),
+ fixed before any script. (2) virial proof route fails (B7). (3) two WebFetch calls returned raw PDF; read via pdftotext. (4) van den
+ Ban 1987 unreadable (scan). (5) "settle the scalar case completely" NOT achieved at lam=1/2 on the full fibre. (6) the question
+ was redefined from "discrete or continuous" to "is the operator essentially self-adjoint at all". (7) float quadrature of the
+ Bessel integral agrees only to 4 digits (cross-check only; exact value by sympy).

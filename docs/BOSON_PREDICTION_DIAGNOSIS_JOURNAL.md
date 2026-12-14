@@ -30824,3 +30824,26 @@ values, is frame-dependent. The only invariant locus is the cone. The draft
 supplies no boundary condition along the fibre, no rule for the second
 exponent and no closed sectors, and without them no mass-type number can be
 defined. No prediction.
+
+### Normalisability: Phase676 (2026-12-14)
+
+The user asked what alternatives remain. They were assessed against the two
+things Phase675 showed are missing: something to stop the affine symmetry
+removing the base momentum, and a rule for the behaviour of fields along the
+fibre.
+
+Square-integrability along the fibre, the one rule that adds no structure,
+was computed. For the scalar field the far end of the fibre is of
+limit-circle type on one side of the cone, so the condition does not define
+the problem; it admits a continuum. Adding a boundary condition brings a
+free phase, and every level and ratio moves with it. Any level is a
+total-space eigenvalue, never a value of squared base momentum.
+
+The others, recorded as assessments and not as computations: a curved base
+makes the mass a label but leaves the same fibre problem; the other candidate
+signature is closed by the same symmetry argument; a lattice quotient is not
+well defined on the Lorentzian fibre as posed and would not give closed-form
+numbers; varying the metric gives known physics in a modified setting
+(Phase655); quantum effects are out of reach. What is left that could change
+the picture is input from outside: an operator, a rule for the fibre, or the
+equations the author mentions and has not released. No prediction.
