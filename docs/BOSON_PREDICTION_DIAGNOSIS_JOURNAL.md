@@ -30885,3 +30885,26 @@ to the anticommutator-type family, and the fermionic equation to the 9.18
 form. For that operator the solutions of the displacement equation exist
 (Phase671) and their fluctuations have not been analysed. That is the
 computation to do next. No prediction.
+
+### Anticommutator family: Phase679 (2026-12-14)
+
+The operator family that the author's lecture requirements are consistent
+with had solutions (Phase671) and unanalysed fluctuations. Because the
+printed equation is not the gradient of the action for this operator, the
+study treats the action's own critical points. They exist for every value of
+the constant, in many branches, with only the Lorentz stabiliser, and agree
+with the printed equation's solutions through third order in the inverse
+constant. Unlike the chirally projected members, content does propagate; in
+the exactly reducible sector there are 120 exponents. The index is mixed in
+every block at every critical point, so no sector passes the pre-fixed
+criteria, and neither existence nor the criteria fix the one free proportion
+in the family.
+
+Two points of method, both corrections to the main session's brief: the
+affine group is not unimodular, so the Hessian on invariant configurations
+is symmetric only at a shifted weight, and symmetric criticality fails.
+
+Standing by operator on the literal background in the adopted signature:
+chirally projected, no dynamics; commutator type, excluded by the author's
+Einstein requirement and of mixed sign anyway; anticommutator family,
+dynamics of mixed sign. No prediction.

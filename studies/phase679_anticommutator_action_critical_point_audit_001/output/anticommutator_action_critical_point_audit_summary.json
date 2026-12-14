@@ -1,0 +1,2304 @@
+{
+  "phaseId": "phase679-anticommutator-action-critical-point-audit",
+  "terminalStatus": "anticommutator-action-critical-point-audit-complete-critical-points-exist-for-every-constant-differ-from-printed-equation-no-sector-passes-prefixed-criteria",
+  "checksPassed": 34,
+  "checksTotal": 34,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A0-tables-of-the-three-members-reproduce-the-reference-operator",
+      "passed": true,
+      "detail": "fibre parameter 1/2, Gram (1,-1,-1,-1,-2,-2,-2,2,2,2,2,6,3,-1), signature (7,7); 216 invariants (phase671\u0027s linked construction), my basis coincides vector by vector with the exploration\u0027s recorded pivots: 216 of 216 (so its zeros can serve as Newton starting guesses). Members O_r = (1 \u002B r Omega^) E3A, Omega^2 = 2304, Omega^ = Omega/48, r = 0,1/2,2: the tables c, D, Q are assembled from two linked bilinear tables (E3A type, and the type with the opposite sign on the right for arguments of odd Clifford parity) and the matrix of left multiplication by Omega^ on the invariants (all images verified in the span: True); full 14 x Cl comparison of c \u002B D T \u002B Q(T,T) with O_r(F_(B\u002BT)) of the dictionary reference algebra (Wang curvature) at 3 random 3-term rational T per member: True,True,True,True,True,True,True,True,True; A_I T = O_r(tr ^ T), tr = 1 theta^I, against the reference at one random T per member: True"
+    },
+    {
+      "checkId": "A1-N-is-the-pairing-gradient-of-the-cubic-and-equals-2-Q-plus-2-mid",
+      "passed": true,
+      "detail": "N := pairing-gradient of c3(T) = \u003CT, O(T^T)\u003E, built from the bilinear table and the exact Gram of the pairing (inverse taken block by block in the Clifford degree). Independent evaluation in the dictionary reference algebra: \u003CS, N(T)\u003E = directional derivative of the reference cubic, (c3(T\u002BS) - c3(T-S))/2 - c3(S), and c3(T) = \u003CT, Q(T,T)\u003E, at random rational (T, S) (4 pairs for r = 0, 2 each for r = 1/2 and 2): True,True,True,True,True,True,True,True; r = 0: N(T) = 2 Q(T,T) \u002B 2 mid(T) with mid_j = -sum_(a != b) g^a g^b T_a G_jab T_b (phase669\u0027s formula), mid computed in the reference algebra and verified to lie in the span of the invariants: True,True,True,True"
+    },
+    {
+      "checkId": "A2-G-minus-Upsilon-is-purely-quadratic-with-trivial-radical",
+      "passed": true,
+      "detail": "r = 0: Delta := G - Upsilon = (1/3) N - Q has no constant and no linear part (same source c and same D, see B1-B3) and 136751 quadratic coefficients (Q: 114246, N/3: 140223); non-zero in 216 of 216 components; radical {v: Delta(v,.) = 0} has dimension 216 - 216 (rank of the stacked symmetric matrices modulo 2147483629; a full rank modulo a prime is a full rank); coefficients on pairs of the three degree-one invariants: 0; Delta(c,c) = 0: True | r = 1/2: Delta := G - Upsilon = (1/3) N - Q has no constant and no linear part (same source c and same D, see B1-B3) and 273533 quadratic coefficients (Q: 228036, N/3: 280359); non-zero in 216 of 216 components; radical {v: Delta(v,.) = 0} has dimension 216 - 216 (rank of the stacked symmetric matrices modulo 2147483629; a full rank modulo a prime is a full rank); coefficients on pairs of the three degree-one invariants: 13; Delta(c,c) = 0: True | r = 2: Delta := G - Upsilon = (1/3) N - Q has no constant and no linear part (same source c and same D, see B1-B3) and 273533 quadratic coefficients (Q: 228036, N/3: 280359); non-zero in 216 of 216 components; radical {v: Delta(v,.) = 0} has dimension 216 - 216 (rank of the stacked symmetric matrices modulo 2147483629; a full rank modulo a prime is a full rank); coefficients on pairs of the three degree-one invariants: 13; Delta(c,c) = 0: True. At r = 0 the difference vanishes identically on the three degree-one invariants (so also on the source c and on the uniform one-form G_a e^a); for r != 0 it does not"
+    },
+    {
+      "checkId": "A3-grade-involution-for-Upsilon-G-and-the-reduced-gradient",
+      "passed": true,
+      "detail": "exact pattern statements on the tables: the constant part has odd Clifford degree, the linear part flips the degree parity, every quadratic coefficient has parity(a) \u002B parity(b) \u002B parity(k) odd: r = 0 Upsilon: True; r = 0 G: True; r = 0 G_red: True; r = 1/2 Upsilon: True; r = 1/2 G: True; r = 1/2 G_red: True; r = 2 Upsilon: True; r = 2 G: True; r = 2 G_red: True. With alpha = (-1)^degree: F_kappa(alpha T) = -alpha F_(-kappa)(T) for F = Upsilon, G, G_red and every T, kappa [proved on the tables]; the pairing preserves the degree (True), so I_(-kappa)(alpha T) = -I_kappa(T). Zeros at -kappa are the grade images of zeros at kappa"
+    },
+    {
+      "checkId": "A4-smallest-stable-subspace-59-for-G-versus-55-for-Upsilon",
+      "passed": true,
+      "detail": "r = 0, smallest linear subspace containing c and stable under the linear and bilinear parts (support closure, then exact echelon closure inside it; coordinate subspaces): Upsilon 55 (degrees 1:3 2:3 5:13 6:16 9:13 10:7; closed True); G 59 (degrees 1:3 2:3 5:13 6:16 9:13 10:7 13:3 14:1; closed True) = the whole class (k, P-even): True; G_red 59, the same coordinates as G: True; the 55 lie inside the 59; the 59 coordinates are also Upsilon-stable; equal to the exploration\u0027s index lists: True. Other members: r = 1/2: Upsilon 55, G 59, G_red 59; r = 2: Upsilon 55, G 59, G_red 59"
+    },
+    {
+      "checkId": "B1-first-order-part-is-not-P-symmetric-on-the-invariants-defect-is-the-trace-symbol",
+      "passed": true,
+      "detail": "tr ad_m(e_a) = (0,0,0,0,0,0,0,0,0,0,0,0,0,1): only the trace axis has a non-zero trace, tr ad_m(e_I) = 1 for the scaled axis (the group is not unimodular); trace covector tr = 1 theta^I; A_I := O_r(tr ^ .). r = 0: P A_I antisymmetric True (412 non-zero entries, rank of A_I 120); P D symmetric: False; P D - (P D)^t = -P A_I on all 216 x 216 entries: True; P (D \u002B A_I/2) symmetric: True | r = 1/2: P A_I antisymmetric True (824 non-zero entries, rank of A_I 120); P D symmetric: False; P D - (P D)^t = -P A_I on all 216 x 216 entries: True; P (D \u002B A_I/2) symmetric: True | r = 2: P A_I antisymmetric True (824 non-zero entries, rank of A_I 120); P D symmetric: False; P D - (P D)^t = -P A_I on all 216 x 216 entries: True; P (D \u002B A_I/2) symmetric: True. So the restriction D of the first-order operator to the invariants is NOT symmetric for the pairing; its antisymmetric defect is exactly the symbol along the trace axis"
+    },
+    {
+      "checkId": "B2-P-dN-is-symmetric-P-dQ-is-not",
+      "passed": true,
+      "detail": "P dN(T) is the Hessian of the cubic c3 and therefore symmetric for every T [proved]; verified on the tables at random dense rational T (2 points for r = 0, 1 each for r = 1/2, 2): True,True,True,True; P dQ(T) of the printed equation at the same points: asymmetric entry pairs 19816,19838,20320,20298. Consequence with B1 [proved for every T]: for the Hessian H = dG(T) = D \u002B (1/3) dN(T) \u002B kappa, P H - (P H)^t = -P A_I; on modes |det A|^sig x invariant, H(sig) = sig A_I \u002B H and P H(sig) = sig~ P A_I \u002B K0 with sig~ = sig - 1/2 and K0 = P (H \u002B A_I/2) symmetric: symmetric exactly at sig~ = 0, Hermitian on the axis sig~ = i mu"
+    },
+    {
+      "checkId": "B3-formal-adjoint-recomputed-from-the-Nomizu-map-D-star-equals-D",
+      "passed": true,
+      "detail": "The first-order operator on ALL fields (equivariant functions on the group) is D_full t = sum_a sigma(theta^a) ( e_a.t \u002B rho(Lambda(e_a)) t ), Lambda = Nomizu map. Exact ingredients, computed here directly from the Nomizu map and the reference algebra, on fields that are NOT invariant (3 random sparse pairs, r = 0 and 1/2): (N1) sum_a Lambda(e_a)^a_c = -tr ad_m(e_c) for all 14 axes, i.e. div V = sum_a e_a(V^a) - tr ad_m(V) for a vector field in the invariant frame: True; (N2) sum_a [rho(Lambda(e_a)), sigma(theta^a)] t = sigma(tr) t: True,True,True,True,True,True; (N3) \u003Cs, sigma(theta^a) t\u003E = -\u003Csigma(theta^a) s, t\u003E and \u003Cs, rho(Lambda(e_a)) t\u003E = -\u003Crho(Lambda(e_a)) s, t\u003E for all a: True,True,True,True,True,True (the first is also a two-line hand identity: the scalar part is cyclic and G_jab is antisymmetric in j, b); (N4) on invariants sum_a sigma(theta^a) rho(Lambda(e_a)) b = O(d_B b) = the table D (5 basis invariants, r = 0 and 1/2): True,True,True,True,True,True,True,True,True,True. Integrating by parts with (N1), (N3): (sum_a sigma^a e_a)* = sum_a sigma^a e_a - sigma(tr) and, with (N2), (sum_a sigma^a rho_a)* = sum_a rho_a sigma^a = sum_a sigma^a rho_a \u002B sigma(tr); the two trace-symbol terms cancel: D_full* = D_full, the operator is formally self-adjoint on all fields, and the Euler-Lagrange expression of the action at an invariant T has linear part D (not the P-symmetric part of D). FINDING: this confirms the exploration\u0027s item A1, which rested on a hand identity plus the matrix identity B1; here the divergence constant and the commutator sum are computed from the Nomizu map itself. Sampled on non-invariant fields plus a hand argument, not an identity checked on a basis of the full space"
+    },
+    {
+      "checkId": "B4-symmetric-criticality-fails-reduced-gradient-is-not-the-field-equation",
+      "passed": true,
+      "detail": "r = 0: dI_T(S) = \u003CS, G_red(T)\u003E with G_red = G \u002B (1/2) A_I T at 2 random dense rational (T, S, kappa), and not \u003CS, G(T)\u003E: True; A_I c non-zero components (index, degree, value): (1,2,99) (81,2,-17) | r = 1/2: dI_T(S) = \u003CS, G_red(T)\u003E with G_red = G \u002B (1/2) A_I T at 2 random dense rational (T, S, kappa), and not \u003CS, G(T)\u003E: True; A_I c non-zero components (index, degree, value): (1,2,297/4) (81,2,-51/4) | r = 2: dI_T(S) = \u003CS, G_red(T)\u003E with G_red = G \u002B (1/2) A_I T at 2 random dense rational (T, S, kappa), and not \u003CS, G(T)\u003E: True; A_I c non-zero components (index, degree, value): (1,2,-297) (81,2,51). Since A_I c != 0, the zero of G_red differs from the zero of G already at order kappa^-2: critical points of the reduced cubic are NOT solutions of the field equation (the principle of symmetric criticality fails for this non-unimodular, non-compact group; this corrects the commissioning brief). What holds instead [argument]: the Euler-Lagrange expression of the full action is equivariant under the group, so at an invariant T it is again invariant; G(T) is that expression in the coordinates of the invariants (B3), so G(T) = 0 on the invariants IS the full field equation at T"
+    },
+    {
+      "checkId": "C1-unique-critical-point-in-an-explicit-box-for-kappa-at-least-607-over-8",
+      "passed": true,
+      "detail": "r = 0, kappa* = 607/8 = 75.875, phase671\u0027s linked box class (rational arithmetic, componentwise): reduced system on the 59 coordinates: self-map |c| \u002B |D| w \u002B |N/3|(w,w) \u003C= kappa* w: True, contraction in a weighted max norm: True (box of positive width in every coordinate, max w = 0.11464); full system on the 216: self-map True, contraction True (max w = 0.11464). For every real kappa with |kappa| \u003E= 607/8 the action has exactly one critical point in the box: the perturbative one, T = -c/kappa \u002B O(kappa^-2) [certified]. Float only: the majorant iteration on the 59 first converges near kappa = 75.1213"
+    },
+    {
+      "checkId": "C2-series-comparison-action-and-printed-equation-separate-at-order-four",
+      "passed": true,
+      "detail": "r = 0, exact rational series T = sum a_n kappa^-n of the perturbative zero, on all 216 coordinates, for G (action) and Upsilon (printed equation): order 1: equal; order 2: equal; order 3: equal; order 4: differ at (index, degree, value) (2,2,61/4); order 5: differ at (index, degree, value) (0,1,1539/8) (44,5,-1/2) (80,1,77/4) (108,5,-1/32) and 4 more; order 6: differ at (index, degree, value) (1,2,-17091/4) (2,2,-133295/8) (46,6,-4) (48,6,-5) and 9 more. a_1, a_2, a_3 coincide and a_4 differs by 61/4 on one degree-two coordinate: the two theories separate at order kappa^-4. On-shell action density of the perturbative critical point, exact series: \u003Cc,c\u003E = -2115/8; I = (2115/16)/kappa \u002B (0)/kappa^2 \u002B (-911061/8)/kappa^3 \u002B ...; leading term -\u003Cc,c\u003E/(2 kappa) = 2115/(16 kappa)"
+    },
+    {
+      "checkId": "C3-perturbative-curve-certified-from-7-point-91328-to-the-box",
+      "passed": true,
+      "detail": "r = 0, reduced action system on the 59 coordinates. Chain X: 134 exact interval certificates of this phase cover [7.91328, 76.375] contiguously (exact: True; reached 77.373263); smallest half-width 2.845E-006; every certificate: exactly one zero in a ball around a dyadic centre line for EVERY kappa of its interval, linearisation invertible there (radii re-checked: True). ONE curve of regular critical points: 133 junctions, 133 direct, 0 bridged, 0 not shown; determinant sign (float label) 1. It IS the box zero: point certificates on the chain lie inside the box of C1 (kappa = 75.875: True, kappa = 76: True, kappa = 76.375: True). The exploration\u0027s chain: 125 intervals on [7.913276, 76.375]. BELOW: UNRESOLVED. FLOAT ONLY: my floating-point continuation in kappa from 7.91328 towards 7.9 ends with the note \u0027stopped at kappa = 7.9132762\u0027 (the exploration\u0027s certified chain stuck at 7.913276239); the exploration saw a nearly singular linearisation near 7.9127 and two floating-point arclength runs that disagree. No turning value is claimed and none is ruled out; nothing is certified about the perturbative curve below 7.91328"
+    },
+    {
+      "checkId": "C4-a-critical-point-exists-for-every-real-kappa",
+      "passed": true,
+      "detail": "r = 0, MY OWN certificates only (the exploration\u0027s zeros enter as Newton starting guesses, its certificates not at all): curve A (through the exploration\u0027s zero no. 1 at kappa = 0) covers [-1/1024, 0.36] (True; 91 intervals, one curve: True (90 junctions: 90 direct, 0 bridged, 0 not shown), determinant sign 1); curve B (zero no. 2 at kappa = 1) covers [0.30, 1] (True; 280 intervals, one curve: True (279 junctions: 279 direct, 0 bridged, 0 not shown), determinant sign -1); curve C (zero no. 1 at kappa = 1) covers [0.85, 8.2] (True; 370 intervals, one curve: True (369 junctions: 368 direct, 1 bridged, 0 not shown), determinant sign 1); chain X covers [7.91328, 76.375]; the box holds from 607/8 on. The union covers [-1/1024, 607/8] without a gap (exact comparison of rational endpoints: True; reached 77.373263) and overlaps the box. With the grade involution A3: for EVERY real kappa the action of the anticommutator-type member has a real invariant critical point in the 59-dimensional stable subspace [certified]. The exploration covered [-0.007176, oo) with 13 curves; the range [-0.007176, -1/1024) is not re-certified here and is not needed (the involution covers negative kappa). Existence needs only the union of intervals; the one-curve statements are extra"
+    },
+    {
+      "checkId": "C5-many-certified-isolated-critical-points-at-five-values-of-kappa",
+      "passed": true,
+      "detail": "r = 0. The exploration\u0027s multi-start zeros (400 starts per kappa; an INPUT file, starting guesses only) re-certified here one by one (exact point certificates, 100 fractional bits) and separated pairwise by disjoint certified balls: kappa = 100: 69 stored zeros, point certificates (isolated zero in the 59 coordinates) 69, pairwise certified different 69, and the perturbative point X(100) is certified different from all of them: 70 in total; kappa = 20: 52 stored zeros, point certificates (isolated zero in the 59 coordinates) 52, pairwise certified different 52, and the perturbative point X(20) is certified different from all of them: 53 in total; kappa = 5: 31 stored zeros, point certificates (isolated zero in the 59 coordinates) 31, pairwise certified different 31; kappa = 1: 26 stored zeros, point certificates (isolated zero in the 59 coordinates) 26, pairwise certified different 26; kappa = 0: 22 stored zeros, point certificates (isolated zero in the 59 coordinates) 22, pairwise certified different 22. These are LOWER bounds for the number of critical points in the stable subspace (a search, not a classification); expected from the exploration: 69 / 52 / 31 / 26 / 22"
+    },
+    {
+      "checkId": "C6-on-shell-action-density-certified-enclosures",
+      "passed": true,
+      "detail": "r = 0, action density at certified critical points: exact value at the dyadic centre and an exact bound of its change over the certified ball (mean-value bound with the exact gradient table): X100: I = 1.226199551603 \u002B- 5.677E-024 (kappa I = 122.619955; leading term 2115/(16 kappa) = 1.321875); X20: I = 3.432390370917 \u002B- 2.417E-023 (kappa I = 68.647807; leading term 2115/(16 kappa) = 6.609375); X8: I = 5.101845746163 \u002B- 1.376E-022 (kappa I = 40.814765; leading term 2115/(16 kappa) = 16.523437); M100: I = -7575.781152161739 \u002B- 1.920E-018 (kappa I = -757578.115216; leading term 2115/(16 kappa) = 1.321875). The exploration\u0027s floating-point values: 1.226199552, 3.432390371, 5.101845746 at kappa = 100, 20, 8. Pure numbers of the stated setting"
+    },
+    {
+      "checkId": "C7-stabiliser-exactly-so-1-3-and-critical-points-do-not-solve-the-printed-equation",
+      "passed": true,
+      "detail": "r = 0, certified points X(100) (the box zero: its certified ball lies inside the box of C1: True), X(20), X(8) (on chain X), M(100) (the exploration\u0027s zero no. 0 at kappa = 100, non-perturbative): X100: largest exact residual of the full 216-coordinate system at the dyadic centre 6.691E-029; 216 x 216 linearisation invertible at the TRUE zero: True (|1 - Y H|_inf = 3.352E-015, |Y|_inf = 7.841E-002, perturbation 1.417E-016, total 3.363E-015 \u003C 1); stabiliser in so(7,7): the six isotropy generators annihilate T (True) and X -\u003E X.T has rank \u003E= 85 at the true zero [invertible 85 x 85 minor of X -\u003E X.T at the true zero, total 4.490E-012 \u003C 1: True]: dimension exactly 6; printed equation at the true critical point: one component of Upsilon is certified non-zero (True: |Upsilon_k| = 1.391E-005 at the centre, change over the ball at most 1.276E-022) || X20: largest exact residual of the full 216-coordinate system at the dyadic centre 1.015E-028; 216 x 216 linearisation invertible at the TRUE zero: True (|1 - Y H|_inf = 3.377E-014, |Y|_inf = 1.088E\u002B000, perturbation 1.597E-016, total 3.394E-014 \u003C 1); stabiliser in so(7,7): the six isotropy generators annihilate T (True) and X -\u003E X.T has rank \u003E= 85 at the true zero [invertible 85 x 85 minor of X -\u003E X.T at the true zero, total 1.539E-013 \u003C 1: True]: dimension exactly 6; printed equation at the true critical point: one component of Upsilon is certified non-zero (True: |Upsilon_k| = 1.017E-003 at the centre, change over the ball at most 2.088E-022) || X8: largest exact residual of the full 216-coordinate system at the dyadic centre 8.456E-029; 216 x 216 linearisation invertible at the TRUE zero: True (|1 - Y H|_inf = 1.590E-013, |Y|_inf = 5.442E\u002B000, perturbation 1.732E-016, total 1.600E-013 \u003C 1); stabiliser in so(7,7): the six isotropy generators annihilate T (True) and X -\u003E X.T has rank \u003E= 85 at the true zero [invertible 85 x 85 minor of X -\u003E X.T at the true zero, total 2.472E-014 \u003C 1: True]: dimension exactly 6; printed equation at the true critical point: one component of Upsilon is certified non-zero (True: |Upsilon_k| = 5.623E-002 at the centre, change over the ball at most 1.673E-020) || M100: largest exact residual of the full 216-coordinate system at the dyadic centre 1.164E-025; 216 x 216 linearisation invertible at the TRUE zero: True (|1 - Y H|_inf = 8.123E-010, |Y|_inf = 5.962E\u002B002, perturbation 2.910E-016, total 8.124E-010 \u003C 1); stabiliser in so(7,7): the six isotropy generators annihilate T (True) and X -\u003E X.T has rank \u003E= 85 at the true zero [invertible 85 x 85 minor of X -\u003E X.T at the true zero, total 1.027E-015 \u003C 1: True]: dimension exactly 6; printed equation at the true critical point: one component of Upsilon is certified non-zero (True: |Upsilon_k| = 5.503E\u002B002 at the centre, change over the ball at most 7.360E-019). The stabiliser is exactly so(1,3), dimension 6 (the exploration had this from a floating-point singular value decomposition); T_AC is not a solution of the printed equation"
+    },
+    {
+      "checkId": "D1-hessian-invertible-at-the-true-critical-points-no-zero-mode",
+      "passed": true,
+      "detail": "weight-zero invariant sector (216), H = dG(T): certified invertible at the TRUE critical point (exact minor certificate over the certified ball) at X100: True, X20: True, X8: True, M100: True; exactly at each centre P H - (P H)^t = -P A_I: True, True, True, True. Gauge-type directions [B \u002B T, eps] and [T, eps], eps in the 32 Lorentz-invariant Clifford constants: spans of exact rank 31 and 31, 31 and 31, 31 and 31, 31 and 31 at the centres (at most 31 always: eps = 1 gives zero); since H is invertible at the true point, NO non-zero direction lies in its kernel, in particular none of these (the exploration had a floating-point singular value for this). The kappa term removes the inhomogeneous shift"
+    },
+    {
+      "checkId": "D2-dilation-pencil-at-the-perturbative-point-kappa-100-all-oscillatory-index-mixed",
+      "passed": true,
+      "detail": "pencil L(sig~) = sig~ P A_I \u002B K0, K0 = P (H \u002B A_I/2), on the four blocks closed under it (H is block diagonal in (k/p, P) for every T in the stable subspace: exact pattern); exact at the dyadic centre: determinant polynomial by multi-modular determinants with a row-sum bound and interpolation, even in sig~, Sturm counts of q(z); exact inertias; K0 non-degenerate on ker A_I (index one: as many exponents as the rank of A_I). X100 (kappa = 100, |T| ~ 0.06826, certified radius 2.149E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 13 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B15,-4,0:0), index of the dynamical part (8,18); certified at the true point: inertias True, sign changes 13/13 negative and 0/0 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 14 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B4,-17,0:0), index of the dynamical part (22,6); certified at the true point: inertias True, sign changes 14/14 negative and 0/0 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 15 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B25,-4,0:0), index of the dynamical part (6,24); certified at the true point: inertias True, sign changes 15/15 negative and 0/0 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 18 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B4,-23,0:0), index of the dynamical part (28,8); certified at the true point: inertias True, sign changes 18/18 negative and 0/0 positive. TOTAL: 120 exponents; z = sig~^2: 60 negative, 0 positive, 0 non-real; index (64,56); mixed in every block: True. Expected from the exploration: 60 / 0 / 0 and (8,18), (22,6), (6,24), (28,8), total (64,56)"
+    },
+    {
+      "checkId": "D3-dilation-pencil-at-kappa-20-and-8-non-real-exponents-appear-index-mixed",
+      "passed": true,
+      "detail": "X20 (kappa = 20, |T| ~ 0.21353, certified radius 2.423E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 13 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B15,-4,0:0), index of the dynamical part (8,18); certified at the true point: inertias True, sign changes 13/13 negative and 0/0 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 14 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B4,-17,0:0), index of the dynamical part (22,6); certified at the true point: inertias True, sign changes 14/14 negative and 0/0 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 13 negative / 0 positive / 2 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B25,-4,0:0), index of the dynamical part (6,24); certified at the true point: inertias True, sign changes 13/13 negative and 0/0 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 18 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B4,-23,0:0), index of the dynamical part (28,8); certified at the true point: inertias True, sign changes 18/18 negative and 0/0 positive. TOTAL: 120 exponents; z = sig~^2: 58 negative, 0 positive, 2 non-real; index (64,56); mixed in every block: True || X8 (kappa = 8, |T| ~ 0.62793, certified radius 5.232E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 9 negative / 0 positive / 4 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B15,-4,0:0), index of the dynamical part (8,18); certified at the true point: inertias True, sign changes 9/9 negative and 0/0 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 10 negative / 0 positive / 4 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B4,-17,0:0), index of the dynamical part (22,6); certified at the true point: inertias True, sign changes 10/10 negative and 0/0 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 15 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B25,-4,0:0), index of the dynamical part (6,24); certified at the true point: inertias True, sign changes 15/15 negative and 0/0 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 16 negative / 0 positive / 2 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B4,-23,0:0), index of the dynamical part (28,8); certified at the true point: inertias True, sign changes 16/16 negative and 0/0 positive. TOTAL: 120 exponents; z = sig~^2: 50 negative, 0 positive, 10 non-real; index (64,56); mixed in every block: True. Expected from the exploration: 58 / 0 / 2 and 50 / 0 / 10, index (64,56) at both"
+    },
+    {
+      "checkId": "D4-dilation-pencil-at-a-non-perturbative-point-kappa-100",
+      "passed": true,
+      "detail": "M100 (kappa = 100, |T| ~ 2.78312, certified radius 2.253E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 4 negative / 3 positive / 6 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B12,-7,0:0), index of the dynamical part (11,15); certified at the true point: inertias True, sign changes 4/4 negative and 3/3 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 5 negative / 3 positive / 6 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B7,-14,0:0), index of the dynamical part (19,9); certified at the true point: inertias True, sign changes 5/5 negative and 3/3 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 4 negative / 3 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B29,-30), on ker A_I (\u002B18,-11,0:0), index of the dynamical part (11,19); certified at the true point: inertias True, sign changes 4/4 negative and 3/3 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 4 negative / 4 positive / 10 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B12,-15,0:0), index of the dynamical part (20,16); certified at the true point: inertias True, sign changes 4/4 negative and 4/4 positive. TOTAL: 120 exponents; z = sig~^2: 17 negative, 13 positive, 30 non-real; index (61,59); mixed in every block: True. Expected from the exploration: 17 / 13 / 30, index (61,59)"
+    },
+    {
+      "checkId": "D6-further-non-perturbative-points-kappa-20-1-0",
+      "passed": true,
+      "detail": "the exploration\u0027s zero no. 0 at kappa = 20, 1 and 0 (certified here; H invertible at the true point: True, True, True; stabiliser exactly 6: True, True, True): M20 (kappa = 20, |T| ~ 0.53764, certified radius 1.697E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 1 negative / 4 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B22,-23), on ker A_I (\u002B10,-9,0:0), index of the dynamical part (12,14); certified at the true point: inertias True, sign changes 1/1 negative and 4/4 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 3 negative / 1 positive / 10 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B25,-24), on ker A_I (\u002B10,-11,0:0), index of the dynamical part (15,13); certified at the true point: inertias True, sign changes 3/3 negative and 1/1 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 2 negative / 3 positive / 10 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B30,-29), on ker A_I (\u002B17,-12,0:0), index of the dynamical part (13,17); certified at the true point: inertias True, sign changes 2/2 negative and 3/3 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 4 negative / 4 positive / 10 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-32), on ker A_I (\u002B13,-14,0:0), index of the dynamical part (18,18); certified at the true point: inertias True, sign changes 4/4 negative and 4/4 positive. TOTAL: 120 exponents; z = sig~^2: 10 negative, 12 positive, 38 non-real; index (58,62); mixed in every block: True || M1 (kappa = 1, |T| ~ 0.28120, certified radius 1.917E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 2 negative / 3 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B22,-23), on ker A_I (\u002B9,-10,0:0), index of the dynamical part (13,13); certified at the true point: inertias True, sign changes 2/2 negative and 3/3 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 3 negative / 1 positive / 10 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B25,-24), on ker A_I (\u002B12,-9,0:0), index of the dynamical part (13,15); certified at the true point: inertias True, sign changes 3/3 negative and 1/1 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 1 negative / 4 positive / 10 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B30,-29), on ker A_I (\u002B16,-13,0:0), index of the dynamical part (14,16); certified at the true point: inertias True, sign changes 1/1 negative and 4/4 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 5 negative / 5 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-32), on ker A_I (\u002B14,-13,0:0), index of the dynamical part (17,19); certified at the true point: inertias True, sign changes 5/5 negative and 5/5 positive. TOTAL: 120 exponents; z = sig~^2: 11 negative, 13 positive, 36 non-real; index (57,63); mixed in every block: True || M0 (kappa = 0, |T| ~ 0.20258, certified radius 1.684E-020): block (p,P-) size 45: rank A_I 26, exponents 26, z: 0 negative / 5 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B22,-23), on ker A_I (\u002B9,-10,0:0), index of the dynamical part (13,13); certified at the true point: inertias True, sign changes 0/0 negative and 5/5 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 1 negative / 5 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B24,-25), on ker A_I (\u002B11,-10,0:0), index of the dynamical part (13,15); certified at the true point: inertias True, sign changes 1/1 negative and 5/5 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 3 negative / 4 positive / 8 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B29,-30), on ker A_I (\u002B13,-16,0:0), index of the dynamical part (16,14); certified at the true point: inertias True, sign changes 3/3 negative and 4/4 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 2 negative / 4 positive / 12 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-32), on ker A_I (\u002B15,-12,0:0), index of the dynamical part (16,20); certified at the true point: inertias True, sign changes 2/2 negative and 4/4 positive. TOTAL: 120 exponents; z = sig~^2: 6 negative, 18 positive, 36 non-real; index (58,62); mixed in every block: True. Expected from the exploration: 10/12/38 with (58,62); 11/13/36 with (57,63); 6/18/36 with (58,62). Index mixed in every block and certified at the true points: True. At kappa = 0 the Hessian is still invertible on the invariants at this critical point (unlike the printed equation, whose linearisation at kappa = 0 has corank 5, phase671)"
+    },
+    {
+      "checkId": "D5-perturbation-argument-from-the-dyadic-centres-to-the-true-critical-points",
+      "passed": true,
+      "detail": "SUPPLIED HERE (the exploration had none). Over the certified ball |K0(T) - K0(centre)| \u003C= EK entrywise (exact bound from the tables and the certified radius). (i) Inertias: K0 on each block and its compression to ker A_I (A_I does not depend on T) are certified invertible along the whole segment from the centre to the true point (minor certificates), so their inertias, hence the indices of the dynamical part, are those of the centre AT THE TRUE CRITICAL POINT: True (all four points, all blocks). (ii) Roots: between consecutive real roots of q at the centre rational test values of sig~ are chosen (exact Sturm isolation); at each, L(sig~) is certified invertible along the segment (for z \u003C 0 as a real symmetric matrix of twice the size), so det L keeps its sign and q at the true point changes sign as at the centre; deg q \u003C= rank(A_I)/2 always. X(100): 60 certified sign changes for a polynomial of degree at most 60: at the TRUE critical point all 60 z are real, negative and simple: True. Where non-real roots occur at the centre the statement at the true point is one-sided (stated before the run): X20: at least 58 negative and 0 positive simple real z at the true point (centre: 58 / 0 / 2 non-real); X8: at least 50 negative and 0 positive simple real z at the true point (centre: 50 / 0 / 10 non-real); M100: at least 17 negative and 13 positive simple real z at the true point (centre: 17 / 13 / 30 non-real); the number of non-real z at the true point is at most the centre\u0027s number and is exact only at the centre"
+    },
+    {
+      "checkId": "F1-control-printed-equation-box-603-over-8-and-certified-chain",
+      "passed": true,
+      "detail": "CONTROL against phase671 with the tables of this phase: printed equation, r = 0, its 55 coordinates: box at 603/8: self-map True, contraction True (full 216: True, True); chain of 130 interval certificates on [8224/1024 = 8.03125, 76] (exact cover True), one curve (129 junctions: 129 direct, 0 bridged, 0 not shown), tied to the box (75.375: True, 75.75: True, 76: True). phase671: 125 intervals on the same range. The exploration continued its own chain down to 8.025159 (160 intervals); the part [8.025159, 8.03125) is NOT re-certified here (phase671 records a floating-point turning value 8.025159 there)"
+    },
+    {
+      "checkId": "F2-linearised-printed-equation-invertible-and-not-symmetric-at-any-weight",
+      "passed": true,
+      "detail": "Lambda = dUpsilon at the certified solutions EQ(100) (the box zero) and EQ(20) (on the chain): invertible at the TRUE solution: True, True; P Lambda(sig) = sig P A_I \u002B P Lambda is symmetric for some weight sig only if X = P Lambda - (P Lambda)^t is a multiple of P A_I; exactly at the centres X \u002B P A_I has 10140 and 10140 non-zero entries (the exploration: 8164 and 10140; the count depends on which tiny coordinates of the dyadic centre are exactly zero: with my centres rounded to 60 fractional bits, the exploration\u0027s precision, the counts are 8164 and 10140, non-zero coordinates of the centre 34 instead of 55 and 55 instead of 55), and at the TRUE solution an entry of X is certified non-zero where P A_I vanishes: EQ100: entry (156,21): |X| = 3.044E\u002B003 at the centre, change over the ball at most 3.569E-014, (P A_I) entry 0 | EQ20: entry (156,21): |X| = 9.473E\u002B004 at the centre, change over the ball at most 3.514E-014, (P A_I) entry 0. So the linearised printed equation is not a symmetric operator for the pairing at any weight; the criteria fixed for symmetric pencils do not apply to it. The action\u0027s gradient does not vanish at these solutions (certified: True, True)"
+    },
+    {
+      "checkId": "G1-member-r-one-half-box-chain-and-separation-at-order-four",
+      "passed": true,
+      "detail": "r = 1/2: box at kappa* = 679/8: self-map True, contraction True on the 59 (full 216: True, True); chain X: 194 interval certificates cover [6.85311, 85.375] (exact: True), one curve (193 junctions: 193 direct, 0 bridged, 0 not shown), tied to the box: True; series: a_1..a_3 of G and Upsilon coincide (True), a_4 differs on one degree-two coordinate by 549/64 (expected 549/64): True. The exploration: 205 intervals on [6.853098, 85.375]. Nothing is certified here below the low end; existence at smaller kappa for this member is NOT established by this phase"
+    },
+    {
+      "checkId": "G2-member-r-two-box-chain-and-separation-at-order-four",
+      "passed": true,
+      "detail": "r = 2: box at kappa* = 679/4: self-map True, contraction True on the 59 (full 216: True, True); chain X: 49 interval certificates cover [126.64496, 170.25] (exact: True), one curve (48 junctions: 48 direct, 0 bridged, 0 not shown), tied to the box: True; series: a_1..a_3 of G and Upsilon coincide (True), a_4 differs on one degree-two coordinate by 549/4 (expected 549/4): True. The exploration: 41 intervals on [126.644945, 170.25]; a floating-point turning value near 126.642 (float side note, not certified, not re-derived). Nothing is certified here below the low end; existence at smaller kappa for this member is NOT established by this phase"
+    },
+    {
+      "checkId": "G3-member-r-one-half-same-index-pattern-as-r-zero",
+      "passed": true,
+      "detail": "r = 1/2, the box zero at kappa = 100 (inside the box: True; H invertible at the true point: True; stabiliser exactly 6: True). H100 (kappa = 100, |T| ~ 0.06958, certified radius 2.392E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 13 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B15,-4,0:0), index of the dynamical part (8,18); certified at the true point: inertias True, sign changes 13/13 negative and 0/0 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 14 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B4,-17,0:0), index of the dynamical part (22,6); certified at the true point: inertias True, sign changes 14/14 negative and 0/0 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 15 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B25,-4,0:0), index of the dynamical part (6,24); certified at the true point: inertias True, sign changes 15/15 negative and 0/0 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 18 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B4,-23,0:0), index of the dynamical part (28,8); certified at the true point: inertias True, sign changes 18/18 negative and 0/0 positive. TOTAL: 120 exponents; z = sig~^2: 60 negative, 0 positive, 0 non-real; index (64,56); mixed in every block: True. Block by block the pattern of r = 0: (8,18), (22,6), (6,24), (28,8), total (64,56), all 60 z negative; inertias and all 60 roots certified at the TRUE critical point: True"
+    },
+    {
+      "checkId": "G4-member-r-two-all-exponents-real-index-60-60",
+      "passed": true,
+      "detail": "r = 2, the box zeros at kappa = 400 and 200 (the exploration\u0027s redefined representative values: 100 and 20 do not lie on the perturbative curve of this member). T400 (kappa = 400, |T| ~ 0.01904, certified radius 2.522E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 0 negative / 13 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B10,-9,0:0), index of the dynamical part (13,13); certified at the true point: inertias True, sign changes 0/0 negative and 13/13 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 0 negative / 14 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B12,-9,0:0), index of the dynamical part (14,14); certified at the true point: inertias True, sign changes 0/0 negative and 14/14 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 0 negative / 15 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B16,-13,0:0), index of the dynamical part (15,15); certified at the true point: inertias True, sign changes 0/0 negative and 15/15 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 0 negative / 18 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B14,-13,0:0), index of the dynamical part (18,18); certified at the true point: inertias True, sign changes 0/0 negative and 18/18 positive. TOTAL: 120 exponents; z = sig~^2: 0 negative, 60 positive, 0 non-real; index (60,60); mixed in every block: True || T200 (kappa = 200, |T| ~ 0.04107, certified radius 2.099E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 0 negative / 13 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B10,-9,0:0), index of the dynamical part (13,13); certified at the true point: inertias True, sign changes 0/0 negative and 13/13 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 0 negative / 14 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B12,-9,0:0), index of the dynamical part (14,14); certified at the true point: inertias True, sign changes 0/0 negative and 14/14 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 0 negative / 15 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B16,-13,0:0), index of the dynamical part (15,15); certified at the true point: inertias True, sign changes 0/0 negative and 15/15 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 0 negative / 18 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B14,-13,0:0), index of the dynamical part (18,18); certified at the true point: inertias True, sign changes 0/0 negative and 18/18 positive. TOTAL: 120 exponents; z = sig~^2: 0 negative, 60 positive, 0 non-real; index (60,60); mixed in every block: True. All 60 z positive (120 real exponents, no oscillatory one), index (13,13), (14,14), (15,15), (18,18), total (60,60); certified at the TRUE critical points (inertias and all 60 roots): True"
+    },
+    {
+      "checkId": "G5-member-r-one-half-at-kappa-20",
+      "passed": true,
+      "detail": "r = 1/2, the point of its chain X at kappa = 20: H20 (kappa = 20, |T| ~ 0.22365, certified radius 2.515E-022): block (p,P-) size 45: rank A_I 26, exponents 26, z: 13 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B23,-22), on ker A_I (\u002B15,-4,0:0), index of the dynamical part (8,18); certified at the true point: inertias True, sign changes 13/13 negative and 0/0 positive | block (p,P\u002B) size 49: rank A_I 28, exponents 28, z: 14 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B26,-23), on ker A_I (\u002B4,-17,0:0), index of the dynamical part (22,6); certified at the true point: inertias True, sign changes 14/14 negative and 0/0 positive | block (k,P\u002B) size 59: rank A_I 30, exponents 30, z: 15 negative / 0 positive / 0 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B31,-28), on ker A_I (\u002B25,-4,0:0), index of the dynamical part (6,24); certified at the true point: inertias True, sign changes 15/15 negative and 0/0 positive | block (k,P-) size 63: rank A_I 36, exponents 36, z: 16 negative / 0 positive / 2 non-real / 0 zero, largest multiplicity 1; inertia of K0 (\u002B32,-31), on ker A_I (\u002B4,-23,0:0), index of the dynamical part (28,8); certified at the true point: inertias True, sign changes 16/16 negative and 0/0 positive. TOTAL: 120 exponents; z = sig~^2: 58 negative, 0 positive, 2 non-real; index (64,56); mixed in every block: True. Expected from the exploration: 58 / 0 / 2, index (64,56); indices certified at the true point: True"
+    },
+    {
+      "checkId": "E1-full-space-operators-validated-and-symbol-rank-122850-at-non-null-covectors",
+      "passed": true,
+      "detail": "LIMITATION, STATED FIRST: everything in part E is at the LEADING-ORDER background T = -c/kappa (exact, degree one), which is NOT a critical point (it differs from the certified one at relative order 1/kappa); member r = 0. Full fluctuation space V = m* (x) Cl, dimension 229376, sparse integer operators in the integral Gram frame. Validation against the tables of the invariant sector (same frame; the exploration could not do this): on 6 basis invariants the full-space algebraic operator equals 4 kappa (N1 \u002B dmid) = -6 dQuad_G(c) of the table: True, and the full-space symbol at theta^I equals the table A_I: True. Exact integer identities block by block on all of V: P sigma antisymmetric, P B symmetric (all covectors: True). Rank of the symbol EXACT: per block, modular rank (lower bound) plus a verified integer kernel basis of complementary dimension (rational reconstruction, exact verification): e0 (horizontal) [g(p,p) = 1]: rank 122850, kernel 106526, 16398 blocks | e1 (horizontal) [g(p,p) = -1]: rank 122850, kernel 106526, 16398 blocks | I (trace axis) [g(p,p) = -1]: rank 122850, kernel 106526, 16398 blocks | S01 (traceless fibre) [g(p,p) = -1/2]: rank 122850, kernel 106526, 16398 blocks | S12 (traceless fibre) [g(p,p) = 1/2]: rank 122850, kernel 106526, 16398 blocks | e0 \u002B 2 S12 (mixed) [g(p,p) = 3]: rank 122850, kernel 106526, 8207 blocks. The exploration (other frame, modulo two primes): 122850 and 106526 at six non-null covectors"
+    },
+    {
+      "checkId": "E2-compression-to-the-symbol-kernel-has-full-rank-no-hidden-constraint",
+      "passed": true,
+      "detail": "form P M_alg compressed to the kernel of the symbol (exact integer kernel bases; the compression matrices are exact integers): rank modulo 2147483629 equals the full dimension 106526 at every non-null covector and both kappa = 100 and 20; a full rank modulo a prime is a full rank, so this is EXACT (the exploration: modulo two primes): p = e0 (horizontal), g(p,p) = 1: 16398 blocks (largest 27); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 106526, kernel 0 (exact: True), exact inertia (\u002B53263,-53263,0:0); kappa = 20: compression rank 106526, kernel 0 (exact: True), exact inertia (\u002B53263,-53263,0:0) | p = e1 (horizontal), g(p,p) = -1: 16398 blocks (largest 27); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 106526, kernel 0 (exact: True), exact inertia (\u002B53326,-53200,0:0); kappa = 20: compression rank 106526, kernel 0 (exact: True), exact inertia (\u002B53326,-53200,0:0) | p = I (trace axis), g(p,p) = -1: 16398 blocks (largest 27); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 106526, kernel 0 (exact: True); kappa = 20: compression rank 106526, kernel 0 (exact: True) | p = S01 (traceless fibre), g(p,p) = -1/2: 16398 blocks (largest 27); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 106526, kernel 0 (exact: True); kappa = 20: compression rank 106526, kernel 0 (exact: True) | p = S12 (traceless fibre), g(p,p) = 1/2: 16398 blocks (largest 27); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 106526, kernel 0 (exact: True); kappa = 20: compression rank 106526, kernel 0 (exact: True) | p = e0 \u002B 2 S12 (mixed), g(p,p) = 3: 8207 blocks (largest 42); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 106526, kernel 0 (exact: True); kappa = 20: compression rank 106526, kernel 0 (exact: True). Every direction of the symbol kernel is auxiliary (algebraically determined): no hidden constraint, no extra invariance; index one. Exact inertia of the compression (fraction-free elimination per block) at e0 and e1 replaces the exploration\u0027s floating-point inertias (53263,53263) and (53326,53200)"
+    },
+    {
+      "checkId": "E3-null-covector-compression-rank-49195-kernel-57331",
+      "passed": true,
+      "detail": "p = e0 \u002B e1 (null), g(p,p) = 0: 8207 blocks (largest 42); P sigma antisymmetric True, P B symmetric True; rank sigma = 122850, kernel 106526 (exact: True); kappa = 100: compression rank 49195, kernel 57331 (exact: True); kappa = 20: compression rank 49195, kernel 57331 (exact: True). At the null covector the compression is degenerate: rank 49195, kernel 57331, EXACT here (modular rank as lower bound, verified integer kernel of the complementary dimension as upper bound; the exploration: modulo two primes). Direction-dependent constraint structure at null covectors; no spectrum is attached to it"
+    },
+    {
+      "checkId": "E4-exact-shell-polynomials-all-roots-real-and-on-one-side-of-the-cone",
+      "passed": true,
+      "detail": "CONTROL of the method against phase672 (exact there): with the displacement switched off (algebraic term kappa only) the block polynomials along e1 give exactly 17 distinct shells, all rational, sigma^2 eigenvalues mu = 4 x (1, 4, 9, 12, 16, 22, 25, 30, 36, 40, 42, 49, 64, 81, 100, 121, 144), 61425 roots: True. UPGRADE of the exploration\u0027s floating-point shell statements (still at the LEADING-ORDER background only, r = 0). For p = s p^ the pencil i sigma(p) \u002B M_alg is, block by block, W S \u002B (216 kappa^2 \u002B SB) with W = 6 kappa i s; its determinant is computed EXACTLY on every block (multi-modular, row-sum bound, interpolation), is even in W, of degree rank(S): q(y), y = W^2 = -36 kappa^2 s^2; exact Sturm counts on the different polynomials. p = e0 (horizontal) [g(p,p) = 1]: kappa = 100: 61425 roots y with multiplicity = 0 negative \u002B 61425 positive \u002B 0 non-real; 95 different block polynomials; distinct y: 166; largest multiplicity of a root inside one block polynomial 8; kappa = 20: 61425 roots y with multiplicity = 0 negative \u002B 61425 positive \u002B 0 non-real; 95 different block polynomials; distinct y: 166; largest multiplicity of a root inside one block polynomial 8 | p = e1 (horizontal) [g(p,p) = -1]: kappa = 100: 61425 roots y with multiplicity = 61425 negative \u002B 0 positive \u002B 0 non-real; 95 different block polynomials; distinct y: 166; largest multiplicity of a root inside one block polynomial 8; kappa = 20: 61425 roots y with multiplicity = 61425 negative \u002B 0 positive \u002B 0 non-real; 95 different block polynomials; distinct y: 166; largest multiplicity of a root inside one block polynomial 8 | p = I (trace axis) [g(p,p) = -1]: kappa = 100: 61425 roots y with multiplicity = 61425 negative \u002B 0 positive \u002B 0 non-real; 95 different block polynomials; distinct y: 166; largest multiplicity of a root inside one block polynomial 8; kappa = 20: 61425 roots y with multiplicity = 61425 negative \u002B 0 positive \u002B 0 non-real; 95 different block polynomials; distinct y: 166; largest multiplicity of a root inside one block polynomial 8 | p = S01 (traceless fibre) [g(p,p) = -1/2]: kappa = 100: 61425 roots y with multiplicity = 61425 negative \u002B 0 positive \u002B 0 non-real; 103 different block polynomials; distinct y: 182; largest multiplicity of a root inside one block polynomial 7; kappa = 20: 61425 roots y with multiplicity = 61425 negative \u002B 0 positive \u002B 0 non-real; 103 different block polynomials; distinct y: 182; largest multiplicity of a root inside one block polynomial 7 | p = S12 (traceless fibre) [g(p,p) = 1/2]: kappa = 100: 61425 roots y with multiplicity = 0 negative \u002B 61425 positive \u002B 0 non-real; 103 different block polynomials; distinct y: 182; largest multiplicity of a root inside one block polynomial 7; kappa = 20: 61425 roots y with multiplicity = 0 negative \u002B 61425 positive \u002B 0 non-real; 103 different block polynomials; distinct y: 182; largest multiplicity of a root inside one block polynomial 7. EXACT: all 61425 values of y (122850 finite roots s) are real at kappa = 100 and 20; for directions with g(p^,p^) \u003C 0 (e1, I, S01) all y are negative (s real: shells exist, at g(p,p) = g(p^,p^) s^2 \u003C 0); for directions with g(p^,p^) \u003E 0 (e0, S12) all y are positive (s imaginary: no real covector on any shell). So every shell lies on the side g(p,p) \u003C 0 of the cone, in this Clifford convention. Shell variable v = g(p,p)/kappa^2 = -g(p^,p^) y / (36 kappa^4): at kappa = 100 all values lie in (-13/50, -1/500) (exact Sturm counts on the pairwise coprime factors; the exploration\u0027s floating-point range: [-0.2574, -0.0024]). DISAGREEMENT with a floating-point number of the exploration: the number of DISTINCT shell values is exactly 166 along the horizontal and trace directions and 182 along the traceless fibre directions, the same at kappa = 100 and at kappa = 20 (166, 182); the exploration counted floating-point eigenvalues rounded to 1e-6 and reports 144 / 158 at kappa = 100 and 182 / 199 at kappa = 20 (a counting artefact of rounding to a fixed absolute grid, not of the floating-point values: the exploration\u0027s own stored values at kappa = 20, clustered by relative gaps in a side check outside this program, give 166 and 182 for every tolerance between 1e-6 and 1e-11; see port_side_check_shell_clusters.py). Not determined here: whether the repeated roots inside a block are semisimple; the sign of the form on each shell (float side note below)"
+    },
+    {
+      "checkId": "H1-verdict",
+      "passed": true,
+      "detail": "(a) EXISTENCE [certified]: invariant critical points of the first-order action exist for EVERY real value of the constant for the anticommutator-type operator (r = 0) on the literal background, in many branches (at least 70 / 53 / 31 / 26 / 22 certified isolated critical points at kappa = 100 / 20 / 5 / 1 / 0), each examined one with stabiliser exactly so(1,3). (b) They are NOT the solutions of the printed equation: the two perturbative roots agree through order kappa^-3 and differ at order kappa^-4 (61/4 on one degree-two coordinate) [exact series], and the printed equation is certified non-zero at the critical points examined. (c) Content propagates around them (120 dilation exponents in four blocks; no zero mode; the frozen pencil at the leading-order background has 122850 finite roots with every symbol-kernel direction auxiliary), but NO sector passes the criteria fixed before the exploration: the index of the dynamical part is MIXED in every block at every point examined (certified at the true critical points), non-real exponents appear at kappa = 20 and 8 and at the non-perturbative point. (d) Neither existence nor health selects a proportion r: r = 1/2 repeats the pattern of r = 0 block by block, r = 2 has only real exponents and index (60,60); none passes. (e) NOT DONE: the full fluctuation space at a true critical point (only the leading-order background -c/kappa was treated), the base-momentum sector (3904 dimensions), the classification of the perturbative curve near kappa = 7.9127, existence at small kappa for r != 0, the form signs on the exact shells. (f) The commissioning brief of the exploration was wrong on two points and the exploration corrected both before running: the Hessian on the invariants is not exactly P-symmetric (its antisymmetric defect is the trace symbol, B1, B2), and symmetric criticality fails (B4); the formal self-adjointness that replaces them is re-derived here from the Nomizu map (B3). Nothing here is compared with any measurement"
+    }
+  ],
+  "tables": {
+    "gradientMinusPrintedEquation": [
+      {
+        "r": "0",
+        "coefficientsOfDifference": 136751,
+        "coefficientsOfQ": 114246,
+        "coefficientsOfNOverThree": 140223,
+        "nonZeroComponents": 216,
+        "radicalDimension": 0,
+        "coefficientsOnDegreeOne": 0,
+        "differenceVanishesOnTheSource": true
+      },
+      {
+        "r": "1/2",
+        "coefficientsOfDifference": 273533,
+        "coefficientsOfQ": 228036,
+        "coefficientsOfNOverThree": 280359,
+        "nonZeroComponents": 216,
+        "radicalDimension": 0,
+        "coefficientsOnDegreeOne": 13,
+        "differenceVanishesOnTheSource": true
+      },
+      {
+        "r": "2",
+        "coefficientsOfDifference": 273533,
+        "coefficientsOfQ": 228036,
+        "coefficientsOfNOverThree": 280359,
+        "nonZeroComponents": 216,
+        "radicalDimension": 0,
+        "coefficientsOnDegreeOne": 13,
+        "differenceVanishesOnTheSource": true
+      }
+    ],
+    "stableSubspaces": [
+      {
+        "r": "0",
+        "printedEquation": 55,
+        "gradient": 59,
+        "reducedGradient": 59
+      },
+      {
+        "r": "1/2",
+        "printedEquation": 55,
+        "gradient": 59,
+        "reducedGradient": 59
+      },
+      {
+        "r": "2",
+        "printedEquation": 55,
+        "gradient": 59,
+        "reducedGradient": 59
+      }
+    ],
+    "traceSymbolOnSource": [
+      {
+        "r": "0",
+        "traceSymbolOnSource": [
+          {
+            "index": 1,
+            "degree": 2,
+            "value": "99"
+          },
+          {
+            "index": 81,
+            "degree": 2,
+            "value": "-17"
+          }
+        ]
+      },
+      {
+        "r": "1/2",
+        "traceSymbolOnSource": [
+          {
+            "index": 1,
+            "degree": 2,
+            "value": "297/4"
+          },
+          {
+            "index": 81,
+            "degree": 2,
+            "value": "-51/4"
+          }
+        ]
+      },
+      {
+        "r": "2",
+        "traceSymbolOnSource": [
+          {
+            "index": 1,
+            "degree": 2,
+            "value": "-297"
+          },
+          {
+            "index": 81,
+            "degree": 2,
+            "value": "51"
+          }
+        ]
+      }
+    ],
+    "chains": [
+      {
+        "chain": "X(r=0)",
+        "intervals": 134,
+        "from": "7.913277",
+        "to": "77.373263",
+        "junctions": 133,
+        "direct": 133,
+        "bridged": 0,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "2.845E-006"
+      },
+      {
+        "chain": "X(r=1/2)",
+        "intervals": 194,
+        "from": "6.853104",
+        "to": "85.943884",
+        "junctions": 193,
+        "direct": 193,
+        "bridged": 0,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "5.641E-006"
+      },
+      {
+        "chain": "X(r=2)",
+        "intervals": 49,
+        "from": "126.643609",
+        "to": "171.656714",
+        "junctions": 48,
+        "direct": 48,
+        "bridged": 0,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "1.351E-003"
+      },
+      {
+        "chain": "X(printed equation, r=0)",
+        "intervals": 130,
+        "from": "8.030555",
+        "to": "78.311331",
+        "junctions": 129,
+        "direct": 129,
+        "bridged": 0,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "6.943E-004"
+      },
+      {
+        "chain": "A (through the exploration\u0027s zero no. 1 at kappa = 0)",
+        "intervals": 91,
+        "from": "-0.005657",
+        "to": "0.361317",
+        "junctions": 90,
+        "direct": 90,
+        "bridged": 0,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "6.956E-004"
+      },
+      {
+        "chain": "B (through the exploration\u0027s zero no. 2 at kappa = 1)",
+        "intervals": 280,
+        "from": "0.299030",
+        "to": "1.001474",
+        "junctions": 279,
+        "direct": 279,
+        "bridged": 0,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "3.424E-004"
+      },
+      {
+        "chain": "C (through the exploration\u0027s zero no. 1 at kappa = 1)",
+        "intervals": 370,
+        "from": "0.846635",
+        "to": "8.223435",
+        "junctions": 369,
+        "direct": 368,
+        "bridged": 1,
+        "notShown": 0,
+        "radiiRechecked": true,
+        "smallestHalfWidth": "3.322E-003"
+      }
+    ],
+    "lowEndProbeFloatOnly": "stopped at kappa = 7.9132762",
+    "seriesComparison": {
+      "orders": [
+        "order 1: equal",
+        "order 2: equal",
+        "order 3: equal",
+        "order 4: differ at (index, degree, value) (2,2,61/4)",
+        "order 5: differ at (index, degree, value) (0,1,1539/8) (44,5,-1/2) (80,1,77/4) (108,5,-1/32) and 4 more",
+        "order 6: differ at (index, degree, value) (1,2,-17091/4) (2,2,-133295/8) (46,6,-4) (48,6,-5) and 9 more"
+      ],
+      "sourcePairing": "-2115/8",
+      "onShellActionSeries": [
+        "2115/16",
+        "0",
+        "-911061/8"
+      ]
+    },
+    "coverage": {
+      "curveA": {
+        "range": "[-1/1024, 0.36]",
+        "intervals": 91,
+        "oneCurve": true
+      },
+      "curveB": {
+        "range": "[0.30, 1]",
+        "intervals": 280,
+        "oneCurve": true
+      },
+      "curveC": {
+        "range": "[0.85, 8.2]",
+        "intervals": 370,
+        "oneCurve": true
+      },
+      "chainX": {
+        "range": "[7.91328, 76.375]",
+        "intervals": 134,
+        "oneCurve": true
+      },
+      "box": "[607/8, infinity)",
+      "unionCoversWithoutGap": true,
+      "certificatesOfTheExplorationUsed": 0
+    },
+    "multiplicity": [
+      {
+        "kappa": 100,
+        "startingGuesses": 69,
+        "certifiedIsolatedZeros": 69,
+        "pairwiseDistinct": 69,
+        "withPerturbativePoint": 70
+      },
+      {
+        "kappa": 20,
+        "startingGuesses": 52,
+        "certifiedIsolatedZeros": 52,
+        "pairwiseDistinct": 52,
+        "withPerturbativePoint": 53
+      },
+      {
+        "kappa": 5,
+        "startingGuesses": 31,
+        "certifiedIsolatedZeros": 31,
+        "pairwiseDistinct": 31,
+        "withPerturbativePoint": 31
+      },
+      {
+        "kappa": 1,
+        "startingGuesses": 26,
+        "certifiedIsolatedZeros": 26,
+        "pairwiseDistinct": 26,
+        "withPerturbativePoint": 26
+      },
+      {
+        "kappa": 0,
+        "startingGuesses": 22,
+        "certifiedIsolatedZeros": 22,
+        "pairwiseDistinct": 22,
+        "withPerturbativePoint": 22
+      }
+    ],
+    "onShellAction": [
+      {
+        "point": "X100",
+        "kappa": "100",
+        "value": "1.226199551603",
+        "bound": "5.677E-024"
+      },
+      {
+        "point": "X20",
+        "kappa": "20",
+        "value": "3.432390370917",
+        "bound": "2.417E-023"
+      },
+      {
+        "point": "X8",
+        "kappa": "8",
+        "value": "5.101845746163",
+        "bound": "1.376E-022"
+      },
+      {
+        "point": "M100",
+        "kappa": "100",
+        "value": "-7575.781152161739",
+        "bound": "1.920E-018"
+      }
+    ],
+    "dilationPencilFurtherPoints": [
+      {
+        "point": "M20",
+        "kappa": "20",
+        "certifiedRadiusWeighted": "1.697E-022",
+        "coordinateNorm": 0.5376378736994564,
+        "exponents": 120,
+        "negativeZ": 10,
+        "positiveZ": 12,
+        "nonRealZ": 38,
+        "indexTotal": [
+          58,
+          62
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 1,
+            "positiveZ": 4,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              22,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              10,
+              9,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              12,
+              14
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 1,
+            "certifiedSignChangesPositive": 4,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 3,
+            "positiveZ": 1,
+            "nonRealZ": 10,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              25,
+              24,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              10,
+              11,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              15,
+              13
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 3,
+            "certifiedSignChangesPositive": 1,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 2,
+            "positiveZ": 3,
+            "nonRealZ": 10,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              30,
+              29,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              17,
+              12,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              17
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 2,
+            "certifiedSignChangesPositive": 3,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 4,
+            "positiveZ": 4,
+            "nonRealZ": 10,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              32,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              13,
+              14,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              18,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 4,
+            "certifiedSignChangesPositive": 4,
+            "allRootsCertifiedAtTruePoint": false
+          }
+        ]
+      },
+      {
+        "point": "M1",
+        "kappa": "1",
+        "certifiedRadiusWeighted": "1.917E-022",
+        "coordinateNorm": 0.28120097861907956,
+        "exponents": 120,
+        "negativeZ": 11,
+        "positiveZ": 13,
+        "nonRealZ": 36,
+        "indexTotal": [
+          57,
+          63
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 2,
+            "positiveZ": 3,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              22,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              9,
+              10,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              13
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 2,
+            "certifiedSignChangesPositive": 3,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 3,
+            "positiveZ": 1,
+            "nonRealZ": 10,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              25,
+              24,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              12,
+              9,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              15
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 3,
+            "certifiedSignChangesPositive": 1,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 1,
+            "positiveZ": 4,
+            "nonRealZ": 10,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              30,
+              29,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              16,
+              13,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              14,
+              16
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 1,
+            "certifiedSignChangesPositive": 4,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 5,
+            "positiveZ": 5,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              32,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              14,
+              13,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              17,
+              19
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 5,
+            "certifiedSignChangesPositive": 5,
+            "allRootsCertifiedAtTruePoint": false
+          }
+        ]
+      },
+      {
+        "point": "M0",
+        "kappa": "0",
+        "certifiedRadiusWeighted": "1.684E-020",
+        "coordinateNorm": 0.20257886610879608,
+        "exponents": 120,
+        "negativeZ": 6,
+        "positiveZ": 18,
+        "nonRealZ": 36,
+        "indexTotal": [
+          58,
+          62
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 0,
+            "positiveZ": 5,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              22,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              9,
+              10,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              13
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 5,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 1,
+            "positiveZ": 5,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              24,
+              25,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              11,
+              10,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              15
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 1,
+            "certifiedSignChangesPositive": 5,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 3,
+            "positiveZ": 4,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              29,
+              30,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              13,
+              16,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              16,
+              14
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 3,
+            "certifiedSignChangesPositive": 4,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 2,
+            "positiveZ": 4,
+            "nonRealZ": 12,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              32,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              15,
+              12,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              16,
+              20
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 2,
+            "certifiedSignChangesPositive": 4,
+            "allRootsCertifiedAtTruePoint": false
+          }
+        ]
+      }
+    ],
+    "dilationPencil": [
+      {
+        "point": "X100",
+        "kappa": "100",
+        "certifiedRadiusWeighted": "2.149E-022",
+        "coordinateNorm": 0.0682639822339802,
+        "exponents": 120,
+        "negativeZ": 60,
+        "positiveZ": 0,
+        "nonRealZ": 0,
+        "indexTotal": [
+          64,
+          56
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 13,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              15,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              8,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 13,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 14,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              17,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              22,
+              6
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 14,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 15,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              25,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              6,
+              24
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 15,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 18,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              23,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              28,
+              8
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 18,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          }
+        ]
+      },
+      {
+        "point": "X20",
+        "kappa": "20",
+        "certifiedRadiusWeighted": "2.423E-022",
+        "coordinateNorm": 0.2135251713860695,
+        "exponents": 120,
+        "negativeZ": 58,
+        "positiveZ": 0,
+        "nonRealZ": 2,
+        "indexTotal": [
+          64,
+          56
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 13,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              15,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              8,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 13,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 14,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              17,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              22,
+              6
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 14,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 13,
+            "positiveZ": 0,
+            "nonRealZ": 2,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              25,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              6,
+              24
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 13,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 18,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              23,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              28,
+              8
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 18,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          }
+        ]
+      },
+      {
+        "point": "X8",
+        "kappa": "8",
+        "certifiedRadiusWeighted": "5.232E-022",
+        "coordinateNorm": 0.6279294100833616,
+        "exponents": 120,
+        "negativeZ": 50,
+        "positiveZ": 0,
+        "nonRealZ": 10,
+        "indexTotal": [
+          64,
+          56
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 9,
+            "positiveZ": 0,
+            "nonRealZ": 4,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              15,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              8,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 9,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 10,
+            "positiveZ": 0,
+            "nonRealZ": 4,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              17,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              22,
+              6
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 10,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 15,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              25,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              6,
+              24
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 15,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 16,
+            "positiveZ": 0,
+            "nonRealZ": 2,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              23,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              28,
+              8
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 16,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": false
+          }
+        ]
+      },
+      {
+        "point": "M100",
+        "kappa": "100",
+        "certifiedRadiusWeighted": "2.253E-022",
+        "coordinateNorm": 2.783117290630848,
+        "exponents": 120,
+        "negativeZ": 17,
+        "positiveZ": 13,
+        "nonRealZ": 30,
+        "indexTotal": [
+          61,
+          59
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 4,
+            "positiveZ": 3,
+            "nonRealZ": 6,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              12,
+              7,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              11,
+              15
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 4,
+            "certifiedSignChangesPositive": 3,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 5,
+            "positiveZ": 3,
+            "nonRealZ": 6,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              7,
+              14,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              19,
+              9
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 5,
+            "certifiedSignChangesPositive": 3,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 4,
+            "positiveZ": 3,
+            "nonRealZ": 8,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              29,
+              30,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              18,
+              11,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              11,
+              19
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 4,
+            "certifiedSignChangesPositive": 3,
+            "allRootsCertifiedAtTruePoint": false
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 4,
+            "positiveZ": 4,
+            "nonRealZ": 10,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              12,
+              15,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              20,
+              16
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 4,
+            "certifiedSignChangesPositive": 4,
+            "allRootsCertifiedAtTruePoint": false
+          }
+        ]
+      }
+    ],
+    "equationFirstSideNotes": [
+      "FLOAT SIDE NOTE of the exploration, not re-derived, not a result of this phase: for the linearised printed equation it reports 120 dilation exponents, none on the unitary axis (at kappa = 100 real parts up to 1.1e-6 against 3e-13 for the same computation with the symmetric operator; at kappa = 20: 116 on one side, 4 on the other, real parts up to 2.5e-2), no reflection symmetry.",
+      "FLOAT SIDE NOTE of the exploration: eigenvalues of H and of Lambda on the 216 (not symmetric operators): at kappa = 100, 54 real and 162 complex in both cases.",
+      "INFERRED by the exploration, not computed: for the norm-square reading det(Lambda^dag Lambda) = det(Lambda)^2, every root doubled."
+    ],
+    "familyPencil": [
+      {
+        "point": "H100",
+        "kappa": "100",
+        "certifiedRadiusWeighted": "2.392E-022",
+        "coordinateNorm": 0.06958429757613789,
+        "exponents": 120,
+        "negativeZ": 60,
+        "positiveZ": 0,
+        "nonRealZ": 0,
+        "indexTotal": [
+          64,
+          56
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 13,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              15,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              8,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 13,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 14,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              17,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              22,
+              6
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 14,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 15,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              25,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              6,
+              24
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 15,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 18,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              23,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              28,
+              8
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 18,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          }
+        ]
+      },
+      {
+        "point": "H20",
+        "kappa": "20",
+        "certifiedRadiusWeighted": "2.515E-022",
+        "coordinateNorm": 0.2236461185036119,
+        "exponents": 120,
+        "negativeZ": 58,
+        "positiveZ": 0,
+        "nonRealZ": 2,
+        "indexTotal": [
+          64,
+          56
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 13,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              15,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              8,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 13,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 14,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              17,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              22,
+              6
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 14,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 15,
+            "positiveZ": 0,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              25,
+              4,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              6,
+              24
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 15,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 16,
+            "positiveZ": 0,
+            "nonRealZ": 2,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              4,
+              23,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              28,
+              8
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 16,
+            "certifiedSignChangesPositive": 0,
+            "allRootsCertifiedAtTruePoint": false
+          }
+        ]
+      },
+      {
+        "point": "T400",
+        "kappa": "400",
+        "certifiedRadiusWeighted": "2.522E-022",
+        "coordinateNorm": 0.019036646503154554,
+        "exponents": 120,
+        "negativeZ": 0,
+        "positiveZ": 60,
+        "nonRealZ": 0,
+        "indexTotal": [
+          60,
+          60
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 0,
+            "positiveZ": 13,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              10,
+              9,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              13
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 13,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 0,
+            "positiveZ": 14,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              12,
+              9,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              14,
+              14
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 14,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 0,
+            "positiveZ": 15,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              16,
+              13,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              15,
+              15
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 15,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 0,
+            "positiveZ": 18,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              14,
+              13,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              18,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 18,
+            "allRootsCertifiedAtTruePoint": true
+          }
+        ]
+      },
+      {
+        "point": "T200",
+        "kappa": "200",
+        "certifiedRadiusWeighted": "2.099E-022",
+        "coordinateNorm": 0.041065664144188316,
+        "exponents": 120,
+        "negativeZ": 0,
+        "positiveZ": 60,
+        "nonRealZ": 0,
+        "indexTotal": [
+          60,
+          60
+        ],
+        "blocks": [
+          {
+            "block": "p,P-",
+            "size": 45,
+            "rankOfTraceSymbol": 26,
+            "exponents": 26,
+            "negativeZ": 0,
+            "positiveZ": 13,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              23,
+              22,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              10,
+              9,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              13,
+              13
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 13,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "p,P\u002B",
+            "size": 49,
+            "rankOfTraceSymbol": 28,
+            "exponents": 28,
+            "negativeZ": 0,
+            "positiveZ": 14,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              26,
+              23,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              12,
+              9,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              14,
+              14
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 14,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P\u002B",
+            "size": 59,
+            "rankOfTraceSymbol": 30,
+            "exponents": 30,
+            "negativeZ": 0,
+            "positiveZ": 15,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              31,
+              28,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              16,
+              13,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              15,
+              15
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 15,
+            "allRootsCertifiedAtTruePoint": true
+          },
+          {
+            "block": "k,P-",
+            "size": 63,
+            "rankOfTraceSymbol": 36,
+            "exponents": 36,
+            "negativeZ": 0,
+            "positiveZ": 18,
+            "nonRealZ": 0,
+            "zeroZ": 0,
+            "largestMultiplicity": 1,
+            "inertiaK0": [
+              32,
+              31,
+              0
+            ],
+            "inertiaK0OnKernelOfTraceSymbol": [
+              14,
+              13,
+              0
+            ],
+            "indexOfDynamicalPart": [
+              18,
+              18
+            ],
+            "inertiasCertifiedAtTruePoint": true,
+            "certifiedSignChangesNegative": 0,
+            "certifiedSignChangesPositive": 18,
+            "allRootsCertifiedAtTruePoint": true
+          }
+        ]
+      }
+    ],
+    "familyInference": {
+      "status": "INFERRED from two sampled values of the proportion (r = 1/2 and r = 2) plus the wall members of phase672; not a theorem, not computed for general r",
+      "statement": "the sign of 1 - r^2 decides whether the dilation exponents at the perturbative critical point are oscillatory (|r| \u003C 1: all z negative at kappa = 100) or real (|r| \u003E 1: all z positive), and, in the exploration\u0027s floating-point frozen pencil, on which side of the cone the shells lie; the chirally projected members |r| = 1 (phase672: nothing propagates) are the wall between the two regimes",
+      "convention": "the side of the cone is tied to the Clifford sign convention {G_a,G_b} = \u002B2 g_ab used here; phase672 records that the opposite convention flips it",
+      "exactSupportInThisPhase": "trace-symbol on the source: A_I c = (1 - r^2) x (99, -17) on the same two degree-two coordinates for r = 0, 1/2, 2 (table traceSymbolOnSource); the dilation counts of checks D2, G3, G4",
+      "selection": "no member passes the pre-fixed criteria: the index is mixed in every block for r = 0, 1/2 and 2; existence of the perturbative critical point holds for all three; neither existence nor health selects a proportion"
+    },
+    "frozenPencil": [
+      {
+        "covector": "e0 (horizontal)",
+        "normSquared": "1",
+        "blocks": 16398,
+        "largestBlock": 27,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "(\u002B53263,-53263,0:0)"
+          },
+          {
+            "kappa": "20",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "(\u002B53263,-53263,0:0)"
+          }
+        ],
+        "shells": [
+          {
+            "kappa": "100",
+            "rootsWithMultiplicity": 61425,
+            "negative": 0,
+            "positive": 61425,
+            "nonReal": 0,
+            "distinct": 166,
+            "differentBlockPolynomials": 95,
+            "largestMultiplicityInsideABlock": 8
+          },
+          {
+            "kappa": "20",
+            "rootsWithMultiplicity": 61425,
+            "negative": 0,
+            "positive": 61425,
+            "nonReal": 0,
+            "distinct": 166,
+            "differentBlockPolynomials": 95,
+            "largestMultiplicityInsideABlock": 8
+          }
+        ]
+      },
+      {
+        "covector": "e1 (horizontal)",
+        "normSquared": "-1",
+        "blocks": 16398,
+        "largestBlock": 27,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "(\u002B53326,-53200,0:0)"
+          },
+          {
+            "kappa": "20",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "(\u002B53326,-53200,0:0)"
+          }
+        ],
+        "shells": [
+          {
+            "kappa": "100",
+            "rootsWithMultiplicity": 61425,
+            "negative": 61425,
+            "positive": 0,
+            "nonReal": 0,
+            "distinct": 166,
+            "differentBlockPolynomials": 95,
+            "largestMultiplicityInsideABlock": 8
+          },
+          {
+            "kappa": "20",
+            "rootsWithMultiplicity": 61425,
+            "negative": 61425,
+            "positive": 0,
+            "nonReal": 0,
+            "distinct": 166,
+            "differentBlockPolynomials": 95,
+            "largestMultiplicityInsideABlock": 8
+          }
+        ]
+      },
+      {
+        "covector": "I (trace axis)",
+        "normSquared": "-1",
+        "blocks": 16398,
+        "largestBlock": 27,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          },
+          {
+            "kappa": "20",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          }
+        ],
+        "shells": [
+          {
+            "kappa": "100",
+            "rootsWithMultiplicity": 61425,
+            "negative": 61425,
+            "positive": 0,
+            "nonReal": 0,
+            "distinct": 166,
+            "differentBlockPolynomials": 95,
+            "largestMultiplicityInsideABlock": 8
+          },
+          {
+            "kappa": "20",
+            "rootsWithMultiplicity": 61425,
+            "negative": 61425,
+            "positive": 0,
+            "nonReal": 0,
+            "distinct": 166,
+            "differentBlockPolynomials": 95,
+            "largestMultiplicityInsideABlock": 8
+          }
+        ]
+      },
+      {
+        "covector": "S01 (traceless fibre)",
+        "normSquared": "-1/2",
+        "blocks": 16398,
+        "largestBlock": 27,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          },
+          {
+            "kappa": "20",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          }
+        ],
+        "shells": [
+          {
+            "kappa": "100",
+            "rootsWithMultiplicity": 61425,
+            "negative": 61425,
+            "positive": 0,
+            "nonReal": 0,
+            "distinct": 182,
+            "differentBlockPolynomials": 103,
+            "largestMultiplicityInsideABlock": 7
+          },
+          {
+            "kappa": "20",
+            "rootsWithMultiplicity": 61425,
+            "negative": 61425,
+            "positive": 0,
+            "nonReal": 0,
+            "distinct": 182,
+            "differentBlockPolynomials": 103,
+            "largestMultiplicityInsideABlock": 7
+          }
+        ]
+      },
+      {
+        "covector": "S12 (traceless fibre)",
+        "normSquared": "1/2",
+        "blocks": 16398,
+        "largestBlock": 27,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          },
+          {
+            "kappa": "20",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          }
+        ],
+        "shells": [
+          {
+            "kappa": "100",
+            "rootsWithMultiplicity": 61425,
+            "negative": 0,
+            "positive": 61425,
+            "nonReal": 0,
+            "distinct": 182,
+            "differentBlockPolynomials": 103,
+            "largestMultiplicityInsideABlock": 7
+          },
+          {
+            "kappa": "20",
+            "rootsWithMultiplicity": 61425,
+            "negative": 0,
+            "positive": 61425,
+            "nonReal": 0,
+            "distinct": 182,
+            "differentBlockPolynomials": 103,
+            "largestMultiplicityInsideABlock": 7
+          }
+        ]
+      },
+      {
+        "covector": "e0 \u002B 2 S12 (mixed)",
+        "normSquared": "3",
+        "blocks": 8207,
+        "largestBlock": 42,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          },
+          {
+            "kappa": "20",
+            "rank": 106526,
+            "kernel": 0,
+            "exact": true,
+            "inertia": "not computed"
+          }
+        ],
+        "shells": []
+      },
+      {
+        "covector": "e0 \u002B e1 (null)",
+        "normSquared": "0",
+        "blocks": 8207,
+        "largestBlock": 42,
+        "symbolRank": 122850,
+        "symbolKernel": 106526,
+        "symbolRankExact": true,
+        "compression": [
+          {
+            "kappa": "100",
+            "rank": 49195,
+            "kernel": 57331,
+            "exact": true,
+            "inertia": "not computed"
+          },
+          {
+            "kappa": "20",
+            "rank": 49195,
+            "kernel": 57331,
+            "exact": true,
+            "inertia": "not computed"
+          }
+        ],
+        "shells": []
+      }
+    ],
+    "frozenPencilFloatSideNotes": [
+      "FLOAT SIDE NOTES OF THE EXPLORATION (floating-point generalised eigenvalues per block; NOT re-derived, NOT results of this phase; leading-order background only):",
+      "both signs of the form occur on 138 of the 144 floating-point shells along e1 at kappa = 100 (the exact number of distinct shells is 166, check E4; the signs were not computed exactly)",
+      "family (exploration, float): r = 1/2 at kappa = 100: shells on the same side, range [-0.3407, -0.0029]; r = 2 at kappa = 400: shells on the other side, range [0.00054, 0.0838], both signs on 70 of 82. The full-space operators for r != 0 were not built in this phase",
+      "the floating-point spectrum at the null covector is meaningless (defective pencil) and was discarded by the exploration; only ranks are kept (exact here, check E3)",
+      "superseded by check E4 (exact): \u0027all shells on one side of the cone\u0027; the floating-point counts of distinct shells 144 / 158 (kappa = 100) and 182 / 199 (kappa = 20) are NOT confirmed: exact counts 166 / 182 at both values"
+    ],
+    "verdict": {
+      "existence": "certified for every real kappa, member r = 0, in the 59-dimensional stable subspace; many branches; stabiliser exactly so(1,3) at every point examined",
+      "relationToPrintedEquation": "different theories: perturbative roots separate at order kappa^-4; G - Upsilon is purely quadratic",
+      "health": "no sector passes the pre-fixed criteria; index mixed in every block at every point examined",
+      "selectionOfProportion": "none: r = 0, 1/2, 2 all fail; the sign of 1 - r^2 changes the type of the exponents (inferred from two sampled values)",
+      "notDone": [
+        "full fluctuation space at a true critical point",
+        "base-momentum sector (3904 dimensions)",
+        "classification of the perturbative curve near kappa = 7.9127 (UNRESOLVED; no turning value claimed)",
+        "existence for small kappa at r = 1/2 and r = 2",
+        "form signs on the exact shells; semisimplicity of repeated shell roots inside a block",
+        "zeros outside the stable subspace (the exploration has floating-point ones at kappa = 20; not ported)"
+      ],
+      "correctionsOfTheBrief": [
+        "the Hessian on the invariants is not P-symmetric: P H - (P H)^t = -P A_I; it is symmetric only at the shifted weight",
+        "symmetric criticality fails: the gradient of the reduced cubic is G \u002B A_I T / 2 and A_I c != 0"
+      ]
+    },
+    "labels": {
+      "proved": "exact identity on validated tables or a short argument from exactly computed ingredients",
+      "certified": "exact rational inequality of Newton-Kantorovich or majorant type (phase671\u0027s linked classes); floating point only proposes",
+      "exactAtCentre": "exact computation at the dyadic centre of a certified ball (radius about 1e-22 in the weighted norm)",
+      "certifiedAtTruePoint": "carried from the centre to the true zero by an exact invertibility certificate along the segment (inertias, signs of determinants, non-vanishing entries)",
+      "modular": "ranks modulo 2147483629 are used only as lower bounds next to a verified kernel of complementary dimension, or as full ranks",
+      "floatSideNote": "floating-point statements of the exploration, labelled, not results of this phase",
+      "inferred": "the family statement about the sign of 1 - r^2 (two sampled values)"
+    },
+    "disagreementsWithExploration": [
+      "exact results of the exploration: NONE differs (216, 136751 coefficients of the difference, 59 / 55, 99 and -17, 61/4, 549/64, 549/4, boxes 607/8, 679/8, 679/4, 603/8, all root counts and indices at the points examined, ranks 122850 / 106526 / 49195 / 57331, 69 / 52 / 31 / 26 / 22, 2115/16)",
+      "floating-point side numbers of the exploration that are NOT confirmed: the number of distinct shells of the frozen pencil. Exact here: 166 (horizontal and trace directions) and 182 (traceless fibre directions), the same at kappa = 100 and 20; the exploration: 144 / 158 at kappa = 100 and 182 / 199 at kappa = 20 (eigenvalues rounded to a fixed grid of 1e-6: a counting artefact; its stored floating-point values at kappa = 20, clustered by relative gaps, give 166 and 182, side check port_side_check_shell_clusters.py, run once outside the program)",
+      "a centre-dependent count: non-zero entries of the symmetry defect of the linearised printed equation at kappa = 100: 10140 at my 100-bit centre, 8164 at the exploration\u0027s 60-bit centre (reproduced here by rounding my centre to 60 bits); the generic count is 10140",
+      "method: own interval counts and low ends (chain X 134 intervals from 7.91328; the exploration 125 from 7.913276); coverage with 3 further curves instead of 12; covectors of the frozen pencil are given in the integral Gram frame (the mixed covector has g(p,p) = 3, the exploration\u0027s 5 in its orthonormal frame)",
+      "status: several items are stronger here (see the table upgrades)"
+    ],
+    "upgrades": [
+      "formal self-adjointness: recomputed from the Nomizu map (divergence constant, commutator sum, antisymmetries) on non-invariant fields; the exploration had a hand identity plus one matrix identity",
+      "stabiliser so(1,3): certified at the true critical points (invertible 85 x 85 minor); the exploration: floating-point singular values",
+      "gauge-type directions: exact rank 31 at the centres plus certified invertibility of H; the exploration: floating point",
+      "dilation pencil: indices certified AT THE TRUE critical points; all 60 roots certified at the true point where all are real (r = 0 and 1/2 at kappa = 100; r = 2 at 400 and 200); the exploration: exact at the dyadic centre only, no perturbation argument",
+      "on-shell action density: certified enclosures; the exploration: floating point",
+      "frozen pencil: symbol rank, kernel and both compression ranks EXACT (verified integer kernels); exact inertia of the compression at two covectors; exact shell polynomials on every block: all roots real and on one side of the cone; the exploration: modulo two primes and floating point",
+      "printed equation not symmetric at any weight: certified at the true solution by one entry; the exploration: exact at the centre",
+      "existence for every real kappa: entirely on this phase\u0027s certificates"
+    ],
+    "notPorted": [
+      "floating-point eigenvalues of H and of the linearised printed equation; floating-point dilation exponents of the printed equation (side notes only)",
+      "floating-point arclength runs and their turning values (the exploration itself uses them for nothing certified)",
+      "multi-start search on the full 216 at kappa = 20 (floating point: 4 zeros with components outside the stable subspace; not certified there, not ported)",
+      "the frozen pencil for r = 1/2 and r = 2 and for the linearised printed equation (floating point there)",
+      "multi-start zeros of the members r = 1/2 and r = 2",
+      "the 9 further cover curves of the exploration (3 suffice here); the range [-0.007176, -1/1024) of its cover",
+      "the printed equation\u0027s chain between 8.025159 and 8.03125",
+      "the reduced functional\u0027s own zeros (they are not field-equation solutions)"
+    ],
+    "inputData": {
+      "file": "exploration_starting_guesses.json",
+      "content": "the exploration\u0027s 200 floating-point multi-start zeros (r = 0, 59 coordinates) at kappa = 100, 20, 5, 1, 0; its two index lists of stable coordinates; the pivot list of the invariant basis (copied from phase671\u0027s input file)",
+      "role": "Newton starting guesses and consistency checks of the basis only; no verdict depends on their values"
+    },
+    "method": {
+      "threads": 4,
+      "linked": "phase665 rationals and echelon forms; phase666 exact linear algebra, polynomials with Sturm chains, report class; phase671 geometry, reference Clifford algebra, invariant basis, bilinear tables, certifier, box and minor certificates",
+      "primes": "determinants: the 31-bit primes of the linked table under a row-sum bound; ranks: 2147483629"
+    }
+  },
+  "scope": "OUR analysis of the critical points of one first-order action and of the linearisation around them, on one fixed homogeneous background (total space of Lorentzian metrics over flat four-space, tautological metric, fibre parameter 1/2, signature (7,7)), for the operator family (1 \u002B r Omega^) E3A; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}
