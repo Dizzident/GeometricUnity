@@ -1,0 +1,74 @@
+phase675 PORT - expectations and fixed criteria, written 2026-12-14 BEFORE the C# program of this folder existed or ran.
+Written after reading the exploration x676 (its predictions, outcomes, failure log, scripts a1-a6 and printed outputs) and
+the STUDY texts of phases 674, 667, 666. So these are INFORMED expectations, not blind ones; where I expect to differ from
+the exploration I say so. No number here is compared with any measured value; nothing is a statement about nature and
+nothing is a property of any observed particle. Everything is a statement about OUR reductions of phases 666/667/674.
+
+DEFINITIONS (taken over from the exploration, fixed)
+ D0  a real xi0 != 0 with det(y B + K~) = 0 at s~ = sig~ = 0, y^2 = xi0: a zero eigenvalue of the frozen matrix
+     M = y N + M0 of  om Psi' = M Psi  in the shifted homogeneous frame. Called "frame-dependent zero of the frozen matrix".
+ D2  a real xi0 != 0 where the number of real (or of imaginary) roots s~ of det(s~ A_nu + y B + K~) changes.
+ Rules: x = x(om): M -> (d log om / dx) M.   Psi = S Phi: M -> S^-1 M S - om S^-1 S'.
+
+METHOD FIXED NOW (differs from the exploration where stated)
+ M1 Fermion blocks: phase674's exact reduction code is linked read-only (frame, gamma matrices, operators on the 1920
+    values, highest-weight spaces U_j, exact restriction). Nothing is read from the exploration's binary tables.
+ M2 Bivariate block polynomial R_j(z = s~^2, X = xi): exact integer determinant polynomials in s~ at integer y = 0..m_j/2,
+    interpolation over the integers on the symmetric nodes y = -m_j/2..m_j/2. Evenness in y is to be PROVED (the
+    exploration tested one point): from evenness in s~ at every node together with the transposition symmetry
+    P(s, y) = P(-s, -y) given by a form on the block; then the node count is a proof. One extra node as a self-test.
+ M3 Factors ((s~ -+ m)^2 - 8 xi): exact division in Q[X][z] by the monic B_m. D0 lists: exact factorisation with
+    irreducibility certificates (degree patterns modulo primes), isolating intervals by Sturm bisection.
+ M4 Commuting blocks (j = 9/2, plain spinor): no interpolation is needed: [N, M0] = 0, N^2 = 8, M0 semisimple with rational
+    spectrum give P = prod_m ((s~ - m)^2 - 8 xi)^(mult(m)/2) (joint multiplicities are forced equal because tr(P_m N) is
+    rational). I will still compare with exact determinant polynomials at a few y.
+ M5 sig~-dependence: the quadratic q_m(X; sig) = (X + sig^2 - m^2/8)^2 + m^2 sig^2 / 2 (hand: its roots are
+    m^2/8 - sig^2 +- i m sig / sqrt 2). Divisibility of det(sig~ A_I + y B + K~) by q_m as a polynomial in (sig~, X): exact
+    division at dim + 1 rational values of sig~ (a proof by the degree bound of the remainder) where affordable, otherwise
+    at a labelled list of values.
+ M6 Equivalence om^(M0): (a) algebra by hand; (b) flux form: W = G A_nu; om^(M0) preserves W iff M0^T W + W M0 = 0 iff
+    G K~ and G A_nu have opposite symmetry types (on the 1920 values: G A_nu antisymmetric, G K~ symmetric). Checked
+    EXACTLY here with the four forms of phase674 on both rays, and directly on the blocks with the induced forms.
+    (c) a block where N and M0 do not commute and M0 has rational spectrum (j = 7/2): spectral projectors, S(u) as a
+    Laurent polynomial in u = om^(1/2), the transformation rule as an exact Laurent identity.
+ M7 Scalar control: own coordinate computation of the Laplace-Beltrami operator of the tautological metric with the dual
+    fibre metric linear in mu = lam/(4 lam - 1): polynomial arithmetic in the ten fibre coordinates, exact quotient-rule
+    derivatives at rational Lorentzian points. Hand closed forms derived independently (written in STUDY.md).
+ M8 Regular scalar solution: rational partial sums with a geometric tail bound; monotonicity on [-33/10, 0] by a Sturm
+    count on a truncation with the tail bound subtracted (the exploration had signs at listed points only).
+
+EXPECTATIONS (confidence)
+ P1  (95%) scalar structure constants |dxi|^2/xi^2 = 1 - mu, <du,dxi>/xi = 4 mu - 1, |du|^2 = 4 - 16 mu,
+     box_F xi / xi = 2 + mu, box_F u = 2 - 8 mu, same at every point and for two covectors; det G_F (det g)^5 = -64 (4 lam - 1).
+ P2  (95%) shifted symbol (1 - mu)(s~^2/4 - 1) + (4 mu - 1) s~ sig~ / 2 + (1 - 4 mu) sig~^2 - xi; shift (2, 1); cone
+     exponents +-2 for every lam; xi0 = -(1 - mu) = -(3 lam - 1)/(4 lam - 1); at lam = 1/2: s~^2/8 + s~ sig~/2 - sig~^2
+     - 1/2 - xi; order^2 = 4 + 12 sig~^2; tau^2 - 1/2 against (3/2) tau^2 - 1/2; -1/2 against -15/32.
+ P3  (95%) edge of the sector of functions of det g alone: (1 - 4 mu)/4 = -1/(4 (4 lam - 1)): 5/4 at 1/5, -1/4 at 1/2.
+ P4  (90%) regular solution positive, increasing, convex on [-1, 0]; increasing on [-33/10, 0]; one zero there, inside
+     (-3.30, -3.29).
+ P5  (90%) D0 lists as in the exploration: j = 1/2: 1/32 (4), two real roots of one irreducible degree-10 factor (to the
+     fourth power); j = 3/2: 1/32 (8), 9/32 (4), one real root of a degree-7 factor, two of a degree-10 factor;
+     j = 5/2: 1/32 (8), two of a degree-10 factor; j = 7/2, 9/2: 1/32 (4). No negative D0 value on any block.
+ P6  (85%) exact factors: B_(1/2) with multiplicity 2, 4, 4, 2, 2 on j = 1/2..9/2 and B_(3/2) with multiplicity 2 on
+     j = 3/2 (multiplicity in R_j(z, X)); nothing for m = 5/2, 7/2, 9/2. Equal exact censuses on both sides of every D0 value.
+ P7  (90%) [N, M0] = 0 on j = 9/2 only among the fermion blocks; N^2 = 8 exactly on j = 7/2, 9/2 ONLY; on j = 1/2, 3/2, 5/2
+     N^2 - 8 is non-zero and nilpotent (phase674 C5). The task summary's "N^2 = 8" holds as a statement about eigenvalues
+     on those three blocks, not as a matrix identity. I expect to have to say this.
+ P8  (85%) plain spinor: A_nu^2 = 1/8, shift (2, -1) as for the fermions, [N, M0] = 0, N^2 = 8, spectrum of M0:
+     +-1/2 (48 each), +-3/2 (16 each); D0: 1/32 (48), 9/32 (16).
+ P9  (80%) q_(1/2) divides the sig~-dependent D0 polynomial on j = 9/2 (as the square), 7/2, 1/2; on the plain spinor
+     q_(1/2)^24 q_(3/2)^8 is the whole polynomial. Not predicted: the multiplicities on j = 1/2, 7/2 (guess 2).
+ P10 (90%) flux form: M0^T W + W M0 = 0 exactly, for all four forms, both rays, and on every block: om^(M0) DOES preserve
+     the flux form. What I expect to have to add: preserving the flux form is not the same as preserving the shape of
+     the system; on blocks with [N, M0] != 0 the transformed coefficient N(om) carries non-integer powers of om, so the
+     system is no longer of the first kind at the cone in appearance. The conclusion that then stands: D0 and D2 are
+     not invariant under flux-preserving changes of frame of moderate growth; on the commuting blocks the transformed
+     system has constant coefficients and nothing at all is left.
+ P11 (70%) D2 change points of j = 1/2 in (1/1000, 2): the exploration's four brackets are reproduced; I expect MORE
+     changes than four (its a6 output says "more than one change in this cell" twice and follows only the first).
+     They stay bracketed: the discriminant in z of a factor of degree 24 or so is not cheap.
+ P12 (95%) verdict as recorded by the exploration: not invariant; no threshold for a section observer; artefact.
+
+WHAT WOULD COUNT AS A DISAGREEMENT
+ Any different multiplicity, degree, root count, factor, or a failing identity; a root outside 1e-6 of the exploration's
+ decimal value; a flux-form check that fails. Each is to be reported prominently and the program asserts what it finds.

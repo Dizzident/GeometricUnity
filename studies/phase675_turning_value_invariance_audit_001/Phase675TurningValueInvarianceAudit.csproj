@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- memory discipline: the managed heap may not exceed 7 GiB; the collector is asked to favour a small footprint -->
+    <RuntimeHostConfigurationOption Include="System.GC.HeapHardLimit" Value="7516192768" />
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="6" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="exploration_scripts/**" />
+    <!-- read-only helpers of earlier studies (linked, not copied) -->
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Exact.cs" Link="Linked/P665_Exact.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/UPoly.cs" Link="Linked/P666_UPoly.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Report.cs" Link="Linked/P666_Report.cs" />
+    <Compile Include="../phase674_fermion_operator_exact_reduction_audit_001/Geo.cs" Link="Linked/P674_Geo.cs" />
+    <Compile Include="../phase674_fermion_operator_exact_reduction_audit_001/Blocks.cs" Link="Linked/P674_Blocks.cs" />
+    <Compile Include="../phase674_fermion_operator_exact_reduction_audit_001/Mp.cs" Link="Linked/P674_Mp.cs" />
+    <Compile Include="../phase674_fermion_operator_exact_reduction_audit_001/Tools.cs" Link="Linked/P674_Tools.cs" />
+  </ItemGroup>
+</Project>

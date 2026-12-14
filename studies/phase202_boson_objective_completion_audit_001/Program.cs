@@ -58,6 +58,7 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase675Path = "studies/phase675_turning_value_invariance_audit_001/output/turning_value_invariance_audit_summary.json";
 const string Phase674Path = "studies/phase674_fermion_operator_exact_reduction_audit_001/output/fermion_operator_exact_reduction_audit_summary.json";
 const string Phase673Path = "studies/phase673_fermion_chiral_link_and_frozen_shell_audit_001/output/fermion_chiral_link_and_frozen_shell_audit_summary.json";
 const string Phase672Path = "studies/phase672_adopted_signature_fluctuation_audit_001/output/adopted_signature_fluctuation_audit_summary.json";
@@ -518,6 +519,7 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase675 = File.Exists(Phase675Path) ? JsonDocument.Parse(File.ReadAllText(Phase675Path)) : null;
 using var phase674 = File.Exists(Phase674Path) ? JsonDocument.Parse(File.ReadAllText(Phase674Path)) : null;
 using var phase673 = File.Exists(Phase673Path) ? JsonDocument.Parse(File.ReadAllText(Phase673Path)) : null;
 using var phase672 = File.Exists(Phase672Path) ? JsonDocument.Parse(File.ReadAllText(Phase672Path)) : null;
@@ -1357,6 +1359,12 @@ var fermionOperatorExactReductionAuditPassed = fermionOperatorExactReductionAudi
     && JsonInt(phase674.RootElement, "checksPassed") == 36
     && JsonInt(phase674.RootElement, "checksTotal") == 36
     && JsonInt(phase674.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var turningValueInvarianceAuditMaterialized = phase675 is not null;
+var turningValueInvarianceAuditPassed = turningValueInvarianceAuditMaterialized
+    && JsonString(phase675!.RootElement, "terminalStatus") == "turning-value-invariance-audit-complete-turning-values-are-not-invariant-no-threshold-for-a-section-observer"
+    && JsonInt(phase675.RootElement, "checksPassed") == 27
+    && JsonInt(phase675.RootElement, "checksTotal") == 27
+    && JsonInt(phase675.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -12109,6 +12117,14 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase674!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase674.RootElement, "checksPassed")}; checkCount={JsonInt(phase674.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase674.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase674 artifact not materialized",
         Phase674Path),
+    new ObjectiveChecklistItem(
+        "turning-value-invariance-audit-materialized",
+        "Whether the turning values of the fibre variable in the exact reductions are invariant numbers of the construction that a section observer would see as thresholds: invariance under reparametrisation, the second exponent and equivalence transformations, with a scalar control in closed form; exact, no comparison with observation, no physical claim.",
+        turningValueInvarianceAuditPassed ? "passed" : "failed",
+        turningValueInvarianceAuditMaterialized
+            ? $"terminalStatus={JsonString(phase675!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase675.RootElement, "checksPassed")}; checkCount={JsonInt(phase675.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase675.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase675 artifact not materialized",
+        Phase675Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

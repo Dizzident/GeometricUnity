@@ -30805,3 +30805,22 @@ curvature-set link between the chiral halves, exists on the literal
 background and does not give a shell there. For the fermions no finite closed
 sector exists at all, so nothing further can be said about health. No
 prediction.
+
+### Turning values: Phase675 (2026-12-14)
+
+After Phase674 the only mass-type numbers left in the exact reductions were
+the turning values of the fibre variable. A section observer measures that
+variable, so the idea was that such a value is a threshold and that ratios of
+thresholds are parameter-free. It is not so. The values recorded under that
+name are zeros of a frozen matrix in one frame: each is a curve in the second
+exponent, a rescaling of the unknown moves it, and a flux-preserving change
+of frame removes all of them. Exact counts show no change in the solutions
+there, and the scalar control, solved in closed form, passes through its
+nominal value without incident and has no gap.
+
+Standing for the literal setup over a flat base. The affine symmetry removes
+the base momentum from every exact equation, and what remained, the turning
+values, is frame-dependent. The only invariant locus is the cone. The draft
+supplies no boundary condition along the fibre, no rule for the second
+exponent and no closed sectors, and without them no mass-type number can be
+defined. No prediction.

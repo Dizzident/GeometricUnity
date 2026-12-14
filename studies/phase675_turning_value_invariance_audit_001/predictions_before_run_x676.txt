@@ -1,0 +1,78 @@
+x676 PREDICTIONS, DEFINITIONS AND FIXED CRITERIA - written before any script of this directory existed or ran.
+Sources read first: phase674/666 STUDY texts (and greps of 667/670/672), x675 scripts s2/s4/core/util and its outputs
+out_s4_control / out_s9_factor_control (the recorded turning polynomials). Hand algebra only below.
+Nothing here is compared with any measurement; nothing is a prediction about nature or a property of any particle.
+Labels used later: [proved] [computed] [sampled] [inferred] [recalled] [unresolved].
+
+0. SETTING
+ Y = Aff(4)/O(1,3); invariant metric <b,b'> = h eta(b,b'), <S,S'> = 4L(tr SS' - lam trS trS') (x666 hom.py), i.e. on the fibre
+ G_F(dg,dg) = L[ tr(g^-1 dg g^-1 dg) - lam (tr g^-1 dg)^2 ], base part h g. h = L = 1 unless said; all xi below are xi*L/h.
+ Mode e^{ik.b}|det A|^sig Psi(kA); xi = g^-1(k,k); s = om d/d om = 2 xi d/d xi on a ray.
+ Reduced pencil on a block: P(s~,sig~;xi) = det(s~ A_nu + sig~ A_I + y B + K~ (+M_T)), y^2 = xi, (s~,sig~) the shifted exponents
+ of phase674 (s~ = s+2, sig~ = sig-1 in its sign conventions).
+
+1. DEFINITIONS (fixed now)
+ D0 "x675 turning value" (the definition actually used in x675 reading F4 / phase674): a real xi0 != 0 with
+    TP(xi0) := P(s~ = 0, sig~ = 0; xi0) = 0, i.e. a point of the ray where the FROZEN-coefficient matrix
+    M(xi) = -A_nu^-1 (yB + K~) of the system  om dPsi/d om = M Psi  (shifted frame, sig~ = 0) has the eigenvalue 0.
+    It is NOT by itself a collision of two local exponents and NOT a discriminant.
+ D1 "local exponents at xi" (WKB-type): the roots s~ of P(s~,sig~;xi) = 0 at fixed xi, i.e. eigenvalues of M(xi) in the variable
+    t = log om. Under a change of the ray coordinate x = x(om) alone (same dependent variables) the system becomes
+    dPsi/dx = (d log om/dx) M Psi: every local exponent is multiplied by the same positive function; zeros and collisions keep
+    their place, real/imaginary type is kept.  Under Psi = S(xi) Phi:  M -> S^-1 M S - om S^-1 dS/d om.
+ D2 "turning value proper" (the one I will JUDGE): a real xi0 != 0 at which the number of real roots s~ (or of purely
+    imaginary roots) of P(.,0;xi) changes as xi crosses xi0 (a root of the s~-discriminant with change of root type).
+    "at zero": D0 and D2 together with the colliding pair being +-s~ -> 0 (so z~ = s~^2 changes sign: evanescent <-> oscillatory).
+    Test (exact): Sturm counts of positive and of negative real roots of P in z~ = s~^2 at rational xi on both sides of xi0.
+ D3 "threshold": a value c such that solutions satisfying a STATED admissibility condition exist only for xi on one side of c,
+    or such that a stated self-adjoint operator has spectrum [c, infinity). Without the stated condition/operator: not defined.
+
+2. CRITERIA for "invariant, well-defined number of the construction" (fixed now; all must hold)
+ I1 unchanged under reparametrisation of the ray coordinate (same dependent variables).
+ I2 independent of sig~ on the admissible (unitary) set sig~ in iR, or else it is a curve xi0(sig~), reported as such.
+ I3 unchanged under scalar gauge Psi -> h(xi) Psi with h allowed by the normalisation principle in force (flux-normalisation:
+    |h| constant; phase e^{i theta(xi)} to be tested).
+ I4 unchanged under non-scalar equivalences Psi -> S(xi) Psi that preserve the flux form and the singularity type (regular
+    at xi = 0, rank one at infinity) - in particular under changing the first-order form of one and the same equation, and
+    under a change of frame along the ray. A number that moves under I3 or I4 is NOT a property of the solutions.
+ I5 (meaning) in an exactly solvable block the exact solutions show a change of character AT xi0 (not merely near it).
+ Recalled standard facts used as the yardstick: the invariants of a linear ODE system under rational gauge equivalence are
+ its singular points, the exponents modulo integers at regular singular points, the formal data at the irregular point
+ (here lambda^2 = 8, and the power), and monodromy/Stokes data. An interior regular point is never an invariant.
+
+3. HAND RESULTS / PREDICTIONS
+ H1 scalar control, -box phi = 0 (and = m2 phi), mode f = |det g|^a F(xi), sig = 2a, dual fibre metric
+    <du,dv> = (1/L)[tr(g du g dv) - mu (tr g du)(tr g dv)], mu = lam/(4 lam - 1) (= 1/2 at lam = 1/2, = -1 at lam = 1/5).
+    With u = log|det g|: |d xi|^2 = (1-mu) xi^2, Lap_F xi = (5/2 - mu) xi, <du,d xi> = (4mu-1) xi, |du|^2 = 4 - 16 mu,
+    Lap_F u = 0, box = (1/h) g^{mu nu} d d + Lap_F + (1/2)<du, d.>.  At lam = 1/2 the symbol in (s,sig) is
+        s^2/8 + s sig/2 - sig^2 + s - sig - xi  =  s~^2/8 + s~ sig~/2 - sig~^2 - 1/2 - xi,   s~ = s+2, sig~ = sig+1
+    (same half-density shift as the fermions up to the sign convention of sig: consistency check).
+    => at sig~ = 0: s~^2 = 4 + 8 xi: exponents z~ = 4; D0 = D2 turning value xi0 = -1/2 (L/h units); lambda^2 = 8.
+    Exact solutions: Bessel functions of order rho = sqrt(4 + 12 sig~^2) in z = sqrt(8|xi|): J,Y for xi < 0 (oscillatory),
+    I,K for xi > 0.  PREDICT: (i) xi0(sig~ = i tau) = tau^2 - 1/2 in the homogeneous gauge, (3/2)tau^2 - 1/2 after the
+    phase gauge om^{2 i tau}; (ii) Liouville form in z instead of log z gives -15/32 instead of -16/32;
+    (iii) homogeneous-sector threshold = |du|^2/16 = (1-4mu)/4: 5/4 at lam = 1/5 (reproduces phase666), -1/4 at lam = 1/2.
+    (iv) general lam: computed by script, not predicted.
+ H2 fermion control blocks: I PREDICT that 1/32 and 9/32 are NOT D2 turning values: the pattern "exponent z~ = 1/4 at xi = 0
+    and zero at xi = +1/32, principal part s~^2 = 8 xi" fits factors ((s~ -+ 1/2)^2 - 8 xi) (and (s~ -+ 3/2)^2 - 8 xi for
+    9/32): a REAL local exponent passing through zero while all local exponents stay real for xi > 0; no change of type.
+    (60%: exactly this factor form on j = 9/2; 80%: no change of real-root count across 1/32 on j = 9/2.)
+    The irrational values (0.017.., 0.29.., 0.30.., 0.33.., 0.83.., 0.84.., 0.87..): not predicted; tested by D2.
+ H3 sig~-dependence: TP depends on sig~; turning values are curves. For sig~ = i tau the polynomial is complex unless it is
+    even in sig~ at s~ = 0; if even: a real curve xi0(tau) (as in the scalar). 70%: 1/32 moves with sig~.
+ H4 shift dependence: P(c,0;xi) = 0 has roots moving with c (trivial; shown on j = 9/2).
+ H5 verdict expected: (a) NO - not invariant: D0 values depend on sig~ (curves), on the gauge (I3 phase gauge, I4), and are
+    interior regular points; at most "numbers of the homogeneous frame at sig~ = 0". (c) no provable threshold: for the scalar
+    the regular solution is an entire function of xi, non-zero for a.e. xi of both signs; the solution decaying on the
+    evanescent side is singular on the cone xi = 0. The only invariant locus is xi = 0 and the only invariant scales are
+    lambda^2 = 8 (L/h units) and the exponents. (e) artefact. Could be wrong if the blocks show genuine type changes that are
+    sig~-independent - then lists and ratios will be reported as "frozen-frame numbers", still not thresholds.
+ H6 plain spinor (Dirac operator gamma^a nabla_a on S, 128-dim): same shift; D^2 = box-type + R/4 (R = -10); expect exponents
+    and D0 values of the same kind (half-odd-shifted Bessel factors). Numbers not predicted.
+ H7 bosonic commutator member (2136 exponents): attempted only if time allows; otherwise [unresolved], said so.
+ H8 chiral member 3789/(4 kappa^2): by definition D0; judged by the same criteria; expected: asymptotic (WKB, large xi) meaning
+    only, value moves continuously with fibre momentum since the fibre form restricted to span(nu, tr) is indefinite.
+
+4. WHAT WOULD COUNT AS SURVIVAL
+ A number survives only if I1-I4 hold (or it is one of the recalled invariants). A ratio of two D0 values is reported as
+ parameter-free ONLY with its exact status ("ratio of two zeros of the frozen matrix in the homogeneous frame at sig~ = 0").
