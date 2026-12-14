@@ -1,0 +1,107 @@
+x680 PREDICTIONS AND FIXED READINGS — written 2026-12-14 BEFORE any script of this directory existed or ran.
+Hand reasoning plus reading of x667/x668/x672/x673 scripts and outputs and of the phase 665-672, 677 study texts.
+Nothing here is compared with any measurement; nothing is a prediction about nature. Status "inferred (hand)" unless
+marked [recalled] (= read in an earlier output, hence NOT blind).
+
+0. SETTING (fixed)
+ Y = Aff(4)/O(1,3), tautological metric, lambda = 1/2, L = n_E = 1, signature (7,7); frame, Gram and Clifford convention
+ of x672 (g = 1,-1,-1,-1 | -2,-2,-2,2,2,2 | 2,6,3 | -1; {G_a,G_b} = 2 g_ab); pairing P = <s,t> = sum_j g^jj(-scal(s_j t_j)).
+ Operator family O_r = (1 + r Om^) E3A, Om^ = Omega/48, r = beta/alpha; main member r = 0. Family samples: r = 1/2, 2
+ (and r = +-1 only as a control against phase672).
+ Action density (transgression coefficients, phase668):
+   I(T) = <T, O(F_B)> + (1/2)<T, O(d_B T)> + (1/3)<T, O(T^T)> + (kappa/2)<T,T>.
+ Upsilon(T) = c + D T + Q(T,T) + kappa T   (c = O(F_B), D = O d_B on invariants, Q = O(T^T); tables of x672).
+
+1. DEFINITIONS FIXED NOW
+ G1 (the gradient that counts). G(T) := the Euler-Lagrange expression of the FULL action (variations of compact support,
+    not only invariant ones), evaluated on an invariant T:
+        G(T) = c + (1/2)(D + D*) T + (1/3) N(T) + kappa T,
+    D* = FORMAL adjoint of the differential operator O d_B evaluated on invariant fields, N(T) = P-gradient of the cubic
+    form c3(T) = <T, Q(T,T)> (algebraic, so its P-gradient inside the invariants is the true one: so(1,3) is semisimple
+    and P is non-degenerate on the invariants).
+ G2 (the reduced functional). G_red(T) := P-gradient of the cubic polynomial I restricted to the 216 invariants
+        = c + (1/2)(D + D^dag) T + (1/3)N(T) + kappa T,  D^dag = P-adjoint of the 216 x 216 matrix D.
+    HAND CLAIM: G_red != G. Aff(4) is NOT unimodular (tr ad(I) on the translations != 0), an invariant vector field has
+    non-zero divergence, so the pointwise integration by parts leaves a term: P D - (P D)^t = al P A_I with A_I = sigma(tr)
+    (symbol in the dilation direction), al != 0 [recalled: x673's partial log printed al = -1 for E3A]. This is the
+    known failure of the principle of symmetric criticality for non-unimodular groups (as for Bianchi class B). Palais'
+    theorem needs a compact group (or an isometric action on a Riemannian Hilbert manifold); neither holds here
+    (non-compact, non-unimodular group; indefinite pairing). What survives is the elementary equivariance statement: the
+    full Euler-Lagrange expression is Aff(4)-equivariant, so it maps invariants to invariants, and G(T) = 0 for an
+    invariant T is the full field equation at T. THEREFORE: critical points are defined by G = 0 (G1). Zeros of G_red
+    are reported separately and are NOT field-equation solutions.
+ G3 (what "symmetric Hessian" means). H = dG(T) = D + (1/3) dN(T) + kappa is the restriction of a formally self-adjoint
+    operator, but on the strictly invariant modes (weight sig = 0 of |det A|^sig) P H is NOT symmetric: P H - (P H)^t =
+    al P A_I. It is symmetric on the shifted weight: modes |det A|^sig x invariant, H(sig) = sig A_I + H, sig~ = sig + al/2.
+    The check requested as "dG exactly symmetric" is therefore replaced, BEFORE the run, by the two exact checks
+       (i-a) P dN(T) symmetric at random rational T;   (i-b) P D - (P D)^t = al P A_I, P A_I antisymmetric, for O_r.
+    If (i-b) holds with one constant al, the formal self-adjointness D* = D holds on the invariants and G = c + D T +
+    (1/3)N(T) + kappa T, i.e. G - Upsilon = (1/3)N(T) - Q(T,T) is PURELY QUADRATIC (same source, same linear part).
+    Independent validation of N: N(T) = 2 Q(T,T) + 2 mid(T), mid_j = -sum_{a != b, both != j} g^a g^b T_a G_j G_a G_b T_b
+    [phase669's formula, recalled], evaluated with the dictionary reference Clifford code at random invariant T.
+
+2. CRITERIA. K1-K5, readings I1-I5, C1-C3 and the verdict rule are adopted VERBATIM from
+ /tmp/claude-1000/s/072839315055/scratchpad/x668/predictions_before_run.txt (section 2). R1-R4 of x673 (vacuous case,
+ frozen pencil with connection terms dropped, index, residue sign for linear pencils) are adopted verbatim. Further
+ readings fixed NOW:
+ D1 (dilation sector = the exact homogeneous sector where the criteria apply). Pencil on the 216 invariants
+       L(sig~) = sig~ P A_I + K0,  K0 := symmetric part of P H (= P H - (al/2) P A_I).
+    Exponents = roots of det L; unitary axis sig~ = i mu. With z = sig~^2 (det is even in sig~):
+       K1: det L not identically zero;  K2: all z real;  K3: all z < 0 (z = 0 and z > 0 reported separately);
+       K4: Krein index of the dynamical part := inertia(K0) - inertia(K0 restricted to ker A_I) is (N,0) or (0,N) on each
+           block closed under the pencil (definite; equivalently sign(mu x flux) constant);
+       K5: det squarefree in z on each block (no Jordan chain), chains inside ker A_I classified separately.
+    A block with no exponent is "non-dynamical (vacuous)", not healthy-with-content.
+ D2 ("[replaced in the port: weight-zero matrix]" at weight 0). Eigenvalues of H itself on the 216 (non-symmetric): reported in floating point as
+    labelled information only (real / complex, signs); no criterion is attached to them. Zero modes: exact (invertibility
+    certified through the Newton-Kantorovich certificate of the critical point). Gauge directions: the 31-dimensional span
+    of d_A eps = [A_a, eps] (A = B + T, eps an invariant zero-form, phase671) is tested for membership in ker H.
+ D3 (exactness at irrational points). A certified critical point is known only inside a ball around a rational centre.
+    Inertias, ranks and Sturm counts are computed EXACTLY AT THE RATIONAL CENTRE and labelled "computed at the centre";
+    they are statements about the true critical point only where a perturbation argument is given. This is fixed now.
+ D4 (equation-first comparison). For Lam = dUpsilon at the phase671 solution: (a) float spectrum on the 216 (labelled);
+    (b) is P Lam - (P Lam)^t - al P A_I zero? (c) the norm-square reading: the pencil Lam(sig)^dag Lam(sig) is not analysed
+    beyond the count of exponents of det(sig A_I + Lam) and their type (real z / complex), Sturm-exact at the centre if cheap.
+ D5 (frozen pencil, full V). E(p) = i sigma(p) + M_alg, M_alg = kappa + (1/3) dN(T) on V = m* (x) Cl (229376 dims).
+    "Compression" := the form P M_alg restricted to ker sigma(p). Auxiliary directions = rank of the compression;
+    hidden-constraint/extra-invariance candidates = its kernel. If the full-V computation at a certified critical point
+    is not reachable within the limits, the fallback (fixed now) is: (1) the first-order-in-1/kappa statement
+    M_alg = kappa + (1/3)dN(-c/kappa) + O(kappa^-2) with T replaced by the EXACT rational leading term -c/kappa
+    (degree-one T, sparse), labelled "leading-order background, not a critical point"; (2) the kappa -> infinity limit
+    M_alg = kappa, where the frozen pencil is that of phase672 E3 (17 shells) [recalled]. No other substitute.
+ D6 (family). r = 1/2 and 2: same items as for r = 0 restricted to: stable subspace, tail box, existence at the
+    representative kappa, Krein index of the dilation sector at kappa = 100.  "Selects a proportion" would mean: a
+    criterion K1-K5 (D1 reading) passes with content for some r and fails for others, or critical points exist only for
+    some r. A merely quantitative dependence on r is "no selection".
+ Representative kappa (fixed now): 100 (large), 20 (moderate), and the smallest of {8, 5, 2, 1} at which the perturbative
+    branch still exists (small); negative kappa through the involution if it holds, else kappa = -100, -20 directly.
+
+3. PREDICTIONS
+ P1 [recalled for r = 0, guess for Om E3A] (i-b) holds with al = -1 for every r. tau = tr ad_m(I) decides the constant.
+ P2 N = 2(Q + mid) exactly; Delta := G - Upsilon = (2/3) mid - (1/3) Q, purely quadratic. Delta vanishes on multiples of
+    the uniform T0 = G_a e^a (phase665, other signature) (80%); Delta(c,c) != 0 because c has two different coefficients
+    (-21/4, -15/4) (60%) -> EQ and AC perturbative roots agree through order kappa^-2 and separate at order kappa^-3;
+    if Delta(c,c) = 0 the separation is at order kappa^-4 or later.
+ P3 The grade involution works for G as for Upsilon: G_kappa(alpha T) = -alpha G_(-kappa)(T) (90%).
+ P4 Smallest G-stable subspace containing c: the same 55-dimensional coordinate subspace W (65%); otherwise larger, <= 59
+    (k and P-even).
+ P5 Perturbative root: unique in an explicit box for |kappa| >= kappa*, kappa* between 50 and 150 (x672: 603/8).
+ P6 Continuation downward ends in a fold at kappa between 3 and 15 (70%); other branches exist; a real critical point for
+    every real kappa (55%: odd-dimensional-degree argument is not available, pure guess from x672).
+ P7 At critical points: stabiliser in so(7,7) = so(1,3), dim 6; on-shell I = -(1/(2 kappa)) <c,c> + O(kappa^-2), != 0;
+    Upsilon(T_AC) = -Delta(T,T) != 0 of size kappa^-2.
+ P8 Hessian on the 216 at kappa = 100: invertible, no zero mode, no gauge direction in the kernel (the kappa term breaks
+    the inhomogeneous shift). Dilation sector: 120 exponents (the E3C T = 0 problem is conjugate to kappa - E3A d_B and had
+    120 [recalled]); at kappa = 100 all z < 0, squarefree; Krein index mixed, near (64,56) [recalled analogue]: K4 FAILS.
+    At kappa = 20: some z > 0 or non-real.
+ P9 Frozen pencil at large kappa: compression of M_alg to ker sigma(p) non-degenerate (ker sigma and im sigma are
+    complementary because sigma^2 is semisimple [recalled phase672 E3]) -> every symbol-kernel direction is auxiliary, 0
+    hidden constraints at generic large kappa; 17 shells at leading order with both signs of the form: K3/K4 fail.
+    With T != 0 the shells depend on direction (only so(1,3) covariance left).
+ P10 EQ: Lam on the 216 has complex eigenvalues (D has); P Lam not symmetric even after the shift.
+ P11 Family: r = 1/2 and 2 behave like r = 0 qualitatively (critical points exist, perturbative box, mixed Krein index);
+    r = +-1 is the only special proportion (nothing propagates, phase672). No health criterion selects r (70%).
+ P12 Verdict expected: (a) yes, for |kappa| large certified, several branches; (b) differ at order kappa^-3; (c) content
+    present, criteria fail (K4, and K3 in the frozen reading); (d) no; (e) al, the stable dimension, exponent counts.
+ Least sure: P2's order of separation; P4; P6; whether the full-V compression is reachable at all (expected: only the
+ fallback D5(1)/(2)); the block sizes of the dilation determinant with T != 0.

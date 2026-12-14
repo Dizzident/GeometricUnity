@@ -86,7 +86,16 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 679. Phases 677-678 done 2026-12-14 after a SECOND
+NEXT FREE PHASE NUMBER: 680. Phase679 done 2026-12-14: for the
+anticommutator-type operator family (the one the author's stated requirements
+are consistent with) critical points of the action exist on the literal
+background for every value of the constant (certified), differing from the
+printed equation's solutions at fourth order. Content propagates around them
+but the index is mixed in every block; no sector passes the pre-fixed
+criteria and no proportion in the family is selected. NOTE: the symmetry
+group is not unimodular, so symmetric criticality fails on this background.
+See the journal entry "Anticommutator family: Phase679".
+Phases 677-678 done 2026-12-14 after a SECOND
 SOURCE AUDIT (the author's 2013 lecture transcript on his site and a 2025
 lecture transcript; neither is stored in the repo). Phase677: the lecture's
 requirements exclude the commutator-type operator and are consistent with the

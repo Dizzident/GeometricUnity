@@ -533,6 +533,7 @@
     <PhaseProject Include="../studies/phase676_fibre_normalisability_audit_001/Phase676FibreNormalisabilityAudit.csproj" />
     <PhaseProject Include="../studies/phase677_lecture_desiderata_operator_and_chirality_audit_001/Phase677LectureDesiderataOperatorAndChiralityAudit.csproj" />
     <PhaseProject Include="../studies/phase678_round_base_total_space_and_displacement_audit_001/Phase678RoundBaseTotalSpaceAndDisplacementAudit.csproj" />
+    <PhaseProject Include="../studies/phase679_anticommutator_action_critical_point_audit_001/Phase679AnticommutatorActionCriticalPointAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

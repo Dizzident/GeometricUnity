@@ -1,0 +1,70 @@
+PHASE679 PREDICTIONS, RECORDED BEFORE ANY C# CODE OF THIS PHASE EXISTED OR WAS RUN
+================================================================================
+Written 2026-12-14 after reading the exploration (label x680: its pre-run file, its outcome file including the
+section of failures, its scripts and logs) and the study texts of phases 666, 668, 671, 672, 677, and before
+writing any source file of this phase. I have therefore SEEN the exploration's numbers; what follows is what I
+expect my own exact re-derivation to give and where I expect it to differ, fall short, or go further. Nothing here
+is compared with any measurement; nothing carries a unit; nothing is a statement about nature. Status of every
+item: expectation only.
+
+Plan fixed now (so that later deviations are visible)
+ * Tables on the 216 invariants from phase671's linked classes (geometry, reference Clifford algebra, invariant
+   basis, bilinear table builder). Members with the volume element: NOT by a new table builder but from two tables
+   (anticommutator type and the type with the opposite sign on the right) glued by parity and multiplied by the
+   matrix of left multiplication with the normalised volume element; validated against the reference algebra.
+ * N = pairing-gradient of the cubic <T, O(T^T)>, built from the bilinear table; validated (a) against phase669's
+   formula N = 2(Q + mid) in the reference algebra and (b) by directional derivatives of the reference cubic.
+ * Certificates: phase671's certifier, box and minor-certificate classes, linked unchanged; own chains, own
+   junction checks, own point certificates. Starting guesses for the non-perturbative zeros: the exploration's
+   multi-start zeros (an input file); the curves between them are followed by my own floating-point continuation
+   and every statement rests on my own certificates.
+ * Dilation pencil: exact determinant polynomials at dyadic centres (multi-modular with a Hadamard bound), exact
+   Sturm counts, exact inertias. NEW relative to the exploration: a perturbation argument from the centre to the
+   true critical point: (i) inertias by invertibility certificates over the certified ball; (ii) the sign of the
+   determinant at rational test points separating the real roots, again by invertibility over the ball.
+ * Frozen pencil on the full space: own sparse operators, exact kernels of the symbol block by block (modular
+   echelon form, rational reconstruction, exact verification), compression rank modulo a prime (a full rank
+   modulo a prime is a full rank). Shell spectra are floating point in the exploration and will NOT be ported as
+   results.
+ * Limits: 4 workers, about 6 minutes, below 8 GB.
+
+P-A  Gradient. I expect: G - Upsilon purely quadratic, non-zero in all 216 components, trivial radical, zero on the
+     three degree-one invariants at r = 0; stable subspaces 55 and 59; involution for all three maps. The count
+     of coefficients of the difference (136751 in the exploration) depends on the storage convention (pairs a <= b
+     after cancellation); I expect the same number because the basis is the same, 80%.
+P-B  P D - (P D)^t = -P A_I on all entries for r = 0, 1/2, 2; tr ad_m(e_I) = 1. The adjoint recomputed from the
+     Nomizu map: I expect the three ingredients (divergence of an invariant field = -tr ad_m, sum of commutators of
+     the Nomizu action with the symbols = symbol of the trace covector, antisymmetry of symbols and of the Nomizu
+     action for the pairing) to hold exactly and to give D* = D on all fields, CONFIRMING the exploration (90%).
+     A_I c: two non-zero components 99 and -17 (same basis).
+P-C  Box 607/8 (r = 0), 679/8 (r = 1/2), 679/4 (r = 2), 603/8 (printed equation): same procedure as phase671's box
+     class, so I expect them to pass (85%; the exploration pads the constant by 1e-12 on W, phase671's class only
+     on the full system: a marginal difference could move one of them by 1/8).
+     Series: a_4 differs by 61/4 on one degree-two coordinate (r = 0), by 549/64 (r = 1/2). Certain if the tables
+     agree.
+     Chain X: I expect ONE certified curve from the box down to about 7.914; I do not expect to get closer to
+     7.9127 than the exploration (its last intervals have half-width 1e-8). My interval count will differ.
+     Coverage: I expect to close [-1/1024, 607/8] with three further curves (through the exploration's zeros
+     no. 1 at kappa = 0, no. 2 and no. 1 at kappa = 1) plus X, if my floating-point continuation stays on those
+     curves (70%). If it does not within the run time, a stated sub-range will be recorded.
+     Multiplicity: all 200 stored zeros re-certified and pairwise distinct: 69/52/31/26/22 (80%; a few large
+     zeros may fail my certificate at 60 fractional bits and would then be retried at higher precision).
+     Stabiliser: exactly 6 at the certified points (as in phase671).
+P-D  Counts at centres as in the exploration: X(100) 60/0/0 with (8,18),(22,6),(6,24),(28,8); X(20) 58/0/2;
+     X(8) 50/0/10; M(100) 17/13/30 with (61,59). My centres are different dyadic points (own certificates), the
+     counts should not depend on that. Perturbation argument: I expect the Krein-type indices to be certified at
+     the TRUE critical points everywhere, and the root counts to be certified at the true point where all 60
+     roots are real (X(100), r = 0 and 1/2; the r = 2 points). Where non-real roots occur I expect only
+     one-sided statements (lower bounds on the real roots) at the true point (stated now).
+P-E  Symbol rank 122850, kernel 106526, compression of full rank at the six non-null covectors; at the null
+     covector rank 49195, kernel 57331. I expect to make the non-null statements exact (verified integer kernel
+     bases; full rank modulo a prime). For the null covector: rank of the compression exact only if the kernel
+     of the compression lifts and verifies (60%); otherwise labelled modular.
+P-F  Control: the printed equation's box 603/8 and a certified chain from about 8.03 (phase671); Lambda invertible
+     and not symmetric at any weight at the true solution (by one certified non-zero defect entry).
+P-G  r = 1/2: chain to about 6.86; same block pattern. r = 2: chain on about [126.65, 170.25]; all 60 z positive;
+     (60,60).
+P-H  Disagreements expected: none in exact numbers (65%). Most likely places for a difference: interval counts and
+     low ends of chains (method), the coefficient count of the difference, the box constants by one step.
+Least sure: whether three curves suffice for the coverage inside the run time; the null-covector kernel lift; the
+sign-separation certificates near the cluster of roots (the roots near z = -2440 at kappa = 100 are 1e-2 apart).

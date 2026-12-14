@@ -142,7 +142,8 @@ back, NO new phase directory may be created outside this table.
 | 676 | Fibre normalisability audit | DONE 2026-12-14: square-integrability along the fibre alone is not a self-adjoint condition in the reduced sectors (one end is limit-circle); it admits a continuum; with an added boundary condition every level moves with a free phase; no level is a value of squared base momentum. |
 | 677 | Lecture desiderata, operator and chirality audit | DONE 2026-12-14: the author's lecture requirements exclude the commutator-type member and are consistent with the two-dimensional anticommutator-type family (proportion free); nilpotency alone selects nothing; the 2025 chirality assignment favours eq. 9.18. |
 | 678 | Round base, total space and displacement audit | DONE 2026-12-14: over a round sphere the radius is not a parameter of the total space; the displacement tends to the flat-base value, not zero; no relation between base harmonic labels and a mass-type quantity. |
-| 678+ | Unassigned - extend this registry before use | - |
+| 679 | Anticommutator action critical point audit | DONE 2026-12-14: for the operator family the author's requirements point to, critical points of the action exist for every value of the constant and differ from the printed equation's solutions at fourth order; content propagates but with mixed index in every block; no proportion is selected. |
+| 679+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
