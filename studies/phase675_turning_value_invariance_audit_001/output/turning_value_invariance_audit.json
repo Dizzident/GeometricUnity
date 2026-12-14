@@ -1,0 +1,678 @@
+{
+  "phaseId": "phase675-turning-value-invariance-audit",
+  "terminalStatus": "turning-value-invariance-audit-complete-turning-values-are-not-invariant-no-threshold-for-a-section-observer",
+  "checksPassed": 27,
+  "checksTotal": 27,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "C1-scalar-structure-constants-by-coordinate-laplace-beltrami-agree-with-the-hand-derivation",
+      "passed": true,
+      "detail": "fibre metric G_F = tr(g^-1 dg g^-1 dg) - lam (tr g^-1 dg)^2 in the ten coordinates g_ab at 3 pseudo-random rational Lorentzian points g = A eta A^T: (G_0 - lam G_1)((4 lam - 1) Ga - lam Gb) = (4 lam - 1) 1 as a polynomial identity in lam (three exact matrix identities per point), i.e. the dual metric is tr(g p g p\u0027) - mu tr(g p) tr(g p\u0027) with mu = lam/(4 lam - 1): True; det G_F (det g)^5 = -64 (4 lam - 1) (degree at most 10 in lam, tested at lam = 0..10 at every point), so the fibre volume is |det g|^(-5/2) and the weight of Y is |det g|^(-2): True. With box_F f = |det g|^2 d_i(|det g|^(-2) G^ij d_j f), u = log|det g|, xi = g^-1(k,k) (exact quotient-rule derivatives of polynomials): the five constants are the same at the three points: True; the same for a second covector: True; equal to the hand values 1 - mu, 4 mu - 1, 4 - 16 mu, 2 \u002B mu, 2 - 8 mu: True. In lam: |d xi|^2/xi^2 = ((3) lam \u002B (-1)) / (4 lam - 1); \u003Cdu,d xi\u003E/xi = ((0) lam \u002B (1)) / (4 lam - 1); |du|^2 = ((0) lam \u002B (-4)) / (4 lam - 1); box_F xi/xi = ((9) lam \u002B (-2)) / (4 lam - 1); box_F u = ((0) lam \u002B (-2)) / (4 lam - 1). point 1 (det g = -2809/576, xi = -657349/25281): dual-metric identities True; |d xi|^2 / xi^2 = (1) - (1) mu; \u003Cdu, d xi\u003E / xi = (-1) - (-4) mu; |du|^2 = (4) - (16) mu; box_F(xi) / xi = (2) - (-1) mu; box_F(u) = (2) - (8) mu | point 2 (det g = -1225/1296, xi = -4828/245): dual-metric identities True; |d xi|^2 / xi^2 = (1) - (1) mu; \u003Cdu, d xi\u003E / xi = (-1) - (-4) mu; |du|^2 = (4) - (16) mu; box_F(xi) / xi = (2) - (-1) mu; box_F(u) = (2) - (8) mu | point 3 (det g = -1024/81, xi = -43153/4096): dual-metric identities True; |d xi|^2 / xi^2 = (1) - (1) mu; \u003Cdu, d xi\u003E / xi = (-1) - (-4) mu; |du|^2 = (4) - (16) mu; box_F(xi) / xi = (2) - (-1) mu; box_F(u) = (2) - (8) mu"
+    },
+    {
+      "checkId": "C2-scalar-shifted-symbol-for-general-fibre-parameter",
+      "passed": true,
+      "detail": "symbol of box on e^(ik.b) |det g|^(sig/2) xi^(s/2), assembled by the chain rule from the five computed constants: (-4) sig^2 mu \u002B (2) s sig mu \u002B (-4) sig mu \u002B (-1/4) s^2 mu \u002B (1) s mu \u002B (-1) xi \u002B (1) sig^2 \u002B (-1/2) s sig \u002B (1) sig \u002B (1/4) s^2 \u002B (1/2) s. With s~ = s \u002B 2, sig~ = sig \u002B 1 it has no term linear in s~ or sig~: True, and equals the hand form (1 - mu) s~^2/4 \u002B (4 mu - 1) s~ sig~/2 \u002B (1 - 4 mu) sig~^2 - (1 - mu) - xi: True. At lam = 1/2 (mu = 1/2): s~^2/8 \u002B s~ sig~/2 - sig~^2 - 1/2 - xi: True. The shift (2, 1) is the half-density shift of the fermion blocks (2, -1) up to the sign convention of the second exponent."
+    },
+    {
+      "checkId": "C3-scalar-cone-exponents-plus-minus-two-and-frame-zero-minus-(3lam-1)/(4lam-1)",
+      "passed": true,
+      "detail": "at sig~ = 0 the shifted symbol is (1 - mu)(s~^2/4 - 1) - xi exactly: True. So for EVERY lam the cone exponents are s~ = \u002B-2, the frame-dependent zero of the frozen matrix (s~ = sig~ = 0) is xi0 = -(1 - mu) = -(3 lam - 1)/(4 lam - 1) (numerator -3 lam \u002B 1: True; -1/2 at lam = 1/2, -2 at lam = 1/5), and lambda_infinity^2 = 4/(1 - mu) = 4 (4 lam - 1)/(3 lam - 1) (8 at lam = 1/2, 2 at lam = 1/5). xi0 = -(cone exponent)^2 / lambda_infinity^2 = -4 (1 - mu)/4. Here D0 and D2 coincide (one pair \u002B-s~ meeting at zero)."
+    },
+    {
+      "checkId": "C4-scalar-bessel-type-form-order-squared-4-plus-12-sigma-squared",
+      "passed": true,
+      "detail": "at lam = 1/2 the shifted symbol is (1/8)(s~ \u002B 2 sig~)^2 - (3/2) sig~^2 - 1/2 - xi: True. With s^ = s~ \u002B 2 sig~ (multiplication of the unknown by om^(2 sig~); a pure phase om^(2 i tau) for sig~ = i tau): (om d/dom)^2 H = (4 \u002B 12 sig~^2 \u002B 8 xi) H, i.e. with z = sqrt(8 |xi|), z^2 W\u0027\u0027 \u002B z W\u0027 = (order^2 \u002B- z^2) W, order^2 = 4 \u002B 12 sig~^2 [the last step is the chain rule om d/dom = z d/dz, by hand]: Bessel functions J, Y on xi \u003C 0 and I, K on xi \u003E 0. Frame-dependent zero for sig~ = i tau in the homogeneous frame (s~ = 0): xi0 = tau^2 - 1/2; in the frame s^ = 0: xi0 = (3/2) tau^2 - 1/2: True. order^2 = 4 - 12 tau^2 = -8 xi0 in that frame: the order is imaginary exactly when tau^2 \u003E 1/3, exactly when (3/2) tau^2 - 1/2 \u003E 0: the turning point has then moved to xi \u003E 0."
+    },
+    {
+      "checkId": "C5-scalar-regular-solution-nothing-happens-at-the-turning-value",
+      "passed": true,
+      "detail": "lam = 1/2, sig~ = 0 (sig = -1): the symbol at s = 2m is m(m\u002B2)/2: True, so box(e^(ik.b) |det g|^(-1/2) F) = 0 with F = sum c_m xi^m has c_m m(m\u002B2)/2 = c_(m-1): F_reg(xi) = sum_m (2 xi)^m / (m! (m\u002B2)!), entire in xi. Exact enclosures at xi = -1/2: F in [0.352834028615637, 0.352834028615637], F\u0027/2 in [0.128943249474402, 0.128943249474402], F\u0027\u0027/4 in [0.033995719807568, 0.033995719807568]; at xi = -15/32: F in [0.360959666807180, 0.360959666807180]. On intervals [Sturm count on the truncation with the tail bound subtracted]: F \u003E 0 on [-1, 0]: True (derivative order 0: truncation at 40 terms minus the tail bound (below 1e-50: True) is positive at 0: True; its real roots in (-2001/1000, 1/1000]: 0); F\u0027 \u003E 0 on [-33/10, 0]: True (derivative order 1: truncation at 40 terms minus the tail bound (below 1e-50: True) is positive at 0: True; its real roots in (-6601/1000, 1/1000]: 0); F\u0027\u0027 \u003E 0 on [-1, 0]: True (derivative order 2: truncation at 40 terms minus the tail bound (below 1e-50: True) is positive at 0: True; its real roots in (-2001/1000, 1/1000]: 0). F(-329/100) in [0.000274775636, 0.000274775636] \u003E 0 and F(-330/100) in [-0.000127125316, -0.000127125316] \u003C 0: True; with the monotonicity, F_reg has exactly one zero in [-33/10, 0], it lies in (-3.30, -3.29), and F_reg \u003E 0 from there to 0; for xi \u003E 0 every term is positive. So the regular solution is positive, increasing and convex through xi = -1/2 (and through -15/32): nothing happens to it at the turning value. [upgrade: the exploration had signs at listed points only]"
+    },
+    {
+      "checkId": "B4b-one-scalar-equation-two-flux-normalised-first-order-forms-minus-1/2-and-minus-15/32",
+      "passed": true,
+      "detail": "the scalar at lam = 1/2, sig~ = 0, side xi \u003C 0, z^2 = 8 |xi|: form 1: Psi = (H, z H_z) in the variable log z, frozen matrix [[0, 1], [4 - z^2, 0]], zero eigenvalue at z^2 = 4, xi0 = -1/2. Form 2: Psi\u0027 = (u, u_z) with u = z^(1/2) H in the variable z, matrix [[0, 1], [(15/4)/z^2 - 1, 0]], zero eigenvalue at z^2 = 15/4, xi0 = -15/32. Psi\u0027 = S Psi with S = [[z^(1/2), 0], [z^(-1/2)/2, z^(-1/2)]]: the transformation rule A_u S = S A_H \u002B S_z holds as an identity of Laurent polynomials in z^(1/2): True; det S = 1 (both forms are traceless, both have a constant Wronskian in their own variable): True. Two frame-dependent zeros of two frozen matrices of ONE equation; equivalently two inflection points of two graphs of one solution."
+    },
+    {
+      "checkId": "E1-edge-of-the-sector-of-functions-of-det-g-alone-is-minus-1/(4(4lam-1))",
+      "passed": true,
+      "detail": "k = 0, functions of det g alone, f = |det g|^(sig/2): box f = (1 - 4 mu)(sig^2 \u002B sig) f = (1 - 4 mu)((sig \u002B 1/2)^2 - 1/4) f: True (half-density shift sig \u002B 1/2 in this sector). On sig = -1/2 \u002B i tau: -box = (1 - 4 mu)(tau^2 \u002B 1/4): the edge is (1 - 4 mu)/4 = |d log det g|^2 / 16 = -1/(4 (4 lam - 1)) (numerator 0 lam \u002B -1/4). At lam = 1/5: 5/4 with the continuum [5/4, infinity) (phase666\u0027s number, L = 1); at lam = 1/2: -1/4 with the continuum (-infinity, -1/4], running the other way. This is a spectral parameter (an eigenvalue of -box) of ONE sector, well defined once the operator and the sector are stated; it is not a value of the squared base momentum xi, and it is a different object from a frame-dependent zero of a frozen matrix. Ratio to the scalar\u0027s frame zero: xi0 / edge = 4 (3 lam - 1), not a constant."
+    },
+    {
+      "checkId": "A0-fermion-control-blocks-of-phase674-rebuilt-from-its-linked-reduction-code",
+      "passed": true,
+      "detail": "geometry, frame, gamma matrices, operators on the 1920 values and highest-weight spaces U_j exactly as in phase674 (its Geo.cs, Blocks.cs, Mp.cs, Tools.cs are compiled into this program; nothing is read from the exploration\u0027s tables): frame and Levi-Civita data True; dim U_j = 104, 160, 112, 40, 8; sum (2j\u002B1) dim U_j = 1920; A_nu, A_I, B, C \u002B C_K restrict to every U_j with exact closure: True. K~ = C \u002B C_K - 2 A_nu \u002B A_I (shift s~ = s \u002B 2, sig~ = sig - 1 of phase674). On a block: om Psi\u0027 = M Psi, M = y N \u002B M0, N = -A_nu^-1 B, M0 = -A_nu^-1 K~, y^2 = xi."
+    },
+    {
+      "checkId": "F1-fibre-form-on-the-span-of-the-two-exponent-covectors-is-indefinite",
+      "passed": true,
+      "detail": "g^-1(nu,nu) = 1/8, g^-1(tr,tr) = -1, g^-1(nu,tr) = -1/4: Gram determinant -3/16 \u003C 0, so the fibre form restricted to span(nu, tr) - the two directions carrying the exponents s and sig - is indefinite. The quadratic part (1/8) s~^2 \u002B (1/2) s~ sig~ \u002B (-1) sig~^2 of the scalar symbol computed in C2 is this same form (with the scalar\u0027s second exponent equal to minus the fermions\u0027): True; its discriminant is 3/4 \u003E 0. On the unitary axes s~ = i rho, sig~ = i tau the frozen relation of the scalar is xi = -(1/8) rho^2 - (1/2) rho tau - (-1) tau^2 \u002B (-1/2), an indefinite quadratic form plus a constant: it takes every real value. There is no sign-definite bound from the fibre directions."
+    },
+    {
+      "checkId": "A1-pencil-algebra-on-the-blocks-N-squared-minus-eight-nilpotent-commutator-vanishes-only-for-nine-halves",
+      "passed": true,
+      "detail": "N = -A_nu^-1 B and M0 = -A_nu^-1 K~ as verified rational matrices: j=1/2: N^2 = 8 as a matrix identity: False; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 8; [N, M0] = 0: False; M0^2 = 1/4: False | j=3/2: N^2 = 8 as a matrix identity: False; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 16; [N, M0] = 0: False; M0^2 = 1/4: False | j=5/2: N^2 = 8 as a matrix identity: False; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 8; [N, M0] = 0: False; M0^2 = 1/4: False | j=7/2: N^2 = 8 as a matrix identity: True; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 0; [N, M0] = 0: False; M0^2 = 1/4: False | j=9/2: N^2 = 8 as a matrix identity: True; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 0; [N, M0] = 0: True; M0^2 = 1/4: True. So \u0027N^2 = 8\u0027 holds as a matrix identity on j = 7/2, 9/2 only; on j = 1/2, 3/2, 5/2 it holds for the eigenvalues (N^2 - 8 is nilpotent and not zero: Jordan blocks, as in phase674 C5). [N, M0] = 0 on j = 9/2 only."
+    },
+    {
+      "checkId": "A2-bivariate-block-polynomials-exact-and-even-in-both-variables",
+      "passed": true,
+      "detail": "P_j(s~, y) = det(s~ A_nu \u002B y B \u002B K~) (sig~ = 0) as exact integer polynomials in s~ at the integer nodes y = 0..m_j/2 \u002B 1: even in s~ at every node: True. Forms 0 and 2 of phase674 induce invertible forms g on every U_j with g A_nu, g B of one symmetry type and g K~ of the opposite type: True; hence P_j(s, y) = P_j(-s, -y) identically [proved: transpose], and with evenness in s~ at the nodes, P_j(s, y) - P_j(s, -y) (odd in y, degree below m_j) vanishes at m_j \u002B 3 points: P_j is even in y [proved]. Then interpolation on the symmetric nodes -m_j/2..m_j/2 (m_j \u002B 1 points, degree at most m_j) is exact; self-test at the extra node m_j/2 \u002B 1 and vanishing of every odd coefficient: True. R_j(z~ = s~^2, xi) at z~ = 0 equals the D0 polynomial det(y B \u002B K~) computed independently: True. [upgrade: the exploration tested evenness in y at one point]"
+    },
+    {
+      "checkId": "B5a-one-over-32-and-nine-over-32-sit-in-exact-factors-with-real-exponents-crossing-zero",
+      "passed": true,
+      "detail": "exact division of R_j by B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi): multiplicities (m = 1/2, 3/2, 5/2, 7/2, 9/2): j=1/2: [2, 0, 0, 0, 0]; j=3/2: [4, 2, 0, 0, 0]; j=5/2: [4, 0, 0, 0, 0]; j=7/2: [2, 0, 0, 0, 0]; j=9/2: [2, 0, 0, 0, 0]: True. Multiplicities of xi = 1/32 and 9/32 in the D0 polynomial: j=1/2: 4, 0; j=3/2: 8, 4; j=5/2: 8, 0; j=7/2: 4, 0; j=9/2: 4, 0: True, twice those of B_(1/2), B_(3/2); the cofactor (re-multiplied to R_j exactly) no longer vanishes at (z~, xi) = (0, 1/32) or (0, 9/32): True. So on every block the values 1/32 and 9/32 come ONLY from the local exponents s~ = \u002B-m \u002B- sqrt(8 xi), m = 1/2, 3/2: REAL for every xi \u003E 0, one of them passing through zero at xi = m^2/8. No pair of exponents meets there; nothing changes type. On j = 9/2, R = B_(1/2)^2 is the whole polynomial: True."
+    },
+    {
+      "checkId": "B5b-exact-censuses-on-both-sides-of-every-frame-zero-show-no-change-of-root-type",
+      "passed": true,
+      "detail": "Sturm counts for R_j(., xi) at rational xi 1e-7 below and above each of the 13 real D0 values of the five blocks (for the algebraic ones: below and above the isolating interval): j=1/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 12, 12), at xi0 \u002B 1e-7: (0, 0, 12, 12); equal: True | j=1/2, xi0 = 0.289785399066..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 14, 10), at xi0 \u002B 1e-7: (0, 0, 14, 10); equal: True | j=1/2, xi0 = 0.830844049597..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 12, 12), at xi0 \u002B 1e-7: (0, 0, 12, 12); equal: True | j=3/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 4, 20, 14), at xi0 \u002B 1e-7: (0, 4, 20, 14); equal: True | j=3/2, xi0 = 9/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 22, 16), at xi0 \u002B 1e-7: (0, 0, 22, 16); equal: True | j=3/2, xi0 = 0.016972116906..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 6, 20, 12), at xi0 \u002B 1e-7: (0, 6, 20, 12); equal: True | j=3/2, xi0 = 0.302971868239..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 22, 16), at xi0 \u002B 1e-7: (0, 0, 22, 16); equal: True | j=3/2, xi0 = 0.843857367060..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 18, 20), at xi0 \u002B 1e-7: (0, 0, 18, 20); equal: True | j=5/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 2, 12, 10), at xi0 \u002B 1e-7: (0, 2, 12, 10); equal: True | j=5/2, xi0 = 0.331471280444..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 14, 10), at xi0 \u002B 1e-7: (0, 0, 14, 10); equal: True | j=5/2, xi0 = 0.870929663285..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 12, 12), at xi0 \u002B 1e-7: (0, 0, 12, 12); equal: True | j=7/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 6, 0), at xi0 \u002B 1e-7: (0, 0, 6, 0); equal: True | j=9/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 2, 0), at xi0 \u002B 1e-7: (0, 0, 2, 0); equal: True. Equal on both sides in every case: True. A D0 value is not a D2 value. [exact at the two rational points of each pair]"
+    },
+    {
+      "checkId": "D1-frame-zeros-of-the-fermion-blocks-at-second-exponent-zero",
+      "passed": true,
+      "detail": "real roots of the D0 polynomial det(y B \u002B K~) (sig~ = 0, homogeneous half-density frame), in increasing order, as (value, multiplicity): j=1/2: 1/32 (4), 0.289785399066.. (degree 10) (4), 0.830844049597.. (degree 10) (4) || j=3/2: 0.016972116906.. (degree 7) (4), 1/32 (8), 9/32 (4), 0.302971868239.. (degree 10) (4), 0.843857367060.. (degree 10) (4) || j=5/2: 1/32 (8), 0.331471280444.. (degree 10) (4), 0.870929663285.. (degree 10) (4) || j=7/2: 1/32 (4) || j=9/2: 1/32 (4). Structure as expected: True; every factor certified irreducible over the rationals (degree patterns modulo primes): True; none negative: True; the exploration\u0027s seven decimal values are reproduced to 1e-8: True. Minimal polynomials and isolating intervals are in the table \u0027frameZerosAtSecondExponentZero\u0027. These are frame numbers (zeros of the frozen matrix in one frame at sig~ = 0), NOT thresholds and not invariants. j=1/2 (dim 104): exponents at the cone in z~: (z~ - 1/4)^4 (z~ - 25/4)^8 (z~ - 41/4)^16 [degree 6]^4 | D0 polynomial det(y B \u002B K~) in xi, degree 52: (\u002B 32 xi - 1)^4 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 448 xi \u002B 625]^4 [degree 10, irreducible, 2 real root(s)]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [2, 0, 0, 0, 0], cofactor of degree 48 in z~ || j=3/2 (dim 160): exponents at the cone in z~: (z~ - 1/4)^8 (z~ - 9/4)^4 (z~ - 41/4)^16 (z~ - 49/4)^4 [degree 6]^4 [degree 6]^4 | D0 polynomial det(y B \u002B K~) in xi, degree 80: (\u002B 32 xi - 1)^8 (\u002B 32 xi - 9)^4 [degree 7, irreducible, 1 real root(s)]^4 [degree 10, irreducible, 2 real root(s)]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [4, 2, 0, 0, 0], cofactor of degree 68 in z~ || j=5/2 (dim 112): exponents at the cone in z~: (z~ - 1/4)^8 (z~ - 25/4)^8 (z~ - 41/4)^16 [degree 6]^4 | D0 polynomial det(y B \u002B K~) in xi, degree 56: (\u002B 32 xi - 1)^8 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 448 xi \u002B 625]^4 [degree 10, irreducible, 2 real root(s)]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [4, 0, 0, 0, 0], cofactor of degree 48 in z~ || j=7/2 (dim 40): exponents at the cone in z~: (z~ - 1/4)^4 (z~ - 25/4)^16 | D0 polynomial det(y B \u002B K~) in xi, degree 20: (\u002B 32 xi - 1)^4 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 1472 xi \u002B 625]^4 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 448 xi \u002B 625]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [2, 0, 0, 0, 0], cofactor of degree 16 in z~ || j=9/2 (dim 8): exponents at the cone in z~: (z~ - 1/4)^4 | D0 polynomial det(y B \u002B K~) in xi, degree 4: (\u002B 32 xi - 1)^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [2, 0, 0, 0, 0], cofactor of degree 0 in z~"
+    },
+    {
+      "checkId": "B4c-flux-form-is-preserved-by-the-change-of-frame-om-to-the-M0",
+      "passed": true,
+      "detail": "EXACT CHECK of what the exploration inferred. On the 1920 values, for the four forms G of phase674\u0027s family and both rays: form 0, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True | form 0, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~ | form 1, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True | form 1, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~ | form 2, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True | form 2, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~ | form 3, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True | form 3, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~: True. With W = G A_nu (antisymmetric) and G K~ symmetric: W M0 = -G K~ and M0^T W = \u002B(G K~)^T = G K~, so M0^T W \u002B W M0 = 0 [algebra]: M0 lies in the Lie algebra of the group preserving the flux form, and S = om^(M0) = exp(M0 log om) satisfies S^T W S = W for every om \u003E 0. (That W is a flux form at all, i.e. that Psi_1^T W Psi_2 is constant along the ray for a solution at y against a solution at -y, is M(y)^T W \u002B W M(-y) = 0, which follows from the same three symmetry types [algebra].) Directly on the blocks with the induced forms (M0 as a verified rational matrix): form 0, j=1/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 0, j=3/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 0, j=5/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 0, j=7/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 0, j=9/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 2, j=1/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 2, j=3/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 2, j=5/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 2, j=7/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True | form 2, j=9/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True: True. OUTCOME: the transformation Psi = om^(M0) Phi DOES preserve the flux form, exactly, on all values, both rays, all four forms. What it does NOT preserve is the shape of the system: see B4a."
+    },
+    {
+      "checkId": "B4a-change-of-frame-om-to-the-M0-removes-every-frame-zero-and-every-change-of-root-type",
+      "passed": true,
+      "detail": "[proved, algebra] Psi = S Phi with S = om^(M0) = exp(M0 log om): S commutes with M0 and om S\u0027 = M0 S, so M -\u003E S^-1 (y N \u002B M0) S - om S^-1 S\u0027 = y N(om), N(om) = om^(-M0) N om^(M0), SIMILAR to N for every om \u003E 0. Its characteristic polynomial is that of y N: det(s - y N(om)) = (s^2 - 8 xi)^(m_j/2) (principal part: det(s A_nu \u002B y B) = det(A_nu)(s^2 - 8 y^2)^(m_j/2) recomputed here as an exact identity on every block: True). All local exponents of the transformed frozen matrix are \u002B-sqrt(8 xi) for EVERY xi != 0: it has no zero eigenvalue and no change of root type at any finite xi != 0. No D0 value and no D2 value survives, on any block of this pencil type, for any K~. [exact instance, j = 7/2, where [N, M0] != 0] M0 is semisimple with spectrum -5/2, -1/2, 1/2, 5/2 (rational spectral projectors of ranks 16, 4, 4, 16; product of the four factors vanishes: True; orthogonal idempotents: True; resolve 1 and M0: True); N(om) = sum of om^(lam_c - lam_a) P_a N P_c with non-zero pieces at the powers of om {-5, 0, 5}; at om = 4 (S rational): N(4)^2 = 8 exactly and N(4) != N: True; S^-1 M0 S - M0 = 0: True. CAVEAT (ours, not in the exploration): where [N, M0] != 0 the transformed coefficient carries the powers listed (negative ones included; on j = 1/2, 3/2, 5/2 irrational and complex powers), so the transformed system is no longer of the first kind at the cone IN APPEARANCE. The transformation has moderate growth at both ends and maps solutions to solutions one to one, so every property of solutions is kept; the frame zeros are not such a property. On the commuting blocks (j = 9/2, plain spinor) N(om) = N and the transformed system has constant coefficients."
+    },
+    {
+      "checkId": "P1-plain-spinor-control-reduction-shift-exponents-and-frame-zeros",
+      "passed": true,
+      "detail": "D = sum_a gamma^a (X_a \u002B s(Lambda(f_a))) on the 128 spinor components, reduced on the ray along the third space axis like the fermionic operator (all little-group spins together): A_nu, A_I, B, C_D \u002B C_K commute with the three stabiliser generators: True; A_nu^2 = 1/8, A_I^2 = -1, B^2 = -1, A_nu A_I \u002B A_I A_nu = -1/2, A_nu B \u002B B A_nu = 0: True. Clifford-trace projection of C_D \u002B C_K on span(A_nu, A_I): 2 A_nu \u002B (-1) A_I, i.e. the shift s~ = s \u002B 2, sig~ = sig - 1 of the fermion blocks. det(s~ A_nu \u002B K~) even in s~: True: exponents at the cone in z~ = s~^2: (z~ - 1/4)^48 (z~ - 9/4)^16; det(y B \u002B K~) even in y: True: D0 polynomial in xi: (xi - 1/32)^48 (xi - 9/32)^16. Frame zeros of the plain spinor: 1/32 (48) and 9/32 (16), nothing else. Ratio 9 = (3/2 : 1/2)^2."
+    },
+    {
+      "checkId": "B5c-commuting-blocks-have-elementary-solutions-with-no-change-of-character-anywhere",
+      "passed": true,
+      "detail": "plain spinor: [N, M0] = 0: True; N^2 = 8; (M0^2 - 1/4)(M0^2 - 9/4) = 0: True (M0 semisimple, spectrum \u002B-1/2 with multiplicity 48 each and \u002B-3/2 with 16 each, from the exponent polynomial). Fermion block j = 9/2: [N, M0] = 0: True, N^2 = 8: True, M0^2 = 1/4: True. [proved] With N and M0 commuting and semisimple, om^(M0) exp(y N) is a fundamental matrix of om Psi\u0027 = (y N \u002B M0) Psi with y = \u002B-om (xi \u003E 0) or y = \u002B-i om (xi \u003C 0): every solution is a combination of om^(\u002B-m) e^(\u002B-sqrt(8) y) v, m = 1/2 (and 3/2 for the spinor): purely exponential times a power on xi \u003E 0, purely oscillatory times a power on xi \u003C 0; no change of character at any finite xi. The joint multiplicities of (m, \u002B-sqrt 8) are equal because tr(P_m N) is rational, so P(s~, y) = prod_m ((s~ - m)^2 - 8 xi)^(mult(m)/2); for the spinor B_(1/2)^24 B_(3/2)^8, confirmed as exact polynomial identities in s~ at y = 0, 1, 2, 3: True. A D0 value xi = m^2/8 is the stationary point of the amplitude om^(-m) e^(sqrt(8) om) (om = m/sqrt 8) in this one frame: 1/32 = (1/2)^2/8, 9/32 = (3/2)^2/8, i.e. (cone exponent)^2 / lambda_infinity^2. Flux form of the spinor (charge-conjugation forms): C\u002B: (G A_nu)^T = -1, (G B)^T = -1, (G K~)^T = 1; C-: (G A_nu)^T = -1, (G B)^T = -1, (G K~)^T = 1; opposite types for G A_nu and G K~ for at least one: True, so om^(M0) preserves that flux form here too, and the transformed system is Phi\u0027 = \u002B-N Phi with constant coefficients."
+    },
+    {
+      "checkId": "B2-frame-zeros-are-curves-in-the-second-exponent",
+      "passed": true,
+      "detail": "q_m(xi; sig~) = (xi \u002B sig~^2 - m^2/8)^2 \u002B m^2 sig~^2/2, in integers for m = 1/2: (32 xi \u002B 32 sig~^2 - 1)^2 \u002B 128 sig~^2 = 1024 xi^2 \u002B (2048 sig~^2 - 64) xi \u002B 1024 sig~^4 \u002B 64 sig~^2 \u002B 1: True; its roots are xi0 = 1/32 - sig~^2 \u002B- i sqrt(2) sig~/4 (substitution with w^2 = -2: True): not real for real sig~ != 0. For sig~ = i tau: (32 xi - 32 tau^2 - 1)^2 - 128 tau^2, discriminant 524288 tau^2 \u003E= 0: True, roots xi0 = (tau \u002B- 1/(4 sqrt 2))^2, real, non-negative, sweeping [0, infinity) as tau runs over the reals; for general m: (tau \u002B- m/sqrt 8)^2. EXACT DIVISIBILITY of the sig~-dependent D0 polynomial det(sig~ A_I \u002B y B \u002B K~) by q_m, tested at dim \u002B 1 integer values of sig~ (the remainder of the division by a power of q_m in Q[sig~][xi] has degree at most dim in sig~, so this proves divisibility as polynomials in (sig~, xi), hence for complex sig~): j=9/2 (dim 8): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..8: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 2 at each of these 9 values, q_(3/2) with multiplicity at least 0; nothing else is left (the product is the whole polynomial) | j=7/2 (dim 40): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..40: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 2 at each of these 41 values, q_(3/2) with multiplicity at least 0 | j=5/2 (dim 112): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..112: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 4 at each of these 113 values, q_(3/2) with multiplicity at least 0 | j=3/2 (dim 160): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..160: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 4 at each of these 161 values, q_(3/2) with multiplicity at least 2 | j=1/2 (dim 104): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..104: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 2 at each of these 105 values, q_(3/2) with multiplicity at least 0 | plain spinor (dim 128): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..128: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 24 at each of these 129 values, q_(3/2) with multiplicity at least 8; nothing else is left (the product is the whole polynomial). The multiplicity of q_(1/2) (and of q_(3/2) on j = 3/2) is half the multiplicity of xi = 1/32 (9/32) at sig~ = 0, where q_m is the square (xi - m^2/8)^2: the WHOLE factor carrying 1/32 (9/32) moves with the second exponent, on all five blocks and on the plain spinor; on j = 9/2 and the spinor nothing else is there. Real sig~ (exact Sturm counts of the whole D0 polynomial): j=9/2, sig~ = 1/10: 0 real D0 values; j=9/2, sig~ = 1/2: 0 real D0 values; j=7/2, sig~ = 1/10: 0 real D0 values; j=7/2, sig~ = 1/2: 0 real D0 values; j=5/2, sig~ = 1/10: 0 real D0 values; j=5/2, sig~ = 1/2: 0 real D0 values; j=3/2, sig~ = 1/10: 0 real D0 values; j=3/2, sig~ = 1/2: 0 real D0 values; j=1/2, sig~ = 1/10: 0 real D0 values; j=1/2, sig~ = 1/2: 0 real D0 values; plain spinor, sig~ = 1/10: 0 real D0 values; plain spinor, sig~ = 1/2: 0 real D0 values: no real D0 value at all: True. Scalar (C4): xi0 = tau^2 - 1/2. [upgrade: the exploration had the curve exactly on j = 9/2, at sampled tau on j = 7/2, 1/2 and the spinor, and nothing on j = 3/2, 5/2]"
+    },
+    {
+      "checkId": "B3-scalar-changes-of-frame-move-the-frame-zeros",
+      "passed": true,
+      "detail": "(a) Psi = om^c Phi shifts s~ by c. On j = 9/2, R = B_(1/2)^2 (B5a), and B_(1/2) at s~ = c is (W - (2c - 1)^2)(W - (2c \u002B 1)^2)/16 with W = 32 xi: True: the frame zeros become xi0 = (2c \u002B- 1)^2/32, any non-negative number. Real c changes the flux normalisation; it is excluded only by that convention. (b) A pure phase om^(2 i tau) keeps the modulus of the unknown, hence any normalisation of half-density type, and in the scalar at sig~ = i tau turns xi0 = tau^2 - 1/2 into (3/2) tau^2 - 1/2 (C4). So frame zeros are not invariant under scalar changes of frame either."
+    },
+    {
+      "checkId": "D2-changes-of-root-type-are-elsewhere-bracketed-not-located",
+      "passed": true,
+      "detail": "[BRACKETED: each bracket has width below 1e-8 and is certified by exact Sturm censuses at its two rational ends; positions are NOT exact algebraic numbers] xi in [1/1000, 2], bisection of every grid cell with different censuses (595 censuses in all): j=1/2: generic number of distinct z~: 24; census (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) on the grid: 0.0010: (0, 4, 12, 8); 0.0070: (0, 4, 14, 6); 0.0200: (0, 2, 12, 10); 0.0300: (0, 2, 12, 10); 0.0315: (0, 0, 12, 12); 0.0500: (0, 0, 12, 12); 0.1250: (0, 0, 12, 12); 0.2500: (0, 0, 12, 12); 0.2857: (0, 0, 14, 10); 0.5000: (0, 0, 14, 10); 0.6500: (0, 0, 14, 10); 0.7000: (0, 0, 12, 12); 0.8500: (0, 0, 12, 12); 1.0000: (0, 0, 12, 12); 2.0000: (0, 0, 12, 12); points moved off a non-generic position: 0; 6 brackets: 0.00507523..: (0, 4, 12, 8) -\u003E (0, 4, 14, 6) | 0.01538315..: (0, 4, 14, 6) -\u003E (0, 4, 12, 8) | 0.01552411..: (0, 4, 12, 8) -\u003E (0, 2, 12, 10) | 0.03092094..: (0, 2, 12, 10) -\u003E (0, 0, 12, 12) | 0.25425242..: (0, 0, 12, 12) -\u003E (0, 0, 14, 10) | 0.67921502..: (0, 0, 14, 10) -\u003E (0, 0, 12, 12); the exploration\u0027s positions (0.005076, 0.030921, 0.254252, 0.679214) lie within 1e-5 of brackets found here: [True, True, True, True] || j=3/2: generic number of distinct z~: 38; census (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) on the grid: 0.0010: (0, 8, 20, 10); 0.0070: (0, 6, 18, 14); 0.0200: (0, 4, 20, 14); 0.0300: (0, 4, 20, 14); 0.0315: (0, 4, 20, 14); 0.0500: (0, 2, 20, 16); 0.1250: (0, 0, 20, 18); 0.2500: (0, 0, 20, 18); 0.2857: (0, 0, 22, 16); 0.5000: (0, 0, 22, 16); 0.6500: (0, 0, 18, 20); 0.7000: (0, 0, 18, 20); 0.8500: (0, 0, 18, 20); 1.0000: (0, 0, 18, 20); 2.0000: (0, 0, 18, 20); points moved off a non-generic position: 1; 9 brackets: 0.00173451..: (0, 8, 20, 10) -\u003E (0, 8, 18, 12) | 0.00592000..: (0, 8, 18, 12) -\u003E (0, 6, 18, 14) | 0.01614392..: (0, 6, 18, 14) -\u003E (0, 6, 20, 12) | 0.01894872..: (0, 6, 20, 12) -\u003E (0, 4, 20, 14) | 0.03726326..: (0, 4, 20, 14) -\u003E (0, 2, 20, 16) | 0.05678152..: (0, 2, 20, 16) -\u003E (0, 0, 20, 18) | 0.26351445..: (0, 0, 20, 18) -\u003E (0, 0, 22, 16) | 0.59507720..: (0, 0, 22, 16) -\u003E (0, 0, 20, 18) | 0.63003887..: (0, 0, 20, 18) -\u003E (0, 0, 18, 20) || j=5/2: generic number of distinct z~: 24; census (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) on the grid: 0.0010: (0, 4, 12, 8); 0.0070: (0, 4, 12, 8); 0.0200: (0, 4, 12, 8); 0.0300: (0, 2, 12, 10); 0.0315: (0, 2, 12, 10); 0.0500: (0, 2, 12, 10); 0.1250: (0, 0, 12, 12); 0.2500: (0, 0, 12, 12); 0.2857: (0, 0, 14, 10); 0.5000: (0, 0, 14, 10); 0.6500: (0, 0, 16, 8); 0.7000: (0, 0, 12, 12); 0.8500: (0, 0, 12, 12); 1.0000: (0, 0, 12, 12); 2.0000: (0, 0, 12, 12); points moved off a non-generic position: 1; 6 brackets: 0.02746949..: (0, 4, 12, 8) -\u003E (0, 2, 12, 10) | 0.05257586..: (0, 2, 12, 10) -\u003E (0, 0, 12, 12) | 0.28272620..: (0, 0, 12, 12) -\u003E (0, 0, 14, 10) | 0.64602444..: (0, 0, 14, 10) -\u003E (0, 0, 16, 8) | 0.65100693..: (0, 0, 16, 8) -\u003E (0, 0, 14, 10) | 0.69138507..: (0, 0, 14, 10) -\u003E (0, 0, 12, 12); the exploration\u0027s positions (0.027470, 0.052577, 0.646024) lie within 1e-5 of brackets found here: [True, True, True] || j=7/2: generic number of distinct z~: 6; census (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) on the grid: 0.0010: (0, 0, 6, 0); 0.0070: (0, 0, 6, 0); 0.0200: (0, 0, 6, 0); 0.0300: (0, 0, 6, 0); 0.0315: (0, 0, 6, 0); 0.0500: (0, 0, 6, 0); 0.1250: (0, 0, 6, 0); 0.2500: (0, 0, 6, 0); 0.2857: (0, 0, 6, 0); 0.5000: (0, 0, 6, 0); 0.6500: (0, 0, 6, 0); 0.7000: (0, 0, 6, 0); 0.8500: (0, 0, 6, 0); 1.0000: (0, 0, 6, 0); 2.0000: (0, 0, 6, 0); points moved off a non-generic position: 0; 0 brackets:  || j=9/2: generic number of distinct z~: 2; census (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) on the grid: 0.0010: (0, 0, 2, 0); 0.0070: (0, 0, 2, 0); 0.0200: (0, 0, 2, 0); 0.0300: (0, 0, 2, 0); 0.0315: (0, 0, 2, 0); 0.0500: (0, 0, 2, 0); 0.1250: (0, 0, 2, 0); 0.2500: (0, 0, 2, 0); 0.2857: (0, 0, 2, 0); 0.5000: (0, 0, 2, 0); 0.6500: (0, 0, 2, 0); 0.7000: (0, 0, 2, 0); 0.8500: (0, 0, 2, 0); 1.0000: (0, 0, 2, 0); 2.0000: (0, 0, 2, 0); points moved off a non-generic position: 0; 0 brackets: . Numbers of brackets 6, 9, 6, 0, 0 (asserted against drift; these are the counts found by the port\u0027s second run, not expectations fixed in advance; the exploration followed four on j = 1/2 and three on j = 5/2). No bracket lies within 1e-7 of a D0 value of its block: True. NOT located exactly: a change of root type is a root of the discriminant in z~ of a factor of R_j (degree in xi of several hundred), and a certified isolation of its roots is not cheap; changes that compensate inside one grid cell, and changes outside [1/1000, 2], would not be seen. All of them are removed by the change of frame of B4a. Exact rational end points are in the table \u0027rootTypeChangeBrackets\u0027."
+    },
+    {
+      "checkId": "D3-the-ratios-nine-and-one-sixteenth-are-ratios-of-squared-cone-exponents",
+      "passed": true,
+      "detail": "rational frame zeros: 1/32 and 9/32 (fermion blocks, plain spinor), -1/2 (scalar, other side of the cone). Each equals m^2 / lambda_infinity^2 in modulus with m a cone exponent of the shifted homogeneous frame (1/2, 3/2 for the fermions and the spinor: factors (z~ - 1/4), (z~ - 9/4) of the exponent polynomials; 2 for the scalar) and lambda_infinity^2 = 8 for all three. Hence 9/32 : 1/32 = 9 = (3/2 : 1/2)^2 and (1/32) : (1/2) = 1/16 = (1/2 : 2)^2: True. lambda_infinity^2 cancels: the ratios carry no information beyond the cone exponents, which phase674 already records; they are parameter-free only in the sense \u0027ratio of two zeros of the frozen matrix in the homogeneous frame at second exponent zero\u0027."
+    },
+    {
+      "checkId": "B1-reparametrisation-of-the-ray-keeps-frame-zeros-and-changes-of-root-type",
+      "passed": true,
+      "detail": "[proved, one line] under x = x(om) with the same unknowns the system om Psi\u0027 = M Psi becomes dPsi/dx = (d log om / dx) M Psi: the frozen matrix is multiplied by one positive function of the point, so its zero eigenvalues, the collisions of its eigenvalues and their real or imaginary type stay where they are. D0 and D2 pass this test; it is the only one they pass."
+    },
+    {
+      "checkId": "A3-definitions-and-transformation-rules",
+      "passed": true,
+      "detail": "[definitions and calculus, recorded] D0: a real xi0 != 0 with det(y B \u002B K~) = 0 at s~ = sig~ = 0: the frozen matrix M = y N \u002B M0 of om Psi\u0027 = M Psi has the eigenvalue 0 in the shifted homogeneous frame; this is what phase674 computed and called a turning value. D2: a real xi0 != 0 where the number of real, or of imaginary, roots s~ of det(s~ A_nu \u002B y B \u002B K~) changes (a turning value proper). Rules: under x = x(om) with the same unknowns, dPsi/dx = (d log om / dx) M Psi: every local exponent is multiplied by one positive function, so zeros and collisions keep their place and the real or imaginary type is kept: D0 and D2 are invariant under reparametrisation [B1, proved]. Under Psi = S Phi: M -\u003E S^-1 M S - om S^-1 S\u0027. The second rule is verified here as exact identities in three cases: B4b (Laurent polynomials), B4a (j = 7/2 at om = 4), B3 (scalar power)."
+    },
+    {
+      "checkId": "F2-section-observer-no-provable-threshold",
+      "passed": true,
+      "detail": "[analysis; status of each sentence in brackets] The idea tested: an observer on a section would see a turning value as a threshold in the squared base momentum xi. (a) [exact, F1] the fibre form on the span of the two exponent covectors is indefinite, so the frozen relation between xi and the two fibre exponents is not bounded on the unitary axes. (b) [exact, C4] for the scalar the order of the Bessel-type equation is imaginary for tau^2 \u003E 1/3 and the frame zero (3/2) tau^2 - 1/2 is then positive; as tau runs over the reals it takes every value above -1/2, and tau^2 - 1/2 in the homogeneous frame likewise: every xi \u003E -1/2 is a turning value for some unitary tau. (c) [proved, C5] there is no gap: the regular solution F_reg is entire in xi, positive for xi \u003E 0 and on (-3.29, 0], with isolated zeros only; regular solutions exist for every xi of both signs, and the solution decaying on the evanescent side is singular on the cone. (d) [recalled, standard] the invariants of a linear system under changes of frame of moderate growth are its singular points, the exponents there, the formal data at the irregular point and connection data; an interior regular point is never one. (e) [by scaling] L is a unit: xi enters only as xi L / h, and a translation along the fibre (rescaling of g) absorbs it; a threshold in xi would need a selected point of the fibre. (f) [inferred] a threshold (D3: solutions satisfying a STATED admissibility condition exist on one side only, or a stated self-adjoint operator has spectrum starting there) needs exactly what is missing: an admissibility or normalisability principle on the fibre, a rule fixing the second exponent, and closed sectors. Without them: no provable threshold."
+    },
+    {
+      "checkId": "H1-exploration-failures-and-open-items-recorded",
+      "passed": true,
+      "detail": "the six failures and redefinitions of the exploration x676 (from its outcomes file and failure log) are in \u0027failuresOfTheExploration\u0027; the port\u0027s own are in \u0027failuresOfThePort\u0027; what neither attempted is in \u0027notAttempted\u0027."
+    },
+    {
+      "checkId": "G1-verdict-turning-values-are-not-invariant-numbers-of-the-construction",
+      "passed": true,
+      "detail": "Turning values are NOT invariant numbers of the construction. What phase674 computed and called a turning value (D0: a zero eigenvalue of the frozen matrix in the shifted homogeneous frame at second exponent zero) is (1) unchanged by a reparametrisation of the ray, but (2) a CURVE in the second exponent: on all five fermion blocks and the plain spinor 1/32 becomes 1/32 - sig~^2 \u002B- i sqrt(2) sig~/4 (no real value for real sig~ != 0; (tau \u002B- 1/(4 sqrt 2))^2, sweeping [0, infinity), for sig~ = i tau), for the scalar -1/2 becomes tau^2 - 1/2; (3) moved by scalar changes of frame (a power om^c gives (2c \u002B- 1)^2/32; a pure phase turns tau^2 - 1/2 into (3/2) tau^2 - 1/2); (4) REMOVED altogether, together with every change of root type (D2), by the change of frame Psi = om^(M0) Phi, which preserves the flux form exactly (checked here on all 1920 values, both rays, all four forms, and on every block) and leaves om Phi\u0027 = y N(om) Phi with N(om) similar to N (on blocks where N and M0 do not commute the transformed coefficient carries powers of om, so this is a change of frame of moderate growth, not one that keeps the first-kind shape at the cone; on the commuting blocks the transformed system has constant coefficients); (5) not a place where anything happens to a solution: 1/32 and 9/32 sit in exact factors ((s~ -\u002B m)^2 - 8 xi), m = 1/2, 3/2 (real exponents crossing zero), exact censuses on both sides of all thirteen D0 values of the five blocks are equal, the commuting blocks have only elementary solutions, and the regular scalar solution is positive, increasing and convex through xi = -1/2 with its first zero in (-3.30, -3.29). A D0 value is the stationary point of the amplitude om^(-m) e^(sqrt(8) om) in one frame: xi = m^2/8 = (cone exponent)^2 / lambda_infinity^2. The invariants behind it are the cone exponents and lambda_infinity^2 = 8, both already recorded in phase674. The ratios 9 and 1/16 are ratios of squared cone exponents. There is no provable threshold for a section observer. The only invariant locus is the cone xi = 0. What is missing for anything more: a boundary or normalisability principle on the fibre, a rule selecting the second exponent, and closed sectors. The idea \u0027ratios of turning values as parameter-free numbers of the literal construction\u0027 is an artefact of one frame, not a candidate for a rigid dimensionless output. The edge 5/(4L) of phase666 is a different and well-defined object (a spectral parameter of the sector of functions of det g alone, -1/(4 (4 lam - 1)) in general), not a value of the squared base momentum. Nothing here is compared with any measurement."
+    }
+  ],
+  "tables": {
+    "scalar": {
+      "symbol": "(-4) sig^2 mu \u002B (2) s sig mu \u002B (-4) sig mu \u002B (-1/4) s^2 mu \u002B (1) s mu \u002B (-1) xi \u002B (1) sig^2 \u002B (-1/2) s sig \u002B (1) sig \u002B (1/4) s^2 \u002B (1/2) s",
+      "shiftedSymbol": "(-4) sig~^2 mu \u002B (2) s~ sig~ mu \u002B (-1/4) s~^2 mu \u002B (1) mu \u002B (-1) xi \u002B (1) sig~^2 \u002B (-1/2) s~ sig~ \u002B (1/4) s~^2 \u002B (-1)",
+      "shiftedSymbolAtFibreParameterOneHalf": "(-1) xi \u002B (-1) sig~^2 \u002B (1/2) s~ sig~ \u002B (1/8) s~^2 \u002B (-1/2)",
+      "structureConstantsInLam": [
+        "|d xi|^2/xi^2 = ((3) lam \u002B (-1)) / (4 lam - 1)",
+        "\u003Cdu,d xi\u003E/xi = ((0) lam \u002B (1)) / (4 lam - 1)",
+        "|du|^2 = ((0) lam \u002B (-4)) / (4 lam - 1)",
+        "box_F xi/xi = ((9) lam \u002B (-2)) / (4 lam - 1)",
+        "box_F u = ((0) lam \u002B (-2)) / (4 lam - 1)"
+      ],
+      "frameZeroGeneralLam": "-(3 lam - 1)/(4 lam - 1)",
+      "coneExponents": "\u002B-2 for every lam",
+      "lambdaInfinitySquared": "4 (4 lam - 1)/(3 lam - 1)",
+      "sectorEdge": "-1/(4 (4 lam - 1))",
+      "pointLines": [
+        "point 1 (det g = -2809/576, xi = -657349/25281): dual-metric identities True; |d xi|^2 / xi^2 = (1) - (1) mu; \u003Cdu, d xi\u003E / xi = (-1) - (-4) mu; |du|^2 = (4) - (16) mu; box_F(xi) / xi = (2) - (-1) mu; box_F(u) = (2) - (8) mu",
+        "point 2 (det g = -1225/1296, xi = -4828/245): dual-metric identities True; |d xi|^2 / xi^2 = (1) - (1) mu; \u003Cdu, d xi\u003E / xi = (-1) - (-4) mu; |du|^2 = (4) - (16) mu; box_F(xi) / xi = (2) - (-1) mu; box_F(u) = (2) - (8) mu",
+        "point 3 (det g = -1024/81, xi = -43153/4096): dual-metric identities True; |d xi|^2 / xi^2 = (1) - (1) mu; \u003Cdu, d xi\u003E / xi = (-1) - (-4) mu; |du|^2 = (4) - (16) mu; box_F(xi) / xi = (2) - (-1) mu; box_F(u) = (2) - (8) mu"
+      ]
+    },
+    "blockLines": [
+      "j=1/2 (dim 104): exponents at the cone in z~: (z~ - 1/4)^4 (z~ - 25/4)^8 (z~ - 41/4)^16 [degree 6]^4 | D0 polynomial det(y B \u002B K~) in xi, degree 52: (\u002B 32 xi - 1)^4 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 448 xi \u002B 625]^4 [degree 10, irreducible, 2 real root(s)]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [2, 0, 0, 0, 0], cofactor of degree 48 in z~",
+      "j=3/2 (dim 160): exponents at the cone in z~: (z~ - 1/4)^8 (z~ - 9/4)^4 (z~ - 41/4)^16 (z~ - 49/4)^4 [degree 6]^4 [degree 6]^4 | D0 polynomial det(y B \u002B K~) in xi, degree 80: (\u002B 32 xi - 1)^8 (\u002B 32 xi - 9)^4 [degree 7, irreducible, 1 real root(s)]^4 [degree 10, irreducible, 2 real root(s)]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [4, 2, 0, 0, 0], cofactor of degree 68 in z~",
+      "j=5/2 (dim 112): exponents at the cone in z~: (z~ - 1/4)^8 (z~ - 25/4)^8 (z~ - 41/4)^16 [degree 6]^4 | D0 polynomial det(y B \u002B K~) in xi, degree 56: (\u002B 32 xi - 1)^8 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 448 xi \u002B 625]^4 [degree 10, irreducible, 2 real root(s)]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [4, 0, 0, 0, 0], cofactor of degree 48 in z~",
+      "j=7/2 (dim 40): exponents at the cone in z~: (z~ - 1/4)^4 (z~ - 25/4)^16 | D0 polynomial det(y B \u002B K~) in xi, degree 20: (\u002B 32 xi - 1)^4 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 1472 xi \u002B 625]^4 [degree 2, irreducible, 0 real root(s): \u002B 1024 xi^2 \u002B 448 xi \u002B 625]^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [2, 0, 0, 0, 0], cofactor of degree 16 in z~",
+      "j=9/2 (dim 8): exponents at the cone in z~: (z~ - 1/4)^4 | D0 polynomial det(y B \u002B K~) in xi, degree 4: (\u002B 32 xi - 1)^4 | exact factors B_m = ((s~ - m)^2 - 8 xi)((s~ \u002B m)^2 - 8 xi) of R_j: multiplicities for m = 1/2, 3/2, 5/2, 7/2, 9/2: [2, 0, 0, 0, 0], cofactor of degree 0 in z~"
+    ],
+    "frameZerosAtSecondExponentZero": {
+      "1/2": {
+        "dimension": 104,
+        "degreeInXi": 52,
+        "factors": [
+          {
+            "degree": 1,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 32 xi - 1",
+            "coefficientsAscending": [
+              "-1",
+              "32"
+            ],
+            "irreducibilityCertificate": "linear",
+            "realRoots": [
+              "1/32"
+            ]
+          },
+          {
+            "degree": 2,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 1024 xi^2 \u002B 448 xi \u002B 625",
+            "coefficientsAscending": [
+              "625",
+              "448",
+              "1024"
+            ],
+            "irreducibilityCertificate": "p = 2147481311: degrees (2) exclude a factor of degree 1",
+            "realRoots": []
+          },
+          {
+            "degree": 10,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 40532396646334464 xi^10 \u002B 444167513249415168 xi^9 \u002B 1832696767502614528 xi^8 \u002B 3514153889538506752 xi^7 \u002B 3052062802379276288 xi^6 \u002B 64289399667425280 xi^5 - 2317626271410946048 xi^4 - 2033374119732412416 xi^3 - 579620883806129152 xi^2 \u002B 115960247794560928 xi \u002B 78256490133268225",
+            "coefficientsAscending": [
+              "78256490133268225",
+              "115960247794560928",
+              "-579620883806129152",
+              "-2033374119732412416",
+              "-2317626271410946048",
+              "64289399667425280",
+              "3052062802379276288",
+              "3514153889538506752",
+              "1832696767502614528",
+              "444167513249415168",
+              "40532396646334464"
+            ],
+            "irreducibilityCertificate": "p = 2147481317: degrees (1,9) exclude a factor of degree 2,3,4,5; p = 2147481311: degrees (2,3,5) exclude a factor of degree 1",
+            "realRoots": [
+              "(5097958653329/17592186044416, 2548979326665/8796093022208] ~ 0.289785399066",
+              "(7308181547205/8796093022208, 14616363094411/17592186044416] ~ 0.830844049597"
+            ]
+          }
+        ],
+        "realFrameZeros": [
+          "1/32 ~ 0.031250000000 (multiplicity 4)",
+          "root of the degree-10 factor in (5097958653329/17592186044416, 2548979326665/8796093022208] ~ 0.289785399066 (multiplicity 4)",
+          "root of the degree-10 factor in (7308181547205/8796093022208, 14616363094411/17592186044416] ~ 0.830844049597 (multiplicity 4)"
+        ]
+      },
+      "3/2": {
+        "dimension": 160,
+        "degreeInXi": 80,
+        "factors": [
+          {
+            "degree": 1,
+            "multiplicity": 8,
+            "minimalPolynomialInXi": "\u002B 32 xi - 1",
+            "coefficientsAscending": [
+              "-1",
+              "32"
+            ],
+            "irreducibilityCertificate": "linear",
+            "realRoots": [
+              "1/32"
+            ]
+          },
+          {
+            "degree": 1,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 32 xi - 9",
+            "coefficientsAscending": [
+              "-9",
+              "32"
+            ],
+            "irreducibilityCertificate": "linear",
+            "realRoots": [
+              "9/32"
+            ]
+          },
+          {
+            "degree": 7,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 137438953472 xi^7 \u002B 880468295680 xi^6 \u002B 2318208598016 xi^5 \u002B 2383554805760 xi^4 \u002B 2517637267456 xi^3 \u002B 1701191751680 xi^2 \u002B 833967376512 xi - 14656734225",
+            "coefficientsAscending": [
+              "-14656734225",
+              "833967376512",
+              "1701191751680",
+              "2517637267456",
+              "2383554805760",
+              "2318208598016",
+              "880468295680",
+              "137438953472"
+            ],
+            "irreducibilityCertificate": "p = 2147481317: degrees (1,1,5) exclude a factor of degree 3; p = 2147481283: degrees (2,5) exclude a factor of degree 1; p = 2147481269: degrees (7) exclude a factor of degree 2",
+            "realRoots": [
+              "(149288319093/8796093022208, 298576638187/17592186044416] ~ 0.016972116906"
+            ]
+          },
+          {
+            "degree": 10,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 40532396646334464 xi^10 \u002B 416301490555060224 xi^9 \u002B 1634296491340201984 xi^8 \u002B 3022729503966232576 xi^7 \u002B 2475707057731272704 xi^6 - 188753692273410048 xi^5 - 2134780955465875456 xi^4 - 1718832911397519360 xi^3 - 428660167549901824 xi^2 \u002B 121155531459534880 xi \u002B 66162939674366929",
+            "coefficientsAscending": [
+              "66162939674366929",
+              "121155531459534880",
+              "-428660167549901824",
+              "-1718832911397519360",
+              "-2134780955465875456",
+              "-188753692273410048",
+              "2475707057731272704",
+              "3022729503966232576",
+              "1634296491340201984",
+              "416301490555060224",
+              "40532396646334464"
+            ],
+            "irreducibilityCertificate": "p = 2147481317: degrees (1,1,1,1,6) exclude a factor of degree 5; p = 2147481311: degrees (1,9) exclude a factor of degree 2,3,4; p = 2147481283: degrees (2,2,6) exclude a factor of degree 1",
+            "realRoots": [
+              "(5329937472287/17592186044416, 166560546009/549755813888] ~ 0.302971868239",
+              "(927830987267/1099511627776, 14845295796273/17592186044416] ~ 0.843857367060"
+            ]
+          }
+        ],
+        "realFrameZeros": [
+          "root of the degree-7 factor in (149288319093/8796093022208, 298576638187/17592186044416] ~ 0.016972116906 (multiplicity 4)",
+          "1/32 ~ 0.031250000000 (multiplicity 8)",
+          "9/32 ~ 0.281250000000 (multiplicity 4)",
+          "root of the degree-10 factor in (5329937472287/17592186044416, 166560546009/549755813888] ~ 0.302971868239 (multiplicity 4)",
+          "root of the degree-10 factor in (927830987267/1099511627776, 14845295796273/17592186044416] ~ 0.843857367060 (multiplicity 4)"
+        ]
+      },
+      "5/2": {
+        "dimension": 112,
+        "degreeInXi": 56,
+        "factors": [
+          {
+            "degree": 1,
+            "multiplicity": 8,
+            "minimalPolynomialInXi": "\u002B 32 xi - 1",
+            "coefficientsAscending": [
+              "-1",
+              "32"
+            ],
+            "irreducibilityCertificate": "linear",
+            "realRoots": [
+              "1/32"
+            ]
+          },
+          {
+            "degree": 2,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 1024 xi^2 \u002B 448 xi \u002B 625",
+            "coefficientsAscending": [
+              "625",
+              "448",
+              "1024"
+            ],
+            "irreducibilityCertificate": "p = 2147481311: degrees (2) exclude a factor of degree 1",
+            "realRoots": []
+          },
+          {
+            "degree": 10,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 40532396646334464 xi^10 \u002B 369858119397801984 xi^9 \u002B 1324915909516591104 xi^8 \u002B 2278191769243877376 xi^7 \u002B 1628947276003016704 xi^6 - 524805519701966848 xi^5 - 1819466662979567616 xi^4 - 1236607611786199040 xi^3 - 212037395020975104 xi^2 \u002B 122978368547265440 xi \u002B 48261432001413409",
+            "coefficientsAscending": [
+              "48261432001413409",
+              "122978368547265440",
+              "-212037395020975104",
+              "-1236607611786199040",
+              "-1819466662979567616",
+              "-524805519701966848",
+              "1628947276003016704",
+              "2278191769243877376",
+              "1324915909516591104",
+              "369858119397801984",
+              "40532396646334464"
+            ],
+            "irreducibilityCertificate": "p = 2147481317: degrees (1,3,6) exclude a factor of degree 2,5; p = 2147481311: degrees (10) exclude a factor of degree 1,3,4",
+            "realRoots": [
+              "(364456527123/1099511627776, 5831304433969/17592186044416] ~ 0.331471280444",
+              "(15321556668117/17592186044416, 7660778334059/8796093022208] ~ 0.870929663285"
+            ]
+          }
+        ],
+        "realFrameZeros": [
+          "1/32 ~ 0.031250000000 (multiplicity 8)",
+          "root of the degree-10 factor in (364456527123/1099511627776, 5831304433969/17592186044416] ~ 0.331471280444 (multiplicity 4)",
+          "root of the degree-10 factor in (15321556668117/17592186044416, 7660778334059/8796093022208] ~ 0.870929663285 (multiplicity 4)"
+        ]
+      },
+      "7/2": {
+        "dimension": 40,
+        "degreeInXi": 20,
+        "factors": [
+          {
+            "degree": 1,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 32 xi - 1",
+            "coefficientsAscending": [
+              "-1",
+              "32"
+            ],
+            "irreducibilityCertificate": "linear",
+            "realRoots": [
+              "1/32"
+            ]
+          },
+          {
+            "degree": 2,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 1024 xi^2 \u002B 1472 xi \u002B 625",
+            "coefficientsAscending": [
+              "625",
+              "1472",
+              "1024"
+            ],
+            "irreducibilityCertificate": "p = 2147481311: degrees (2) exclude a factor of degree 1",
+            "realRoots": []
+          },
+          {
+            "degree": 2,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 1024 xi^2 \u002B 448 xi \u002B 625",
+            "coefficientsAscending": [
+              "625",
+              "448",
+              "1024"
+            ],
+            "irreducibilityCertificate": "p = 2147481311: degrees (2) exclude a factor of degree 1",
+            "realRoots": []
+          }
+        ],
+        "realFrameZeros": [
+          "1/32 ~ 0.031250000000 (multiplicity 4)"
+        ]
+      },
+      "9/2": {
+        "dimension": 8,
+        "degreeInXi": 4,
+        "factors": [
+          {
+            "degree": 1,
+            "multiplicity": 4,
+            "minimalPolynomialInXi": "\u002B 32 xi - 1",
+            "coefficientsAscending": [
+              "-1",
+              "32"
+            ],
+            "irreducibilityCertificate": "linear",
+            "realRoots": [
+              "1/32"
+            ]
+          }
+        ],
+        "realFrameZeros": [
+          "1/32 ~ 0.031250000000 (multiplicity 4)"
+        ]
+      }
+    },
+    "censusLines": [
+      "j=1/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 12, 12), at xi0 \u002B 1e-7: (0, 0, 12, 12); equal: True",
+      "j=1/2, xi0 = 0.289785399066..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 14, 10), at xi0 \u002B 1e-7: (0, 0, 14, 10); equal: True",
+      "j=1/2, xi0 = 0.830844049597..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 12, 12), at xi0 \u002B 1e-7: (0, 0, 12, 12); equal: True",
+      "j=3/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 4, 20, 14), at xi0 \u002B 1e-7: (0, 4, 20, 14); equal: True",
+      "j=3/2, xi0 = 9/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 22, 16), at xi0 \u002B 1e-7: (0, 0, 22, 16); equal: True",
+      "j=3/2, xi0 = 0.016972116906..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 6, 20, 12), at xi0 \u002B 1e-7: (0, 6, 20, 12); equal: True",
+      "j=3/2, xi0 = 0.302971868239..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 22, 16), at xi0 \u002B 1e-7: (0, 0, 22, 16); equal: True",
+      "j=3/2, xi0 = 0.843857367060..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 18, 20), at xi0 \u002B 1e-7: (0, 0, 18, 20); equal: True",
+      "j=5/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 2, 12, 10), at xi0 \u002B 1e-7: (0, 2, 12, 10); equal: True",
+      "j=5/2, xi0 = 0.331471280444..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 14, 10), at xi0 \u002B 1e-7: (0, 0, 14, 10); equal: True",
+      "j=5/2, xi0 = 0.870929663285..: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 12, 12), at xi0 \u002B 1e-7: (0, 0, 12, 12); equal: True",
+      "j=7/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 6, 0), at xi0 \u002B 1e-7: (0, 0, 6, 0); equal: True",
+      "j=9/2, xi0 = 1/32: (multiplicity of z~ = 0, distinct z~ \u003C 0, distinct z~ \u003E 0, distinct non-real z~) at xi0 - 1e-7: (0, 0, 2, 0), at xi0 \u002B 1e-7: (0, 0, 2, 0); equal: True"
+    ],
+    "blockAlgebraLines": [
+      "j=1/2: N^2 = 8 as a matrix identity: False; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 8; [N, M0] = 0: False; M0^2 = 1/4: False",
+      "j=3/2: N^2 = 8 as a matrix identity: False; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 16; [N, M0] = 0: False; M0^2 = 1/4: False",
+      "j=5/2: N^2 = 8 as a matrix identity: False; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 8; [N, M0] = 0: False; M0^2 = 1/4: False",
+      "j=7/2: N^2 = 8 as a matrix identity: True; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 0; [N, M0] = 0: False; M0^2 = 1/4: False",
+      "j=9/2: N^2 = 8 as a matrix identity: True; (N^2 - 8)^2 = 0: True; rank(N^2 - 8) = 0; [N, M0] = 0: True; M0^2 = 1/4: True"
+    ],
+    "formsOnBlocks": [
+      "form 0, j=1/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 0, j=3/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 0, j=5/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 0, j=7/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 0, j=9/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 2, j=1/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 2, j=3/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 2, j=5/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 2, j=7/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True",
+      "form 2, j=9/2: induced form invertible: True; (g A_nu)^T = 1, (g B)^T = 1, (g K~)^T = -1; M0^T W \u002B W M0 = 0 with W = g A_nu: True"
+    ],
+    "formsOnAllValues": [
+      "form 0, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True",
+      "form 0, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~",
+      "form 1, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True",
+      "form 1, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~",
+      "form 2, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True",
+      "form 2, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~",
+      "form 3, side S: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~; G sigma(theta^a) antisymmetric or zero for all 14 a: True",
+      "form 3, side T: (G A_nu)^T = -1 G A_nu, (G B)^T = -1 G B, (G K~)^T = 1 G K~"
+    ],
+    "explorationRootComparison": [
+      "j=1/2: exploration 0.289785396: reproduced",
+      "j=1/2: exploration 0.830844043: reproduced",
+      "j=3/2: exploration 0.016972112: reproduced",
+      "j=3/2: exploration 0.302971859: reproduced",
+      "j=3/2: exploration 0.843857363: reproduced",
+      "j=5/2: exploration 0.331471277: reproduced",
+      "j=5/2: exploration 0.870929661: reproduced"
+    ],
+    "changeOfFrameInstance": {
+      "block": "7/2",
+      "spectrumOfM0": [
+        "-5/2",
+        "-1/2",
+        "1/2",
+        "5/2"
+      ],
+      "projectorRanks": [
+        16,
+        4,
+        4,
+        16
+      ],
+      "powersOfOmegaInTransformedN": [
+        -5,
+        0,
+        5
+      ]
+    },
+    "secondExponentLines": [
+      "j=9/2 (dim 8): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..8: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 2 at each of these 9 values, q_(3/2) with multiplicity at least 0; nothing else is left (the product is the whole polynomial)",
+      "j=7/2 (dim 40): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..40: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 2 at each of these 41 values, q_(3/2) with multiplicity at least 0",
+      "j=5/2 (dim 112): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..112: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 4 at each of these 113 values, q_(3/2) with multiplicity at least 0",
+      "j=3/2 (dim 160): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..160: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 4 at each of these 161 values, q_(3/2) with multiplicity at least 2",
+      "j=1/2 (dim 104): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..104: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 2 at each of these 105 values, q_(3/2) with multiplicity at least 0",
+      "plain spinor (dim 128): det(sig~ A_I \u002B y B \u002B K~) even in y at sig~ = 0..128: True; q_(1/2)(xi; sig~) divides it with multiplicity at least 24 at each of these 129 values, q_(3/2) with multiplicity at least 8; nothing else is left (the product is the whole polynomial)"
+    ],
+    "realSecondExponentCounts": [
+      "j=9/2, sig~ = 1/10: 0 real D0 values",
+      "j=9/2, sig~ = 1/2: 0 real D0 values",
+      "j=7/2, sig~ = 1/10: 0 real D0 values",
+      "j=7/2, sig~ = 1/2: 0 real D0 values",
+      "j=5/2, sig~ = 1/10: 0 real D0 values",
+      "j=5/2, sig~ = 1/2: 0 real D0 values",
+      "j=3/2, sig~ = 1/10: 0 real D0 values",
+      "j=3/2, sig~ = 1/2: 0 real D0 values",
+      "j=1/2, sig~ = 1/10: 0 real D0 values",
+      "j=1/2, sig~ = 1/2: 0 real D0 values",
+      "plain spinor, sig~ = 1/10: 0 real D0 values",
+      "plain spinor, sig~ = 1/2: 0 real D0 values"
+    ],
+    "rootTypeChangeBrackets": {
+      "1/2": [
+        "(532177/104857600, 332611/65536000) ~ 0.00507523: (0, 4, 12, 8) -\u003E (0, 4, 14, 6)",
+        "(32260809/2097152000, 16130411/1048576000) ~ 0.01538315: (0, 4, 14, 6) -\u003E (0, 4, 12, 8)",
+        "(32556429/2097152000, 16278221/1048576000) ~ 0.01552411: (0, 4, 12, 8) -\u003E (0, 2, 12, 10)",
+        "(16211481/524288000, 4052871/131072000) ~ 0.03092094: (0, 2, 12, 10) -\u003E (0, 0, 12, 12)",
+        "(29859535/117440512, 266603/1048576) ~ 0.25425242: (0, 0, 12, 12) -\u003E (0, 0, 14, 10)",
+        "(28488343/41943040, 113953373/167772160) ~ 0.67921502: (0, 0, 14, 10) -\u003E (0, 0, 12, 12)"
+      ],
+      "3/2": [
+        "(909383/524288000, 454693/262144000) ~ 0.00173451: (0, 8, 20, 10) -\u003E (0, 8, 18, 12)",
+        "(310379/52428800, 3103793/524288000) ~ 0.00592000: (0, 8, 18, 12) -\u003E (0, 6, 18, 14)",
+        "(33856273/2097152000, 16928143/1048576000) ~ 0.01614392: (0, 6, 18, 14) -\u003E (0, 6, 20, 12)",
+        "(39738357/2097152000, 3973837/209715200) ~ 0.01894872: (0, 6, 20, 12) -\u003E (0, 4, 20, 14)",
+        "(156293453/4194304000, 15629349/419430400) ~ 0.03726326: (0, 4, 20, 14) -\u003E (0, 2, 20, 16)",
+        "(19052776497707/335545326632960, 4763194874439/83886331658240) ~ 0.05678152: (0, 2, 20, 16) -\u003E (0, 0, 20, 18)",
+        "(4421039/16777216, 15473637/58720256) ~ 0.26351445: (0, 0, 20, 18) -\u003E (0, 0, 22, 16)",
+        "(39934955/67108864, 99837389/167772160) ~ 0.59507720: (0, 0, 22, 16) -\u003E (0, 0, 20, 18)",
+        "(105702983/167772160, 211405969/335544320) ~ 0.63003887: (0, 0, 20, 18) -\u003E (0, 0, 18, 20)"
+      ],
+      "5/2": [
+        "(576077/20971520, 1440193/52428800) ~ 0.02746949: (0, 4, 12, 8) -\u003E (0, 2, 12, 10)",
+        "(8820767/167772160, 17641537/335544320) ~ 0.05257586: (0, 2, 12, 10) -\u003E (0, 0, 12, 12)",
+        "(1610370227/5695864832, 3220740549/11391729664) ~ 0.28272620: (0, 0, 12, 12) -\u003E (0, 0, 14, 10)",
+        "(108384917/167772160, 216769837/335544320) ~ 0.64602444: (0, 0, 14, 10) -\u003E (0, 0, 16, 8)",
+        "(2730521/4194304, 109220841/167772160) ~ 0.65100693: (0, 0, 16, 8) -\u003E (0, 0, 14, 10)",
+        "(3624849/5242880, 115995169/167772160) ~ 0.69138507: (0, 0, 14, 10) -\u003E (0, 0, 12, 12)"
+      ],
+      "7/2": [],
+      "9/2": []
+    },
+    "rootTypeChangeBracketCounts": {
+      "1/2": 6,
+      "3/2": 9,
+      "5/2": 6,
+      "7/2": 0,
+      "9/2": 0
+    },
+    "verdict": "Turning values are NOT invariant numbers of the construction. What phase674 computed and called a turning value (D0: a zero eigenvalue of the frozen matrix in the shifted homogeneous frame at second exponent zero) is (1) unchanged by a reparametrisation of the ray, but (2) a CURVE in the second exponent: on all five fermion blocks and the plain spinor 1/32 becomes 1/32 - sig~^2 \u002B- i sqrt(2) sig~/4 (no real value for real sig~ != 0; (tau \u002B- 1/(4 sqrt 2))^2, sweeping [0, infinity), for sig~ = i tau), for the scalar -1/2 becomes tau^2 - 1/2; (3) moved by scalar changes of frame (a power om^c gives (2c \u002B- 1)^2/32; a pure phase turns tau^2 - 1/2 into (3/2) tau^2 - 1/2); (4) REMOVED altogether, together with every change of root type (D2), by the change of frame Psi = om^(M0) Phi, which preserves the flux form exactly (checked here on all 1920 values, both rays, all four forms, and on every block) and leaves om Phi\u0027 = y N(om) Phi with N(om) similar to N (on blocks where N and M0 do not commute the transformed coefficient carries powers of om, so this is a change of frame of moderate growth, not one that keeps the first-kind shape at the cone; on the commuting blocks the transformed system has constant coefficients); (5) not a place where anything happens to a solution: 1/32 and 9/32 sit in exact factors ((s~ -\u002B m)^2 - 8 xi), m = 1/2, 3/2 (real exponents crossing zero), exact censuses on both sides of all thirteen D0 values of the five blocks are equal, the commuting blocks have only elementary solutions, and the regular scalar solution is positive, increasing and convex through xi = -1/2 with its first zero in (-3.30, -3.29). A D0 value is the stationary point of the amplitude om^(-m) e^(sqrt(8) om) in one frame: xi = m^2/8 = (cone exponent)^2 / lambda_infinity^2. The invariants behind it are the cone exponents and lambda_infinity^2 = 8, both already recorded in phase674. The ratios 9 and 1/16 are ratios of squared cone exponents. There is no provable threshold for a section observer. The only invariant locus is the cone xi = 0. What is missing for anything more: a boundary or normalisability principle on the fibre, a rule selecting the second exponent, and closed sectors. The idea \u0027ratios of turning values as parameter-free numbers of the literal construction\u0027 is an artefact of one frame, not a candidate for a rigid dimensionless output. The edge 5/(4L) of phase666 is a different and well-defined object (a spectral parameter of the sector of functions of det g alone, -1/(4 (4 lam - 1)) in general), not a value of the squared base momentum. Nothing here is compared with any measurement.",
+    "sectionObserver": "[analysis; status of each sentence in brackets] The idea tested: an observer on a section would see a turning value as a threshold in the squared base momentum xi. (a) [exact, F1] the fibre form on the span of the two exponent covectors is indefinite, so the frozen relation between xi and the two fibre exponents is not bounded on the unitary axes. (b) [exact, C4] for the scalar the order of the Bessel-type equation is imaginary for tau^2 \u003E 1/3 and the frame zero (3/2) tau^2 - 1/2 is then positive; as tau runs over the reals it takes every value above -1/2, and tau^2 - 1/2 in the homogeneous frame likewise: every xi \u003E -1/2 is a turning value for some unitary tau. (c) [proved, C5] there is no gap: the regular solution F_reg is entire in xi, positive for xi \u003E 0 and on (-3.29, 0], with isolated zeros only; regular solutions exist for every xi of both signs, and the solution decaying on the evanescent side is singular on the cone. (d) [recalled, standard] the invariants of a linear system under changes of frame of moderate growth are its singular points, the exponents there, the formal data at the irregular point and connection data; an interior regular point is never one. (e) [by scaling] L is a unit: xi enters only as xi L / h, and a translation along the fibre (rescaling of g) absorbs it; a threshold in xi would need a selected point of the fibre. (f) [inferred] a threshold (D3: solutions satisfying a STATED admissibility condition exist on one side only, or a stated self-adjoint operator has spectrum starting there) needs exactly what is missing: an admissibility or normalisability principle on the fibre, a rule fixing the second exponent, and closed sectors. Without them: no provable threshold.",
+    "whatAFrameZeroIs": "xi0 = m^2 / lambda_infinity^2 with m a cone exponent of the shifted homogeneous frame at second exponent zero: 1/32 = (1/2)^2/8, 9/32 = (3/2)^2/8, scalar 1/2 = 2^2/8 (on the other side of the cone). Where the block is not of commuting type the same reading holds for the exact factors B_m only; the remaining algebraic D0 values (degrees 7 and 10) are zeros of the frozen determinant with no such closed form and, by B5b, with no change of root type either.",
+    "labels": [
+      "[proved] exact identity plus a stated argument",
+      "[exact] computed in exact arithmetic",
+      "[bracketed] certified by exact counts at rational ends, position not exact",
+      "[recalled] standard fact, not rederived",
+      "[inferred] argument without a computation behind it"
+    ],
+    "disagreementsWithTheExploration": [
+      "Numbers: none. Every multiplicity, degree, factor, root count and decimal position of the exploration x676 that was recomputed is reproduced.",
+      "Wording that needed a correction: \u0027N^2 = 8\u0027 is a matrix identity on j = 7/2, 9/2 and the plain spinor only; on j = 1/2, 3/2, 5/2 N^2 - 8 is nilpotent and not zero (the exploration\u0027s outcomes file says \u0027with Jordan blocks on some j\u0027; its script skipped the three large blocks).",
+      "Scope that needed a caveat: the change of frame om^(M0) preserves the flux form (confirmed exactly), but on blocks with [N, M0] != 0 the transformed coefficient carries powers of om, negative ones included, so the system is not of the first kind at the cone in appearance. The exploration called the transformation \u0027regular-singular at the cone, trivial type at infinity\u0027; that is true of the transformation (moderate growth), not of the shape of the transformed system. The conclusion stands as: frame zeros and changes of root type are not invariant under flux-preserving changes of frame of moderate growth.",
+      "Extension: the scan for changes of root type finds 6 brackets on j = 1/2 (the exploration followed four: it stopped at the first change in two cells) and 6 on j = 5/2 (it followed three); 9 on j = 3/2 and none on j = 7/2, 9/2 are new.",
+      "Decimal positions: the exploration\u0027s nine-digit values of the seven algebraic frame zeros are lower ends of intervals of width 1e-8 and differ from the values here in the ninth digit (for example 0.289785396 against 0.289785399066..); they agree to 1e-8."
+    ],
+    "upgrades": [
+      "flux-form preservation of om^(M0): from \u0027inferred from phase674 C6\u0027 to exact on the 1920 values (four forms, both rays) and on all five blocks",
+      "evenness of the block polynomials in y: from one test point to a proof (transposition symmetry from the induced forms plus evenness in s~ at the nodes)",
+      "dependence on the second exponent: from sampled tau on j = 7/2, 1/2 and the plain spinor to exact divisibility as polynomials in (sig~, xi) on all five blocks and the spinor, with the full multiplicity",
+      "regular scalar solution: from signs at listed points to positivity, monotonicity and convexity on intervals (Sturm counts with tail bounds), and uniqueness of the zero in [-33/10, 0]",
+      "plain spinor: the full bivariate polynomial B_(1/2)^24 B_(3/2)^8 from the commuting structure (proof) instead of interpolation",
+      "D0 lists: irreducibility certificates and isolating intervals of width below 1e-13 for the seven algebraic values",
+      "changes of root type: brackets of width below 1e-8 on all five blocks (the exploration: about 3e-6, two blocks, first change per cell)",
+      "an exact instance of the change of frame on a non-commuting block (j = 7/2, om = 4)"
+    ],
+    "stillBracketed": [
+      "the positions of the changes of root type (D2): 21 brackets of width below 1e-8 with exact censuses at the ends, xi in [1/1000, 2]; not located as algebraic numbers (a certified isolation of the roots of a discriminant of degree several hundred is not cheap); compensating changes inside one grid cell and changes outside the window would be missed",
+      "\u0027no change of root type across a D0 value\u0027 is exact at the two rational points of each pair, 1e-7 on either side"
+    ],
+    "notPorted": [
+      "the realified determinants at imaginary second exponent on sampled tau (replaced by exact divisibility in (sig~, xi))",
+      "the grid profiles of all blocks at 21 values of xi including xi \u003C 0 and xi = 0 (the scan here covers [1/1000, 2] on its own grid)",
+      "the trivariate polynomial of j = 9/2 in closed form with the first exponent kept (here: the D0 polynomial in (sig~, xi) and, separately, the polynomial in (s~, xi))",
+      "the float displays of the exploration; nothing floating point exists in this program",
+      "the chiral member\u0027s value 3789/(4 kappa^2): judged by the general argument only, as in the exploration"
+    ],
+    "notAttempted": [
+      "the commutator-type member with 2136 exponents, item H7 of the exploration (neither the exploration nor this port)",
+      "the plain-spinor control as a function of the fibre parameter (lam = 1/2 only)",
+      "any closed sector, any connection problem between the cone and infinity"
+    ],
+    "failuresOfTheExploration": [
+      "a1: the first run printed the edge of the sector of functions of det g from s~ = 0 instead of s = 0 (it gave 2 and 1/2); corrected and rerun",
+      "an earlier session was interrupted before anything was written; restarted from the predictions file",
+      "the j = 3/2 run was block-buffered; a duplicate unbuffered run was started to see progress and stopped by process id after about three minutes",
+      "the commutator-type member with 2136 exponents (its item H7) and the spinor control as a function of the fibre parameter were not attempted",
+      "the flux-preservation of om^(M0) rested on phase674 C6 as recorded and was not re-verified on the 1920-dimensional forms",
+      "a5 prints a positive sign for the first derivative at every listed point; only the statements at xi = -1/2 and -15/32 were used"
+    ],
+    "failuresOfThePort": [
+      "the first build failed on one compile error (an ordering operator that the rational type does not define)",
+      "one edit script stopped on a wrong occurrence count before writing anything; it was corrected and rerun",
+      "one attempt to wait with a sleep command was refused by the harness; no waiter ran",
+      "before the first run: a tautological comparison for the curve (3/2) tau^2 - 1/2 was replaced by one derived from the computed symbol; a wrong halving of the multiplicity of q_m at second exponent zero was removed (q_m is already a square there); one grid point of the scan was changed from 4/125 to 63/2000 so that no bisection point can fall on 1/32",
+      "the first complete run passed 26 of 26 in 29.5 s; AFTER it, and with its output in view, the following were ADDED or sharpened: the dependence on the second exponent for j = 3/2 and 5/2 and the criterion \u0027multiplicity of q_m equal to half the multiplicity at second exponent zero\u0027 (the first run asserted only \u0027at least 1\u0027 on j = 7/2 and 1/2 and found 2); the scan for changes of root type on all five blocks at width 1e-8 with the moving of non-generic points (first run: j = 1/2 only, width 1e-6); the ratio check D3; the identity order^2 = -8 xi0 in C4; the identification of the scalar\u0027s quadratic form with the fibre form in F1; isolating intervals of width 1e-13",
+      "the numbers of brackets asserted in D2 (6, 9, 6, 0, 0) are the counts found by the second run, not expectations fixed in advance; the port\u0027s own file of expectations said only \u0027more than four\u0027 on j = 1/2",
+      "the outputs of all earlier complete runs (26 of 26 once, then 27 of 27; all passing) were overwritten by the final run, which differs from the last of them only in recorded wording; no failing run occurred",
+      "the first text of the tail bound printed forty zeros instead of a statement; replaced by an exact comparison with 1e-50"
+    ],
+    "inputFiles": [
+      "none: the program reads no data file; phase674\u0027s reduction code and the helpers of phases 665 and 666 are compiled in (linked source files)"
+    ],
+    "method": "fermion blocks from phase674\u0027s linked reduction; block polynomials by exact determinant polynomials at integer nodes and integer interpolation; exact division by the factors B_m; factor lists with irreducibility certificates; Sturm counts; scalar control by polynomial arithmetic in the ten fibre coordinates with the fibre parameter symbolic through mu = lam/(4 lam - 1); at most four threads, never nested",
+    "frameZeroList": {
+      "status": "frame numbers at second exponent zero in the homogeneous half-density frame, zero displacement; NOT invariant, NOT thresholds",
+      "fermionBlocks": {
+        "1/2": [
+          "1/32 (multiplicity 4)",
+          "0.289785399066.. (algebraic of degree 10) (multiplicity 4)",
+          "0.830844049597.. (algebraic of degree 10) (multiplicity 4)"
+        ],
+        "3/2": [
+          "0.016972116906.. (algebraic of degree 7) (multiplicity 4)",
+          "1/32 (multiplicity 8)",
+          "9/32 (multiplicity 4)",
+          "0.302971868239.. (algebraic of degree 10) (multiplicity 4)",
+          "0.843857367060.. (algebraic of degree 10) (multiplicity 4)"
+        ],
+        "5/2": [
+          "1/32 (multiplicity 8)",
+          "0.331471280444.. (algebraic of degree 10) (multiplicity 4)",
+          "0.870929663285.. (algebraic of degree 10) (multiplicity 4)"
+        ],
+        "7/2": [
+          "1/32 (multiplicity 4)"
+        ],
+        "9/2": [
+          "1/32 (multiplicity 4)"
+        ]
+      },
+      "plainSpinor": [
+        "1/32 (multiplicity 48)",
+        "9/32 (multiplicity 16)"
+      ],
+      "scalar": "-1/2 (general fibre parameter: -(3 lam - 1)/(4 lam - 1)), on the other side of the cone",
+      "ratios": "9/32 : 1/32 = 9 = (3/2 : 1/2)^2; spinor : scalar = (1/32)/(1/2) = 1/16 = (1/2 : 2)^2 in modulus, on opposite sides of the cone; each is a ratio of squared cone exponents of the homogeneous frame, lambda_infinity^2 = 8 cancels"
+    }
+  },
+  "scope": "OUR audit of numbers left over by our own exact reductions (phases 666, 667, 670, 674) on one fixed homogeneous background (total space of Lorentzian metrics over flat four-space, tautological metric); pure mathematics of the stated setting; statements about blocks are statements about the operator on values, not about the spectrum of a closed sector; no measured value, no unit, no comparison with observation, nothing validated as a property of any observed particle"
+}

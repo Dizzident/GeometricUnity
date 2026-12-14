@@ -86,7 +86,14 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 675. Phase674 done 2026-12-11: the fermionic
+NEXT FREE PHASE NUMBER: 676. Phase675 done 2026-12-14: the last mass-type
+numbers in the exact reductions, the turning values of the fibre variable,
+are NOT invariant (they are curves in the second exponent and are moved or
+removed by equivalence transformations). No threshold for a section observer
+can be established. Missing from the draft for anything more: a boundary or
+normalisability condition along the fibre, a rule for the second exponent,
+closed sectors. See the journal entry "Turning values: Phase675".
+Phase674 done 2026-12-11: the fermionic
 problem redone WITHOUT freezing. No exact mass-shell-type structure exists on
 the literal background; the base momentum drops out; the Phase673 shell ratio
 33 : 35 appears in no exact quantity and is a number of the frozen
