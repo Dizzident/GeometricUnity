@@ -58,6 +58,8 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase678Path = "studies/phase678_round_base_total_space_and_displacement_audit_001/output/round_base_total_space_and_displacement_audit_summary.json";
+const string Phase677Path = "studies/phase677_lecture_desiderata_operator_and_chirality_audit_001/output/lecture_desiderata_operator_and_chirality_audit_summary.json";
 const string Phase676Path = "studies/phase676_fibre_normalisability_audit_001/output/fibre_normalisability_audit_summary.json";
 const string Phase675Path = "studies/phase675_turning_value_invariance_audit_001/output/turning_value_invariance_audit_summary.json";
 const string Phase674Path = "studies/phase674_fermion_operator_exact_reduction_audit_001/output/fermion_operator_exact_reduction_audit_summary.json";
@@ -520,6 +522,8 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase678 = File.Exists(Phase678Path) ? JsonDocument.Parse(File.ReadAllText(Phase678Path)) : null;
+using var phase677 = File.Exists(Phase677Path) ? JsonDocument.Parse(File.ReadAllText(Phase677Path)) : null;
 using var phase676 = File.Exists(Phase676Path) ? JsonDocument.Parse(File.ReadAllText(Phase676Path)) : null;
 using var phase675 = File.Exists(Phase675Path) ? JsonDocument.Parse(File.ReadAllText(Phase675Path)) : null;
 using var phase674 = File.Exists(Phase674Path) ? JsonDocument.Parse(File.ReadAllText(Phase674Path)) : null;
@@ -1373,6 +1377,18 @@ var fibreNormalisabilityAuditPassed = fibreNormalisabilityAuditMaterialized
     && JsonInt(phase676.RootElement, "checksPassed") == 27
     && JsonInt(phase676.RootElement, "checksTotal") == 27
     && JsonInt(phase676.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var lectureDesiderataOperatorAndChiralityAuditMaterialized = phase677 is not null;
+var lectureDesiderataOperatorAndChiralityAuditPassed = lectureDesiderataOperatorAndChiralityAuditMaterialized
+    && JsonString(phase677!.RootElement, "terminalStatus") == "lecture-desiderata-audit-complete-span-narrowed-to-a-two-dimensional-family-ratio-free-nilpotency-alone-selects-nothing-chirality-assignment-favours-eq-9-18"
+    && JsonInt(phase677.RootElement, "checksPassed") == 27
+    && JsonInt(phase677.RootElement, "checksTotal") == 27
+    && JsonInt(phase677.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var roundBaseTotalSpaceAndDisplacementAuditMaterialized = phase678 is not null;
+var roundBaseTotalSpaceAndDisplacementAuditPassed = roundBaseTotalSpaceAndDisplacementAuditMaterialized
+    && JsonString(phase678!.RootElement, "terminalStatus") == "round-base-audit-complete-displacement-tends-to-the-flat-base-value-not-to-zero-no-scale-singled-out-unprojected-member-not-done"
+    && JsonInt(phase678.RootElement, "checksPassed") == 31
+    && JsonInt(phase678.RootElement, "checksTotal") == 31
+    && JsonInt(phase678.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -12141,6 +12157,22 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase676!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase676.RootElement, "checksPassed")}; checkCount={JsonInt(phase676.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase676.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase676 artifact not materialized",
         Phase676Path),
+    new ObjectiveChecklistItem(
+        "lecture-desiderata-operator-and-chirality-audit-materialized",
+        "The requirements the author states for the contraction operator in his 2013 lecture and the chirality assignment of his 2025 lecture, imposed on the operator span and on the draft's two printed fermionic equations; exact, no comparison with observation, no physical claim.",
+        lectureDesiderataOperatorAndChiralityAuditPassed ? "passed" : "failed",
+        lectureDesiderataOperatorAndChiralityAuditMaterialized
+            ? $"terminalStatus={JsonString(phase677!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase677.RootElement, "checksPassed")}; checkCount={JsonInt(phase677.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase677.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase677 artifact not materialized",
+        Phase677Path),
+    new ObjectiveChecklistItem(
+        "round-base-total-space-and-displacement-audit-materialized",
+        "The total space of metrics over a round four-sphere with the tautological metric: curvature, the forced displacement and its behaviour for a large sphere, and the scalar reduction; a test of the scenario of the author's 2013 lecture; exact, no comparison with observation, no physical claim.",
+        roundBaseTotalSpaceAndDisplacementAuditPassed ? "passed" : "failed",
+        roundBaseTotalSpaceAndDisplacementAuditMaterialized
+            ? $"terminalStatus={JsonString(phase678!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase678.RootElement, "checksPassed")}; checkCount={JsonInt(phase678.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase678.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase678 artifact not materialized",
+        Phase678Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

@@ -1,0 +1,62 @@
+phase678 expectations, written 2026-12-14 BEFORE any line of the C# program was compiled or run. They are NOT blind:
+they were written after reading the exploration's files (x679: expectations, outcomes, scripts, script outputs) and
+the study notes of phases 652, 665, 671, 672, 675, and after hand derivations done while reading. They are
+expectations about the port and about the additions made here. Pure mathematics of the stated geometric setting;
+no measured value; nothing here is a statement about nature.
+
+Setting: Y = bundle of metrics over a four-dimensional base of constant curvature K (round sphere: K = 1/r^2 > 0;
+the same formulas for a Lorentzian base of constant curvature of either sign), g_tot = g(dx,dx) + L G_lam(Dg,Dg),
+D = Levi-Civita connection of the section. W := 1/(4 lam - 1). Fibre point f = g relative to the section metric,
+eigenvalues d_i in a section-orthonormal frame (signs eta_i for the Lorentzian base).
+
+Method I will use (differs from the exploration): no fraction field. All symbolic work in the ring
+Q[s^+-1, d_i^+-1, L^+-1, K, lam, W] / (W (4 lam - 1) - 1), normal form "no product lam * W", so that equality is a
+zero test of a normal form. Inverse metric at the point in closed form, verified by multiplication.
+
+E1 [expect: exact, symbolic] the port reproduces on the slice, in two charts and both base signatures:
+   Ric/g = W/(4L) + 3K/s (4), W/(4L) (trace), -5/(4L) (9); mixed blocks zero; R = 12K/s + C/L with
+   C = -45/4 + 5W/4; Einstein eigenvalues (a - 3u)/L, (a - 6u)/L, (b - 6u)/L, u = K L/s, a = 45/8 - 3W/8,
+   b = 35/8 - 5W/8. I expect NO disagreement with the exploration in any number.
+E2 [expect: an upgrade] off the slice I will run the computation SYMBOLICALLY in the four eigenvalues d_1..d_4.
+   I expect R = C/L + 3K sum(eta_i/d_i) - L K^2 (4 sum 1/d_i^2 - (sum eta_i/d_i)^2) as an identity, which with
+   the isotropy of the base proves the exploration's sampled formula for every fibre point (Euclidean base: every
+   symmetric f is diagonal in some orthonormal frame; Lorentzian base: on an open set, hence as rational functions).
+   For the Lorentzian base the trace is taken with the section metric (signs eta_i); if the signs come out
+   differently I am wrong about the continuation, not the machine.
+E3 [expect: a new closed form, guessed from the exploration's one-parameter family diag(1,1,1,q)] horizontal
+   Ricci at diagonal points: Ric^i_i = W/(4L) + 3K eta_i/d_i - L K^2 sum_{j != i} (eta_i/d_i - eta_j/d_j)^2,
+   off-diagonal horizontal entries and mixed entries zero. A guess from two entries of one family; may fail.
+E4 [expect: exact, symbolic on the slice instead of 12 members] E3A(F_B)_j = -(Ric - R g/2)_j^k Gamma_k on the
+   computed curvature; also at rational points off the slice, where the Einstein tensor is not block scalar.
+E5 [expect: exact on the whole algebra, unit Gram of each signature class] Omega e_I = (-1)^|I| e_I Omega;
+   Omega^2 = -prod(g): positive in (13,1), (7,7); negative in (14,0), (8,6), (4,10). With N_s = c + s Omega,
+   c^2 = Omega^2 (formal c; real only when Omega^2 > 0): N_s N_-s = 0, the member built with N_s annihilates
+   charge-s input, sends even input to charge s and odd input to even output. All 364 index triples, all 16384
+   monomials. Expect all to hold in all five classes (as formal identities), i.e. background-independent.
+E6 [expect: exact] 5a - 3b = 15 identically, so the flat-base limit (a/L, a/L, b/L) is never zero for any lam.
+   NEW relative to the exploration's summary: at lam = 4/15 (which is > 1/4) a = 0 and the five legs (4 + trace) DO
+   tend to zero as rho -> infinity, while the nine traceless legs stay at b/L = -5/L. At lam = 2/7, b = 0, a = 3/2.
+E7 [expect: exact] zeros at rho^2 = 3L/a, 6L/a, 6L/b; G_H - G_tr = 3K/s; a - b = (5 lam - 1) W; at lam = 1/5
+   common zero of G_tr and G_9 at rho^2 = 4L/5 with G_H = 15/(4L).
+E8 [expect: exact, symbolic in d_1..d_4, both charts] Laplacian at the pole on psi = Y(x) (det g/det section)^p,
+   p = 1,2,3, Y an arbitrary 2-jet c0 + c_i x_i + c_ij x_i x_j:
+       Lap = D0^p [ -(4p^2 + 2p) W c0 / L + sum_a 2 c_aa / d_a ].
+   Special cases: Y = 1 - K x^2/2 (ell = 1): potential K tr(f^-1); Y = x_1: 0; Y = x_0^2 - x_1^2: 2(1/d_0 - 1/d_1) D0.
+   NEW: exact 2-jets of honest degree-ell harmonics, Y_ell = Re(sqrt(K) X_5 + i sqrt(K) X_1)^ell
+   = 1 - (ell/2) K x^2 - C(ell,2) K x_1^2 + O(x^3): on the slice the base term is -ell(ell+3) K/s for ell = 0..6
+   (the exploration tested ell = 1 only); off the slice -K (ell tr f^-1 + ell(ell-1)/d_1), which for ell >= 2 is not a
+   function of the invariants of f: the ansatz does not close.
+E9 [expect: exact] slice: Lap(tr_section g) = s(9 - 3W)/L; with the ell = 1 harmonic: minus 16 K.
+E10 [expect: exact identity] p^4 + q^4 + r^4 + u^4 - 4pqru = (p^2 - q^2)^2 + (r^2 - u^2)^2 + 2(pq - ru)^2, hence
+   tr(f^-1) >= 4 (det f)^(-1/4) for positive f; second-order expansion along fibre geodesics f = s exp(h), h
+   traceless: tr f^-1 = (4 + tr h^2/2)/s + O(h^3).
+E11 [expect] fibre signature at the round point over a Euclidean base: (10,0) for lam < 1/4, (9,1) for lam > 1/4
+   (L > 0); Lorentzian base: (7,3) and (6,4); totals (14,0), (13,1), (8,6), (7,7).
+E12 [expect: homogeneity] every invariant computed on the slice, times L, has in each term equal powers of K and L
+   and the opposite power of s (dependence on u = K L / s only).
+
+Run-time guess: under two minutes, well under 4 GiB. If the symbolic four-eigenvalue runs are too slow I will say
+so and fall back to rational points (and then E2 stays "sampled").
+
+Least sure: E3 (a guess), the sign conventions of E3A in my frame (the sign of the generators' relation and the order
+of the triple product), and the Lorentzian continuation in E2.

@@ -86,7 +86,18 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 677. Phase676 done 2026-12-14: the most natural
+NEXT FREE PHASE NUMBER: 679. Phases 677-678 done 2026-12-14 after a SECOND
+SOURCE AUDIT (the author's 2013 lecture transcript on his site and a 2025
+lecture transcript; neither is stored in the repo). Phase677: the lecture's
+requirements exclude the commutator-type operator and are consistent with the
+two-dimensional family (anticommutator type and its partner with the volume
+element; proportion free); the 2025 chirality assignment favours eq. 9.18
+over eq. 9.16. Phase678: the lecture's sphere scenario does not hold for the
+tautological geometry: the radius is not a parameter of the total space and
+the displacement does not fade for a large sphere. OPEN and now the most
+relevant computation: what propagates about the anticommutator-type solutions
+of Phase671. See the journal entry "Second source audit: Phases 677-678".
+Phase676 done 2026-12-14: the most natural
 normalisability condition along the fibre (square-integrability) does not
 define a self-adjoint problem in the reduced sectors and admits a continuum;
 an added boundary condition brings a free phase that moves every level; no

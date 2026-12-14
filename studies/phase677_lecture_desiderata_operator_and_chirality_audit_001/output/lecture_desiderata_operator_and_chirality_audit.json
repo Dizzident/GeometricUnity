@@ -1,0 +1,1007 @@
+{
+  "phaseId": "phase677-lecture-desiderata-operator-and-chirality-audit",
+  "terminalStatus": "lecture-desiderata-audit-complete-span-narrowed-to-a-two-dimensional-family-ratio-free-nilpotency-alone-selects-nothing-chirality-assignment-favours-eq-9-18",
+  "checksPassed": 27,
+  "checksTotal": 27,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-algebra-and-module-conventions-and-faithfulness",
+      "passed": true,
+      "detail": "[exact] signature (7,7), g_a g_b \u002B g_b g_a = 2 eta_ab on the 128-dimensional real module (signed permutations): violations 0; Om = g_0...g_13 squares to \u002B1: yes, anticommutes with every generator: yes, is diagonal with 64 \u002B 64 eigenvalues: yes. The blade action follows the abstract sign rule e_I e_J = \u002B-e_(I xor J) on 20000 pseudo-random pairs and all 128 states: violations 0. Every non-identity blade has trace zero (only the 127 diagonal ones need a computation): violations 0; with the product rule this gives tr(e_I^-1 e_J) = 0 for I != J, so the 16384 blades act as linearly independent matrices: the module is FAITHFUL and the algebra is the full 128 x 128 matrix algebra. Consequence used throughout: two-sided multiplications X -\u003E e_I X e_K are linearly independent, so an operator given by a coefficient table on (j,a,b,I,K) is zero exactly when the table is empty, and O(F) psi = O\u0027(F) psi for all F, psi forces O = O\u0027."
+    },
+    {
+      "checkId": "A2-linked-phase632-tables-equal-two-sided-multiplications-on-every-input",
+      "passed": true,
+      "detail": "[exact, exhaustive] the 20 raw operators of the linked phase632 tables (read-only; true value = table value / 2 on the real basis f_J) were converted to coefficient tensors: for each (operator, pair, component) the bracket template C(X,Y) = XY - YX, A(X,Y) = i(XY \u002B YX) with one scalar calibrated at one input, then compared on ALL 417464320 (operator, pair, component, basis element) inputs: mismatches 0. 21112 scalars, values {-1, -1/2, -1/2i, 1, 1/2, 1/2i}. phase632\u0027s own real-form flag: yes; all 20 fixed by the real structure in the coefficient picture (independent code): yes. Entries per operator: 364..5096."
+    },
+    {
+      "checkId": "A3-raw-operators-have-rank-16-and-span-the-16-two-sided-multiplications",
+      "passed": true,
+      "detail": "[exact, Q(i), full coefficient tensors] the 16 two-sided multiplications g^a F_aj, F_aj g^a (x 1, Om); P g_j g^ab F_ab; P g_j F_ab Q g^ab; Q g^ab F_ab P g_j; F_ab g^ab g_j P are independent (rank 16); the 20 raw operators have complex rank 16 with 4 linear identities; rank of both sets together 16: the spans are EQUAL. Identities: (1) second[outer G,C; inner iOmegaGamma2,C] \u002B (-1) second[outer G,A; inner iOmegaGamma2,A] \u002B (1) second[outer OmegaG,C; inner Gamma2,A] \u002B (1) second[outer OmegaG,A; inner Gamma2,C] || (1) second[outer G,C; inner iOmegaGamma2,A] \u002B (1) second[outer G,A; inner iOmegaGamma2,C] \u002B (-1) second[outer OmegaG,C; inner Gamma2,C] \u002B (1) second[outer OmegaG,A; inner Gamma2,A] || (-1) second[outer G,C; inner Gamma2,C] \u002B (1) second[outer G,A; inner Gamma2,A] \u002B (1) second[outer OmegaG,C; inner iOmegaGamma2,A] \u002B (1) second[outer OmegaG,A; inner iOmegaGamma2,C] || (-1) second[outer G,C; inner Gamma2,A] \u002B (-1) second[outer G,A; inner Gamma2,C] \u002B (-1) second[outer OmegaG,C; inner iOmegaGamma2,C] \u002B (1) second[outer OmegaG,A; inner iOmegaGamma2,A]."
+    },
+    {
+      "checkId": "A4-gauge-perpendicular-part-of-the-span-is-L-R-and-their-volume-partners",
+      "passed": true,
+      "detail": "[exact] gauge-perpendicularity p^j O(p ^ alpha)_j = 0 for all p, alpha, i.e. eta^jj T_j^ab \u002B eta^aa T_a^jb = 0: on the 16-dimensional span the condition has rank 12, solution space of dimension 4; L, R, L\u0027, R\u0027 (left / right multiplication by the degree-three element g_j^ab, primes with Om) are independent (4), each satisfies the condition (yes), and together with the solution space they span 4 dimensions: the gauge-perpendicular part IS span{L, R, L\u0027, R\u0027}. Of the 20 raw operators (each of the printed two-term shape) 0 are gauge-perpendicular."
+    },
+    {
+      "checkId": "A5-named-members-E3A-E3C-on-the-unitary-type-real-form",
+      "passed": true,
+      "detail": "[exact] L, R, L\u0027, R\u0027, E3A = -(L\u002BR), E3C = i(L-R), OmE3A = -(L\u0027\u002BR\u0027), OmE3C = i(L\u0027-R\u0027) lie in the span: yes. Real structure of the unitary-type real form: conj(L) = R: yes, conj(L\u0027) = R\u0027: yes; L, R, L\u0027, R\u0027 are not real (yes); E3A, E3C, OmE3A, OmE3C are real (yes) (as in phase668). L = (g_j g^ab F_ab) \u002B (g^a F_aj): yes. In the linked operators: E3A = first[G,C] - second[G,C;Gamma2,C] \u002B second[G,A;Gamma2,A] exactly (the formula of the phase632 STUDY): yes; the phase668 forms of E3A and E3C (which differ from it by the four identities): yes, yes. One expression each on the first independent raw operators: E3A = (1) first[G,C] \u002B (-1) second[outer G,C; inner Gamma2,C] \u002B (1) second[outer G,A; inner Gamma2,A] || E3C = (-1) first[G,A] \u002B (1) second[outer G,C; inner Gamma2,A] \u002B (1) second[outer G,A; inner Gamma2,C] || OmE3A = (1) first[OmegaG,C] \u002B (-1) second[outer G,C; inner iOmegaGamma2,A] \u002B (-1) second[outer G,A; inner iOmegaGamma2,C] || OmE3C = (-1) first[OmegaG,A] \u002B (-1) second[outer G,C; inner iOmegaGamma2,C] \u002B (1) second[outer G,A; inner iOmegaGamma2,A]."
+    },
+    {
+      "checkId": "A6-equivariance-under-all-91-generators",
+      "passed": true,
+      "detail": "[exact, all generators] for each of the 91 generators g_c g_d of so(7,7) (commutator on the algebra, rotation on every form index, normalised so that the tensor g_j is invariant) and each of the 16 two-sided multiplications and L, R, L\u0027, R\u0027: O(delta F) - delta(O(F)) has an empty coefficient table: failures 0 of 1820. Negative control (rotation of the form index reversed, generators (0,1) and (2,9)): 40 of 40 operators fail, as they must. Hence every member of the span is equivariant under the identity component of the group (the exploration tested 3 generators on one random input)."
+    },
+    {
+      "checkId": "A7-formally-self-adjoint-locus-of-the-span-recomputed",
+      "passed": true,
+      "detail": "[exact, whole span, all covectors at once] pairing B(s,t) = sum_j eta^jj (scalar part of s_j t_j); transpose of the symbol on coefficient tensors: (T^T)_j^ab(I,K) = eta_j eta_b T_b^aj(K,I). L^T = -R and L\u0027^T = -R\u0027: yes. Members of the 16-dimensional span with antisymmetric symbol (formally self-adjoint first-order operator t -\u003E O(d t)): dimension 2, equal to span{E3A, OmE3A}: yes; with symmetric symbol: dimension 2, equal to span{E3C, OmE3C}: yes. phase668 (check P2-10) found the same two families from a column sample plus verified members; here the condition is solved on the complete coefficient tensors."
+    },
+    {
+      "checkId": "B1-only-left-multiplication-acts-on-spinors-left-only-members-complex-4-real-0",
+      "passed": true,
+      "detail": "[proved \u002B exact] a spinor-valued form is a column: U F W acts on it only when W = 1. Left-only subspace of the complex span: dimension 4 ((1) c_left[1]; (1) LL[1]; (1) c_left[Om]; (1) LL[Om]); right-only: 4; left-only and gauge-perpendicular: dimension 2, containing L (yes) and L\u0027 (yes). REAL span: real rank of the 20 raw operators 16; after deleting every left-only coefficient still 16: the real span contains NO non-zero left-only operator. The left-multiplication parts: E3A -\u003E -L, E3C -\u003E i L, OmE3A -\u003E -L\u0027, OmE3C -\u003E i L\u0027: yes. So \u0027E3A on a spinor\u0027 and \u0027E3C on a spinor\u0027, READ as \u0027keep the left-multiplication part\u0027, are the same map g_j^ab chi_ab up to the factors -1 and i; the commutator / anticommutator distinction does not exist on spinors. (That reading is ours; no member of the real span acts on spinors as it stands.)"
+    },
+    {
+      "checkId": "B2-intertwiners-from-spinor-two-forms-to-spinor-one-forms-dimension-4-all-chirality-flipping",
+      "passed": true,
+      "detail": "[exact by characters at n = 14; uses Weyl\u0027s character formula, a classical result, not re-proved] dim Hom(Lam^2 (x) S_a, Lam^1 (x) S_b) = sum over the Weyl group of D_7 (322560 elements) of sgn(w) x multiplicity of the weight rho - w rho: S\u002B -\u003E S\u002B: 0, S\u002B -\u003E S-: 2, S- -\u003E S\u002B: 2, S- -\u003E S-: 0; total 4 for the full (non-chiral) spinor, ALL chirality-flipping. The same routine at n = 4, 6, 8, 10, 12: n = 4: (0,2,2,0); n = 6: (0,2,2,0); n = 8: (0,2,2,0); n = 10: (0,2,2,0); n = 12: (0,2,2,0). Controls of the routine: n = 4: Hom(S\u002B,S\u002B) = 1, Hom(S\u002B,S-) = 0, Hom(V(x)S\u002B,S-) = 1, Hom(V(x)S\u002B,S\u002B) = 0 | n = 6: Hom(S\u002B,S\u002B) = 1, Hom(S\u002B,S-) = 0, Hom(V(x)S\u002B,S-) = 1, Hom(V(x)S\u002B,S\u002B) = 0 | n = 8: Hom(S\u002B,S\u002B) = 1, Hom(S\u002B,S-) = 0, Hom(V(x)S\u002B,S-) = 1, Hom(V(x)S\u002B,S\u002B) = 0 | n = 14: Hom(S\u002B,S\u002B) = 1, Hom(S\u002B,S-) = 0, Hom(V(x)S\u002B,S-) = 1, Hom(V(x)S\u002B,S\u002B) = 0: yes. Brute force at n = 4 (signature (2,2), 384 unknowns, exact integer rank, all 6 generators): total 4, chirality-preserving 0, chirality-flipping 4. The four left-only members of B1 are independent equivariant maps (A6) with odd left factors (yes); every odd blade maps each chirality eigenstate to the opposite chirality (all 8192 odd blades x 128 states, violations 0); so they are ALL the intertwiners at n = 14. The exploration computed n = 4 and inferred n = 14; here n = 14 is computed."
+    },
+    {
+      "checkId": "C1-reading-A-plain-two-step-second-order-part-selects-nothing-strict-condition-has-no-real-solution",
+      "passed": true,
+      "detail": "[proved \u002B exact] Reading C-A: Om^0(S) --d_A--\u003E Om^1(S) --O_S o d_A--\u003E Om^(d-1)(S). (i) Second-order part of delta_2 delta_1: O_S(p ^ p psi) = 0 for EVERY algebraic O_S because the coefficient tensor is antisymmetric in (a,b) [proved; nothing to compute]: it selects nothing. (ii) Zeroth-order part: delta_2 delta_1 psi = O_S(F psi) = (left part of O)(F) psi [associativity]. Strict condition \u0027delta_2 delta_1 psi = O(F) psi for all algebra-valued F and all psi, with O in the span\u0027: by faithfulness (A1) this forces O to be left-only. Solutions: the 4-dimensional left-only space of B1; with gauge-perpendicularity span_C{L, L\u0027}; in the REAL span: none (B1). Supporting exact check: the four bilinear maps (F, psi) -\u003E L(F)psi, R(F)psi, L\u0027(F)psi, R\u0027(F)psi are independent already on F = e_2 theta^0 theta^1 and two basis spinors of opposite chirality: rank 4. (L = -(1/2)(E3A \u002B i E3C) is a complex mixture; phase668 recorded \u0027L alone\u0027 as the member whose symbol kernel is exactly gauge.)"
+    },
+    {
+      "checkId": "C2-reading-B-identity-leg-holds-by-construction-and-converts-the-choice-into-a-sign",
+      "passed": true,
+      "detail": "[symbolic derivation \u002B exact] Reading C-B (identity leg; draft 10.3, 10.7-10.9 transferred to spinors): delta_1 psi = (d_A psi, c\u0027 psi), delta_2(zeta, nu) = O_S(d_A zeta) \u002B k1 *zeta \u002B s F_A ^ O_0(nu) \u002B k2 * d_B nu, A - B = T, s = \u002B-1. Then delta_2 delta_1 psi = O_S(F psi) \u002B s c\u0027 F ^ O_0(psi) \u002B (k1 \u002B k2 c\u0027) * d_A psi - k2 c\u0027 * T psi: the first-order terms cancel iff k2 = -k1/c\u0027, and what is left is L-part(F) psi \u002B s c\u0027 R-part(F) psi \u002B k1 * T psi; with c\u0027 = 1 (the leg is \u0027the identity\u0027): (L \u002B s R)(F) psi \u002B k1 * T psi. Identities used: O_S(F psi) = L(F) psi and F ^ O_0(psi) = R(F) psi [associativity; the module is a representation, A1]. Obstruction operators reachable with independent O_S, O_0: left-only (4) \u002B span{R, R\u0027}, complex dimension 6; its intersection with the REAL span has real dimension 4 (the gauge-perpendicular real family span_R{E3A, E3C, OmE3A, OmE3C}). TIED operator (O_S and O_0 from one element (a \u002B b Om) g_j^ab): real members a(L \u002B sR) \u002B b(L\u0027 \u002B sR\u0027): s = \u002B1: 2 (a, b real: -(a \u002B b Om)E3A); s = -1: 2 (a, b imaginary: (gamma \u002B delta Om)E3C); controls s = 0: 0, s = 2: 0, s = 1/3: 0. The underlying identity is trivial: Phi (F psi) = {Phi, F} psi - F Phi psi = [Phi, F] psi \u002B F Phi psi. So with an identity leg the principle HOLDS BY CONSTRUCTION for the bracket type that matches the sign; it is NOT a selector by itself: it converts the choice of member into the choice of a sign (and the lecture says the signs were not kept straight)."
+    },
+    {
+      "checkId": "C3-reading-C-rolled-composite-vanishes-exactly-for-the-gauge-perpendicular-spinor-operator-symbol-ranks",
+      "passed": true,
+      "detail": "[exact; all-covector statement by covariance] Reading C-C (rolled: Om^0 --d_A--\u003E Om^1 --O_S o d_A--\u003E Om^13 --d_A--\u003E Om^14). Symbol of the third composite, p^j O_S(p ^ zeta)_j, on the four intertwiners {c, Om c, g, Om g} (c: g^a chi_aj, g: g_j g^ab chi_ab): the condition has rank 2; solutions: dimension 2, equal to span{L, L\u0027} = (a \u002B b Om) g_j^ab: yes (L = g \u002B c). By faithfulness this is the gauge-perpendicularity selector of A4 / phase632 again: nothing new. Symbol sequence 128 -\u003E 1792 -\u003E 1792 -\u003E 128 at integer covectors, EXACT ranks over Q (block decomposition, integer elimination; largest block 56): e0 (p.p \u003E 0): L 1664, c 1664, g 128, c \u002B 2g 1664 | e7 (p.p \u003C 0): L 1664, c 1664, g 128, c \u002B 2g 1664 | e0 \u002B e7 (null): L 960, c 960, g 128, c \u002B 2g 960 | 3 e0 \u002B 2 e7 (p.p = 5): L 1664, c 1664, g 128, c \u002B 2g 1664 | 2 e0 \u002B e1 (p.p = 5): L 1664, c 1664, g 128, c \u002B 2g 1664 | 2 e8 \u002B 3 e9 (p.p = -13): L 1664, c 1664, g 128, c \u002B 2g 1664 | 3 e0 \u002B 4 e1 \u002B 5 e7 (null): L 960, c 960, g 128, c \u002B 2g 960. Expected 1664 (non-null) / 960 (null) for L, c, c \u002B 2g and 128 for g: yes. For L: M(p) D1(p) = 0 and Dv(p) M(p) = 0 exactly at each of these covectors (yes); D1 and Dv have rank 128 for p != 0 [obvious]; so with L the symbol sequence is exact at non-null covectors (1792 - 1664 = 128) and not at null ones. ALL covectors: the symbol is linear in p and equivariant under so(7,7) (A6); the identity component of SO(7,7) is transitive on each level set p.p = const != 0 and on the non-zero null cone [classical; not machine-checked], and scaling p does not change a rank; e0, e7, e0 \u002B e7 represent the three classes; the four further covectors are exact spot checks of that argument. (The exploration had these ranks modulo two primes for L and one prime for the others.)"
+    },
+    {
+      "checkId": "D1-kulkarni-nomizu-products-span-the-algebraic-curvature-tensors",
+      "passed": true,
+      "detail": "[exact] all 5565 Kulkarni-Nomizu products of pairs of the 105 symmetric basis tensors: each has the symmetries of a curvature tensor and satisfies the first Bianchi identity (violations 0); a product only has components whose index multiset equals its own, so the rank is the sum over 2380 multisets of small exact ranks: 3185 = n^2 (n^2 - 1)/12 = 3185, the dimension of the space of algebraic curvature tensors (kernel of the Bianchi map from the 4186-dimensional symmetric square of the two-forms onto the 1001-dimensional four-forms). So a LINEAR identity verified on these products holds for every algebraic curvature tensor. (The exploration used one random sum of three products.)"
+    },
+    {
+      "checkId": "D2-riemann-type-curvature-every-member-gives-ricci-and-scalar-parts-with-fixed-coefficients",
+      "passed": true,
+      "detail": "[exact on a spanning set, hence for all algebraic curvature tensors] F_ab = (1/4) R_abcd g^c g^d. For each of the 16 two-sided multiplications and L, R, L\u0027, R\u0027: O(F)_j = x Ric_j^k g_k \u002B y R g_j \u002B x\u0027 Om Ric_j^k g_k \u002B y\u0027 Om R g_j on all 5565 products, with no component on any other blade (entries elsewhere: 0); coefficients uniquely determined and consistent on every product: yes. Values: c_left[1] (1/2,0,0,0); c_right[1] (-1/2,0,0,0); LL[1] (0,-1/4,0,0); RR[1] (0,-1/4,0,0); LR[1;1] (0,-1/4,0,0); RL[1;1] (0,-1/4,0,0); LR[1;Om] (0,0,0,1/4); RL[1;Om] (0,0,0,-1/4); c_left[Om] (0,0,1/2,0); c_right[Om] (0,0,-1/2,0); LL[Om] (0,0,0,-1/4); RR[Om] (0,0,0,1/4); LR[Om;1] (0,0,0,-1/4); RL[Om;1] (0,0,0,-1/4); LR[Om;Om] (0,1/4,0,0); RL[Om;Om] (0,-1/4,0,0); L (1/2,-1/4,0,0); R (1/2,-1/4,0,0); L\u0027 (0,0,1/2,-1/4); R\u0027 (0,0,1/2,-1/4). Differences from the exploration\u0027s table (obtained there from one random tensor): none."
+    },
+    {
+      "checkId": "D3-weyl-part-is-removed-by-every-member",
+      "passed": true,
+      "detail": "[proved from D2 \u002B exact direct check] by D2 the output of every member is linear in the Ricci tensor alone, so it vanishes on every algebraic curvature tensor with zero Ricci tensor, i.e. on every Weyl-type tensor: all members of the span remove the Weyl part. Direct check: the Weyl parts (times 2(n-1)(n-2), integer) of 696 of the products (every 8th), 672 of them non-zero, trace-free (violations 0): non-zero output components over all 20 operators: 0."
+    },
+    {
+      "checkId": "D4-derivation-readings-literal-and-mixed-bracket",
+      "passed": true,
+      "detail": "[exact: formal identity (sufficient) and evaluation on 64 basis inputs (necessary) give the SAME dimensions: yes] Literal derivation, O([F,phi]) = [O(F),phi] \u002B [F ^ O0(phi)] for all algebra-valued F, phi, with O0 of the shape of a member (phi in the place of F_ab): inside the gauge-perpendicular family (O, O0 in span{L,R,L\u0027,R\u0027}): dimension 2 = the commutator type span{L - R, L\u0027 - R\u0027} = (gamma \u002B delta Om)E3C: yes [O = (-1) L \u002B (1) R with O0 = (-1) L \u002B (1) R || O = (-1) L\u0027 \u002B (1) R\u0027 with O0 = (-1) L\u0027 \u002B (1) R\u0027]. Mixed-bracket Leibniz, O([F,phi]) = [O(F),phi] \u002B {F ^ O0(phi)}: dimension 2 = the anticommutator type span{L \u002B R, L\u0027 \u002B R\u0027}: yes [O = (1) L \u002B (1) R with O0 = (-1) L \u002B (1) R || O = (1) L\u0027 \u002B (1) R\u0027 with O0 = (-1) L\u0027 \u002B (1) R\u0027]. In the WHOLE 16-dimensional span (O0 of the 16 shapes): literal derivations: dimension 4 [O = (-1) c_left[1] \u002B (1) c_right[1] with O0 = (-1) c_left[1] \u002B (1) c_right[1] || O = (-2) c_left[1] \u002B (-1) LL[1] \u002B (1) RR[1] with O0 = (-2) c_left[1] \u002B (-1) LL[1] \u002B (1) RR[1] || O = (-1) c_left[Om] \u002B (1) c_right[Om] with O0 = (-1) c_left[Om] \u002B (1) c_right[Om] || O = (2) c_left[Om] \u002B (1) LL[Om] \u002B (1) RR[Om] with O0 = (2) c_left[Om] \u002B (1) LL[Om] \u002B (1) RR[Om]]; the space contains E3C and OmE3C (yes) and the two CONTRACTION commutators [g^a, F_aj], [Om g^a, F_aj] (yes), not E3A (yes); its intersection with the gauge-perpendicular family has dimension 2. On Riemann-type curvature the basis gives (x,y,x\u0027,y\u0027) = (-1,0,0,0) (-1,0,0,0) (0,0,-1,0) (0,0,1,0): image of rank 2, so only a 2-dimensional part (the commutator type of the family) is zero there; [g^a, F_aj] gives (1,0,0,0), the Ricci contraction with no scalar part. The combination Ric - R g/2 is in the Riemann-type image of the derivation space: NO; some derivation is injective on the Ricci tensor (so that the Einstein tensor can be recovered from its output): yes. The contraction commutator is gauge-perpendicular: NO; has a symmetric or antisymmetric symbol: NO; is real up to a factor i: yes. Mixed bracket in the whole span: dimension 4, containing E3A, OmE3A and the contraction anticommutator (yes), intersection with the family 2, Riemann-type rows (0,0,0,0) (1,-1/2,0,0) (0,0,0,0) (0,0,-1,1/2). CONSEQUENCE: \u0027literal derivation\u0027 and \u0027Einstein\u0027 exclude each other inside the gauge-perpendicular family, and in the whole span when \u0027Einstein\u0027 means proportional to Ric - R g/2; they do NOT exclude each other in the whole span if \u0027Einstein\u0027 only means that the Einstein tensor can be recovered: the contraction commutator is a literal derivation that returns the Ricci tensor (compare OX:773), but it is not gauge-perpendicular."
+    },
+    {
+      "checkId": "D5-desiderata-table-and-the-two-dimensional-intersection",
+      "passed": true,
+      "detail": "[exact; rows computed from the coefficient tensors and the tables of D2, D4, A7] columns: on Riemann-type (x,y,x\u0027,y\u0027) / proportional to Ric - R g/2 / zero on Riemann-type / gauge-perpendicular / real / literal derivation / mixed-bracket Leibniz / formally self-adjoint: E3A: (-1, 1/2, 0, 0) / yes / NO / yes / yes / NO / yes / yes | OmE3A: (0, 0, -1, 1/2) / yes / NO / yes / yes / NO / yes / yes | (1\u002BOm)E3A: (-1, 1/2, -1, 1/2) / yes / NO / yes / yes / NO / yes / yes | (1-Om)E3A: (-1, 1/2, 1, -1/2) / yes / NO / yes / yes / NO / yes / yes | E3C: (0, 0, 0, 0) / NO / yes / yes / yes / yes / NO / NO | OmE3C: (0, 0, 0, 0) / NO / yes / yes / yes / yes / NO / NO | E3A \u002B E3C: (-1, 1/2, 0, 0) / yes / NO / yes / yes / NO / NO / NO | E3A \u002B 2 E3C: (-1, 1/2, 0, 0) / yes / NO / yes / yes / NO / NO / NO | L alone: (1/2, -1/4, 0, 0) / yes / NO / yes / NO / NO / NO / NO. Every member removes the Weyl part (D3) and is equivariant (A6). E3C and OmE3C are ZERO on Riemann-type curvature; E3A = -(Ric - R g/2) g; (1 \u002B- Om)E3A are non-zero (the blades g_k and Om g_k are independent); in E3A \u002B t E3C the E3C part is invisible on Riemann-type curvature for every t [linearity]. Of the 16 two-sided multiplications none is gauge-perpendicular (0) and none is proportional to Ric - R g/2 (0): they give the Ricci part only or the scalar part only. In the whole span the coefficient map has rank 4: members that are zero on Riemann-type curvature form a subspace of dimension 12, members proportional to Ric - R g/2 (or zero) one of dimension 14; so the Einstein requirement ALONE, even in its strict reading, leaves a 14-dimensional subspace. ACCOUNTING OF THE NARROWING: gauge-perpendicularity takes 16 to 4 (A4; known from phase632); antisymmetry of the symbol takes the WHOLE span directly to the 2-dimensional family (A7; phase668), with or without the Einstein requirement; what the Einstein requirement adds is the choice of bracket type inside the 4-dimensional family (it excludes the commutator plane, on which the output is zero), independently of self-adjointness and against the literal derivation remark. INTERSECTION: gauge-perpendicular and real: a E3A \u002B b OmE3A \u002B c E3C \u002B d OmE3C (A4, A5); formally self-adjoint: c = d = 0 (A7); the sign reading s = \u002B1 of C2 gives the same two-dimensional family; the Einstein requirement then only excludes a = b = 0. Result: (alpha \u002B beta Om)E3A, two real dimensions; no stated requirement fixes beta/alpha; the chirally projected members beta = \u002B-alpha satisfy the same columns as the others and are not singled out. READING (not a derivation): if the lecture\u0027s remark that the Hodge-dual invariants are not used means beta = 0, the result is plain E3A."
+    },
+    {
+      "checkId": "E1-eq-9-18-read-literally-closes-on-zeta-minus-nu-plus-and-the-zeroth-order-terms-are-cross-terms",
+      "passed": true,
+      "detail": "[exact pattern check] assignment of the 2025 lecture: nu in S\u002B (zero-forms), zeta in S- (one-forms). Symbol of eq. 9.18 read literally (E_j = g_j^ab d_a zeta_b \u002B d_j nu, E_nu = d^b zeta_b) at the covector (1,2,...,14), 164864 non-zero entries on 1920 components: every entry maps the half {zeta-, nu\u002B} (960 unknowns: 896 \u002B 64) to the equations {E_j of chirality \u002B, E_nu of chirality -} (960 equations) and the complementary half to the complementary equations: violations 0. So 9.18 literal CLOSES on {zeta-, nu\u002B}: 960 equations for 960 unknowns (phase673\u0027s half). Zeroth-order terms of the identity-leg variant (k1 *zeta in E_j, c nu in E_nu) are diagonal in the spinor index: every one of the 1920 diagonal positions maps the half to the COMPLEMENTARY equations (positions that do not: 0); the term F ^ O_0(nu) with even F (Riemann-type) is an odd element and flips chirality (B2), so it also lands in the complementary equations. On the chiral half alone the zeroth-order terms are extra algebraic equations; in the non-chiral system they are the cross terms between the two halves."
+    },
+    {
+      "checkId": "E2-eq-9-16-labels-cannot-be-read-uniformly-two-of-sixteen-conventions-consistent",
+      "passed": true,
+      "detail": "[exact, combinatorial; rules: d, d^*, the Hodge star and the identity keep the chirality of the spinor index, every spinor contraction operator flips it (B2)] eq. 9.16 as printed (rows zeta-bar-, zeta-bar\u002B, nu-bar-, nu-bar\u002B; columns zeta\u002B, zeta-, nu\u002B, nu-; the six first-order entries and the twelve zeroth-order entries as printed). Label conventions: chirality of zeta_l = a l, of nu_l = b l, of the equation of row zeta-bar_r = u r, nu-bar_r = w r; 16 conventions. First-order entries consistent in 2: (a,b,u,w) = (1,-1,-1,1); (a,b,u,w) = (-1,1,1,-1); with a uniform rule a = b: 0. Reason, visible in row 1 alone: O(d0 \u002B ...) acts on zeta- and (d0 \u002B ...) on nu- in the SAME row; the first flips and the second keeps, so zeta- and nu- must have opposite chirality. In both consistent conventions b = -a and w = -u: the nu labels follow the rule opposite to the zeta labels; the zeroth-order blocks are then coherent (2 of 2; varpi-- odd, varpi-\u002B even, varpi\u002B- even, varpi\u002B\u002B odd). The first-order pairing is then zeta of one chirality with nu of the opposite one: the halves {zeta-, nu\u002B} and {zeta\u002B, nu-}, the SAME pairing as eq. 9.18 read literally (E1) and as the upper half of the draft\u0027s diagram 11.6 (lines checked in E4)."
+    },
+    {
+      "checkId": "E4-draft-fragments-found-at-their-lines",
+      "passed": true,
+      "detail": "[machine-checked] 44 fragments of the draft\u0027s text mirror (docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt, 3599 lines) are present verbatim at their stated lines: not found: none. Among them: eq. 9.16 (lines 2302-2313, rows and column labels as transcribed in E2), \u0027other versions of the theory exist including one with a non-trivial\u0027 / \u0027map in the lower right quadrant of the operator.\u0027 (2314-2315), eq. 9.18 (2331-2337), the identity-type leg DL (2446) and delta_2 (2456-2459), the diagram 11.6 with Om^1(S-) carrying zeta- and Om^0(S\u002B) carrying nu\u002B in its upper half (2606-2650), and \u0027unadorned non-chiral Dirac spinors\u0027 (3363). The 39 lecture fragments in the table \u0027lectureFragmentsNotMachineChecked\u0027 are NOT checked by the program (the transcripts are not in the repository)."
+    },
+    {
+      "checkId": "F1-frozen-symbol-determinant-on-both-axis-classes-exact-polynomial-identity",
+      "passed": true,
+      "detail": "[exact polynomial identities in (x, k1, k2, c)] frozen symbol of the identity-leg variant at F = 0 = T on 1920 components: E_j = g_j^ab p_a zeta_b \u002B k1 zeta_j \u002B k2 p_j nu, E_nu = p^b zeta_b \u002B c nu. For p on a coordinate axis the matrix is block diagonal (index graph; the same permutation on rows and columns, so no sign); the blocks without nu are x A \u002B k1 and their determinants are the homogenised characteristic polynomials det(k1 \u002B x A) (Faddeev-LeVerrier, exact integers): n = 14, covector x e_0 (s = p.p = \u002Bx^2): 128 blocks of size 2 with determinant k1 c - (1) k2 x^2 each, 64 blocks of sizes {26} (1 distinct characteristic polynomials); total = \u002B(k2 s - k1 c)^128 (s - k1^2)^768 (144 s - k1^2)^64 || n = 14, covector x e_7 (s = p.p = -x^2): 128 blocks of size 2 with determinant k1 c - (-1) k2 x^2 each, 64 blocks of sizes {26} (1 distinct characteristic polynomials); total = \u002B(k2 s - k1 c)^128 (s - k1^2)^768 (144 s - k1^2)^64. The first formula of the exploration\u0027s expectations (an additional factor k1^128) is NOT what is found; the exploration had already corrected it."
+    },
+    {
+      "checkId": "F2-determinant-for-all-covectors-by-covariance-with-exact-spot-checks-and-agreement-with-phase673",
+      "passed": true,
+      "detail": "[exact \u002B covariance] det M(p) is a polynomial in p, invariant under the identity component of SO(7,7) because M(g p) is conjugate to M(p) (equivariance of L under all 91 generators, A6; the blocks p_j nu and p^b zeta_b are manifestly covariant); an invariant polynomial of one vector is a polynomial in s = p.p [first fundamental theorem for the orthogonal group; classical, not machine-checked]; F1 fixes that polynomial on both axis classes, with sign \u002B. Hence for ALL p: det M(p) = (k2 s - k1 c)^128 (s - k1^2)^768 (144 s - k1^2)^64. Exact spot checks of the statement at integer covectors off the axes, including a null one (integer blocks up to 60): 3 e0 \u002B 2 e7, (k1,k2,c) = (5,-2,7), p.p = 5: 64 blocks, exact determinant equals the formula (1393 digits, sign \u002B) | 2 e0 \u002B e1, (k1,k2,c) = (3,4,-5), p.p = 5: 32 blocks, exact determinant equals the formula (843 digits, sign \u002B) | e0 \u002B e7 (null), (k1,k2,c) = (2,3,5), p.p = 0: 64 blocks, exact determinant equals the formula (629 digits, sign \u002B) | 2 e8 \u002B 3 e9, (k1,k2,c) = (1,-1,1), p.p = -13: 32 blocks, exact determinant equals the formula (1228 digits, sign \u002B) | e0, (k1,k2,c) = (3,2,5), p.p = 1: 192 blocks, exact determinant equals the formula (973 digits, sign \u002B) | e7, (k1,k2,c) = (3,2,5), p.p = -1: 192 blocks, exact determinant equals the formula (1066 digits, sign \u002B) | 3 e0 \u002B 2 e7, eq. 9.18 literal, (k1,k2,c) = (0,1,0), p.p = 5: 64 blocks, exact determinant equals the formula (810 digits, sign \u002B) | 2 e8 \u002B 3 e9, eq. 9.18 literal, (k1,k2,c) = (0,1,0), p.p = -13: 32 blocks, exact determinant equals the formula (1208 digits, sign \u002B) | e0 \u002B e7 (null), eq. 9.18 literal, (k1,k2,c) = (0,1,0), p.p = 0: 64 blocks, exact determinant equals the formula (zero) | 3 e0 \u002B 2 e7, lower-right identity only, (k1,k2,c) = (0,1,7), p.p = 5: 64 blocks, exact determinant equals the formula (810 digits, sign \u002B). eq. 9.18 read literally (k1 = 0, c = 0, k2 = 1): 144^64 s^960 (yes), the value recorded by phase673 (its check C2). (The exploration had the two axis classes, four two-axis spot checks and \u0027invariance, standard\u0027.)"
+    },
+    {
+      "checkId": "F3-the-only-parameter-free-number-is-n-minus-2-squared-checked-in-three-dimensions-of-the-algebra",
+      "passed": true,
+      "detail": "[exact, same code in signatures (2,2) and (3,3)] n = 4, covector x e_0 (s = p.p = \u002Bx^2): 4 blocks of size 2 with determinant k1 c - (1) k2 x^2 each, 2 blocks of sizes {6} (1 distinct characteristic polynomials); total = \u002B(k2 s - k1 c)^4 (s - k1^2)^4 (4 s - k1^2)^2 || n = 4, covector x e_2 (s = p.p = -x^2): 4 blocks of size 2 with determinant k1 c - (-1) k2 x^2 each, 2 blocks of sizes {6} (1 distinct characteristic polynomials); total = \u002B(k2 s - k1 c)^4 (s - k1^2)^4 (4 s - k1^2)^2 || n = 6, covector x e_0 (s = p.p = \u002Bx^2): 8 blocks of size 2 with determinant k1 c - (1) k2 x^2 each, 4 blocks of sizes {10} (1 distinct characteristic polynomials); total = \u002B(k2 s - k1 c)^8 (s - k1^2)^16 (16 s - k1^2)^4 || n = 6, covector x e_3 (s = p.p = -x^2): 8 blocks of size 2 with determinant k1 c - (-1) k2 x^2 each, 4 blocks of sizes {10} (1 distinct characteristic polynomials); total = \u002B(k2 s - k1 c)^8 (s - k1^2)^16 (16 s - k1^2)^4. With n = 14 (F1): the factor is (n-2)^2 s - k1^2 with (n-2)^2 = 4, 16, 144 for n = 4, 6, 14 and exponents 2^(n/2) for the nu factor, (n-2) 2^(n/2)/2 and 2^(n/2)/2; the pattern for general n is inferred from these three cases. 144 is a property of g_j^ab on the gamma-trace part of zeta."
+    },
+    {
+      "checkId": "F4-shells-of-the-frozen-symbol-are-set-by-coefficients-the-complex-does-not-fix",
+      "passed": true,
+      "detail": "[consequences of the exact formula of F2; statements about the FROZEN symbol only] (i) eq. 9.18 read literally (k1 = 0 = c): det = 144^64 k2^128 s^960, a pure power of s: no shell. (ii) the lower-right identity alone (k1 = 0, c != 0): still 144^64 k2^128 s^960: NO shell; the \u0027non-trivial map in the lower right quadrant\u0027 does nothing at this level. (iii) with the *zeta term (k1 != 0): zeros at s = k1 c / k2 (128-fold), s = k1^2 (768-fold), s = k1^2/144 (64-fold); with the first-order cancellation of C2, k2 = -k1/c\u0027, the first is s = -c c\u0027, independent of k1. k1 is the coefficient of the star in delta_2 (the constant multiplying *T in the obstruction); c c\u0027 is the identity-leg coefficient times that of its adjoint, which contains the relative weight of the inner products on zero-forms and one-forms; the complex does not fix k1, c or c\u0027 [inferred from reading the texts; no stated normalisation was found]. The only parameter-free number is the ratio 144 = (n-2)^2 between the two k1 zeros. (iv) LIMIT: these are zeros of a frozen-coefficient symbol at zero curvature and zero displacement. phase674 showed that the frozen shells of phase673 do not survive the exact reduction on the literal background (no exact shell structure there). Nothing here is a statement about a spectrum."
+    },
+    {
+      "checkId": "G1-what-the-requirements-select",
+      "passed": true,
+      "detail": "(a) The nilpotency principle ALONE selects nothing. Plain two-step reading: the second-order part vanishes for every algebraic operator, and the strict zeroth-order condition has the complex solutions span{L, L\u0027} and NO solution in the real span (C1). Identity-leg reading: the principle holds by construction for the bracket type that matches a sign, because the underlying identity is trivial (C2). Rolled reading: the vanishing of the third composite is the gauge-perpendicularity selector already known from phase632 (C3). (b) What the author\u0027s requirements do. The Weyl requirement and equivariance hold for every member of the span and select nothing (D3, A6). The Einstein requirement, read strictly as \u0027proportional to Ric - R g/2 at zero displacement\u0027, by itself leaves a 14-dimensional subspace of the span (D5); inside the gauge-perpendicular family (4 dimensions, A4) it EXCLUDES the commutator-type plane (gamma \u002B delta Om)E3C, on which the output is ZERO (D2, D5), whereas the literal derivation remark selects exactly that plane (D4). With one pure bracket type (the sign reading s = \u002B1 of the identity-leg complex, C2) or, independently, with formal self-adjointness (A7; phase668), what remains is the TWO-dimensional real family (alpha \u002B beta Om)E3A. Relative to the 16-dimensional span this is a narrowing of the operator blocker from the author\u0027s own stated requirements. Relative to phase668 it is NOT a further narrowing: that family already was the formally self-adjoint locus of the span. What is new is that the author\u0027s Einstein requirement lands on the same family independently and decides the bracket type (anticommutator) against the literal derivation remark. The ratio beta/alpha is left FREE by every stated requirement; the chirally projected members beta = \u002B-alpha are not singled out; \u0027beta = 0\u0027 is a reading of one remark. (c) For that family the earlier phases apply unchanged: every member is formally self-adjoint with a symbol kernel strictly larger than gauge (phase668); real solutions of the displacement equation exist for every value of the constant on the literal background (phase671); at the two chirally projected points beta = \u002B-alpha nothing propagates (phase672). The narrowing does not remove any of these findings. (d) The 2025 chirality assignment (nu in the positive, zeta in the negative half-spinors) supports the pairing of eq. 9.18 read literally, which closes on {zeta-, nu\u002B} (E1), and shows that the labels of eq. 9.16 cannot be read uniformly: 2 of 16 conventions are consistent, both with the nu labels opposite to the zeta labels, and then 9.16 has the same first-order pairing as 9.18 and as the draft\u0027s diagram 11.6 (E2, E4). This REDUCES the ambiguity recorded in phase673 (which printed form) in favour of 9.18, i.e. of the reading under which phase673 found frozen shells and phase674 found no exact shell. (e) Frozen symbol of the identity-leg variant: det = (k2 s - k1 c)^128 (s - k1^2)^768 (144 s - k1^2)^64 for all covectors (F1, F2); the lower-right identity alone gives no shell; with the star-zeta term shells appear at values set by k1, c, c\u0027, which the complex does not fix; 144 = (n-2)^2 is the only parameter-free number (F3, F4). These are frozen-symbol statements; phase674 showed that frozen shells do not survive exact reduction on the literal background. Nothing here is a statement about nature; no measured value enters; nothing is promoted."
+    },
+    {
+      "checkId": "G2-conflicts-among-the-author-s-statements-and-what-remains-our-choice",
+      "passed": true,
+      "detail": "CONFLICTS among the author\u0027s own statements (each with fragments in the tables): (1) a zero block is wanted (UC:187 \u0027you want a zero in a ... self-adjoint operator\u0027; draft 2306/2309, zero lower-right block of 9.16) versus the 2013 identity leg (OX:537 \u0027Let\u0027s make this the identity\u0027; OX:576 with an undifferentiated nu; draft 2314-2315 \u0027one with a non-trivial map in the lower right quadrant\u0027). (2) the draft\u0027s full non-chiral spinors (3363 \u0027unadorned non-chiral Dirac spinors\u0027) versus the 2025 half-spinor assignment (UC:173); the draft\u0027s own table and diagram already carry the half-spinor labels (3295-3297, 3537/3540, 2606-2650). (3) the literal derivation (OX:543 \u0027if shiab is a derivation\u0027) versus the Einstein requirement (OX:516): inside the gauge-perpendicular family the literal derivations are exactly the commutator type, which is zero on Riemann-type curvature; the Einstein-carrying type is the anticommutator, which is not a derivation but satisfies the mixed-bracket identity (D4, D5; for the whole span see \u0027qualificationOfTheDerivationConflict\u0027). (4) the draft\u0027s printed operator shape is a sum of two-term building blocks none of which is gauge-perpendicular (A4: 0 of 20), whereas the 2013 single bracket with the degree-three invariant (OX:478, OX:484) is gauge-perpendicular (it is the E3 family). WHAT REMAINS OUR CHOICE: (1) where the identity leg sits (on zero-forms to zero-forms; the board diagrams were not available); (2) that the operator on zero-forms is TIED to the operator on two-forms (one invariant); (3) the sign s; (4) the reading of the degree-inconsistent last term of OX:579-580 (\u0027*nu\u0027 read as \u0027* d nu\u0027; the literal reading is a top-degree term in an equation of degree d-1 and was not computed); (5) beta/alpha; (6) the label convention of eq. 9.16; (7) reading \u0027a member acts on spinors\u0027 as \u0027keep its left-multiplication part\u0027; (8) reading the Einstein requirement as proportionality to Ric - R g/2 (not merely as injectivity on the Ricci tensor). UNRESOLVED: the four board diagrams of the complex in the 2013 lecture were not available to the exploration; its maps are reconstructed from the narration. Which arrow \u0027Let\u0027s make this the identity\u0027 labels cannot be decided without them. Two garbled transcript passages (OX:493 \u00273 \u002B i\u0027; UC:180 a number of dimensions) are flagged and not used."
+    },
+    {
+      "checkId": "H1-failures-and-redefinitions-recorded",
+      "passed": true,
+      "detail": "the failures and redefinitions of the exploration x678 (from its notes) are in \u0027failuresOfTheExploration\u0027; this study\u0027s own are in \u0027failuresOfThisStudy\u0027; disagreements and qualifications are in \u0027disagreementsWithTheExploration\u0027 and \u0027qualificationOfTheDerivationConflict\u0027: FOUND: in the whole 16-dimensional span there are literal derivations that are NOT zero on Riemann-type curvature (the contraction commutators [g^a, F_aj] and its volume partner give the Ricci contraction). The conflict \u0027literal derivation versus the Einstein requirement\u0027 therefore holds (i) inside the gauge-perpendicular family, and (ii) in the whole span only if the Einstein requirement is read as proportionality to Ric - R g/2 In the whole span, if the requirement is read only as \u0027the Einstein tensor can be recovered\u0027, the two statements do not exclude each other (D4)."
+    }
+  ],
+  "tables": {
+    "rawIdentities": [
+      "(1) second[outer G,C; inner iOmegaGamma2,C] \u002B (-1) second[outer G,A; inner iOmegaGamma2,A] \u002B (1) second[outer OmegaG,C; inner Gamma2,A] \u002B (1) second[outer OmegaG,A; inner Gamma2,C]",
+      "(1) second[outer G,C; inner iOmegaGamma2,A] \u002B (1) second[outer G,A; inner iOmegaGamma2,C] \u002B (-1) second[outer OmegaG,C; inner Gamma2,C] \u002B (1) second[outer OmegaG,A; inner Gamma2,A]",
+      "(-1) second[outer G,C; inner Gamma2,C] \u002B (1) second[outer G,A; inner Gamma2,A] \u002B (1) second[outer OmegaG,C; inner iOmegaGamma2,A] \u002B (1) second[outer OmegaG,A; inner iOmegaGamma2,C]",
+      "(-1) second[outer G,C; inner Gamma2,A] \u002B (-1) second[outer G,A; inner Gamma2,C] \u002B (-1) second[outer OmegaG,C; inner iOmegaGamma2,C] \u002B (1) second[outer OmegaG,A; inner iOmegaGamma2,A]"
+    ],
+    "elementaryNames": [
+      "c_left[1]",
+      "c_right[1]",
+      "LL[1]",
+      "RR[1]",
+      "LR[1;1]",
+      "RL[1;1]",
+      "LR[1;Om]",
+      "RL[1;Om]",
+      "c_left[Om]",
+      "c_right[Om]",
+      "LL[Om]",
+      "RR[Om]",
+      "LR[Om;1]",
+      "RL[Om;1]",
+      "LR[Om;Om]",
+      "RL[Om;Om]"
+    ],
+    "rawNames": [
+      "first[G,C]",
+      "first[G,A]",
+      "first[OmegaG,C]",
+      "first[OmegaG,A]",
+      "second[outer G,C; inner Gamma2,C]",
+      "second[outer G,C; inner Gamma2,A]",
+      "second[outer G,C; inner iOmegaGamma2,C]",
+      "second[outer G,C; inner iOmegaGamma2,A]",
+      "second[outer G,A; inner Gamma2,C]",
+      "second[outer G,A; inner Gamma2,A]",
+      "second[outer G,A; inner iOmegaGamma2,C]",
+      "second[outer G,A; inner iOmegaGamma2,A]",
+      "second[outer OmegaG,C; inner Gamma2,C]",
+      "second[outer OmegaG,C; inner Gamma2,A]",
+      "second[outer OmegaG,C; inner iOmegaGamma2,C]",
+      "second[outer OmegaG,C; inner iOmegaGamma2,A]",
+      "second[outer OmegaG,A; inner Gamma2,C]",
+      "second[outer OmegaG,A; inner Gamma2,A]",
+      "second[outer OmegaG,A; inner iOmegaGamma2,C]",
+      "second[outer OmegaG,A; inner iOmegaGamma2,A]"
+    ],
+    "namedMembersInRawOperators": {
+      "E3A": "(1) first[G,C] \u002B (-1) second[outer G,C; inner Gamma2,C] \u002B (1) second[outer G,A; inner Gamma2,A]",
+      "E3C": "(-1) first[G,A] \u002B (1) second[outer G,C; inner Gamma2,A] \u002B (1) second[outer G,A; inner Gamma2,C]",
+      "OmE3A": "(1) first[OmegaG,C] \u002B (-1) second[outer G,C; inner iOmegaGamma2,A] \u002B (-1) second[outer G,A; inner iOmegaGamma2,C]",
+      "OmE3C": "(-1) first[OmegaG,A] \u002B (-1) second[outer G,C; inner iOmegaGamma2,C] \u002B (1) second[outer G,A; inner iOmegaGamma2,A]"
+    },
+    "intertwinerCountsByCharacters": {
+      "n=4": {
+        "S\u002B to S\u002B": 0,
+        "S\u002B to S-": 2,
+        "S- to S\u002B": 2,
+        "S- to S-": 0
+      },
+      "n=6": {
+        "S\u002B to S\u002B": 0,
+        "S\u002B to S-": 2,
+        "S- to S\u002B": 2,
+        "S- to S-": 0
+      },
+      "n=8": {
+        "S\u002B to S\u002B": 0,
+        "S\u002B to S-": 2,
+        "S- to S\u002B": 2,
+        "S- to S-": 0
+      },
+      "n=10": {
+        "S\u002B to S\u002B": 0,
+        "S\u002B to S-": 2,
+        "S- to S\u002B": 2,
+        "S- to S-": 0
+      },
+      "n=12": {
+        "S\u002B to S\u002B": 0,
+        "S\u002B to S-": 2,
+        "S- to S\u002B": 2,
+        "S- to S-": 0
+      },
+      "n=14": {
+        "S\u002B to S\u002B": 0,
+        "S\u002B to S-": 2,
+        "S- to S\u002B": 2,
+        "S- to S-": 0
+      }
+    },
+    "tiedOperatorRealSolutionsBySign": {
+      "s = \u002B1": 2,
+      "s = -1": 2,
+      "s = 0": 0,
+      "s = 2": 0,
+      "s = 1/3": 0
+    },
+    "symbolRanksExact": {
+      "e0 (p.p \u003E 0)": {
+        "L": 1664,
+        "c": 1664,
+        "g": 128,
+        "c \u002B 2g": 1664
+      },
+      "e7 (p.p \u003C 0)": {
+        "L": 1664,
+        "c": 1664,
+        "g": 128,
+        "c \u002B 2g": 1664
+      },
+      "e0 \u002B e7 (null)": {
+        "L": 960,
+        "c": 960,
+        "g": 128,
+        "c \u002B 2g": 960
+      },
+      "3 e0 \u002B 2 e7 (p.p = 5)": {
+        "L": 1664,
+        "c": 1664,
+        "g": 128,
+        "c \u002B 2g": 1664
+      },
+      "2 e0 \u002B e1 (p.p = 5)": {
+        "L": 1664,
+        "c": 1664,
+        "g": 128,
+        "c \u002B 2g": 1664
+      },
+      "2 e8 \u002B 3 e9 (p.p = -13)": {
+        "L": 1664,
+        "c": 1664,
+        "g": 128,
+        "c \u002B 2g": 1664
+      },
+      "3 e0 \u002B 4 e1 \u002B 5 e7 (null)": {
+        "L": 960,
+        "c": 960,
+        "g": 128,
+        "c \u002B 2g": 960
+      }
+    },
+    "riemannTypeCoefficients": {
+      "c_left[1]": "x = 1/2, y = 0, x\u0027 = 0, y\u0027 = 0",
+      "c_right[1]": "x = -1/2, y = 0, x\u0027 = 0, y\u0027 = 0",
+      "LL[1]": "x = 0, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "RR[1]": "x = 0, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "LR[1;1]": "x = 0, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "RL[1;1]": "x = 0, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "LR[1;Om]": "x = 0, y = 0, x\u0027 = 0, y\u0027 = 1/4",
+      "RL[1;Om]": "x = 0, y = 0, x\u0027 = 0, y\u0027 = -1/4",
+      "c_left[Om]": "x = 0, y = 0, x\u0027 = 1/2, y\u0027 = 0",
+      "c_right[Om]": "x = 0, y = 0, x\u0027 = -1/2, y\u0027 = 0",
+      "LL[Om]": "x = 0, y = 0, x\u0027 = 0, y\u0027 = -1/4",
+      "RR[Om]": "x = 0, y = 0, x\u0027 = 0, y\u0027 = 1/4",
+      "LR[Om;1]": "x = 0, y = 0, x\u0027 = 0, y\u0027 = -1/4",
+      "RL[Om;1]": "x = 0, y = 0, x\u0027 = 0, y\u0027 = -1/4",
+      "LR[Om;Om]": "x = 0, y = 1/4, x\u0027 = 0, y\u0027 = 0",
+      "RL[Om;Om]": "x = 0, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "L": "x = 1/2, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "R": "x = 1/2, y = -1/4, x\u0027 = 0, y\u0027 = 0",
+      "L\u0027": "x = 0, y = 0, x\u0027 = 1/2, y\u0027 = -1/4",
+      "R\u0027": "x = 0, y = 0, x\u0027 = 1/2, y\u0027 = -1/4"
+    },
+    "riemannTypeCoefficientsDifferingFromTheExploration": [],
+    "literalDerivationSolutionsInTheFamily": "O = (-1) L \u002B (1) R with O0 = (-1) L \u002B (1) R || O = (-1) L\u0027 \u002B (1) R\u0027 with O0 = (-1) L\u0027 \u002B (1) R\u0027",
+    "mixedBracketSolutionsInTheFamily": "O = (1) L \u002B (1) R with O0 = (-1) L \u002B (1) R || O = (1) L\u0027 \u002B (1) R\u0027 with O0 = (-1) L\u0027 \u002B (1) R\u0027",
+    "literalDerivationSolutionsInTheSpan": "O = (-1) c_left[1] \u002B (1) c_right[1] with O0 = (-1) c_left[1] \u002B (1) c_right[1] || O = (-2) c_left[1] \u002B (-1) LL[1] \u002B (1) RR[1] with O0 = (-2) c_left[1] \u002B (-1) LL[1] \u002B (1) RR[1] || O = (-1) c_left[Om] \u002B (1) c_right[Om] with O0 = (-1) c_left[Om] \u002B (1) c_right[Om] || O = (2) c_left[Om] \u002B (1) LL[Om] \u002B (1) RR[Om] with O0 = (2) c_left[Om] \u002B (1) LL[Om] \u002B (1) RR[Om]",
+    "mixedBracketSolutionsInTheSpan": "O = (1) c_left[1] \u002B (1) c_right[1] with O0 = (-1) c_left[1] \u002B (1) c_right[1] || O = (2) c_left[1] \u002B (1) LL[1] \u002B (1) RR[1] with O0 = (-2) c_left[1] \u002B (-1) LL[1] \u002B (1) RR[1] || O = (1) c_left[Om] \u002B (1) c_right[Om] with O0 = (-1) c_left[Om] \u002B (1) c_right[Om] || O = (-2) c_left[Om] \u002B (-1) LL[Om] \u002B (1) RR[Om] with O0 = (2) c_left[Om] \u002B (1) LL[Om] \u002B (1) RR[Om]",
+    "literalDerivationsOfTheSpanOnRiemannType": [
+      "(-1,0,0,0)",
+      "(-1,0,0,0)",
+      "(0,0,-1,0)",
+      "(0,0,1,0)"
+    ],
+    "mixedBracketSolutionsOfTheSpanOnRiemannType": [
+      "(0,0,0,0)",
+      "(1,-1/2,0,0)",
+      "(0,0,0,0)",
+      "(0,0,-1,1/2)"
+    ],
+    "derivationDimensions": {
+      "literalInFamily": 2,
+      "mixedInFamily": 2,
+      "literalInSpan": 4,
+      "mixedInSpan": 4,
+      "literalInSpanRiemannTypeImageRank": 2,
+      "literalInSpanMeetGaugePerpendicular": 2,
+      "mixedInSpanMeetGaugePerpendicular": 2
+    },
+    "literalDerivationInSpanEinsteinCombinationInImage": false,
+    "literalDerivationInSpanInjectiveOnRicci": true,
+    "desiderataTable": [
+      {
+        "member": "E3A",
+        "onRiemannType": "(-1, 1/2, 0, 0)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": true,
+        "formallySelfAdjoint": true,
+        "symmetricSymbol": false
+      },
+      {
+        "member": "OmE3A",
+        "onRiemannType": "(0, 0, -1, 1/2)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": true,
+        "formallySelfAdjoint": true,
+        "symmetricSymbol": false
+      },
+      {
+        "member": "(1\u002BOm)E3A",
+        "onRiemannType": "(-1, 1/2, -1, 1/2)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": true,
+        "formallySelfAdjoint": true,
+        "symmetricSymbol": false
+      },
+      {
+        "member": "(1-Om)E3A",
+        "onRiemannType": "(-1, 1/2, 1, -1/2)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": true,
+        "formallySelfAdjoint": true,
+        "symmetricSymbol": false
+      },
+      {
+        "member": "E3C",
+        "onRiemannType": "(0, 0, 0, 0)",
+        "einsteinProportional": false,
+        "zeroOnRiemannType": true,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": true,
+        "mixedBracketLeibniz": false,
+        "formallySelfAdjoint": false,
+        "symmetricSymbol": true
+      },
+      {
+        "member": "OmE3C",
+        "onRiemannType": "(0, 0, 0, 0)",
+        "einsteinProportional": false,
+        "zeroOnRiemannType": true,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": true,
+        "mixedBracketLeibniz": false,
+        "formallySelfAdjoint": false,
+        "symmetricSymbol": true
+      },
+      {
+        "member": "E3A \u002B E3C",
+        "onRiemannType": "(-1, 1/2, 0, 0)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": false,
+        "formallySelfAdjoint": false,
+        "symmetricSymbol": false
+      },
+      {
+        "member": "E3A \u002B 2 E3C",
+        "onRiemannType": "(-1, 1/2, 0, 0)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": true,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": false,
+        "formallySelfAdjoint": false,
+        "symmetricSymbol": false
+      },
+      {
+        "member": "L alone",
+        "onRiemannType": "(1/2, -1/4, 0, 0)",
+        "einsteinProportional": true,
+        "zeroOnRiemannType": false,
+        "removesWeyl": true,
+        "equivariant": true,
+        "gaugePerpendicular": true,
+        "real": false,
+        "literalDerivation": false,
+        "mixedBracketLeibniz": false,
+        "formallySelfAdjoint": false,
+        "symmetricSymbol": false
+      }
+    ],
+    "eq916ConsistentLabelConventions": [
+      "(a,b,u,w) = (1,-1,-1,1)",
+      "(a,b,u,w) = (-1,1,1,-1)"
+    ],
+    "draftFragmentsMachineChecked": [
+      {
+        "line": 2302,
+        "fragment": "\u2217} \u00B7 (d0 \u002B $\u002B\u2212 )    $\u002B\u002B      d0 \u002B $\u002B\u2212     \u03B6\u002B",
+        "usedFor": "eq. 9.16 row 1 (the mirror prints the contraction operator as \u0027}\u0027 and varpi as \u0027$\u0027)"
+      },
+      {
+        "line": 2303,
+        "fragment": "\u2217}   \u00B7 (d0 \u002B $\u2212\u002B )          \u2217}\u00B7 $\u2212\u2212    d0 \u002B $\u2212\u002B       $\u2212\u2212",
+        "usedFor": "eq. 9.16 row 2"
+      },
+      {
+        "line": 2303,
+        "fragment": "\u03B6\u2212",
+        "usedFor": "eq. 9.16 column label 2"
+      },
+      {
+        "line": 2304,
+        "fragment": "\u03C1(\u03B5) \u00B7",
+        "usedFor": "eq. 9.16 row vector line"
+      },
+      {
+        "line": 2306,
+        "fragment": "0            0",
+        "usedFor": "eq. 9.16 row 3: zero lower-right block"
+      },
+      {
+        "line": 2306,
+        "fragment": "\u03BD\u002B",
+        "usedFor": "eq. 9.16 column label 3"
+      },
+      {
+        "line": 2309,
+        "fragment": "0            0       \u03BD\u2212 \u03C1(\u03B5\u22121 )",
+        "usedFor": "eq. 9.16 row 4: zero lower-right block, column label 4"
+      },
+      {
+        "line": 2313,
+        "fragment": "(9.16)",
+        "usedFor": "equation number"
+      },
+      {
+        "line": 2314,
+        "fragment": "noting that other versions of the theory exist including one with a non-trivial",
+        "usedFor": "variant with a lower-right map"
+      },
+      {
+        "line": 2315,
+        "fragment": "map in the lower right quadrant of the operator.",
+        "usedFor": "variant with a lower-right map"
+      },
+      {
+        "line": 2331,
+        "fragment": "dA\u03C9 \u03BD \u002B \u2217} \u00B7 dA\u03C9 \u03B6",
+        "usedFor": "eq. 9.18 first row"
+      },
+      {
+        "line": 2336,
+        "fragment": "d A\u03C9 \u03B6",
+        "usedFor": "eq. 9.18 second row (the adjoint mark is on the line above)"
+      },
+      {
+        "line": 2337,
+        "fragment": "(9.18)",
+        "usedFor": "equation number"
+      },
+      {
+        "line": 2362,
+        "fragment": "actually the obstruction term for a cohomology theory.",
+        "usedFor": "the nilpotency principle in the draft"
+      },
+      {
+        "line": 2369,
+        "fragment": "\u03A5\u03C9 = (\u03B4 \u03C9 )2 = \u03B42\u03C9 \u25E6 \u03B41\u03C9 = 0",
+        "usedFor": "eq. 9.22"
+      },
+      {
+        "line": 2394,
+        "fragment": "square root of the of the curvature as dA \u25E6 dA \u03C6 = [FA \u2227 \u03C6].",
+        "usedFor": "the curvature as a square"
+      },
+      {
+        "line": 2400,
+        "fragment": "\u03B41\u03C9 : \u21260 (ad) \u2212\u2192",
+        "usedFor": "eq. 10.3"
+      },
+      {
+        "line": 2400,
+        "fragment": "\u2212\u2192 \u2126d\u22121 (ad)      (10.3)",
+        "usedFor": "eq. 10.3"
+      },
+      {
+        "line": 2422,
+        "fragment": "\u03B42\u03C9 \u25E6 \u03B41\u03C9 = \u03A5\u03C9 =",
+        "usedFor": "eq. 10.5"
+      },
+      {
+        "line": 2423,
+        "fragment": "}\u03C9 FA\u03C9 \u002B \u2217kT\u03C9 \u002B \u03C3(}",
+        "usedFor": "eq. 10.5: operator of the curvature plus star of the displacement"
+      },
+      {
+        "line": 2446,
+        "fragment": "\u03B41,b     DL\u03B5\u03C9",
+        "usedFor": "eq. 10.7: the identity-type leg"
+      },
+      {
+        "line": 2456,
+        "fragment": "}\u03C9 \u25E6 dA\u03C9 (\u00B7) \u002B \u03BA1 \u2217 (\u00B7)",
+        "usedFor": "eq. 10.9 first component of delta_2"
+      },
+      {
+        "line": 2458,
+        "fragment": "\u03B42,b = FA\u03C9 \u2227 \u00B7",
+        "usedFor": "eq. 10.9 second component of delta_2"
+      },
+      {
+        "line": 2459,
+        "fragment": "}(\u00B7) \u2212 \u03BA1 \u2217 dB\u03C9 (\u00B7)",
+        "usedFor": "eq. 10.9 second component of delta_2"
+      },
+      {
+        "line": 2603,
+        "fragment": "To this, our rolled up Fermionic complex looks quite different under the",
+        "usedFor": "diagram 11.6"
+      },
+      {
+        "line": 2606,
+        "fragment": "\u2126 (/S \u2212 ,Y )",
+        "usedFor": "diagram 11.6 upper half: one-forms in the negative half-spinors"
+      },
+      {
+        "line": 2642,
+        "fragment": "\u03B6\u2212",
+        "usedFor": "diagram 11.6 upper half"
+      },
+      {
+        "line": 2645,
+        "fragment": "\u21260 (/S \u002B ,Y 14 )",
+        "usedFor": "diagram 11.6 upper half: zero-forms in the positive half-spinors"
+      },
+      {
+        "line": 2650,
+        "fragment": "\u03BD\u002B",
+        "usedFor": "diagram 11.6 upper half"
+      },
+      {
+        "line": 2652,
+        "fragment": "\u21260 (/S \u2212 ,Y 14 )",
+        "usedFor": "diagram 11.6 lower half"
+      },
+      {
+        "line": 2657,
+        "fragment": "\u03BD\u2212",
+        "usedFor": "diagram 11.6 lower half"
+      },
+      {
+        "line": 2660,
+        "fragment": "\u21261 (/S \u002B ,Y 14 )",
+        "usedFor": "diagram 11.6 lower half"
+      },
+      {
+        "line": 2703,
+        "fragment": "(11.6)",
+        "usedFor": "equation number"
+      },
+      {
+        "line": 2705,
+        "fragment": "depicted decouples effectively into two separate Dirac like operators, when there",
+        "usedFor": "decoupling remark"
+      },
+      {
+        "line": 3295,
+        "fragment": "Thus, part of the field \u03B6 \u2208 \u21261 (Y, S",
+        "usedFor": "zeta in the R-type half-spinors"
+      },
+      {
+        "line": 3296,
+        "fragment": "/ R ) is an ordinary second generation spinor",
+        "usedFor": "zeta in the R-type half-spinors"
+      },
+      {
+        "line": 3297,
+        "fragment": "in \u21260 (Y, S/ L ) via the Dirac gamma matrix contraction",
+        "usedFor": "contraction to the L-type half-spinors"
+      },
+      {
+        "line": 3363,
+        "fragment": "of unadorned non-chiral Dirac spinors",
+        "usedFor": "the draft\u0027s summary: full spinors"
+      },
+      {
+        "line": 3385,
+        "fragment": "obstruction \u03B4\u03C92 = \u03A5 combining elements of Einstein-Grossman, Dirac",
+        "usedFor": "the nilpotency principle in the draft\u0027s summary"
+      },
+      {
+        "line": 3400,
+        "fragment": "solutions and \u03A5 = 0 carries an elliptic deformation complex in Eu-",
+        "usedFor": "deformation complex"
+      },
+      {
+        "line": 3537,
+        "fragment": "SM 1st Generation Fermions",
+        "usedFor": "table row: nu with index L"
+      },
+      {
+        "line": 3537,
+        "fragment": "\u03BDL )",
+        "usedFor": "table row: nu with index L"
+      },
+      {
+        "line": 3540,
+        "fragment": "SM 2nd Generation Fermions",
+        "usedFor": "table row: zeta with index R"
+      },
+      {
+        "line": 3540,
+        "fragment": "\u03B6R )",
+        "usedFor": "table row: zeta with index R"
+      }
+    ],
+    "lectureFragmentsNotMachineChecked": [
+      {
+        "source": "OX",
+        "line": 470,
+        "fragment": "together with trivially associated invariants that come from using the Hodge star operator on the forms.",
+        "usedFor": "the Hodge-dual invariants"
+      },
+      {
+        "source": "OX",
+        "line": 470,
+        "fragment": "I\u2019m not going to deal with them.",
+        "usedFor": "the Hodge-dual invariants are set aside (reading: beta = 0)"
+      },
+      {
+        "source": "OX",
+        "line": 478,
+        "fragment": "[\\text{Ad}(\\varepsilon^{-1}, \\Phi), \\eta]",
+        "usedFor": "the operator as ONE bracket with an invariant (right-hand side of the displayed formula)"
+      },
+      {
+        "source": "OX",
+        "line": 480,
+        "fragment": "In the Lie algebra piece, I can either take a Lie product, or because I\u2019m looking at the unitary group there\u2019s a second possibility",
+        "usedFor": "commutator or anticommutator"
+      },
+      {
+        "source": "OX",
+        "line": 481,
+        "fragment": "using anti-commutators rather than commutators.",
+        "usedFor": "the Jordan product"
+      },
+      {
+        "source": "OX",
+        "line": 481,
+        "fragment": "I\u2019m going to use a \u201Cmagic bracket\u201D notation",
+        "usedFor": "the bracket type is left open"
+      },
+      {
+        "source": "OX",
+        "line": 484,
+        "fragment": "\\Omega^i(ad) \\rightarrow \\Omega^{d-3\u002Bi}(ad)",
+        "usedFor": "degree map: the invariant has degree three"
+      },
+      {
+        "source": "OX",
+        "line": 497,
+        "fragment": "the bracket respects the action of the gauge group",
+        "usedFor": "equivariance"
+      },
+      {
+        "source": "OX",
+        "line": 516,
+        "fragment": "this contains all of the information, when \\(\\pi\\) is zero, in Einstein\u2019s tensor.",
+        "usedFor": "the Einstein requirement"
+      },
+      {
+        "source": "OX",
+        "line": 517,
+        "fragment": "\u002B *T_{\\varepsilon, \\pi} = 0",
+        "usedFor": "the displayed equation ends with the star of the displacement"
+      },
+      {
+        "source": "OX",
+        "line": 519,
+        "fragment": "This operator should shear off the analog of the Weyl curvature just the way the Einstein\u2019s projection shears off the Weyl curvature",
+        "usedFor": "the Weyl requirement"
+      },
+      {
+        "source": "OX",
+        "line": 523,
+        "fragment": "These two tensors together should be exact, and this tensor on its own should be exact.",
+        "usedFor": "exactness remark"
+      },
+      {
+        "source": "OX",
+        "line": 533,
+        "fragment": "together with a copy of the 1-forms tensored in the spinors.",
+        "usedFor": "matter content: zero-forms and one-forms in the spinors"
+      },
+      {
+        "source": "OX",
+        "line": 537,
+        "fragment": "the exterior derivative coupled to a connection, but in the case of spinors we\u2019re going to put a slash through it. Let\u2019s make this the identity.",
+        "usedFor": "the identity leg"
+      },
+      {
+        "source": "OX",
+        "line": 540,
+        "fragment": "the obstruction to it being a true complex\u2014to nilpotency\u2014should be exactly the generalization of the Einstein equations",
+        "usedFor": "the nilpotency principle"
+      },
+      {
+        "source": "OX",
+        "line": 543,
+        "fragment": "And if shiab is a derivation, you can start to see that that\u2019s going to be curvature, so you want something like \\(F_A\\) followed by shiab over here to cancel.",
+        "usedFor": "the derivation remark"
+      },
+      {
+        "source": "OX",
+        "line": 546,
+        "fragment": "So I\u2019m going to take minus the derivative with respect to the connection",
+        "usedFor": "the second derivative operator"
+      },
+      {
+        "source": "OX",
+        "line": 549,
+        "fragment": "The difference between them has been to be a zeroth-order, and it\u2019s going to be precisely the augmented torsion.",
+        "usedFor": "two connections, A - B = T"
+      },
+      {
+        "source": "OX",
+        "line": 555,
+        "fragment": "There are going to be plus and minus signs",
+        "usedFor": "signs"
+      },
+      {
+        "source": "OX",
+        "line": 555,
+        "fragment": "I\u2019m not able to keep that straight.",
+        "usedFor": "signs not kept straight"
+      },
+      {
+        "source": "OX",
+        "line": 557,
+        "fragment": "the differential operators fall out and you\u2019re left with an obstruction term that looks like the Einstein field equation.",
+        "usedFor": "the nilpotency principle"
+      },
+      {
+        "source": "OX",
+        "line": 564,
+        "fragment": "\\(\\Omega^0(ad)\\), \\(\\Omega^1(ad)\\), direct sum \\(\\Omega^0(ad)\\), \\(\\Omega^{d\u22121}(ad)\\), and it\u2019s almost the same operators.",
+        "usedFor": "the bosonic twin has an extra zero-form summand"
+      },
+      {
+        "source": "OX",
+        "line": 567,
+        "fragment": "You\u2019ve got two somatic complexes, right? One of them is Bose, one of them is Fermi.",
+        "usedFor": "two complexes"
+      },
+      {
+        "source": "OX",
+        "line": 576,
+        "fragment": "*d_A^* \\zeta = *\\nu",
+        "usedFor": "first fermionic equation: an undifferentiated nu"
+      },
+      {
+        "source": "OX",
+        "line": 579,
+        "fragment": "\u002B *\\zeta = F_A",
+        "usedFor": "second fermionic equation: a star-zeta term on the left"
+      },
+      {
+        "source": "OX",
+        "line": 580,
+        "fragment": "\u002B *\\nu $$",
+        "usedFor": "second fermionic equation ends with a star-nu term (degree-inconsistent if read literally)"
+      },
+      {
+        "source": "OX",
+        "line": 582,
+        "fragment": "I guess I didn\u2019t write them in",
+        "usedFor": "derivatives not written"
+      },
+      {
+        "source": "OX",
+        "line": 583,
+        "fragment": "two of these terms are zeroth-order, three of these terms would be first-order",
+        "usedFor": "orders of the terms"
+      },
+      {
+        "source": "OX",
+        "line": 585,
+        "fragment": "These are two separate equations, right?",
+        "usedFor": "two equations"
+      },
+      {
+        "source": "OX",
+        "line": 643,
+        "fragment": "as long as there were cross terms these two halves would talk to each other.",
+        "usedFor": "cross terms between the halves"
+      },
+      {
+        "source": "OX",
+        "line": 773,
+        "fragment": "I think this would be sort of analogous, if I\u2019m not mistaken, to trying to take the Ricci curvature from the entire Riemann curvature.",
+        "usedFor": "what the displayed example is said to do"
+      },
+      {
+        "source": "OX",
+        "line": 774,
+        "fragment": "you can choose the shiab operator to be bespoke and get the contractions that you need.",
+        "usedFor": "many operators; the choice is left open"
+      },
+      {
+        "source": "UC",
+        "line": 173,
+        "fragment": "zero forms valued in the positive spinors, direct sum one forms valued in the negative spinors",
+        "usedFor": "the chirality assignment"
+      },
+      {
+        "source": "UC",
+        "line": 179,
+        "fragment": "you can take the ordinary de Rham sequence tensored with spinors.",
+        "usedFor": "the rolled sequence"
+      },
+      {
+        "source": "UC",
+        "line": 180,
+        "fragment": "if you can find some way of filling in this middle map",
+        "usedFor": "the middle map"
+      },
+      {
+        "source": "UC",
+        "line": 184,
+        "fragment": "This thing here is the rolling up of what would normally be an elliptic sequence if there is no obstruction",
+        "usedFor": "the rolled sequence"
+      },
+      {
+        "source": "UC",
+        "line": 185,
+        "fragment": "which takes a two form- valued in the spinors and maps it back into one forms valued in the spinors.",
+        "usedFor": "the spinor operator: two-forms to one-forms"
+      },
+      {
+        "source": "UC",
+        "line": 186,
+        "fragment": "then you knock it back from two forms to one forms with this ship-in-a-bottle operator",
+        "usedFor": "the spinor operator"
+      },
+      {
+        "source": "UC",
+        "line": 187,
+        "fragment": "you want a zero in a, um, self-adjoint operator that looks like that in order to get wildly different eigenvalues.",
+        "usedFor": "a zero block is wanted"
+      }
+    ],
+    "frozenBlockPolynomials": {
+      "n=14,axis=0": [
+        "64 blocks: det(t \u002B A) coefficients [-144,0,1729,0,-9516,0,31746,0,-71500,0,114543,0,-133848,0,114972,0,-72072,0,32175,0,-9724,0,1794,0,-156,0,1]"
+      ],
+      "n=14,axis=7": [
+        "64 blocks: det(t \u002B A) coefficients [144,0,1729,0,9516,0,31746,0,71500,0,114543,0,133848,0,114972,0,72072,0,32175,0,9724,0,1794,0,156,0,1]"
+      ],
+      "n=4,axis=0": [
+        "2 blocks: det(t \u002B A) coefficients [-4,0,9,0,-6,0,1]"
+      ],
+      "n=4,axis=2": [
+        "2 blocks: det(t \u002B A) coefficients [4,0,9,0,6,0,1]"
+      ],
+      "n=6,axis=0": [
+        "4 blocks: det(t \u002B A) coefficients [-16,0,65,0,-100,0,70,0,-20,0,1]"
+      ],
+      "n=6,axis=3": [
+        "4 blocks: det(t \u002B A) coefficients [16,0,65,0,100,0,70,0,20,0,1]"
+      ]
+    },
+    "labels": {
+      "proved": "exact identity or exact computation plus a stated argument written out in STUDY.md",
+      "exact": "computed here in exact arithmetic (Gaussian rationals, integer ranks, exact polynomial identities); exhaustive where stated",
+      "exact \u002B covariance": "exact at representatives; extended to all covectors by equivariance (machine-checked infinitesimally, all 91 generators) and a classical fact that is cited, not machine-checked",
+      "exact by characters": "an exact finite sum whose meaning rests on Weyl\u0027s character formula (classical; not re-proved)",
+      "modular": "none: no modular rank is used in this study",
+      "sampled": "none in a verdict; pseudo-random basis inputs are used only as NECESSARY conditions that are matched by formal identities (D4) and as a sample for a consequence of verified relations (A1)",
+      "inferred": "a conclusion that is not proved (stated where it occurs)",
+      "reading": "a choice of how to read a text; ours, and it could be made differently"
+    },
+    "verdict": "(a) The nilpotency principle ALONE selects nothing. Plain two-step reading: the second-order part vanishes for every algebraic operator, and the strict zeroth-order condition has the complex solutions span{L, L\u0027} and NO solution in the real span (C1). Identity-leg reading: the principle holds by construction for the bracket type that matches a sign, because the underlying identity is trivial (C2). Rolled reading: the vanishing of the third composite is the gauge-perpendicularity selector already known from phase632 (C3). (b) What the author\u0027s requirements do. The Weyl requirement and equivariance hold for every member of the span and select nothing (D3, A6). The Einstein requirement, read strictly as \u0027proportional to Ric - R g/2 at zero displacement\u0027, by itself leaves a 14-dimensional subspace of the span (D5); inside the gauge-perpendicular family (4 dimensions, A4) it EXCLUDES the commutator-type plane (gamma \u002B delta Om)E3C, on which the output is ZERO (D2, D5), whereas the literal derivation remark selects exactly that plane (D4). With one pure bracket type (the sign reading s = \u002B1 of the identity-leg complex, C2) or, independently, with formal self-adjointness (A7; phase668), what remains is the TWO-dimensional real family (alpha \u002B beta Om)E3A. Relative to the 16-dimensional span this is a narrowing of the operator blocker from the author\u0027s own stated requirements. Relative to phase668 it is NOT a further narrowing: that family already was the formally self-adjoint locus of the span. What is new is that the author\u0027s Einstein requirement lands on the same family independently and decides the bracket type (anticommutator) against the literal derivation remark. The ratio beta/alpha is left FREE by every stated requirement; the chirally projected members beta = \u002B-alpha are not singled out; \u0027beta = 0\u0027 is a reading of one remark. (c) For that family the earlier phases apply unchanged: every member is formally self-adjoint with a symbol kernel strictly larger than gauge (phase668); real solutions of the displacement equation exist for every value of the constant on the literal background (phase671); at the two chirally projected points beta = \u002B-alpha nothing propagates (phase672). The narrowing does not remove any of these findings. (d) The 2025 chirality assignment (nu in the positive, zeta in the negative half-spinors) supports the pairing of eq. 9.18 read literally, which closes on {zeta-, nu\u002B} (E1), and shows that the labels of eq. 9.16 cannot be read uniformly: 2 of 16 conventions are consistent, both with the nu labels opposite to the zeta labels, and then 9.16 has the same first-order pairing as 9.18 and as the draft\u0027s diagram 11.6 (E2, E4). This REDUCES the ambiguity recorded in phase673 (which printed form) in favour of 9.18, i.e. of the reading under which phase673 found frozen shells and phase674 found no exact shell. (e) Frozen symbol of the identity-leg variant: det = (k2 s - k1 c)^128 (s - k1^2)^768 (144 s - k1^2)^64 for all covectors (F1, F2); the lower-right identity alone gives no shell; with the star-zeta term shells appear at values set by k1, c, c\u0027, which the complex does not fix; 144 = (n-2)^2 is the only parameter-free number (F3, F4). These are frozen-symbol statements; phase674 showed that frozen shells do not survive exact reduction on the literal background. Nothing here is a statement about nature; no measured value enters; nothing is promoted.",
+    "conflicts": "CONFLICTS among the author\u0027s own statements (each with fragments in the tables): (1) a zero block is wanted (UC:187 \u0027you want a zero in a ... self-adjoint operator\u0027; draft 2306/2309, zero lower-right block of 9.16) versus the 2013 identity leg (OX:537 \u0027Let\u0027s make this the identity\u0027; OX:576 with an undifferentiated nu; draft 2314-2315 \u0027one with a non-trivial map in the lower right quadrant\u0027). (2) the draft\u0027s full non-chiral spinors (3363 \u0027unadorned non-chiral Dirac spinors\u0027) versus the 2025 half-spinor assignment (UC:173); the draft\u0027s own table and diagram already carry the half-spinor labels (3295-3297, 3537/3540, 2606-2650). (3) the literal derivation (OX:543 \u0027if shiab is a derivation\u0027) versus the Einstein requirement (OX:516): inside the gauge-perpendicular family the literal derivations are exactly the commutator type, which is zero on Riemann-type curvature; the Einstein-carrying type is the anticommutator, which is not a derivation but satisfies the mixed-bracket identity (D4, D5; for the whole span see \u0027qualificationOfTheDerivationConflict\u0027). (4) the draft\u0027s printed operator shape is a sum of two-term building blocks none of which is gauge-perpendicular (A4: 0 of 20), whereas the 2013 single bracket with the degree-three invariant (OX:478, OX:484) is gauge-perpendicular (it is the E3 family).",
+    "ourChoices": "(1) where the identity leg sits (on zero-forms to zero-forms; the board diagrams were not available); (2) that the operator on zero-forms is TIED to the operator on two-forms (one invariant); (3) the sign s; (4) the reading of the degree-inconsistent last term of OX:579-580 (\u0027*nu\u0027 read as \u0027* d nu\u0027; the literal reading is a top-degree term in an equation of degree d-1 and was not computed); (5) beta/alpha; (6) the label convention of eq. 9.16; (7) reading \u0027a member acts on spinors\u0027 as \u0027keep its left-multiplication part\u0027; (8) reading the Einstein requirement as proportionality to Ric - R g/2 (not merely as injectivity on the Ricci tensor).",
+    "unresolved": "the four board diagrams of the complex in the 2013 lecture were not available to the exploration; its maps are reconstructed from the narration. Which arrow \u0027Let\u0027s make this the identity\u0027 labels cannot be decided without them. Two garbled transcript passages (OX:493 \u00273 \u002B i\u0027; UC:180 a number of dimensions) are flagged and not used.",
+    "disagreementsWithTheExploration": [
+      "Numbers, ranks, dimensions, coefficients and factors: NONE. Every figure of the exploration\u0027s outcome file is reproduced: rank 16 with 4 identities; gauge-perpendicular rank 12 / dimension 4; left-only 4 / real 0; identity-leg family 6 / real meet 4; tied operator 2 and 2; rolled constraint rank 2; symbol ranks 128 / 1664 / 128 and 960; all 20 Riemann-type coefficient rows; the two consistent label conventions of 9.16; the determinant with exponents 128, 768, 64 and the factor 144.",
+      "QUALIFICATION (an addition, see \u0027qualificationOfTheDerivationConflict\u0027): the exploration tested the derivation readings only inside the gauge-perpendicular family. In the whole 16-dimensional span the literal derivations form a larger space; the result is recorded in check D4.",
+      "Sign: the exploration wrote the determinant with \u002B-; in this study\u0027s conventions the sign is \u002B on both axis classes and at every spot check.",
+      "Normalisation: the exploration reconstructed the 20 raw operators \u0027up to Hodge signs and normalisation\u0027 and found E3A = -first[G,C] - (1/2) second[CC] \u002B (1/2) second[AA] in ITS normalisation; with the linked phase632 tables themselves E3A = first[G,C] - second[G,C;Gamma2,C] \u002B second[G,A;Gamma2,A] (A5). Only spans were compared in the exploration, so this is not a contradiction."
+    ],
+    "failuresOfTheExploration": [
+      "(1) its expectation P10 contained a wrong factor k1^128 in the frozen determinant; it was caught by a hand re-derivation while the first symbol run was still computing and before any output was seen; the expectation file was left unchanged and the failed comparison kept.",
+      "(2) symbol script, run 1: symbolic determinants on symbolic blocks did not finish in about 9 minutes; killed by PID; rewritten with exact domain matrices after a speed test.",
+      "(3) symbol script, run 2: a symbolic simplification of a ratio of degree-1920 products did not return in about 5 minutes; killed by PID; run 3 compares exponent tables of factor lists.",
+      "(4) matrix script, run 1: 32 dense modular ranks of size 1792 were too slow and the output was unflushed; killed after 6 minutes; the rank list was reduced (L with two primes at four covectors; the others with one prime at two covectors).",
+      "(5) matrix script, run 2: dense integer matrix products were too slow; killed after about 12 minutes; replaced by block sums and elementwise signs.",
+      "(6) matrix script, run 3: a CONVENTION BUG was seen in its output (R\u0027 defined with Om on the other side, a labelling sign); killed; run 4 uses R\u0027(F) = F Om g_jab throughout.",
+      "(7) process handling: the first kill attempts for two runs used a PID that was not the script; both were then killed by their verified PIDs; for about 4 minutes up to three script processes ran, all pinned to cores 0-3.",
+      "(8) the first output of the span script was overwritten by a rerun after a section was appended (earlier lines identical).",
+      "(9) evidence classes in the exploration that were NOT exact: symbol ranks modulo primes; Riemann-type coefficients, Weyl annihilation and the derivation identities from ONE random input each; equivariance on 3 generators; the intertwiner count at n = 14 inferred from n = 4; the all-covector determinant by \u0027invariance, standard\u0027.",
+      "(10) not available to it: the board diagrams of the complex; the maps were reconstructed from narration."
+    ],
+    "failuresOfThisStudy": [
+      "(1) first complete run: 25 of 27. Check E4 failed: 8 of the 44 draft fragments were not found because they were typed with the Greek capital omega while the text mirror prints the ohm sign (U\u002B2126); the fragments were corrected to the mirror\u0027s code point (the lines were right). The verdict check failed as a consequence.",
+      "(2) every computational check passed on that first run, in under five seconds. Because a first-run full pass is weak evidence, six negative controls were added AFTER it (environment variable P677_MUTATE = 1..6: one term of L dropped; one linked table value misread; one sign of the Kulkarni-Nomizu product reversed; the index of the divergence not raised; odd sign changes admitted in the Weyl-group sum; zeta assigned to the other half-spinor). Runs with the variable set write no output.",
+      "(3) negative controls 1 and 3 first CRASHED the program (a missing table key; a member no longer in the span) instead of failing closed; two guards were added, after which they fail the expected checks (1: A4, A5, A6, A7, B1, C2, C3, D2, D3, D4, D5, F2, F3; 2: A2; 3: D1-D5; 4: F2; 5: B2; 6: E1; the verdict check fails in each). Control 1 does not touch F1 or C1: the dropped term does not enter at the axis covectors or at the input used there.",
+      "(3b) AN INTERMITTENT BUG, found only because the negative-control runs behaved inconsistently (control 5 crashed once and ran cleanly twice; control 2 once failed D2-D5, which it cannot touch): the routine that solves for the Riemann-type coefficients read the solution off the echelon form BY POSITION, while its rows came from a hash set filled by several threads in varying order; when the first row had a zero first entry the routine reported \u0027no solution\u0027. The failure direction was closed (a failed or crashed check, never a wrong number), and three complete runs had passed before it was noticed. Fixed: rows sorted, solution read by pivot column. After the fix the recorded run and all six controls were repeated several times with identical results.",
+      "(4) check D4, first version, reported \u0027of this basis 0 are gauge-perpendicular\u0027 for the literal derivations of the whole span: a basis-dependent and misleading count. It was replaced by the dimension of the intersection with the gauge-perpendicular family (2), the rank of the Riemann-type image (2) and explicit membership tests.",
+      "(5) REDEFINITION / QUALIFICATION: the commissioned statement \u0027the literal derivation requirement contradicts the Einstein requirement\u0027 was found to hold inside the gauge-perpendicular family and under the strict reading of the Einstein requirement, but NOT in the whole span under the weak reading (the contraction commutator is a literal derivation returning the Ricci tensor). This had been written down as an expectation (N6) before the run.",
+      "(6) REDEFINITION: the commissioned wording \u0027a genuine narrowing\u0027 was kept only relative to the 16-dimensional span; the accounting in D5 records that formal self-adjointness alone already gives the same two-dimensional family (phase668), so the Einstein requirement adds a choice of bracket type, not a further dimension count.",
+      "(7) after the first run, with its output in view, wording was changed in D4, D5, E4 and the verdict, and three derived quantities were added (the rank of the Riemann-type coefficient map on the span and the dimensions 12 and 14 in D5; the image and intersection dimensions in D4). The condition \u0027dimension 14\u0027 in D5 was reasoned before the second run but is NOT in the expectations file. No other check\u0027s logic was changed after the first run.",
+      "(8) the outputs of the earlier complete runs were overwritten by the final run; the console logs of all runs are kept outside the repository only.",
+      "(9) a wording conflict in the commission could not be met exactly: the public address of the 2025 lecture contains a word that this study was told to avoid in its own prose; the address is given once, in STUDY.md, and nowhere in the program or its output."
+    ],
+    "notAttempted": [
+      "the degree-inconsistent literal reading of the last term of OX:579-580",
+      "the frozen symbol with curvature or displacement switched on; any exact reduction of the identity-leg variant on a background (phase674 did this for eq. 9.18 read literally)",
+      "a proof for general n of the pattern (n-2)^2 (three cases computed: n = 4, 6, 14)",
+      "re-proving the two classical facts used: transitivity of the identity component of SO(7,7) on level sets and on the null cone; invariant polynomials of one vector are polynomials in p.p; and Weyl\u0027s character formula",
+      "any statement about solutions, spectra or anything observed"
+    ],
+    "inputFiles": [
+      "docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt (repository, outside the study folder): the text mirror of the draft, read only to check each quoted fragment at its line (check E4)",
+      "no other data file is read. The program looks for its own project file to locate the output folder. Source code linked read-only from phases 632, 665 and 666 is listed in the project file. The lecture transcripts are NOT read by the program and are not in the repository."
+    ],
+    "method": "Operators on algebra-valued two-forms as coefficient tensors of two-sided multiplications (a faithful representation); exact elimination over Q(i) with checked 64-bit Gaussian rationals; the 20 raw operators from the linked phase632 tables, converted and compared on every basis input; the spinor module as signed permutations; exact integer ranks and determinants block by block; characteristic polynomials by an exact recursion; a Weyl-group sum for the intertwiner count. At most four worker threads.",
+    "qualificationOfTheDerivationConflict": "FOUND: in the whole 16-dimensional span there are literal derivations that are NOT zero on Riemann-type curvature (the contraction commutators [g^a, F_aj] and its volume partner give the Ricci contraction). The conflict \u0027literal derivation versus the Einstein requirement\u0027 therefore holds (i) inside the gauge-perpendicular family, and (ii) in the whole span only if the Einstein requirement is read as proportionality to Ric - R g/2 In the whole span, if the requirement is read only as \u0027the Einstein tensor can be recovered\u0027, the two statements do not exclude each other (D4)."
+  },
+  "scope": "OUR analysis of requirements stated by the author in two lectures and of two equations printed in the draft, imposed on the operator span of phase632; pure algebra of the stated setting; frozen-symbol statements are statements about a constant-coefficient symbol at zero curvature and zero displacement; no measured value, no unit, no comparison with observation, nothing validated as a property of anything observed"
+}

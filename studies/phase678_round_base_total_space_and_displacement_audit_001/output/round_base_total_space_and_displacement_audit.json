@@ -1,0 +1,1979 @@
+{
+  "phaseId": "phase678-round-base-total-space-and-displacement-audit",
+  "terminalStatus": "round-base-audit-complete-displacement-tends-to-the-flat-base-value-not-to-zero-no-scale-singled-out-unprojected-member-not-done",
+  "checksPassed": 31,
+  "checksTotal": 31,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-draft-fragments-found-at-their-lines",
+      "passed": true,
+      "detail": "[machine-checked against the text mirror docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt] 9 of 9 quoted fragments are at the stated lines (table \u0027draftQuotes\u0027): line 890 (the horizontal bundle carries the metric of the fibre point: the tautological metric), 1009 (the identification with the tangent bundle uses the Levi-Civita connection of the metric chosen below), 1039-1040 and 1048-1049 (a metric below leads to a connection above; each observation induces a metric and connection on the total space), 1763-1765 (the metric determines a connection on the tangent bundle of the base, and the connection determines a metric on the total space from the data on the horizontal and vertical sub-bundles)."
+    },
+    {
+      "checkId": "A2-definition-used-and-the-recorded-choice-of-phase652",
+      "passed": true,
+      "detail": "[recorded; phase652\u0027s STUDY.md lines 46-54, read on 2026-12-14, not machine-checked] The draft supplies the Levi-Civita connection of the chosen metric (the section) and is silent about the horizontal distribution off the section. Phase652\u0027s choice, kept in every study since: the Levi-Civita connection of the section, acting as a linear connection on symmetric two-tensors, is used on the WHOLE fibre. Metric used here: g_tot(x,g) = g(dx,dx) \u002B L G_lam(Dg,Dg), G_lam(h,k) = tr(g^-1 h g^-1 k) - lam tr(g^-1 h) tr(g^-1 k), D the covariant differential of the section\u0027s connection; the section is the round metric of curvature K = 1/r^2 (or a Lorentzian metric of constant curvature K of either sign). Everything below is a property of THIS reading."
+    },
+    {
+      "checkId": "B1-the-total-metric-sees-the-section-only-through-its-connection-and-a-rescaled-section-has-the-same-connection",
+      "passed": true,
+      "detail": "[proved \u002B machine-checked] (i) By its definition g_tot contains the section only inside D, i.e. only through the connection coefficients; the code builds g_tot from the coefficients alone. (ii) The coefficients used in both charts are the Levi-Civita connection of the chart metric (symmetric; nabla of the metric vanishes to the order that enters the 2-jet) and their curvature at the origin is R^r_smn = K (d^r_m eta_sn - d^r_n eta_sm), for symbolic K, both base signatures, both charts, and at every rational point: True. (iii) nabla(c gimel) = c nabla(gimel) = 0 and the connection stays symmetric, so by uniqueness c gimel has the SAME Levi-Civita connection. Hence the total spaces built from the round metrics of all radii are one and the same pseudo-Riemannian manifold: the radius r is NOT a parameter of (Y, g_tot). The point s * round_r of the fibre is the round metric of squared radius rho^2 = s r^2 = s/K; only rho^2 can appear."
+    },
+    {
+      "checkId": "B2-only-rho-squared-appears-with-the-single-combination-u-equal-L-over-rho-squared",
+      "passed": true,
+      "detail": "[exact, on the symbolic results; scaling argument by hand] every term of L*(Ric/g on the three blocks) and of L*R on the slice has equal powers of K and L and the opposite power of s, in both charts and both base signatures: True; off the slice every term of L*R and of L*(horizontal Ricci) has equal powers of K and L and total degree -(that power) in the eigenvalues d_i: True (236 terms inspected). So the invariants are (1/L) times functions of u = K L/s = L/rho^2 and lam (on the slice), of K L f^-1 and lam (off it). By hand: the fibre dilation g -\u003E c g pulls g_tot(L) back to c * g_tot(L/c)."
+    },
+    {
+      "checkId": "B3-the-total-space-is-not-homogeneous-it-is-of-cohomogeneity-four-under-the-rotation-group",
+      "passed": true,
+      "detail": "[exact \u002B standard argument] the scalar curvature is not constant: R(s) - R(2) = -6 K \u002B 12 s^-1 K is not zero, and off the slice R depends on the individual eigenvalues: True. So no group of isometries is transitive (for K != 0). The rotation group SO(5) of the sphere acts by isometries (it preserves the connection); its orbits have dimension 10 = dim SO(5) at a point with four distinct eigenvalues of f (finite stabiliser), so the orbit space has dimension 4, parametrised by the eigenvalues of f relative to the section. [The full isometry group was not determined.] Over the flat base (K = 0) the space is the homogeneous space of phases 665-676."
+    },
+    {
+      "checkId": "B4-fibre-and-total-signatures",
+      "passed": true,
+      "detail": "[exact inertia at 20 rational slice points] fibre signature at a slice point over the Euclidean base: (10,0) for lam \u003C 1/4 and (9,1) for lam \u003E 1/4 (L \u003E 0), total (14,0) and (13,1); over the Lorentzian base: (7,3) and (6,4), total (8,6) and (7,7); L \u003C 0 exchanges the two fibre entries ((4,10) at lam = 0, L \u003C 0 over either base). The inertia of the 14 x 14 metric agrees with the signs of the orthogonal frame at every point, and the sign of Omega^2 is that of -prod(g) (positive exactly when the number of negative directions is odd): True. Classes met: (13,1): Omega^2 \u003E 0; (14,0): Omega^2 \u003C 0; (4,10): Omega^2 \u003C 0; (7,7): Omega^2 \u003E 0; (8,6): Omega^2 \u003C 0. Table \u0027signaturesAndVolumeElementAtRationalSlicePoints\u0027."
+    },
+    {
+      "checkId": "C0-inverse-metric-orthogonal-frame-and-curvature-symmetries-verified-in-every-run",
+      "passed": true,
+      "detail": "[exact] in each of the 38 runs the closed-form inverse of the metric at the point multiplies the metric to the identity and the frame (4 horizontal, 6 off-diagonal, 3 traceless diagonal, trace) is orthogonal with the closed-form inverse Gram; the Riemann tensor in the frame has the pair symmetries and satisfies the first Bianchi identity: True."
+    },
+    {
+      "checkId": "C1-ricci-on-the-conformal-slice-is-block-scalar-with-the-stated-eigenvalues",
+      "passed": true,
+      "detail": "[exact identity in s, K, L, lam (W = 1/(4 lam - 1)); two charts; Euclidean base] at g = s * (section) the mixed Ricci tensor is a multiple of the identity on each of the three blocks 4 \u002B 1 \u002B 9 and all mixed blocks vanish: True. Eigenvalues Ric/g: horizontal (4): 3 s^-1 K \u002B (1/4) L^-1 W; trace (1): (1/4) L^-1 W; traceless (9): -(5/4) L^-1; i.e. 1/(4L(4 lam - 1)) \u002B 3K/s, 1/(4L(4 lam - 1)), -5/(4L): True. The two charts agree: True. Horizontal and trace separate by 3K/s = 3/rho^2. Table \u0027sliceRicci\u0027."
+    },
+    {
+      "checkId": "C2-scalar-curvature-and-einstein-eigenvalues-on-the-slice",
+      "passed": true,
+      "detail": "[exact identity] R = 12K/s \u002B C(lam)/L with phase652\u0027s C = -5(18 lam - 5)/(2(4 lam - 1)) = -(45/4) \u002B (5/4) W: True; no term quadratic in K anywhere on the slice: True. Einstein eigenvalues G = Ric/g - R/2: G_H = (a - 3u)/L, G_tr = (a - 6u)/L, G_9 = (b - 6u)/L with u = K L/s = L/rho^2: True; a = 3(15 lam - 4)/(2(4 lam - 1)) = (45/8) - (3/8) W = 1/(4(4 lam - 1)) - C/2, b = 5(7 lam - 2)/(2(4 lam - 1)) = (35/8) - (5/8) W = -5/4 - C/2: True; a = 21/4, b = 15/4 at lam = 1/2: True."
+    },
+    {
+      "checkId": "C3-the-flat-limit-reproduces-phase665",
+      "passed": true,
+      "detail": "[exact] at K = 0 the three eigenvalues are 1/(4L(4 lam - 1)), 1/(4L(4 lam - 1)), -5/(4L) and R = C/L, at every fibre point (on the slice and symbolically in the four eigenvalues): True. These are the values recorded in phase665 (its STUDY.md, results item 2: Ric/g = -1/(4Lw) on the horizontal block and the fibre trace direction, -(n\u002B1)/(4L) on the traceless directions, w = 1 - 4 lam, n = 4; scalar curvature C(lam)/L). The comparison is with the recorded formulas; phase665\u0027s program is not re-run here."
+    },
+    {
+      "checkId": "C4-scalar-curvature-off-the-slice-closed-form-as-an-identity-in-the-four-eigenvalues",
+      "passed": true,
+      "detail": "[exact identity in d_1..d_4, K, L, lam; two charts; both base signatures; with the isotropy argument: PROVED for every fibre point] at the fibre point diag(d_i) in a section-orthonormal frame: R = C/L \u002B 3K tr(f^-1) - L K^2 (4 tr f^-2 - (tr f^-1)^2), with the traces taken with the section metric (tr f^-1 = sum eta_i/d_i, tr f^-2 = sum 1/d_i^2): True; charts agree: True. The isometries of the section fixing the base point act on the fibre by conjugation and preserve g_tot; over the Euclidean base every symmetric f is diagonal in some orthonormal frame, so the formula holds at EVERY fibre point; over the Lorentzian base the diagonalisable points contain an open set and both sides are rational functions of f, so it holds wherever both are defined. The term quadratic in K vanishes exactly on the conformal slice (4 tr f^-2 = (tr f^-1)^2 iff all eta_i/d_i are equal, by the Cauchy-Schwarz inequality, for real d_i). The exploration had this formula at one symbolic family and three rational points. Table \u0027offSliceSymbolic\u0027."
+    },
+    {
+      "checkId": "C5-the-whole-ricci-tensor-off-the-slice-in-closed-form",
+      "passed": true,
+      "detail": "[exact identity at diagonal points, both charts, both base signatures; NEW relative to the exploration; by the isotropy argument of C4 this gives the Ricci tensor at every fibre point over the Euclidean base] with x_i = eta_i/d_i: the Ricci tensor at diag(d_i) is diagonal in the orthogonal frame (4 horizontal, 6 off-diagonal fibre directions, 3 traceless diagonal, trace): True, with mixed eigenvalues: horizontal i: 1/(4L(4 lam - 1)) \u002B 3K x_i - L K^2 sum_(j != i) (x_i - x_j)^2: True; off-diagonal fibre direction (i,j): -5/(4L) \u002B L K^2 (x_i - x_j)^2; traceless diagonal (3): -5/(4L); trace: 1/(4L(4 lam - 1)): True; in the coordinate basis the off-diagonal horizontal and all mixed horizontal-vertical entries vanish: True. So the term quadratic in K sits only in the horizontal directions and in the six fibre directions that rotate the eigenframe of f, and vanishes exactly on the slice. Consequence: at no fibre point over the Euclidean base do all fourteen Einstein eigenvalues vanish when K != 0: equality of the (i,j) and traceless-diagonal eigenvalues forces x_i = x_j for all pairs, i.e. the slice, where G_H - G_tr = 3K/s."
+    },
+    {
+      "checkId": "C6-the-exploration-s-off-slice-family-and-point-are-reproduced",
+      "passed": true,
+      "detail": "[exact] specialising the symbolic result: at diag(1,1,1,q), R = C/L \u002B 3K(3q \u002B 1)/q - 3 L K^2 (q - 1)^2/q^2: True; horizontal entries Ric^0_0 and Ric^3_3 equal the exploration\u0027s printed expressions (rewritten as 1/(4L(4 lam - 1)) \u002B 3K - L K^2 (q-1)^2/q^2 and 1/(4L(4 lam - 1)) \u002B 3K/q - 3 L K^2 (q-1)^2/q^2): True; at diag(1,2,3,5), R = C/L \u002B (61/10) K - (147/100) L K^2: True."
+    },
+    {
+      "checkId": "C7-independent-rational-runs-agree-with-the-symbolic-identities",
+      "passed": true,
+      "detail": "[exact; the same construction run over the rationals, which does not use the normal form of the parameter ring] at 20 rational slice runs (10 parameter points, two base signatures, charts alternating) and 10 rational points off the slice, the directly computed block eigenvalues, scalar curvature and horizontal Ricci entries equal the symbolic expressions evaluated there (130 comparisons): True. The Einstein eigenvalues at the exploration\u0027s six slice points equal its printed values (17/4, 13/4, 7/4; -49/10, -133/10, -143/10; 111/20, 117/20, 87/20; 7, 13/2, 13/2; -6, -9, -17/2; -45/4, -27, -29), in both base signatures: True."
+    },
+    {
+      "checkId": "D1-the-displacement-identity-on-the-computed-curvature",
+      "passed": true,
+      "detail": "[exact; identity in the parameter ring] with F_ab = (1/4) R_cdab Gamma^c Gamma^d the curvature of the Levi-Civita spin connection of g_tot and E3A(w)_j = - sum_(a\u003Cb) {Gamma_jab, w^ab}: E3A(F_B)_j = -(Ric - R g/2)_j^k Gamma_k for all 14 legs, (i) as an identity in s, K, L, lam on the slice, two charts and both base signatures, where it reads E3A(F_B)_j = -G_block(j) Gamma_j: True and True; (ii) as an identity in d_1..d_4, K, L, lam off the slice (two charts, both base signatures), where the Einstein tensor is diagonal in the frame but not block scalar: True; (iii) at 30 rational points (all five signature classes): True. The exploration had 12 rational members."
+    },
+    {
+      "checkId": "D2-the-charge-grading-argument-is-algebraic-and-background-independent",
+      "passed": true,
+      "detail": "[exact, on the whole algebra: every one of the 16384 monomials, every one of the 364 index triples, both signs; 59637760 cases over five unit Grams; coefficients in Z[c]/(c^2 - Omega^2)] For the Clifford algebra of a unit Gram of signature (13,1), (7,7), (14,0), (8,6), (4,10): (1) Omega e_I = (-1)^|I| e_I Omega, so Omega anticommutes with the generators, commutes with every bivector (hence with any spin connection: Omega is parallel and d_B preserves the grading) and is central on the even part; (2) with N_s = c \u002B s Omega, c^2 = Omega^2: N_s N_-s = 0, Omega N_s = s c N_s, N_s^2 = 2c N_s; (3) for A = N_s Gamma_jab and every monomial e_I: A e_I \u002B e_I A is odd of charge s when I is even, even when I is odd, and A w = w A = 0 for the charge-s input w = N_s e_I; (4) e_I N_s = N_-s e_I for odd I; (5) (N_s e_I)(N_s e_J) = 0 for odd I, J (all 8192 odd I against 1024 pseudo-random odd J per sign; the general statement follows from (2) and (4)). All hold in all five classes: True. Any real diagonal Gram of a given signature is carried to the unit Gram by rescaling the generators, so these are statements about every metric of that signature: nothing in phase672\u0027s argument uses the flat base. Consequence, as in phase672: for kappa != 0 the equation n_E O_s(F_B \u002B d_B T \u002B [T,T]) \u002B kappa T = 0, O_s built with the chiral factor (1 \u002B s Omega^), forces T_(-s) = 0, then T_0 = 0, then T = -(n_E/kappa) O_s(F_B). Omega^2 = -prod(g) is \u002B1 for (13,1) and (7,7) and -1 for (14,0), (8,6), (4,10): True; in the latter three Omega^ = Omega/c is not real, the identities hold only formally with c^2 = -1, and the chirally projected member is a complex equation. The lecture\u0027s Euclidean setting with a definite fibre, (14,0), is of that kind. Table \u0027gradingArgumentBySignatureClass\u0027."
+    },
+    {
+      "checkId": "D3-the-chirally-projected-member-on-the-computed-curvature",
+      "passed": true,
+      "detail": "[exact at the 9 rational points (of 30) where Omega^2 is the square of a positive rational number; both signs s] computed from the definition with the factor (1 \u002B s Omega^) inside both products: O_s(F_B)_j = -(1 \u002B s Omega^) (Ric - R g/2)_j^k Gamma_k; the field T_j = -(n_E/kappa) O_s(F_B)_j (n_E = 1, kappa = 3/2 in the check) is non-zero on every leg and all 196 products T_a T_b vanish, so [T_a,T_b] = 0; with D2 (O_s annihilates the charge-s two-form d_B T) the equation n_E O_s(F_B \u002B d_B T \u002B [T,T]) \u002B kappa T = 0 is solved: True. On the slice: T_j = (n_E/kappa)(1 \u002B s Omega^) G_block(j) Gamma_j. d_B T itself was not computed (it is annihilated in any case, by D2). 9 points have Omega^2 \u003C 0 (no real projector) and 12 have Omega^2 \u003E 0 not a rational square (the member is real there but was not formed in rational arithmetic). Omega anticommutes with all 14 frame generators at every point. Table \u0027chirallyProjectedMemberAtRationalPoints\u0027."
+    },
+    {
+      "checkId": "D4-the-displacement-does-not-vanish-as-the-sphere-is-inflated",
+      "passed": true,
+      "detail": "[exact identity \u002B one-line proof] G_H - a/L = -3K/s, G_tr - a/L = -6K/s, G_9 - b/L = -6K/s: True. As rho^2 = s/K -\u003E infinity at fixed L and lam the three eigenvalues tend to (a/L, a/L, b/L), the flat-base values of phase665: True; only the correction of order 1/rho^2 vanishes. The limit is never zero on all legs: 5a - 3b = 15 identically in lam: True. So the displacement T_j = (n_E/kappa)(1 \u002B s Omega^) G_block(j) Gamma_j of the chirally projected member tends to the flat-base value (n_E/kappa)(1 \u002B s Omega^)(a, a, b)/L Gamma_j and NOT to zero. It could tend to zero only if L -\u003E infinity as well (all three eigenvalues are (1/L) times functions of u = L/rho^2 and lam). ADDITION to the exploration\u0027s summary: at the single fibre parameter lam = 4/15 (\u003E 1/4) a = 0 and the five legs 4 \u002B trace DO tend to zero, while the nine traceless legs stay at b/L = -5/L; at lam = 2/7, b = 0 and a = 3: True."
+    },
+    {
+      "checkId": "D5-zeros-of-the-individual-eigenvalues-and-no-common-zero",
+      "passed": true,
+      "detail": "[exact] zeros of the single eigenvalues: G_H at rho^2 = 3L/a, G_tr at 6L/a, G_9 at 6L/b; at lam = 1/2: 4L/7, 8L/7, 8L/5: True. G_H - G_tr = 3K/s = 3/rho^2: True, never zero for a curved base, so the three never vanish together and no section scale is singled out by all components. G_tr - G_9 = (a - b)/L with a - b = (5 lam - 1)/(4 lam - 1): True; only at lam = 1/5 (the Einstein point of the flat-base space, phase665) do G_tr and G_9 vanish together, at rho^2 = 4L/5, leaving G_H = 15/(4L): True. Table \u0027zerosOfTheEinsteinEigenvalues\u0027 (ten values of lam, residual eigenvalues at each zero, checked on the computed symbolic eigenvalues): True."
+    },
+    {
+      "checkId": "D6-not-done-the-unprojected-anticommutator-type-member-over-the-sphere",
+      "passed": true,
+      "detail": "[NOT DONE, here or in the exploration] For the unprojected member n_E E3A(F_B \u002B d_B T \u002B [T,T]) \u002B kappa T = 0 the grading argument does not apply; over the flat base phase671 needed a 216-dimensional invariant ansatz and certified root isolation. Over the sphere the isotropy is smaller (cohomogeneity 4 instead of a homogeneous space), the equation is a non-linear system of differential equations on the orbit space, and nothing was attempted. Every statement about the displacement in this study is about the chirally projected members only."
+    },
+    {
+      "checkId": "E1-the-laplacian-on-product-functions-reduces-as-stated",
+      "passed": true,
+      "detail": "[exact identities: symbolic on the slice (s, K, L, lam) and symbolic in d_1..d_4 off it; two charts (in which the test functions have different coordinate expressions); both base signatures; 132 symbolic tests, plus 505 at rational points] with D = det g/det(section) (D0 its value at the point) and Y an ARBITRARY 2-jet c0 \u002B c_i x_i \u002B c_ij x_i x_j at the base point: Lap(Y D^p) = D0^p [ -(4p^2 \u002B 2p) c0/(L (4 lam - 1)) \u002B sum_a 2 c_aa/d_a ], p = 1, 2 (and p = 3 on the named cases). That is: Lap(Y phi) = phi f^ab nabla_a nabla_b Y \u002B Y (fibre operator) phi for functions phi of det g, the horizontal operator being the Hessian of the section\u0027s connection contracted with the inverse of the FIBRE POINT. Named cases: Y = 1; the first harmonic 1 - K x.x/2; x_1; x_0^2 - x_1^2; on the Euclidean base the harmonics Y_ell, ell = 0..6; on the slice also phi = tr(section^-1 g), a function that is not a function of det g: Lap = s(9 - 3W)/L and, with the first harmonic, minus 16 K. All equal: True (symbolic), True (rational points).  Table \u0027laplacianTests\u0027."
+    },
+    {
+      "checkId": "E2-along-the-scale-direction-the-operator-is-second-order-with-constant-coefficients",
+      "passed": true,
+      "detail": "[exact on exponentials \u002B elementary algebra] on functions of det g alone, D^p = e^(4 p tau) with tau = log s on the slice: Lap(D^p)/D^p = (sigma^2 \u002B 2 sigma)/(4 L w), sigma = 4p, w = 1 - 4 lam, for p = 1, 2, 3 at every fibre point: True (p = 1 (exponent 4 in tau): -6 L^-1 W; p = 2 (exponent 8 in tau): -20 L^-1 W; p = 3 (exponent 12 in tau): -42 L^-1 W). So the operator along the scale is (1/(4Lw))(d_tau^2 \u002B 2 d_tau); writing phi = e^(-tau) chi removes the first-order term: (1/(4Lw))(d_tau^2 - 1) chi (since (sigma - 1)^2 \u002B 2(sigma - 1) = sigma^2 - 1). For lam \u003E 1/4, w \u003C 0: the scale direction has the opposite sign to the nine shape directions."
+    },
+    {
+      "checkId": "E3-on-the-slice-the-base-term-is-minus-ell-times-ell-plus-three-over-rho-squared",
+      "passed": true,
+      "detail": "[exact, symbolic, ell = 0..6, two charts; Euclidean base] with the exact 2-jets at the pole of the degree-ell harmonics Y_ell = Re(sqrt(K) X_5 \u002B i sqrt(K) X_1)^ell = 1 - (ell/2) K x.x - C(ell,2) K x_1^2 \u002B O(x^3) (restrictions of harmonic polynomials of the embedding space; value 1 at the pole): [Lap(Y_ell D) - Lap(D)]/D0 = -ell(ell\u002B3) K/s = -ell(ell\u002B3)/rho^2 at slice points: True (ell = 0: 0; ell = 1: -4 s^-1 K; ell = 2: -10 s^-1 K; ell = 3: -18 s^-1 K; ell = 4: -28 s^-1 K; ell = 5: -40 s^-1 K; ell = 6: -54 s^-1 K). The exploration tested ell = 1."
+    },
+    {
+      "checkId": "E4-the-ansatz-with-a-function-of-det-g-closes-for-ell-zero-has-the-shape-dependent-potential-K-tr-f-inverse-for-ell-one-and-does-not-close-for-ell-at-least-two",
+      "passed": true,
+      "detail": "[exact, symbolic in d_1..d_4; proof for ell = 1 by the Obata-type identity checked here on the 2-jet] ell = 0: Lap(phi(det g)) is again a function of det g (E2). ell = 1: nabla_a nabla_b Y = -K (section)_ab Y for the first harmonics (checked on the jet: the horizontal term is -K tr(f^-1) Y), so Lap(Y phi) = Y [fibre operator - K tr(f^-1)] phi: the exact potential is K tr(f^-1) = K sum eta_i/d_i, for p = 1, 2, 3, both charts, both base signatures: True. It depends on the shape of f, not only on det f, so even for ell = 1 a function of det g alone is not an eigenfunction ansatz off the slice. ell \u003E= 2: the Hessian of Y_ell is not a multiple of the section metric; counterexample of the exploration reproduced: Lap((x_0^2 - x_1^2) D) = 2(1/d_0 - 1/d_1) D0 at the pole, where the function itself vanishes; and for the harmonics normalised to 1 at the pole the horizontal term is -K (ell tr(f^-1) \u002B ell(ell-1)/d_1) (the direction 1 being the one singled out by the harmonic), which is not a function of the invariants of f: True. ell = 2 at diag(1,2,3,5): (76/15) K; at diag(1,3,2,5) (same invariants): (71/15) K. So for ell \u003E= 2 the shape directions and the base harmonics couple."
+    },
+    {
+      "checkId": "E5-at-fixed-determinant-the-ell-one-potential-is-bounded-below-and-confines-the-nine-shape-directions",
+      "passed": true,
+      "detail": "[proved: exact polynomial identity \u002B exact second-order expansion] p^4 \u002B q^4 \u002B r^4 \u002B u^4 - 4pqru = (p^2 - q^2)^2 \u002B (r^2 - u^2)^2 \u002B 2(pq - ru)^2: True. With 1/d_i = p_i^4 (positive definite f): tr(f^-1) \u003E= 4 (det f)^(-1/4), with equality exactly on the conformal slice. So at fixed determinant, with rho^2 := (det f)^(1/4)/K, the ell = 1 potential K tr(f^-1) is \u003E= 4/rho^2, its value on the slice. Along fibre geodesics f = s exp(h): tr(f^-1) = (4 - tr h \u002B tr(h^2)/2)/s \u002B O(h^3): True; for traceless h the potential is (4 \u002B |h|^2/2)/rho^2 \u002B O(h^3), |h|^2 = tr(h^2) the G-norm: a harmonic well in the nine shape directions, centred on the slice. NEW relative to the flat base (where the potential is absent). For the Lorentzian base f is indefinite relative to the section and the inequality is not claimed."
+    },
+    {
+      "checkId": "E6-no-well-along-the-scale-no-finite-singular-point-no-discrete-levels-from-the-base-curvature",
+      "passed": true,
+      "detail": "[proved from E2-E3 for ell = 0 and for the slice-restricted equation; the statement about the full coupled problem for ell \u003E= 1 is INFERRED] On the slice the reduced equation in tau = log s is (1/(4Lw))(chi\u0027\u0027 - chi) - ell(ell\u002B3) K e^(-tau) chi = E chi: the base curvature enters through the single term e^(-tau), which is strictly monotone in tau: its derivative never vanishes, so there is no well and no barrier along the scale direction, the only singular points are tau -\u003E \u002B-infinity, and K is removed by the shift tau -\u003E tau \u002B log K (r is absorbed: B1). By inspection it is of the same modified-Bessel type as the reduced equation of phase676, with ell(ell\u002B3) K standing where the squared base momentum stood there; as there, nothing discrete arises without an added boundary condition (not re-derived here). Since r is not a parameter of the total space, any level produced by any added condition would be a pure number (depending on lam and on the harmonic label) divided by L."
+    },
+    {
+      "checkId": "E7-hand-estimate-and-inference-labelled",
+      "passed": true,
+      "detail": "[HAND ESTIMATE, not machine-checked] transverse spacing of the shape oscillator for ell = 1: operator -(1/L) Lap_F \u002B (1/(2 rho^2)) |h|^2 gives spacing 2 sqrt((1/L)(1/(2 rho^2))) = sqrt(2/(L rho^2)) per shape direction; it neglects the curvature of the fibre (scale 1/L) and is valid only for rho^2 \u003C\u003C L (narrow well). [INFERRED] that the shape directions are confined for every ell \u003E= 1 (the horizontal term -f^ab nabla_a nabla_b grows when any eigenvalue of f tends to zero at fixed determinant); for ell \u003E= 2 the problem does not separate (E4) and nothing was computed. There is confinement in the nine shape directions and none along the scale."
+    },
+    {
+      "checkId": "F1-lorentzian-base-the-same-rational-functions-with-curvature-of-either-sign",
+      "passed": true,
+      "detail": "[exact identity; the same computation with eta = (\u002B,-,-,-); K is a symbol, so both signs are covered; rational points with K \u003C 0 are among the runs] on the slice g = s * (section), over a Lorentzian base of constant curvature K (R^r_smn = K(d^r_m g_sn - d^r_n g_sm)): Ric/g, R and the Einstein eigenvalues are the SAME elements of the parameter ring as over the Euclidean base: True; the displacement identity holds: True; the Laplacian tests hold with x.x and the traces taken with the section metric: True; points with K \u003C 0: True. Total signature (7,7) for lam \u003E 1/4, L \u003E 0 (B4). Off the slice the closed forms of C4-C5 hold with eta_i/d_i in the place of 1/d_i."
+    },
+    {
+      "checkId": "F2-existence-of-the-single-eigenvalue-zeros-depends-on-the-sign-of-K-L-a-and-K-L-b",
+      "passed": true,
+      "detail": "[exact \u002B sign inspection] G_H = 0 at s = 3KL/a, G_tr = 0 at s = 6KL/a, G_9 = 0 at s = 6KL/b; a slice point has s \u003E 0, so the zero exists iff K L a \u003E 0 (resp. K L b \u003E 0): True. a = 3(15 lam - 4)/(2(4 lam - 1)) is positive for lam \u003C 1/4 or lam \u003E 4/15 and negative in between; b = 5(7 lam - 2)/(2(4 lam - 1)) is positive for lam \u003C 1/4 or lam \u003E 2/7. Examples: lam = 1/2, K = 1, L = 1: a = 21/4, b = 15/4; G_H = 0 at s = 4/7 (exists); G_9 = 0 at s = 8/5 (exists) | lam = 1/2, K = -1, L = 1: a = 21/4, b = 15/4; G_H = 0 at s = -4/7 (no zero with s \u003E 0); G_9 = 0 at s = -8/5 (no zero with s \u003E 0) | lam = 1/2, K = 1, L = -1: a = 21/4, b = 15/4; G_H = 0 at s = -4/7 (no zero with s \u003E 0); G_9 = 0 at s = -8/5 (no zero with s \u003E 0) | lam = 3/10, K = 1, L = 1: a = 15/4, b = 5/4; G_H = 0 at s = 4/5 (exists); G_9 = 0 at s = 24/5 (exists) | lam = 3/10, K = -1, L = 1: a = 15/4, b = 5/4; G_H = 0 at s = -4/5 (no zero with s \u003E 0); G_9 = 0 at s = -24/5 (no zero with s \u003E 0) | lam = 13/50, K = 1, L = 1: a = -15/4, b = -45/4; G_H = 0 at s = -4/5 (no zero with s \u003E 0); G_9 = 0 at s = -8/15 (no zero with s \u003E 0) | lam = 13/50, K = -1, L = 1: a = -15/4, b = -45/4; G_H = 0 at s = 4/5 (exists); G_9 = 0 at s = 8/15 (exists)."
+    },
+    {
+      "checkId": "H1-failures-and-redefinitions-recorded",
+      "passed": true,
+      "detail": "the exploration\u0027s one redefinition and one harness failure (from its outcomes file) are in \u0027failuresOfTheExploration\u0027; this study\u0027s own failures and redefinitions before the final run are in \u0027failuresOfThisStudy\u0027; disagreements with the exploration are in \u0027disagreementsWithTheExploration\u0027."
+    },
+    {
+      "checkId": "V1-verdict-the-round-base-does-not-make-the-displacement-small-and-singles-out-no-scale",
+      "passed": true,
+      "detail": "For the tautological metric on the total space of metrics over a round four-sphere, with the horizontal distribution of the section\u0027s Levi-Civita connection used on the whole fibre (phase652\u0027s reading; the draft is silent off the section), and for the chirally projected members of the displacement equation: (a) The lecture\u0027s statement that on a sphere the equations force a non-zero displacement is TRUE for this geometry, but the sphere is not what forces it: the displacement T_j = (n_E/kappa)(1 \u002B s Omega^) G_block(j) Gamma_j is already non-zero over a FLAT base, where it is forced by the curvature of the fibre (Einstein eigenvalues a/L, a/L, b/L; 5a - 3b = 15, so never all zero). (b) The displacement does NOT vanish as the sphere is inflated: the eigenvalues are (a - 3u)/L, (a - 6u)/L, (b - 6u)/L with u = L/rho^2, and tend to the flat-base values; only the correction of order 1/rho^2 vanishes. For the lecture\u0027s picture (a small displacement on a large sphere) the fibre scale L would have to go to infinity as well. Moreover the radius of the section is not a parameter of the total space at all: only rho^2 = s r^2, the squared radius measured by the fibre point, appears. (At the one fibre parameter lam = 4/15 the five legs 4 \u002B trace do tend to zero and the nine traceless legs do not.) (c) No section scale is singled out by all components: the three eigenvalues vanish at three different values of rho^2 (3L/a, 6L/a, 6L/b) and never together (G_H - G_tr = 3/rho^2); only at lam = 1/5 do two of them vanish together. (d) The base curvature restores no relation between base harmonic labels and anything of mass type: on the slice the label enters only as ell(ell\u002B3)/rho^2 = ell(ell\u002B3) K e^(-tau), a single monotone exponential in the scale variable that is absorbed by a shift along the fibre; there is no well along the scale, no finite singular point, no discrete level; any level obtained from an added condition would be a pure number over L. What is new relative to the flat base is a confinement of the nine SHAPE directions toward the slice (exact for ell = 1: potential K tr(f^-1) \u003E= 4/rho^2; inferred for ell \u003E= 2), none along the scale. (e) All of this is for the off-section reading of the horizontal distribution chosen in phase652, on which the draft is silent; in the (14,0) setting of the lecture (Euclidean base, definite fibre) the chiral factor is not real. (f) NOT DONE: the unprojected anticommutator-type member over the sphere. No statement here is about observation; nothing is a value of anything measured."
+    }
+  ],
+  "tables": {
+    "draftQuotes": [
+      {
+        "line": 890,
+        "fragment": "carries an induced metric g via",
+        "foundAtLine": true
+      },
+      {
+        "line": 1009,
+        "fragment": "Chimeric bundle and Tangent are given a natural isomorphism via the Levi-",
+        "foundAtLine": true
+      },
+      {
+        "line": 1039,
+        "fragment": "get a train of transmission where a metric choice below on X leads ultimately",
+        "foundAtLine": true
+      },
+      {
+        "line": 1040,
+        "fragment": "to the choice of a connection above over Y :",
+        "foundAtLine": true
+      },
+      {
+        "line": 1048,
+        "fragment": "The importance of this is that each observation of Y via a choice of metric",
+        "foundAtLine": true
+      },
+      {
+        "line": 1049,
+        "fragment": "X actually induces a metric and connection on Y identifying the Topological",
+        "foundAtLine": true
+      },
+      {
+        "line": 1763,
+        "fragment": "which determines a connection Aleph",
+        "foundAtLine": true
+      },
+      {
+        "line": 1764,
+        "fragment": "on T Y given the metric data",
+        "foundAtLine": true
+      },
+      {
+        "line": 1765,
+        "fragment": "already present on the horizontal and vertical tangent sub-bundles HY and VY .",
+        "foundAtLine": true
+      }
+    ],
+    "geometryRunSeconds": [
+      {
+        "run": "symbolic in s, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "seconds": 0.1
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "seconds": 0.1
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 1",
+        "seconds": 0
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 2",
+        "seconds": 0.1
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "seconds": 0.1
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "seconds": 0.1
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 1",
+        "seconds": 0.1
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 2",
+        "seconds": 0.1
+      }
+    ],
+    "signaturesAndVolumeElementAtRationalSlicePoints": [
+      {
+        "point": "rational slice point s=1, K=1/3, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "36864",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=5/7, K=2, L=3/2, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "12254606432964/390625",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=2, K=-1/5, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "144",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=3, K=1/2, L=1, lam=1/5; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "fibreSignature": "(10,0)",
+        "totalSignature": "(14,0)",
+        "omegaSquared": "-4096/3645",
+        "omegaSquaredSign": -1
+      },
+      {
+        "point": "rational slice point s=1, K=1, L=-2, lam=0; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "fibreSignature": "(0,10)",
+        "totalSignature": "(4,10)",
+        "omegaSquared": "-37748736",
+        "omegaSquaredSign": -1
+      },
+      {
+        "point": "rational slice point s=4/3, K=7, L=1, lam=1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "19683/16",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=2/3, K=3/4, L=5/2, lam=4/15; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "38443359375/64",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=7/2, K=-3, L=1/3, lam=2/7; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "1048576/264760015527",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=1, K=1/9, L=4, lam=1; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "fibreSignature": "(9,1)",
+        "totalSignature": "(13,1)",
+        "omegaSquared": "115964116992",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=9/4, K=5/6, L=2/9, lam=-1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "fibreSignature": "(10,0)",
+        "totalSignature": "(14,0)",
+        "omegaSquared": "-1924145348608/50031545098999707",
+        "omegaSquaredSign": -1
+      },
+      {
+        "point": "rational slice point s=1, K=1/3, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "36864",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=5/7, K=2, L=3/2, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 2",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "12254606432964/390625",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=2, K=-1/5, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "144",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=3, K=1/2, L=1, lam=1/5; Lorentzian base (\u002B,-,-,-); chart 2",
+        "fibreSignature": "(7,3)",
+        "totalSignature": "(8,6)",
+        "omegaSquared": "-4096/3645",
+        "omegaSquaredSign": -1
+      },
+      {
+        "point": "rational slice point s=1, K=1, L=-2, lam=0; Lorentzian base (\u002B,-,-,-); chart 1",
+        "fibreSignature": "(3,7)",
+        "totalSignature": "(4,10)",
+        "omegaSquared": "-37748736",
+        "omegaSquaredSign": -1
+      },
+      {
+        "point": "rational slice point s=4/3, K=7, L=1, lam=1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "19683/16",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=2/3, K=3/4, L=5/2, lam=4/15; Lorentzian base (\u002B,-,-,-); chart 1",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "38443359375/64",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=7/2, K=-3, L=1/3, lam=2/7; Lorentzian base (\u002B,-,-,-); chart 2",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "1048576/264760015527",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=1, K=1/9, L=4, lam=1; Lorentzian base (\u002B,-,-,-); chart 1",
+        "fibreSignature": "(6,4)",
+        "totalSignature": "(7,7)",
+        "omegaSquared": "115964116992",
+        "omegaSquaredSign": 1
+      },
+      {
+        "point": "rational slice point s=9/4, K=5/6, L=2/9, lam=-1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "fibreSignature": "(7,3)",
+        "totalSignature": "(8,6)",
+        "omegaSquared": "-1924145348608/50031545098999707",
+        "omegaSquaredSign": -1
+      }
+    ],
+    "signatureClassesSeen": [
+      "(13,1): Omega^2 \u003E 0",
+      "(14,0): Omega^2 \u003C 0",
+      "(4,10): Omega^2 \u003C 0",
+      "(7,7): Omega^2 \u003E 0",
+      "(8,6): Omega^2 \u003C 0"
+    ],
+    "sliceRicci": [
+      {
+        "run": "symbolic in s, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "ricciOverMetricHorizontal4": "3 s^-1 K \u002B (1/4) L^-1 W",
+        "ricciOverMetricTrace": "(1/4) L^-1 W",
+        "ricciOverMetricTraceless9": "-(5/4) L^-1",
+        "scalarCurvature": "12 s^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "blockScalarWithZeroMixedBlocks": true
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "ricciOverMetricHorizontal4": "3 s^-1 K \u002B (1/4) L^-1 W",
+        "ricciOverMetricTrace": "(1/4) L^-1 W",
+        "ricciOverMetricTraceless9": "-(5/4) L^-1",
+        "scalarCurvature": "12 s^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "blockScalarWithZeroMixedBlocks": true
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 1",
+        "ricciOverMetricHorizontal4": "3 s^-1 K \u002B (1/4) L^-1 W",
+        "ricciOverMetricTrace": "(1/4) L^-1 W",
+        "ricciOverMetricTraceless9": "-(5/4) L^-1",
+        "scalarCurvature": "12 s^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "blockScalarWithZeroMixedBlocks": true
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 2",
+        "ricciOverMetricHorizontal4": "3 s^-1 K \u002B (1/4) L^-1 W",
+        "ricciOverMetricTrace": "(1/4) L^-1 W",
+        "ricciOverMetricTraceless9": "-(5/4) L^-1",
+        "scalarCurvature": "12 s^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "blockScalarWithZeroMixedBlocks": true
+      }
+    ],
+    "einsteinEigenvaluesOnTheSlice": {
+      "G_H": "-3 s^-1 K \u002B (45/8) L^-1 - (3/8) L^-1 W",
+      "G_tr": "-6 s^-1 K \u002B (45/8) L^-1 - (3/8) L^-1 W",
+      "G_9": "-6 s^-1 K \u002B (35/8) L^-1 - (5/8) L^-1 W",
+      "a": "(45/8) - (3/8) W",
+      "b": "(35/8) - (5/8) W",
+      "C": "-(45/4) \u002B (5/4) W",
+      "note": "W = 1/(4 lam - 1); G = Ric/g - R/2; G_H = (a - 3u)/L, G_tr = (a - 6u)/L, G_9 = (b - 6u)/L, u = K L/s = L/rho^2"
+    },
+    "offSliceSymbolic": [
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "scalarCurvature": "-3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d1^-1 K \u002B 3 d2^-1 K \u002B 3 d3^-1 K \u002B 3 d4^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "horizontalRicciDiagonal": [
+          "-3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d4^-1 K \u002B (1/4) L^-1 W"
+        ],
+        "verticalBlockTrace": "3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 \u002B 3 d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B 3 d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 - 2 d2^-1 d4^-1 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B 3 d4^-2 L K^2 - (45/4) L^-1 \u002B (1/4) L^-1 W",
+        "ricciMixedEigenvaluesInTheFrame": [
+          "-3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d4^-1 K \u002B (1/4) L^-1 W",
+          "d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 \u002B d2^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d3^-2 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "(1/4) L^-1 W"
+        ],
+        "offDiagonalHorizontalAndMixedEntriesZero": true
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "scalarCurvature": "-3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d1^-1 K \u002B 3 d2^-1 K \u002B 3 d3^-1 K \u002B 3 d4^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "horizontalRicciDiagonal": [
+          "-3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d4^-1 K \u002B (1/4) L^-1 W"
+        ],
+        "verticalBlockTrace": "3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 \u002B 3 d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B 3 d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 - 2 d2^-1 d4^-1 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B 3 d4^-2 L K^2 - (45/4) L^-1 \u002B (1/4) L^-1 W",
+        "ricciMixedEigenvaluesInTheFrame": [
+          "-3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d4^-1 K \u002B (1/4) L^-1 W",
+          "d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 \u002B d2^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d3^-2 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "(1/4) L^-1 W"
+        ],
+        "offDiagonalHorizontalAndMixedEntriesZero": true
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 1",
+        "scalarCurvature": "-3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d1^-1 K - 3 d2^-1 K - 3 d3^-1 K - 3 d4^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "horizontalRicciDiagonal": [
+          "-3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 - 3 d4^-1 K \u002B (1/4) L^-1 W"
+        ],
+        "verticalBlockTrace": "3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 \u002B 3 d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B 3 d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 - 2 d2^-1 d4^-1 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B 3 d4^-2 L K^2 - (45/4) L^-1 \u002B (1/4) L^-1 W",
+        "ricciMixedEigenvaluesInTheFrame": [
+          "-3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 - 3 d4^-1 K \u002B (1/4) L^-1 W",
+          "d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 \u002B d2^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d3^-2 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "(1/4) L^-1 W"
+        ],
+        "offDiagonalHorizontalAndMixedEntriesZero": true
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 2",
+        "scalarCurvature": "-3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 \u002B 3 d1^-1 K - 3 d2^-1 K - 3 d3^-1 K - 3 d4^-1 K - (45/4) L^-1 \u002B (5/4) L^-1 W",
+        "horizontalRicciDiagonal": [
+          "-3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 - 3 d4^-1 K \u002B (1/4) L^-1 W"
+        ],
+        "verticalBlockTrace": "3 d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 \u002B 3 d2^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B 3 d3^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 - 2 d2^-1 d4^-1 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B 3 d4^-2 L K^2 - (45/4) L^-1 \u002B (1/4) L^-1 W",
+        "ricciMixedEigenvaluesInTheFrame": [
+          "-3 d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 - d4^-2 L K^2 \u002B 3 d1^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - 2 d1^-1 d2^-1 L K^2 - 3 d2^-2 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - d3^-2 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d2^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - 2 d1^-1 d3^-1 L K^2 \u002B 2 d2^-1 d3^-1 L K^2 - 3 d3^-2 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - d4^-2 L K^2 - 3 d3^-1 K \u002B (1/4) L^-1 W",
+          "-d1^-2 L K^2 - d2^-2 L K^2 - d3^-2 L K^2 - 2 d1^-1 d4^-1 L K^2 \u002B 2 d2^-1 d4^-1 L K^2 \u002B 2 d3^-1 d4^-1 L K^2 - 3 d4^-2 L K^2 - 3 d4^-1 K \u002B (1/4) L^-1 W",
+          "d1^-2 L K^2 \u002B 2 d1^-1 d2^-1 L K^2 \u002B d2^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 \u002B 2 d1^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d1^-2 L K^2 \u002B 2 d1^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d3^-1 L K^2 \u002B d3^-2 L K^2 - (5/4) L^-1",
+          "d2^-2 L K^2 - 2 d2^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "d3^-2 L K^2 - 2 d3^-1 d4^-1 L K^2 \u002B d4^-2 L K^2 - (5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "-(5/4) L^-1",
+          "(1/4) L^-1 W"
+        ],
+        "offDiagonalHorizontalAndMixedEntriesZero": true
+      }
+    ],
+    "einsteinEigenvaluesAtRationalSlicePoints": [
+      {
+        "point": "rational slice point s=1, K=1/3, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "G_H": "17/4",
+        "G_tr": "13/4",
+        "G_9": "7/4"
+      },
+      {
+        "point": "rational slice point s=5/7, K=2, L=3/2, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "G_H": "-49/10",
+        "G_tr": "-133/10",
+        "G_9": "-143/10"
+      },
+      {
+        "point": "rational slice point s=2, K=-1/5, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "G_H": "111/20",
+        "G_tr": "117/20",
+        "G_9": "87/20"
+      },
+      {
+        "point": "rational slice point s=3, K=1/2, L=1, lam=1/5; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "G_H": "7",
+        "G_tr": "13/2",
+        "G_9": "13/2"
+      },
+      {
+        "point": "rational slice point s=1, K=1, L=-2, lam=0; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "G_H": "-6",
+        "G_tr": "-9",
+        "G_9": "-17/2"
+      },
+      {
+        "point": "rational slice point s=4/3, K=7, L=1, lam=1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "G_H": "-45/4",
+        "G_tr": "-27",
+        "G_9": "-29"
+      },
+      {
+        "point": "rational slice point s=2/3, K=3/4, L=5/2, lam=4/15; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "G_H": "-27/8",
+        "G_tr": "-27/4",
+        "G_9": "-35/4"
+      },
+      {
+        "point": "rational slice point s=7/2, K=-3, L=1/3, lam=2/7; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "G_H": "81/7",
+        "G_tr": "99/7",
+        "G_9": "36/7"
+      },
+      {
+        "point": "rational slice point s=1, K=1/9, L=4, lam=1; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "G_H": "25/24",
+        "G_tr": "17/24",
+        "G_9": "3/8"
+      },
+      {
+        "point": "rational slice point s=9/4, K=5/6, L=2/9, lam=-1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "G_H": "6281/252",
+        "G_tr": "6001/252",
+        "G_9": "4705/252"
+      },
+      {
+        "point": "rational slice point s=1, K=1/3, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "G_H": "17/4",
+        "G_tr": "13/4",
+        "G_9": "7/4"
+      },
+      {
+        "point": "rational slice point s=5/7, K=2, L=3/2, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 2",
+        "G_H": "-49/10",
+        "G_tr": "-133/10",
+        "G_9": "-143/10"
+      },
+      {
+        "point": "rational slice point s=2, K=-1/5, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "G_H": "111/20",
+        "G_tr": "117/20",
+        "G_9": "87/20"
+      },
+      {
+        "point": "rational slice point s=3, K=1/2, L=1, lam=1/5; Lorentzian base (\u002B,-,-,-); chart 2",
+        "G_H": "7",
+        "G_tr": "13/2",
+        "G_9": "13/2"
+      },
+      {
+        "point": "rational slice point s=1, K=1, L=-2, lam=0; Lorentzian base (\u002B,-,-,-); chart 1",
+        "G_H": "-6",
+        "G_tr": "-9",
+        "G_9": "-17/2"
+      },
+      {
+        "point": "rational slice point s=4/3, K=7, L=1, lam=1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "G_H": "-45/4",
+        "G_tr": "-27",
+        "G_9": "-29"
+      },
+      {
+        "point": "rational slice point s=2/3, K=3/4, L=5/2, lam=4/15; Lorentzian base (\u002B,-,-,-); chart 1",
+        "G_H": "-27/8",
+        "G_tr": "-27/4",
+        "G_9": "-35/4"
+      },
+      {
+        "point": "rational slice point s=7/2, K=-3, L=1/3, lam=2/7; Lorentzian base (\u002B,-,-,-); chart 2",
+        "G_H": "81/7",
+        "G_tr": "99/7",
+        "G_9": "36/7"
+      },
+      {
+        "point": "rational slice point s=1, K=1/9, L=4, lam=1; Lorentzian base (\u002B,-,-,-); chart 1",
+        "G_H": "25/24",
+        "G_tr": "17/24",
+        "G_9": "3/8"
+      },
+      {
+        "point": "rational slice point s=9/4, K=5/6, L=2/9, lam=-1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "G_H": "6281/252",
+        "G_tr": "6001/252",
+        "G_9": "4705/252"
+      }
+    ],
+    "gradingArgumentBySignatureClass": [
+      {
+        "signature": "(13,1)",
+        "omegaSquared": 1,
+        "normalisedVolumeElement": "real (c = 1)",
+        "omegaGradedCommutation": true,
+        "bivectorsCommuteWithOmega": true,
+        "chiralFactorProducts": true,
+        "evenInputGoesToChargeS": true,
+        "oddInputGoesToEven": true,
+        "chargeSInputAnnihilated": true,
+        "swapRule": true,
+        "productOfTwoChargeSElementsVanishes": true,
+        "tripleTimesMonomialCases": 11927552,
+        "pairProducts": 16777216
+      },
+      {
+        "signature": "(7,7)",
+        "omegaSquared": 1,
+        "normalisedVolumeElement": "real (c = 1)",
+        "omegaGradedCommutation": true,
+        "bivectorsCommuteWithOmega": true,
+        "chiralFactorProducts": true,
+        "evenInputGoesToChargeS": true,
+        "oddInputGoesToEven": true,
+        "chargeSInputAnnihilated": true,
+        "swapRule": true,
+        "productOfTwoChargeSElementsVanishes": true,
+        "tripleTimesMonomialCases": 11927552,
+        "pairProducts": 16777216
+      },
+      {
+        "signature": "(14,0)",
+        "omegaSquared": -1,
+        "normalisedVolumeElement": "not real (c^2 = -1): the chiral factor 1 \u002B s Omega^ is complex",
+        "omegaGradedCommutation": true,
+        "bivectorsCommuteWithOmega": true,
+        "chiralFactorProducts": true,
+        "evenInputGoesToChargeS": true,
+        "oddInputGoesToEven": true,
+        "chargeSInputAnnihilated": true,
+        "swapRule": true,
+        "productOfTwoChargeSElementsVanishes": true,
+        "tripleTimesMonomialCases": 11927552,
+        "pairProducts": 16777216
+      },
+      {
+        "signature": "(8,6)",
+        "omegaSquared": -1,
+        "normalisedVolumeElement": "not real (c^2 = -1): the chiral factor 1 \u002B s Omega^ is complex",
+        "omegaGradedCommutation": true,
+        "bivectorsCommuteWithOmega": true,
+        "chiralFactorProducts": true,
+        "evenInputGoesToChargeS": true,
+        "oddInputGoesToEven": true,
+        "chargeSInputAnnihilated": true,
+        "swapRule": true,
+        "productOfTwoChargeSElementsVanishes": true,
+        "tripleTimesMonomialCases": 11927552,
+        "pairProducts": 16777216
+      },
+      {
+        "signature": "(4,10)",
+        "omegaSquared": -1,
+        "normalisedVolumeElement": "not real (c^2 = -1): the chiral factor 1 \u002B s Omega^ is complex",
+        "omegaGradedCommutation": true,
+        "bivectorsCommuteWithOmega": true,
+        "chiralFactorProducts": true,
+        "evenInputGoesToChargeS": true,
+        "oddInputGoesToEven": true,
+        "chargeSInputAnnihilated": true,
+        "swapRule": true,
+        "productOfTwoChargeSElementsVanishes": true,
+        "tripleTimesMonomialCases": 11927552,
+        "pairProducts": 16777216
+      }
+    ],
+    "chirallyProjectedMemberAtRationalPoints": [
+      {
+        "point": "rational slice point s=1, K=1/3, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "36864",
+        "rationalSquareRoot": "192",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational slice point s=5/7, K=2, L=3/2, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "12254606432964/390625",
+        "rationalSquareRoot": "3500658/625",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational slice point s=2, K=-1/5, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "144",
+        "rationalSquareRoot": "12",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational slice point s=3, K=1/2, L=1, lam=1/5; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "-4096/3645",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=1, K=1, L=-2, lam=0; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "-37748736",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=4/3, K=7, L=1, lam=1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "19683/16",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=2/3, K=3/4, L=5/2, lam=4/15; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "38443359375/64",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=7/2, K=-3, L=1/3, lam=2/7; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "1048576/264760015527",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=1, K=1/9, L=4, lam=1; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "115964116992",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=9/4, K=5/6, L=2/9, lam=-1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "-1924145348608/50031545098999707",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=1, K=1/3, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "36864",
+        "rationalSquareRoot": "192",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational slice point s=5/7, K=2, L=3/2, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "12254606432964/390625",
+        "rationalSquareRoot": "3500658/625",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational slice point s=2, K=-1/5, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "144",
+        "rationalSquareRoot": "12",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational slice point s=3, K=1/2, L=1, lam=1/5; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "-4096/3645",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=1, K=1, L=-2, lam=0; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "-37748736",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=4/3, K=7, L=1, lam=1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "19683/16",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=2/3, K=3/4, L=5/2, lam=4/15; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "38443359375/64",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=7/2, K=-3, L=1/3, lam=2/7; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "1048576/264760015527",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=1, K=1/9, L=4, lam=1; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "115964116992",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational slice point s=9/4, K=5/6, L=2/9, lam=-1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "-1924145348608/50031545098999707",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(1,2,3,5), K=1/3, L=1, lam=1/2; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "1024/25",
+        "rationalSquareRoot": "32/5",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational point off the slice d=(2,1,7,1/3), K=2/5, L=3/2, lam=1/5; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "-4782969/245",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(3/5,4,1/2,9), K=-2, L=1/4, lam=1/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "25/248832",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(1,1,1,7/3), K=1, L=2, lam=0; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "omegaSquared": "-339738624/49",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(5,1/2,1/2,3), K=1/7, L=-1, lam=2/3; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "omegaSquared": "65536/15",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(1,-2,-3,-5), K=1/3, L=1, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "1024/25",
+        "rationalSquareRoot": "32/5",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational point off the slice d=(2,-1,-7,-1/3), K=-2/5, L=3/2, lam=1/2; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "4782969/49",
+        "rationalSquareRoot": "2187/7",
+        "projectedMemberChecked": true,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": true,
+        "allProductsTaTbVanish": true
+      },
+      {
+        "point": "rational point off the slice d=(3/5,-4,-1/2,-9), K=2, L=1/4, lam=1/3; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "25/248832",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(1,2,3,5), K=1/2, L=1, lam=1/5; Lorentzian base (\u002B,-,-,-); chart 1",
+        "omegaSquared": "-1024/125",
+        "rationalSquareRoot": "none (negative)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      },
+      {
+        "point": "rational point off the slice d=(-3,-1/2,-2,-1), K=3/4, L=2, lam=1; Lorentzian base (\u002B,-,-,-); chart 2",
+        "omegaSquared": "12582912",
+        "rationalSquareRoot": "none (not a rational square)",
+        "projectedMemberChecked": false,
+        "OsOfCurvatureEqualsMinusChiralFactorTimesEinstein": false,
+        "allProductsTaTbVanish": false
+      }
+    ],
+    "zerosOfTheEinsteinEigenvalues": [
+      {
+        "lam": "1/2",
+        "a": "21/4",
+        "b": "15/4",
+        "zeroOfG_H": "rho^2/L = 4/7: (G_H, G_tr, G_9) L = (0, -21/4, -27/4)",
+        "zeroOfG_tr": "rho^2/L = 8/7: (G_H, G_tr, G_9) L = (21/8, 0, -3/2)",
+        "zeroOfG_9": "rho^2/L = 8/5: (G_H, G_tr, G_9) L = (27/8, 3/2, 0)"
+      },
+      {
+        "lam": "0",
+        "a": "6",
+        "b": "5",
+        "zeroOfG_H": "rho^2/L = 1/2: (G_H, G_tr, G_9) L = (0, -6, -7)",
+        "zeroOfG_tr": "rho^2/L = 1: (G_H, G_tr, G_9) L = (3, 0, -1)",
+        "zeroOfG_9": "rho^2/L = 6/5: (G_H, G_tr, G_9) L = (7/2, 1, 0)"
+      },
+      {
+        "lam": "1/5",
+        "a": "15/2",
+        "b": "15/2",
+        "zeroOfG_H": "rho^2/L = 2/5: (G_H, G_tr, G_9) L = (0, -15/2, -15/2)",
+        "zeroOfG_tr": "rho^2/L = 4/5: (G_H, G_tr, G_9) L = (15/4, 0, 0)",
+        "zeroOfG_9": "rho^2/L = 4/5: (G_H, G_tr, G_9) L = (15/4, 0, 0)"
+      },
+      {
+        "lam": "1/3",
+        "a": "9/2",
+        "b": "5/2",
+        "zeroOfG_H": "rho^2/L = 2/3: (G_H, G_tr, G_9) L = (0, -9/2, -13/2)",
+        "zeroOfG_tr": "rho^2/L = 4/3: (G_H, G_tr, G_9) L = (9/4, 0, -2)",
+        "zeroOfG_9": "rho^2/L = 12/5: (G_H, G_tr, G_9) L = (13/4, 2, 0)"
+      },
+      {
+        "lam": "1",
+        "a": "11/2",
+        "b": "25/6",
+        "zeroOfG_H": "rho^2/L = 6/11: (G_H, G_tr, G_9) L = (0, -11/2, -41/6)",
+        "zeroOfG_tr": "rho^2/L = 12/11: (G_H, G_tr, G_9) L = (11/4, 0, -4/3)",
+        "zeroOfG_9": "rho^2/L = 36/25: (G_H, G_tr, G_9) L = (41/12, 4/3, 0)"
+      },
+      {
+        "lam": "-1/2",
+        "a": "23/4",
+        "b": "55/12",
+        "zeroOfG_H": "rho^2/L = 12/23: (G_H, G_tr, G_9) L = (0, -23/4, -83/12)",
+        "zeroOfG_tr": "rho^2/L = 24/23: (G_H, G_tr, G_9) L = (23/8, 0, -7/6)",
+        "zeroOfG_9": "rho^2/L = 72/55: (G_H, G_tr, G_9) L = (83/24, 7/6, 0)"
+      },
+      {
+        "lam": "3/10",
+        "a": "15/4",
+        "b": "5/4",
+        "zeroOfG_H": "rho^2/L = 4/5: (G_H, G_tr, G_9) L = (0, -15/4, -25/4)",
+        "zeroOfG_tr": "rho^2/L = 8/5: (G_H, G_tr, G_9) L = (15/8, 0, -5/2)",
+        "zeroOfG_9": "rho^2/L = 24/5: (G_H, G_tr, G_9) L = (25/8, 5/2, 0)"
+      },
+      {
+        "lam": "2",
+        "a": "39/7",
+        "b": "30/7",
+        "zeroOfG_H": "rho^2/L = 7/13: (G_H, G_tr, G_9) L = (0, -39/7, -48/7)",
+        "zeroOfG_tr": "rho^2/L = 14/13: (G_H, G_tr, G_9) L = (39/14, 0, -9/7)",
+        "zeroOfG_9": "rho^2/L = 7/5: (G_H, G_tr, G_9) L = (24/7, 9/7, 0)"
+      },
+      {
+        "lam": "4/15",
+        "a": "0",
+        "b": "-5",
+        "zeroOfG_H": "no zero at finite rho (the flat-base value itself vanishes)",
+        "zeroOfG_tr": "no zero at finite rho (the flat-base value itself vanishes)",
+        "zeroOfG_9": "rho^2/L = -6/5: (G_H, G_tr, G_9) L = (5/2, 5, 0)"
+      },
+      {
+        "lam": "2/7",
+        "a": "3",
+        "b": "0",
+        "zeroOfG_H": "rho^2/L = 1: (G_H, G_tr, G_9) L = (0, -3, -6)",
+        "zeroOfG_tr": "rho^2/L = 2: (G_H, G_tr, G_9) L = (3/2, 0, -3)",
+        "zeroOfG_9": "no zero at finite rho (the flat-base value itself vanishes)"
+      }
+    ],
+    "laplacianTests": [
+      {
+        "run": "symbolic in s, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "-6 s^4 L^-1 W",
+            "expected": "-6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "-4 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-4 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "-(176/7) s^3 - 9 s^4 L^-1 W",
+            "expected": "-(176/7) s^3 - 9 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(0) * D",
+            "laplacianAtThePoint": "-6 s^4 L^-1 W",
+            "expected": "-6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(1) * D",
+            "laplacianAtThePoint": "-4 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-4 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(2) * D",
+            "laplacianAtThePoint": "-10 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-10 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(3) * D",
+            "laplacianAtThePoint": "-18 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-18 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(4) * D",
+            "laplacianAtThePoint": "-28 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-28 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(5) * D",
+            "laplacianAtThePoint": "-40 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-40 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(6) * D",
+            "laplacianAtThePoint": "-54 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-54 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 s^8 L^-1 W",
+            "expected": "-20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-4 s^7 K - 20 s^8 L^-1 W",
+            "expected": "-4 s^7 K - 20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "-(176/7) s^7 - 30 s^8 L^-1 W",
+            "expected": "-(176/7) s^7 - 30 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "-42 s^12 L^-1 W",
+            "expected": "-42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "-4 s^11 K - 42 s^12 L^-1 W",
+            "expected": "-4 s^11 K - 42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "1 * tr(section^-1 g)",
+            "laplacianAtThePoint": "9 s L^-1 - 3 s L^-1 W",
+            "expected": "9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * tr(section^-1 g)",
+            "laplacianAtThePoint": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "expected": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "-6 s^4 L^-1 W",
+            "expected": "-6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "-4 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-4 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "-(176/7) s^3 - 9 s^4 L^-1 W",
+            "expected": "-(176/7) s^3 - 9 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(0) * D",
+            "laplacianAtThePoint": "-6 s^4 L^-1 W",
+            "expected": "-6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(1) * D",
+            "laplacianAtThePoint": "-4 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-4 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(2) * D",
+            "laplacianAtThePoint": "-10 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-10 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(3) * D",
+            "laplacianAtThePoint": "-18 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-18 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(4) * D",
+            "laplacianAtThePoint": "-28 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-28 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(5) * D",
+            "laplacianAtThePoint": "-40 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-40 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(6) * D",
+            "laplacianAtThePoint": "-54 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-54 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 s^8 L^-1 W",
+            "expected": "-20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-4 s^7 K - 20 s^8 L^-1 W",
+            "expected": "-4 s^7 K - 20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "-(176/7) s^7 - 30 s^8 L^-1 W",
+            "expected": "-(176/7) s^7 - 30 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "-42 s^12 L^-1 W",
+            "expected": "-42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "-4 s^11 K - 42 s^12 L^-1 W",
+            "expected": "-4 s^11 K - 42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "1 * tr(section^-1 g)",
+            "laplacianAtThePoint": "9 s L^-1 - 3 s L^-1 W",
+            "expected": "9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * tr(section^-1 g)",
+            "laplacianAtThePoint": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "expected": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 1",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "-6 s^4 L^-1 W",
+            "expected": "-6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "-4 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-4 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "(260/7) s^3 - 9 s^4 L^-1 W",
+            "expected": "(260/7) s^3 - 9 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "4 s^3",
+            "expected": "4 s^3",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 s^8 L^-1 W",
+            "expected": "-20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-4 s^7 K - 20 s^8 L^-1 W",
+            "expected": "-4 s^7 K - 20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "(260/7) s^7 - 30 s^8 L^-1 W",
+            "expected": "(260/7) s^7 - 30 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "-42 s^12 L^-1 W",
+            "expected": "-42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "-4 s^11 K - 42 s^12 L^-1 W",
+            "expected": "-4 s^11 K - 42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "1 * tr(section^-1 g)",
+            "laplacianAtThePoint": "9 s L^-1 - 3 s L^-1 W",
+            "expected": "9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * tr(section^-1 g)",
+            "laplacianAtThePoint": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "expected": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in s, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 2",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "-6 s^4 L^-1 W",
+            "expected": "-6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "-4 s^3 K - 6 s^4 L^-1 W",
+            "expected": "-4 s^3 K - 6 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "(260/7) s^3 - 9 s^4 L^-1 W",
+            "expected": "(260/7) s^3 - 9 s^4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "4 s^3",
+            "expected": "4 s^3",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 s^8 L^-1 W",
+            "expected": "-20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-4 s^7 K - 20 s^8 L^-1 W",
+            "expected": "-4 s^7 K - 20 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "(260/7) s^7 - 30 s^8 L^-1 W",
+            "expected": "(260/7) s^7 - 30 s^8 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "-42 s^12 L^-1 W",
+            "expected": "-42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "-4 s^11 K - 42 s^12 L^-1 W",
+            "expected": "-4 s^11 K - 42 s^12 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "1 * tr(section^-1 g)",
+            "laplacianAtThePoint": "9 s L^-1 - 3 s L^-1 W",
+            "expected": "9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * tr(section^-1 g)",
+            "laplacianAtThePoint": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "expected": "-16 K \u002B 9 s L^-1 - 3 s L^-1 W",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 1",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "-6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "6 d2 d3 d4 - (22/7) d1 d3 d4 - 34 d1 d2 d4 \u002B 6 d1 d2 d3 - 9 d1 d2 d3 d4 L^-1 W",
+            "expected": "6 d2 d3 d4 - (22/7) d1 d3 d4 - 34 d1 d2 d4 \u002B 6 d1 d2 d3 - 9 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "2 d2 d3 d4 - 2 d1 d3 d4",
+            "expected": "2 d2 d3 d4 - 2 d1 d3 d4",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(0) * D",
+            "laplacianAtThePoint": "-6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(1) * D",
+            "laplacianAtThePoint": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(2) * D",
+            "laplacianAtThePoint": "-2 d2 d3 d4 K - 4 d1 d3 d4 K - 2 d1 d2 d4 K - 2 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-2 d2 d3 d4 K - 4 d1 d3 d4 K - 2 d1 d2 d4 K - 2 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(3) * D",
+            "laplacianAtThePoint": "-3 d2 d3 d4 K - 9 d1 d3 d4 K - 3 d1 d2 d4 K - 3 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-3 d2 d3 d4 K - 9 d1 d3 d4 K - 3 d1 d2 d4 K - 3 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(4) * D",
+            "laplacianAtThePoint": "-4 d2 d3 d4 K - 16 d1 d3 d4 K - 4 d1 d2 d4 K - 4 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-4 d2 d3 d4 K - 16 d1 d3 d4 K - 4 d1 d2 d4 K - 4 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(5) * D",
+            "laplacianAtThePoint": "-5 d2 d3 d4 K - 25 d1 d3 d4 K - 5 d1 d2 d4 K - 5 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-5 d2 d3 d4 K - 25 d1 d3 d4 K - 5 d1 d2 d4 K - 5 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(6) * D",
+            "laplacianAtThePoint": "-6 d2 d3 d4 K - 36 d1 d3 d4 K - 6 d1 d2 d4 K - 6 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d2 d3 d4 K - 36 d1 d3 d4 K - 6 d1 d2 d4 K - 6 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-d1 d2^2 d3^2 d4^2 K - d1^2 d2 d3^2 d4^2 K - d1^2 d2^2 d3 d4^2 K - d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-d1 d2^2 d3^2 d4^2 K - d1^2 d2 d3^2 d4^2 K - d1^2 d2^2 d3 d4^2 K - d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "-42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "-42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "-d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K - 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "-d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K - 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Euclidean base (\u002B,\u002B,\u002B,\u002B); chart 2",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "-6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "6 d2 d3 d4 - (22/7) d1 d3 d4 - 34 d1 d2 d4 \u002B 6 d1 d2 d3 - 9 d1 d2 d3 d4 L^-1 W",
+            "expected": "6 d2 d3 d4 - (22/7) d1 d3 d4 - 34 d1 d2 d4 \u002B 6 d1 d2 d3 - 9 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "2 d2 d3 d4 - 2 d1 d3 d4",
+            "expected": "2 d2 d3 d4 - 2 d1 d3 d4",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(0) * D",
+            "laplacianAtThePoint": "-6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(1) * D",
+            "laplacianAtThePoint": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(2) * D",
+            "laplacianAtThePoint": "-2 d2 d3 d4 K - 4 d1 d3 d4 K - 2 d1 d2 d4 K - 2 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-2 d2 d3 d4 K - 4 d1 d3 d4 K - 2 d1 d2 d4 K - 2 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(3) * D",
+            "laplacianAtThePoint": "-3 d2 d3 d4 K - 9 d1 d3 d4 K - 3 d1 d2 d4 K - 3 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-3 d2 d3 d4 K - 9 d1 d3 d4 K - 3 d1 d2 d4 K - 3 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(4) * D",
+            "laplacianAtThePoint": "-4 d2 d3 d4 K - 16 d1 d3 d4 K - 4 d1 d2 d4 K - 4 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-4 d2 d3 d4 K - 16 d1 d3 d4 K - 4 d1 d2 d4 K - 4 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(5) * D",
+            "laplacianAtThePoint": "-5 d2 d3 d4 K - 25 d1 d3 d4 K - 5 d1 d2 d4 K - 5 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-5 d2 d3 d4 K - 25 d1 d3 d4 K - 5 d1 d2 d4 K - 5 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y_ell(6) * D",
+            "laplacianAtThePoint": "-6 d2 d3 d4 K - 36 d1 d3 d4 K - 6 d1 d2 d4 K - 6 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d2 d3 d4 K - 36 d1 d3 d4 K - 6 d1 d2 d4 K - 6 d1 d2 d3 K - 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-d1 d2^2 d3^2 d4^2 K - d1^2 d2 d3^2 d4^2 K - d1^2 d2^2 d3 d4^2 K - d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-d1 d2^2 d3^2 d4^2 K - d1^2 d2 d3^2 d4^2 K - d1^2 d2^2 d3 d4^2 K - d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "-42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "-42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "-d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K - 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "-d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K - 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 1",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "6 d1 d2 d3 d4 L^-1 W",
+            "expected": "6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K \u002B 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K \u002B 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "-6 d2 d3 d4 \u002B (22/7) d1 d3 d4 \u002B 34 d1 d2 d4 - 6 d1 d2 d3 \u002B 9 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d2 d3 d4 \u002B (22/7) d1 d3 d4 \u002B 34 d1 d2 d4 - 6 d1 d2 d3 \u002B 9 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "-2 d2 d3 d4 \u002B 2 d1 d3 d4",
+            "expected": "-2 d2 d3 d4 \u002B 2 d1 d3 d4",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-d1 d2^2 d3^2 d4^2 K \u002B d1^2 d2 d3^2 d4^2 K \u002B d1^2 d2^2 d3 d4^2 K \u002B d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-d1 d2^2 d3^2 d4^2 K \u002B d1^2 d2 d3^2 d4^2 K \u002B d1^2 d2^2 d3 d4^2 K \u002B d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K \u002B 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K \u002B 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          }
+        ]
+      },
+      {
+        "run": "symbolic in d1..d4, K, L, lam; Lorentzian base (\u002B,-,-,-); chart 2",
+        "tests": [
+          {
+            "function": "1 * D^1",
+            "laplacianAtThePoint": "6 d1 d2 d3 d4 L^-1 W",
+            "expected": "6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^1",
+            "laplacianAtThePoint": "d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K \u002B 6 d1 d2 d3 d4 L^-1 W",
+            "expected": "d2 d3 d4 K - d1 d3 d4 K - d1 d2 d4 K - d1 d2 d3 K \u002B 6 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^1",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^1",
+            "laplacianAtThePoint": "-6 d2 d3 d4 \u002B (22/7) d1 d3 d4 \u002B 34 d1 d2 d4 - 6 d1 d2 d3 \u002B 9 d1 d2 d3 d4 L^-1 W",
+            "expected": "-6 d2 d3 d4 \u002B (22/7) d1 d3 d4 \u002B 34 d1 d2 d4 - 6 d1 d2 d3 \u002B 9 d1 d2 d3 d4 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "(x0^2 - x1^2) * D",
+            "laplacianAtThePoint": "-2 d2 d3 d4 \u002B 2 d1 d3 d4",
+            "expected": "-2 d2 d3 d4 \u002B 2 d1 d3 d4",
+            "equal": true
+          },
+          {
+            "function": "1 * D^2",
+            "laplacianAtThePoint": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^2",
+            "laplacianAtThePoint": "-d1 d2^2 d3^2 d4^2 K \u002B d1^2 d2 d3^2 d4^2 K \u002B d1^2 d2^2 d3 d4^2 K \u002B d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "-d1 d2^2 d3^2 d4^2 K \u002B d1^2 d2 d3^2 d4^2 K \u002B d1^2 d2^2 d3 d4^2 K \u002B d1^2 d2^2 d3^2 d4 K - 20 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^2",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          },
+          {
+            "function": "(generic 2-jet in x) * D^2",
+            "laplacianAtThePoint": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "expected": "6 d1 d2^2 d3^2 d4^2 - (22/7) d1^2 d2 d3^2 d4^2 - 34 d1^2 d2^2 d3 d4^2 \u002B 6 d1^2 d2^2 d3^2 d4 - 30 d1^2 d2^2 d3^2 d4^2 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "1 * D^3",
+            "laplacianAtThePoint": "42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "Y5 * D^3",
+            "laplacianAtThePoint": "d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K \u002B 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "expected": "d1^2 d2^3 d3^3 d4^3 K - d1^3 d2^2 d3^3 d4^3 K - d1^3 d2^3 d3^2 d4^3 K - d1^3 d2^3 d3^3 d4^2 K \u002B 42 d1^3 d2^3 d3^3 d4^3 L^-1 W",
+            "equal": true
+          },
+          {
+            "function": "x1 * D^3",
+            "laplacianAtThePoint": "0",
+            "expected": "0",
+            "equal": true
+          }
+        ]
+      }
+    ],
+    "existenceOfSingleEigenvalueZeros": [
+      "lam = 1/2, K = 1, L = 1: a = 21/4, b = 15/4; G_H = 0 at s = 4/7 (exists); G_9 = 0 at s = 8/5 (exists)",
+      "lam = 1/2, K = -1, L = 1: a = 21/4, b = 15/4; G_H = 0 at s = -4/7 (no zero with s \u003E 0); G_9 = 0 at s = -8/5 (no zero with s \u003E 0)",
+      "lam = 1/2, K = 1, L = -1: a = 21/4, b = 15/4; G_H = 0 at s = -4/7 (no zero with s \u003E 0); G_9 = 0 at s = -8/5 (no zero with s \u003E 0)",
+      "lam = 3/10, K = 1, L = 1: a = 15/4, b = 5/4; G_H = 0 at s = 4/5 (exists); G_9 = 0 at s = 24/5 (exists)",
+      "lam = 3/10, K = -1, L = 1: a = 15/4, b = 5/4; G_H = 0 at s = -4/5 (no zero with s \u003E 0); G_9 = 0 at s = -24/5 (no zero with s \u003E 0)",
+      "lam = 13/50, K = 1, L = 1: a = -15/4, b = -45/4; G_H = 0 at s = -4/5 (no zero with s \u003E 0); G_9 = 0 at s = -8/15 (no zero with s \u003E 0)",
+      "lam = 13/50, K = -1, L = 1: a = -15/4, b = -45/4; G_H = 0 at s = 4/5 (exists); G_9 = 0 at s = 8/15 (exists)"
+    ],
+    "labels": {
+      "proved": "an exact identity in the parameter ring (or a polynomial identity) together with a short argument written out in STUDY.md",
+      "exact": "computed here in exact arithmetic (rationals; identities in s, K, L, lam, or in d_1..d_4, K, L, lam)",
+      "sampled": "exact at finitely many rational points only",
+      "hand estimate": "a formula obtained by hand under a stated approximation; not machine-checked",
+      "inferred": "a conclusion that is not proved",
+      "not done": "not attempted"
+    },
+    "verdict": "For the tautological metric on the total space of metrics over a round four-sphere, with the horizontal distribution of the section\u0027s Levi-Civita connection used on the whole fibre (phase652\u0027s reading; the draft is silent off the section), and for the chirally projected members of the displacement equation: (a) The lecture\u0027s statement that on a sphere the equations force a non-zero displacement is TRUE for this geometry, but the sphere is not what forces it: the displacement T_j = (n_E/kappa)(1 \u002B s Omega^) G_block(j) Gamma_j is already non-zero over a FLAT base, where it is forced by the curvature of the fibre (Einstein eigenvalues a/L, a/L, b/L; 5a - 3b = 15, so never all zero). (b) The displacement does NOT vanish as the sphere is inflated: the eigenvalues are (a - 3u)/L, (a - 6u)/L, (b - 6u)/L with u = L/rho^2, and tend to the flat-base values; only the correction of order 1/rho^2 vanishes. For the lecture\u0027s picture (a small displacement on a large sphere) the fibre scale L would have to go to infinity as well. Moreover the radius of the section is not a parameter of the total space at all: only rho^2 = s r^2, the squared radius measured by the fibre point, appears. (At the one fibre parameter lam = 4/15 the five legs 4 \u002B trace do tend to zero and the nine traceless legs do not.) (c) No section scale is singled out by all components: the three eigenvalues vanish at three different values of rho^2 (3L/a, 6L/a, 6L/b) and never together (G_H - G_tr = 3/rho^2); only at lam = 1/5 do two of them vanish together. (d) The base curvature restores no relation between base harmonic labels and anything of mass type: on the slice the label enters only as ell(ell\u002B3)/rho^2 = ell(ell\u002B3) K e^(-tau), a single monotone exponential in the scale variable that is absorbed by a shift along the fibre; there is no well along the scale, no finite singular point, no discrete level; any level obtained from an added condition would be a pure number over L. What is new relative to the flat base is a confinement of the nine SHAPE directions toward the slice (exact for ell = 1: potential K tr(f^-1) \u003E= 4/rho^2; inferred for ell \u003E= 2), none along the scale. (e) All of this is for the off-section reading of the horizontal distribution chosen in phase652, on which the draft is silent; in the (14,0) setting of the lecture (Euclidean base, definite fibre) the chiral factor is not real. (f) NOT DONE: the unprojected anticommutator-type member over the sphere. No statement here is about observation; nothing is a value of anything measured.",
+    "disagreementsWithTheExploration": [
+      "none in any number or formula: every value printed by the exploration that was recomputed here is reproduced exactly"
+    ],
+    "upgrades": [
+      "off-slice scalar curvature: from one symbolic family and three rational points to an identity in the four eigenvalues d_1..d_4 (two charts, both base signatures), which with the isotropy of the base is a proof for every fibre point",
+      "the whole Ricci tensor off the slice in closed form at diagonal points (new): diagonal in the adapted frame; the term quadratic in K sits in the four horizontal and the six eigenframe-rotating fibre directions only; hence at no fibre point over the Euclidean base do all fourteen Einstein eigenvalues vanish",
+      "E3A(F_B)_j = -(Ric - R g/2)_j^k Gamma_k: from 12 rational members to an identity in s, K, L, lam on the slice and in d_1..d_4, K, L, lam off it, plus 30 rational points",
+      "the grading argument of phase672: from a hand re-derivation to an exhaustive machine check on the whole Clifford algebra for a unit Gram of each of the five signature classes",
+      "Laplacian reduction: from 30 checks at four fibre points (one chart, Euclidean base) to identities symbolic in the eigenvalues, with an arbitrary 2-jet in the base variables, in two charts and both base signatures; harmonics ell = 0..6 instead of ell = 1",
+      "the lower bound of the ell = 1 potential: proved by an explicit sum-of-squares identity",
+      "the flat-base limit is never zero on all legs: 5a - 3b = 15; the exceptional fibre parameters 4/15 and 2/7 recorded"
+    ],
+    "stillSampledHandOrInferred": [
+      "sampled: the chirally projected member formed explicitly only at the rational points where Omega^2 is a rational square (its general form follows from the two identities D1 and D2)",
+      "sampled: fibre and total signatures (inertia at rational points; the general statement is phase652\u0027s)",
+      "hand estimate: transverse spacing sqrt(2/(L rho^2)) of the shape oscillator, valid for rho^2 \u003C\u003C L",
+      "inferred: confinement of the shape directions for ell \u003E= 2; absence of discrete levels in the full coupled problem for ell \u003E= 1 (proved only for the slice-restricted equation and for ell = 0)",
+      "not machine-checked: the Oxford lecture fragments (the transcript is not in the repository); phase652\u0027s recorded choice (quoted from its STUDY.md)",
+      "not determined: the full isometry group of the total space (only that it contains the rotation group and is not transitive)"
+    ],
+    "notDone": [
+      "the unprojected anticommutator-type member over the sphere (non-linear; the grading argument does not apply)",
+      "any spectral analysis of the coupled scale-shape problem",
+      "Lorentzian-base versions of the harmonics with ell \u003E= 2 and of the lower bound on the potential"
+    ],
+    "failuresOfTheExploration": [
+      "redefinition (from its outcomes file): the jet code\u0027s base point was generalised from s*eta to diag(d_i) after the first script had run; the first script\u0027s results were unaffected and were re-exercised by the later scripts",
+      "harness failure (from its outcomes file): the system timing tool was absent; peak memory was taken from the process\u0027s own resource counters instead"
+    ],
+    "failuresOfThisStudy": [
+      "first run (29 of 31 checks): check D4 failed because of a wrong HAND value in this study\u0027s own expectations (item E6 of predictions_before_run.txt and the expected value coded in the check): a(2/7) was written as 3/2; the machine value is 3 (consistent with 5a - 3b = 15 at b = 0). The expected value in the check was corrected to 3; the expectations file is left as written. No computed quantity changed",
+      "redefinition after the first run: the first version formed the frame Riemann tensor and the displacement identity only in chart 1 for the runs symbolic in d_1..d_4, because the cost was unknown; the first run took three seconds in all, so both charts are now used everywhere",
+      "addition after the first run: the diagonal of the Ricci tensor in the frame was printed once for the run symbolic in d_1..d_4 (diagnostic run, no output written), the closed form of the six off-diagonal fibre eigenvalues was read off, and it was then added as a check (C5); expectation E3 had guessed only the horizontal part (that guess held)",
+      "the number of pseudo-random partners in the product test of check D2 was raised from 96 to 1024 after the first run (cost only)",
+      "the run-time guess of the expectations file (under two minutes) was far too high: the program takes a few seconds"
+    ],
+    "inputFiles": [
+      "docs/Reference/ExperimentReferences/texts/GU-DRAFT-2021-TEXT.txt (repo, outside the study folder): the text mirror of the draft, read only to check each quoted fragment at its line (check A1)",
+      "no other data file is read. The program looks for its own project file to locate the output folder. Source linked read-only: phase665 Exact.cs (rationals, inertia), phase666 Report.cs (check list)."
+    ],
+    "lectureFragmentsNote": "The 2013 Oxford lecture fragments relied on are tabulated in STUDY.md with line numbers in a local extraction and the public page address; as extracted on 2026-12-14; not machine-checked by the program; the transcript is not in the repository.",
+    "method": [
+      "coordinates x^0..x^3, y_ij on the total space; exact 2-jets of the fourteen-dimensional metric at (x = 0, g = diag(d)); Christoffel symbols, Riemann, Ricci from the jets",
+      "two independent charts of the base (conformally flat; embedding coordinates), verified to carry the Levi-Civita connection of a metric of constant curvature K",
+      "coefficient ring Q[s^\u002B-1, d_i^\u002B-1, L^\u002B-1, K, lam, W]/(W(4 lam - 1) - 1) in the normal form without products lam*W: equality is a zero test; no fraction field",
+      "the same generic code run over the rationals at 30 points as an independent check of the ring arithmetic",
+      "Clifford algebra on monomials (bit masks) with a diagonal Gram matrix over the parameter ring; the grading identities on all 16384 monomials with integer coefficients extended by a formal square root of Omega^2"
+    ]
+  },
+  "scope": "OUR analysis of the tautological metric on the total space of metrics over a four-dimensional base of constant curvature, for the off-section reading of the horizontal distribution chosen in phase652 (on which the draft is silent); pure mathematics of the stated setting; no measured value, no unit, no comparison with observation, nothing validated as a property of anything observed"
+}

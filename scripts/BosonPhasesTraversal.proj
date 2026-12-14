@@ -531,6 +531,8 @@
     <PhaseProject Include="../studies/phase674_fermion_operator_exact_reduction_audit_001/Phase674FermionOperatorExactReductionAudit.csproj" />
     <PhaseProject Include="../studies/phase675_turning_value_invariance_audit_001/Phase675TurningValueInvarianceAudit.csproj" />
     <PhaseProject Include="../studies/phase676_fibre_normalisability_audit_001/Phase676FibreNormalisabilityAudit.csproj" />
+    <PhaseProject Include="../studies/phase677_lecture_desiderata_operator_and_chirality_audit_001/Phase677LectureDesiderataOperatorAndChiralityAudit.csproj" />
+    <PhaseProject Include="../studies/phase678_round_base_total_space_and_displacement_audit_001/Phase678RoundBaseTotalSpaceAndDisplacementAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

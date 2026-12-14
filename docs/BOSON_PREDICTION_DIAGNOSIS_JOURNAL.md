@@ -30847,3 +30847,41 @@ numbers; varying the metric gives known physics in a modified setting
 (Phase655); quantum effects are out of reach. What is left that could change
 the picture is input from outside: an operator, a rule for the fibre, or the
 equations the author mentions and has not released. No prediction.
+
+### Second source audit: Phases 677-678 (2026-12-14)
+
+The user asked whether the author's other writings had been re-read. They had
+not all been. The 2013 lecture exists as an edited transcript with typeset
+equations on the author's site; the repo held a one-page record. A 2025
+lecture transcript has been posted since the repo's record was written. Both
+were read in full against the open questions.
+
+Also checked, with nothing gained: a third-party site that the user recalled
+as a series of articles is a shortened rendering of the draft with no content
+beyond it; the papers that list the author as co-author carry a footnote
+calling his authorship passive and add nothing structural; the catalogue
+record of the draft exposes no citing papers. A published response to the
+2013 lecture had already been read in Phases 630 and 631; the main session
+wrongly told the user it had not.
+
+What the lectures add. (1) Stated requirements for the operator. Imposed on
+the span, they exclude the commutator-type member and are consistent with the
+two-dimensional anticommutator-type family, with the proportion free; the
+nilpotency principle alone selects nothing. (2) A chirality assignment for
+the two fermion fields, which favours eq. 9.18 over eq. 9.16. (3) A scenario
+for scales on a sphere. Computed, it fails for the tautological geometry: the
+radius is not a parameter of the total space, and the displacement tends to
+its flat-base value. The main session had dismissed a curved base by argument
+alone before this; the computation was owed.
+
+What the author concedes in the same sources: that the propagation in
+fourteen dimensions "has to be worked out"; that he does not know what to do
+about the indefinite form; that he has no account of the consistency of the
+spin-three-halves field. No boundary or normalisability condition appears
+anywhere.
+
+Standing. The operator is now narrowed, by requirements the author states,
+to the anticommutator-type family, and the fermionic equation to the 9.18
+form. For that operator the solutions of the displacement equation exist
+(Phase671) and their fluctuations have not been analysed. That is the
+computation to do next. No prediction.

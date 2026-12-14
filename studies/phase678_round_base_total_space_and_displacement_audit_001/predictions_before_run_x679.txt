@@ -1,0 +1,61 @@
+[copy of the exploration's file, verbatim except ONE marked word replacement on the line quoting lecture line 649]
+x679 - predictions written BEFORE any computation (2026-12-14). Exploratory, outside the repo.
+Nothing here is a prediction about nature; every number is a property of a stated geometric setting.
+
+READINGS (author; verified at the file lines before writing this)
+ oxford_folded.txt 647: "if you put these equations on a sphere, they wouldn't be satisfied if the \(T\) term had a zero expectation value"
+ 648: "coax the VEV ... on the augmented torsion out of the vacuum"; "if you pumped up that sphere and it smeared out the curvature"
+ 649: "very diffuse, very small term ... playing the role of the [one word replaced for the repo's text hygiene: the constant term of the field equations]"; 651: "things would be very light"
+ 658: "we seem to be off by a sign somewhere"; "propagation in 14 dimensions has to be worked out so that we would be fooled ..."
+ 517: slide equation  shiab_eps F_pi + [shiab_eps T_{eps,eta}, T_{eps,pi}] + *T_{eps,pi} = 0   (no free constant printed).
+   NOTE: the task brief paraphrased it as "shiab F + E(T,shiab) = -*T"; the file's form is the one above.
+ 400: "structure group of U(128), at least in Euclidean signature"
+ My reading: base = round sphere; T forced non-zero by base scalar curvature; small for a large sphere.
+
+DEFINITION I WILL USE (to be checked against draft + phases 642/652 quotes in the report)
+ Y = bundle of metrics over X. Vertical metric L*G_lambda. Horizontal metric at (x,g) = g itself (tautological).
+ Horizontal distribution = the one induced on Sym^2 T*X by the Levi-Civita connection of ONE fixed metric
+ gimel on X (the observed section), used on the whole fibre (phase652's stated choice; draft 1761-1765).
+ g_tot = g(dx,dx) + L G_lambda(Dg,Dg), D = covariant differential of gimel = round metric, curvature K = 1/r^2.
+ Consequence known before computing: the total-space geometry DEPENDS ON THE SECTION through its connection.
+
+PROVED BEFORE RUN (scaling, by hand)
+ S1. g_tot depends on gimel only through its Levi-Civita connection; c*gimel has the same connection. So the
+     slice point s*round_r is the round metric of radius rho = r sqrt(s), and all invariants at slice points
+     depend on (s,r) only through rho^2 = s r^2.
+ S2. Fibre dilation g -> c g maps g_tot(L) to (1/c) g_tot(cL)-type homothety: Ric/g = (1/L) f(u, lambda), u = L/(s r^2).
+     So there is ONE dimensionless combination u = L/(s r^2) (and lambda).
+ S3. Same dilation conjugates the scalar Laplacian at radius r to that at radius r sqrt(c): the reduced spectrum
+     in each SO(5) sector cannot depend on r. Any level would be c(pi,lambda)/L.
+
+PREDICTIONS (guesses, to be tested)
+ P1. Ricci at conformal-slice points is block scalar on 4 + 1 + 9, mixed blocks zero.  FAIL if not.
+ P2. Flat limit K -> 0 reproduces phase665 (Euclidean real form): 1/(4L(4lam-1)) on 4+1, -5/(4L) on 9.  FAIL if not
+     (then my jet code or my reading of the geometry is wrong).
+ P3. Guess: the O'Neill-type tensor of the distribution vanishes on the slice (curvature annihilates its own
+     metric, phase652), so NO term quadratic in K:
+        Ric_H/g = 1/(4L(4lam-1)) + 3K/s ;  Ric_trace/g = 1/(4L(4lam-1)) ;  Ric_9/g = -5/(4L).
+     Horizontal and trace SEPARATE by 3K/s. Scalar R = 12K/s + C(lam)/L, C = -5(18lam-5)/(2(4lam-1)) (phase652).
+     FAIL of the guess if a K^2 L term appears (that would be interesting: two powers of s -> possible well).
+ P4. Einstein eigenvalues (if P3): G_H = a/L - 3K/s, G_tr = a/L - 6K/s, G_9 = b/L - 6K/s,
+     a = 1/(4(4lam-1)) - C/2, b = -5/4 - C/2. At lam = 1/2: a = 21/4, b = 15/4.
+     Each has its own zero in s (if a, b > 0 and K L > 0); they never vanish together (G_H - G_tr = 3K/s != 0).
+     So: displacement of the chirally projected member never vanishes; as r -> infinity at fixed s it tends to the
+     FLAT-base value (order 1/L), not to zero. Author's "small for a large sphere" would then hold only for the
+     K-dependent PART. Expect: (b) "no".
+ P5. No section scale is singled out by all three eigenvalues; one-eigenvalue zeros at s r^2 = 4L/7, 8L/7, 8L/5 (lam=1/2).
+ P6. Scalar Laplacian: horizontal part = sum f^{ab} B_a B_b / r^2 (B_a the m-fields of so(5)); on the slice
+     ell(ell+3)/(s r^2). tau = log s direction: -(1/(4L w)) (d^2 - 1) after removing the measure factor, w = 1-4lam.
+     Base term is a single exponential e^{-tau}: monotone, NO well, no discrete levels; r absorbed by a shift of tau.
+     The slice ansatz Y_ell(x) phi(det g) is NOT closed for ell >= 2 (closed for ell = 0, 1).
+ P7. Lorentzian constant-curvature base: same formulas with K = +-1/r^2 and phase665's Lorentzian flat values
+     (which are the same rational functions). Expect signs of the K terms to follow sign(K) only.
+ P8. phase672 charge-grading argument uses only: Omega anticommutes with generators, Omega^ squares to 1,
+     d_B commutes with Omega (any spin connection). Expect: background-independent for total signatures where
+     Omega^2 > 0 ((7,7), (13,1)); for (14,0) Omega^2 < 0 and the projector is complex (lecture's U(128) setting).
+
+PASS/FAIL OF THE AUTHOR'S PICTURE, as I will score it
+ (a) T != 0 forced on the sphere: expected TRUE but already true over a flat base (fibre curvature).
+ (b) T -> 0 as r -> infinity at fixed fibre point: expected FALSE for the tautological geometry.
+ (c) section scale singled out: expected NO (three different zeros).
+ (d) discrete relation with harmonic labels: expected NO.
