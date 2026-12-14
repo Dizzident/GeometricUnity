@@ -139,7 +139,8 @@ back, NO new phase directory may be created outside this table.
 | 673 | Fermion chiral link and frozen shell audit | DONE 2026-12-11: the curvature-set link between the chiral halves exists on the literal background; whether it produces a shell depends on which printed form of the fermionic equation is used; a parameter-free shell ratio 33 : 35 of the frozen analysis is recorded and NOT promoted (approximation uncontrolled, fourteen-dimensional, reading-dependent). |
 | 674 | Fermion operator exact reduction audit | DONE 2026-12-11: without freezing there is no exact mass-shell-type structure for the fermions on the literal background; the Phase673 shell ratio appears in no exact quantity. |
 | 675 | Turning value invariance audit | DONE 2026-12-14: the turning values of the exact reductions are not invariant (curves in the second exponent, moved or removed by equivalence transformations); no threshold for a section observer; the only invariant locus is the cone. |
-| 675+ | Unassigned - extend this registry before use | - |
+| 676 | Fibre normalisability audit | DONE 2026-12-14: square-integrability along the fibre alone is not a self-adjoint condition in the reduced sectors (one end is limit-circle); it admits a continuum; with an added boundary condition every level moves with a free phase; no level is a value of squared base momentum. |
+| 676+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

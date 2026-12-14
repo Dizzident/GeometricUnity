@@ -1,0 +1,34 @@
+x677 predictions, written 2026-12-14 BEFORE any script in this folder was run and before any web query.
+(They follow hand derivation done while reading phase675/657; they are informed by that derivation, not blind.)
+
+P1 [expect: proved by Mackey theory] L^2(Y), Y=Aff(4)/O(1,3), is an infinite multiple of ONE irreducible
+   representation pi_4 of Aff(4) (the generic one, induced up the chain Aff(3),Aff(2),Aff(1)); the group gives no
+   spectral label, continuous or discrete. All spectral content sits in the multiplicity space.
+P2 [expect: exact] In coordinates gamma=g^-1 = n d n^T (n upper unipotent, d diagonal) the fibre metric is
+   sum (dd_i/d_i)^2 - lam (sum dd_i/d_i)^2 + 2 sum_{i<j} (d_j/d_i) theta_ij^2; signature (6,4) at lam=1/2 in each
+   of the 4 chambers; det = const * (1-4 lam) * prod_{i<j} d_j/d_i (in log d, n coordinates), const = 64 up to sign.
+P3 [expect: exact] Only invariant of the stabiliser P of k on the fibre: xi (9-dim orbits). det g is NOT invariant.
+P4 [expect: exact] After the chain of abelian Fourier transforms the fixed-k operator becomes a 4-variable
+   chain operator  Delta_G - c0 - sum_i eps_i c_i exp(alpha_i(t)), alpha = (t1-t2, t2-t3, t3-t4, t4),
+   Gram matrix of the exponents tridiagonal (2,2,2,(1-3lam)/(1-4lam)) with -1 off the diagonal, det 1/(1-4lam);
+   c0 = (6-20 lam)/(4(1-4 lam)) (=1 at lam=1/2, 5/2 at lam=1/5). Signs eps_i = s_i s_{i+1}, s_5=+1: in every
+   chamber of a Lorentzian fibre at least one eps is -1.
+P5 [expect: exact] At lam=1/5, h=2L, Y is an open Aff(4)-orbit {Gamma_55>0} of SL(5,R)/SO(2,3) with the
+   invariant metric. At lam=1/2 it is not (extra term c Z^2, c=(1-5lam)/(1-4lam)=3/2).
+P6 [expect: exact] Re-derivation of phase675's scalar symbol from the reduced measure xi^2 |det g| : agreement.
+P7 [expect] The phase675 modes |det g|^(sig/2) F(xi) are never square-integrable on the 10-dim fibre (8 non-compact
+   orbit directions of infinite volume) and lie over a null set of the decomposition.
+P8 [expect: exact integrals] In the reduced (xi, det g) sector with its reduced measure: the end xi -> -infinity is of
+   limit-circle type (all solutions square-integrable there), the side xi>0 has no normalisable solution,
+   and normalisable solutions of (box - E) = 0 exist on xi<0 for a CONTINUUM of real E (E > -1/2 at lam=1/2),
+   E=0 included. So no discreteness; rather non-uniqueness. Integral: int_0^inf J_nu(z)^2 dz/z = 1/(2 nu).
+P9 [expect, NOT sure it can be proved here] The full fixed-k operator on the 10-dim fibre is not essentially
+   self-adjoint (horizon-type end at finite affine distance). Provable at lam=1/5 by the embedding of P5; at
+   lam=1/2 probably only inferred.
+P10 [literature, expectation] rank condition fails for SL(4,R)/SO(1,3) (3 vs 1) -> no discrete series; for a
+   single invariant operator (Casimir) this gives purely continuous spectrum on L^2(F) via the Plancherel
+   theorem; nothing in the literature for non-unitary finite-dimensional tau of non-compact H; G having no
+   discrete series does NOT by itself forbid discrete series of G/H (counter-example expected: SL(4,R)/Sp(2,R)).
+P11 [expect] GL(4,Z) does not act properly on the Lorentzian fibre (Moore ergodicity), so "fibre modulo GL(4,Z)"
+   is not a space; the lattice alternative exists only for a positive-definite fibre or for much smaller groups.
+P12 Could be wrong about: signs/conventions (which side of the cone is the limit-circle side), P9.

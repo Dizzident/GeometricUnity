@@ -1,0 +1,51 @@
+phase676 expectations, written 2026-12-14 BEFORE any line of the C# program existed and before any computation
+of this study was run. They are NOT blind: they were written after reading the exploration's notes, expectations,
+scripts and script outputs (x677), and after a hand derivation done while reading. Pure mathematics on
+Y = Aff(n)/O(1,n-1); no measured value; nothing here is a statement about nature.
+
+Conventions fixed here: gamma = g^-1 = n d n^T (n upper unipotent), t_i = log|d_i|, s_i = sign d_i, k = e_n^*,
+xi = gamma(k,k) = d_n, metric L[tr(gamma^-1 d gamma)^2 - lam (tr gamma^-1 d gamma)^2] + h gamma^-1(db,db), L = 1,
+mu' = lam/(1 - n lam), a = (1 - (n-1) lam)/(1 - n lam), q = k^2/h, eps = sign(xi/h).
+
+PART 1 (re-derivation)
+E1 [expect: exact, direct check on the full fourteen-dimensional space, which the exploration did only for the
+   five-dimensional model] on functions chi(n,b) phi(t), chi a character of the unipotent group (exponents kappa_i on
+   n_{i,i+1}, k on b_n): box = G^{ab} d_a d_b + rho.G.d - (1/2) sum kappa_i^2 d_i/d_{i+1} - (k^2/h) d_n,
+   G^{ab} = delta + mu' 1 1^T, rho_i = i - 1 - n/2 (n = 4: (-2,-1,0,1)); the imaginary part vanishes identically.
+E2 [expect: exact] Gram matrix of the exponents tridiagonal (2,..,2,a), off-diagonal -1, determinant 1/(1 - n lam);
+   constant after the half-density shift c0 = rho G rho/4 = (3 - 10 lam)/(2(1 - 4 lam)) for n = 4 (1 at 1/2, 5/2 at
+   1/5), (1 - lam)/(4(1 - 2 lam)) = a/4 for n = 2; kinetic form (3,1) at lam = 1/2, n = 4.
+E3 [expect: exact] my chain symbol restricted to exponents of (xi, det g) equals phase675's symbol identically
+   (hand computation done: it does, with mu = -mu'); half-density shift (2,1); reduced measure xi^2 |det g|.
+E4 [expect: exact] reduced sector, n = 4: (z d_z)^2 G = (nu^2 + eps z^2) G, nu^2 = 4E/a + 4 + (4b/a) tau_u^2,
+   b = 3/(1 - 3 lam); at lam = 1/2: nu^2 = 8E + 4 - 48 tau_u^2 (= 8E + 4 - 12 tau'^2 with tau' = 2 tau_u).
+   I expect a THIRD regime the exploration did not state: for 1/4 < lam < 1/3 (a < 0) the limit-circle side is
+   xi > 0 and normalisable reduced solutions exist for E < -a. Not a disagreement, an addition.
+E5 [expect: exact] int_0^inf J_mu J_nu dz/z = 2 sin(pi (mu - nu)/2) / (pi (mu^2 - nu^2)); diagonal value 1/(2 nu).
+   For half-integer orders everything is elementary: I expect to enclose pi/2, pi/6, pi/10 for (1/2,1/2), (3/2,3/2),
+   (5/2,5/2), exactly 1/2 for (1/2,3/2) and 0 for (1/2,5/2), to about 1e-3.
+E6 [expect: a correction of wording] at general lam: box_lam = box_{1/5} - c (Z^2 - 2 Z), c = (1 - 5 lam)/(1 - 4 lam),
+   Z = sum d_i d/dd_i (fibre dilation); the exploration wrote "- c Z^2". In the half-density picture it is
+   -c (Z^2 - 1). The first-order term is not zero. (If the machine disagrees with me, I am wrong, not it.)
+
+PART 2 (new)
+E7 [expect] two-dimensional model, sector kappa = 0, unitary exponent i tau in u = (1 - lam) t1 - lam t2:
+   T = -a l - a/4 - (1 - lam) tau^2, l = -d_x^2 + (eps q/a) e^x on L^2(R, dx). End x -> -inf: limit-point always.
+   End x -> +inf: limit-circle iff eps a < 0, limit-point otherwise. Deficiency indices (1,1) iff eps a < 0, else (0,0).
+   Regimes: lam < 1/2 (a > 0; contains the Einstein point 1/3), 1/2 < lam < 1 (a < 0), lam > 1 (a > 0).
+   The literal value 1/2 is degenerate for n = 2 and the involutive value 2/n = 1 makes the momentum exponent null:
+   I expect NO clean analogue of the author's value; the regime lam > 1 shares its two properties.
+E8 [expect; this CONTRADICTS the form suggested in the task statement] the self-adjoint extensions form a U(1)
+   family (phase theta of z^(-1/2) cos(z - theta) at the far end, z = 2 sqrt(q/|a|) e^(x/2)); the discrete levels
+   are Bessel orders in an ARITHMETIC progression nu_m = nu_0 + 2m, nu_0 in (0,2] free, NOT a geometric sequence:
+   E_m = (a/4)((nu_0 + 2m)^2 - 1) - (1 - lam) tau^2. Fixed: the step 2, i.e. the second difference 2a of the levels.
+   Free: nu_0. Each extension also keeps a continuum. Integrated over tau the discreteness disappears again.
+E9 [expect] four-dimensional base: exactly separable sectors are {k only}, {kappa_1, k}, {kappa_2, k} (orthogonal
+   exponents); a = 1/2 at lam = 1/2 and a = 2 at lam = 1/5, both positive, so in both cases: xi < 0 limit-circle at
+   the far end, xi > 0 limit-point. Chamber walls with eps_i = -1 are limit-circle ends of the chamber problem but
+   are interior loci of the fibre.
+E10 [expect] status of the exploration's Statement A: supported in the reduced sectors, NOT proved for the operator
+   on L^2(Y) by them (the sectors are a null set of the decomposition); the full statement keeps resting on a
+   literature result. Not refuted.
+E11 Could be wrong about: the sign of the first-order term in E6; which chamber carries which eps (E9); whether
+   enclosures at width 1e-3 are reachable in the time budget; E8's nu_0 range convention.

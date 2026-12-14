@@ -86,7 +86,14 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
-NEXT FREE PHASE NUMBER: 676. Phase675 done 2026-12-14: the last mass-type
+NEXT FREE PHASE NUMBER: 677. Phase676 done 2026-12-14: the most natural
+normalisability condition along the fibre (square-integrability) does not
+define a self-adjoint problem in the reduced sectors and admits a continuum;
+an added boundary condition brings a free phase that moves every level; no
+level is a value of squared base momentum. The boundary-condition route is
+closed as a source of rigid numbers without added structure. Alternatives
+assessed and recorded in the journal entry "Normalisability: Phase676".
+Phase675 done 2026-12-14: the last mass-type
 numbers in the exact reductions, the turning values of the fibre variable,
 are NOT invariant (they are curves in the second exponent and are moved or
 removed by equivalence transformations). No threshold for a section observer

@@ -591,6 +591,8 @@ dotnet run --no-build -c Release --project studies/phase673_fermion_chiral_link_
 dotnet run --no-build -c Release --project studies/phase674_fermion_operator_exact_reduction_audit_001/Phase674FermionOperatorExactReductionAudit.csproj
 # Phase675 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase675_turning_value_invariance_audit_001/Phase675TurningValueInvarianceAudit.csproj
+# Phase676 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase676_fibre_normalisability_audit_001/Phase676FibreNormalisabilityAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj
