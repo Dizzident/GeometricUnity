@@ -30922,3 +30922,18 @@ study, with controls, and no second derivation.
 With this, each operator of the family that the author's requirements allow
 has been examined on the literal background in the homogeneous sector, the
 frozen approximation and the base-momentum sector. No prediction.
+
+### Independent verification of Phase680 (2026-12-14)
+
+Phase680 had no second derivation and its conclusion had been summarised by
+the main session as "no healthy sector". A separate re-derivation confirms
+every number and narrows what they mean. The inertias are those of the
+pairing alone at the values of the constant used, by a simple
+spectral-radius argument, so they say nothing about the critical points;
+the joint-criteria argument of the study is sound and gives the correct,
+weaker statement recorded in the addendum. The sign observation the study
+could not explain is resolved: the proportions r and minus r are equivalent
+by an explicit map, and the family depends only on one minus the square of
+the proportion. Floating-point exponents, a cross-check only, are real on
+one side of the dividing case and imaginary with both flux signs on the
+other.

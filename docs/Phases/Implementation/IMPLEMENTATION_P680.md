@@ -65,3 +65,45 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Independent verification addendum (2026-12-14)
+
+A separate agent re-derived the study with its own code from the written
+definitions, without reading this study's source (scripts under
+`independent_verification/`; it reused the geometry and reduction scripts
+recorded with earlier, separately re-derived studies and inherited one
+coefficient from them). All five headline claims reproduce exactly. Its
+findings take precedence over the reading above where they differ:
+
+- THE INERTIA TABLE CARRIES NO INFORMATION ABOUT THE CRITICAL POINTS. At
+  every point examined the inertia of the mass form equals that of the
+  pairing alone, and the "neutral versus non-neutral index" is a property of
+  the pairing and the leading symbol. This is forced: the constant at those
+  points exceeds the spectral radius of the remaining part, so no eigenvalue
+  can cross zero on the path from the pure pairing. The equality with the
+  zero-displacement control is therefore automatic.
+- CORRECTED VERDICT. An indefinite mass form alone decides nothing; the
+  study's joint argument (a definite reduced form is necessary for three of
+  the criteria together) is sound and was re-derived. The correct statement
+  is: no sector satisfies those three criteria jointly at the unitary point;
+  at the perturbative points this follows from the pairing and the leading
+  symbol alone, for any background while the constant exceeds the stated
+  spectral radius; it is not a property of the critical points.
+- EXPONENTS (floating point, a labelled cross-check; this study did not
+  compute them): for the proportions 0 and 1/2 no exponent is oscillatory,
+  all are real; for the proportion 2 all are imaginary with both flux signs.
+  Semisimplicity undecided.
+- THE UNEXPLAINED SIGN OBSERVATION IS EXPLAINED AND HARMLESS. The members
+  with proportions r and minus r are exactly equivalent through an explicit
+  rescaling of the two odd charge components that preserves the pairing; the
+  critical points and their action densities correspond. The family depends
+  on the proportion only through one minus its square. The erroneous run
+  used the wrong member at an unrelated background, which is not an
+  equivalent operator; its inertias coincided only because inertias are
+  pairing-only at those points.
+- The gradient was cross-checked: an independent solve reproduces Phase679's
+  certified action density to twelve digits.
+
+Not checked by the verifier: the non-perturbative point and one of the two
+perturbative points; all basis directions of the stable subspace; an interval
+bridge from its rational centre to the true critical point; exact exponents.

@@ -80,3 +80,12 @@ Generator run line (before the closed Phase627 gate), parallel traversal item,
 scanner exclusions (phases 207/278/279/281/295/296), Phase101 package block,
 Phase202 checklist row, and integrity-verifier asserts that pin the terminal and
 the check counts. `promotedPhysicalMassClaimCount = 0`.
+
+## Addendum (2026-12-14, from the verification of Phase680)
+
+The members of the family with proportions r and minus r are exactly
+equivalent (an explicit pairing-preserving rescaling of the odd charge
+components maps one to the other, critical points included). The family
+depends on the proportion only through one minus its square, which is
+consistent with the inference recorded above that the sign of that quantity
+sets the side of the cone.
