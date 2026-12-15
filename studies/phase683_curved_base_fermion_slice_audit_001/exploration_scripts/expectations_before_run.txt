@@ -1,0 +1,28 @@
+x684 - expectations written BEFORE any computation (only reading of phase673/674/676/678/657 STUDY files and
+the reviewer's section A1 has been done; one mental check of mu_j = sum t - 2 t_j with phase678's values).
+
+E1 (Q1) Reviewer's leg values will be confirmed: mu_H = 99/2 - 66u, mu_tr = 99/2 - 60u, mu_9 = 105/2 - 60u,
+   zeros u = 3/4, 33/40, 7/8 (units n_E/(kappa L), lam = 1/2).  [90%]
+   New expectation: the zeros need K*L > 0 with K defined against the base metric of signature (+,-,-,-).
+   In phase678's chart 2 the ambient form is eta + (1/K) dw^2, so K > 0 with (+,-,-,-) is the constant
+   curvature Lorentzian base whose isometry algebra is so(2,3), NOT the one with so(1,4) (spatial spheres).
+   So in total signature (7,7) the sign change exists over the so(2,3)-type base and over NO so(1,4)-type base. [75%]
+   Chirally projected member: its frozen factor is W(P) = sum_j (sum_{a!=j} tau_a^2) eta_j P_j^2, sums of
+   squares, so NO sign change and no zero for any u (G_H - G_tr = 3u != 0).  [85%]
+E2 (Q2) The slice problem is NOT a consistent truncation (flat-base modes depend on the shape through p = kA,
+   so normal derivatives are of the same order as the kept base term).  [85%]
+   Truncated system: tau -> +inf (rho -> inf) regular singular in z = e^{-tau/2} with the flat-base constant
+   coefficient exponents; tau -> -inf irregular of rank 2 in z when the link is on.  [80%]
+   The harmonic label is not absorbed by a shift of tau once the link is on.  [80%]
+   Clifford sign matters: with gamma_I^2 = -1 the scale direction is oscillatory at the irregular end
+   (no localisation, continuum-like); with gamma_I^2 = +1 there is real exponential dichotomy and a
+   wall-type solution near the zero exists in the leg-reduced model only if the base operator has a
+   near-zero eigenvalue, which the sphere does not supply.  [65%]
+   No parameter-free discrete dimensionless number emerges.  [80%]  A quantisation condition on the constant
+   kappa (not parameter free) might appear in the truncated model.  [30%]
+E3 (Q3) The transverse quadratic form at the zero locus is indefinite in (7,7) (6+3 split), so no
+   normalisable transverse profile; pattern of phase657 (non-Fredholm).  [70%]
+E4 (Q4) As rho -> infinity the link tends to the flat value (99/2, 99/2, 105/2), not to zero.  [97%]
+E5 (Q5) In (9,5) the limit-circle side swaps to the other sign of xi; leg values keep their form with
+   u -> KL/s of the other sign, so the zeros move to the so(1,4)-type base.  Q2's conclusion (nothing
+   discrete and parameter free) unchanged.  [75%]

@@ -1,0 +1,69 @@
+phase683 - predictions written BEFORE the first build or run of the recorded program (2026-12-15)
+
+What had been read when this was written
+  - the brief for this port, including the exploration's final report (label x684);
+  - every script of the exploration (lib.py, t1_geom.py, t2_ferm.py, q1_legs.py, slice.py, a1 .. a10, q3_offslice.py),
+    its expectations file and all of its output logs (out_*.txt); its pickles and its .npy file were NOT opened;
+  - STUDY.md of phase678 (section 0 and the sources), of phase673 (sections 2, 3 and E), the head of phase676's,
+    the close-out review section A1;
+  - the csproj files of phases 678 and 682.
+  So this file is NOT blind: the exploration's numbers were known.  What is new in the port is listed first.
+State of the code: Num.cs, Geo.cs, Ferm.cs, Reduce.cs, Shell.cs, Ode.cs, OffSlice.cs written, Program.cs not yet
+written, nothing compiled, nothing run.
+
+Things worked out by hand while designing the port (before any run), which may differ from the exploration
+  P-a  The count of decaying solutions at the regular end changes where the product of the two paired exponents
+       changes sign, i.e. at eps^2 = 3/10395 = 1/3465 (eps = 0.016988...), NOT at eps_c = sqrt(3)/102 = 0.016981...
+       where the pair merely turns from complex to real.  Between the two values both real exponents still have the
+       decaying sign.  The exploration's report puts the change of regime at eps_c.  I expect the program to confirm
+       1/3465 (95 %).  The window is 0.04 % wide and lies above 8/603 either way.
+  P-b  -N1(eps)^T = N1(-eps) exactly, so the adjoint of a block is the mirror block and at each eps_k ALL FOUR
+       blocks carry a both-ends-normalisable solution (the exploration's 12-dimensional float cross-check shows two
+       small singular values, not four; I expect four solutions to be the exact statement; 80 %).
+  P-c  The "curvature" obtained from the slice-frozen bracket formula is not the Riemann tensor (the exploration's
+       own log shows the first Bianchi identity failing by order one at K != 0); only its Ricci contraction is
+       compared with phase678.  I expect: Bianchi holds exactly at K = 0 and fails at K != 0 (90 %).
+  P-d  The square root of three is a normalisation, not a field element: over the round base everything can be
+       done over the Gaussian rationals; the invariants of a block are the products -3 (connection) and -4 (base term).
+
+Expectation per group of checks
+  1  leg values mu_H = 99/2 - 66u, mu_tr = 99/2 - 60u, mu_9 = 105/2 - 60u, zeros 3/4, 33/40, 7/8: PASS (97 %).
+     Frozen shells at three-valued legs, per block of 30 and per sign of the root: multiplicity 2 at mu_H, 8 at
+     mu_9, 0 at mu_tr for generic u (u = 1/2); at u = 0 (two-valued): 3 and 8; at u = 3/4 the root 0 has
+     multiplicity 6 per block (384 in all, from the exploration's float count); at u = 7/8 the root 0 has 16 per
+     block and mu_H keeps 2.  Confidence that all four samples come out as listed: 75 % (the count 6 at u = 3/4 is
+     the least certain; the block splitting into 64 x 30 itself: 90 %).
+  2  sign table: bookkeeping, PASS.  (7,7): so(2,3)-type base only; (9,5): so(1,4)-type base only; (13,1): sphere.
+  3  projected member: w_H = 6192u^2 - 9000u + 3789, w_tr = 5760u^2 - 8496u + 3789, w_9 = 5760u^2 - 8784u + 4005,
+     all three discriminants negative: PASS (97 %).
+  4  Levi-Civita map on the slice = flat-base map; Ricci (1/4 + 3u, -5/4, 1/4) in (7,7), (9,5), (13,1) and with
+     the opposite sign of L: PASS (95 %).  Also at fibre parameter 1/3 and 1 (W/4 + 3u, -5/4, W/4): 85 %.
+  5  dimension 12 for the lowest harmonic (6 + 6 highest-weight vectors), 48 for the next (12 + 18 + 18): PASS
+     (85 %; risks: the modular search or the rational reconstruction of the vectors fails for a technical reason,
+     e.g. entries too large for one 31-bit prime).  Blocks: four 3x3 blocks, two of each mirror type, with exact
+     relations (C+1) e2~ = -3 e1, B e3~ = -4 e2~, diagonal 99, -105, 105 and 132, -120, 120 (times i for the recorded
+     Clifford sign): 80 %.  The sign pattern of the diagonal entries along the cyclic basis is my reading of the
+     exploration's printed blocks and could be off by an ordering.
+  6  recorded Clifford sign: the form diag(1, 3, 12) on each block is invariant, so the flow is unitary: PASS (85 %).
+     Next harmonic: (C + 1) has a pair of REAL non-zero eigenvalues +-1.159...; my guess for the exact value is
+     +-sqrt((2 sqrt(157) - 17)/6), a root of 12 x^4 + 68 x^2 - 113 (from the two floats 1.159 and 2.6476 of the
+     exploration; 60 % that this guess is exactly right, 90 % that a real non-zero eigenvalue exists).
+  7  other Clifford sign: exponents 105 eps and -3 eps +- sqrt((102 eps)^2 - 3): PASS (97 %).  eps_c > 8/603: PASS.
+     eps_k: the exploration's six values 0.014839828066, 0.007970759906, 0.005454883935, 0.004126059011,
+     0.003312888920, 0.002766035724 reproduced to all printed digits (90 %); certified enclosures of width 2e-34
+     obtained for all six (65 %; the method - an entire Frobenius series of the adjoint solution summed in interval
+     arithmetic, plus a cone lemma at the irregular end - is new and untested); exactly six sign changes of the
+     matching function for 1/eps between 58.87 and 400 (85 %).
+     Weight in 0.5 < u < 1.2 (float): about 0.05, 0.03, 0.02, 0.016, 0.014, 0.012.
+  8  projected member: reduced link matrices square to zero, exponents 0 (x4) and +-i sqrt 3 (x4 each) for every
+     value of the constant, both Clifford signs: PASS (85 %).
+  9  off-slice expansions: PASS (95 %; the same closed forms, re-expanded with my own truncated series).
+     Signature of tr h^2: (6,3) over a Lorentzian base, (9,0) over the sphere.
+ 10  negative controls: wrong sign of the base-curvature bracket gives mu_H = 99/2 + 66u etc. (zeros at negative u);
+     merging the trace leg with the horizontal legs gives mu = 99/2 - 63u on five legs and 105/2 - 57u on nine, and
+     shell multiplicity 3 instead of 2: both controls FAIL to reproduce the tables, as they should (95 %).
+
+What I expect NOT to be able to do: certify uniqueness of the zero inside each bracket; treat the next harmonic's
+base term (so "two blocks of 24, balanced counts" stays a float statement of the exploration); anything off the slice
+beyond the diagonal shape directions.
+Run time guess: 2 to 5 minutes on four cores; memory below 3 GiB.

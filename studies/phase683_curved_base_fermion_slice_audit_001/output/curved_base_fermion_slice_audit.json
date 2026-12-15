@@ -1,0 +1,327 @@
+{
+  "phaseId": "phase683-curved-base-fermion-slice-audit",
+  "terminalStatus": "curved-base-fermion-slice-audit-all-checks-passed",
+  "checksPassed": 32,
+  "checksTotal": 32,
+  "promotedPhysicalMassClaimCount": 0,
+  "verdict": "Slice-truncated model of OUR reading of the fermionic operator (eq. 9.18 read literally, plain link at leading order) on the conformal slice of the total space over a constant-curvature base. (1) Over a constant-curvature base the frozen link changes sign along the scale direction only when K L \u003E 0 (zeros at u = K L/s = 3/4, 33/40, 7/8). (2) With the RECORDED Clifford sign nothing is normalisable in the lowest harmonic: the flow along the scale direction is unitary. (3) With the other Clifford sign a discrete set of values of the CONSTANT n_E/(kappa sqrt L) - not of a base label, and not a quantity of mass type - admits a solution normalisable at both ends; these solutions are not concentrated at the sign change. (4) The slice truncation is NOT a consistent truncation of the full operator: it drops the derivatives along the nine shape directions, which are of the same order as the terms kept. (5) Over a Lorentzian base the transverse quadratic form is indefinite, so no normalisable transverse profile is expected [inferred]. (6) As the curvature radius grows the link tends to its flat value, so the two halves do not decouple in the low-curvature regime. (7) For the chirally projected member nothing vanishes. No number here is a property of the full theory; nothing is compared with any measurement; no physical claim is made. promotedPhysicalMassClaimCount = 0.",
+  "scope": "our analysis of one reading and one truncation; pure mathematics of the stated setting; reads no input file",
+  "checks": [
+    {
+      "id": "A1-frame-signatures",
+      "passed": true,
+      "detail": "[exact] (7,7): frame signature (7,7); (9,5): frame signature (9,5); (13,1): frame signature (13,1); (5,9): frame signature (5,9) for base signs (\u002B,-,-,-), (-,\u002B,\u002B,\u002B), (\u002B,\u002B,\u002B,\u002B) with L \u003E 0 and (\u002B,-,-,-) with L \u003C 0"
+    },
+    {
+      "id": "A2-levi-civita-on-slice-equals-flat-base-map",
+      "passed": true,
+      "detail": "[exact \u002B argument in STUDY.md 3.1] at a slice point the bracket of two horizontal frame legs has no frame component (it is a rotation preserving the fibre point), so the Koszul formula returns the flat-base map; metric compatibility and vanishing torsion hold identically in all four signature classes"
+    },
+    {
+      "id": "A3-ricci-on-slice-reproduced",
+      "passed": true,
+      "detail": "[exact] Ric/g on (4 horizontal, 9 traceless, trace) = (sgn(L)/4 \u002B 3 K/s, -5 sgn(L)/4, sgn(L)/4), mixed entries zero, as phase678 item 2: (7,7): K/s=0: (1/4, -5/4, 1/4), K/s=1: (13/4, -5/4, 1/4), K/s=-4/5: (-43/20, -5/4, 1/4), K/s=37/100: (34/25, -5/4, 1/4) | (9,5): K/s=0: (1/4, -5/4, 1/4), K/s=1: (13/4, -5/4, 1/4), K/s=-4/5: (-43/20, -5/4, 1/4), K/s=37/100: (34/25, -5/4, 1/4) | (13,1): K/s=0: (1/4, -5/4, 1/4), K/s=1: (13/4, -5/4, 1/4), K/s=-4/5: (-43/20, -5/4, 1/4), K/s=37/100: (34/25, -5/4, 1/4) | (5,9): K/s=0: (-1/4, 5/4, -1/4), K/s=1: (11/4, 5/4, -1/4), K/s=-4/5: (-53/20, 5/4, -1/4), K/s=37/100: (43/50, 5/4, -1/4) | fibre parameter 1/3: W/4 = 3/4; fibre parameter 1: W/4 = 1/12 (reproduced too)"
+    },
+    {
+      "id": "A4-frozen-bracket-formula-is-not-the-riemann-tensor",
+      "passed": true,
+      "detail": "[exact] the operators [Lam_a, Lam_b] - Lam_[a,b] - (isotropy bracket) satisfy the first Bianchi identity at K = 0 and VIOLATE it at every K != 0 tested, in all four classes: off the slice the brackets are not constant, so only the Ricci contraction (A3) and the connection map (A2) are used below, never this object as a curvature tensor"
+    },
+    {
+      "id": "A5-round-base-orthonormal-rational-frame",
+      "passed": true,
+      "detail": "[exact] round base: a rational orthonormal frame exists (signs 13 x \u002B, trace leg -); same Ricci eigenvalues; trace leg = (1/4) identity, divergence of the trace leg = -1, so with e_I = -(1/2) d/dtau the scalar operator along the scale direction is -(1/4)(d_tau^2 \u002B 2 d_tau), the form proved in phase678 item 5 (this fixes the orientation of tau = log s)"
+    },
+    {
+      "id": "B1-link-leg-values-and-zeros",
+      "passed": true,
+      "detail": "[exact; mu_j = sum t - 2 t_j inherited from phase673 E1, t = Einstein eigenvalue] mu_H = (-66) x \u002B 99/2, mu_tr = (-60) x \u002B 99/2, mu_9 = (-60) x \u002B 105/2 in units n_E/(kappa L), x = u = K L/s; zeros u = 3/4, 33/40, 7/8; identical in (7,7), (9,5), (13,1) as functions of u"
+    },
+    {
+      "id": "B2-flat-limit-of-the-link",
+      "passed": true,
+      "detail": "[exact] u -\u003E 0 (curvature radius -\u003E infinity at fixed fibre point): mu -\u003E (99/2, 99/2, 105/2), ratio 33:35, never zero: the link tends to its flat-base value, not to zero"
+    },
+    {
+      "id": "B3-link-leg-values-other-fibre-parameters",
+      "passed": true,
+      "detail": "[exact, sampled at fibre parameter 1/3 and 1] mu_H = -3(88 lam u - 75 lam - 22 u \u002B 21)/(4 lam - 1), mu_tr = -3(80 lam u - 75 lam - 20 u \u002B 21)/(4 lam - 1), mu_9 = -5(48 lam u - 47 lam - 12 u \u002B 13)/(4 lam - 1)"
+    },
+    {
+      "id": "B4-sign-table",
+      "passed": true,
+      "detail": "[exact bookkeeping; hyperquadric fact inherited] zeros of mu exist iff K L \u003E 0 (all three zeros are at positive u): (7,7) K\u003E0: so(2,3)-type base, zeros exist; (7,7) K\u003C0: so(1,4)-type base, zeros absent; (9,5) K\u003E0: so(1,4)-type base, zeros exist; (9,5) K\u003C0: so(2,3)-type base, zeros absent; (13,1) K\u003E0: so(5)-type base, zeros exist; (13,1) K\u003C0: so(1,4)-type base, zeros absent; (5,9) K\u003E0: so(2,3)-type base, zeros absent; (5,9) K\u003C0: so(1,4)-type base, zeros exist. In (7,7) only the so(2,3)-type base, in (9,5) only the so(1,4)-type base (the constant positive curvature Lorentzian base with spatial spheres), in (13,1) the sphere"
+    },
+    {
+      "id": "B5-projected-member-quadratics-never-vanish",
+      "passed": true,
+      "detail": "[exact; form of the moved factor inherited from phase673 D5] w_H = (6192) x^2 \u002B (-9000) x \u002B 3789 (discriminant -12845952, minimum 22302/43), w_tr = (5760) x^2 \u002B (-8496) x \u002B 3789 (discriminant -15116544, minimum 6561/10), w_9 = (5760) x^2 \u002B (-8784) x \u002B 4005 (discriminant -15116544, minimum 6561/10): positive for every real u"
+    },
+    {
+      "id": "C1-harmonic-setup-conventions",
+      "passed": true,
+      "detail": "[exact] spinor 4 of so(5) is a representation with the structure constants of the vector 5; [ehat_i, ehat_j] acts on the tangent legs with the curvature \u002B1 convention; restricted to H = so(4) it is the sum of two doublets; no failure"
+    },
+    {
+      "id": "C2-clifford-and-spin-covariance",
+      "passed": true,
+      "detail": "[exact] gamma_a gamma_b \u002B gamma_b gamma_a = 2 cs eta_ab for cs = \u002B1 (recorded sign of phases 673/674) and cs = -1; normalised volume element squares to 1; [S(z), gamma_e] = z^c_e gamma_c for the connection maps of legs 0, 5, 10 and one isotropy generator"
+    },
+    {
+      "id": "C3-frozen-shells-at-three-valued-legs",
+      "passed": true,
+      "detail": "[exact at eight rational u; 64 blocks of 30, block determinants as polynomials of degree 30 in p; round-base signature, cs = \u002B1; units n_E/(4 kappa)] roots of det(p S_0 \u002B M) at p = \u002B-(198 - 264u) (multiplicity 2 per block and sign, 256 in all as a value of P.P) and \u002B-(210 - 240u) (8 per block and sign, 1024 in all); the trace value 198 - 240u is not a root at the generic samples u = 3/10, 1/2, 3/4, 1, 2; it IS a simple root per block at u = 7/8, where mu_9 = 0 (found in the first run, not in the exploration\u0027s printed list); at u = 3/4 the root 0 has multiplicity 6 per block (384), at u = 7/8 multiplicity 16 (1024). u=0: per block and sign of root mult(mu_H)=3..3, mult(mu_tr)=3..3, mult(mu_9)=8..8; totals at P.P = mu_H^2: 384, at mu_9^2: 1024; even in p: True | u=3/10: per block and sign of root mult(mu_H)=2..2, mult(mu_tr)=0..0, mult(mu_9)=8..8; totals at P.P = mu_H^2: 256, at mu_9^2: 1024; even in p: True | u=1/2: per block and sign of root mult(mu_H)=2..2, mult(mu_tr)=0..0, mult(mu_9)=8..8; totals at P.P = mu_H^2: 256, at mu_9^2: 1024; even in p: True | u=3/4: per block and sign of root mult(mu_H)=6..6, mult(mu_tr)=0..0, mult(mu_9)=8..8; totals at P.P = mu_H^2: 384, at mu_9^2: 1024; even in p: True | u=33/40: per block and sign of root mult(mu_H)=2..2, mult(mu_tr)=0..0, mult(mu_9)=8..8; totals at P.P = mu_H^2: 256, at mu_9^2: 1024; even in p: True | u=7/8: per block and sign of root mult(mu_H)=2..2, mult(mu_tr)=1..1, mult(mu_9)=16..16; totals at P.P = mu_H^2: 256, at mu_9^2: 1024; even in p: True | u=1: per block and sign of root mult(mu_H)=2..2, mult(mu_tr)=0..0, mult(mu_9)=8..8; totals at P.P = mu_H^2: 256, at mu_9^2: 1024; even in p: True | u=2: per block and sign of root mult(mu_H)=2..2, mult(mu_tr)=0..0, mult(mu_9)=8..8; totals at P.P = mu_H^2: 256, at mu_9^2: 1024; even in p: True"
+    },
+    {
+      "id": "C4-lowest-harmonic-dimension-12",
+      "passed": true,
+      "detail": "[exact, two-sided] dim Hom_H(4, V) = 6 \u002B 6 = 12 for both Clifford signs: the joint nullity of the four highest-weight conditions modulo the prime bounds the dimension from above, six independent vectors verified in exact integer arithmetic bound it from below. cs=1 L: nullity mod p 6, exact verified vectors 6, largest entry 4; cs=1 R: nullity mod p 6, exact verified vectors 6, largest entry 4; cs=-1 L: nullity mod p 6, exact verified vectors 6, largest entry 4; cs=-1 R: nullity mod p 6, exact verified vectors 6, largest entry 4"
+    },
+    {
+      "id": "C5-next-harmonic-dimension-48",
+      "passed": true,
+      "detail": "[exact, two-sided; cs = \u002B1] the 16 = kernel of the gamma-trace in 4 (x) 5 restricts to H as (2/2,1/2) \u002B (1/2,2/2) \u002B (1/2,0/2) \u002B (0/2,1/2) (from the weights; the gamma-trace is equivariant and onto); highest-weight spaces of the two new types have dimension 18 and 18 (nullity mod p 18, 18); dim Hom_H(16, V) = 12 \u002B 18 \u002B 18 = 48"
+    },
+    {
+      "id": "C6-intertwiners-and-closure",
+      "passed": true,
+      "detail": "[exact] twelve maps A_k: 4 -\u003E V with rho(h) A = A pi(h) for the six generators of H (both Clifford signs); the symbol S_I of the trace leg, the connection term C (all 14 legs), the plain link at u-independent and u-linear order (both invariant bilinear forms), the projected link and the base term B = sum_i S_i A ehat_i all map the span of the A_k into itself, with exact 12 x 12 matrices; S_I is invertible there; the connection terms of the nine traceless legs act as zero on this space (C restricted to the five slice legs gives the same matrix). Reduced system: A\u0027 = 2 S_I^-1 [C \u002B eps (M0 - u M1) - sqrt(u) B] A, Phi = e^tau A"
+    },
+    {
+      "id": "C7-four-3x3-blocks-other-clifford-sign",
+      "passed": true,
+      "detail": "[exact, derived] cs = -1: the 12-dimensional system is the direct sum of four invariant 3-dimensional subspaces, two of type sigma = \u002B1 and two of type sigma = -1 (sigma -\u003E -sigma is eps -\u003E -eps). In the cyclic basis (e1, (C\u002B1) e1, B (C\u002B1) e1) every entry is rational: (C\u002B1) = [[0,-3,0],[1,0,0],[0,0,0]], B = [[0,0,0],[0,0,-4],[0,1,0]], M0 = sigma diag(99,-105,105), M1 = sigma diag(132,-120,120); rescaling by diag(1, -1/sqrt3, -1/(2 sqrt3)) gives the real form N1 = (C\u002B1) \u002B eps (M0 - u M1) - sqrt(u) B = [[a1, r3, 0], [-r3, -a9, 2 sqrt u], [0, -2 sqrt u, a9]], a1 = sigma eps (99 - 132 u), a9 = sigma eps (105 - 120 u), r3 = sqrt 3. cs=-1, bilinear form \u002B: eigenspaces of 2 S^-1 M0 at \u002B-99: 2 \u002B 2, rank of the twelve block vectors 12: True | cs=-1, bilinear form -: eigenspaces of 2 S^-1 M0 at \u002B-99: 2 \u002B 2, rank of the twelve block vectors 12: True"
+    },
+    {
+      "id": "C8-four-3x3-blocks-recorded-clifford-sign",
+      "passed": true,
+      "detail": "[exact, derived] cs = \u002B1: same splitting with M0 = i sigma diag(99,-105,105), M1 = i sigma diag(132,-120,120) in the cyclic basis; after rescaling: generator = i H, H = [[a1, 0, r3], [0, a9, 2 sqrt u], [r3, 2 sqrt u, -a9]] real symmetric, a1 = sigma eps (99 - 132 u), a9 = sigma eps (105 - 120 u). cs=1, bilinear form \u002B: eigenspaces of 2 S^-1 M0 at \u002B-99 i: 2 \u002B 2, rank of the twelve block vectors 12: True | cs=1, bilinear form -: eigenspaces of 2 S^-1 M0 at \u002B-99 i: 2 \u002B 2, rank of the twelve block vectors 12: True"
+    },
+    {
+      "id": "C9-recorded-sign-lowest-harmonic-unitary-flow",
+      "passed": true,
+      "detail": "[exact \u002B two-line proof] cs = \u002B1: the Hermitian form diag(1, 3, 12) on each cyclic block (positive definite on the 12-dimensional space) satisfies G X \u002B X^dagger G = 0 for X = C\u002B1, M0, M1, B; hence d/dtau (Phi^dagger G Phi) = 0 for all real eps and u \u003E= 0, |A|^2 e^{2 tau} is bounded above and below, and NO solution is square-integrable at either end in the lowest harmonic. For cs = -1 the same form fails on M0 (real diagonal): no such statement. Characteristic polynomial of C\u002B1 on the 12-dimensional space: x^4 (x^2\u002B3)^4"
+    },
+    {
+      "id": "C10-recorded-sign-next-harmonic-not-unitary",
+      "passed": true,
+      "detail": "[exact] cs = \u002B1, next harmonic (the 16): on the highest-weight spaces of the two new H-types the operator C \u002B 1 (the generator at eps = 0, u -\u003E 0) has a REAL non-zero eigenvalue, so no definite invariant form exists and the argument of C9 fails there. T21: square-free part of the characteristic polynomial of C\u002B1 (degree 18): (1) x^7 \u002B (26/3) x^5 \u002B (91/12) x^3 \u002B (-113/4) x; sign change on (9/8, 19/16); divisible by 12 x^4 \u002B 68 x^2 - 113: True | T12: square-free part of the characteristic polynomial of C\u002B1 (degree 18): (1) x^7 \u002B (26/3) x^5 \u002B (91/12) x^3 \u002B (-113/4) x; sign change on (9/8, 19/16); divisible by 12 x^4 \u002B 68 x^2 - 113: True. [not done] the base term and the block structure of the 48-dimensional system (the exploration\u0027s float statements: two blocks of 24, balanced end counts for cs = -1)"
+    },
+    {
+      "id": "C11-projected-member-reduced-system",
+      "passed": true,
+      "detail": "[exact; the coefficients of the characteristic polynomial have degree at most 12 in eps, 13 values fix them] chirally projected member (displacement (1 \u002B Omega^) G_a gamma_a, form inherited from phase678 item 4): reduced link matrices are nilpotent of square zero with vanishing mutual products; exponents at the regular end 0 (x4), \u002B-i sqrt 3 (x4 each) relative to the line Re = -1, independent of the constant, both Clifford signs. cs=1: ranks 6, 6; squares and products zero: True; characteristic polynomial of C\u002B1\u002Beps M0c equal to x^4 (x^2\u002B3)^4 at 13 values of eps: True | cs=-1: ranks 6, 6; squares and products zero: True; characteristic polynomial of C\u002B1\u002Beps M0c equal to x^4 (x^2\u002B3)^4 at 13 values of eps: True"
+    },
+    {
+      "id": "D1-regular-end-exponents-and-thresholds",
+      "passed": true,
+      "detail": "[exact] cs = -1, block sigma = \u002B1, tau -\u003E \u002Binfinity (u -\u003E 0): exponents of Phi are 105 eps and the roots of x^2 \u002B 6 eps x \u002B 3 - 10395 eps^2, i.e. -3 eps \u002B- sqrt((102 eps)^2 - 3) (A ~ e^{-tau} Phi). eps_c = sqrt(3)/102 = 0.0169808903 (pair complex below, real above); (8/603)^2 = 64/363609 \u003C 3/10404 = eps_c^2, so eps_c lies outside the certified range of the plain link (kappa \u003E= 603/8, phase671). DISAGREEMENT with the exploration: the number of decaying solutions changes where the PRODUCT 3 - 10395 eps^2 changes sign, at eps_* = 1/sqrt(3465) = 0.0169882962, not at eps_c; for eps_c \u003C eps \u003C eps_* both real exponents are still negative. eps_c^2 \u003C eps_*^2 verified exactly"
+    },
+    {
+      "id": "D2-end-counts",
+      "passed": true,
+      "detail": "[exact signs of the leading rates; that the leading diagonal governs the irregular end is proved for the block sigma = \u002B1, eps \u003E 0 by the cone lemma (STUDY.md 4.3) and taken from standard asymptotic theory otherwise] (decaying at tau -\u003E -infinity, decaying at tau -\u003E \u002Binfinity) per block, K L \u003E 0: eps=1/100: sigma=\u002B (1,2), sigma=- (2,1); eps=169/10000: sigma=\u002B (1,2), sigma=- (2,1); eps=3397/200000: sigma=\u002B (1,2), sigma=- (2,1); eps=1/50: sigma=\u002B (1,1), sigma=- (2,2); eps=3/10: sigma=\u002B (1,1), sigma=- (2,2). For |eps| \u003C eps_* the counts are (1,2) and (2,1): a both-ends solution needs one condition, hence a discrete set. For |eps| \u003E eps_* the two blocks with counts (2,2) carry such a solution for every eps. K L \u003C 0 (formal continuation u -\u003E -|u|), eps = 1/200: (2,2) and (1,1): two blocks carry a both-ends solution although mu has no zero there"
+    },
+    {
+      "id": "D3-adjoint-of-a-block-is-the-mirror-block",
+      "passed": true,
+      "detail": "[exact] in the real form (C\u002B1) and B are antisymmetric and the link is diagonal, so -N1(eps)^T = N1(-eps): the adjoint system of a block of type sigma is the block of type -sigma. Consequently at a zero of the matching function ALL FOUR blocks carry one solution square-integrable at both ends (the adjoint solution with exponent 210 eps is that solution in the mirror block). The exploration\u0027s 12-dimensional float cross-check showed two small singular values, its script a5 states the mirror property; four is the exact count"
+    },
+    {
+      "id": "D4-scan-of-the-matching-function",
+      "passed": true,
+      "detail": "[certified signs at 343 grid points; nothing certified between grid points] sign of Delta(eps) for 1/eps = 58.87 \u002B k, k = 0..342 (from just below eps_* down to eps = 1/400.87): all signs certified: True; sign changes in 6 cells, at 1/eps in [66.87, 67.87], [124.87, 125.87], [182.87, 183.87], [241.87, 242.87], [300.87, 301.87], [360.87, 361.87]"
+    },
+    {
+      "id": "D5-discrete-set-certified-enclosures",
+      "passed": true,
+      "detail": "[certified sign change of the matching function at the two rational ends of each interval: entire Frobenius series of the adjoint solution summed in interval arithmetic with a rigorous tail, plus the cone lemma at the irregular end; existence of a zero inside follows by continuity; uniqueness inside an interval is NOT certified] values of eps = n_E/(kappa sqrt L) below eps_* at which each of the four blocks has a solution square-integrable at both ends: eps_1 in [0.014839828066260260060875649169904000, 0.014839828066260260060875649169904200] (1/eps = 67.386225; signs 1/-1; z1 = 11 and 13; kappa^2 = 0.0106 and 0.0076; terms 2173 and 2901; log10 of psi_2^2 / (kappa^2 (psi_1^2 \u002B psi_3^2)) at the two ends 4.5/4.5; log2 of |psi_2| over the width of its enclosure 989/989; exploration 0.014839828066); eps_2 in [0.007970759906031617634321793965084800, 0.007970759906031617634321793965085000] (1/eps = 125.458552; signs -1/1; z1 = 14 and 18; kappa^2 = 0.0226 and 0.0136; terms 1987 and 2963; log10 of psi_2^2 / (kappa^2 (psi_1^2 \u002B psi_3^2)) at the two ends 3.9/3.9; log2 of |psi_2| over the width of its enclosure 952/951; exploration 0.007970759906); eps_3 in [0.005454883934604153495754843435603700, 0.005454883934604153495754843435603900] (1/eps = 183.321957; signs 1/-1; z1 = 17 and 22; kappa^2 = 0.0326 and 0.0194; terms 2001 and 3011; log10 of psi_2^2 / (kappa^2 (psi_1^2 \u002B psi_3^2)) at the two ends 3.6/3.6; log2 of |psi_2| over the width of its enclosure 951/952; exploration 0.005454883935); eps_4 in [0.004126059011357006902732493922195000, 0.004126059011357006902732493922195200] (1/eps = 242.362021; signs -1/1; z1 = 20 and 25; kappa^2 = 0.0410 and 0.0262; terms 2065 and 2967; log10 of psi_2^2 / (kappa^2 (psi_1^2 \u002B psi_3^2)) at the two ends 3.4/3.4; log2 of |psi_2| over the width of its enclosure 962/961; exploration 0.004126059011); eps_5 in [0.003312888920440430385358447490047700, 0.003312888920440430385358447490047900] (1/eps = 301.851352; signs 1/-1; z1 = 22 and 28; kappa^2 = 0.0526 and 0.0324; terms 2031 and 2985; log10 of psi_2^2 / (kappa^2 (psi_1^2 \u002B psi_3^2)) at the two ends 3.1/3.1; log2 of |psi_2| over the width of its enclosure 949/950; exploration 0.003312888920); eps_6 in [0.002766035724116364226380139194786300, 0.002766035724116364226380139194786500] (1/eps = 361.528230; signs -1/1; z1 = 24 and 31; kappa^2 = 0.0633 and 0.0379; terms 2025 and 3035; log10 of psi_2^2 / (kappa^2 (psi_1^2 \u002B psi_3^2)) at the two ends 3.0/3.0; log2 of |psi_2| over the width of its enclosure 941/942; exploration 0.002766035724)"
+    },
+    {
+      "id": "D6-discrete-set-second-radius-and-exploration",
+      "passed": true,
+      "detail": "[exact comparison] eps_1 \u003E 8/603 (outside the range in which the plain link is certified, phase671), eps_2 .. eps_6 \u003C 8/603. [certified at a second, larger matching radius with higher working precision: same signs at the same interval ends; float comparison] the six centres agree with the exploration\u0027s float values to better than 1e-11; differences of 1/eps_k: 58.0723, 57.8634, 59.0401, 59.4893, 59.6769 (the exploration\u0027s estimate of the limit spacing, 60, is a hand argument and is not tested here)"
+    },
+    {
+      "id": "D7-solutions-not-concentrated-at-the-sign-change",
+      "passed": true,
+      "detail": "[FLOAT side note, fourth-order steps, one step size] fraction of the weight |A|^2 e^{2 tau} dtau of the both-ends solution lying in the window 0.5 \u003C u \u003C 1.2 around the zeros of mu (3/4, 33/40, 7/8): k=1: weight in 0.5\u003Cu\u003C1.2 = 0.0512 (exploration 0.0512), in the far tail u\u003Ce^-9 = 0.154, density peak at u = 0.02257; k=2: weight in 0.5\u003Cu\u003C1.2 = 0.0284 (exploration 0.0284), in the far tail u\u003Ce^-9 = 0.619, density peak at u = 4.731; k=3: weight in 0.5\u003Cu\u003C1.2 = 0.0199 (exploration 0.0199), in the far tail u\u003Ce^-9 = 0.726, density peak at u = 8.799; k=4: weight in 0.5\u003Cu\u003C1.2 = 0.0163 (exploration 0.0163), in the far tail u\u003Ce^-9 = 0.766, density peak at u = 14.64; k=5: weight in 0.5\u003Cu\u003C1.2 = 0.0138 (exploration 0.0138), in the far tail u\u003Ce^-9 = 0.795, density peak at u = 22.34; k=6: weight in 0.5\u003Cu\u003C1.2 = 0.0120 (exploration 0.0120), in the far tail u\u003Ce^-9 = 0.816, density peak at u = 31.91"
+    },
+    {
+      "id": "E1-off-slice-expansions",
+      "passed": true,
+      "detail": "[exact second-order series; closed-form Ricci tensor off the slice inherited from phase678 item 3; diagonal traceless shape deviations h, S2 = tr h^2] R = -10 \u002B 12u \u002B u(3/2 - 4u) S2; mu_tr = 99/2 - 60u \u002B 5u(4u - 3/2) S2; mu_diag = 105/2 - 60u \u002B 5u(4u - 3/2) S2; mu_(ij) = mu_diag - 2u^2 (h_i - h_j)^2; mu_H,i = 99/2 - 66u \u002B 6u h_i - 3u h_i^2 \u002B 2u^2 (4 h_i^2 \u002B S2) \u002B 5u(4u - 3/2) S2. coefficient of h_1 in mu_H,1: (6) x (first-order splitting of the four horizontal legs, 9/2 at u = 3/4); coefficient of tr h^2 in the trace and traceless-diagonal legs: (20) x^2 \u002B (-15/2) x; its values at u = 3/4, 33/40, 7/8: 45/8, 297/40, 35/4 (positive)"
+    },
+    {
+      "id": "E2-transverse-quadratic-form-signature",
+      "passed": true,
+      "detail": "[exact] tr h^2 on the nine traceless shape directions has signature (6,3) over a Lorentzian base in (7,7), (6,3) in (9,5), (9,0) over the sphere (equal to the sign pattern of the fibre metric there). With the positive coefficient 5u(4u - 3/2) the transverse quadratic form of the scalar-type legs is indefinite over a Lorentzian base. [proved only on the three diagonal directions; extension to all nine by invariance of the scalar curvature: argument in STUDY.md 5] [inferred] no normalisable transverse profile is expected there"
+    },
+    {
+      "id": "F1-control-wrong-sign-of-base-curvature-term-fails",
+      "passed": true,
+      "detail": "[exact] with the sign of the isotropy bracket of two horizontal legs reversed: mu_H = (66) x \u002B 99/2, mu_tr = (60) x \u002B 99/2, mu_9 = (60) x \u002B 105/2; the table of B1 is NOT reproduced and the zeros move to negative u (first zero -3/4)"
+    },
+    {
+      "id": "F2-control-trace-leg-merged-with-horizontal-legs-fails",
+      "passed": true,
+      "detail": "[exact] with the trace leg given the horizontal coefficient: mu = (-63) x \u002B 99/2 on five legs, (-57) x \u002B 105/2 on nine: the table of B1 is NOT reproduced; frozen shells at u = 1/2: the three-valued roots are absent and the horizontal root has multiplicity 3 per block instead of 2. merged control u=1/2: mult at three-valued roots 0, 0; at 198-252u: 3..3; at 210-228u: 8..8"
+    }
+  ],
+  "results": {
+    "discreteSet": [
+      {
+        "k": 1,
+        "lower": "0.014839828066260260060875649169904000",
+        "upper": "0.014839828066260260060875649169904200",
+        "centre": "0.0148398280662602600608756491699041",
+        "certifiedSignChange": true,
+        "secondRadiusAgrees": true,
+        "inverse": 67.3862254693903,
+        "explorationValue": 0.014839828066,
+        "evaluationPointsZ1": [
+          11,
+          13
+        ],
+        "precisionBits": [
+          1646,
+          2010
+        ],
+        "seriesTerms": [
+          2173,
+          2901
+        ]
+      },
+      {
+        "k": 2,
+        "lower": "0.007970759906031617634321793965084800",
+        "upper": "0.007970759906031617634321793965085000",
+        "centre": "0.0079707599060316176343217939650849",
+        "certifiedSignChange": true,
+        "secondRadiusAgrees": true,
+        "inverse": 125.4585524829674,
+        "explorationValue": 0.007970759906,
+        "evaluationPointsZ1": [
+          14,
+          18
+        ],
+        "precisionBits": [
+          1646,
+          2010
+        ],
+        "seriesTerms": [
+          1987,
+          2963
+        ]
+      },
+      {
+        "k": 3,
+        "lower": "0.005454883934604153495754843435603700",
+        "upper": "0.005454883934604153495754843435603900",
+        "centre": "0.0054548839346041534957548434356038",
+        "certifiedSignChange": true,
+        "secondRadiusAgrees": true,
+        "inverse": 183.3219573484046,
+        "explorationValue": 0.005454883935,
+        "evaluationPointsZ1": [
+          17,
+          22
+        ],
+        "precisionBits": [
+          1646,
+          2010
+        ],
+        "seriesTerms": [
+          2001,
+          3011
+        ]
+      },
+      {
+        "k": 4,
+        "lower": "0.004126059011357006902732493922195000",
+        "upper": "0.004126059011357006902732493922195200",
+        "centre": "0.0041260590113570069027324939221951",
+        "certifiedSignChange": true,
+        "secondRadiusAgrees": true,
+        "inverse": 242.36202081635116,
+        "explorationValue": 0.004126059011,
+        "evaluationPointsZ1": [
+          20,
+          25
+        ],
+        "precisionBits": [
+          1646,
+          2010
+        ],
+        "seriesTerms": [
+          2065,
+          2967
+        ]
+      },
+      {
+        "k": 5,
+        "lower": "0.003312888920440430385358447490047700",
+        "upper": "0.003312888920440430385358447490047900",
+        "centre": "0.0033128889204404303853584474900478",
+        "certifiedSignChange": true,
+        "secondRadiusAgrees": true,
+        "inverse": 301.8513521023988,
+        "explorationValue": 0.00331288892,
+        "evaluationPointsZ1": [
+          22,
+          28
+        ],
+        "precisionBits": [
+          1646,
+          2010
+        ],
+        "seriesTerms": [
+          2031,
+          2985
+        ]
+      },
+      {
+        "k": 6,
+        "lower": "0.002766035724116364226380139194786300",
+        "upper": "0.002766035724116364226380139194786500",
+        "centre": "0.0027660357241163642263801391947864",
+        "certifiedSignChange": true,
+        "secondRadiusAgrees": true,
+        "inverse": 361.52823019646985,
+        "explorationValue": 0.002766035724,
+        "evaluationPointsZ1": [
+          24,
+          31
+        ],
+        "precisionBits": [
+          1646,
+          2010
+        ],
+        "seriesTerms": [
+          2025,
+          3035
+        ]
+      }
+    ],
+    "runSeconds": 24.6,
+    "peakWorkingSetGiB": 0.44,
+    "modulusOfTheSearch": 2147483629,
+    "thresholds": {
+      "epsCritical": "sqrt(3)/102",
+      "epsCriticalSquared": "1/3468",
+      "epsCountChange": "1/sqrt(3465)",
+      "epsCountChangeSquared": "1/3465",
+      "certifiedRangeOfPlainLink": "8/603"
+    },
+    "blocks": {
+      "cyclicBasis": "(e1, (C\u002B1) e1, B (C\u002B1) e1)",
+      "connectionPlusOne": "[[0,-3,0],[1,0,0],[0,0,0]]",
+      "baseTerm": "[[0,0,0],[0,0,-4],[0,1,0]]",
+      "linkM0": "omega sigma diag(99,-105,105)",
+      "linkM1": "omega sigma diag(132,-120,120)",
+      "omega": "1 for cs = -1, i for cs = \u002B1; sigma = \u002B1 on two blocks, -1 on two",
+      "realFormOtherSign": "[[a1, sqrt3, 0], [-sqrt3, -a9, 2 sqrt u], [0, -2 sqrt u, a9]], a1 = sigma eps (99 - 132 u), a9 = sigma eps (105 - 120 u)",
+      "recordedSign": "i [[a1, 0, sqrt3], [0, a9, 2 sqrt u], [sqrt3, 2 sqrt u, -a9]]"
+    }
+  }
+}

@@ -30987,3 +30987,40 @@ stays at 8. An exact sign symmetry under reversal of the constant was found
 and proved. So the mass form does not forbid a definite block; whether the
 critical-point equation does is undecided, and no argument is known either
 way. No prediction.
+
+### Curved base fermions: Phase683 (2026-12-15)
+
+The owner asked to close the investigation out and for a fresh review
+first. The review found the main gap: the author's own scenario, a curved
+base, had been computed only for a scalar field and the chirally projected
+member, and my summaries ("a curved base does not help", "the sphere
+scenario fails") were wider than that. Combining two earlier studies that
+had never been connected, the frozen link between the chiral halves changes
+sign along the scale direction of the fibre at parameter-free values of the
+curvature radius.
+
+Phase683 computes what can be computed without freezing: the operator
+restricted to the conformal slice, lowest harmonic. With the Clifford sign
+of the earlier fermion studies the flow along the scale direction is
+unitary and nothing is normalisable. With the other sign a discrete set of
+values of the free constant admits a solution normalisable at both ends.
+This is the first discrete structure to appear in any exact reduction, and
+it is not a prediction: it is a condition on a constant the draft leaves
+free, in a truncation that is not consistent, for a sign convention not
+otherwise used, and the transverse quadratic form over a Lorentzian base is
+indefinite. The draft's qualitative claim that the halves decouple where
+curvature is low does not hold in this reading: the link tends to its flat
+value. The sign change exists for one sign of base curvature only.
+
+### Independent verification of Phase683 (2026-12-15)
+
+A separate re-derivation confirms the reduced equations and every exact
+number, and shows what the discrete set is worth. It was derived over the
+sphere, not in the adopted signature; the "other" Clifford sign is the
+opposite overall sign of the total metric, which the draft does not fix;
+above a threshold existence is a continuum; and a normal first-jet term of a
+fraction of a per cent destroys the discrete set. One side figure of the
+study (weight fractions) was wrong and is corrected. The transverse
+argument is only suggestive. The discrete set is most probably an artefact
+of the truncation; the full problem at the regular end was not computed. See
+the addendum in the Phase683 implementation note.
