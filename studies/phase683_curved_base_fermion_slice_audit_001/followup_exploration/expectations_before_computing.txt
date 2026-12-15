@@ -1,0 +1,25 @@
+x685 expectations, written BEFORE any computation (2026-12-15). Only reading done so far:
+phase683 STUDY.md, IMPLEMENTATION_P683.md (+addendum), vlib.py, v1_reduce.py, v3_ode.py, v5_variants.py, head of phase674/676 STUDY.md.
+
+Plan: flat base, zero base momentum, sphere version: sections = functions F: GL(4) -> V (1920 = 14x128+128),
+F(g h) = rho(h)^-1 F(g), h in SO(4) (spin cover). D = sum_{a=4..13} S_a E_a + C + eps*M0.
+Exact tool: horospherical plane waves F(n a k) = a^lambda rho(k)^-1 v (Iwasawa g = n a k). D F = plane wave with v -> d(lambda) v,
+d(lambda) = sum_a S_a (lambda(A_a) - rho(K_a)) + C + eps*M0   (1920 x 1920, affine in lambda in C^4).
+Scaling weight = central part of lambda. Tempered shape dependence: lambda|shape = rho_half_sum + i nu, nu in R^3.
+
+E1 (90%)  V has no SO(4)-invariant vector (all types have half-integer j1+j2): no genuinely shape-independent section exists.
+E2 (85%)  the symbol S(xi) is invertible on V for every non-null fibre covector (trace leg and each traceless leg).
+E3 (95%)  my pencil restricted to "jets dropped" reproduces the truncated exponents -1+{105 eps, -3 eps +- sqrt((102 eps)^2-3)} (other Clifford sign)
+          and purely imaginary exponents of Phi for the recorded sign, in the (1/2,0)+(0,1/2) isotypic part.
+E4 (90%)  answer to (c) is (iii): for every scaling weight there are solutions (regular pencil in a shape parameter); for tempered nu the
+          exponents x_j(nu) move continuously with nu (no flat bands at the truncated values): 80% that NO band is nu-independent.
+E5 (75%)  the real parts of the tempered exponents of Phi (weight-normalised) fill intervals that contain 0 for the other Clifford sign,
+          so "number of decaying solutions at the regular end" is not a finite count that singles out a margin 3 eps.
+E6 (60%)  recorded Clifford sign: tempered exponents are NOT all purely imaginary (Re x != 0 occurs), so "nothing normalisable at the regular end"
+          is not protected once shape dependence is kept. (40%: a hidden invariant form keeps them imaginary.)
+E7 (90%)  first-jet system: J = 0 is not invariant (the term -(1/2) sum_a S_a rho([X_b,X_a]) F is non-zero on the 12-dim space).
+E8 (75%)  first-jet system exponents: the truncated exponents are not among them (generic), and for the other Clifford sign the count of
+          decaying exponents changes; for the recorded sign exponents with non-zero real part appear (55%).
+E9 (85%)  consequence (d): the both-ends condition does not select the truncated discrete values; the honest status is "ill-posed as an
+          ordinary shooting problem / undecided as a PDE question", not "proved to select nothing".
+If the discrete set SURVIVES (flat nu-independent bands at the truncated exponents with a protected finite decaying count): unexpected (<10%), STOP and report.

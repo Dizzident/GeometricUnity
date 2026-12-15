@@ -1,0 +1,13 @@
+nu0=[ 1.  0.  0. -1.] t=10: max Re x=2.551e-03  max/eps=0.3200  median positive Re=9.31e-04  count Re>1e-9: 704  (t*max Re=0.0255)
+nu0=[ 1.  0.  0. -1.] t=30: max Re x=8.607e-04  max/eps=0.1080  median positive Re=3.15e-04  count Re>1e-9: 704  (t*max Re=0.0258)
+nu0=[ 1.  0.  0. -1.] t=100: max Re x=2.586e-04  max/eps=0.0324  median positive Re=1.09e-04  count Re>1e-9: 696  (t*max Re=0.0259)
+nu0=[ 1.  0.  0. -1.] t=300: max Re x=8.620e-05  max/eps=0.0108  median positive Re=3.13e-05  count Re>1e-9: 704  (t*max Re=0.0259)
+nu0=[ 1. -1.  1. -1.] t=10: max Re x=1.816e-03  max/eps=0.2278  median positive Re=1.33e-03  count Re>1e-9: 608  (t*max Re=0.0182)
+nu0=[ 1. -1.  1. -1.] t=30: max Re x=6.090e-04  max/eps=0.0764  median positive Re=4.60e-04  count Re>1e-9: 552  (t*max Re=0.0183)
+nu0=[ 1. -1.  1. -1.] t=100: max Re x=1.828e-04  max/eps=0.0229  median positive Re=1.38e-04  count Re>1e-9: 536  (t*max Re=0.0183)
+nu0=[ 1. -1.  1. -1.] t=300: max Re x=6.095e-05  max/eps=0.0076  median positive Re=4.60e-05  count Re>1e-9: 568  (t*max Re=0.0183)
+value space dim 24
+singular values of the stacked curvature source F->(Q_b F) on the 24-dim value space: min 0.3307 max 0.4841
+|nu|=0.1: ratio |dropped normal-derivative term|/|N F| over the 1920 tempered solutions: min 0.240 median 1.038 max 2.078
+|nu|=1.0: ratio |dropped normal-derivative term|/|N F| over the 1920 tempered solutions: min 0.543 median 1.139 max 2.154
+|nu|=5.0: ratio |dropped normal-derivative term|/|N F| over the 1920 tempered solutions: min 1.558 median 2.914 max 4.287

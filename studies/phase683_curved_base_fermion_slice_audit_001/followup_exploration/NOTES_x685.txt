@@ -1,0 +1,80 @@
+x685 - the regular end of phase683 without the slice truncation (scratch notes, 2026-12-15)
+OUR analysis of a model problem. No statement about nature, no comparison with observation.
+All numbers are floating point (double precision) unless a line says otherwise.
+
+SETTING ACTUALLY COMPUTED
+  Sphere version only: flat base, zero base momentum, fibre GL(4,R)/O(4), total signature (13,1),
+  fibre parameter 1/2, L = n_E = 1. Values V = zeta (14 x 128) + nu (128) = 1920 (the full phase673/683 system,
+  not a constrained subspace). Plain link at leading order, eps*M0 with t = (21/4, 21/4, 15/4) (exact Einstein
+  eigenvalues of the flat-base total space; constant over the whole fibre because the space is homogeneous).
+  Clifford sign cs = +1 (recorded) and cs = -1 (other); eps_C = +1; overall metric sign +1.
+  Sections: F: GL(4) -> V, F(g h) = rho(h)^-1 F(g), h in the spin cover of SO(4).
+  D F = sum_{a=4..13} S_a E_a F + (C + eps M0) F, E_a = left-invariant field of the fibre leg X_a
+  (nine traceless symmetric, one trace), S_a = symbol, C = sum over all 14 legs of S_a rho(Lam_a).
+  Trace leg: E_13 = -(1/2) d/dtau. Phi = e^tau A; "exponent x" always means Phi ~ e^{x tau};
+  decaying at the regular end (tau -> +infinity) iff Re x < 0.
+
+EXACT TOOL (step verified numerically on the operator)
+  Iwasawa g = n a k. Plane wave F(n a k) = a^lambda rho(k)^-1 v, lambda in C^4, v in V arbitrary.
+  D F = plane wave with v replaced by d(lambda) v,
+     d(lambda) = sum_{diag legs} lambda(X_a) S_a + sum_{i<j} (1/(2 sqrt2)) S_(ij) rho(h_ij) + C + eps M0.
+  Finite-difference check of this identity at a random group point with random complex lambda, random v:
+  relative defect 1.6e-12 (both signs). [float, a1_basic.py]
+  Tempered shape dependence (minimal principal series): lambda|traceless = rho_half + i nu, nu real,
+  rho_half = (3,1,-1,-3)/2. Check of the shift: the 1920 exponents at nu and at a permuted nu coincide
+  (1920 of 1920 to 1e-6); with the shift omitted 0 of 1920 coincide. [float, a2_bands.py]
+  d(lambda) commutes with the lifts of the diagonal sign matrices: four blocks of 480. [float]
+
+RESULTS
+ R1 [float on an elementary fact] V contains no SO(4)-invariant vector (smallest Casimir sum 3/4; every type has
+    half-integer jL + jR). So no shape-independent equivariant section exists at all.
+ R2 [float] symbol: cond S(xi) = 12 for the trace leg and for random traceless covectors; a null covector
+    (leg 4 + leg 13) has a 896-dimensional kernel.
+ R3 [float] with the shape part deleted, the exponents on the (1/2,0)+(0,1/2) part reproduce the phase683 values:
+    other sign 105 eps (and its mirror), -3 eps +- i sqrt(3 - (102 eps)^2) (and mirrors); recorded sign purely
+    imaginary there. On all of V the truncated flow has real exponents in other types (both signs).
+ R4 [proved given R2 + the verified identity] EVERY complex scaling weight admits solutions: for fixed weight
+    and a fixed direction nu0, d is a pencil A + mu P with P invertible (cond 12), so there are 1920 shape
+    parameters mu. Checked at six targets incl. the truncated exponents: 1920 finite mu each, residual
+    |d v|/|v| ~ 1e-14 to 1e-13. [a4_scan.py w]
+ R5 [float, sampled] tempered exponents: no flat band. Two unrelated nu share 0 of 1920 exponents; a tempered
+    sample shares 0 of 1920 exponents with the truncated set. The spectrum at each nu is symmetric under
+    x -> -x, x -> conj x (distance 1e-14): decaying and growing modes come in equal numbers at every nu.
+ R6 [float, sampled] OTHER SIGN, eps = 0.00797076 (second value of phase683's discrete set):
+    - Re x over 200 tempered samples covers [-0.8228, 0.8228]; 68 % of the exponents are off the axis.
+    - family A: 128 modes with Re x = 0.82 at nu = 0 (truncated growing value: 0.8369), falling continuously to
+      the small family between |nu-line parameter| 0.3 and 0.675 (a8_line.py).
+    - family B: about 450 to 700 modes per nu with 0 < Re x <= 0.016; Re x proportional to eps at fixed nu
+      (0.00093, 0.00185, 0.00369 at eps = 0.0005, 0.001, 0.002) and proportional to 1/|nu| at large |nu|
+      (|nu| * max Re x constant to 3 digits from 10 to 300 on two lines). The decay rates accumulate at zero.
+    - number of decaying modes per nu: between 496 and 672 of 1920 over the samples at this eps (448 to 704 over all eps tried), varying with nu.
+    - at nu = 0 the matrix is close to defective (clusters split at the 1e-5 level): accuracy there ~1e-4.
+ R7 [float, sampled] RECORDED SIGN:
+    - eps = 0: same spectrum as the other sign (as it must); 128 + 128 modes with Re x = -+0.460 at nu = 0,
+      on the axis for |nu| >~ 0.3 to 1.
+    - the off-axis modes exist for eps < eps_th = 0.005740 (1/eps_th = 174.2; bisection at nu = 0, where the
+      real part is largest in every scan); max Re x = 0.458, 0.427, 0.311, 0.186 at eps = 0.0005, 0.002, 0.004,
+      0.005.
+    - for eps > eps_th: no exponent off the axis in any sample (150 samples at eps = 0.00797, 0 of 288000;
+      28 small-nu samples just above the threshold: max Re 6e-14; plus the fill runs listed in a4_fill.log).
+ R8 FIRST-JET SYSTEM (value F and nine normal first jets J_b at the slice point; second jets dropped):
+      -(x_A/2) S_13 F + N F + sum_a S_a J_a = 0
+      -(x_A/2) S_13 J_b + N J_b + Q_b F (+ sum_a S_a J2_ab, DROPPED) = 0,  Q_b = -(1/2) sum_a S_a rho([X_b,X_a]).
+    - the prolonged equation with the TRUE second jet holds on an exact plane-wave solution to 5e-14 / 1e-13;
+      the dropped second-jet term has norm 3.4 (11.0) against a curvature source 0.57 (1.04): not small.
+    - left type (1/2,0) [(0,1/2) identical]: dimension 84 = 2 x 42 (12 values + 72 jets).
+    - J = 0 is not invariant: the stacked source F -> (Q_b F) is injective on the value space (singular values
+      0.33 to 0.48).
+    - other sign, eps = 0.00797: the truncated values 0.83693 and -+0.02391 +- 1.52938 i remain eigenvalues ONLY
+      on eigenvectors whose value part is zero (weight 1e-27: pure-jet modes). Value-carrying decaying modes sit
+      at Re x = -0.628, -0.445, -0.437 (value weight 0.84 to 0.87). The 3 eps pair of the value sector is gone.
+    - recorded sign: 8 of 84 exponents decay (Re x = -1.11, -1.02 at eps = 0.00797) with value weight 7 to 9 %;
+      at eps = 0.002 also a value-dominated pair at Re x = -+0.0104. These decaying exponents of the jet system
+      are NOT tempered exponents for eps > eps_th (R7): the jet truncation is itself not reliable.
+ R9 [float] on exact tempered solutions the dropped normal-derivative term is as large as the kept zeroth-order
+    term: ratio median 1.0 to 2.9 (min 0.24) for |nu| = 0.1, 1, 5.
+
+NOT DONE
+  Lorentzian fibre GL(4)/O(1,3); the other tempered series (induced from non-minimal parabolics); left-isotropy
+  type resolution of the plane waves; second and higher jets; exact arithmetic; the four-variable problem at
+  non-zero curvature; any statement about the irregular end; next-to-leading link; other fibre parameters.
