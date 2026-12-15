@@ -93,7 +93,19 @@ criteria at the unitary point, for a reason that holds for any background at
 those values of the constant. Proportions r and minus r are exactly
 equivalent; the family depends on r only through 1 - r^2. See the Phase680
 addendum.
-NEXT FREE PHASE NUMBER: 683. Phase682 done 2026-12-14: away from critical
+NEXT FREE PHASE NUMBER: 684. Phase683 done 2026-12-15 (prompted by a fresh
+close-out review): the fermionic operator over a CURVED base, which earlier
+records had not computed. SCOPE CORRECTION to earlier entries: "a curved base
+does not help" was shown only for the scalar field and the chirally
+projected member. On the conformal slice the frozen link of the plain member
+changes sign along the scale direction (for one sign of base curvature
+only). In the slice-truncated model the recorded Clifford sign gives a
+unitary flow with nothing normalisable; the other sign gives a discrete set
+of values of the FREE CONSTANT (not mass-type). The truncation is not
+consistent and the transverse form is indefinite over a Lorentzian base. The
+link does not vanish in the low-curvature limit. No prediction. See the
+journal entry "Curved base fermions: Phase683".
+Phase682 done 2026-12-14: away from critical
 points a definite index of one uniform-sector block EXISTS (exact, sixteen
 configurations, four members), so the mass form has no structural floor; an
 exact sign symmetry under reversal of the constant is proved; directed

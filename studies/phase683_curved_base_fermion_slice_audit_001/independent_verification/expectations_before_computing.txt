@@ -1,0 +1,30 @@
+Verifier expectations for phase683, written BEFORE any computation of mine (2026-12-15).
+Read so far: 683 STUDY.md + predictions; 673, 678 STUDY.md; head of 674 STUDY.md; draft lines 3160-3200, 3360-3374.
+NOT read: any C# source of 683, its exploration_scripts, its output JSON. IMPLEMENTATION_P683.md does not exist.
+
+1. Reduced equation. Expect: 12-dim confirmed, four 3x3 blocks, claimed block matrices reproduced up to a
+   constant change of basis (85%). Hand argument made before computing: Clifford sign -1 on metric g is the
+   same operator as Clifford sign +1 on metric -g; on the complexified reduced system it is eps -> i eps
+   (95%). So "other sign" == L<0 (opposite overall sign of the total metric), an inequivalent real form of
+   the LINKED operator, not a harmless convention. Levi-Civita map at slice points = flat map: expect true
+   (my own Koszul argument on the frame bundle; 95%). Weight e^{2 tau}: expect right for slice AND total
+   space volume (fibre measure is scale invariant) (85%). Lowest harmonic = 4 (spinor) of so(5): right,
+   because V restricted to SO(4) is genuinely spinorial (85%).
+2. Recorded sign: expect an invariant positive form, unitary flow (90%).
+3. Other sign: threshold 1/sqrt(3465) is two lines of algebra - expect confirmed (97%). eps_k reproduced to
+   my precision (85%). Extra zeros missed between/below: expect none between (75%); infinitely many below
+   (study itself says so).
+4. Artefact tests. (a) measure: regular-end decay rate is only 3 eps, so the count is kept only for weight
+   exponents c in (2-210 eps, 2+6 eps): discrete set survives only in a narrow window around the natural
+   weight (derived by hand). (b) legs: unknown; guess the values shift, structure survives (50%).
+   (c) small normal first jet: guess exponents at regular end shift at first order in the jet, so a jet of
+   size >~ 3 eps kills or changes the counts (60%). (d) next harmonic: guess a discrete set at different
+   values or none (no confidence). (e) exact displacement: probably cannot do.
+5. tr h^2 signature (6,3) over Lorentzian base: confirm (95%). "No normalisable transverse profile":
+   only suggested, not derived (90%).
+6. Sign table: confirm (90%).
+7. Flat limit: mu -> (99/2, 99/2, 105/2), confirm (97%). Draft L3189-3192 concerns the scalar curvature of a
+   stylised system, not the Einstein-tensor link; L3370-3372 concerns a named constant read as an
+   expectation value - not this quantity either (80%).
+8. Framing: expect mostly right but under-stating (i) that the reduction is for the sphere/(13,1) real form,
+   (ii) what the other Clifford sign is, (iii) fragility of the regular-end count (O(eps) margin).
