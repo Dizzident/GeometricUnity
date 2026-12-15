@@ -1,0 +1,3365 @@
+{
+  "phaseId": "phase681-small-constant-critical-point-fluctuation-audit",
+  "terminalStatus": "small-constant-critical-point-fluctuation-audit-complete-no-sector-passes-at-any-certified-critical-point-examined",
+  "checksPassed": 14,
+  "checksTotal": 14,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "checkId": "A1-members-in-integer-form-block-structure-for-every-point-of-the-stable-subspace",
+      "passed": true,
+      "detail": "Linked tables of phase679 (216 invariants; members r = 0,1/2,2,3; gradient G = c \u002B D T \u002B N(T)/3 \u002B kappa T). For each member, in exact integer form: P_b, P A_I, P (D \u002B A_I/2) and, for each of the 59 coordinates m of the stable subspace (the class (k, P-even); closed for every member: True), Theta_m = P dN(b_m)/3, so that K0(T) = P (D \u002B A_I/2) \u002B kappa P \u002B sum_m T_m Theta_m for EVERY T of the stable subspace. No entry of any of these matrices couples two of the four blocks (p,P-), (p,P\u002B), (k,P\u002B), (k,P-) of sizes 45, 49, 59, 63: True [proved for all T of the stable subspace, each member]; P (D \u002B A_I/2) and every Theta_m symmetric, P A_I antisymmetric: True (so the Hessian is symmetric at the shifted weight for every T, as in phase679). Rank of P A_I per block 26,28,30,36 for every member (120 exponents); inertia of the pairing P per block (23,22), (26,23), (31,28), (32,31) for every member (the pairing does not depend on r). The six isotropy generators annihilate each of the 59 stable invariants (integer tables): True. Input files list the same 59 coordinates: True"
+    },
+    {
+      "checkId": "A2-control-phase679-routines-reproduced-at-two-points",
+      "passed": true,
+      "detail": "The integer assembly and the residue method for the determinant polynomial are new in this phase; controlled against phase679\u0027s linked routines (rational Jacobian, interpolated determinant polynomial, Sturm counts, exact rational inertias) at two small-constant points: r0-k1-00: entries of K0 (integer assembly from the per-coordinate tables against P (H \u002B A_I/2) with phase679\u0027s Jacobian at the same working centre): 0 mismatches; determinant polynomial of block (p,P-) (residue method against phase679\u0027s interpolation routine): 0 differing coefficients; blocks whose exponent counts, root types or exact inertias differ from phase679\u0027s routine: 0 || r2-k0-00: entries of K0 (integer assembly from the per-coordinate tables against P (H \u002B A_I/2) with phase679\u0027s Jacobian at the same working centre): 0 mismatches; determinant polynomial of block (p,P-) (residue method against phase679\u0027s interpolation routine): 0 differing coefficients; blocks whose exponent counts, root types or exact inertias differ from phase679\u0027s routine: 0"
+    },
+    {
+      "checkId": "B1-certified-critical-points-at-small-constant",
+      "passed": true,
+      "detail": "Point certificates (phase671\u0027s linked certifier, 100 fractional bits: exactly one zero of the reduced action system in a ball around a dyadic centre; Newton-Kantorovich type, exact rational inequalities), pairwise separated by disjoint certified balls. r = 0, kappa = 5: 31 stored guesses of phase679 \u002B 30 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 61 (31 from phase679\u0027s list) || r = 0, kappa = 1: 26 stored guesses of phase679 \u002B 22 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 48 (26 from phase679\u0027s list) || r = 0, kappa = 0: 22 stored guesses of phase679 \u002B 14 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 36 (22 from phase679\u0027s list) || r = 1/2, kappa = 1: 0 stored guesses of phase679 \u002B 26 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 26 (0 from phase679\u0027s list) || r = 1/2, kappa = 0: 0 stored guesses of phase679 \u002B 24 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 24 (0 from phase679\u0027s list) || r = 2, kappa = 1: 0 stored guesses of phase679 \u002B 34 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 34 (0 from phase679\u0027s list) || r = 2, kappa = 0: 0 stored guesses of phase679 \u002B 34 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 34 (0 from phase679\u0027s list) || r = 3, kappa = 1: 0 stored guesses of phase679 \u002B 23 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 23 (0 from phase679\u0027s list) || r = 3, kappa = 0: 0 stored guesses of phase679 \u002B 34 of the own search; 0 without point certificate, 0 not separated from an earlier point (counted once); certified, pairwise different: 34 (0 from phase679\u0027s list). TOTAL 320 certified, pairwise different critical points; largest exact residual of the full 216-coordinate gradient at a centre 3.057E-026; largest certified weighted radius 1.853E-019. phase679\u0027s lists at r = 0 (31 / 26 / 22) are re-certified completely: True. Own search: damped Newton from 400 seeded random starts per pair (diagnostic mode \u0027search\u0027; the zeros are an INPUT file, starting guesses only). All counts are LOWER BOUNDS: every converged start gave a new zero (no duplicate among them), so the sets are far from exhausted"
+    },
+    {
+      "checkId": "B2-action-density-stabiliser-and-hessian-at-every-point",
+      "passed": true,
+      "detail": "At each of the 320 points: (i) on-shell action density: exact value at the certified centre and an exact bound of its change over the certified ball (largest half-width 7.876E-018); range per pair: r = 0, kappa = 5: [-18.9948, 98.2254]; r = 0, kappa = 1: [-4.1765, 6.0274]; r = 0, kappa = 0: [-4.5795, 8.3100]; r = 1/2, kappa = 1: [0.8999, 8.3199]; r = 1/2, kappa = 0: [-3.9833, 6.2421]; r = 2, kappa = 1: [-14.6393, 8.1933]; r = 2, kappa = 0: [-17.5721, 3.7277]; r = 3, kappa = 1: [-4.0185, 16.2284]; r = 3, kappa = 0: [-23.7889, 18.7460]; (ii) stabiliser in so(7,7) exactly six-dimensional (the Lorentz algebra: the isotropy generators annihilate T, and an 85 x 85 minor of X -\u003E X.T is certified invertible over the ball) at 320 of 320; (iii) the Hessian on the 216 invariants invertible at the TRUE point (minor certificate per block of P H = K0 - P A_I/2 at the certified centre) at 320 of 320: no zero mode in the invariant sector; (iv) size of the displacement: Euclidean coordinate norm of T* over that of the source c (a descriptive floating-point number): from 0.0142 to 0.6226 (|c| = 7.4509 for r = 0), \u003Cc,c\u003E = -2115/8 for r = 0"
+    },
+    {
+      "checkId": "C1-dilation-inertias-certified-at-the-true-critical-points",
+      "passed": true,
+      "detail": "Per point and block: K0 at the working centre (certified centre rounded to 36 fractional bits; where the sandwich did not close, to 52 or 64 bits: 10 points) and the exact diagonal Loewner bound D of |K0(T*) - K0(T~)| (row sums of sum_m |Theta_m| times the bound on |T* - T~|): K0 - D and K0 \u002B D have the same exact inertia (integer congruence certificates, phase667\u0027s linked routine via phase680\u0027s), and so have Z^t (K0 -\u002B D) Z on the integer kernel basis Z of P A_I; hence the inertias of K0 and of its compression at the TRUE critical point, both non-singular there. Certified: 1280 of 1280 blocks. Where the sandwich does not close, monotonicity of eigenvalues still bounds the index from below on both signs; blocks decided as mixed in that one-sided way: 0; undecided: 0"
+    },
+    {
+      "checkId": "C2-decisive-filter-on-the-dilation-sector",
+      "passed": true,
+      "detail": "F1 (fixed before the run): a block passes I3-I5 iff it has exponents, K0 and its kernel compression are non-singular and the index of the dynamical part (inertia(K0) - inertia(K0 on ker A_I) = inertia of the Schur complement S) is DEFINITE [proved equivalence: mixed index excludes I3-I5 together (phase680, section 5); a definite S makes -A\u0027^-1 S skew for a definite form, hence semisimple with purely imaginary spectrum, and v^\u002B S v = -w x flux fixes the sign of w x flux]. RESULT over 320 certified critical points, 1280 blocks: definite index: 0 blocks at 0 points; mixed index (certified at the true point): 1280. Per pair (points / points with a passing block / non-real z min-max of 60 / negative z min-max / smallest min(index\u002B, index-) over blocks): r = 0, kappa = 5: 61 / 0 / 26,46 / 1,19 / 9; r = 0, kappa = 1: 48 / 0 / 26,46 / 2,16 / 9; r = 0, kappa = 0: 36 / 0 / 28,46 / 4,17 / 8; r = 1/2, kappa = 1: 26 / 0 / 32,44 / 3,15 / 10; r = 1/2, kappa = 0: 24 / 0 / 32,44 / 5,14 / 9; r = 2, kappa = 1: 34 / 0 / 30,46 / 4,12 / 11; r = 2, kappa = 0: 34 / 0 / 30,46 / 4,13 / 10; r = 3, kappa = 1: 23 / 0 / 32,46 / 1,13 / 11; r = 3, kappa = 0: 34 / 0 / 30,46 / 3,13 / 11. Root types of z = sig~^2 are exact at the working centre (determinant polynomial by residues and the Chinese remainder theorem, even in sig~, degree = rank of P A_I, squarefree certified modulo a prime, Sturm counts); consistency with the index at every block (|index\u002B - index-| \u003C= 2 x number of negative z; a definite block would have to show only negative simple z and pass phase679\u0027s sign-change certificates): True. Points with no non-real z at all: 0; with all 60 z negative: 0"
+    },
+    {
+      "checkId": "D1-thresholds-of-the-constant-at-zero-displacement-dilation-blocks",
+      "passed": true,
+      "detail": "F3: K0 = kappa P_b \u002B R_b(T); lambda_max = largest real root of det(lambda P_b \u002B R_b). For kappa \u003E lambda_max the path kappa P_b \u002B t R_b, t in [0,1], is non-singular, so inertia(K0) = inertia(P_b) is forced and says nothing about T. At zero displacement, R_b = P (D \u002B A_I/2) (exact characteristic polynomial, exact Sturm counts, rational enclosures): r = 0: (p,P-) 6.000000 [5 distinct real roots of 45] (p,P\u002B) 6.324555 [9 distinct real roots of 49] (k,P\u002B) 12.447189 [7 distinct real roots of 59] (k,P-) 6.870541 [13 distinct real roots of 63], largest 12.447189; r = 1/2: (p,P-) 5.196152 [5 distinct real roots of 45] (p,P\u002B) 5.477226 [9 distinct real roots of 49] (k,P\u002B) 10.779582 [7 distinct real roots of 59] (k,P-) 5.950063 [13 distinct real roots of 63], largest 10.779582; r = 2: (p,P-) 27.137443 [25 distinct real roots of 45] (p,P\u002B) 27.303551 [21 distinct real roots of 49] (k,P\u002B) 31.090042 [29 distinct real roots of 59] (k,P-) 30.861672 [27 distinct real roots of 63], largest 31.090042; r = 3: (p,P-) 44.315258 [25 distinct real roots of 45] (p,P\u002B) 44.586513 [21 distinct real roots of 49] (k,P\u002B) 50.769827 [29 distinct real roots of 59] (k,P-) 50.396900 [27 distinct real roots of 63], largest 50.769827. EXACT RELATIONS between members, coefficient by coefficient of the monic polynomials, all four blocks: det_(r=1/2)(lambda) = rho^n det_(r=0)(lambda/rho) with rho^2 = 3/4 = 1 - (1/2)^2: True; det_(r=3) from det_(r=2) with rho^2 = 8/3 = (1 - 9)/(1 - 4): True; det_(r=2) from det_(r=0) with rho^2 = -3 (a rotation of the root set by a quarter turn): True. So at zero displacement the thresholds scale as sqrt|1 - r^2| within each sign class [proved for the sampled members on these blocks]. Exact values at r = 0: lambda = 6 is a root of the polynomial of block (p,P-): True; lambda^2 - 40 divides the polynomial of block (p,P\u002B) and sqrt(40) lies inside the enclosure of the largest real root: True"
+    },
+    {
+      "checkId": "D2-earlier-large-constant-statements-were-automatic-on-the-dilation-blocks",
+      "passed": true,
+      "detail": "Certified critical points reached by Newton from the leading-order point -c/kappa (the construction phases 679/680 used for their perturbative points; the tie to the perturbative branch is NOT re-certified here), lambda_max(T~) per block exact at the working centre: r = 0, kappa = 400: 4.351720 4.654579 8.756685 3.563350, largest 8.7567 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 0, kappa = 100: 1.850391 2.056695 4.120216 2.903945, largest 4.1202 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 0, kappa = 40: 2.812877 3.079657 4.232384 3.796130, largest 4.2324 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 0, kappa = 20: 3.301506 3.818533 4.687882 4.438470, largest 4.6879 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 0, kappa = 12: 3.493021 4.594086 5.301032 5.406370, largest 5.4064 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 1/2, kappa = 100: 1.474718 1.660772 3.778322 2.425857, largest 3.7783 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 1/2, kappa = 20: 2.796023 3.176054 4.002707 3.745909, largest 4.0027 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 2, kappa = 400: 35.003516 35.090140 40.025854 39.930416, largest 40.0259 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 2, kappa = 200: 44.654279 44.700515 51.096818 51.051969, largest 51.0968 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 3, kappa = 800: 54.680026 54.838525 62.533365 62.353644, largest 62.5334 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True; r = 3, kappa = 400: 66.534483 66.630194 76.093792 75.996803, largest 76.0938 \u003C kappa: AUTOMATIC, inertia(K0) = inertia(P) on all blocks: True. At every one of these points the constant exceeds lambda_max on all four blocks: the inertia of the mass form there is the pairing\u0027s and carries no information about the critical point (the statement of phase680\u0027s verifier, here for the dilation blocks, with the largest real root in place of the spectral radius). Note that lambda_max is not continuous in T (real roots can merge and leave the real axis), so the values at the points are not small perturbations of the zero-displacement values"
+    },
+    {
+      "checkId": "D3-at-small-constant-the-inertias-depend-on-the-critical-point",
+      "passed": true,
+      "detail": "Small constant (kappa = 5, 1, 0): at 320 of the 320 certified critical points the inertia of K0 differs from the pairing\u0027s on at least one dilation block [certified at the true point]: there the inertia statement is certainly NOT automatic. At the points selected for the base-momentum stage: r0-k5-25: lambda_max per block 70.118621 97.572812 59.905050 57.547406 against kappa = 5; r0-k1-05: lambda_max per block 11.547270 28.462886 22.046451 8.975115 against kappa = 1; r0-k5-26: lambda_max per block 16.285003 4.107995 66.776664 115.793443 against kappa = 5; r3-k0-03: lambda_max per block 24.595568 2.556562 70.367291 68.995509 against kappa = 0 (exact at the working centre). So the regime kappa \u003C= 5 is the regime where the background matters, for every member sampled"
+    },
+    {
+      "checkId": "E1-base-momentum-reduction-of-phase680-at-the-selected-points-structure-and-controls",
+      "passed": true,
+      "detail": "Selected by F2 (fixed before the run; points with a passing dilation block: 0; the three best overall): r0-k5-25 (0 definite blocks, 26 non-real z, 19 negative z), r0-k1-05 (0 definite blocks, 26 non-real z, 14 negative z), r0-k5-26 (0 definite blocks, 28 non-real z, 15 negative z). EXTENSION decided after the first full diagnostic run (a redefinition, recorded): the best-ranked point with |r| \u003E 1 is added: r3-k0-03 (30 non-real z, 13 negative z). phase680\u0027s linked reduction (ray gauge, little-group scalars, 3904 invariants per side, sectors (k,0), (k,1), (p,0), (p,1)). side S: 3904 stabiliser invariants, sectors 944,1036,1008,916, frame consistent: True || side T: 3904 stabiliser invariants, sectors 944,1036,1008,916, frame consistent: True || side S: pairing against P: 0 mismatches; transport not needed; form of dN(T~) from the full-space routine against 3 P dG_quad(T~) of phase679\u0027s tables at the working centres: r0-k5-25: 0 mismatches (11124 non-zero entries); r0-k1-05: 0 mismatches (11124 non-zero entries); r0-k5-26: 0 mismatches (11124 non-zero entries); r3-k0-03: 0 mismatches (11356 non-zero entries) || side T: pairing against P: 0 mismatches; transport True; form of dN(T~) from the full-space routine against 3 P dG_quad(T~) of phase679\u0027s tables at the working centres: r0-k5-25: 0 mismatches (11124 non-zero entries); r0-k1-05: 0 mismatches (11124 non-zero entries); r0-k5-26: 0 mismatches (11124 non-zero entries); r3-k0-03: 0 mismatches (11356 non-zero entries) || side S: entries coupling different sectors: symbol-type forms 0, second variation 0; parity-rule violations 0; asymmetric entries of the accumulated second variation 0; pairing symmetric True; shifts al_nu = 4, al_I = -2 (True) || side T: entries coupling different sectors: symbol-type forms 0, second variation 0; parity-rule violations 0; asymmetric entries of the accumulated second variation 0; pairing symmetric True; shifts al_nu = 4, al_I = -2 (True) || side S, r = 0: N = 498,580,566,492, kernels 446,456,442,424, compressions of B, C_s, A_I to ker A_nu vanish: True || side S, r = 3: N = 498,580,566,492, kernels 446,456,442,424, compressions of B, C_s, A_I to ker A_nu vanish: True || side T, r = 0: N = 498,580,566,492, kernels 446,456,442,424, compressions of B, C_s, A_I to ker A_nu vanish: True || side T, r = 3: N = 498,580,566,492, kernels 446,456,442,424, compressions of B, C_s, A_I to ker A_nu vanish: True || side S: inertia of C_s \u002B 100 G at zero displacement, r = 0: (474,470) (518,518) (506,502) (458,458) (phase672/phase680: (474,470) (518,518) (506,502) (458,458)) || side T: inertia of C_s \u002B 100 G at zero displacement, r = 0: (488,456) (532,504) (520,488) (472,444) (phase672/phase680: (488,456) (532,504) (520,488) (472,444)) || side S: exact inertia of the pairing G per sector: (474,470) (518,518) (506,502) (458,458); equal to that of C_s \u002B 100 G: True || side T: exact inertia of the pairing G per sector: (488,456) (532,504) (520,488) (472,444); equal to that of C_s \u002B 100 G: True. Backgrounds: r0-k5-25: kappa = 5, r = 0: point certificate (exactly one zero of the reduced action system in a ball around a dyadic centre with 100 fractional bits; weighted radius 4.691E-022, largest componentwise radius 4.691E-022); largest exact residual of the full 216-coordinate gradient at the centre 1.204E-026; Hessian on the 216 invertible at the TRUE critical point (minor certificate, total 2.955E-010 \u003C 1): True; coordinate norm 1.6034; working centre rounded to 44 fractional bits, |T* - T~| \u003C= 2.835E-014 in every coordinate || r0-k1-05: kappa = 1, r = 0: point certificate (exactly one zero of the reduced action system in a ball around a dyadic centre with 100 fractional bits; weighted radius 5.183E-022, largest componentwise radius 5.183E-022); largest exact residual of the full 216-coordinate gradient at the centre 4.387E-027; Hessian on the 216 invertible at the TRUE critical point (minor certificate, total 3.594E-010 \u003C 1): True; coordinate norm 0.3915; working centre rounded to 44 fractional bits, |T* - T~| \u003C= 2.758E-014 in every coordinate || r0-k5-26: kappa = 5, r = 0: point certificate (exactly one zero of the reduced action system in a ball around a dyadic centre with 100 fractional bits; weighted radius 5.340E-022, largest componentwise radius 5.340E-022); largest exact residual of the full 216-coordinate gradient at the centre 2.429E-026; Hessian on the 216 invertible at the TRUE critical point (minor certificate, total 1.270E-009 \u003C 1): True; coordinate norm 1.6402; working centre rounded to 44 fractional bits, |T* - T~| \u003C= 2.818E-014 in every coordinate || r3-k0-03: kappa = 0, r = 3: point certificate (exactly one zero of the reduced action system in a ball around a dyadic centre with 100 fractional bits; weighted radius 3.755E-022, largest componentwise radius 3.755E-022); largest exact residual of the full 216-coordinate gradient at the centre 2.102E-027; Hessian on the 216 invertible at the TRUE critical point (minor certificate, total 3.457E-009 \u003C 1): True; coordinate norm 0.2069; working centre rounded to 44 fractional bits, |T* - T~| \u003C= 2.825E-014 in every coordinate"
+    },
+    {
+      "checkId": "E2-base-momentum-sectors-at-true-small-constant-critical-points-inertias-and-index",
+      "passed": true,
+      "detail": "Per side (S: xi \u003C 0, T: xi \u003E 0), point and sector: K0 = C_s \u002B G (kappa \u002B dN(T)/3) exact at the working centre (44 fractional bits) and carried to the TRUE critical point by the diagonal Loewner sandwich of phase680; index of the dynamical part = inertia(K0) - inertia(K0 on ker A_nu). Both inertias certified (sandwich closed): 32 of 32 sector-sides; in the other 0 one eigenvalue of K0 or of its compression lies inside the sandwich, the exact inertia is NOT certified, and the index is bounded from below on both signs by monotonicity of eigenvalues (decided as mixed in that way: 0); FAILING I3-I5 [certified at the true point]: 32 of 32; kernel compression non-singular at the true point (index one, the coefficient of s~^N a non-zero constant: no finite singular point): 32; full pencil of full rank at one rational point modulo 2147483629 (I1, at the working centre): 32. Mass form definite: 0; INDEX DEFINITE (passes I3-I5): 0; index mixed: 32; inertia of K0 equal to the pairing\u0027s: 2 of 32. Rows (side point sector: N; K0; on kernel; index): S r0-k5-25 (k,0): 498; (472,472); (228,218); (244,254); S r0-k5-25 (k,1): 580; (517,519); (229,227); (288,292); S r0-k5-25 (p,0): 566; (506,502); (224,218); (282,284); S r0-k5-25 (p,1): 492; (457,459); (211,213); (246,246); S r0-k1-05 (k,0): 498; (472,472); (218,228); (254,244); S r0-k1-05 (k,1): 580; (516,520); (226,230); (290,290); S r0-k1-05 (p,0): 566; (503,505); (216,226); (287,279); S r0-k1-05 (p,1): 492; (456,460); (209,215); (247,245); S r0-k5-26 (k,0): 498; (471,473); (222,224); (249,249); S r0-k5-26 (k,1): 580; (518,518); (227,229); (291,289); S r0-k5-26 (p,0): 566; (505,503); (222,220); (283,283); S r0-k5-26 (p,1): 492; (456,460); (211,213); (245,247); S r3-k0-03 (k,0): 498; (473,471); (221,225); (252,246); S r3-k0-03 (k,1): 580; (517,519); (228,228); (289,291); S r3-k0-03 (p,0): 566; (504,504); (221,221); (283,283); S r3-k0-03 (p,1): 492; (459,457); (214,210); (245,247); T r0-k5-25 (k,0): 498; (500,444); (250,196); (250,248); T r0-k5-25 (k,1): 580; (503,533); (213,243); (290,290); T r0-k5-25 (p,0): 566; (492,516); (210,232); (282,284); T r0-k5-25 (p,1): 492; (485,431); (235,189); (250,242); T r0-k1-05 (k,0): 498; (464,480); (212,234); (252,246); T r0-k1-05 (k,1): 580; (530,506); (240,216); (290,290); T r0-k1-05 (p,0): 566; (511,497); (230,212); (281,285); T r0-k1-05 (p,1): 492; (452,464); (203,221); (249,243); T r0-k5-26 (k,0): 498; (469,475); (224,222); (245,253); T r0-k5-26 (k,1): 580; (524,512); (235,221); (289,291); T r0-k5-26 (p,0): 566; (513,495); (228,214); (285,281); T r0-k5-26 (p,1): 492; (460,456); (213,211); (247,245); T r3-k0-03 (k,0): 498; (475,469); (223,223); (252,246); T r3-k0-03 (k,1): 580; (515,521); (228,228); (287,293); T r3-k0-03 (p,0): 566; (506,502); (221,221); (285,281); T r3-k0-03 (p,1): 492; (457,459); (212,212); (245,247). Pairing inertia per sector: side S: exact inertia of the pairing G per sector: (474,470) (518,518) (506,502) (458,458); equal to that of C_s \u002B 100 G: True | side T: exact inertia of the pairing G per sector: (488,456) (532,504) (520,488) (472,444); equal to that of C_s \u002B 100 G: True"
+    },
+    {
+      "checkId": "E3-float-side-note-exponents-of-the-base-momentum-sectors",
+      "passed": true,
+      "detail": "FLOATING POINT, A LABELLED SIDE NOTE (no verdict rests on it; exact characteristic polynomials of degree 492-580 at a true critical point are out of reach within the limits, see the study text). Exponents s~ at xi -\u003E 0 = eigenvalues of -(A\u0027)^-1 S on the N dynamical directions (own Householder / shifted-QR routine; self-check: sum and sum of squares against the traces, largest relative defect 8.44E-017). Counts (purely imaginary / real / complex, tolerance 1e-6 relative) per side point sector: S r0-k5-25 (k,0): 14/48/436 of 498, |s~| in [1.2551, 140.67]; S r0-k5-25 (k,1): 20/60/500 of 580, |s~| in [0.3757, 196.59]; S r0-k5-25 (p,0): 26/48/492 of 566, |s~| in [1.3003, 877.04]; S r0-k5-25 (p,1): 20/44/428 of 492, |s~| in [0.9471, 120.22]; S r0-k1-05 (k,0): 34/64/400 of 498, |s~| in [0.2729, 128.55]; S r0-k1-05 (k,1): 24/48/508 of 580, |s~| in [0.3581, 163.92]; S r0-k1-05 (p,0): 40/62/464 of 566, |s~| in [0.4960, 301.15]; S r0-k1-05 (p,1): 26/42/424 of 492, |s~| in [0.2378, 81.33]; S r0-k5-26 (k,0): 28/50/420 of 498, |s~| in [1.0204, 303.31]; S r0-k5-26 (k,1): 26/58/496 of 580, |s~| in [0.3225, 462.03]; S r0-k5-26 (p,0): 28/46/492 of 566, |s~| in [0.6419, 311.03]; S r0-k5-26 (p,1): 22/70/400 of 492, |s~| in [0.5965, 179.06]; S r3-k0-03 (k,0): 18/48/432 of 498, |s~| in [0.3651, 69.03]; S r3-k0-03 (k,1): 26/42/512 of 580, |s~| in [0.2636, 104.42]; S r3-k0-03 (p,0): 16/62/488 of 566, |s~| in [0.3857, 49.89]; S r3-k0-03 (p,1): 14/42/436 of 492, |s~| in [0.4359, 69.14]; T r0-k5-25 (k,0): 14/48/436 of 498, |s~| in [1.2551, 140.67]; T r0-k5-25 (k,1): 20/60/500 of 580, |s~| in [0.3757, 196.59]; T r0-k5-25 (p,0): 26/48/492 of 566, |s~| in [1.3003, 877.04]; T r0-k5-25 (p,1): 20/44/428 of 492, |s~| in [0.9471, 120.22]; T r0-k1-05 (k,0): 34/64/400 of 498, |s~| in [0.2729, 128.55]; T r0-k1-05 (k,1): 24/48/508 of 580, |s~| in [0.3581, 163.92]; T r0-k1-05 (p,0): 40/62/464 of 566, |s~| in [0.4960, 301.15]; T r0-k1-05 (p,1): 26/42/424 of 492, |s~| in [0.2378, 81.33]; T r0-k5-26 (k,0): 28/50/420 of 498, |s~| in [1.0204, 303.31]; T r0-k5-26 (k,1): 26/58/496 of 580, |s~| in [0.3225, 462.03]; T r0-k5-26 (p,0): 28/46/492 of 566, |s~| in [0.6419, 311.03]; T r0-k5-26 (p,1): 22/70/400 of 492, |s~| in [0.5965, 179.06]; T r3-k0-03 (k,0): 18/48/432 of 498, |s~| in [0.3651, 69.03]; T r3-k0-03 (k,1): 26/42/512 of 580, |s~| in [0.2636, 104.42]; T r3-k0-03 (p,0): 16/62/488 of 566, |s~| in [0.3857, 49.89]; T r3-k0-03 (p,1): 14/42/436 of 492, |s~| in [0.4359, 69.14]. Reading: where exponents off the imaginary axis exist, I3 fails; the certified mixed index already excludes I3-I5 together. Semisimplicity (I5) is not decided by this note"
+    },
+    {
+      "checkId": "E4-thresholds-of-the-constant-on-the-base-momentum-sectors",
+      "passed": true,
+      "detail": "Zero displacement, mass form kappa G \u002B C_s on each sector (G even and C_s odd in the Clifford parity, so lambda^2 runs over the eigenvalues of G_ee^-1 C_eo G_oo^-1 C_oe). FLOAT SIDE NOTE: largest real root lambda_max and spectral radius per side, member and sector: side S, r = 0: lambda_max 3.9941 0.6223 0.7376 0.4692 (largest 3.9941), radius 26.2901 26.6059 28.4778 21.1157; side S, r = 1/2: lambda_max 3.4590 0.5389 0.6388 0.4063 (largest 3.4590), radius 22.7679 23.0414 24.6625 18.2867; side S, r = 2: lambda_max 45.5357 46.0827 49.3250 36.5734 (largest 49.3250), radius 45.5357 46.0827 49.3250 36.5734; side S, r = 3: lambda_max 74.3596 75.2528 80.5474 59.7242 (largest 80.5474), radius 74.3596 75.2528 80.5474 59.7242; side T, r = 0: lambda_max 3.9941 0.6223 0.7376 0.4692 (largest 3.9941), radius 26.2901 26.6059 28.4778 21.1157; side T, r = 1/2: lambda_max 3.4590 0.5389 0.6388 0.4063 (largest 3.4590), radius 22.7679 23.0414 24.6625 18.2867; side T, r = 2: lambda_max 45.5357 46.0827 49.3250 36.5734 (largest 49.3250), radius 45.5357 46.0827 49.3250 36.5734; side T, r = 3: lambda_max 74.3596 75.2528 80.5474 59.7242 (largest 80.5474), radius 74.3596 75.2528 80.5474 59.7242. CERTIFIED LOWER BOUNDS (exact inertia of kappa\u0027 G \u002B C_s at a rational kappa\u0027 = 0.995 x the float value differs from the pairing\u0027s, so a real root lies above kappa\u0027): obtained for 32 of 32 tried. A certified UPPER bound on these sectors (dimension about 1000) is NOT obtained: it needs the exact characteristic polynomial or an enclosure of the whole spectrum. At the selected small-constant points: inertia(K0) equals the pairing\u0027s in 2 of 32 sector-sides [certified]; float side note, largest real root of det(lambda G \u002B R(T~)) at the first selected point: S (k,0): 86.6178 against kappa = 5; S (k,1): 81.4445 against kappa = 5; S (p,0): 96.0205 against kappa = 5; S (p,1): 83.1515 against kappa = 5; T (k,0): 86.6178 against kappa = 5; T (k,1): 81.4445 against kappa = 5; T (p,0): 96.0205 against kappa = 5; T (p,1): 83.1515 against kappa = 5"
+    },
+    {
+      "checkId": "F1-verdict",
+      "passed": true,
+      "detail": "(a) Certified critical points examined: r = 0, kappa = 5: 61; r = 0, kappa = 1: 48; r = 0, kappa = 0: 36; r = 1/2, kappa = 1: 26; r = 1/2, kappa = 0: 24; r = 2, kappa = 1: 34; r = 2, kappa = 0: 34; r = 3, kappa = 1: 23; r = 3, kappa = 0: 34; total 320. (b) With a passing dilation block: 0; with a passing base-momentum sector: 0 of 4 examined. (c) Thresholds: on the dilation blocks at zero displacement the largest real root of the mass pencil is at most r = 0: 12.4472, r = 1/2: 10.7796, r = 2: 31.0900, r = 3: 50.7698 [exact, enclosures in the tables], and at the large-constant points of the earlier studies the constant exceeds lambda_max(T) on every block (D2): those inertia statements were automatic; on the base-momentum sectors at zero displacement the float values are r = 0: 3.99, r = 1/2: 3.46, r = 2: 49.32, r = 3: 80.55 [float side note with certified lower bounds, no certified upper bound]; at kappa \u003C= 5 the inertias differ from the pairing\u0027s at every one of the 320 points on some dilation block [certified]: there the statements depend on the critical point. (d) in the regime where the background matters (kappa = 5, 1, 0), NO sector passing the pre-fixed criteria was found among 320 certified critical points (1280 dilation blocks, all with a certified mixed index; 32 base-momentum sector-sides at 4 points, 32 certified as failing: mixed index). This is NOT a proof of non-existence: the list of critical points is a lower bound and every converged start of the own search gave a new point. (e) OUT OF REACH or not done: exact exponents of the base-momentum sectors (degree 492-580; floats only); the base-momentum stage at more than four points; a certified upper bound for the thresholds on the base-momentum sectors; fields with little-group spin; unitary sectors with determinant momentum; the connection problem; the other Clifford sign convention; an exhaustive list of critical points; critical points outside the stable subspace. Nothing here is compared with any measurement"
+    }
+  ],
+  "tables": {
+    "dilationSectorByPair": [
+      {
+        "r": "0",
+        "kappa": 5,
+        "points": 61,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 244,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          26,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          1,
+          19
+        ],
+        "positiveZMinMaxOf60": [
+          6,
+          17
+        ],
+        "smallestMinOfIndexPairOverBlocks": 9,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 61
+      },
+      {
+        "r": "0",
+        "kappa": 1,
+        "points": 48,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 192,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          26,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          2,
+          16
+        ],
+        "positiveZMinMaxOf60": [
+          7,
+          20
+        ],
+        "smallestMinOfIndexPairOverBlocks": 9,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 48
+      },
+      {
+        "r": "0",
+        "kappa": 0,
+        "points": 36,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 144,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          28,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          4,
+          17
+        ],
+        "positiveZMinMaxOf60": [
+          9,
+          22
+        ],
+        "smallestMinOfIndexPairOverBlocks": 8,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 36
+      },
+      {
+        "r": "1/2",
+        "kappa": 1,
+        "points": 26,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 104,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          32,
+          44
+        ],
+        "negativeZMinMaxOf60": [
+          3,
+          15
+        ],
+        "positiveZMinMaxOf60": [
+          11,
+          19
+        ],
+        "smallestMinOfIndexPairOverBlocks": 10,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 26
+      },
+      {
+        "r": "1/2",
+        "kappa": 0,
+        "points": 24,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 96,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          32,
+          44
+        ],
+        "negativeZMinMaxOf60": [
+          5,
+          14
+        ],
+        "positiveZMinMaxOf60": [
+          7,
+          19
+        ],
+        "smallestMinOfIndexPairOverBlocks": 9,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 24
+      },
+      {
+        "r": "2",
+        "kappa": 1,
+        "points": 34,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 136,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          30,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          4,
+          12
+        ],
+        "positiveZMinMaxOf60": [
+          9,
+          19
+        ],
+        "smallestMinOfIndexPairOverBlocks": 11,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 34
+      },
+      {
+        "r": "2",
+        "kappa": 0,
+        "points": 34,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 136,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          30,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          4,
+          13
+        ],
+        "positiveZMinMaxOf60": [
+          6,
+          21
+        ],
+        "smallestMinOfIndexPairOverBlocks": 10,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 34
+      },
+      {
+        "r": "3",
+        "kappa": 1,
+        "points": 23,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 92,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          32,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          1,
+          13
+        ],
+        "positiveZMinMaxOf60": [
+          7,
+          18
+        ],
+        "smallestMinOfIndexPairOverBlocks": 11,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 23
+      },
+      {
+        "r": "3",
+        "kappa": 0,
+        "points": 34,
+        "pointsWithAPassingDilationBlock": 0,
+        "blocksWithDefiniteIndex": 0,
+        "blocksWithMixedIndexCertified": 136,
+        "pointsWithAllZReal": 0,
+        "pointsWithAllZNegative": 0,
+        "nonRealZMinMaxOf60": [
+          30,
+          46
+        ],
+        "negativeZMinMaxOf60": [
+          3,
+          13
+        ],
+        "positiveZMinMaxOf60": [
+          8,
+          20
+        ],
+        "smallestMinOfIndexPairOverBlocks": 11,
+        "pointsWhereInertiaOfK0DiffersFromPairing": 34
+      }
+    ],
+    "thresholdsDilationZeroDisplacement": [
+      {
+        "r": "0",
+        "block": "p,P-",
+        "largestRealRootEnclosure": "[5.9999952, 6.0000047]",
+        "distinctRealRoots": 5,
+        "degree": 45,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "0",
+        "block": "p,P\u002B",
+        "largestRealRootEnclosure": "[6.3245501, 6.3245604]",
+        "distinctRealRoots": 9,
+        "degree": 49,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "0",
+        "block": "k,P\u002B",
+        "largestRealRootEnclosure": "[12.4471778, 12.4471998]",
+        "distinctRealRoots": 7,
+        "degree": 59,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "0",
+        "block": "k,P-",
+        "largestRealRootEnclosure": "[6.8705351, 6.8705463]",
+        "distinctRealRoots": 13,
+        "degree": 63,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "1/2",
+        "block": "p,P-",
+        "largestRealRootEnclosure": "[5.1961483, 5.1961565]",
+        "distinctRealRoots": 5,
+        "degree": 45,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "1/2",
+        "block": "p,P\u002B",
+        "largestRealRootEnclosure": "[5.4772212, 5.4772298]",
+        "distinctRealRoots": 9,
+        "degree": 49,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "1/2",
+        "block": "k,P\u002B",
+        "largestRealRootEnclosure": "[10.7795724, 10.7795910]",
+        "distinctRealRoots": 7,
+        "degree": 59,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "1/2",
+        "block": "k,P-",
+        "largestRealRootEnclosure": "[5.9500579, 5.9500675]",
+        "distinctRealRoots": 13,
+        "degree": 63,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "2",
+        "block": "p,P-",
+        "largestRealRootEnclosure": "[27.1374177, 27.1374673]",
+        "distinctRealRoots": 25,
+        "degree": 45,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "2",
+        "block": "p,P\u002B",
+        "largestRealRootEnclosure": "[27.3035259, 27.3035764]",
+        "distinctRealRoots": 21,
+        "degree": 49,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "2",
+        "block": "k,P\u002B",
+        "largestRealRootEnclosure": "[31.0900135, 31.0900707]",
+        "distinctRealRoots": 29,
+        "degree": 59,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "2",
+        "block": "k,P-",
+        "largestRealRootEnclosure": "[30.8616437, 30.8617010]",
+        "distinctRealRoots": 27,
+        "degree": 63,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "3",
+        "block": "p,P-",
+        "largestRealRootEnclosure": "[44.3152160, 44.3152999]",
+        "distinctRealRoots": 25,
+        "degree": 45,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "3",
+        "block": "p,P\u002B",
+        "largestRealRootEnclosure": "[44.5864715, 44.5865535]",
+        "distinctRealRoots": 21,
+        "degree": 49,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "3",
+        "block": "k,P\u002B",
+        "largestRealRootEnclosure": "[50.7697792, 50.7698745]",
+        "distinctRealRoots": 29,
+        "degree": 59,
+        "method": "Sturm counts at float-proposed test values"
+      },
+      {
+        "r": "3",
+        "block": "k,P-",
+        "largestRealRootEnclosure": "[50.3968524, 50.3969478]",
+        "distinctRealRoots": 27,
+        "degree": 63,
+        "method": "Sturm counts at float-proposed test values"
+      }
+    ],
+    "thresholdsDilationAtPerturbativePoints": [
+      {
+        "point": "pert-r0-k400",
+        "r": "0",
+        "kappa": "400",
+        "coordinateNorm": 0.018506,
+        "largestRealRootPerBlock": [
+          "[4.3517159, 4.3517242]",
+          "[4.6545744, 4.6545833]",
+          "[8.7566769, 8.7566936]",
+          "[3.5633468, 3.5633536]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          60,
+          0,
+          0
+        ]
+      },
+      {
+        "point": "pert-r0-k100",
+        "r": "0",
+        "kappa": "100",
+        "coordinateNorm": 0.068264,
+        "largestRealRootPerBlock": [
+          "[1.8503896, 1.8503931]",
+          "[2.0566928, 2.0566968]",
+          "[4.1202116, 4.1202195]",
+          "[2.9039419, 2.9039475]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          60,
+          0,
+          0
+        ]
+      },
+      {
+        "point": "pert-r0-k40",
+        "r": "0",
+        "kappa": "40",
+        "coordinateNorm": 0.135838,
+        "largestRealRootPerBlock": [
+          "[2.8128746, 2.8128800]",
+          "[3.0796540, 3.0796598]",
+          "[4.2323795, 4.2323875]",
+          "[3.7961262, 3.7961334]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          60,
+          0,
+          0
+        ]
+      },
+      {
+        "point": "pert-r0-k20",
+        "r": "0",
+        "kappa": "20",
+        "coordinateNorm": 0.213525,
+        "largestRealRootPerBlock": [
+          "[3.3015024, 3.3015087]",
+          "[3.8185294, 3.8185366]",
+          "[4.6878770, 4.6878859]",
+          "[4.4384656, 4.4384741]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          58,
+          0,
+          2
+        ]
+      },
+      {
+        "point": "pert-r0-k12",
+        "r": "0",
+        "kappa": "12",
+        "coordinateNorm": 0.327386,
+        "largestRealRootPerBlock": [
+          "[3.4930173, 3.4930239]",
+          "[4.5940815, 4.5940903]",
+          "[5.3010268, 5.3010369]",
+          "[5.4063644, 5.4063747]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          60,
+          0,
+          0
+        ]
+      },
+      {
+        "point": "pert-r1/2-k100",
+        "r": "1/2",
+        "kappa": "100",
+        "coordinateNorm": 0.069584,
+        "largestRealRootPerBlock": [
+          "[1.4747166, 1.4747194]",
+          "[1.6607702, 1.6607734]",
+          "[3.7783179, 3.7783251]",
+          "[2.4258551, 2.4258597]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          60,
+          0,
+          0
+        ]
+      },
+      {
+        "point": "pert-r1/2-k20",
+        "r": "1/2",
+        "kappa": "20",
+        "coordinateNorm": 0.223646,
+        "largestRealRootPerBlock": [
+          "[2.7960199, 2.7960253]",
+          "[3.1760507, 3.1760568]",
+          "[4.0027028, 4.0027104]",
+          "[3.7459056, 3.7459127]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            8,
+            18
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            28,
+            8
+          ]
+        ],
+        "zNegPosNonReal": [
+          58,
+          0,
+          2
+        ]
+      },
+      {
+        "point": "pert-r2-k400",
+        "r": "2",
+        "kappa": "400",
+        "coordinateNorm": 0.019037,
+        "largestRealRootPerBlock": [
+          "[35.0034823, 35.0035491]",
+          "[35.0901066, 35.0901736]",
+          "[40.0258157, 40.0258921]",
+          "[39.9303779, 39.9304541]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "zNegPosNonReal": [
+          0,
+          60,
+          0
+        ]
+      },
+      {
+        "point": "pert-r2-k200",
+        "r": "2",
+        "kappa": "200",
+        "coordinateNorm": 0.041066,
+        "largestRealRootPerBlock": [
+          "[44.6542365, 44.6543217]",
+          "[44.7004725, 44.7005578]",
+          "[51.0967694, 51.0968669]",
+          "[51.0519198, 51.0520172]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "zNegPosNonReal": [
+          0,
+          60,
+          0
+        ]
+      },
+      {
+        "point": "pert-r3-k800",
+        "r": "3",
+        "kappa": "800",
+        "coordinateNorm": 0.009464,
+        "largestRealRootPerBlock": [
+          "[54.6799737, 54.6800780]",
+          "[54.8384725, 54.8385771]",
+          "[62.5333056, 62.5334249]",
+          "[62.3535847, 62.3537036]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "zNegPosNonReal": [
+          0,
+          60,
+          0
+        ]
+      },
+      {
+        "point": "pert-r3-k400",
+        "r": "3",
+        "kappa": "400",
+        "coordinateNorm": 0.019821,
+        "largestRealRootPerBlock": [
+          "[66.5344197, 66.5345466]",
+          "[66.6301306, 66.6302577]",
+          "[76.0937192, 76.0938643]",
+          "[75.9967302, 75.9968752]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": true,
+        "inertiaOfK0EqualsPairingOnAllBlocks": true,
+        "index": [
+          [
+            13,
+            13
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            18,
+            18
+          ]
+        ],
+        "zNegPosNonReal": [
+          0,
+          60,
+          0
+        ]
+      }
+    ],
+    "thresholdsDilationAtSelectedSmallConstantPoints": [
+      {
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "coordinateNorm": 1.603408,
+        "largestRealRootPerBlock": [
+          "[70.1185536, 70.1186874]",
+          "[97.5727194, 97.5729055]",
+          "[59.9049926, 59.9051069]",
+          "[57.5473515, 57.5474613]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": false,
+        "inertiaOfK0EqualsPairingOnAllBlocks": false,
+        "index": [
+          [
+            11,
+            15
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            23,
+            13
+          ]
+        ],
+        "zNegPosNonReal": [
+          19,
+          15,
+          26
+        ]
+      },
+      {
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "coordinateNorm": 0.39154,
+        "largestRealRootPerBlock": [
+          "[11.5472588, 11.5472809]",
+          "[28.4628585, 28.4629127]",
+          "[22.0464294, 22.0464715]",
+          "[8.9751067, 8.9751238]"
+        ],
+        "methodPerBlock": [
+          "Sturm counts at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "Sturm counts at float-proposed test values",
+          "Sturm counts at float-proposed test values"
+        ],
+        "automatic": false,
+        "inertiaOfK0EqualsPairingOnAllBlocks": false,
+        "index": [
+          [
+            14,
+            12
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            16,
+            20
+          ]
+        ],
+        "zNegPosNonReal": [
+          14,
+          20,
+          26
+        ]
+      },
+      {
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "coordinateNorm": 1.640213,
+        "largestRealRootPerBlock": [
+          "[16.2849873, 16.2850184]",
+          "[4.1079910, 4.1079988]",
+          "[66.7766006, 66.7767280]",
+          "[115.7933329, 115.7935538]"
+        ],
+        "methodPerBlock": [
+          "Sturm counts at float-proposed test values",
+          "Sturm counts at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": false,
+        "inertiaOfK0EqualsPairingOnAllBlocks": false,
+        "index": [
+          [
+            11,
+            15
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            20,
+            16
+          ]
+        ],
+        "zNegPosNonReal": [
+          15,
+          17,
+          28
+        ]
+      },
+      {
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "coordinateNorm": 0.206924,
+        "largestRealRootPerBlock": [
+          "[24.5955445, 24.5955914]",
+          "[2.5565593, 2.5565642]",
+          "[70.3672239, 70.3673581]",
+          "[68.9954433, 68.9955749]"
+        ],
+        "methodPerBlock": [
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "Sturm counts at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values",
+          "sign change and Descartes\u0027 rule at float-proposed test values"
+        ],
+        "automatic": false,
+        "inertiaOfK0EqualsPairingOnAllBlocks": false,
+        "index": [
+          [
+            12,
+            14
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            17,
+            19
+          ]
+        ],
+        "zNegPosNonReal": [
+          13,
+          17,
+          30
+        ]
+      }
+    ],
+    "baseMomentumSectors": [
+      {
+        "side": "S",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(472,472)",
+        "inertiaOnKernel": "(228,218)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          244,
+          254
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          244,
+          254
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          474,
+          470
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.557E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (484 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 14,
+          "real": 48,
+          "complex": 436,
+          "smallestModulus": 1.255085,
+          "largestModulus": 140.6696,
+          "largestRealPart": 112.9532,
+          "traceSelfCheck": "1.30E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 86.6178
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(517,519)",
+        "inertiaOnKernel": "(229,227)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          288,
+          292
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          288,
+          292
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          518,
+          518
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.976E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (560 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 20,
+          "real": 60,
+          "complex": 500,
+          "smallestModulus": 0.375665,
+          "largestModulus": 196.5905,
+          "largestRealPart": 193.1567,
+          "traceSelfCheck": "1.11E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 81.4445
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(506,502)",
+        "inertiaOnKernel": "(224,218)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          282,
+          284
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          282,
+          284
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          506,
+          502
+        ],
+        "inertiaOfK0EqualsPairing": true,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "3.904E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (540 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 26,
+          "real": 48,
+          "complex": 492,
+          "smallestModulus": 1.300332,
+          "largestModulus": 877.0396,
+          "largestRealPart": 877.0396,
+          "traceSelfCheck": "5.22E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 96.0205
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(457,459)",
+        "inertiaOnKernel": "(211,213)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          246,
+          246
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          246,
+          246
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          458,
+          458
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "9.765E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (472 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 20,
+          "real": 44,
+          "complex": 428,
+          "smallestModulus": 0.947125,
+          "largestModulus": 120.2185,
+          "largestRealPart": 94.6486,
+          "traceSelfCheck": "8.11E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 83.1515
+      },
+      {
+        "side": "S",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(472,472)",
+        "inertiaOnKernel": "(218,228)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          254,
+          244
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          254,
+          244
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          474,
+          470
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "4.122E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (464 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 34,
+          "real": 64,
+          "complex": 400,
+          "smallestModulus": 0.272908,
+          "largestModulus": 128.5526,
+          "largestRealPart": 128.5526,
+          "traceSelfCheck": "1.16E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(516,520)",
+        "inertiaOnKernel": "(226,230)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          290,
+          290
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          290,
+          290
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          518,
+          518
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.670E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (556 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 24,
+          "real": 48,
+          "complex": 508,
+          "smallestModulus": 0.358107,
+          "largestModulus": 163.9187,
+          "largestRealPart": 163.9187,
+          "traceSelfCheck": "8.87E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(503,505)",
+        "inertiaOnKernel": "(216,226)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          287,
+          279
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          287,
+          279
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          506,
+          502
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.444E-004",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (526 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 40,
+          "real": 62,
+          "complex": 464,
+          "smallestModulus": 0.496,
+          "largestModulus": 301.1507,
+          "largestRealPart": 301.1507,
+          "traceSelfCheck": "2.85E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(456,460)",
+        "inertiaOnKernel": "(209,215)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          247,
+          245
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          247,
+          245
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          458,
+          458
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.145E-004",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (466 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 26,
+          "real": 42,
+          "complex": 424,
+          "smallestModulus": 0.237809,
+          "largestModulus": 81.3277,
+          "largestRealPart": 78.9485,
+          "traceSelfCheck": "8.89E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(471,473)",
+        "inertiaOnKernel": "(222,224)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          249,
+          249
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          249,
+          249
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          474,
+          470
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.771E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (470 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 28,
+          "real": 50,
+          "complex": 420,
+          "smallestModulus": 1.020384,
+          "largestModulus": 303.3104,
+          "largestRealPart": 279.1001,
+          "traceSelfCheck": "5.36E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(518,518)",
+        "inertiaOnKernel": "(227,229)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          291,
+          289
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          291,
+          289
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          518,
+          518
+        ],
+        "inertiaOfK0EqualsPairing": true,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.849E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (554 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 26,
+          "real": 58,
+          "complex": 496,
+          "smallestModulus": 0.322491,
+          "largestModulus": 462.031,
+          "largestRealPart": 462.031,
+          "traceSelfCheck": "2.41E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(505,503)",
+        "inertiaOnKernel": "(222,220)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          283,
+          283
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          283,
+          283
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          506,
+          502
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.471E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (538 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 28,
+          "real": 46,
+          "complex": 492,
+          "smallestModulus": 0.6419,
+          "largestModulus": 311.0305,
+          "largestRealPart": 284.485,
+          "traceSelfCheck": "1.75E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(456,460)",
+        "inertiaOnKernel": "(211,213)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          245,
+          247
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          245,
+          247
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          458,
+          458
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "4.823E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (470 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 22,
+          "real": 70,
+          "complex": 400,
+          "smallestModulus": 0.596542,
+          "largestModulus": 179.0628,
+          "largestRealPart": 136.0478,
+          "traceSelfCheck": "2.02E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(473,471)",
+        "inertiaOnKernel": "(221,225)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          252,
+          246
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          252,
+          246
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          474,
+          470
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "3.375E-004",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (480 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 18,
+          "real": 48,
+          "complex": 432,
+          "smallestModulus": 0.365111,
+          "largestModulus": 69.0284,
+          "largestRealPart": 69.0284,
+          "traceSelfCheck": "2.50E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(517,519)",
+        "inertiaOnKernel": "(228,228)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          289,
+          291
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          289,
+          291
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          518,
+          518
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.262E-003",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (554 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 26,
+          "real": 42,
+          "complex": 512,
+          "smallestModulus": 0.263562,
+          "largestModulus": 104.4214,
+          "largestRealPart": 104.4214,
+          "traceSelfCheck": "2.10E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(504,504)",
+        "inertiaOnKernel": "(221,221)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          283,
+          283
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          283,
+          283
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          506,
+          502
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.070E-003",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (550 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 16,
+          "real": 62,
+          "complex": 488,
+          "smallestModulus": 0.385739,
+          "largestModulus": 49.8898,
+          "largestRealPart": 42.5325,
+          "traceSelfCheck": "2.00E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "S",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(459,457)",
+        "inertiaOnKernel": "(214,210)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          245,
+          247
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          245,
+          247
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          458,
+          458
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.541E-003",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (478 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 14,
+          "real": 42,
+          "complex": 436,
+          "smallestModulus": 0.435933,
+          "largestModulus": 69.1396,
+          "largestRealPart": 69.1396,
+          "traceSelfCheck": "6.48E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(500,444)",
+        "inertiaOnKernel": "(250,196)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          250,
+          248
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          250,
+          248
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          488,
+          456
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.557E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (484 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 14,
+          "real": 48,
+          "complex": 436,
+          "smallestModulus": 1.255085,
+          "largestModulus": 140.6696,
+          "largestRealPart": 112.9532,
+          "traceSelfCheck": "8.44E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 86.6178
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(503,533)",
+        "inertiaOnKernel": "(213,243)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          290,
+          290
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          290,
+          290
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          532,
+          504
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.976E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (560 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 20,
+          "real": 60,
+          "complex": 500,
+          "smallestModulus": 0.375665,
+          "largestModulus": 196.5905,
+          "largestRealPart": 193.1567,
+          "traceSelfCheck": "1.11E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 81.4445
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(492,516)",
+        "inertiaOnKernel": "(210,232)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          282,
+          284
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          282,
+          284
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          520,
+          488
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "3.904E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (540 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 26,
+          "real": 48,
+          "complex": 492,
+          "smallestModulus": 1.300332,
+          "largestModulus": 877.0396,
+          "largestRealPart": 877.0396,
+          "traceSelfCheck": "5.22E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 96.0205
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-25",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(485,431)",
+        "inertiaOnKernel": "(235,189)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          250,
+          242
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          250,
+          242
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          472,
+          444
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "9.765E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (472 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 20,
+          "real": 44,
+          "complex": 428,
+          "smallestModulus": 0.947125,
+          "largestModulus": 120.2185,
+          "largestRealPart": 94.6486,
+          "traceSelfCheck": "8.11E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": 83.1515
+      },
+      {
+        "side": "T",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(464,480)",
+        "inertiaOnKernel": "(212,234)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          252,
+          246
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          252,
+          246
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          488,
+          456
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "4.122E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (464 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 34,
+          "real": 64,
+          "complex": 400,
+          "smallestModulus": 0.272908,
+          "largestModulus": 128.5526,
+          "largestRealPart": 128.5526,
+          "traceSelfCheck": "1.16E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(530,506)",
+        "inertiaOnKernel": "(240,216)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          290,
+          290
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          290,
+          290
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          532,
+          504
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.670E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (556 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 24,
+          "real": 48,
+          "complex": 508,
+          "smallestModulus": 0.358107,
+          "largestModulus": 163.9187,
+          "largestRealPart": 163.9187,
+          "traceSelfCheck": "8.87E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(511,497)",
+        "inertiaOnKernel": "(230,212)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          281,
+          285
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          281,
+          285
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          520,
+          488
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.444E-004",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (526 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 40,
+          "real": 62,
+          "complex": 464,
+          "smallestModulus": 0.496,
+          "largestModulus": 301.1507,
+          "largestRealPart": 301.1507,
+          "traceSelfCheck": "2.85E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k1-05",
+        "r": "0",
+        "kappa": "1",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(452,464)",
+        "inertiaOnKernel": "(203,221)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          249,
+          243
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          249,
+          243
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          472,
+          444
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "1.145E-004",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (466 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 26,
+          "real": 42,
+          "complex": 424,
+          "smallestModulus": 0.237809,
+          "largestModulus": 81.3277,
+          "largestRealPart": 78.9485,
+          "traceSelfCheck": "8.89E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(469,475)",
+        "inertiaOnKernel": "(224,222)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          245,
+          253
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          245,
+          253
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          488,
+          456
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.771E-005",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (470 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 28,
+          "real": 50,
+          "complex": 420,
+          "smallestModulus": 1.020384,
+          "largestModulus": 303.3104,
+          "largestRealPart": 279.1001,
+          "traceSelfCheck": "5.36E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(524,512)",
+        "inertiaOnKernel": "(235,221)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          289,
+          291
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          289,
+          291
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          532,
+          504
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.849E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (554 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 26,
+          "real": 58,
+          "complex": 496,
+          "smallestModulus": 0.322491,
+          "largestModulus": 462.031,
+          "largestRealPart": 462.031,
+          "traceSelfCheck": "2.41E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(513,495)",
+        "inertiaOnKernel": "(228,214)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          285,
+          281
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          285,
+          281
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          520,
+          488
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.471E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (538 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 28,
+          "real": 46,
+          "complex": 492,
+          "smallestModulus": 0.6419,
+          "largestModulus": 311.0305,
+          "largestRealPart": 284.485,
+          "traceSelfCheck": "1.75E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r0-k5-26",
+        "r": "0",
+        "kappa": "5",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(460,456)",
+        "inertiaOnKernel": "(213,211)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          247,
+          245
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          247,
+          245
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          472,
+          444
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "4.823E-006",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (470 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 22,
+          "real": 70,
+          "complex": 400,
+          "smallestModulus": 0.596542,
+          "largestModulus": 179.0628,
+          "largestRealPart": 136.0478,
+          "traceSelfCheck": "2.02E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(k,0)",
+        "dimension": 944,
+        "exponentsN": 498,
+        "kernelOfLeadingMatrix": 446,
+        "inertiaK0": "(475,469)",
+        "inertiaOnKernel": "(223,223)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          252,
+          246
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          252,
+          246
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          488,
+          456
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "3.375E-004",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (480 of 498 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 498,
+          "purelyImaginary": 18,
+          "real": 48,
+          "complex": 432,
+          "smallestModulus": 0.365111,
+          "largestModulus": 69.0284,
+          "largestRealPart": 69.0284,
+          "traceSelfCheck": "2.50E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(k,1)",
+        "dimension": 1036,
+        "exponentsN": 580,
+        "kernelOfLeadingMatrix": 456,
+        "inertiaK0": "(515,521)",
+        "inertiaOnKernel": "(228,228)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          287,
+          293
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          287,
+          293
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          532,
+          504
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.262E-003",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (554 of 580 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 580,
+          "purelyImaginary": 26,
+          "real": 42,
+          "complex": 512,
+          "smallestModulus": 0.263562,
+          "largestModulus": 104.4214,
+          "largestRealPart": 104.4214,
+          "traceSelfCheck": "2.10E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(p,0)",
+        "dimension": 1008,
+        "exponentsN": 566,
+        "kernelOfLeadingMatrix": 442,
+        "inertiaK0": "(506,502)",
+        "inertiaOnKernel": "(221,221)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          285,
+          281
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          285,
+          281
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          520,
+          488
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.070E-003",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (550 of 566 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 566,
+          "purelyImaginary": 16,
+          "real": 62,
+          "complex": 488,
+          "smallestModulus": 0.385739,
+          "largestModulus": 49.8898,
+          "largestRealPart": 42.5325,
+          "traceSelfCheck": "2.00E-017"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      },
+      {
+        "side": "T",
+        "point": "r3-k0-03",
+        "r": "3",
+        "kappa": "0",
+        "sector": "(p,1)",
+        "dimension": 916,
+        "exponentsN": 492,
+        "kernelOfLeadingMatrix": 424,
+        "inertiaK0": "(457,459)",
+        "inertiaOnKernel": "(212,212)",
+        "certifiedAtTruePoint": true,
+        "kernelCompressionNonSingular": true,
+        "indexOfDynamicalPart": [
+          245,
+          247
+        ],
+        "massFormDefinite": false,
+        "indexDefinite": false,
+        "indexMixed": true,
+        "indexLowerBoundsWithoutClosure": [
+          245,
+          247
+        ],
+        "failsCertified": true,
+        "inertiaOfPairing": [
+          472,
+          444
+        ],
+        "inertiaOfK0EqualsPairing": false,
+        "pencilFullRankModP": true,
+        "largestRelativeDiagonalPerturbation": "2.541E-003",
+        "verdict": "FAILS",
+        "failedCriterion": "I3-I5 jointly [certified]; float side note: I3 fails (478 of 492 exponents are not purely imaginary)",
+        "floatSideNoteExponents": {
+          "computed": true,
+          "count": 492,
+          "purelyImaginary": 14,
+          "real": 42,
+          "complex": 436,
+          "smallestModulus": 0.435933,
+          "largestModulus": 69.1396,
+          "largestRealPart": 69.1396,
+          "traceSelfCheck": "6.48E-018"
+        },
+        "floatSideNoteLargestRealRootOfMassPencil": "not computed"
+      }
+    ],
+    "thresholdsBaseMomentumZeroDisplacement": [
+      {
+        "side": "S",
+        "r": "0",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 3.99413,
+        "floatSpectralRadius": 26.29007,
+        "certifiedLowerBound": "4069/1024",
+        "inertiaJustBelow": "(475,469)"
+      },
+      {
+        "side": "S",
+        "r": "0",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 0.62231,
+        "floatSpectralRadius": 26.60587,
+        "certifiedLowerBound": "317/512",
+        "inertiaJustBelow": "(517,519)"
+      },
+      {
+        "side": "S",
+        "r": "0",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 0.73757,
+        "floatSpectralRadius": 28.47779,
+        "certifiedLowerBound": "751/1024",
+        "inertiaJustBelow": "(505,503)"
+      },
+      {
+        "side": "S",
+        "r": "0",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 0.4692,
+        "floatSpectralRadius": 21.11569,
+        "certifiedLowerBound": "239/512",
+        "inertiaJustBelow": "(459,457)"
+      },
+      {
+        "side": "S",
+        "r": "1/2",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 3.45902,
+        "floatSpectralRadius": 22.76787,
+        "certifiedLowerBound": "881/256",
+        "inertiaJustBelow": "(475,469)"
+      },
+      {
+        "side": "S",
+        "r": "1/2",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 0.53893,
+        "floatSpectralRadius": 23.04136,
+        "certifiedLowerBound": "549/1024",
+        "inertiaJustBelow": "(517,519)"
+      },
+      {
+        "side": "S",
+        "r": "1/2",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 0.63876,
+        "floatSpectralRadius": 24.66249,
+        "certifiedLowerBound": "325/512",
+        "inertiaJustBelow": "(505,503)"
+      },
+      {
+        "side": "S",
+        "r": "1/2",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 0.40634,
+        "floatSpectralRadius": 18.28672,
+        "certifiedLowerBound": "207/512",
+        "inertiaJustBelow": "(459,457)"
+      },
+      {
+        "side": "S",
+        "r": "2",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 45.53574,
+        "floatSpectralRadius": 45.53574,
+        "certifiedLowerBound": "46395/1024",
+        "inertiaJustBelow": "(475,469)"
+      },
+      {
+        "side": "S",
+        "r": "2",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 46.08272,
+        "floatSpectralRadius": 46.08272,
+        "certifiedLowerBound": "5869/128",
+        "inertiaJustBelow": "(517,519)"
+      },
+      {
+        "side": "S",
+        "r": "2",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 49.32498,
+        "floatSpectralRadius": 49.32498,
+        "certifiedLowerBound": "3141/64",
+        "inertiaJustBelow": "(507,501)"
+      },
+      {
+        "side": "S",
+        "r": "2",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 36.57344,
+        "floatSpectralRadius": 36.57344,
+        "certifiedLowerBound": "37263/1024",
+        "inertiaJustBelow": "(457,459)"
+      },
+      {
+        "side": "S",
+        "r": "3",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 74.35956,
+        "floatSpectralRadius": 74.35956,
+        "certifiedLowerBound": "75763/1024",
+        "inertiaJustBelow": "(475,469)"
+      },
+      {
+        "side": "S",
+        "r": "3",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 75.25277,
+        "floatSpectralRadius": 75.25277,
+        "certifiedLowerBound": "76673/1024",
+        "inertiaJustBelow": "(517,519)"
+      },
+      {
+        "side": "S",
+        "r": "3",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 80.54736,
+        "floatSpectralRadius": 80.54736,
+        "certifiedLowerBound": "20517/256",
+        "inertiaJustBelow": "(507,501)"
+      },
+      {
+        "side": "S",
+        "r": "3",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 59.72418,
+        "floatSpectralRadius": 59.72418,
+        "certifiedLowerBound": "60851/1024",
+        "inertiaJustBelow": "(457,459)"
+      },
+      {
+        "side": "T",
+        "r": "0",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 3.99413,
+        "floatSpectralRadius": 26.29007,
+        "certifiedLowerBound": "4069/1024",
+        "inertiaJustBelow": "(489,455)"
+      },
+      {
+        "side": "T",
+        "r": "0",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 0.62231,
+        "floatSpectralRadius": 26.60587,
+        "certifiedLowerBound": "317/512",
+        "inertiaJustBelow": "(531,505)"
+      },
+      {
+        "side": "T",
+        "r": "0",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 0.73757,
+        "floatSpectralRadius": 28.47779,
+        "certifiedLowerBound": "751/1024",
+        "inertiaJustBelow": "(519,489)"
+      },
+      {
+        "side": "T",
+        "r": "0",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 0.4692,
+        "floatSpectralRadius": 21.11569,
+        "certifiedLowerBound": "239/512",
+        "inertiaJustBelow": "(473,443)"
+      },
+      {
+        "side": "T",
+        "r": "1/2",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 3.45902,
+        "floatSpectralRadius": 22.76787,
+        "certifiedLowerBound": "881/256",
+        "inertiaJustBelow": "(489,455)"
+      },
+      {
+        "side": "T",
+        "r": "1/2",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 0.53893,
+        "floatSpectralRadius": 23.04136,
+        "certifiedLowerBound": "549/1024",
+        "inertiaJustBelow": "(531,505)"
+      },
+      {
+        "side": "T",
+        "r": "1/2",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 0.63876,
+        "floatSpectralRadius": 24.66249,
+        "certifiedLowerBound": "325/512",
+        "inertiaJustBelow": "(519,489)"
+      },
+      {
+        "side": "T",
+        "r": "1/2",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 0.40634,
+        "floatSpectralRadius": 18.28672,
+        "certifiedLowerBound": "207/512",
+        "inertiaJustBelow": "(473,443)"
+      },
+      {
+        "side": "T",
+        "r": "2",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 45.53574,
+        "floatSpectralRadius": 45.53574,
+        "certifiedLowerBound": "46395/1024",
+        "inertiaJustBelow": "(489,455)"
+      },
+      {
+        "side": "T",
+        "r": "2",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 46.08272,
+        "floatSpectralRadius": 46.08272,
+        "certifiedLowerBound": "5869/128",
+        "inertiaJustBelow": "(531,505)"
+      },
+      {
+        "side": "T",
+        "r": "2",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 49.32498,
+        "floatSpectralRadius": 49.32498,
+        "certifiedLowerBound": "3141/64",
+        "inertiaJustBelow": "(519,489)"
+      },
+      {
+        "side": "T",
+        "r": "2",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 36.57344,
+        "floatSpectralRadius": 36.57344,
+        "certifiedLowerBound": "37263/1024",
+        "inertiaJustBelow": "(471,445)"
+      },
+      {
+        "side": "T",
+        "r": "3",
+        "sector": "(k,0)",
+        "floatLargestRealRoot": 74.35956,
+        "floatSpectralRadius": 74.35956,
+        "certifiedLowerBound": "75763/1024",
+        "inertiaJustBelow": "(489,455)"
+      },
+      {
+        "side": "T",
+        "r": "3",
+        "sector": "(k,1)",
+        "floatLargestRealRoot": 75.25277,
+        "floatSpectralRadius": 75.25277,
+        "certifiedLowerBound": "76673/1024",
+        "inertiaJustBelow": "(531,505)"
+      },
+      {
+        "side": "T",
+        "r": "3",
+        "sector": "(p,0)",
+        "floatLargestRealRoot": 80.54736,
+        "floatSpectralRadius": 80.54736,
+        "certifiedLowerBound": "20517/256",
+        "inertiaJustBelow": "(519,489)"
+      },
+      {
+        "side": "T",
+        "r": "3",
+        "sector": "(p,1)",
+        "floatLargestRealRoot": 59.72418,
+        "floatSpectralRadius": 59.72418,
+        "certifiedLowerBound": "60851/1024",
+        "inertiaJustBelow": "(471,445)"
+      }
+    ],
+    "criticalPointCounts": [
+      {
+        "r": "0",
+        "kappa": 5,
+        "startingGuessesPhase679": 31,
+        "startingGuessesOwnSearch": 30,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 61,
+        "ofWhichFromPhase679": 31
+      },
+      {
+        "r": "0",
+        "kappa": 1,
+        "startingGuessesPhase679": 26,
+        "startingGuessesOwnSearch": 22,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 48,
+        "ofWhichFromPhase679": 26
+      },
+      {
+        "r": "0",
+        "kappa": 0,
+        "startingGuessesPhase679": 22,
+        "startingGuessesOwnSearch": 14,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 36,
+        "ofWhichFromPhase679": 22
+      },
+      {
+        "r": "1/2",
+        "kappa": 1,
+        "startingGuessesPhase679": 0,
+        "startingGuessesOwnSearch": 26,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 26,
+        "ofWhichFromPhase679": 0
+      },
+      {
+        "r": "1/2",
+        "kappa": 0,
+        "startingGuessesPhase679": 0,
+        "startingGuessesOwnSearch": 24,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 24,
+        "ofWhichFromPhase679": 0
+      },
+      {
+        "r": "2",
+        "kappa": 1,
+        "startingGuessesPhase679": 0,
+        "startingGuessesOwnSearch": 34,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 34,
+        "ofWhichFromPhase679": 0
+      },
+      {
+        "r": "2",
+        "kappa": 0,
+        "startingGuessesPhase679": 0,
+        "startingGuessesOwnSearch": 34,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 34,
+        "ofWhichFromPhase679": 0
+      },
+      {
+        "r": "3",
+        "kappa": 1,
+        "startingGuessesPhase679": 0,
+        "startingGuessesOwnSearch": 23,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 23,
+        "ofWhichFromPhase679": 0
+      },
+      {
+        "r": "3",
+        "kappa": 0,
+        "startingGuessesPhase679": 0,
+        "startingGuessesOwnSearch": 34,
+        "noPointCertificate": 0,
+        "notSeparatedFromAnEarlierPoint": 0,
+        "certifiedPairwiseDistinct": 34,
+        "ofWhichFromPhase679": 0
+      }
+    ],
+    "criticalPointsCompact": {
+      "legend": "label | action density at the centre | coordinate norm over that of the source | per block (p,P-), (p,P\u002B), (k,P\u002B), (k,P-): [(index\u002B, index-) negative/positive/non-real z]",
+      "rows": [
+        "r0-k5-00 | I = -5.038507136 | |T|/|c| = 0.0402 | [(11,15) 2/3/8] [(15,13) 3/3/8] [(13,17) 4/3/8] [(19,17) 1/5/12]",
+        "r0-k5-01 | I = 8.286487571 | |T|/|c| = 0.0410 | [(14,12) 3/4/6] [(13,15) 1/1/12] [(13,17) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k5-02 | I = 2.994918286 | |T|/|c| = 0.0563 | [(12,14) 1/4/8] [(15,13) 3/3/8] [(14,16) 1/4/10] [(21,15) 5/3/10]",
+        "r0-k5-03 | I = 1.292049719 | |T|/|c| = 0.0573 | [(13,13) 2/1/10] [(14,14) 0/4/10] [(12,18) 3/2/10] [(20,16) 4/2/12]",
+        "r0-k5-04 | I = 4.019225962 | |T|/|c| = 0.0629 | [(11,15) 2/3/8] [(16,12) 2/4/8] [(14,16) 1/4/10] [(18,18) 4/4/10]",
+        "r0-k5-05 | I = 3.798322657 | |T|/|c| = 0.0652 | [(14,12) 5/2/6] [(14,14) 2/4/8] [(14,16) 1/2/12] [(18,18) 2/4/12]",
+        "r0-k5-06 | I = 5.616849613 | |T|/|c| = 0.0690 | [(13,13) 2/5/6] [(15,13) 3/1/10] [(14,16) 3/2/10] [(20,16) 2/2/14]",
+        "r0-k5-07 | I = -3.533784973 | |T|/|c| = 0.0849 | [(14,12) 3/2/8] [(14,14) 2/4/8] [(13,17) 4/1/10] [(20,16) 2/6/10]",
+        "r0-k5-08 | I = -0.979189898 | |T|/|c| = 0.0858 | [(12,14) 1/4/8] [(16,12) 2/2/10] [(14,16) 3/2/10] [(18,18) 2/4/12]",
+        "r0-k5-09 | I = -18.994764760 | |T|/|c| = 0.0884 | [(14,12) 3/2/8] [(15,13) 1/3/10] [(14,16) 1/4/10] [(19,17) 3/3/12]",
+        "r0-k5-10 | I = 1.381033164 | |T|/|c| = 0.0935 | [(14,12) 1/2/10] [(14,14) 0/4/10] [(16,14) 1/4/10] [(16,20) 4/4/10]",
+        "r0-k5-11 | I = 9.042639000 | |T|/|c| = 0.0973 | [(13,13) 2/3/8] [(16,12) 2/4/8] [(13,17) 4/3/8] [(19,17) 3/3/12]",
+        "r0-k5-12 | I = 10.569603774 | |T|/|c| = 0.1079 | [(14,12) 3/4/6] [(15,13) 3/5/6] [(14,16) 1/4/10] [(16,20) 2/2/14]",
+        "r0-k5-13 | I = 4.278637289 | |T|/|c| = 0.1113 | [(12,14) 3/2/8] [(14,14) 0/2/12] [(15,15) 4/1/10] [(18,18) 0/2/16]",
+        "r0-k5-14 | I = 4.845882855 | |T|/|c| = 0.1150 | [(15,11) 2/3/8] [(13,15) 1/1/12] [(15,15) 2/3/10] [(18,18) 2/2/14]",
+        "r0-k5-15 | I = 7.598104448 | |T|/|c| = 0.1168 | [(11,15) 4/1/8] [(15,13) 1/1/12] [(11,19) 4/3/8] [(21,15) 5/3/10]",
+        "r0-k5-16 | I = 9.877195747 | |T|/|c| = 0.1446 | [(13,13) 2/3/8] [(16,12) 2/2/10] [(13,17) 2/5/8] [(21,15) 3/3/12]",
+        "r0-k5-17 | I = 10.567670169 | |T|/|c| = 0.1468 | [(12,14) 1/4/8] [(17,11) 3/3/8] [(12,18) 3/2/10] [(18,18) 2/2/14]",
+        "r0-k5-18 | I = 1.247608287 | |T|/|c| = 0.1568 | [(13,13) 2/1/10] [(15,13) 3/1/10] [(14,16) 3/4/8] [(20,16) 2/4/12]",
+        "r0-k5-19 | I = 8.214036646 | |T|/|c| = 0.1659 | [(15,11) 2/3/8] [(11,17) 3/3/8] [(14,16) 1/6/8] [(20,16) 2/4/12]",
+        "r0-k5-20 | I = 6.955635685 | |T|/|c| = 0.1855 | [(11,15) 4/3/6] [(18,10) 4/4/6] [(14,16) 1/4/10] [(20,16) 4/6/8]",
+        "r0-k5-21 | I = 2.030220122 | |T|/|c| = 0.1864 | [(12,14) 3/4/6] [(14,14) 4/2/8] [(13,17) 4/1/10] [(19,17) 3/3/12]",
+        "r0-k5-22 | I = 0.339599811 | |T|/|c| = 0.1969 | [(12,14) 5/0/8] [(15,13) 3/3/8] [(14,16) 3/4/8] [(22,14) 4/2/12]",
+        "r0-k5-23 | I = 11.379451202 | |T|/|c| = 0.2054 | [(14,12) 3/2/8] [(12,16) 2/2/10] [(16,14) 3/0/12] [(18,18) 0/6/12]",
+        "r0-k5-24 | I = 24.798552462 | |T|/|c| = 0.2080 | [(11,15) 2/3/8] [(13,15) 3/5/6] [(14,16) 1/4/10] [(19,17) 3/5/10]",
+        "r0-k5-25 | I = -3.830905093 | |T|/|c| = 0.2152 | [(11,15) 4/5/4] [(19,9) 5/3/6] [(10,20) 5/4/6] [(23,13) 5/3/10]",
+        "r0-k5-26 | I = 29.427220820 | |T|/|c| = 0.2201 | [(11,15) 2/5/6] [(18,10) 6/2/6] [(12,18) 3/8/4] [(20,16) 4/2/12]",
+        "r0-k5-27 | I = 8.466855459 | |T|/|c| = 0.2264 | [(13,13) 0/3/10] [(15,13) 3/3/8] [(15,15) 0/5/10] [(17,19) 3/3/12]",
+        "r0-k5-28 | I = 3.472634574 | |T|/|c| = 0.2414 | [(14,12) 1/2/10] [(14,14) 2/2/10] [(14,16) 1/6/8] [(20,16) 2/6/10]",
+        "r0-k5-29 | I = 16.422277786 | |T|/|c| = 0.2770 | [(11,15) 2/5/6] [(17,11) 5/1/8] [(10,20) 5/2/8] [(22,14) 4/4/10]",
+        "r0-k5-30 | I = 98.225439889 | |T|/|c| = 0.6226 | [(13,13) 2/3/8] [(14,14) 2/4/8] [(14,16) 3/2/10] [(17,19) 1/5/12]",
+        "r0-k5-31 | I = 3.126763309 | |T|/|c| = 0.0182 | [(13,13) 4/3/6] [(14,14) 2/2/10] [(13,17) 4/5/6] [(20,16) 2/2/14]",
+        "r0-k5-32 | I = 3.488453564 | |T|/|c| = 0.0414 | [(12,14) 3/4/6] [(16,12) 2/2/10] [(15,15) 4/3/8] [(20,16) 4/2/12]",
+        "r0-k5-33 | I = 3.102012571 | |T|/|c| = 0.0419 | [(13,13) 2/3/8] [(14,14) 2/2/10] [(13,17) 2/3/10] [(20,16) 2/2/14]",
+        "r0-k5-34 | I = 4.694317235 | |T|/|c| = 0.0529 | [(14,12) 1/2/10] [(13,15) 3/3/8] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k5-35 | I = 5.748972169 | |T|/|c| = 0.0625 | [(13,13) 2/1/10] [(13,15) 3/3/8] [(12,18) 3/4/8] [(17,19) 1/3/14]",
+        "r0-k5-36 | I = 1.086754441 | |T|/|c| = 0.0640 | [(11,15) 2/3/8] [(17,11) 3/1/10] [(11,19) 4/3/8] [(21,15) 3/7/8]",
+        "r0-k5-37 | I = 2.205969538 | |T|/|c| = 0.0667 | [(13,13) 2/1/10] [(14,14) 4/6/4] [(13,17) 2/5/8] [(19,17) 1/5/12]",
+        "r0-k5-38 | I = 34.395715289 | |T|/|c| = 0.0783 | [(15,11) 2/1/10] [(12,16) 2/2/10] [(13,17) 2/5/8] [(17,19) 3/5/10]",
+        "r0-k5-39 | I = 10.642023649 | |T|/|c| = 0.0809 | [(13,13) 4/1/8] [(16,12) 2/2/10] [(13,17) 2/3/10] [(18,18) 2/6/10]",
+        "r0-k5-40 | I = 6.147287844 | |T|/|c| = 0.0835 | [(13,13) 0/1/12] [(15,13) 1/3/10] [(13,17) 2/3/10] [(19,17) 1/5/12]",
+        "r0-k5-41 | I = 3.071911284 | |T|/|c| = 0.0879 | [(10,16) 3/4/6] [(16,12) 2/2/10] [(12,18) 3/6/6] [(19,17) 5/1/12]",
+        "r0-k5-42 | I = 2.356268472 | |T|/|c| = 0.0915 | [(12,14) 3/2/8] [(16,12) 2/4/8] [(11,19) 4/3/8] [(22,14) 6/0/12]",
+        "r0-k5-43 | I = 15.881875525 | |T|/|c| = 0.0926 | [(14,12) 3/0/10] [(15,13) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k5-44 | I = 11.176370467 | |T|/|c| = 0.1040 | [(13,13) 2/3/8] [(15,13) 1/5/8] [(14,16) 3/4/8] [(19,17) 1/1/16]",
+        "r0-k5-45 | I = 2.283477712 | |T|/|c| = 0.1040 | [(10,16) 3/2/8] [(16,12) 2/4/8] [(12,18) 3/4/8] [(19,17) 3/5/10]",
+        "r0-k5-46 | I = 7.136386986 | |T|/|c| = 0.1074 | [(11,15) 4/3/6] [(18,10) 4/2/8] [(14,16) 3/2/10] [(19,17) 3/3/12]",
+        "r0-k5-47 | I = 13.725037399 | |T|/|c| = 0.1169 | [(13,13) 2/3/8] [(13,15) 3/3/8] [(14,16) 1/4/10] [(16,20) 2/4/12]",
+        "r0-k5-48 | I = 6.425100840 | |T|/|c| = 0.1262 | [(14,12) 1/2/10] [(13,15) 1/1/12] [(12,18) 3/2/10] [(23,13) 5/1/12]",
+        "r0-k5-49 | I = 1.196048277 | |T|/|c| = 0.1292 | [(12,14) 3/2/8] [(16,12) 2/4/8] [(12,18) 5/2/8] [(21,15) 5/3/10]",
+        "r0-k5-50 | I = 6.711513638 | |T|/|c| = 0.1369 | [(12,14) 3/2/8] [(14,14) 2/4/8] [(12,18) 5/2/8] [(19,17) 5/5/8]",
+        "r0-k5-51 | I = 19.384868884 | |T|/|c| = 0.1383 | [(12,14) 1/2/10] [(16,12) 2/4/8] [(12,18) 5/4/6] [(20,16) 2/2/14]",
+        "r0-k5-52 | I = 14.093169788 | |T|/|c| = 0.1406 | [(14,12) 3/2/8] [(16,12) 2/2/10] [(13,17) 2/1/12] [(20,16) 2/6/10]",
+        "r0-k5-53 | I = 7.589413500 | |T|/|c| = 0.1470 | [(13,13) 2/1/10] [(15,13) 3/5/6] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k5-54 | I = 8.183940627 | |T|/|c| = 0.1576 | [(12,14) 1/0/12] [(15,13) 1/1/12] [(13,17) 2/5/8] [(19,17) 3/3/12]",
+        "r0-k5-55 | I = 21.055704396 | |T|/|c| = 0.1596 | [(13,13) 0/3/10] [(14,14) 0/4/10] [(14,16) 1/2/12] [(18,18) 0/4/14]",
+        "r0-k5-56 | I = 0.933971077 | |T|/|c| = 0.1921 | [(14,12) 1/4/8] [(14,14) 4/4/6] [(14,16) 3/2/10] [(21,15) 3/3/12]",
+        "r0-k5-57 | I = 3.175268663 | |T|/|c| = 0.2065 | [(15,11) 2/1/10] [(13,15) 3/3/8] [(15,15) 2/1/12] [(19,17) 1/5/12]",
+        "r0-k5-58 | I = 13.512270710 | |T|/|c| = 0.2513 | [(13,13) 2/1/10] [(14,14) 2/2/10] [(11,19) 4/5/6] [(19,17) 3/5/10]",
+        "r0-k5-59 | I = 18.656655030 | |T|/|c| = 0.3934 | [(16,10) 3/2/8] [(11,17) 3/3/8] [(14,16) 3/2/10] [(17,19) 3/3/12]",
+        "r0-k5-60 | I = 19.094052001 | |T|/|c| = 0.4615 | [(13,13) 2/3/8] [(12,16) 2/2/10] [(15,15) 0/3/12] [(18,18) 4/4/10]",
+        "r0-k1-00 | I = 2.547939842 | |T|/|c| = 0.0377 | [(13,13) 2/3/8] [(13,15) 3/1/10] [(14,16) 1/4/10] [(17,19) 5/5/8]",
+        "r0-k1-01 | I = 1.512102561 | |T|/|c| = 0.0397 | [(12,14) 1/8/4] [(13,15) 5/3/6] [(14,16) 1/0/14] [(18,18) 2/6/10]",
+        "r0-k1-02 | I = 4.063329835 | |T|/|c| = 0.0420 | [(16,10) 5/0/8] [(10,18) 4/2/8] [(17,13) 4/3/8] [(15,21) 3/3/12]",
+        "r0-k1-03 | I = 2.094499483 | |T|/|c| = 0.0507 | [(14,12) 3/4/6] [(14,14) 2/4/8] [(15,15) 2/1/12] [(17,19) 3/3/12]",
+        "r0-k1-04 | I = 2.244631957 | |T|/|c| = 0.0520 | [(13,13) 0/5/8] [(15,13) 3/1/10] [(14,16) 3/4/8] [(18,18) 2/4/12]",
+        "r0-k1-05 | I = -0.584736900 | |T|/|c| = 0.0525 | [(14,12) 1/6/6] [(12,16) 4/6/4] [(16,14) 5/2/8] [(16,20) 4/6/8]",
+        "r0-k1-06 | I = -0.507864060 | |T|/|c| = 0.0632 | [(13,13) 2/5/6] [(14,14) 2/4/8] [(13,17) 4/3/8] [(19,17) 1/5/12]",
+        "r0-k1-07 | I = -1.549998243 | |T|/|c| = 0.0638 | [(9,17) 4/1/8] [(19,9) 5/3/6] [(13,17) 2/1/12] [(22,14) 4/6/8]",
+        "r0-k1-08 | I = 2.298102128 | |T|/|c| = 0.0731 | [(13,13) 0/5/8] [(12,16) 2/4/8] [(15,15) 0/3/12] [(19,17) 3/3/12]",
+        "r0-k1-09 | I = -2.579726365 | |T|/|c| = 0.0837 | [(14,12) 1/2/10] [(13,15) 3/1/10] [(15,15) 0/5/10] [(19,17) 5/5/8]",
+        "r0-k1-10 | I = 3.702359104 | |T|/|c| = 0.0837 | [(14,12) 3/4/6] [(14,14) 0/2/12] [(15,15) 4/5/6] [(17,19) 3/3/12]",
+        "r0-k1-11 | I = 2.556422484 | |T|/|c| = 0.0851 | [(12,14) 1/2/10] [(16,12) 4/4/6] [(14,16) 3/2/10] [(18,18) 4/4/10]",
+        "r0-k1-12 | I = 1.546459548 | |T|/|c| = 0.0975 | [(13,13) 0/3/10] [(15,13) 1/3/10] [(12,18) 3/4/8] [(22,14) 4/6/8]",
+        "r0-k1-13 | I = 0.361866227 | |T|/|c| = 0.1043 | [(13,13) 2/3/8] [(12,16) 2/2/10] [(16,14) 3/0/12] [(16,20) 4/2/12]",
+        "r0-k1-14 | I = 1.052548307 | |T|/|c| = 0.1061 | [(13,13) 2/1/10] [(15,13) 3/3/8] [(15,15) 2/3/10] [(19,17) 1/3/14]",
+        "r0-k1-15 | I = 3.828144936 | |T|/|c| = 0.1108 | [(14,12) 1/4/8] [(14,14) 2/4/8] [(14,16) 1/4/10] [(20,16) 2/4/12]",
+        "r0-k1-16 | I = -2.975592478 | |T|/|c| = 0.1109 | [(12,14) 3/6/4] [(15,13) 1/5/8] [(16,14) 5/2/8] [(17,19) 1/5/12]",
+        "r0-k1-17 | I = 5.608305058 | |T|/|c| = 0.1128 | [(14,12) 1/4/8] [(12,16) 2/2/10] [(16,14) 1/6/8] [(19,17) 3/7/8]",
+        "r0-k1-18 | I = 0.160091348 | |T|/|c| = 0.1156 | [(13,13) 2/3/8] [(14,14) 0/4/10] [(12,18) 3/2/10] [(19,17) 1/5/12]",
+        "r0-k1-19 | I = 1.869851662 | |T|/|c| = 0.1229 | [(11,15) 2/5/6] [(14,14) 2/4/8] [(15,15) 4/3/8] [(17,19) 1/5/12]",
+        "r0-k1-20 | I = -2.807086099 | |T|/|c| = 0.1356 | [(12,14) 3/4/6] [(17,11) 5/3/6] [(14,16) 3/4/8] [(18,18) 4/4/10]",
+        "r0-k1-21 | I = -1.071311965 | |T|/|c| = 0.1356 | [(12,14) 1/4/8] [(14,14) 2/4/8] [(14,16) 1/6/8] [(19,17) 1/5/12]",
+        "r0-k1-22 | I = -4.176538321 | |T|/|c| = 0.1488 | [(10,16) 3/0/10] [(15,13) 3/3/8] [(14,16) 3/2/10] [(19,17) 1/5/12]",
+        "r0-k1-23 | I = 2.385229771 | |T|/|c| = 0.1494 | [(13,13) 0/3/10] [(14,14) 4/4/6] [(17,13) 4/1/10] [(18,18) 2/6/10]",
+        "r0-k1-24 | I = 3.881189122 | |T|/|c| = 0.1509 | [(13,13) 0/3/10] [(14,14) 2/4/8] [(16,14) 1/4/10] [(17,19) 3/3/12]",
+        "r0-k1-25 | I = 0.615375020 | |T|/|c| = 0.3345 | [(11,15) 2/1/10] [(14,14) 0/2/12] [(13,17) 2/3/10] [(20,16) 6/6/6]",
+        "r0-k1-26 | I = 3.337350316 | |T|/|c| = 0.0148 | [(15,11) 2/5/6] [(10,18) 4/4/6] [(16,14) 1/2/12] [(16,20) 4/6/8]",
+        "r0-k1-27 | I = 1.844000279 | |T|/|c| = 0.0162 | [(13,13) 0/5/8] [(15,13) 3/3/8] [(14,16) 1/2/12] [(18,18) 2/4/12]",
+        "r0-k1-28 | I = 1.841074821 | |T|/|c| = 0.0326 | [(14,12) 3/2/8] [(14,14) 2/4/8] [(14,16) 1/4/10] [(18,18) 2/4/12]",
+        "r0-k1-29 | I = 1.740073769 | |T|/|c| = 0.0511 | [(13,13) 2/3/8] [(15,13) 1/3/10] [(15,15) 2/1/12] [(19,17) 3/3/12]",
+        "r0-k1-30 | I = 3.559211982 | |T|/|c| = 0.0556 | [(14,12) 3/4/6] [(13,15) 1/5/8] [(17,13) 2/5/8] [(17,19) 1/3/14]",
+        "r0-k1-31 | I = 4.632219102 | |T|/|c| = 0.0585 | [(14,12) 3/4/6] [(14,14) 0/4/10] [(14,16) 3/2/10] [(18,18) 2/6/10]",
+        "r0-k1-32 | I = 1.737703505 | |T|/|c| = 0.0589 | [(13,13) 0/3/10] [(12,16) 2/4/8] [(15,15) 0/1/14] [(18,18) 0/4/14]",
+        "r0-k1-33 | I = 3.755065987 | |T|/|c| = 0.0648 | [(14,12) 1/2/10] [(16,12) 6/2/6] [(14,16) 3/6/6] [(19,17) 3/5/10]",
+        "r0-k1-34 | I = 1.440770633 | |T|/|c| = 0.0650 | [(13,13) 2/3/8] [(11,17) 3/3/8] [(14,16) 3/4/8] [(17,19) 5/3/10]",
+        "r0-k1-35 | I = 0.707506116 | |T|/|c| = 0.0701 | [(12,14) 1/2/10] [(13,15) 3/3/8] [(14,16) 1/6/8] [(17,19) 1/5/12]",
+        "r0-k1-36 | I = 1.533594231 | |T|/|c| = 0.0723 | [(12,14) 3/2/8] [(15,13) 1/3/10] [(13,17) 2/3/10] [(21,15) 5/3/10]",
+        "r0-k1-37 | I = 1.034377657 | |T|/|c| = 0.0757 | [(11,15) 2/3/8] [(15,13) 3/1/10] [(13,17) 4/5/6] [(20,16) 2/4/12]",
+        "r0-k1-38 | I = 4.119050962 | |T|/|c| = 0.1038 | [(13,13) 2/1/10] [(14,14) 2/4/8] [(15,15) 2/5/8] [(18,18) 2/2/14]",
+        "r0-k1-39 | I = 4.604712978 | |T|/|c| = 0.1197 | [(13,13) 0/3/10] [(13,15) 1/3/10] [(14,16) 3/4/8] [(18,18) 0/4/14]",
+        "r0-k1-40 | I = 6.027408758 | |T|/|c| = 0.1208 | [(14,12) 3/0/10] [(14,14) 0/4/10] [(13,17) 2/3/10] [(18,18) 0/2/16]",
+        "r0-k1-41 | I = -2.050954866 | |T|/|c| = 0.1342 | [(11,15) 2/5/6] [(16,12) 2/2/10] [(14,16) 1/2/12] [(21,15) 3/1/14]",
+        "r0-k1-42 | I = 2.304258686 | |T|/|c| = 0.1389 | [(10,16) 3/2/8] [(14,14) 4/0/10] [(14,16) 3/4/8] [(18,18) 2/8/8]",
+        "r0-k1-43 | I = 3.727423556 | |T|/|c| = 0.1408 | [(11,15) 2/5/6] [(16,12) 2/4/8] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k1-44 | I = 1.074227108 | |T|/|c| = 0.1459 | [(15,11) 4/3/6] [(14,14) 2/4/8] [(15,15) 2/3/10] [(18,18) 4/2/12]",
+        "r0-k1-45 | I = 3.601044781 | |T|/|c| = 0.1760 | [(13,13) 0/3/10] [(14,14) 0/4/10] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k1-46 | I = 4.069186391 | |T|/|c| = 0.2029 | [(13,13) 2/3/8] [(13,15) 1/3/10] [(14,16) 3/4/8] [(15,21) 5/3/10]",
+        "r0-k1-47 | I = 3.405336224 | |T|/|c| = 0.2426 | [(13,13) 2/1/10] [(14,14) 2/4/8] [(16,14) 3/2/10] [(16,20) 2/4/12]",
+        "r0-k0-00 | I = 0.097120893 | |T|/|c| = 0.0272 | [(13,13) 0/5/8] [(13,15) 1/5/8] [(16,14) 3/4/8] [(16,20) 2/4/12]",
+        "r0-k0-01 | I = 1.231384978 | |T|/|c| = 0.0304 | [(13,13) 4/1/8] [(15,13) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k0-02 | I = 0.623846739 | |T|/|c| = 0.0376 | [(13,13) 2/3/8] [(15,13) 3/3/8] [(17,13) 2/3/10] [(19,17) 3/1/14]",
+        "r0-k0-03 | I = 0.922581136 | |T|/|c| = 0.0380 | [(12,14) 1/2/10] [(14,14) 0/4/10] [(16,14) 1/4/10] [(18,18) 2/4/12]",
+        "r0-k0-04 | I = 0.729160922 | |T|/|c| = 0.0475 | [(17,9) 4/5/4] [(12,16) 2/4/8] [(15,15) 0/1/14] [(17,19) 3/3/12]",
+        "r0-k0-05 | I = -0.691683592 | |T|/|c| = 0.0501 | [(13,13) 2/5/6] [(15,13) 1/3/10] [(14,16) 1/2/12] [(19,17) 3/3/12]",
+        "r0-k0-06 | I = -0.581093574 | |T|/|c| = 0.0639 | [(14,12) 1/4/8] [(14,14) 2/4/8] [(17,13) 2/3/10] [(17,19) 3/3/12]",
+        "r0-k0-07 | I = 0.937561301 | |T|/|c| = 0.0673 | [(12,14) 3/4/6] [(13,15) 3/5/6] [(14,16) 3/2/10] [(17,19) 5/5/8]",
+        "r0-k0-08 | I = 2.706529946 | |T|/|c| = 0.0700 | [(14,12) 3/2/8] [(11,17) 5/3/6] [(17,13) 2/5/8] [(17,19) 1/7/10]",
+        "r0-k0-09 | I = 2.094240243 | |T|/|c| = 0.0770 | [(13,13) 2/3/8] [(13,15) 1/1/12] [(15,15) 0/3/12] [(18,18) 2/2/14]",
+        "r0-k0-10 | I = 1.592650002 | |T|/|c| = 0.0787 | [(14,12) 1/6/6] [(12,16) 2/2/10] [(17,13) 2/7/6] [(17,19) 1/7/10]",
+        "r0-k0-11 | I = 1.532278836 | |T|/|c| = 0.0814 | [(16,10) 3/4/6] [(13,15) 3/3/8] [(16,14) 1/2/12] [(17,19) 5/5/8]",
+        "r0-k0-12 | I = -0.536101307 | |T|/|c| = 0.0959 | [(12,14) 3/2/8] [(14,14) 4/4/6] [(14,16) 1/2/12] [(20,16) 2/4/12]",
+        "r0-k0-13 | I = 0.384181616 | |T|/|c| = 0.0970 | [(15,11) 2/3/8] [(14,14) 0/2/12] [(15,15) 0/5/10] [(20,16) 2/4/12]",
+        "r0-k0-14 | I = -3.496892512 | |T|/|c| = 0.1055 | [(12,14) 1/2/10] [(17,11) 3/5/6] [(15,15) 2/5/8] [(18,18) 2/2/14]",
+        "r0-k0-15 | I = 1.727771097 | |T|/|c| = 0.1269 | [(14,12) 3/4/6] [(13,15) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r0-k0-16 | I = -2.374162022 | |T|/|c| = 0.1270 | [(13,13) 0/3/10] [(13,15) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/6/10]",
+        "r0-k0-17 | I = -0.433667508 | |T|/|c| = 0.1328 | [(14,12) 1/4/8] [(13,15) 1/1/12] [(14,16) 3/6/6] [(18,18) 4/2/12]",
+        "r0-k0-18 | I = 2.971265999 | |T|/|c| = 0.1336 | [(12,14) 1/4/8] [(15,13) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/2/14]",
+        "r0-k0-19 | I = 4.772582730 | |T|/|c| = 0.1700 | [(14,12) 1/6/6] [(12,16) 2/4/8] [(16,14) 5/2/8] [(16,20) 4/6/8]",
+        "r0-k0-20 | I = 2.386108866 | |T|/|c| = 0.1820 | [(11,15) 2/3/8] [(14,14) 0/2/12] [(16,14) 3/6/6] [(17,19) 3/5/10]",
+        "r0-k0-21 | I = 1.615153750 | |T|/|c| = 0.2872 | [(11,15) 2/5/6] [(14,14) 2/4/8] [(14,16) 1/6/8] [(16,20) 4/6/8]",
+        "r0-k0-22 | I = 2.309513245 | |T|/|c| = 0.0229 | [(13,13) 0/3/10] [(14,14) 2/2/10] [(15,15) 0/3/12] [(18,18) 6/4/8]",
+        "r0-k0-23 | I = -0.126429402 | |T|/|c| = 0.0429 | [(12,14) 3/4/6] [(14,14) 2/4/8] [(14,16) 1/4/10] [(19,17) 1/3/14]",
+        "r0-k0-24 | I = -0.353686147 | |T|/|c| = 0.0467 | [(12,14) 3/6/4] [(14,14) 2/4/8] [(17,13) 2/5/8] [(18,18) 4/6/8]",
+        "r0-k0-25 | I = 2.465018701 | |T|/|c| = 0.0529 | [(14,12) 1/2/10] [(15,13) 1/3/10] [(14,16) 3/2/10] [(19,17) 1/5/12]",
+        "r0-k0-26 | I = -0.614787702 | |T|/|c| = 0.0630 | [(10,16) 3/0/10] [(15,13) 3/3/8] [(15,15) 2/3/10] [(19,17) 1/3/14]",
+        "r0-k0-27 | I = -1.383901771 | |T|/|c| = 0.0664 | [(14,12) 1/2/10] [(15,13) 1/5/8] [(16,14) 3/4/8] [(19,17) 1/3/14]",
+        "r0-k0-28 | I = -1.786118940 | |T|/|c| = 0.0775 | [(12,14) 1/4/8] [(14,14) 4/4/6] [(15,15) 0/1/14] [(18,18) 2/4/12]",
+        "r0-k0-29 | I = -4.579518136 | |T|/|c| = 0.0940 | [(8,18) 5/4/4] [(19,9) 5/3/6] [(13,17) 4/3/8] [(21,15) 3/3/12]",
+        "r0-k0-30 | I = 0.884000792 | |T|/|c| = 0.1125 | [(13,13) 2/5/6] [(14,14) 0/4/10] [(15,15) 2/3/10] [(17,19) 3/7/8]",
+        "r0-k0-31 | I = 8.309986312 | |T|/|c| = 0.1294 | [(15,11) 2/3/8] [(10,18) 4/4/6] [(16,14) 3/4/8] [(16,20) 4/4/10]",
+        "r0-k0-32 | I = 1.252273120 | |T|/|c| = 0.1382 | [(14,12) 3/4/6] [(12,16) 2/6/6] [(17,13) 2/3/10] [(14,22) 4/4/10]",
+        "r0-k0-33 | I = 3.982425488 | |T|/|c| = 0.1549 | [(13,13) 2/3/8] [(12,16) 2/2/10] [(15,15) 2/3/10] [(18,18) 4/8/6]",
+        "r0-k0-34 | I = 1.863717064 | |T|/|c| = 0.1656 | [(12,14) 1/2/10] [(14,14) 2/2/10] [(14,16) 3/2/10] [(21,15) 3/5/10]",
+        "r0-k0-35 | I = 3.873358850 | |T|/|c| = 0.2029 | [(13,13) 0/3/10] [(14,14) 0/4/10] [(16,14) 3/4/8] [(16,20) 4/4/10]",
+        "r1/2-k1-00 | I = 0.899887642 | |T|/|c| = 0.0460 | [(12,14) 1/4/8] [(15,13) 1/3/10] [(14,16) 3/4/8] [(19,17) 3/3/12]",
+        "r1/2-k1-01 | I = 1.469787446 | |T|/|c| = 0.0518 | [(14,12) 3/4/6] [(12,16) 2/2/10] [(16,14) 1/2/12] [(17,19) 1/7/10]",
+        "r1/2-k1-02 | I = 1.029477743 | |T|/|c| = 0.0613 | [(13,13) 0/3/10] [(14,14) 2/2/10] [(15,15) 2/3/10] [(17,19) 3/3/12]",
+        "r1/2-k1-03 | I = 1.429438854 | |T|/|c| = 0.0623 | [(13,13) 0/5/8] [(15,13) 1/3/10] [(14,16) 1/6/8] [(19,17) 1/3/14]",
+        "r1/2-k1-04 | I = 3.089789690 | |T|/|c| = 0.0719 | [(13,13) 4/3/6] [(12,16) 2/4/8] [(14,16) 3/4/8] [(17,19) 1/5/12]",
+        "r1/2-k1-05 | I = 1.252710470 | |T|/|c| = 0.0774 | [(15,11) 2/3/8] [(14,14) 2/2/10] [(14,16) 1/4/10] [(19,17) 3/5/10]",
+        "r1/2-k1-06 | I = 3.594053874 | |T|/|c| = 0.0789 | [(16,10) 3/4/6] [(12,16) 2/4/8] [(16,14) 3/2/10] [(17,19) 3/5/10]",
+        "r1/2-k1-07 | I = 2.853367959 | |T|/|c| = 0.0830 | [(16,10) 3/2/8] [(11,17) 3/7/4] [(16,14) 1/2/12] [(16,20) 4/4/10]",
+        "r1/2-k1-08 | I = 1.703718135 | |T|/|c| = 0.0975 | [(14,12) 3/4/6] [(15,13) 1/3/10] [(14,16) 1/4/10] [(18,18) 2/4/12]",
+        "r1/2-k1-09 | I = 2.664615262 | |T|/|c| = 0.0977 | [(15,11) 2/3/8] [(13,15) 1/5/8] [(14,16) 1/2/12] [(15,21) 3/7/8]",
+        "r1/2-k1-10 | I = 1.054274306 | |T|/|c| = 0.0982 | [(14,12) 1/2/10] [(13,15) 1/3/10] [(15,15) 2/5/8] [(19,17) 3/1/14]",
+        "r1/2-k1-11 | I = 1.432428638 | |T|/|c| = 0.1036 | [(13,13) 0/1/12] [(13,15) 1/5/8] [(16,14) 1/4/10] [(14,22) 4/4/10]",
+        "r1/2-k1-12 | I = 3.568327890 | |T|/|c| = 0.1049 | [(13,13) 0/1/12] [(14,14) 2/6/6] [(12,18) 3/4/8] [(17,19) 3/5/10]",
+        "r1/2-k1-13 | I = 2.594715620 | |T|/|c| = 0.1054 | [(14,12) 1/2/10] [(12,16) 2/2/10] [(16,14) 3/4/8] [(17,19) 1/3/14]",
+        "r1/2-k1-14 | I = 1.356362987 | |T|/|c| = 0.1106 | [(13,13) 2/3/8] [(15,13) 3/5/6] [(15,15) 2/3/10] [(20,16) 2/2/14]",
+        "r1/2-k1-15 | I = 1.836300893 | |T|/|c| = 0.1111 | [(13,13) 2/1/10] [(15,13) 3/3/8] [(14,16) 1/4/10] [(19,17) 3/7/8]",
+        "r1/2-k1-16 | I = 3.999625927 | |T|/|c| = 0.1116 | [(11,15) 2/3/8] [(17,11) 3/3/8] [(13,17) 2/3/10] [(21,15) 5/5/8]",
+        "r1/2-k1-17 | I = 1.877674906 | |T|/|c| = 0.1205 | [(13,13) 4/5/4] [(13,15) 1/5/8] [(13,17) 4/3/8] [(19,17) 1/3/14]",
+        "r1/2-k1-18 | I = 1.850709615 | |T|/|c| = 0.1252 | [(15,11) 2/3/8] [(13,15) 1/3/10] [(16,14) 3/4/8] [(17,19) 1/5/12]",
+        "r1/2-k1-19 | I = 4.235230894 | |T|/|c| = 0.1481 | [(13,13) 2/3/8] [(13,15) 3/3/8] [(16,14) 5/4/6] [(17,19) 1/5/12]",
+        "r1/2-k1-20 | I = 1.430047718 | |T|/|c| = 0.1676 | [(12,14) 5/0/8] [(15,13) 3/3/8] [(15,15) 4/5/6] [(21,15) 3/5/10]",
+        "r1/2-k1-21 | I = 3.062171684 | |T|/|c| = 0.1915 | [(14,12) 3/2/8] [(13,15) 3/3/8] [(18,12) 3/2/10] [(15,21) 5/5/8]",
+        "r1/2-k1-22 | I = 4.461608322 | |T|/|c| = 0.2287 | [(14,12) 3/2/8] [(12,16) 2/4/8] [(14,16) 3/4/8] [(16,20) 4/2/12]",
+        "r1/2-k1-23 | I = 8.319928593 | |T|/|c| = 0.2936 | [(14,12) 1/4/8] [(15,13) 3/3/8] [(14,16) 3/6/6] [(18,18) 2/6/10]",
+        "r1/2-k1-24 | I = 2.465384135 | |T|/|c| = 0.3074 | [(11,15) 2/3/8] [(15,13) 3/5/6] [(13,17) 2/5/8] [(20,16) 2/2/14]",
+        "r1/2-k1-25 | I = 5.128297433 | |T|/|c| = 0.3655 | [(13,13) 0/1/12] [(14,14) 0/4/10] [(16,14) 1/4/10] [(18,18) 4/2/12]",
+        "r1/2-k0-00 | I = -0.522490268 | |T|/|c| = 0.0142 | [(13,13) 2/3/8] [(16,12) 2/4/8] [(14,16) 3/6/6] [(20,16) 2/6/10]",
+        "r1/2-k0-01 | I = -0.842181772 | |T|/|c| = 0.0273 | [(12,14) 1/2/10] [(14,14) 0/4/10] [(14,16) 3/2/10] [(18,18) 2/6/10]",
+        "r1/2-k0-02 | I = -0.969179343 | |T|/|c| = 0.0302 | [(13,13) 2/3/8] [(15,13) 3/3/8] [(14,16) 3/4/8] [(18,18) 6/4/8]",
+        "r1/2-k0-03 | I = 2.468766490 | |T|/|c| = 0.0321 | [(15,11) 4/3/6] [(12,16) 2/2/10] [(15,15) 2/1/12] [(19,17) 3/7/8]",
+        "r1/2-k0-04 | I = -0.569129148 | |T|/|c| = 0.0326 | [(12,14) 3/2/8] [(18,10) 4/2/8] [(13,17) 2/3/10] [(20,16) 4/8/6]",
+        "r1/2-k0-05 | I = 1.558049994 | |T|/|c| = 0.0400 | [(15,11) 4/3/6] [(12,16) 2/2/10] [(17,13) 2/1/12] [(16,20) 2/2/14]",
+        "r1/2-k0-06 | I = 0.489960946 | |T|/|c| = 0.0465 | [(14,12) 1/4/8] [(16,12) 2/2/10] [(15,15) 4/3/8] [(19,17) 1/7/10]",
+        "r1/2-k0-07 | I = 0.691915927 | |T|/|c| = 0.0587 | [(14,12) 3/2/8] [(14,14) 2/4/8] [(16,14) 1/2/12] [(17,19) 3/5/10]",
+        "r1/2-k0-08 | I = -3.201460778 | |T|/|c| = 0.0668 | [(12,14) 1/4/8] [(15,13) 1/3/10] [(15,15) 2/3/10] [(17,19) 3/3/12]",
+        "r1/2-k0-09 | I = 1.032023342 | |T|/|c| = 0.0737 | [(11,15) 2/3/8] [(16,12) 2/6/6] [(15,15) 2/3/10] [(19,17) 1/1/16]",
+        "r1/2-k0-10 | I = 4.160370264 | |T|/|c| = 0.0769 | [(15,11) 2/3/8] [(9,19) 5/1/8] [(16,14) 3/4/8] [(16,20) 4/4/10]",
+        "r1/2-k0-11 | I = 2.000803978 | |T|/|c| = 0.0861 | [(14,12) 3/2/8] [(13,15) 1/5/8] [(16,14) 1/4/10] [(18,18) 2/2/14]",
+        "r1/2-k0-12 | I = -1.917148661 | |T|/|c| = 0.0961 | [(15,11) 4/1/8] [(13,15) 1/3/10] [(14,16) 5/4/6] [(18,18) 2/2/14]",
+        "r1/2-k0-13 | I = 0.236823803 | |T|/|c| = 0.1087 | [(13,13) 0/5/8] [(13,15) 3/1/10] [(16,14) 3/6/6] [(16,20) 2/4/12]",
+        "r1/2-k0-14 | I = -0.664700801 | |T|/|c| = 0.1090 | [(13,13) 2/3/8] [(13,15) 1/3/10] [(16,14) 1/6/8] [(19,17) 1/5/12]",
+        "r1/2-k0-15 | I = -1.158922599 | |T|/|c| = 0.1182 | [(14,12) 3/2/8] [(13,15) 1/1/12] [(15,15) 2/3/10] [(17,19) 3/5/10]",
+        "r1/2-k0-16 | I = 0.630963739 | |T|/|c| = 0.1224 | [(12,14) 1/2/10] [(14,14) 2/2/10] [(14,16) 3/2/10] [(18,18) 4/2/12]",
+        "r1/2-k0-17 | I = -0.238145919 | |T|/|c| = 0.1692 | [(14,12) 3/4/6] [(14,14) 2/4/8] [(15,15) 4/3/8] [(17,19) 3/3/12]",
+        "r1/2-k0-18 | I = 0.203654288 | |T|/|c| = 0.1859 | [(15,11) 2/1/10] [(11,17) 3/3/8] [(18,12) 3/4/8] [(17,19) 3/3/12]",
+        "r1/2-k0-19 | I = 1.834906560 | |T|/|c| = 0.2529 | [(13,13) 0/3/10] [(13,15) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r1/2-k0-20 | I = -3.140499832 | |T|/|c| = 0.2636 | [(10,16) 3/0/10] [(15,13) 1/3/10] [(14,16) 3/2/10] [(18,18) 4/2/12]",
+        "r1/2-k0-21 | I = -0.537377354 | |T|/|c| = 0.3815 | [(12,14) 1/2/10] [(14,14) 0/2/12] [(15,15) 2/3/10] [(20,16) 4/2/12]",
+        "r1/2-k0-22 | I = 6.242125627 | |T|/|c| = 0.5212 | [(13,13) 2/3/8] [(15,13) 1/5/8] [(14,16) 3/2/10] [(17,19) 3/5/10]",
+        "r1/2-k0-23 | I = -3.983259076 | |T|/|c| = 0.5573 | [(13,13) 2/5/6] [(15,13) 1/3/10] [(16,14) 1/4/10] [(17,19) 3/5/10]",
+        "r2-k1-00 | I = 0.267522150 | |T|/|c| = 0.0235 | [(13,13) 0/3/10] [(12,16) 2/4/8] [(14,16) 1/4/10] [(18,18) 4/4/10]",
+        "r2-k1-01 | I = -0.637764395 | |T|/|c| = 0.0326 | [(13,13) 2/3/8] [(13,15) 1/3/10] [(16,14) 1/4/10] [(18,18) 2/6/10]",
+        "r2-k1-02 | I = 2.951046712 | |T|/|c| = 0.0361 | [(14,12) 3/0/10] [(14,14) 2/2/10] [(14,16) 3/4/8] [(20,16) 4/4/10]",
+        "r2-k1-03 | I = 0.076944590 | |T|/|c| = 0.0545 | [(11,15) 2/1/10] [(14,14) 4/2/8] [(15,15) 2/3/10] [(19,17) 1/5/12]",
+        "r2-k1-04 | I = -0.053249973 | |T|/|c| = 0.0554 | [(13,13) 2/3/8] [(13,15) 1/3/10] [(16,14) 3/4/8] [(16,20) 2/4/12]",
+        "r2-k1-05 | I = -1.515617900 | |T|/|c| = 0.0613 | [(14,12) 3/4/6] [(13,15) 1/1/12] [(14,16) 3/2/10] [(17,19) 5/7/6]",
+        "r2-k1-06 | I = -2.830127464 | |T|/|c| = 0.0668 | [(12,14) 1/4/8] [(14,14) 2/4/8] [(14,16) 1/2/12] [(18,18) 2/2/14]",
+        "r2-k1-07 | I = -1.174434942 | |T|/|c| = 0.0712 | [(11,15) 2/1/10] [(12,16) 2/2/10] [(16,14) 3/4/8] [(17,19) 1/3/14]",
+        "r2-k1-08 | I = 1.023008754 | |T|/|c| = 0.0721 | [(14,12) 3/2/8] [(15,13) 1/5/8] [(16,14) 1/2/12] [(20,16) 2/2/14]",
+        "r2-k1-09 | I = 0.167852097 | |T|/|c| = 0.0733 | [(13,13) 2/3/8] [(14,14) 2/4/8] [(16,14) 1/4/10] [(18,18) 0/4/14]",
+        "r2-k1-10 | I = -0.519689750 | |T|/|c| = 0.0759 | [(13,13) 2/3/8] [(13,15) 3/3/8] [(13,17) 2/1/12] [(17,19) 3/3/12]",
+        "r2-k1-11 | I = 1.234770396 | |T|/|c| = 0.0819 | [(13,13) 2/1/10] [(13,15) 3/3/8] [(13,17) 2/3/10] [(20,16) 2/4/12]",
+        "r2-k1-12 | I = 0.115753656 | |T|/|c| = 0.0825 | [(14,12) 3/2/8] [(13,15) 1/3/10] [(15,15) 4/5/6] [(18,18) 2/2/14]",
+        "r2-k1-13 | I = -11.653169595 | |T|/|c| = 0.0853 | [(13,13) 0/3/10] [(13,15) 1/1/12] [(15,15) 0/5/10] [(19,17) 3/3/12]",
+        "r2-k1-14 | I = 0.351584643 | |T|/|c| = 0.0861 | [(14,12) 1/4/8] [(15,13) 1/3/10] [(15,15) 2/5/8] [(18,18) 2/4/12]",
+        "r2-k1-15 | I = 2.922980379 | |T|/|c| = 0.0864 | [(13,13) 2/3/8] [(14,14) 2/4/8] [(15,15) 2/5/8] [(19,17) 3/5/10]",
+        "r2-k1-16 | I = -0.232948175 | |T|/|c| = 0.0935 | [(12,14) 5/4/4] [(13,15) 3/3/8] [(14,16) 1/2/12] [(18,18) 2/4/12]",
+        "r2-k1-17 | I = 1.566679173 | |T|/|c| = 0.0981 | [(14,12) 1/2/10] [(12,16) 2/2/10] [(14,16) 1/2/12] [(17,19) 3/3/12]",
+        "r2-k1-18 | I = -2.681876507 | |T|/|c| = 0.0998 | [(13,13) 0/7/6] [(14,14) 2/2/10] [(15,15) 4/3/8] [(18,18) 2/4/12]",
+        "r2-k1-19 | I = 0.278845822 | |T|/|c| = 0.1210 | [(13,13) 0/5/8] [(13,15) 3/1/10] [(15,15) 0/5/10] [(19,17) 1/5/12]",
+        "r2-k1-20 | I = 2.238811717 | |T|/|c| = 0.1222 | [(14,12) 1/4/8] [(13,15) 3/3/8] [(15,15) 2/5/8] [(20,16) 2/4/12]",
+        "r2-k1-21 | I = -1.825437123 | |T|/|c| = 0.1234 | [(14,12) 1/2/10] [(13,15) 3/5/6] [(14,16) 3/2/10] [(18,18) 2/4/12]",
+        "r2-k1-22 | I = 7.511025916 | |T|/|c| = 0.1249 | [(13,13) 2/5/6] [(14,14) 0/4/10] [(15,15) 2/3/10] [(16,20) 2/4/12]",
+        "r2-k1-23 | I = 0.192147812 | |T|/|c| = 0.1271 | [(12,14) 1/4/8] [(16,12) 2/4/8] [(15,15) 0/3/12] [(18,18) 2/6/10]",
+        "r2-k1-24 | I = 0.838208652 | |T|/|c| = 0.1278 | [(12,14) 1/4/8] [(14,14) 2/4/8] [(15,15) 4/3/8] [(18,18) 2/2/14]",
+        "r2-k1-25 | I = -0.505681343 | |T|/|c| = 0.1296 | [(13,13) 2/3/8] [(16,12) 2/2/10] [(16,14) 1/4/10] [(20,16) 4/6/8]",
+        "r2-k1-26 | I = 0.004607257 | |T|/|c| = 0.1351 | [(13,13) 2/3/8] [(15,13) 1/3/10] [(16,14) 3/4/8] [(17,19) 1/3/14]",
+        "r2-k1-27 | I = -1.286813209 | |T|/|c| = 0.1386 | [(14,12) 5/4/4] [(14,14) 0/2/12] [(15,15) 2/3/10] [(18,18) 2/8/8]",
+        "r2-k1-28 | I = 1.623889958 | |T|/|c| = 0.1775 | [(14,12) 3/4/6] [(14,14) 2/4/8] [(13,17) 2/5/8] [(19,17) 5/5/8]",
+        "r2-k1-29 | I = -0.834933446 | |T|/|c| = 0.1876 | [(13,13) 2/3/8] [(14,14) 4/4/6] [(14,16) 3/4/8] [(19,17) 1/3/14]",
+        "r2-k1-30 | I = 8.193332701 | |T|/|c| = 0.2049 | [(13,13) 2/3/8] [(14,14) 0/4/10] [(13,17) 2/3/10] [(17,19) 1/7/10]",
+        "r2-k1-31 | I = 4.320307652 | |T|/|c| = 0.2051 | [(13,13) 0/1/12] [(13,15) 1/5/8] [(14,16) 1/2/12] [(19,17) 3/5/10]",
+        "r2-k1-32 | I = -14.639327091 | |T|/|c| = 0.2631 | [(14,12) 3/4/6] [(15,13) 3/5/6] [(14,16) 3/6/6] [(18,18) 0/4/14]",
+        "r2-k1-33 | I = -0.775629006 | |T|/|c| = 0.3227 | [(14,12) 1/2/10] [(13,15) 1/1/12] [(14,16) 1/4/10] [(18,18) 2/2/14]",
+        "r2-k0-00 | I = -0.720780854 | |T|/|c| = 0.0171 | [(13,13) 2/5/6] [(14,14) 0/2/12] [(15,15) 2/3/10] [(19,17) 3/1/14]",
+        "r2-k0-01 | I = 0.832191559 | |T|/|c| = 0.0193 | [(13,13) 2/5/6] [(15,13) 1/1/12] [(14,16) 3/0/12] [(19,17) 1/5/12]",
+        "r2-k0-02 | I = -1.043567346 | |T|/|c| = 0.0264 | [(14,12) 3/0/10] [(13,15) 1/3/10] [(14,16) 5/4/6] [(19,17) 1/9/8]",
+        "r2-k0-03 | I = -0.612761149 | |T|/|c| = 0.0275 | [(14,12) 1/4/8] [(14,14) 0/2/12] [(14,16) 3/4/8] [(19,17) 1/5/12]",
+        "r2-k0-04 | I = 2.627751581 | |T|/|c| = 0.0278 | [(12,14) 1/4/8] [(15,13) 1/3/10] [(15,15) 2/5/8] [(18,18) 2/2/14]",
+        "r2-k0-05 | I = -0.346499893 | |T|/|c| = 0.0304 | [(15,11) 2/1/10] [(13,15) 3/3/8] [(14,16) 3/6/6] [(21,15) 3/5/10]",
+        "r2-k0-06 | I = -1.342139424 | |T|/|c| = 0.0318 | [(14,12) 3/6/4] [(15,13) 3/1/10] [(16,14) 3/4/8] [(18,18) 2/4/12]",
+        "r2-k0-07 | I = 0.161278385 | |T|/|c| = 0.0318 | [(13,13) 2/1/10] [(17,11) 3/5/6] [(14,16) 1/4/10] [(19,17) 3/5/10]",
+        "r2-k0-08 | I = -0.346334714 | |T|/|c| = 0.0343 | [(12,14) 1/2/10] [(15,13) 5/3/6] [(16,14) 3/2/10] [(17,19) 3/5/10]",
+        "r2-k0-09 | I = -0.741095067 | |T|/|c| = 0.0401 | [(12,14) 3/2/8] [(13,15) 1/7/6] [(15,15) 2/3/10] [(18,18) 0/4/14]",
+        "r2-k0-10 | I = -0.165682872 | |T|/|c| = 0.0496 | [(14,12) 1/2/10] [(14,14) 0/2/12] [(14,16) 3/4/8] [(17,19) 1/5/12]",
+        "r2-k0-11 | I = 0.141950573 | |T|/|c| = 0.0510 | [(14,12) 3/2/8] [(16,12) 2/2/10] [(15,15) 4/1/10] [(20,16) 4/4/10]",
+        "r2-k0-12 | I = -1.598682845 | |T|/|c| = 0.0530 | [(13,13) 2/3/8] [(13,15) 1/5/8] [(16,14) 3/2/10] [(20,16) 2/4/12]",
+        "r2-k0-13 | I = 3.727717633 | |T|/|c| = 0.0556 | [(12,14) 3/2/8] [(15,13) 3/5/6] [(16,14) 1/4/10] [(17,19) 5/1/12]",
+        "r2-k0-14 | I = 0.043431275 | |T|/|c| = 0.0593 | [(12,14) 1/4/8] [(14,14) 2/2/10] [(14,16) 3/2/10] [(16,20) 2/2/14]",
+        "r2-k0-15 | I = 1.001149119 | |T|/|c| = 0.0604 | [(13,13) 0/3/10] [(14,14) 2/2/10] [(15,15) 2/3/10] [(19,17) 1/5/12]",
+        "r2-k0-16 | I = 2.968032048 | |T|/|c| = 0.0623 | [(12,14) 1/6/6] [(16,12) 2/2/10] [(14,16) 1/4/10] [(17,19) 1/3/14]",
+        "r2-k0-17 | I = -0.123005532 | |T|/|c| = 0.0664 | [(13,13) 0/3/10] [(15,13) 1/3/10] [(14,16) 3/4/8] [(17,19) 5/5/8]",
+        "r2-k0-18 | I = -1.552962204 | |T|/|c| = 0.0676 | [(14,12) 3/2/8] [(15,13) 3/5/6] [(15,15) 2/5/8] [(19,17) 1/5/12]",
+        "r2-k0-19 | I = 0.539489419 | |T|/|c| = 0.0685 | [(12,14) 1/2/10] [(16,12) 2/0/12] [(17,13) 2/1/12] [(17,19) 3/3/12]",
+        "r2-k0-20 | I = 0.918024773 | |T|/|c| = 0.0694 | [(14,12) 3/4/6] [(13,15) 3/1/10] [(14,16) 3/6/6] [(20,16) 4/2/12]",
+        "r2-k0-21 | I = -5.095601371 | |T|/|c| = 0.0703 | [(13,13) 4/1/8] [(13,15) 1/5/8] [(16,14) 1/4/10] [(17,19) 3/3/12]",
+        "r2-k0-22 | I = -1.418065917 | |T|/|c| = 0.0807 | [(14,12) 1/2/10] [(15,13) 1/1/12] [(15,15) 2/1/12] [(18,18) 0/6/12]",
+        "r2-k0-23 | I = -0.148092645 | |T|/|c| = 0.0823 | [(14,12) 3/4/6] [(13,15) 1/3/10] [(15,15) 0/3/12] [(17,19) 1/5/12]",
+        "r2-k0-24 | I = 0.674976209 | |T|/|c| = 0.0876 | [(10,16) 3/2/8] [(15,13) 1/5/8] [(16,14) 1/0/14] [(17,19) 1/3/14]",
+        "r2-k0-25 | I = -12.268451858 | |T|/|c| = 0.0965 | [(14,12) 1/2/10] [(15,13) 1/1/12] [(15,15) 4/1/10] [(18,18) 2/6/10]",
+        "r2-k0-26 | I = -11.711369064 | |T|/|c| = 0.1163 | [(11,15) 2/5/6] [(14,14) 2/6/6] [(15,15) 2/5/8] [(17,19) 3/5/10]",
+        "r2-k0-27 | I = 0.980871987 | |T|/|c| = 0.1238 | [(13,13) 2/1/10] [(14,14) 4/4/6] [(15,15) 2/3/10] [(19,17) 3/3/12]",
+        "r2-k0-28 | I = -17.572129632 | |T|/|c| = 0.1384 | [(13,13) 0/5/8] [(13,15) 1/3/10] [(16,14) 1/4/10] [(18,18) 2/6/10]",
+        "r2-k0-29 | I = 1.440480109 | |T|/|c| = 0.1546 | [(11,15) 2/3/8] [(14,14) 0/4/10] [(15,15) 2/3/10] [(18,18) 4/6/8]",
+        "r2-k0-30 | I = 2.912334110 | |T|/|c| = 0.1557 | [(12,14) 3/4/6] [(14,14) 0/4/10] [(17,13) 2/3/10] [(19,17) 1/5/12]",
+        "r2-k0-31 | I = -0.300598094 | |T|/|c| = 0.1586 | [(13,13) 0/5/8] [(13,15) 1/3/10] [(14,16) 1/6/8] [(17,19) 3/3/12]",
+        "r2-k0-32 | I = 0.061002744 | |T|/|c| = 0.1905 | [(13,13) 0/3/10] [(13,15) 1/3/10] [(15,15) 2/3/10] [(18,18) 2/2/14]",
+        "r2-k0-33 | I = 3.625997023 | |T|/|c| = 0.3222 | [(13,13) 2/5/6] [(16,12) 2/2/10] [(14,16) 3/4/8] [(18,18) 2/2/14]",
+        "r3-k1-00 | I = 0.289968770 | |T|/|c| = 0.0206 | [(13,13) 2/3/8] [(14,14) 0/4/10] [(15,15) 4/3/8] [(18,18) 2/4/12]",
+        "r3-k1-01 | I = -0.343886287 | |T|/|c| = 0.0223 | [(15,11) 2/1/10] [(14,14) 2/0/12] [(14,16) 3/2/10] [(18,18) 2/4/12]",
+        "r3-k1-02 | I = -0.121924695 | |T|/|c| = 0.0236 | [(13,13) 2/5/6] [(15,13) 1/5/8] [(15,15) 2/5/8] [(17,19) 1/3/14]",
+        "r3-k1-03 | I = 16.228395806 | |T|/|c| = 0.0261 | [(15,11) 2/1/10] [(14,14) 2/2/10] [(15,15) 2/1/12] [(18,18) 2/4/12]",
+        "r3-k1-04 | I = -0.580808234 | |T|/|c| = 0.0351 | [(13,13) 4/5/4] [(14,14) 2/4/8] [(15,15) 2/3/10] [(19,17) 5/3/10]",
+        "r3-k1-05 | I = 2.140825410 | |T|/|c| = 0.0413 | [(12,14) 1/2/10] [(14,14) 2/2/10] [(14,16) 1/4/10] [(18,18) 2/6/10]",
+        "r3-k1-06 | I = -0.340938984 | |T|/|c| = 0.0493 | [(13,13) 2/1/10] [(14,14) 0/4/10] [(15,15) 2/3/10] [(20,16) 4/6/8]",
+        "r3-k1-07 | I = 0.661349887 | |T|/|c| = 0.0530 | [(12,14) 3/2/8] [(14,14) 2/2/10] [(15,15) 2/3/10] [(18,18) 2/4/12]",
+        "r3-k1-08 | I = -1.382976390 | |T|/|c| = 0.0546 | [(13,13) 2/1/10] [(14,14) 0/6/8] [(16,14) 3/4/8] [(18,18) 2/6/10]",
+        "r3-k1-09 | I = -0.319591084 | |T|/|c| = 0.0548 | [(13,13) 2/1/10] [(13,15) 3/3/8] [(15,15) 2/5/8] [(17,19) 3/3/12]",
+        "r3-k1-10 | I = -0.067391131 | |T|/|c| = 0.0556 | [(12,14) 1/2/10] [(14,14) 2/2/10] [(14,16) 1/2/12] [(18,18) 4/6/8]",
+        "r3-k1-11 | I = -0.761186103 | |T|/|c| = 0.0584 | [(13,13) 2/3/8] [(15,13) 3/3/8] [(15,15) 2/3/10] [(19,17) 3/3/12]",
+        "r3-k1-12 | I = 2.789293333 | |T|/|c| = 0.0612 | [(13,13) 4/3/6] [(15,13) 3/1/10] [(16,14) 3/4/8] [(20,16) 2/4/12]",
+        "r3-k1-13 | I = -0.284558542 | |T|/|c| = 0.0664 | [(12,14) 1/4/8] [(14,14) 0/6/8] [(14,16) 1/4/10] [(20,16) 4/2/12]",
+        "r3-k1-14 | I = -2.170574455 | |T|/|c| = 0.0679 | [(15,11) 2/3/8] [(15,13) 3/3/8] [(15,15) 0/3/12] [(18,18) 2/4/12]",
+        "r3-k1-15 | I = 5.839679021 | |T|/|c| = 0.0839 | [(13,13) 0/3/10] [(13,15) 1/7/6] [(16,14) 1/4/10] [(18,18) 0/2/16]",
+        "r3-k1-16 | I = 1.678919329 | |T|/|c| = 0.0941 | [(13,13) 0/3/10] [(14,14) 2/2/10] [(14,16) 5/2/8] [(18,18) 2/4/12]",
+        "r3-k1-17 | I = -0.459105739 | |T|/|c| = 0.0942 | [(15,11) 2/5/6] [(14,14) 2/2/10] [(16,14) 1/4/10] [(18,18) 2/2/14]",
+        "r3-k1-18 | I = -2.897805037 | |T|/|c| = 0.0970 | [(13,13) 0/3/10] [(14,14) 0/4/10] [(15,15) 0/1/14] [(19,17) 1/5/12]",
+        "r3-k1-19 | I = -4.018542726 | |T|/|c| = 0.1005 | [(13,13) 0/3/10] [(14,14) 2/4/8] [(15,15) 2/3/10] [(20,16) 2/2/14]",
+        "r3-k1-20 | I = 5.541064576 | |T|/|c| = 0.1016 | [(13,13) 2/3/8] [(14,14) 2/6/6] [(14,16) 3/4/8] [(18,18) 2/2/14]",
+        "r3-k1-21 | I = 2.249914920 | |T|/|c| = 0.1061 | [(13,13) 0/3/10] [(13,15) 3/5/6] [(16,14) 1/2/12] [(19,17) 1/7/10]",
+        "r3-k1-22 | I = 7.926852098 | |T|/|c| = 0.1559 | [(12,14) 3/4/6] [(14,14) 2/2/10] [(15,15) 2/3/10] [(18,18) 0/4/14]",
+        "r3-k0-00 | I = 5.257986956 | |T|/|c| = 0.0217 | [(14,12) 3/2/8] [(15,13) 1/5/8] [(16,14) 3/2/10] [(18,18) 0/4/14]",
+        "r3-k0-01 | I = 1.885244822 | |T|/|c| = 0.0242 | [(12,14) 1/4/8] [(14,14) 2/2/10] [(14,16) 1/4/10] [(18,18) 2/6/10]",
+        "r3-k0-02 | I = -0.436187775 | |T|/|c| = 0.0253 | [(15,11) 2/3/8] [(14,14) 2/2/10] [(15,15) 2/5/8] [(18,18) 2/4/12]",
+        "r3-k0-03 | I = 0.200033478 | |T|/|c| = 0.0277 | [(12,14) 3/4/6] [(14,14) 2/2/10] [(16,14) 5/6/4] [(17,19) 3/5/10]",
+        "r3-k0-04 | I = 1.024274467 | |T|/|c| = 0.0285 | [(13,13) 0/3/10] [(15,13) 1/3/10] [(17,13) 4/3/8] [(18,18) 2/6/10]",
+        "r3-k0-05 | I = 2.327953688 | |T|/|c| = 0.0296 | [(13,13) 0/3/10] [(14,14) 2/2/10] [(17,13) 2/5/8] [(18,18) 2/4/12]",
+        "r3-k0-06 | I = -0.140759529 | |T|/|c| = 0.0373 | [(13,13) 0/3/10] [(14,14) 0/2/12] [(16,14) 1/2/12] [(18,18) 2/4/12]",
+        "r3-k0-07 | I = -0.286680408 | |T|/|c| = 0.0425 | [(13,13) 0/7/6] [(15,13) 3/3/8] [(15,15) 2/5/8] [(19,17) 3/5/10]",
+        "r3-k0-08 | I = -1.989479996 | |T|/|c| = 0.0443 | [(13,13) 2/5/6] [(14,14) 2/4/8] [(13,17) 2/3/10] [(18,18) 0/2/16]",
+        "r3-k0-09 | I = -1.893003728 | |T|/|c| = 0.0464 | [(14,12) 1/2/10] [(13,15) 3/3/8] [(14,16) 1/4/10] [(19,17) 3/3/12]",
+        "r3-k0-10 | I = -4.094962695 | |T|/|c| = 0.0478 | [(13,13) 4/3/6] [(14,14) 0/2/12] [(16,14) 3/4/8] [(18,18) 0/4/14]",
+        "r3-k0-11 | I = 0.221564504 | |T|/|c| = 0.0480 | [(15,11) 4/3/6] [(14,14) 0/2/12] [(15,15) 0/7/8] [(18,18) 4/6/8]",
+        "r3-k0-12 | I = 3.691189260 | |T|/|c| = 0.0491 | [(14,12) 1/6/6] [(15,13) 1/5/8] [(15,15) 2/1/12] [(18,18) 2/6/10]",
+        "r3-k0-13 | I = -1.108136715 | |T|/|c| = 0.0549 | [(14,12) 3/2/8] [(13,15) 1/1/12] [(15,15) 2/3/10] [(20,16) 4/6/8]",
+        "r3-k0-14 | I = -0.070336057 | |T|/|c| = 0.0556 | [(12,14) 3/2/8] [(14,14) 2/4/8] [(15,15) 2/5/8] [(17,19) 1/3/14]",
+        "r3-k0-15 | I = 0.247041728 | |T|/|c| = 0.0559 | [(13,13) 2/5/6] [(14,14) 2/4/8] [(14,16) 3/2/10] [(19,17) 1/3/14]",
+        "r3-k0-16 | I = 5.099956372 | |T|/|c| = 0.0564 | [(13,13) 0/3/10] [(13,15) 3/3/8] [(14,16) 3/4/8] [(18,18) 4/4/10]",
+        "r3-k0-17 | I = 0.723746111 | |T|/|c| = 0.0588 | [(14,12) 3/4/6] [(14,14) 2/2/10] [(14,16) 1/4/10] [(18,18) 4/6/8]",
+        "r3-k0-18 | I = -2.008803637 | |T|/|c| = 0.0698 | [(12,14) 1/2/10] [(15,13) 1/1/12] [(16,14) 1/2/12] [(17,19) 3/3/12]",
+        "r3-k0-19 | I = 1.323396953 | |T|/|c| = 0.0704 | [(13,13) 2/3/8] [(15,13) 3/3/8] [(14,16) 1/2/12] [(19,17) 3/5/10]",
+        "r3-k0-20 | I = 0.241732619 | |T|/|c| = 0.0705 | [(14,12) 3/4/6] [(14,14) 2/4/8] [(16,14) 1/2/12] [(18,18) 2/6/10]",
+        "r3-k0-21 | I = -1.888645501 | |T|/|c| = 0.0717 | [(15,11) 2/3/8] [(12,16) 2/2/10] [(15,15) 2/5/8] [(18,18) 2/4/12]",
+        "r3-k0-22 | I = 1.118876561 | |T|/|c| = 0.0762 | [(13,13) 2/3/8] [(13,15) 1/7/6] [(16,14) 3/2/10] [(17,19) 1/5/12]",
+        "r3-k0-23 | I = -0.140265595 | |T|/|c| = 0.0773 | [(15,11) 2/5/6] [(14,14) 0/0/14] [(15,15) 4/5/6] [(19,17) 5/3/10]",
+        "r3-k0-24 | I = -11.535825698 | |T|/|c| = 0.0830 | [(12,14) 3/4/6] [(14,14) 2/2/10] [(15,15) 2/3/10] [(20,16) 2/4/12]",
+        "r3-k0-25 | I = 0.893747802 | |T|/|c| = 0.0895 | [(14,12) 1/2/10] [(14,14) 2/4/8] [(15,15) 2/3/10] [(19,17) 3/5/10]",
+        "r3-k0-26 | I = -3.281331768 | |T|/|c| = 0.0975 | [(14,12) 3/2/8] [(14,14) 0/2/12] [(14,16) 3/2/10] [(17,19) 1/3/14]",
+        "r3-k0-27 | I = 1.460240733 | |T|/|c| = 0.1015 | [(11,15) 2/1/10] [(14,14) 2/4/8] [(16,14) 3/2/10] [(18,18) 0/2/16]",
+        "r3-k0-28 | I = -6.679412461 | |T|/|c| = 0.1096 | [(14,12) 1/4/8] [(15,13) 1/1/12] [(16,14) 5/2/8] [(19,17) 3/5/10]",
+        "r3-k0-29 | I = -4.240914985 | |T|/|c| = 0.1184 | [(13,13) 0/3/10] [(16,12) 2/2/10] [(16,14) 1/4/10] [(18,18) 0/4/14]",
+        "r3-k0-30 | I = 2.524730512 | |T|/|c| = 0.1299 | [(12,14) 1/2/10] [(16,12) 2/4/8] [(15,15) 0/5/10] [(19,17) 1/7/10]",
+        "r3-k0-31 | I = 18.745981735 | |T|/|c| = 0.1749 | [(14,12) 1/2/10] [(13,15) 1/3/10] [(15,15) 0/3/12] [(18,18) 2/4/12]",
+        "r3-k0-32 | I = -2.210108399 | |T|/|c| = 0.1791 | [(12,14) 1/2/10] [(15,13) 3/3/8] [(16,14) 3/2/10] [(18,18) 2/4/12]",
+        "r3-k0-33 | I = -23.788859721 | |T|/|c| = 0.2372 | [(14,12) 1/4/8] [(12,16) 2/4/8] [(15,15) 4/5/6] [(19,17) 1/5/12]"
+      ]
+    },
+    "selectionForBaseMomentumStage": {
+      "rule": "F2: lexicographic (more definite blocks; fewer non-real z; more negative z; smaller sum of min(index\u002B, index-); list order), fixed before the run",
+      "selected": [
+        "r0-k5-25",
+        "r0-k1-05",
+        "r0-k5-26"
+      ],
+      "addedAfterFirstDiagnosticRun": [
+        "r3-k0-03"
+      ],
+      "pointsWithPassingDilationBlock": [],
+      "rankingHead": [
+        "r0-k5-25: 0 definite, 26 non-real, 19 negative",
+        "r0-k1-05: 0 definite, 26 non-real, 14 negative",
+        "r0-k5-26: 0 definite, 28 non-real, 15 negative",
+        "r0-k0-24: 0 definite, 28 non-real, 11 negative",
+        "r0-k0-29: 0 definite, 30 non-real, 17 negative",
+        "r0-k1-20: 0 definite, 30 non-real, 15 negative",
+        "r0-k0-07: 0 definite, 30 non-real, 14 negative",
+        "r0-k5-20: 0 definite, 30 non-real, 13 negative",
+        "r3-k0-03: 0 definite, 30 non-real, 13 negative",
+        "r0-k0-19: 0 definite, 30 non-real, 12 negative"
+      ]
+    },
+    "verdict": {
+      "pointsExamined": 320,
+      "pointsWithPassingDilationBlock": 0,
+      "dilationBlocksDefinite": 0,
+      "dilationBlocksMixedCertified": 1280,
+      "baseMomentumSectorSidesExamined": 32,
+      "baseMomentumSectorSidesDefinite": 0,
+      "baseMomentumSectorSidesMixedCertified": 32,
+      "statement": "in the regime where the background matters (kappa = 5, 1, 0), NO sector passing the pre-fixed criteria was found among 320 certified critical points (1280 dilation blocks, all with a certified mixed index; 32 base-momentum sector-sides at 4 points, 32 certified as failing: mixed index). This is NOT a proof of non-existence: the list of critical points is a lower bound and every converged start of the own search gave a new point",
+      "caveats": [
+        "one Clifford sign convention (\u002B1)",
+        "both sides of the cone treated for the base-momentum sectors, little-group scalars only",
+        "fields with little-group spin not treated",
+        "criteria in the form K1-K5 / I1-I5 of phase667\u0027s pre-run file with the reading F1",
+        "counts of critical points are lower bounds; only the stable subspace was searched",
+        "root types of the dilation sector are exact at working centres; indices are certified at the true points",
+        "exponents of the base-momentum sectors are floating-point side notes"
+      ]
+    },
+    "labels": {
+      "proved": "exact identity on all entries of the stated matrices, or a short argument from exactly computed ingredients",
+      "certified": "exact rational inequality; floating point only proposes (Newton start, approximate inverse, congruence matrix, test values)",
+      "exact": "exact integer or rational computation at the stated object",
+      "exactAtWorkingCentre": "at the certified centre rounded to 36 (dilation) or 44 (base momentum) fractional bits",
+      "certifiedAtTruePoint": "carried to the true critical point by an exact two-sided bound",
+      "modular": "rank modulo 2147483629 (regularity of the full base-momentum pencil at one rational point)",
+      "floatSideNote": "floating point, labelled, no verdict rests on it: exponents and thresholds of the base-momentum sectors, displacement ratios",
+      "inferred": "stated as such in the study text"
+    },
+    "inputData": [
+      {
+        "file": "input_starting_guesses_r0.json",
+        "content": "phase679\u0027s stored multi-start zeros for r = 0 at kappa = 5, 1, 0 (31, 26, 22 points of 59 coordinates) and its list of stable coordinates, copied unchanged from its input file",
+        "role": "Newton starting guesses only; every point is re-certified"
+      },
+      {
+        "file": "input_starting_guesses_family.json",
+        "content": "floating-point zeros found by this phase\u0027s own damped multi-start Newton search (400 seeded starts per member and value of the constant; written by the diagnostic mode \u0027search\u0027 of this program)",
+        "role": "Newton starting guesses only; every point is re-certified"
+      }
+    ],
+    "method": {
+      "threads": 4,
+      "workingCentreBitsDilation": 36,
+      "workingCentreBitsBaseMomentum": 44,
+      "linked": "phases 665-672 (rationals, exact linear algebra, Sturm chains, report class, stabiliser invariants, inertia certificates, geometry, reference algebra, certifier, operator tables), phase679 (tables of the members, reduced systems, dilation pencil routine), phase680 (base-momentum reduction, second variation on the full space, Loewner sandwich)"
+    }
+  },
+  "scope": "OUR analysis of the critical points of one first-order action at small values of its constant and of the linearisation around them, on one fixed homogeneous background (total space of Lorentzian metrics over flat four-space, tautological metric, fibre parameter 1/2, signature (7,7)), for the operator family (1 \u002B r Omega^) E3A; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}
