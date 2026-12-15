@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- memory discipline: the managed heap may not exceed 8 GiB; the collector is asked to favour a small footprint -->
+    <RuntimeHostConfigurationOption Include="System.GC.HeapHardLimit" Value="8589934592" />
+    <RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="6" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="exploration_scripts/**" />
+    <!-- read-only helpers of phases 665-680 (linked, not copied) -->
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Exact.cs" Link="Linked/P665_Exact.cs" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Hom.cs" Link="Linked/P665_Hom.cs" />
+    <Compile Include="../phase665_total_space_einstein_point_and_literal_vacuum_audit_001/Cliff.cs" Link="Linked/P665_Cliff.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Cl14.cs" Link="Linked/P666_Cl14.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Curved.cs" Link="Linked/P666_Curved.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/ExactLA.cs" Link="Linked/P666_ExactLA.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/UPoly.cs" Link="Linked/P666_UPoly.cs" />
+    <Compile Include="../phase666_literal_vacuum_fluctuation_audit_001/Report.cs" Link="Linked/P666_Report.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Geo.cs" Link="Linked/P667_Geo.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Inv.cs" Link="Linked/P667_Inv.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Fields.cs" Link="Linked/P667_Fields.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/ModLA.cs" Link="Linked/P667_ModLA.cs" />
+    <Compile Include="../phase667_literal_vacuum_base_momentum_sector_audit_001/Cert.cs" Link="Linked/P667_Cert.cs" />
+    <Compile Include="../phase671_adopted_signature_homogeneous_solution_audit_001/Core.cs" Link="Linked/P671_Core.cs" />
+    <Compile Include="../phase671_adopted_signature_homogeneous_solution_audit_001/Inv.cs" Link="Linked/P671_Inv.cs" />
+    <Compile Include="../phase671_adopted_signature_homogeneous_solution_audit_001/Cert.cs" Link="Linked/P671_Cert.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Vop.cs" Link="Linked/P672_Vop.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/GeoData.cs" Link="Linked/P672_GeoData.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Background.cs" Link="Linked/P672_Background.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Mechanism.cs" Link="Linked/P672_Mechanism.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Parts.cs" Link="Linked/P672_Parts.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Stab.cs" Link="Linked/P672_Stab.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Diffeo.cs" Link="Linked/P672_Diffeo.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Frozen.cs" Link="Linked/P672_Frozen.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/FullV.cs" Link="Linked/P672_FullV.cs" />
+    <Compile Include="../phase672_adopted_signature_fluctuation_audit_001/Sector216.cs" Link="Linked/P672_Sector216.cs" />
+    <Compile Include="../phase679_anticommutator_action_critical_point_audit_001/Tables.cs" Link="Linked/P679_Tables.cs" />
+    <Compile Include="../phase679_anticommutator_action_critical_point_audit_001/Curves.cs" Link="Linked/P679_Curves.cs" />
+    <Compile Include="../phase679_anticommutator_action_critical_point_audit_001/PartsAB.cs" Link="Linked/P679_PartsAB.cs" />
+    <Compile Include="../phase679_anticommutator_action_critical_point_audit_001/PartC.cs" Link="Linked/P679_PartC.cs" />
+    <Compile Include="../phase679_anticommutator_action_critical_point_audit_001/Pencil.cs" Link="Linked/P679_Pencil.cs" />
+    <Compile Include="../phase680_anticommutator_base_momentum_sector_audit_001/Hess.cs" Link="Linked/P680_Hess.cs" />
+    <Compile Include="../phase680_anticommutator_base_momentum_sector_audit_001/Side.cs" Link="Linked/P680_Side.cs" />
+    <Compile Include="../phase680_anticommutator_base_momentum_sector_audit_001/Analysis.cs" Link="Linked/P680_Analysis.cs" />
+    <Compile Include="../phase680_anticommutator_base_momentum_sector_audit_001/Points.cs" Link="Linked/P680_Points.cs" />
+  </ItemGroup>
+</Project>

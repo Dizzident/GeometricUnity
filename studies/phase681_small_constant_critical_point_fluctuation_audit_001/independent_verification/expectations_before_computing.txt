@@ -1,0 +1,28 @@
+VERIFIER 681 - expectations written BEFORE any computation of mine (2026-12-14). Read so far: STUDY.md sections 0,1,3,4,6,10,
+predictions_before_run.txt, I1-I5 in phase667/predictions_before_run_x668.txt, phase679 exploration scripts a1,a2,a3,g680,
+phase680 independent_verification e_bg/hess/mrep/geo (headers). NOT read: any C# of 681, the output JSON, the 681 side-check scripts.
+
+1. F1. Hand argument (mine): eigenvectors of the pencil lie in W (Z^t K v = 0); M = -A'^-1 S is S-skew; for eigenvalues i w, i w'
+   u^+ S v (w - w') = 0, so eigenspaces are S-orthogonal; on E_w: v^+ S v = -w v^+ (iA') v. If S definite: M skew for a definite
+   form => semisimple, imaginary, non-zero (S invertible), and flux = -S/w definite on each eigenspace with w*flux of one sign.
+   If I3, I5 hold: C^N = sum of E_w, S block-diagonal; I4 in the FULL reading (flux definite on each eigenspace AND one sign of
+   w*flux over all exponents, both w and -w) gives S definite. So I expect F1 TRUE as mathematics [90%].
+   Where I expect trouble: (a) with a degenerate frequency and S indefinite on that eigenspace, "one sign of w*flux" evaluated on a
+   chosen eigenbasis can come out with one sign only if the basis is not S-diagonal -> F1 needs the "definite on the eigenspace"
+   clause; with it I expect NO counterexample. (b) the float illustration in the study says "one sign of v^+ K v" - equivalent.
+   (c) the theorem is conditional on K and Z^tKZ non-singular and A real antisymmetric - fine.
+   Expect: random tests find 0 counterexamples; structured example S = diag(1,1,-1,-1) with A' = J+J: imaginary, semisimple, two flux signs.
+2. One dilation block: I expect to reproduce the study's inertias and index exactly (the study has an internal control against
+   phase679's routines) [85%]. Expect index mixed, >= 26 non-real z in total over the four blocks.
+   If the independent matrix-representation route (phase680 verifier machinery) disagrees with the tables, that is the main risk [15%].
+3. Threshold argument: correct as stated (homotopy kappa P + t R non-singular) [95%]; needs kappa > 0 and P_b non-singular.
+   Root exactly 6 and sqrt(40): expect confirmed [85%]. Family relation m_r(lam) = rho^n m_0(lam/rho): expect it to follow from
+   sym(P D_r) having the form X + r Y with a structural (grading) reason; expect confirmed for 1/2 and 2 [85%]; r = 3 if I can build it.
+   Suspicion: "largest real root" versus NEGATIVE kappa or kappa = 0: at kappa = 0 the argument says nothing, fine.
+   Possible wording issue: "inertia can change only at real roots" true; "automatic" for kappa > lambda_max true.
+4. r0-k1-05: expect inertia differs from pairing's (lambda_max 9 to 28 > 1). Additional multi-start: expect no definite block; expect
+   smallest min(index+, index-) around 8-10, maybe a few lower (6-7) with more points [guess].
+5. Headline: expect "supported as a lower bound; the 320 is a small sample; z root types only at working centres".
+   Things I will look for: whether 'pairwise different' points might be symmetry copies (e.g. a discrete symmetry of the system on W
+   mapping zeros to zeros) so that 320 over-counts independent samples; whether stable-subspace restriction excludes critical points
+   outside W; whether the dilation blocks exhaust the criteria (sectors at other momenta not examined).

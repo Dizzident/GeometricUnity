@@ -1,0 +1,102 @@
+PHASE681 - PREDICTIONS AND FIXED READINGS, WRITTEN BEFORE ANY SOURCE FILE OF THIS PHASE EXISTED AND BEFORE ANY COMPUTATION
+==========================================================================================================================
+Written 2026-12-14. OUR analysis; nothing here is compared with any measured value; no unit; nothing is a forecast
+about nature. "Expectation" below means: what I think the algebra will return.
+
+0. WHAT I HAVE AND HAVE NOT READ (honest)
+   Read in full: the study texts of phases 679 and 680; the implementation note of phase680 including its
+   independent-verification addendum; the file phase667/predictions_before_run_x668.txt (criteria K1-K5, readings
+   I1-I5, C1-C3). Read as source code: phase679 Tables.cs, Curves.cs, PartC.cs, PartsCD.cs, Pencil.cs, Program.cs;
+   phase680 Points.cs, Side.cs, Analysis.cs, Hess.cs and Program.cs with every line cut at 900 characters (so the long
+   check texts were NOT read to the end). Skimmed only: the implementation note of phase679 (first 60 lines), one
+   grep of the phase677 study text for its statement on the constant (I rely on the commissioning brief for "the
+   lecture equation carries no free constant; in fibre units the constant is of order one"). NOT read: the study
+   texts of phases 665-678 other than the above; the linked helper sources of phases 665-672 beyond signatures and
+   the classes WSys, MinorCert, Report; the independent-verification scripts of phase680; any output JSON.
+   Nothing has been computed, built or run for this phase at the time of writing. One hand computation was made while
+   reading: the ratio of phase679's two certified low ends, 6.85311 / 7.91328 = 0.86603 (see E4).
+
+1. SETTING (fixed; that of phases 679/680)
+   Y^14 = Lorentzian metrics over flat four-space, tautological metric, fibre parameter 1/2, signature (7,7),
+   L = n_E = 1, Clifford relation with sign +1 only. Family O_r = (1 + r Omega^) E3A. Action-first theory:
+   G(T) = c + D T + N(T)/3 + kappa T on the 216 invariants; critical points sought in the 59-dimensional stable
+   subspace (class k, P-even). Members sampled: r = 0, 1/2 (1 - r^2 > 0) and r = 2, 3 (1 - r^2 < 0).
+   Values of the constant: r = 0: kappa = 5, 1, 0 (phase679's stored starting guesses: 31, 26, 22);
+   r = 1/2, 2, 3: kappa = 1 and 0 (own multi-start Newton, 400 random starts per pair, seeded; the zeros found are
+   written to an input file by a diagnostic mode of the program and re-certified one by one in the recorded run).
+   All counts of critical points are LOWER BOUNDS (a search, not a classification).
+
+2. CRITERIA (taken over, not changed): K1-K5 with the readings I1-I5 of phase667/predictions_before_run_x668.txt.
+   FURTHER READINGS FIXED NOW:
+   F1 (decisive filter, dilation sector). Per block of the 216 invariants (sizes 45, 49, 59, 63), pencil
+      L(sig~) = sig~ P A_I + K0, K0 = P (H + A_I/2). "Index" = inertia(K0) - inertia(K0 on ker A_I), certified at the
+      TRUE critical point by phase679's perturbation argument (invertibility along the segment from the centre).
+      A block PASSES I3-I5 iff it has exponents, K0 and its kernel compression are non-singular, and the index is
+      DEFINITE. Reason (short argument, to be written in the study text; the direction "mixed => I3, I4, I5 cannot
+      hold together" is phase680's section 5; the converse: a definite Schur complement S makes -A'^-1 S skew for a
+      definite form, hence diagonalisable with purely imaginary spectrum, and v^+ S v = -w x flux fixes the sign of
+      w x flux). So the filter is exact and does not need the exponents; the exact root-type counts (negative /
+      positive / non-real z = sig~^2, from the characteristic polynomial at the working centre and Sturm chains) are
+      recorded next to it and must be CONSISTENT with it (a definite block must show only negative simple z).
+      Root-type counts are exact at the working centre; at the true point they are certified only where sign-change
+      certificates are run (they will be run for every block with a definite index, and not otherwise).
+   F2 (base-momentum stage). Run for every critical point with a passing dilation block (if there are more than
+      three, for the three best of them and the rest reported as NOT DONE) and in any case for the three best points
+      overall. "Best" = lexicographic: (1) more blocks with definite index; (2) fewer non-real z in total; (3) more
+      negative z in total; (4) smaller total min(index+, index-) summed over blocks; (5) order of the list.
+      If run time or memory forces fewer than three, that is a recorded reduction.
+      Per sector (k,0), (k,1), (p,0), (p,1) and side (S: xi < 0, T: xi > 0): N, kernel compression non-singular
+      (index one, no finite singular point), inertia of the mass form K0 and of its compression, index of the
+      dynamical part = inertia of the Schur complement, all certified at the true point as in phase680.
+      A sector PASSES iff I1 holds (full rank of the pencil at one rational point, modular) and the index is definite
+      (same argument as F1). Which single criterion fails is read from FLOATING-POINT exponents (labelled side note):
+      I3 fails if some exponent is not purely imaginary; if all are imaginary and the index is mixed, I4 fails.
+      I expect exact characteristic polynomials of degree 492-580 at a true critical point to be OUT OF REACH within
+      the limits (multi-modular cost about 1e14 modular operations per sector); if so this is recorded as such.
+   F3 (threshold). For a block with pairing Gram P_b and mass form K0 = kappa P_b + R_b(T), define
+      lambda_max(T) = the largest real root of det(lambda P_b + R_b(T)) (minus infinity if none). For
+      kappa > lambda_max the path kappa P_b + t R_b, t in [0,1], is non-singular, so inertia(K0) = inertia(P_b) is
+      FORCED (the verifier's argument, sharpened from the spectral radius to the largest real root). "Automatic at
+      (kappa, T*)" := kappa > lambda_max(T*). Reported: (i) at zero displacement (T = 0), an exact algebraic number
+      per block and member, with a certified rational enclosure from Sturm chains; (ii) at certified perturbative
+      points at sampled large values of the constant and at the small-constant points selected in F2 (exact at the
+      working centre); (iii) for every small-constant point, the cheap certified one-sided statement: if
+      inertia(K0) differs from inertia(P_b) on some block, the statement is NOT automatic there.
+      On the base-momentum sectors (dimension about 1000) an exact characteristic polynomial is not expected to be
+      feasible; planned instead: certified inertia comparisons (a certified difference from the pairing's inertia is
+      a rigorous "not automatic"; a certified lower bound of the zero-displacement threshold by an inertia that
+      differs at a rational value of the constant) and a floating-point value of lambda_max as a labelled side note.
+   F4 (size of the displacement). ratio = (Euclidean norm of the 59 stable coordinates of T*) / (the same norm of
+      the source c), floating point from the certified centre, a descriptive number only; plus the exact pairing
+      values <T,T>, <c,c> at the centre.
+   F5 Working centre for the dilation pencils: the certified centre rounded to 36 fractional bits; for the
+      base-momentum forms: 30 fractional bits (phase680's choice). Both with exact bounds to the true point.
+      If a certificate does not close, the item is reported as "no certificate", never as a result.
+
+3. EXPECTATIONS
+   E1 [70%] No dilation block is definite at any small-constant critical point: 0 passing blocks. (Phase679 found the
+      index mixed in every block at its four non-perturbative points, two of them at kappa = 1 and 0.)
+      I give 30% to at least one definite block among roughly 150-200 block-points, because blocks are small
+      (index totals about 26, 28, 30, 36) and the non-perturbative points are scattered.
+   E2 [85%] At kappa = 5, 1, 0 the inertia of K0 differs from the pairing's on at least one block for most points:
+      the regime is not automatic. At zero displacement lambda_max per block lies between 5 and 70 for r = 0
+      (the verifier quotes spectral radii 22 to 62 for the base-momentum sectors; the blocks are sub-blocks).
+   E3 [60%] Non-real z at most small-constant points (phase679: 36-38 of 60 at its two examples); few or no points
+      with all z real.
+   E4 [inferred from one ratio] The members with 1 - r^2 > 0 are equivalent to r = 0 with the constant rescaled:
+      kappa_r = sqrt(1 - r^2) kappa_0 (0.86603 = sqrt(3)/2). If so, r = 1/2 at kappa = 0 reproduces r = 0 at kappa = 0
+      (same number of critical points up to search luck, same index patterns), and r = 2, r = 3 are one class
+      with kappa_3 / kappa_2 = sqrt(8/3). I will test this only through index patterns and action densities; it is
+      NOT assumed anywhere.
+   E5 [55%] For r = 2 and 3 critical points exist at kappa = 1 and 0 and are found by the multi-start; their dilation
+      index is mixed; z mostly positive or non-real.
+   E6 [80%] Base-momentum sectors at the three best points: index mixed in all 24 sector-sides; mass form
+      indefinite; kernel compression non-singular (no finite singular point); inertia of K0 NOT equal to the
+      zero-displacement control in most sectors (unlike phase680's perturbative points). Float exponents: a mixture
+      of real, imaginary and complex values.
+   E7 Stabiliser exactly six-dimensional (the Lorentz algebra) at every point [90%].
+   E8 Overall verdict expected: none found among N certified critical points; N between 150 and 250.
+
+4. LEAST SURE: whether the certificates close at small kappa with phase680's 30-bit working centres (eigenvalues of K0
+   may come close to zero); run time (the dilation stage for about 200 points and the base-momentum stage for three
+   points must fit in about six minutes on four cores); whether my multi-start finds any zero for |r| > 1.

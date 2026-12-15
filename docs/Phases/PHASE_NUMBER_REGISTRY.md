@@ -144,7 +144,8 @@ back, NO new phase directory may be created outside this table.
 | 678 | Round base, total space and displacement audit | DONE 2026-12-14: over a round sphere the radius is not a parameter of the total space; the displacement tends to the flat-base value, not zero; no relation between base harmonic labels and a mass-type quantity. |
 | 679 | Anticommutator action critical point audit | DONE 2026-12-14: for the operator family the author's requirements point to, critical points of the action exist for every value of the constant and differ from the printed equation's solutions at fourth order; content propagates but with mixed index in every block; no proportion is selected. |
 | 680 | Anticommutator base-momentum sector audit | DONE 2026-12-14: about true critical points of the action, for three proportions and both sides of the cone: no finite singular point, no definite sector, index mixed everywhere. |
-| 680+ | Unassigned - extend this registry before use | - |
+| 681 | Small-constant critical point fluctuation audit | DONE 2026-12-14: 320 certified critical points of the action at small values of the constant for four members of the anticommutator-type family; no uniform-sector block and no base-momentum sector (four points) passes the pre-fixed criteria; a lower bound, not a proof. |
+| 681+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the

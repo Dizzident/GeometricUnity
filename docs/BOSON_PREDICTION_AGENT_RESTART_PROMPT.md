@@ -93,7 +93,19 @@ criteria at the unitary point, for a reason that holds for any background at
 those values of the constant. Proportions r and minus r are exactly
 equivalent; the family depends on r only through 1 - r^2. See the Phase680
 addendum.
-NEXT FREE PHASE NUMBER: 681. Phase680 done 2026-12-14: the base-momentum
+NEXT FREE PHASE NUMBER: 682. Phase681 done 2026-12-14: the small-constant
+regime, where the inertias are not forced by the pairing, examined for the
+anticommutator-type family: 320 certified critical points of the action at
+the values 5, 1 and 0 of the constant, four members. No uniform-sector block
+(1280, all with certified mixed index) and no base-momentum sector (32
+sector-sides at four points) passes the pre-fixed criteria. A lower bound,
+not a proof: the point lists are far from exhausted and base-momentum
+exponents are floating point only. Independently verified (dilation part,
+filter, thresholds); the verifier found 1,595 further critical points in
+16,030 starts with no repeat and no definite block, so the critical sets are
+very large and the sample carries little weight. See the journal entries
+"Small constant: Phase681" and its verification.
+Phase680 done 2026-12-14: the base-momentum
 sector about true critical points for the anticommutator-type family repeats
 the earlier cases: no finite singular point, the base momentum drops out, no
 definite sector, index mixed in all forty sector-backgrounds, for the

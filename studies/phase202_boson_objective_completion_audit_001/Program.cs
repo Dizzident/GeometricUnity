@@ -58,6 +58,7 @@ const string Phase636Path = "studies/phase636_indefinite_form_quadratic_action_i
 const string Phase637Path = "studies/phase637_frame_dependent_first_order_action_completion_001/output/frame_dependent_first_order_action_completion_summary.json";
 const string Phase638Path = "studies/phase638_four_dimensional_chiral_content_completion_search_001/output/four_dimensional_chiral_content_completion_search_summary.json";
 const string Phase639Path = "studies/phase639_complex_structure_order_parameter_completion_search_001/output/complex_structure_order_parameter_completion_search_summary.json";
+const string Phase681Path = "studies/phase681_small_constant_critical_point_fluctuation_audit_001/output/small_constant_critical_point_fluctuation_audit_summary.json";
 const string Phase680Path = "studies/phase680_anticommutator_base_momentum_sector_audit_001/output/anticommutator_base_momentum_sector_audit_summary.json";
 const string Phase679Path = "studies/phase679_anticommutator_action_critical_point_audit_001/output/anticommutator_action_critical_point_audit_summary.json";
 const string Phase678Path = "studies/phase678_round_base_total_space_and_displacement_audit_001/output/round_base_total_space_and_displacement_audit_summary.json";
@@ -524,6 +525,7 @@ using var phase636 = File.Exists(Phase636Path) ? JsonDocument.Parse(File.ReadAll
 using var phase637 = File.Exists(Phase637Path) ? JsonDocument.Parse(File.ReadAllText(Phase637Path)) : null;
 using var phase638 = File.Exists(Phase638Path) ? JsonDocument.Parse(File.ReadAllText(Phase638Path)) : null;
 using var phase639 = File.Exists(Phase639Path) ? JsonDocument.Parse(File.ReadAllText(Phase639Path)) : null;
+using var phase681 = File.Exists(Phase681Path) ? JsonDocument.Parse(File.ReadAllText(Phase681Path)) : null;
 using var phase680 = File.Exists(Phase680Path) ? JsonDocument.Parse(File.ReadAllText(Phase680Path)) : null;
 using var phase679 = File.Exists(Phase679Path) ? JsonDocument.Parse(File.ReadAllText(Phase679Path)) : null;
 using var phase678 = File.Exists(Phase678Path) ? JsonDocument.Parse(File.ReadAllText(Phase678Path)) : null;
@@ -1405,6 +1407,12 @@ var anticommutatorBaseMomentumSectorAuditPassed = anticommutatorBaseMomentumSect
     && JsonInt(phase680.RootElement, "checksPassed") == 18
     && JsonInt(phase680.RootElement, "checksTotal") == 18
     && JsonInt(phase680.RootElement, "promotedPhysicalMassClaimCount") == 0;
+var smallConstantCriticalPointFluctuationAuditMaterialized = phase681 is not null;
+var smallConstantCriticalPointFluctuationAuditPassed = smallConstantCriticalPointFluctuationAuditMaterialized
+    && JsonString(phase681!.RootElement, "terminalStatus") == "small-constant-critical-point-fluctuation-audit-complete-no-sector-passes-at-any-certified-critical-point-examined"
+    && JsonInt(phase681.RootElement, "checksPassed") == 14
+    && JsonInt(phase681.RootElement, "checksTotal") == 14
+    && JsonInt(phase681.RootElement, "promotedPhysicalMassClaimCount") == 0;
 var phase46ElectroweakFeatureSourceLineageAuditMaterialized = phase250 is not null;
 var phase46ElectroweakFeatureSourceLineageAuditPassed = phase46ElectroweakFeatureSourceLineageAuditMaterialized
     && JsonBool(phase250!.RootElement, "phase46ElectroweakFeatureAuditPassed") is true
@@ -12205,6 +12213,14 @@ var checklist = new[]
             ? $"terminalStatus={JsonString(phase680!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase680.RootElement, "checksPassed")}; checkCount={JsonInt(phase680.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase680.RootElement, "promotedPhysicalMassClaimCount")}"
             : "Phase680 artifact not materialized",
         Phase680Path),
+    new ObjectiveChecklistItem(
+        "small-constant-critical-point-fluctuation-audit-materialized",
+        "Fluctuations about certified critical points of the action for the anticommutator-type operator family at small values of the constant, where the inertias are not forced by the pairing: dilation-sector filter on 320 points, base-momentum sectors at four, and the thresholds of the constant; no comparison with observation, no physical claim.",
+        smallConstantCriticalPointFluctuationAuditPassed ? "passed" : "failed",
+        smallConstantCriticalPointFluctuationAuditMaterialized
+            ? $"terminalStatus={JsonString(phase681!.RootElement, "terminalStatus")}; passedCheckCount={JsonInt(phase681.RootElement, "checksPassed")}; checkCount={JsonInt(phase681.RootElement, "checksTotal")}; promotedPhysicalMassClaimCount={JsonInt(phase681.RootElement, "promotedPhysicalMassClaimCount")}"
+            : "Phase681 artifact not materialized",
+        Phase681Path),
     new ObjectiveChecklistItem(
         "phase46-electroweak-feature-source-lineage-audit-materialized",
         "Audit whether Phase46 electroweak-feature W/Z spectra fill the missing W/Z absolute source-lineage unlock or remain ratio/internal diagnostics.",

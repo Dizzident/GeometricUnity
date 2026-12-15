@@ -30937,3 +30937,38 @@ by an explicit map, and the family depends only on one minus the square of
 the proportion. Floating-point exponents, a cross-check only, are real on
 one side of the dividing case and imaginary with both flux signs on the
 other.
+
+### Small constant: Phase681 (2026-12-14)
+
+The verification of Phase680 showed that the pre-fixed criteria had only been
+asked at values of the constant where the inertias are those of the pairing
+alone. Phase681 asks at small values (5, 1, 0), which is also where the
+author's lecture equation, having no free constant, would sit. For four
+members of the anticommutator-type family 320 critical points of the action
+are certified. A short argument reduces three of the criteria to
+definiteness of the index of the dynamical part of a closed block; that
+index is certified mixed in all 1280 uniform-sector blocks and in all 32
+base-momentum sector-sides at the four points taken that far, and nothing is
+near definite. Here the inertias do depend on the critical point (they
+differ from the pairing's at every point). The exact thresholds on the
+uniform blocks confirm that the earlier large-constant statements were
+automatic, with one refinement: the sharp threshold is the largest real
+root, not the spectral radius.
+
+This is a lower bound and not a proof: the point lists are far from
+exhausted, base-momentum exponents are floating point only, and the study
+has no second derivation. Departures from its pre-run file are listed in the
+study text. No prediction.
+
+### Independent verification of Phase681 (2026-12-14)
+
+A separate re-derivation confirms the filter argument, the blocks at four
+points by two routes, every exact threshold and the member relation, with no
+numerical disagreement. It also shows how little the sample weighs: 16,030
+further search starts gave 1,595 new critical points with no repeat and no
+definite block, the index concentrated near half. So the set of critical
+points is very large, random search cannot settle the question either way,
+and "none found" stays a lower bound of small weight. One statement of the
+study (inertias differing from the pairing's at every point) holds for its
+sample only. The base-momentum part and the point certificates were not
+re-derived. See the addendum in the Phase681 implementation note.
