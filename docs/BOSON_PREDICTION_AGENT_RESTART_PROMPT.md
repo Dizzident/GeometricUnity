@@ -86,6 +86,13 @@ Independent verification of Phase662 and Phase663 (2026-12-10): seven of
 eight claims reproduce. REFUTED: gapping the vector-spinor does not
 necessarily absorb a spin-half family (withdrawn). The massless exclusion is
 solid only on the Lorentz-invariant branch. See the Phase663 addendum.
+Independent verification of Phase680 (2026-12-14): all numbers reproduce.
+Its inertias are properties of the pairing and leading symbol, not of the
+critical points, so the verdict is restated: no sector satisfies the joint
+criteria at the unitary point, for a reason that holds for any background at
+those values of the constant. Proportions r and minus r are exactly
+equivalent; the family depends on r only through 1 - r^2. See the Phase680
+addendum.
 NEXT FREE PHASE NUMBER: 681. Phase680 done 2026-12-14: the base-momentum
 sector about true critical points for the anticommutator-type family repeats
 the earlier cases: no finite singular point, the base momentum drops out, no
