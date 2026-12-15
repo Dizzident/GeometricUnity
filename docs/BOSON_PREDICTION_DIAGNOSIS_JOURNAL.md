@@ -31040,3 +31040,28 @@ blocks can be definite together away from critical points (exact at six
 configurations), nothing more than that, and no definite block along
 critical points with the proportion free as well. Undecided, and not what
 stands between the draft and a prediction.
+
+### Close-out of the draft assessment (2026-12-15)
+
+At the user's request the assessment of the April 2021 draft is closed out.
+A fresh reviewer, told to distrust the record, was asked what was missing.
+Its report is stored unedited as `docs/GU_DRAFT_CLOSE_OUT_REVIEW.md`. It
+found one owed computation (fermions over a curved base, done as Phase683),
+several items never examined, and sixteen places where my summaries were
+stronger than the studies; those are listed with corrections in section 11
+of `docs/GU_DRAFT_CLOSE_OUT.md`, which is now the entry point for the whole
+record.
+
+One last exploration tested the regular end of Phase683 without the slice
+truncation (recorded as a follow-up under that study, floating point,
+sampled, not re-derived). Once the dependence on the fibre shape is kept,
+every scaling weight admits solutions and the decay rates form a continuum,
+so the two-ended condition is not a finite matching problem and the discrete
+set of values of the constant is, on this evidence, an artefact of the
+truncation.
+
+The closing statement is scoped: within the readings adopted and the
+backgrounds studied, the draft as written does not determine a number that
+could be confronted with anything. That is not a statement that the
+programme is wrong, and it is not a statement about what a completed version
+would give. No promoted claim exists.

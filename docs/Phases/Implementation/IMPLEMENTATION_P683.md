@@ -143,3 +143,49 @@ ten-dimensional fibre with shape dependence kept). NOT DONE.
 Not checked by the verifier: this study's interval certification and cone
 lemma, the frozen shells, the projected member, the negative controls, the
 special values in the next harmonic.
+
+## Follow-up exploration: the regular end without the truncation (2026-12-15)
+
+Scripts, logs, the expectations written before computing and the notes are
+in `studies/phase683_curved_base_fermion_slice_audit_001/followup_exploration/`.
+This is an exploration in floating point with sampling. It has NOT been
+independently re-derived and is not part of the study's checks.
+
+Setting: sphere version only, flat base, zero base momentum, total signature
+(13,1), fibre parameter 1/2, the full 1920-dimensional value space, all ten
+fibre directions kept, plain member with the leading-order link, both
+Clifford signs. The tool is an exact plane-wave reduction on the fibre
+(verified on the operator by finite differences to a relative defect of
+about 1e-12), which turns the equation into a 1920 x 1920 matrix depending
+on a shape parameter.
+
+Findings:
+
+- The value space contains no vector invariant under the fibre isotropy
+  group, so no section independent of the fibre shape exists. The slice
+  truncation of the study is therefore never exact.
+- With the shape part deleted the reduction reproduces the study's
+  exponents for both signs.
+- With the shape part kept, every complex scaling weight admits solutions
+  (1920 shape parameters each; checked at six targets).
+- Other sign: over the sampled shape parameters the real parts of the
+  exponents fill an interval about zero; decay rates accumulate at zero
+  (proportional to the constant and inversely to the shape parameter at
+  large values of it); the number of decaying modes varies between 448 and
+  704 of 1920.
+- Recorded sign: exponents off the imaginary axis exist when the constant
+  is below a threshold (eps about 0.00574 at vanishing shape parameter) and
+  none was found above it. "Nothing normalisable" is thus not protected
+  either.
+- First-jet system: the truncated exponents remain only on modes with no
+  value part; on exact solutions the dropped normal-derivative term has the
+  size of the kept term (median ratio 1.0 to 2.9).
+
+Reading: the two-ended condition of the study is not a finite matching
+problem once shape dependence is kept, and it does not select the discrete
+set. On this evidence the discrete set is an artefact of the truncation.
+Whether the full equation has normalisable solutions is undecided.
+
+Not done: the Lorentzian fibre, the other series of shape dependence, higher
+jets, exact arithmetic, non-zero curvature, the irregular end, the
+next-to-leading link, other fibre parameters.

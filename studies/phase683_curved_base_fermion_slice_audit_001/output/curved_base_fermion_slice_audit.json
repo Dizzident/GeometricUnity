@@ -303,8 +303,8 @@
         ]
       }
     ],
-    "runSeconds": 24.6,
-    "peakWorkingSetGiB": 0.44,
+    "runSeconds": 20.5,
+    "peakWorkingSetGiB": 0.36,
     "modulusOfTheSearch": 2147483629,
     "thresholds": {
       "epsCritical": "sqrt(3)/102",

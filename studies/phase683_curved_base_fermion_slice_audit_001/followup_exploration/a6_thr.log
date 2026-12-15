@@ -1,0 +1,5 @@
+recorded sign: threshold of the constant at nu=0 where the last off-axis tempered exponent reaches the axis: eps_th in [0.0057400,0.0057400], 1/eps_th ~ 174.217
+Re max^2 at eps_th-2e-4, -4e-4: 0.005492813518109117 0.014342986801975887  (linear in eps^2 or eps? ratio) 2.611227698644576
+just above threshold eps=0.005840: max Re x over 28 small-nu samples: 6.17e-14
+just above threshold eps=0.006240: max Re x over 28 small-nu samples: 2.95e-14
+eps=0, nu=0 off-axis exponents: (array([-0.46009-0.092994j, -0.46009+0.092994j,  0.46009-0.092994j,  0.46009+0.092994j]), array([64, 64, 64, 64]))

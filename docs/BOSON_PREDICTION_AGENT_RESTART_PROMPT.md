@@ -93,7 +93,7 @@ criteria at the unitary point, for a reason that holds for any background at
 those values of the constant. Proportions r and minus r are exactly
 equivalent; the family depends on r only through 1 - r^2. See the Phase680
 addendum.
-NEXT FREE PHASE NUMBER: 684. Phase683 done 2026-12-15 (prompted by a fresh
+NEXT FREE PHASE NUMBER: 684. CLOSE-OUT WRITTEN 2026-12-15: read `docs/GU_DRAFT_CLOSE_OUT.md` first; it is the entry point for Phases 629-683, its section 11 corrects over-strong wording in older entries below (including the entries for 655, 656, 657, 662, 663, 675 and 678), and its section 10 lists what would reopen the work. The reviewer report behind it is `docs/GU_DRAFT_CLOSE_OUT_REVIEW.md`. A follow-up to Phase683 (regular end without truncation, exploration only) indicates the discrete set of that study is a truncation artefact; see the addendum of `IMPLEMENTATION_P683.md`. Phase683 done 2026-12-15 (prompted by a fresh
 close-out review): the fermionic operator over a CURVED base, which earlier
 records had not computed. SCOPE CORRECTION to earlier entries: "a curved base
 does not help" was shown only for the scalar field and the chirally
