@@ -1,0 +1,24 @@
+x682 expectations, written BEFORE any computation (2026-12-14). Only the study text, the implementation note
+and the verifier's lib681.py / d1_search.py have been read.
+
+Known going in (inherited, not mine): at T = 0 and large kappa the index is that of the pairing,
+ r = 0: (8,18),(22,6),(6,24),(28,8) -> minority 8,6,6,8 ; r = 2: (13,13),(14,14),(15,15),(18,18).
+ So "never below 8" is a statement about the small-kappa critical points only; 6 is already reached off-shell.
+
+A. Expected outcome: (ii)-like for most blocks. Guess: directed search lowers the minority count clearly below
+   the random-critical-point value 8 (to something like 1-5) on every block, because the index is the inertia
+   of range(PA)^t K0^-1 range(PA) and K0 is a 60-parameter affine family acting on forms of size 26-36
+   (351-666 dimensional spaces of symmetric forms): not enough freedom to expect a definite form generically,
+   but enough to move many eigenvalues.
+   Probability that some block reaches a DEFINITE index for some (T, kappa, r): about 30 %.
+   If a positive floor is seen, expected reason: the degree grading. The Theta_m raise degree, so a subspace N
+   of high (or low) degree vectors should be isotropic for P, P(D+A_I/2) and every Theta_m; if N is also
+   K0-orthogonal to ker(PA) for all T then N is isotropic for the Schur complement and min(index+,index-) >= dim N.
+   Guess for a provable floor: small, 1 to 4 per block, possibly 0 (no theorem) on some block.
+   Members with |r| > 1 (index near (n/2,n/2) at large kappa) expected to be HARDER to make definite than r = 0, 1/2.
+B. If definite T exist: expect them at large |T| or large |kappa| relative to the constant part, an open cone-like
+   region; expect criticality NOT to be attainable inside (residual bounded away from 0), probability of a genuine
+   definite critical point < 10 %.
+C. Along rays T = t T0: index equals the pairing's for |kappa| above the threshold, changes by eigenvalue
+   crossings through 0 (K0 singular) and through infinity (kernel compression singular) in a window |kappa| <~ c|t|;
+   reversed index at kappa -> -infinity.

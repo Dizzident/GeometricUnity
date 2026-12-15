@@ -93,7 +93,16 @@ criteria at the unitary point, for a reason that holds for any background at
 those values of the constant. Proportions r and minus r are exactly
 equivalent; the family depends on r only through 1 - r^2. See the Phase680
 addendum.
-NEXT FREE PHASE NUMBER: 682. Phase681 done 2026-12-14: the small-constant
+NEXT FREE PHASE NUMBER: 683. Phase682 done 2026-12-14: away from critical
+points a definite index of one uniform-sector block EXISTS (exact, sixteen
+configurations, four members), so the mass form has no structural floor; an
+exact sign symmetry under reversal of the constant is proved; directed
+searches for a critical point with a definite block stalled (smallest
+residual 0.047 with a block still definite) and continuation along critical
+branches keeps the nearest miss at 8. Undecided, one block at a time, not
+independently verified. See the journal entry "Off-shell definite index:
+Phase682".
+Phase681 done 2026-12-14: the small-constant
 regime, where the inertias are not forced by the pairing, examined for the
 anticommutator-type family: 320 certified critical points of the action at
 the values 5, 1 and 0 of the constant, four members. No uniform-sector block

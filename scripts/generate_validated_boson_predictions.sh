@@ -603,6 +603,8 @@ dotnet run --no-build -c Release --project studies/phase679_anticommutator_actio
 dotnet run --no-build -c Release --project studies/phase680_anticommutator_base_momentum_sector_audit_001/Phase680AnticommutatorBaseMomentumSectorAudit.csproj
 # Phase681 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase681_small_constant_critical_point_fluctuation_audit_001/Phase681SmallConstantCriticalPointFluctuationAudit.csproj
+# Phase682 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase682_off_shell_definite_index_and_criticality_audit_001/Phase682OffShellDefiniteIndexAndCriticalityAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

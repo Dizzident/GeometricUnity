@@ -1,0 +1,51 @@
+phase682 - predictions written BEFORE the first run of the recorded program (2026-12-14)
+
+State of knowledge when this was written: the x682 exploration scripts and logs have been read; the input JSON has been
+produced from its pickles (16 off-shell points, 24 near-critical iterates, 40 regenerated continuation points on 5
+branches, each branch reproducing the stored summary of the exploration); Program.cs has not been compiled or run.
+The brief for this port speaks of 15 off-shell instances; the exploration's *_exact.pkl files hold 16 (6 for r = 0,
+1 more for r = 0 on the block k,P-, 6 for r = 1/2, 1 for r = 2, 2 for r = 3). All 16 are taken.
+
+Block naming. The exploration numbers the blocks 0..3 = (p,P+), (p,P-), (k,P+), (k,P-) with sizes 49, 45, 59, 63 and
+ranks of the antisymmetric part 28, 26, 30, 36. Phase681's program orders them (p,P-), (p,P+), (k,P+), (k,P-). The
+input file carries names; the program maps by name. A mismatch of the two coordinate systems (the exploration's
+tables come from phase679's exploration, the program's from phase679's recorded code) would show as failures of B1/B2.
+
+Expectation per check
+ A1 tables-and-block-structure ............ PASS. Sizes 45, 49, 59, 63, ranks 26, 28, 30, 36, stable coordinates of
+        the input equal the program's 59; the block k,P+ is the stable subspace.
+ A2 integer-assembly-against-rational-route  PASS (phase681 saw agreement at its points; here at off-shell points).
+ B1 off-shell-definite-index-exact ......... PASS, 16 of 16: both matrices non-singular, index (rank,0) or (0,rank)
+        with the stored sign. Confidence about 90 %: the exploration did this in rational arithmetic already, the
+        only risk is a coordinate or normalisation mismatch between its tables and the program's.
+ B2 exploration-rational-inertias-reproduced PASS, the inertia triples of K0 and of the kernel compression agree
+        16 of 16 (inertia does not depend on the kernel basis chosen).
+ B3 other-blocks-at-the-off-shell-points ... PASS (all 48 other block evaluations non-singular). Expected content:
+        the other three blocks MIXED at every point; guess for the number of points with two or more definite
+        blocks: 0 (probability of at least one such point: 10 %). The searches pushed one block at a time.
+ C1 sign-symmetry-table-identities ......... PASS for all four members: every non-zero entry of P joins equal
+        degree parity, every entry of P(D + A_I/2) and of P A_I joins opposite parity, every entry of Theta_m has
+        deg(i) + deg(j) + deg(m) odd. The float test of the exploration gave deviation exactly 0.
+ C2 sign-symmetry-of-the-critical-point-equations PASS: on the stable subspace c lives on odd degree, D joins
+        opposite parity, every quadratic coefficient has deg(a) + deg(b) + deg(k) odd; the subspace is closed.
+        Less sure than C1 (the exploration tested this only up to an overall sign): 85 %.
+ C3 mirrored-points-reverse-the-index ...... PASS, 16 points x 4 blocks, entrywise K0' = -eps K0 eps and reversed
+        exact inertias.
+ D1 control-two-certified-points-of-phase681 PASS: r0-k1-00 and r2-k0-00, index, inertia of K0 and of the kernel
+        compression of all four blocks as in phase681's recorded output; exact residual at the polished double
+        point below 1e-9 (expected about 1e-13).
+ E1 on-shell-sample-exact-at-stored-points . PASS: exact residual max|G_k| below 1e-9 at all 40 points (expected
+        1e-13 .. 1e-11), every block non-singular, no block definite, exact indices equal to the stored float
+        indices. Expected smallest minority counts over the sample per block (p,P+), (p,P-), (k,P+), (k,P-):
+        8, 8, 9, 11 (the sample contains the points where the exploration saw them). Risk: a sampled point lies
+        close to a singular locus and the float count is off by one: 5 %.
+ F1 near-critical-definite-iterates-exact .. PASS: 24 of 24 definite at the exact stored point with the stored
+        sign; exact max|G_k| equal to the stored float value to 1e-6 relative. Smallest exact max|G_k| with a
+        definite block, expected from the logs: about 0.047 (r = 0, block p,P-), 0.049 (r = 1/2, p,P-),
+        0.077 (r = 0, p,P+), 1.2 (r = 0, k,P+); none anywhere near zero (reference: max|G_k| at T = 0 is 5.25).
+        Risk: some iterates have small eigenvalue margins (down to 5e-4 in equilibrated units); an exact index
+        different from the float one at such a point would fail the check: 10 %.
+
+Terminal status expected:
+ off-shell-definite-index-exists-exact-sign-symmetry-proved-no-definite-critical-point-found-by-float-search
+Run time expected: 3 to 8 minutes (dominated by building the tables of the four members); memory below 8 GiB.

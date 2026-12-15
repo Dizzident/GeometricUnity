@@ -145,7 +145,8 @@ back, NO new phase directory may be created outside this table.
 | 679 | Anticommutator action critical point audit | DONE 2026-12-14: for the operator family the author's requirements point to, critical points of the action exist for every value of the constant and differ from the printed equation's solutions at fourth order; content propagates but with mixed index in every block; no proportion is selected. |
 | 680 | Anticommutator base-momentum sector audit | DONE 2026-12-14: about true critical points of the action, for three proportions and both sides of the cone: no finite singular point, no definite sector, index mixed everywhere. |
 | 681 | Small-constant critical point fluctuation audit | DONE 2026-12-14: 320 certified critical points of the action at small values of the constant for four members of the anticommutator-type family; no uniform-sector block and no base-momentum sector (four points) passes the pre-fixed criteria; a lower bound, not a proof. |
-| 681+ | Unassigned - extend this registry before use | - |
+| 682 | Off-shell definite index and criticality audit | DONE 2026-12-14: a definite index of one uniform-sector block exists away from critical points (exact, sixteen configurations); exact sign symmetry under reversal of the constant; searches for a critical point with a definite block stalled; undecided. |
+| 682+ | Unassigned - extend this registry before use | - |
 
 Rules: (1) a team takes the LOWEST free number in its own block;
 (2) cross-team phases take the number of the OWNING team per the
