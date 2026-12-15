@@ -31024,3 +31024,19 @@ study (weight fractions) was wrong and is corrected. The transverse
 argument is only suggestive. The discrete set is most probably an artefact
 of the truncation; the full problem at the regular end was not computed. See
 the addendum in the Phase683 implementation note.
+
+### Verification of Phase682 and a follow-up search (2026-12-15)
+
+A table-free re-derivation confirms all sixteen definite configurations and
+shows the sign symmetry is the grade involution of the Clifford algebra,
+valid for every proportion on the whole field space. It also corrects two
+of my readings. The residual 0.047 is neither a floor nor a measure of
+nearness (the nearest critical point found is nine sign crossings away).
+And the nearest-miss figures 8, 8, 9, 11 hold only for the small-constant
+branches followed: the simple branch at larger values of the constant has
+the pairing's own index with minority 6, which Phase679 had already
+recorded and I had not connected. A follow-up search found that one pair of
+blocks can be definite together away from critical points (exact at six
+configurations), nothing more than that, and no definite block along
+critical points with the proportion free as well. Undecided, and not what
+stands between the draft and a prediction.

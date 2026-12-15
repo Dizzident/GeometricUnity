@@ -111,8 +111,12 @@ configurations, four members), so the mass form has no structural floor; an
 exact sign symmetry under reversal of the constant is proved; directed
 searches for a critical point with a definite block stalled (smallest
 residual 0.047 with a block still definite) and continuation along critical
-branches keeps the nearest miss at 8. Undecided, one block at a time, not
-independently verified. See the journal entry "Off-shell definite index:
+branches keeps the nearest miss at 8. CORRECTED BY VERIFICATION 2026-12-15:
+0.047 is not a floor or a measure of nearness; the figure 8 holds for the
+small-constant branches only (the simple branch has minority 6, as Phase679
+records); one pair of blocks can be definite together off critical points;
+the symmetry is the grade involution and holds for every proportion.
+Undecided; independently verified (exact parts). See the journal entry "Off-shell definite index:
 Phase682".
 Phase681 done 2026-12-14: the small-constant
 regime, where the inertias are not forced by the pairing, examined for the

@@ -1,0 +1,29 @@
+x683 expectations, written BEFORE any computation (2026-12-15). Read so far: phase682 STUDY.md, IMPLEMENTATION_P682.md,
+x682/lib682.py, a1_search.py, b2_cont.py, v1_exact.py, s2_sym.py, x682 expectations file, chk/681/lib681.py. Nothing run.
+
+Q1 (joint definiteness off-shell)
+ - The 16 exact single-block points show a pattern: when (p,P+) is (28,0), (p,P-) is (4,22)/(5,21); when (p,P-) is (26,0),
+   (p,P+) is (6,22)/(3,25); when (k,P+) is (30,0), (k,P-) is (7,29); when (k,P-) is (36,0), (k,P+) is (4,26).
+   So within the p pair and within the k pair OPPOSITE signs look favoured, same signs disfavoured.
+ - Guess: an opposite-sign pair inside {p} or inside {k} can be made jointly definite: 50 %.
+   Same-sign pair within p or within k: 15 %. Cross pairs p-k (any signs): 35 %.
+   Some triple definite: 12 %. All four definite: 4 %.
+ - Guess on structure: no exact linear relation among the four signatures over all (T, kappa) (the signatures at the 16 points
+   already vary a lot: prob. of an exact T-independent linear identity 10 %). If a pair turns out impossible, the likely reason is
+   a T-independent intertwiner (e.g. the P-parity exchanging operator or the p<->k degree shift) relating the two blocks' forms
+   with a sign; probability that I can PROVE a "never both definite with signs (s1,s2)" statement: 10 %.
+ - r continuous: expect it to help little (members |r|>1 were harder in x682); best joint counts at r in [0, 1/2].
+ - Expected smallest total minority over pairs: 0-4 for favoured sign patterns, 5-12 for disfavoured; triples >= 5; four >= 10.
+
+Q2 (on-shell, two parameters kappa and r)
+ - The extra parameter r gives a 2-dim solution manifold; descent along it should lower the on-shell minority count somewhat
+   below the kappa-only values (8, 8, 9, 11): guess 5-7, 5-7, 6-8, 8-10 (named order (p,P-),(p,P+),(k,P+),(k,P-) as far as I
+   can tell which order the brief's numbers are in).
+ - Definite zero of G found: < 5 %.
+ - Ends of descents: mostly interior local minima of the smooth loss at fixed integer count (index jumps need an eigenvalue to
+   cross 0 or infinity; the smooth loss saturates), some runs off to large |kappa| (where the index tends to the pairing's,
+   minority 6-8 for r=0) or large |r|; few folds.
+ - At large |kappa| on the trivial branch T ~ -c/kappa the index is the pairing's: for r = 0 minorities (8,6,6,8) in some block
+   order per x682's expectations file. So values of 6 on two blocks may already be reachable on-shell at large kappa on the
+   small-T branch; whether x682's continuation saw them (it reported 8,8,9,11 with |kappa| up to 25) I do not know. If the
+   pairing index has minority 6 this would undercut "8,8,9,11" trivially; flag if so.

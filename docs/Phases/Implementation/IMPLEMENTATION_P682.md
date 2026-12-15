@@ -60,3 +60,68 @@ Any proof; all four blocks at once; the proportion as a continuous unknown;
 members other than the four sampled; continuation for members other than the
 plain one; a test that the descents stall for a reason and not through the
 choice of scaling and schedule; independent verification.
+
+## Independent verification (2026-12-15)
+
+A separate agent rebuilt the pairing, the linear part and the full cubic
+tensor on all 216 invariants in the matrix representation, with no member
+tables of any study (scripts under `independent_verification/`; inherited:
+the frame and representation code recorded with Phase680's verification, the
+invariant basis, and the proportionality of the pencil's antisymmetric
+matrix to the antisymmetric part of the linear term). Its findings take
+precedence where they differ:
+
+- THE SIXTEEN DEFINITE CONFIGURATIONS ARE CONFIRMED, all of them, with every
+  inertia and index of the study's table. One (proportion 2) lies very close
+  to a wall of the kernel compression; the others have comfortable margins.
+- THE SIGN SYMMETRY IS STRUCTURAL AND WIDER THAN STATED. It is the grade
+  involution of the Clifford algebra: the operator of every member is odd
+  under it, the pairing is invariant, the source is odd. It therefore holds
+  for every proportion and on the whole field space, not only for the four
+  members and the stable subspace. The index reversal is correct (the kernel
+  of the antisymmetric part is mapped to itself).
+- WHAT A DEFINITE INDEX AWAY FROM A CRITICAL POINT MEANS. The pencil is the
+  linearisation only at a critical point; elsewhere the fluctuation equation
+  carries a source, and readings such as exponents or health do not apply.
+  A definite index there is a property of the matrix family: the algebra
+  does not forbid it. Nothing more.
+- "SMALLEST RESIDUAL 0.047" IS NOT A MEASURE OF NEARNESS AND NOT A FLOOR.
+  From the same iterate a move of one part in ten thousand reaches 0.0070
+  with the block still definite, while the Newton correction stays as large
+  as before; in a pairing-weighted measure the iterate is only a factor of
+  about four below zero displacement. The nearest critical point found from
+  it lies nine sign crossings away, with index (9,17) on that block.
+- THE NEAREST-MISS FIGURES 8, 8, 9, 11 ARE WITHDRAWN AS A GENERAL STATEMENT.
+  They describe the small-constant branches followed. On the simple branch
+  at larger values of the constant the indices are the pairing's own, with
+  minority 6 on two blocks, as Phase679 had already recorded.
+- The verifier's own constrained searches from the best iterate found no
+  critical point with a definite block and did not converge; this is not
+  evidence of absence (one start, one thin chamber).
+
+Not checked by the verifier: this study's program and its checks, the forty
+continuation points, the other near-critical iterates, the base-momentum
+sectors.
+
+## Follow-up exploration (2026-12-15; floating-point search, scripts under `followup_exploration/`, NOT a recorded study)
+
+- JOINT DEFINITENESS AWAY FROM CRITICAL POINTS. Two blocks can be definite at
+  once: one pair, with opposite signs, verified exactly at six rational
+  configurations (and its mirror by the symmetry). The statement above that
+  no configuration has a second definite block holds for the sixteen only.
+  No other pair, no triple and not all four were reached; the smallest total
+  wrong-sign count reached for all four is 6. OBSERVED, not proved: the
+  combinations that come close are those matching the sign pattern of the
+  pairing's own index for proportions below one in absolute value. No linear
+  relation among the four signatures was seen and no obstruction was proved.
+- ALONG CRITICAL POINTS WITH THE CONSTANT AND THE PROPORTION BOTH FREE (2092
+  descents from 263 starts; about a third of the planned starts were lost to
+  a numerical error and not rerun; nothing exact-checked): no definite
+  block; smallest minority counts 7, 6, 6, 8, the 6s and the 8 on the simple
+  branch. Most descents ended for lack of signal or at the degenerate
+  proportion, not at a demonstrated barrier.
+
+Reading: whether a critical point with a definite block exists remains
+undecided. As the close-out review notes, this question does not bear on the
+absence of a prediction, which follows from the absence of an exact
+four-dimensional dispersion relation.

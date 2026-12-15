@@ -1,0 +1,20 @@
+VERIFIER 682 - expectations written BEFORE any computation (2026-12-15). Read so far: STUDY.md, predictions_before_run.txt,
+IMPLEMENTATION_P682/P681, lib681.py, a1_routeA.py, hess.py, mrep.py, structure of the input JSON. NOT read: Program.cs, exploration_scripts.
+
+1. Off-shell definite points: expect all sampled points (>= 6) CONFIRMED definite by the table-free route (95 %); other three blocks mixed (90 %).
+   Risk: coordinate convention of T (I assume coordinates = stableCoordinates in the basis inv_1_2 'vecs').
+2. Sign symmetry: expect TRUE and structural (95 %). Guess of the reason before computing: the grade involution alpha of the Clifford
+   algebra. Pairing is alpha-invariant; O_r multiplies by an odd element (G_j G_a G_b; the Top^ factor is even) so O alpha = -alpha O;
+   nabla commutes with alpha; curvature is even so c is odd. Then S(alpha T, -kappa) = -S(T, kappa) for the whole field space, every r.
+   Hence G(alpha T,-kappa) = -alpha G(T,kappa), Hessian -> -alpha H alpha on ALL 216 invariants (indeed on all fields), every r, every T
+   (not only stable T). Antisymmetric part: proportional to antisym(P D), odd under conjugation, so kernel is alpha-invariant; index reversal
+   follows. Expect the study's consequence to be correct (90 %). Possible catch: whether "degree" parity = Clifford parity for each invariant.
+3. Blocks finest at off-shell points: expect commutant dimension 1 on each block (85 %). Meaning off-shell: the pencil is NOT the
+   linearisation about a solution (the fluctuation equation has a source G(T0)); a definite index there is a statement about the
+   matrix family K0(T) only (no structural floor), not about fluctuations of any solution.
+4. Stall: expect Newton from the 0.047 iterate either to diverge or to land on a zero with the block mixed (75 %); expect that I do
+   NOT find a definite zero (80 %). If definiteness is lost I expect it via a small eigenvalue of the kernel compression or of K0 on
+   the block crossing zero very early (margins said to be ~5e-4).
+5. Headline: expect "exists off-shell [exact]" and "symmetry" supported; "nearest miss 8" expect OVERSTATED/too narrow: at large kappa on the
+   simple branch the index should be the pairing's (K0 ~ kappa P), which per the brief has minority 6 on two blocks. Expect the kappa = 25, 100
+   claim CONFIRMED (90 %): indices (8,18), (22,6), (6,24), (28,8) for (p,P-), (p,P+), (k,P+), (k,P-).
