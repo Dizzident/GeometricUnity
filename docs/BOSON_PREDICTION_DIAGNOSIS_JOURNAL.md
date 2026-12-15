@@ -30972,3 +30972,18 @@ and "none found" stays a lower bound of small weight. One statement of the
 study (inertias differing from the pairing's at every point) holds for its
 sample only. The base-momentum part and the point certificates were not
 re-derived. See the addendum in the Phase681 implementation note.
+
+### Off-shell definite index: Phase682 (2026-12-14)
+
+Since random sampling of critical points cannot settle the question left by
+Phase681, a directed search dropped criticality and pushed configurations
+towards a definite index. The expectation, mine and the exploring agent's,
+was a structural floor. It was wrong: a definite index of one block exists
+at sixteen exactly certified configurations, over all four sampled members.
+They are far from critical, never have a second definite block, and three
+different ways of imposing criticality while keeping the block definite
+stalled. Along critical branches followed in the constant the nearest miss
+stays at 8. An exact sign symmetry under reversal of the constant was found
+and proved. So the mass form does not forbid a definite block; whether the
+critical-point equation does is undecided, and no argument is known either
+way. No prediction.

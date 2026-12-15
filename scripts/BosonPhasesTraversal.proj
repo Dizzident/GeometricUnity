@@ -536,6 +536,7 @@
     <PhaseProject Include="../studies/phase679_anticommutator_action_critical_point_audit_001/Phase679AnticommutatorActionCriticalPointAudit.csproj" />
     <PhaseProject Include="../studies/phase680_anticommutator_base_momentum_sector_audit_001/Phase680AnticommutatorBaseMomentumSectorAudit.csproj" />
     <PhaseProject Include="../studies/phase681_small_constant_critical_point_fluctuation_audit_001/Phase681SmallConstantCriticalPointFluctuationAudit.csproj" />
+    <PhaseProject Include="../studies/phase682_off_shell_definite_index_and_criticality_audit_001/Phase682OffShellDefiniteIndexAndCriticalityAudit.csproj" />
   </ItemGroup>
   <Target Name="Build">
     <MSBuild Projects="@(PhaseProject)" Targets="Build" Properties="Configuration=Release" BuildInParallel="true" />

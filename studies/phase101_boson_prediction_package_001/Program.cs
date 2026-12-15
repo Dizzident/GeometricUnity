@@ -147,6 +147,7 @@ const string Phase633DraftStandardModelGroupIntersectionAuditPath = "studies/pha
 const string Phase634FourteenDimensionalAnomalyPolynomialAuditPath = "studies/phase634_fourteen_dimensional_anomaly_polynomial_audit_001/output/fourteen_dimensional_anomaly_polynomial_audit_summary.json";
 const string Phase635EffectiveChiralityCouplingClassificationAuditPath = "studies/phase635_effective_chirality_coupling_classification_audit_001/output/effective_chirality_coupling_classification_audit_summary.json";
 const string Phase636IndefiniteFormQuadraticActionInertiaAuditPath = "studies/phase636_indefinite_form_quadratic_action_inertia_audit_001/output/indefinite_form_quadratic_action_inertia_audit_summary.json";
+const string Phase682OffShellDefiniteIndexAndCriticalityAuditPath = "studies/phase682_off_shell_definite_index_and_criticality_audit_001/output/off_shell_definite_index_and_criticality_audit_summary.json";
 const string Phase681SmallConstantCriticalPointFluctuationAuditPath = "studies/phase681_small_constant_critical_point_fluctuation_audit_001/output/small_constant_critical_point_fluctuation_audit_summary.json";
 const string Phase680AnticommutatorBaseMomentumSectorAuditPath = "studies/phase680_anticommutator_base_momentum_sector_audit_001/output/anticommutator_base_momentum_sector_audit_summary.json";
 const string Phase679AnticommutatorActionCriticalPointAuditPath = "studies/phase679_anticommutator_action_critical_point_audit_001/output/anticommutator_action_critical_point_audit_summary.json";
@@ -696,6 +697,7 @@ using var phase636 = TryParseJson(Phase636IndefiniteFormQuadraticActionInertiaAu
 using var phase637 = TryParseJson(Phase637FrameDependentFirstOrderActionCompletionPath);
 using var phase638 = TryParseJson(Phase638FourDimensionalChiralContentCompletionSearchPath);
 using var phase639 = TryParseJson(Phase639ComplexStructureOrderParameterCompletionSearchPath);
+using var phase682 = TryParseJson(Phase682OffShellDefiniteIndexAndCriticalityAuditPath);
 using var phase681 = TryParseJson(Phase681SmallConstantCriticalPointFluctuationAuditPath);
 using var phase680 = TryParseJson(Phase680AnticommutatorBaseMomentumSectorAuditPath);
 using var phase679 = TryParseJson(Phase679AnticommutatorActionCriticalPointAuditPath);
@@ -2532,6 +2534,15 @@ var package = new
             passedCheckCount = JsonInt(phase681.RootElement, "checksPassed"),
             checkCount = JsonInt(phase681.RootElement, "checksTotal"),
             promotedPhysicalMassClaimCount = JsonInt(phase681.RootElement, "promotedPhysicalMassClaimCount"),
+        }
+        : null,
+    offShellDefiniteIndexAndCriticalityAudit = phase682 is not null
+        ? new
+        {
+            status = JsonString(phase682.RootElement, "terminalStatus"),
+            passedCheckCount = JsonInt(phase682.RootElement, "checksPassed"),
+            checkCount = JsonInt(phase682.RootElement, "checksTotal"),
+            promotedPhysicalMassClaimCount = JsonInt(phase682.RootElement, "promotedPhysicalMassClaimCount"),
         }
         : null,
     phase46ElectroweakFeatureSourceLineageAudit = phase250 is not null

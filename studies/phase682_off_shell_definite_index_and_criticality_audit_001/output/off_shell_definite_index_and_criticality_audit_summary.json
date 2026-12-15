@@ -1,0 +1,1018 @@
+{
+  "phaseId": "phase682-off-shell-definite-index-and-criticality-audit",
+  "terminalStatus": "off-shell-definite-index-exists-exact-sign-symmetry-proved-no-definite-critical-point-found-by-float-search",
+  "checksPassed": 11,
+  "checksTotal": 11,
+  "promotedPhysicalMassClaimCount": 0,
+  "exactArithmeticOnlyInVerdicts": true,
+  "maxThreads": 4,
+  "checks": [
+    {
+      "id": "A1-tables-and-block-structure",
+      "passed": true,
+      "detail": "216 invariants, stable subspace 59; blocks (p,P-) size 45 rank of P A_I 26, (p,P\u002B) size 49 rank of P A_I 28, (k,P\u002B) size 59 rank of P A_I 30, (k,P-) size 63 rank of P A_I 36; no entry of P, P A_I, P(D \u002B A_I/2) or of a Theta_m couples two blocks and the symmetry types hold for all four members: True; the stable subspace is closed under G for all four members: True; it is the block (k,P\u002B): True; stable coordinates of the input file equal the program\u0027s: True; block names of the input file known: True; every stored rational equals the stored double exactly: True; input: 16 off-shell points, 24 near-critical iterates, 40 continuation points"
+    },
+    {
+      "id": "A2-integer-assembly-against-rational-route",
+      "passed": true,
+      "detail": "at the first off-shell point of each member, K0 assembled from the integer tables equals P J(T) \u002B P A_I / 2 computed with phase679\u0027s rational routines entry by entry on all 216 x 216 entries, the rational matrix is symmetric (True) and has no entry between two blocks: r = 0: 0 differing entries, 0 non-zero entries between blocks; r = 1/2: 0 differing entries, 0 non-zero entries between blocks; r = 2: 0 differing entries, 0 non-zero entries between blocks; r = 3: 0 differing entries, 0 non-zero entries between blocks"
+    },
+    {
+      "id": "B1-off-shell-definite-index-exact",
+      "passed": true,
+      "detail": "[exact at the stored rational points] 16 of 16 points: K0 on the named block and its compression to the kernel of P A_I are non-singular (exact inertia without zero count and a non-zero determinant modulo a prime; 16 of 16) and the index is definite, (rank,0) or (0,rank), with the stored sign. Members covered: 1/2, 0, 2, 3. These points are NOT critical points (max|G_k| between 3.28E\u002B000 and 2.34E\u002B001)"
+    },
+    {
+      "id": "B2-exploration-rational-inertias-reproduced",
+      "passed": true,
+      "detail": "the inertia triples of K0 and of the kernel compression computed here from phase681\u0027s integer tables equal those of the exploration\u0027s rational run (its own tables and elimination) at 16 of 16 points"
+    },
+    {
+      "id": "B3-other-blocks-at-the-off-shell-points",
+      "passed": true,
+      "detail": "[exact at the stored points] the other three blocks at each of the 16 points: 48 of 48 evaluations non-singular (index defined). Points with two or more definite blocks: 0; points with all four blocks definite: 0. The search pushed one block at a time; a point with several definite blocks was not sought"
+    },
+    {
+      "id": "C1-sign-symmetry-table-identities",
+      "passed": true,
+      "detail": "[proved: identity on every table entry] with eps = (-1)^degree: every non-zero entry of P joins invariants of equal degree parity, every non-zero entry of P(D \u002B A_I/2) and of P A_I joins opposite parity, every non-zero entry (i,j) of Theta_m has deg(i) \u002B deg(j) \u002B deg(b_m) odd; hence K0(-T_odd, T_even, -kappa) = -eps K0(T_odd, T_even, kappa) eps and eps (P A_I) eps = -(P A_I) for all T of the stable subspace and all kappa, and the map reverses the index of every block (STUDY.md section 2). r = 0: 344 entries of P, 1022 of P(D \u002B A_I/2), 412 of P A_I, 73952 of the 59 Theta_m, violations 0; r = 1/2: 344 entries of P, 2006 of P(D \u002B A_I/2), 824 of P A_I, 147630 of the 59 Theta_m, violations 0; r = 2: 344 entries of P, 2006 of P(D \u002B A_I/2), 824 of P A_I, 147630 of the 59 Theta_m, violations 0; r = 3: 344 entries of P, 2006 of P(D \u002B A_I/2), 824 of P A_I, 147630 of the 59 Theta_m, violations 0; 528142 entries in all"
+    },
+    {
+      "id": "C2-sign-symmetry-of-the-critical-point-equations",
+      "passed": true,
+      "detail": "[proved: identity on every table entry, restricted to the stable subspace] c has components of odd degree only, D joins opposite degree parity, every quadratic coefficient (k; a, b) has deg(k) \u002B deg(a) \u002B deg(b) odd; hence G(-T_odd, T_even, -kappa) = -eps G(T_odd, T_even, kappa) on the stable subspace: zeros of G at kappa are mapped to zeros of G at -kappa. Stable coordinates of odd / even degree: 32 / 27. r = 0: 3 entries of c, 312 of D, 10590 quadratic coefficients, violations 0, subspace closed True; r = 1/2: 6 entries of c, 628 of D, 21165 quadratic coefficients, violations 0, subspace closed True; r = 2: 6 entries of c, 628 of D, 21165 quadratic coefficients, violations 0, subspace closed True; r = 3: 6 entries of c, 628 of D, 21165 quadratic coefficients, violations 0, subspace closed True"
+    },
+    {
+      "id": "C3-mirrored-points-reverse-the-index",
+      "passed": true,
+      "detail": "[exact at the stored points] at the mirrored point (-T_odd, T_even, -kappa) of each of the 16 off-shell points: the assembled matrix equals -eps K0 eps entry by entry on all four blocks at 16 of 16 points; inertia of K0, inertia of the kernel compression and index are the reversed pairs in 64 of 64 block evaluations. So every listed definite point has an exact partner of the opposite definite sign at the opposite constant"
+    },
+    {
+      "id": "D1-control-two-certified-points-of-phase681",
+      "passed": true,
+      "detail": "[exact at the polished double point; phase681\u0027s statement is certified at the true point] the index, the inertia of K0 and the inertia of the kernel compression of all four blocks, computed by this program\u0027s routine at phase681\u0027s stored starting guess after a float Newton polish, equal phase681\u0027s recorded values: r0-k1-00 (r = 0, kappa = 1): float Newton converged True, exact residual max|G_k| at the polished double point 1.089E-015, blocks agreeing with phase681\u0027s certified index and inertias 4 of 4: (p,P-) (13,13) (p,P\u002B) (13,15) (k,P\u002B) (14,16) (k,P-) (17,19); r2-k0-00 (r = 2, kappa = 0): float Newton converged True, exact residual max|G_k| at the polished double point 1.468E-015, blocks agreeing with phase681\u0027s certified index and inertias 4 of 4: (p,P-) (13,13) (p,P\u002B) (14,14) (k,P\u002B) (15,15) (k,P-) (19,17)"
+    },
+    {
+      "id": "E1-on-shell-sample-exact-at-stored-points",
+      "passed": true,
+      "detail": "[exact at the stored point, not carried to a true critical point] 40 stored continuation points (40 different) of the member r = 0 on 5 branches of the float search (each branch re-run reproduced the exploration\u0027s stored summary: True): exact residual max|G_k| \u003C= 5.272E-013 at every point (bound required: 1e-9; these are near-zeros of G, not zeros); 160 of 160 block evaluations non-singular; blocks with a definite index: 0; exact indices equal to the stored float indices in 160 of 160; smallest minority count per block over the sample: (p,P-) 8, (p,P\u002B) 8, (k,P\u002B) 9, (k,P-) 11"
+    },
+    {
+      "id": "F1-near-critical-definite-iterates-exact",
+      "passed": true,
+      "detail": "[exact at the stored point; the points are iterates of a float search] 24 of 24 stored iterates have the named block definite with the stored sign (both matrices non-singular); the exact max|G_k| equals the stored float value to 1e-6 relative at 24 of 24; the scaled residual sqrt(sum_k |P_kk| G_k^2) agrees for 17 of 17 end points of the two descent methods. Smallest exact max|G_k| with a definite block: 4.6616E-002 (reference: max|G_k| at T = 0 is 5.2500 for r = 0, 5.2500 for r = 1/2, 5.2500 for r = 2, 5.2500 for r = 3); per member, block and sign: r = 0, (k,P\u002B), index (0,30): 9.641E-001; r = 0, (p,P\u002B), index (0,28): 1.489E-001; r = 0, (p,P\u002B), index (28,0): 7.711E-002; r = 0, (p,P-), index (0,26): 4.662E-002; r = 0, (p,P-), index (26,0): 1.279E-001; r = 1/2, (p,P-), index (0,26): 4.909E-002. The float searches stalled at these values with the block still definite; whether a zero of G with a definite block exists is not decided by them"
+    }
+  ],
+  "tables": {
+    "controlAgainstPhase681": [
+      {
+        "point": "r0-k1-00",
+        "r": "0",
+        "kappa": 1,
+        "exactResidualMaxAbsGAtPolishedDoublePoint": "1.089E-015",
+        "blocksAgreeingWithPhase681": 4,
+        "indexOfEveryBlock": {
+          "p,P-": "(13,13)",
+          "p,P\u002B": "(13,15)",
+          "k,P\u002B": "(14,16)",
+          "k,P-": "(17,19)"
+        }
+      },
+      {
+        "point": "r2-k0-00",
+        "r": "2",
+        "kappa": 0,
+        "exactResidualMaxAbsGAtPolishedDoublePoint": "1.468E-015",
+        "blocksAgreeingWithPhase681": 4,
+        "indexOfEveryBlock": {
+          "p,P-": "(13,13)",
+          "p,P\u002B": "(14,14)",
+          "k,P\u002B": "(15,15)",
+          "k,P-": "(19,17)"
+        }
+      }
+    ],
+    "offShellDefinitePoints": [
+      {
+        "member": "1/2",
+        "block": "p,P\u002B",
+        "blockNumberInExploration": 0,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": -1.035121706083864,
+        "kappaExact": "-2330886864901201/2251799813685248",
+        "largestCoordinateAbs": 0.36410533507594,
+        "blockSize": 49,
+        "rankOfAntisymmetricPart": 28,
+        "inertiaK0": [
+          29,
+          20,
+          0
+        ],
+        "inertiaOnKernel": [
+          1,
+          20,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          28,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(5,21)",
+          "p,P\u002B": "(28,0)",
+          "k,P\u002B": "(10,20)",
+          "k,P-": "(23,13)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(21,5)",
+          "p,P\u002B": "(0,28)",
+          "k,P\u002B": "(20,10)",
+          "k,P-": "(13,23)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.783E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.783E\u002B000",
+        "source": "a1_r0.5_free_s2_exact.pkl"
+      },
+      {
+        "member": "1/2",
+        "block": "p,P\u002B",
+        "blockNumberInExploration": 0,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": 1.0429865075842326,
+        "kappaExact": "4697193646908805/4503599627370496",
+        "largestCoordinateAbs": 0.5959064669701043,
+        "blockSize": 49,
+        "rankOfAntisymmetricPart": 28,
+        "inertiaK0": [
+          18,
+          31,
+          0
+        ],
+        "inertiaOnKernel": [
+          18,
+          3,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          28
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(22,4)",
+          "p,P\u002B": "(0,28)",
+          "k,P\u002B": "(19,11)",
+          "k,P-": "(11,25)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(4,22)",
+          "p,P\u002B": "(28,0)",
+          "k,P\u002B": "(11,19)",
+          "k,P-": "(25,11)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.315E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.315E\u002B000",
+        "source": "a1_r0.5_free_s2_exact.pkl"
+      },
+      {
+        "member": "1/2",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": 0.3770080679769411,
+        "kappaExact": "3395786788913245/9007199254740992",
+        "largestCoordinateAbs": 0.1384919058691653,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          27,
+          18,
+          0
+        ],
+        "inertiaOnKernel": [
+          1,
+          18,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          26,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(3,25)",
+          "k,P\u002B": "(18,12)",
+          "k,P-": "(14,22)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(25,3)",
+          "k,P\u002B": "(12,18)",
+          "k,P-": "(22,14)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.462E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.462E\u002B000",
+        "source": "a1_r0.5_free_s2_exact.pkl"
+      },
+      {
+        "member": "1/2",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": -0.6902048202306206,
+        "kappaExact": "-3108406171199943/4503599627370496",
+        "largestCoordinateAbs": 0.3284827824087442,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          19,
+          26,
+          0
+        ],
+        "inertiaOnKernel": [
+          19,
+          0,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          26
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(24,4)",
+          "k,P\u002B": "(11,19)",
+          "k,P-": "(23,13)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(4,24)",
+          "k,P\u002B": "(19,11)",
+          "k,P-": "(13,23)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "4.357E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "4.357E\u002B000",
+        "source": "a1_r0.5_free_s2_exact.pkl"
+      },
+      {
+        "member": "1/2",
+        "block": "k,P\u002B",
+        "blockNumberInExploration": 2,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": -0.8430423341377284,
+        "kappaExact": "-3796725141880227/4503599627370496",
+        "largestCoordinateAbs": 0.18064544752082537,
+        "blockSize": 59,
+        "rankOfAntisymmetricPart": 30,
+        "inertiaK0": [
+          34,
+          25,
+          0
+        ],
+        "inertiaOnKernel": [
+          4,
+          25,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          30,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(17,9)",
+          "p,P\u002B": "(9,19)",
+          "k,P\u002B": "(30,0)",
+          "k,P-": "(7,29)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(9,17)",
+          "p,P\u002B": "(19,9)",
+          "k,P\u002B": "(0,30)",
+          "k,P-": "(29,7)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "4.713E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "4.713E\u002B000",
+        "source": "a1_r0.5_free_s2_exact.pkl"
+      },
+      {
+        "member": "1/2",
+        "block": "k,P\u002B",
+        "blockNumberInExploration": 2,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": 1.0789769567799066,
+        "kappaExact": "4859280220495339/4503599627370496",
+        "largestCoordinateAbs": 0.1343231052932606,
+        "blockSize": 59,
+        "rankOfAntisymmetricPart": 30,
+        "inertiaK0": [
+          25,
+          34,
+          0
+        ],
+        "inertiaOnKernel": [
+          25,
+          4,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          30
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(8,18)",
+          "p,P\u002B": "(20,8)",
+          "k,P\u002B": "(0,30)",
+          "k,P-": "(28,8)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(18,8)",
+          "p,P\u002B": "(8,20)",
+          "k,P\u002B": "(30,0)",
+          "k,P-": "(8,28)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.991E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.991E\u002B000",
+        "source": "a1_r0.5_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "p,P\u002B",
+        "blockNumberInExploration": 0,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": -0.5058804384809668,
+        "kappaExact": "-2278282954236905/4503599627370496",
+        "largestCoordinateAbs": 0.3944302799353271,
+        "blockSize": 49,
+        "rankOfAntisymmetricPart": 28,
+        "inertiaK0": [
+          29,
+          20,
+          0
+        ],
+        "inertiaOnKernel": [
+          1,
+          20,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          28,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(4,22)",
+          "p,P\u002B": "(28,0)",
+          "k,P\u002B": "(10,20)",
+          "k,P-": "(24,12)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(22,4)",
+          "p,P\u002B": "(0,28)",
+          "k,P\u002B": "(20,10)",
+          "k,P-": "(12,24)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "3.603E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "3.603E\u002B000",
+        "source": "a1_r0_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "p,P\u002B",
+        "blockNumberInExploration": 0,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": 0.29663669974229284,
+        "kappaExact": "5343731721695215/18014398509481984",
+        "largestCoordinateAbs": 0.37528293494090664,
+        "blockSize": 49,
+        "rankOfAntisymmetricPart": 28,
+        "inertiaK0": [
+          20,
+          29,
+          0
+        ],
+        "inertiaOnKernel": [
+          20,
+          1,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          28
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(21,5)",
+          "p,P\u002B": "(0,28)",
+          "k,P\u002B": "(18,12)",
+          "k,P-": "(12,24)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(5,21)",
+          "p,P\u002B": "(28,0)",
+          "k,P\u002B": "(12,18)",
+          "k,P-": "(24,12)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "3.283E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "3.283E\u002B000",
+        "source": "a1_r0_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": 0.41484444371082496,
+        "kappaExact": "233536660264099/562949953421312",
+        "largestCoordinateAbs": 0.0704219643923831,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          26,
+          19,
+          0
+        ],
+        "inertiaOnKernel": [
+          0,
+          19,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          26,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(6,22)",
+          "k,P\u002B": "(17,13)",
+          "k,P-": "(12,24)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(22,6)",
+          "k,P\u002B": "(13,17)",
+          "k,P-": "(24,12)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.187E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.187E\u002B000",
+        "source": "a1_r0_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": -1.1867023138910138,
+        "kappaExact": "-5344432098639275/4503599627370496",
+        "largestCoordinateAbs": 0.14112883865040962,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          16,
+          29,
+          0
+        ],
+        "inertiaOnKernel": [
+          16,
+          3,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          26
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(22,6)",
+          "k,P\u002B": "(14,16)",
+          "k,P-": "(20,16)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(6,22)",
+          "k,P\u002B": "(16,14)",
+          "k,P-": "(16,20)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "4.921E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "4.921E\u002B000",
+        "source": "a1_r0_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "k,P\u002B",
+        "blockNumberInExploration": 2,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": -5.630427456202149,
+        "kappaExact": "-792412218552769/140737488355328",
+        "largestCoordinateAbs": 0.5152002610118286,
+        "blockSize": 59,
+        "rankOfAntisymmetricPart": 30,
+        "inertiaK0": [
+          34,
+          25,
+          0
+        ],
+        "inertiaOnKernel": [
+          4,
+          25,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          30,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(17,9)",
+          "p,P\u002B": "(8,20)",
+          "k,P\u002B": "(30,0)",
+          "k,P-": "(7,29)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(9,17)",
+          "p,P\u002B": "(20,8)",
+          "k,P\u002B": "(0,30)",
+          "k,P-": "(29,7)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "2.343E\u002B001",
+        "exactResidualMaxAbsGAtMirroredPoint": "2.343E\u002B001",
+        "source": "a1_r0_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "k,P\u002B",
+        "blockNumberInExploration": 2,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": 0.8506825243872359,
+        "kappaExact": "7662266999681897/9007199254740992",
+        "largestCoordinateAbs": 0.22051138861651853,
+        "blockSize": 59,
+        "rankOfAntisymmetricPart": 30,
+        "inertiaK0": [
+          25,
+          34,
+          0
+        ],
+        "inertiaOnKernel": [
+          25,
+          4,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          30
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(9,17)",
+          "p,P\u002B": "(21,7)",
+          "k,P\u002B": "(0,30)",
+          "k,P-": "(28,8)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(17,9)",
+          "p,P\u002B": "(7,21)",
+          "k,P\u002B": "(30,0)",
+          "k,P-": "(8,28)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.811E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.811E\u002B000",
+        "source": "a1_r0_free_s2_exact.pkl"
+      },
+      {
+        "member": "0",
+        "block": "k,P-",
+        "blockNumberInExploration": 3,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": 6.299509016275885,
+        "kappaExact": "7092616614579289/1125899906842624",
+        "largestCoordinateAbs": 0.5055192828373378,
+        "blockSize": 63,
+        "rankOfAntisymmetricPart": 36,
+        "inertiaK0": [
+          40,
+          23,
+          0
+        ],
+        "inertiaOnKernel": [
+          4,
+          23,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          36,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(8,18)",
+          "p,P\u002B": "(22,6)",
+          "k,P\u002B": "(4,26)",
+          "k,P-": "(36,0)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(18,8)",
+          "p,P\u002B": "(6,22)",
+          "k,P\u002B": "(26,4)",
+          "k,P-": "(0,36)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "1.191E\u002B001",
+        "exactResidualMaxAbsGAtMirroredPoint": "1.191E\u002B001",
+        "source": "a1evo_r0_free_s41_b3_exact.pkl"
+      },
+      {
+        "member": "2",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": -0.4758510057935318,
+        "kappaExact": "-4286084824751251/9007199254740992",
+        "largestCoordinateAbs": 0.2857551801032222,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          15,
+          30,
+          0
+        ],
+        "inertiaOnKernel": [
+          15,
+          4,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          26
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(16,12)",
+          "k,P\u002B": "(17,13)",
+          "k,P-": "(15,21)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(12,16)",
+          "k,P\u002B": "(13,17)",
+          "k,P-": "(21,15)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "5.430E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "5.430E\u002B000",
+        "source": "a1evo_r2_free_s51_b1_exact.pkl"
+      },
+      {
+        "member": "3",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": -1,
+        "kappaFloat": 1.5586331985122734,
+        "kappaExact": "7019459892027159/4503599627370496",
+        "largestCoordinateAbs": 0.186886803334975,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          30,
+          15,
+          0
+        ],
+        "inertiaOnKernel": [
+          4,
+          15,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          26,
+          0
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(12,16)",
+          "k,P\u002B": "(15,15)",
+          "k,P-": "(20,16)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(16,12)",
+          "k,P\u002B": "(15,15)",
+          "k,P-": "(16,20)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "4.740E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "4.740E\u002B000",
+        "source": "a1evo_r3_free_s31_b01_exact.pkl"
+      },
+      {
+        "member": "3",
+        "block": "p,P-",
+        "blockNumberInExploration": 1,
+        "pushSignOfTheSearch": 1,
+        "kappaFloat": -1.8591119215540943,
+        "kappaExact": "-4186347878575533/2251799813685248",
+        "largestCoordinateAbs": 0.09340303104480391,
+        "blockSize": 45,
+        "rankOfAntisymmetricPart": 26,
+        "inertiaK0": [
+          15,
+          30,
+          0
+        ],
+        "inertiaOnKernel": [
+          15,
+          4,
+          0
+        ],
+        "determinantsNonZeroModPrime": true,
+        "index": [
+          0,
+          26
+        ],
+        "definiteExact": true,
+        "agreesWithExplorationRationalInertias": true,
+        "indexOfEveryBlock": {
+          "p,P-": "(0,26)",
+          "p,P\u002B": "(16,12)",
+          "k,P\u002B": "(14,16)",
+          "k,P-": "(16,20)"
+        },
+        "definiteBlocksAtThisPoint": 1,
+        "mirroredPointIndexOfEveryBlock": {
+          "p,P-": "(26,0)",
+          "p,P\u002B": "(12,16)",
+          "k,P\u002B": "(16,14)",
+          "k,P-": "(20,16)"
+        },
+        "mirroredMatrixIsMinusEpsK0EpsEntrywise": true,
+        "exactResidualMaxAbsG": "4.953E\u002B000",
+        "exactResidualMaxAbsGAtMirroredPoint": "4.953E\u002B000",
+        "source": "a1evo_r3_free_s31_b01_exact.pkl"
+      }
+    ],
+    "closestDefiniteIteratePerMemberBlockSign": [
+      {
+        "memberBlockIndex": "r = 0, (k,P\u002B), index (0,30)",
+        "smallestExactMaxAbsGWithTheBlockDefinite": 0.9640990925270122,
+        "scaledResidualThere": 7.050822603459495,
+        "kappaFloat": 3.9056434193971166,
+        "foundBy": "constrained least squares: end point with the smallest max|G_k|"
+      },
+      {
+        "memberBlockIndex": "r = 0, (p,P\u002B), index (0,28)",
+        "smallestExactMaxAbsGWithTheBlockDefinite": 0.14887267858258119,
+        "scaledResidualThere": 4.780142811381805,
+        "kappaFloat": 1.1801367827949798,
+        "foundBy": "penalty descent: iterate with the smallest max|G_k| while the block is definite"
+      },
+      {
+        "memberBlockIndex": "r = 0, (p,P\u002B), index (28,0)",
+        "smallestExactMaxAbsGWithTheBlockDefinite": 0.07711098339201597,
+        "scaledResidualThere": 5.651336278889452,
+        "kappaFloat": -0.4365226933745586,
+        "foundBy": "penalty descent: iterate with the smallest max|G_k| while the block is definite"
+      },
+      {
+        "memberBlockIndex": "r = 0, (p,P-), index (0,26)",
+        "smallestExactMaxAbsGWithTheBlockDefinite": 0.04661601769522515,
+        "scaledResidualThere": 4.208908432996057,
+        "kappaFloat": -2.832081949589206,
+        "foundBy": "penalty descent: iterate with the smallest max|G_k| while the block is definite"
+      },
+      {
+        "memberBlockIndex": "r = 0, (p,P-), index (26,0)",
+        "smallestExactMaxAbsGWithTheBlockDefinite": 0.1279447474363362,
+        "scaledResidualThere": 6.756588416625034,
+        "kappaFloat": 1.097860147284235,
+        "foundBy": "penalty descent: iterate with the smallest max|G_k| while the block is definite"
+      },
+      {
+        "memberBlockIndex": "r = 1/2, (p,P-), index (0,26)",
+        "smallestExactMaxAbsGWithTheBlockDefinite": 0.049086294684058285,
+        "scaledResidualThere": 2.628407961894927,
+        "kappaFloat": -1.0600153181067582,
+        "foundBy": "penalty descent: iterate with the smallest max|G_k| while the block is definite"
+      }
+    ],
+    "verdict": {
+      "statement": "Definite-index configurations exist off-shell [exact]: at 16 stored rational points (members r = 1/2, 0, 2, 3) one dilation block has a definite index, and by the sign symmetry [proved] each has a partner of the opposite sign at the opposite constant. So the mass form itself carries no structural floor on the minority count of a single block. No critical point with a definite block was found [float search of the exploration; a lower bound on what exists, not a proof of absence]: the smallest residual max|G_k| reached with a block still definite was 4.662E-002 (the value at zero displacement is 5.25; the searches stalled there), and along 106 continuation branches of critical points (member r = 0) the smallest minority count seen was 8 on (p,P\u002B), 8 on (p,P-), 9 on (k,P\u002B), 11 on (k,P-).",
+      "offShellPointsDefiniteExact": 16,
+      "offShellPointsExamined": 16,
+      "pointsWithTwoOrMoreDefiniteBlocks": 0,
+      "pointsWithAllFourBlocksDefinite": 0,
+      "signSymmetryProved": true,
+      "onShellSamplePointsExaminedExactly": 40,
+      "onShellSampleBlocksDefinite": 0,
+      "onShellSampleSmallestMinorityPerBlock": [
+        {
+          "block": "p,P-",
+          "smallestMinorityCount": 8,
+          "where": "branch k0a:2 kappa -1.0495 index (8,18)"
+        },
+        {
+          "block": "p,P\u002B",
+          "smallestMinorityCount": 8,
+          "where": "branch k0a:18 kappa -0.1347 index (8,20)"
+        },
+        {
+          "block": "k,P\u002B",
+          "smallestMinorityCount": 9,
+          "where": "branch k5a:16 kappa 6.3583 index (9,21)"
+        },
+        {
+          "block": "k,P-",
+          "smallestMinorityCount": 11,
+          "where": "branch k0a:0 kappa 3.0440 index (25,11)"
+        }
+      ],
+      "smallestExactResidualWithADefiniteBlock": 0.04661601769522515,
+      "caveats": [
+        "one block at a time: at every listed point the definite index is that of ONE dilation block; the other three blocks at the same point are recorded next to it",
+        "no point with all four blocks definite was found; none was sought (the search pushed one block at a time)",
+        "dilation sector only: the base-momentum sectors were not examined at any of these points",
+        "the off-shell points are not critical points of the action; the filter of phase681 (definite index \u003C=\u003E its criteria I3-I5 jointly) is a statement about linearisations at critical points and is not applied to them",
+        "the on-shell statements are float-search results of the exploration (penalty descent, constrained least squares, continuation in the constant along 106 branches, member r = 0 only for the continuation); they bound from below what exists and prove no absence; this program re-evaluates stored points exactly and does not repeat the search",
+        "exact at the stored point is not certified at a true critical point: the continuation sample points are near-zeros of G with the exact residual stated, and no interval certificate was attempted",
+        "nothing is compared with any measurement; no unit; no statement about any observed particle; no physical claim"
+      ]
+    },
+    "labels": {
+      "proved": "identity on every entry of exact tables plus a written argument (STUDY.md section 2)",
+      "exact": "integer / rational arithmetic at the stored rational point (every stored double is taken as the rational it is)",
+      "exactAtStoredPoint": "exact evaluation at a stored near-zero of G; not carried to a true critical point",
+      "floatSearch": "stored exploration data (scratch, floating point); not a result of this program; a lower bound on what exists",
+      "certifiedAtTruePoint": "phase681\u0027s label for its own points; used here only in the control D1"
+    },
+    "inputData": [
+      {
+        "file": "input_points_from_exploration.json",
+        "content": "points of the x682 float search as exact rationals of the stored doubles (off-shell definite points, definite iterates closest to criticality, regenerated continuation points) with the exploration\u0027s own results at them",
+        "role": "the points evaluated; the exploration\u0027s results are compared, never trusted"
+      },
+      {
+        "file": "../phase681_small_constant_critical_point_fluctuation_audit_001/input_starting_guesses_r0.json",
+        "content": "phase681\u0027s float starting guesses, member r = 0",
+        "role": "control D1: first guess at kappa = 1 (point r0-k1-00)"
+      },
+      {
+        "file": "../phase681_small_constant_critical_point_fluctuation_audit_001/input_starting_guesses_family.json",
+        "content": "phase681\u0027s float starting guesses, other members",
+        "role": "control D1: first guess of r = 2 at kappa = 0 (point r2-k0-00)"
+      },
+      {
+        "file": "../phase681_small_constant_critical_point_fluctuation_audit_001/output/small_constant_critical_point_fluctuation_audit.json",
+        "content": "phase681\u0027s recorded output",
+        "role": "control D1: its certified index and inertias at the two points"
+      }
+    ],
+    "storedExplorationData": {
+      "label": "STORED EXPLORATION DATA [float search]; not re-run and not checked by this program beyond the re-evaluated sample",
+      "continuationSummary": {
+        "branches": 106,
+        "member": "0",
+        "smallestMinorityPerExplorationBlock": [
+          8,
+          8,
+          9,
+          11
+        ],
+        "definiteHits": 0,
+        "source": "logs log_b2_r0_k0a/k1a/k1b/k5a/k5b.txt and pickles b2_r0_*.pkl of the exploration (float); 22 \u002B 22 \u002B 22 \u002B 22 \u002B 18 branches"
+      },
+      "continuationBranchesRegeneratedForTheSample": [
+        {
+          "branch": "k0a:18",
+          "reproducedStoredSummary": true,
+          "startFile": "search_0_1_0.0_1.pkl",
+          "steps": 2672,
+          "storedSmallestMinorityPerBlock": [
+            8,
+            9,
+            11,
+            13
+          ]
+        },
+        {
+          "branch": "k0a:2",
+          "reproducedStoredSummary": true,
+          "startFile": "search_0_1_0.0_1.pkl",
+          "steps": 5384,
+          "storedSmallestMinorityPerBlock": [
+            9,
+            8,
+            12,
+            15
+          ]
+        },
+        {
+          "branch": "k0a:10",
+          "reproducedStoredSummary": true,
+          "startFile": "search_0_1_0.0_1.pkl",
+          "steps": 8588,
+          "storedSmallestMinorityPerBlock": [
+            10,
+            8,
+            13,
+            15
+          ]
+        },
+        {
+          "branch": "k5a:16",
+          "reproducedStoredSummary": true,
+          "startFile": "search_0_1_5.0_1.pkl",
+          "steps": 668,
+          "storedSmallestMinorityPerBlock": [
+            10,
+            9,
+            9,
+            13
+          ]
+        },
+        {
+          "branch": "k0a:0",
+          "reproducedStoredSummary": true,
+          "startFile": "search_0_1_0.0_1.pkl",
+          "steps": 5802,
+          "storedSmallestMinorityPerBlock": [
+            10,
+            10,
+            10,
+            11
+          ]
+        }
+      ],
+      "penaltyDescentAndConstrainedLeastSquares": "per member, block and sign the searches stall away from criticality; the definite iterates with the smallest residual are the table nearCriticalDefiniteIterates (re-evaluated exactly); for r = 3, block (p,P-), no definite iterate survived the residual penalty (exploration log log_b1_r3_b1_p.txt)"
+    },
+    "referenceResidualAtZeroDisplacement": {
+      "0": 5.25,
+      "1/2": 5.25,
+      "2": 5.25,
+      "3": 5.25
+    }
+  },
+  "scope": "OUR analysis of one family of symmetric matrices (the mass form of the linearised first-order action on the dilation blocks) at points of the stable subspace that are in general NOT critical points, of an exact sign symmetry of that family, and an exact re-evaluation of stored points of a float search for critical points; one fixed homogeneous background (total space of Lorentzian metrics over flat four-space, tautological metric, fibre parameter 1/2, signature (7,7)), operator family (1 \u002B r Omega^) E3A; pure mathematics of the stated setting; no measured value, no unit, nothing validated as a property of any observed particle"
+}
