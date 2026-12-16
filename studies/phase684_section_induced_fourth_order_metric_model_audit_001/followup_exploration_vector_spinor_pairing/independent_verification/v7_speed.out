@@ -1,0 +1,10 @@
+uniform c=0.3    theta_h=-11.4150 theta_f=-12.1650 predicted speed 1.0657 | |k|=300: max|omega|/|k| = 1.0658, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0001
+uniform c=0.3    theta_h=-11.4150 theta_f=-12.1650 predicted speed 1.0657 | |k|=250: max|omega|/|k| = 1.0658, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0001
+uniform c=0.15   theta_h=-0.8850 theta_f=-1.6350 predicted speed 1.8475 | |k|=300: max|omega|/|k| = 1.8475, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0000
+uniform c=0.15   theta_h=-0.8850 theta_f=-1.6350 predicted speed 1.8475 | |k|=250: max|omega|/|k| = 1.8475, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0000
+link tau=0.05    theta_h=-4.2769 theta_f=-5.4094 predicted speed 1.2648 | |k|=300: max|omega|/|k| = 1.2649, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0000
+link tau=0.05    theta_h=-4.2769 theta_f=-5.4094 predicted speed 1.2648 | |k|=250: max|omega|/|k| = 1.2649, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0001
+link tau=0.033   theta_h=-0.3815 theta_f=-1.2981 predicted speed 3.4029 | |k|=300: max|omega|/|k| = 3.4032, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0000
+link tau=0.033   theta_h=-0.3815 theta_f=-1.2981 predicted speed 3.4029 | |k|=250: max|omega|/|k| = 3.4033, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0000
+link tau=0.3     theta_h=-245.8425 theta_f=-260.3625 predicted speed 1.0591 | |k|=300: max|omega|/|k| = 1.0604, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0014
+link tau=0.3     theta_h=-245.8425 theta_f=-260.3625 predicted speed 1.0591 | |k|=250: max|omega|/|k| = 1.0609, # exponents with |omega|/|k| > 1.02: 128, off-axis 0, form (1536, 0, 0); bulk median 1.0020

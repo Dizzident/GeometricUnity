@@ -1,0 +1,30 @@
+lam=0.5; rho on legs 10..13: [-1.  -0.5 -0.   0.5]; Einstein tensor/G (4|9|1): [5.25 3.75 5.25]
+
+S = 0: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.37 -0.81  0.52]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[ 2.1  1.3 -3.2]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 0.3557); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+
+S = c gamma_a, c = 0.3: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.37 -0.81  0.52]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[ 2.1  1.3 -3.2]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+
+S = c gamma_a, c = 0.3j: conserved forms in the 2-parameter Lorentz-invariant family: 0
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.05: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.37 -0.81  0.52]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[ 2.1  1.3 -3.2]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.05j: conserved forms in the 2-parameter Lorentz-invariant family: 0
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.3: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.37 -0.81  0.52]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[ 2.1  1.3 -3.2]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.3j: conserved forms in the 2-parameter Lorentz-invariant family: 0
+
+[exited with code 0]

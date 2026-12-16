@@ -1,0 +1,13 @@
+lam=0.5 signature (13,1); Schouten/G on legs (4|9|1): [ 0.05288462 -0.07211538  0.05288462]
+ (1) |C P+| = 1.20e-15  |C P-| = 2.21e-02   (|C| at S=0: 2.625)
+ (2) operator on the gauge vector: |.. P+| = 3.97e-15  |.. P-| = 2.21e-02
+ (3) S = 0 (non-invariant unless Einstein tensor = 0): degree of det in mu_t = 1535.9881 (previous decade 1535.8793);  rank of time symbol = 1664
+ (3) chiral-half invariant member on the slice gamma.zeta_- = 0 (1728 unknowns): degree = 1536.1389 (previous decade 1535.8640)
+ (3) uniform S = c gamma_a, c = 0.3 (generic mass-type term): degree of det in mu_t = 1535.9881 (previous decade 1535.8785);  rank of time symbol = 1664
+ (4) Lorentz-invariant Hermitian forms compatible with the symbol: dimension 2
+     also compatible with the algebraic term of the chiral-half member (sign +1): dimension 0
+     also compatible with the algebraic term of the chiral-half member (sign -1): dimension 0
+     also compatible with the algebraic term of the uniform c gamma_a, c real (sign +1): dimension 1
+     also compatible with the algebraic term of the uniform c gamma_a, c real (sign -1): dimension 1
+     also compatible with the algebraic term of the uniform c gamma_a, c imaginary (sign +1): dimension 1
+     also compatible with the algebraic term of the uniform c gamma_a, c imaginary (sign -1): dimension 1

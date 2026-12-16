@@ -1,0 +1,11 @@
+(13,1), time = leg 13, momentum along leg 0 : (12Pi)^2 = 12 (12Pi) exactly: True  trace Pi = 1408
+   constraint kills T and the gauge direction exactly: True True ; rank of constraint = 128  so constraint surface = T (1408) + gauge (128) = 1536
+   beta = gamma_t (phase 1): gauge in radical on constraint surface: True; Q Pi = (beta gamma^t x eta) Pi exactly: True; signature of Q on all 1664 (+,-,0) = (1536, 128, 0); on T (1408; 256 structural zeros) = (1408, 0, 256); beta gamma^t eigenvalues: [np.float64(1.0)]
+(7,7), "time" = leg 0, momentum along leg 1 : (12Pi)^2 = 12 (12Pi) exactly: True  trace Pi = 1408
+   constraint kills T and the gauge direction exactly: True True ; rank of constraint = 128  so constraint surface = T (1408) + gauge (128) = 1536
+   beta = product of the 7 plus-square gammas (phase 1j): gauge in radical on constraint surface: True; Q Pi = (beta gamma^t x eta) Pi exactly: True; signature of Q on all 1664 (+,-,0) = (832, 832, 0); on T (1408; 256 structural zeros) = (704, 704, 256); beta gamma^t eigenvalues: [np.float64(-1.0), np.float64(1.0)]
+   beta = product of the 7 minus-square gammas (phase 1j): gauge in radical on constraint surface: True; Q Pi = (beta gamma^t x eta) Pi exactly: True; signature of Q on all 1664 (+,-,0) = (832, 832, 0); on T (1408; 256 structural zeros) = (704, 704, 256); beta gamma^t eigenvalues: [np.float64(-1.0), np.float64(1.0)]
+(7,7), "time" = leg 0, momentum along leg 7 : (12Pi)^2 = 12 (12Pi) exactly: True  trace Pi = 1408
+   constraint kills T and the gauge direction exactly: True True ; rank of constraint = 128  so constraint surface = T (1408) + gauge (128) = 1536
+   beta = product of the 7 plus-square gammas (phase 1j): gauge in radical on constraint surface: True; Q Pi = (beta gamma^t x eta) Pi exactly: True; signature of Q on all 1664 (+,-,0) = (832, 832, 0); on T (1408; 256 structural zeros) = (704, 704, 256); beta gamma^t eigenvalues: [np.float64(-1.0), np.float64(1.0)]
+   beta = product of the 7 minus-square gammas (phase 1j): gauge in radical on constraint surface: True; Q Pi = (beta gamma^t x eta) Pi exactly: True; signature of Q on all 1664 (+,-,0) = (832, 832, 0); on T (1408; 256 structural zeros) = (704, 704, 256); beta gamma^t eigenvalues: [np.float64(-1.0), np.float64(1.0)]

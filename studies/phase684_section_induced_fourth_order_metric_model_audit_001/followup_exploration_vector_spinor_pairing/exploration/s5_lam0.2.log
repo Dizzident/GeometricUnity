@@ -1,0 +1,7 @@
+lam=0.2 signature (14,0); Schouten/G on legs (4|9|1): [-0.04807692 -0.04807692 -0.04807692]
+ (1) |C P+| = 5.97e-16  |C P-| = 4.65e-16   (|C| at S=0: 3.750)
+ (2) operator on the gauge vector: |.. P+| = 5.02e-15  |.. P-| = 1.70e-15
+ (3) S = 0 (non-invariant unless Einstein tensor = 0): degree of det in mu_t = 1535.9597 (previous decade 1535.5976);  rank of time symbol = 1664
+ (3) chiral-half invariant member on the slice gamma.zeta_- = 0 (1728 unknowns): degree = 1663.5845 (previous decade 1664.2135)
+ (3) uniform S = c gamma_a, c = 0.3 (generic mass-type term): degree of det in mu_t = 1535.9597 (previous decade 1535.5983);  rank of time symbol = 1664
+ (3) Einstein point, S = c gamma_a, c^2 = -Schouten/2 = 0.024038: degree of det in mu_t = 1534.0392 (previous decade 1519.5156);  rank of time symbol = 1664

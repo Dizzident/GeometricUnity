@@ -633,7 +633,7 @@
       "nineLegsMinus": "K L = -5/48, gamma_eff L = 133/6, M^2 L = -179/8, m0^2 L = -9/5",
       "allVerticalMinus": "K L = 39/152, gamma_eff L = 288/19, M^2 L = -1113/76, m0^2 L = -57/26"
     },
-    "runSeconds": 3.9,
+    "runSeconds": 4,
     "peakWorkingSetGiB": 0.23,
     "labels": {
       "exact": "A1-A7, B1-B2, C0-C5, D1, E1-E5, F1-F4, G1-G5 (sampled where the detail says so)",

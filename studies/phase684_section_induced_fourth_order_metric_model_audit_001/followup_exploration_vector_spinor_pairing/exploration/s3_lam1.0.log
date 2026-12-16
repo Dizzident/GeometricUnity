@@ -1,0 +1,12 @@
+lam=1.0 signature (+,-)=(13,1)
+ Ricci/G on legs (4|9|1): [ 0.08333333 -1.25        0.08333333]  Einstein tensor/G: [5.5        4.16666667 5.5       ]
+ C^j(S=0) = k0 * G^j_c gamma^c with k0 = (0.5+0j)  residual 8.95090418262362e-16
+ X6a: S = -Omega (flat left-invariant spinor connection): |C| = 1.5549664902315766e-15
+ invariant terms of Clifford degree 1: 3
+ invariant terms of Clifford degree 2: 3
+ parameters: 12
+ independent components of C over the family: 20
+ |C| at S=0: 99.196774;  smallest |C| over 60 random starts (complex parameters): [0.7971, 0.7971, 0.7971, 0.7971, 0.7971, 0.7971, 0.7971, 0.7971]
+   best |C| = 7.971e-01 |p| = 1.325 {'deg1#0': 0.0058j, 'deg1#1': (-0-0.0083j), 'deg1#2': 0.0002j, 'deg2#0': (0.8813-0j), 'deg2#1': (-0.0082-0j), 'deg2#2': (0.5475-0j), 'deg1#0*chir': (-0.4694+0j), 'deg1#1*chir': (0.6776-0j), 'deg1#2*chir': (-0.0196-0j)}
+   best |C| = 7.971e-01 |p| = 1.325 {'deg1#0': (-0+0.0693j), 'deg1#1': (-0-0.1j), 'deg1#2': (-0+0.0029j), 'deg2#0': (0.8813-0j), 'deg2#1': (-0.0082+0j), 'deg2#2': (0.5475-0j), 'deg1#0*chir': (-0.4643+0j), 'deg1#1*chir': (0.6702-0j), 'deg1#2*chir': (-0.0194+0j)}
+   best |C| = 7.971e-01 |p| = 1.325 {'deg1#0': -0.1903j, 'deg1#1': (-0+0.2747j), 'deg1#2': (-0-0.0079j), 'deg2#0': (0.8813+0j), 'deg2#1': (-0.0082-0j), 'deg2#2': (0.5475+0j), 'deg1#0*chir': (-0.4291-0j), 'deg1#1*chir': (0.6195+0j), 'deg1#2*chir': (-0.0179-0j)}

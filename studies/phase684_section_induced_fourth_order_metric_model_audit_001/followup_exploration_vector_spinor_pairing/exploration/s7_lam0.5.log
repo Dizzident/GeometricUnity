@@ -1,0 +1,37 @@
+lam=0.5; rho on legs 10..13: [-1.  -0.5 -0.   0.5]; Einstein tensor/G (4|9|1): [5.25 3.75 5.25]
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.05: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[0. 0. 0.]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[ 0.6  0.2 -0.9]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+
+S = c gamma_a, c = 0.3: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[0. 0. 0.]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[ 0.6  0.2 -0.9]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.028: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 1.9517); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[0. 0. 0.]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 1.9517); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[ 0.6  0.2 -0.9]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 1.9736); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.02: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 0.3244); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[0. 0. 0.]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 0.3252); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[ 0.6  0.2 -0.9]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+
+S_a = tau G_a gamma_a (recorded leading link form), tau = 0.033: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[0. 0. 0.]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+   nu=[ 0.6  0.2 -0.9]: finite x: 1536, span 1536; off the imaginary axis: 0 (max |Re x| = 0.0000); signature of Q on the propagating space (+,-,0): (1536, 0, 0)
+
+S = c gamma_a, c = 0.12: conserved forms in the 2-parameter Lorentz-invariant family: 1
+   form coefficients (F1, iF1, F2, iF2): [ 1. -0. -0.  0.]  signature of Q on all components: (1536, 128, 128)
+   nu=[ 0.02  0.01 -0.03]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 1.9016); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[0. 0. 0.]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 1.9016); signature of Q on the propagating space (+,-,0): (1408, 128, 0)
+   nu=[ 0.6  0.2 -0.9]: finite x: 1536, span 1536; off the imaginary axis: 256 (max |Re x| = 1.9181); signature of Q on the propagating space (+,-,0): (1408, 128, 0)

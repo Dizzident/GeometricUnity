@@ -31100,3 +31100,16 @@ representation data, the same for smaller base dimensions. Three routes of
 ours, three sets of exact arithmetic, no number that survives. My first
 summary of the third route as a lead was written before verification and
 was labelled so.
+
+### Fourth route of our own line: a gauge principle, and a positivity bound (2026-12-16)
+
+Demanding the fermionic gauge invariance that would remove the wrong-sign
+components fails cleanly: it needs an Einstein background, available only
+at fibre parameter 1/5 and in no single-time signature. With the extra
+spinor decoupled by a further assumption, the vector-spinor has a definite
+conserved form above a threshold of its algebraic coefficient, re-derived
+exactly. That is the standard positivity bound, an inequality that fixes
+nothing, and the same analysis shows 128 components leaving the cone of the
+total metric. Four routes now: every one yields exact arithmetic, none a
+number that survives. Positivity can be bought with added assumptions;
+rigidity of a ratio has not been obtained with or without it.

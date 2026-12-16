@@ -1,0 +1,40 @@
+x689 - expectations written BEFORE any script (2026-12-15).  OUR construction; properties of our model only.
+Not blind: read OWN_COMPLETION_LINE, P673, P674, P684, the Phase673 STUDY.md operator definition, NOTES_x688, the phase683 verifier's
+Op class.  Everything below is hand reasoning done while reading; nothing computed.
+
+Recorded operator (Phase673 STUDY.md sec. 2):  E_j = gamma_j^{ab}(d_a+T_a) zeta_b + (d_j+T_j) nu ;  E_nu = d^a zeta_a - epsC T^a zeta_a.
+
+X1 [hand, 95%] The zeta-zeta block is exactly the standard totally antisymmetric vector-spinor operator, whose symbol kills
+   zeta_b = P_b eps.  But E_nu = P.P eps on that direction.  So the recorded symbol is INVERTIBLE off the null cone (det ~ (P.P)^960 as
+   recorded) and the recorded system has NO fermionic gauge invariance at symbol level, in any signature.  nu plays the role of a
+   multiplier that imposes the divergence condition: the recorded system is the gauge-FIXED form.  This reconciles x688's invertible
+   time symbol (condition number 12).
+X2 [hand, 85%] Natural symbol family (4 zeta-zeta, 2 zeta-nu, 2 nu-zeta, 1 nu-nu coefficients): a gauge direction
+   (P_j eps + x gamma_j Pslash eps ; y Pslash eps) exists iff a 3x3 "longitudinal sector" determinant vanishes: codimension ONE.
+   Up to field redefinitions all such members are the standard operator plus a decoupled spinor.  The recorded member misses by one
+   coefficient: E_nu would have to be gamma^{ab} d_a zeta_b instead of d^a zeta_a (or nu dropped).
+X3 [standard, 90%] Integrability: with delta zeta_a = (D_a+S_a) eps the operator must be gamma^{jab}(D_a+S_a) zeta_b and the condition is
+   algebraic: C^j = gamma^{jab}( R_ab/2 + nabla_a S_b + S_a S_b ) = 0.  S = 0: Einstein tensor = 0.  S = c gamma_a: Einstein space with
+   c^2 = +-Lambda/(4(D-1)) = +-Lambda/52 (Ric = Lambda G), mass-type coefficient (D-2)c = 12c.  Weyl part unconstrained.
+X4 [hand, 80%] On the homogeneous Y the Einstein point is lam = 1/5 only (W = -5).  There the signature with definite base is (14,0)
+   (or (4,10) with L < 0), with a (1,3) base (8,6)/(4,10)-type: NO single-time signature.  Single time needs definite base and lam > 1/4.
+   So the Einstein form of the principle has no single-time background in the homogeneous family: expected clean no-go.
+X5 [hand, 65%] Enlarging S to all isotropy-invariant Clifford-degree <= 2 terms (three eigen-coefficients on the 4|1|9 legs, three
+   invariant contorsion-type terms, chirality-dressed copies) gives no solution of C^j = 0 for lam != 1/5.  35%: an isolated solution
+   exists at some lam (would be the interesting case).
+X6 [hand, 90%] ADVERSARIAL: without a naturality restriction the principle is vacuous here.  (a) Y is a group manifold (solvable group
+   acts simply transitively), so the spinor bundle has a FLAT left-invariant connection; S = minus the spin connection in that frame
+   gives C^j = 0 identically, for every lam.  It is not isotropy-invariant.  (b) If nu may shift algebraically (delta nu = mu eps) any
+   operator can be made invariant by a compensator rewriting, which removes nothing.
+X7 [standard, 90%] Counting for the invariant operator: 14x128 - 128 (multiplier component) - 128 (constraint) - 128 (gauge) = 1408 = 11 x 128.
+   In (13,1) the reduced form is definite (it is the plain-spinor density on the transverse gamma-traceless part).  In (7,7) it stays
+   indefinite.  The recorded full system should be 1408 definite + two hyperbolic pairs of 128: (1664,256), which is x688's
+   with-link signature.
+X8 [hand] Fixed numbers if the principle held at lam = 1/5: lam = 1/5 (contradicts the adopted 1/2); c^2 L = 5/208 up to sign, mass-type
+   coefficient squared x L = 45/13; with the recorded leading link T_a = (G_a n_E/kappa) gamma_a and G = 15/(2L): kappa^2 L/n_E^2 = 2340 up
+   to sign.  Guess 50% that the sign needed makes c imaginary/non-Hermitian in the (14,0) reading.
+X9 Verdict expected: NO-GO for the Einstein form (prob. of go about 7%).  Most likely failure: X4.
+
+ADDED 2026-12-16 before running s7 at lam = 0.26 (after s6/s7 at lam = 1/2 were seen): hand criterion = sign of the coefficient
+ G_j/2 - sum_{a != b, both != j} t_a t_b on the five-class (which contains the time leg).  At lam = 0.26 (W = 25) G_h = -15/4 < 0, so the
+ prediction is: nu-free operator with S = 0 is ALREADY definite on its 1536 propagating components there, and c = 0.12 real too. 65%.
