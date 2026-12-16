@@ -1,0 +1,10 @@
+EXPECTATION written before computing (route scoping, 2026-12-15)
+Setting: Euclidean 4-metric g0(x) generic jet; Y = bundle of metrics, metric
+ G = g_ab dx dx + ell*[tr(g^-1 Dg g^-1 Dg) - lam (tr g^-1 Dg)^2], Dg = dg - (Gamma0.g) dx, lam=1/2.
+At the section point (x, g0(x)):
+ E1 flat base: Ric/G = +1/(4L) on 4 horizontal + trace leg, -5/(4L) on 9 traceless legs, for L = const*ell.
+ E2 general g0: horizontal block Ric_Y = Ric_4 + g/(4L) exactly (no Riem^2, no Weyl terms).
+ E3 general g0: vertical block = fibre value, independent of base curvature.
+ E4 general g0: mixed horizontal-vertical block vanishes (no grad-curvature terms).
+If E2-E4 hold: |G_Y|^2 on section = Ric^2 + (5/2)R^2 - (99/(2L))R + 2115/(8L^2);
+ round critical point u*=L/rho^2 = 235/264; flat-formula m0^2/m2^2 = -1/17 (one mode of negative square, spin-two massive mode wrong-sign).

@@ -1,0 +1,20 @@
+== anisotropic power family, lam = 1/2
+  gamma_tt t^2 = 2*L*w1**2 - 4*L*w1*w2 - 4*L*w1*w3 + 4*L*w1 + 2*L*w2**2 - 4*L*w2*w3 + 4*L*w2 + 2*L*w3**2 + 4*L*w3 + 2*L + n
+  EL: t**2*(2*L*w1**2 + 4*L*w1*w2 + 4*L*w1*w3 + 2*L*w1 + 2*L*w2**2 + 4*L*w2*w3 + 2*L*w2 + 2*L*w3**2 + 2*L*w3 + n)
+  EL: -4*L*w1*w2 - 4*L*w1*w3 + 2*L*w1 + 4*L*w2**2 + 2*L*w2 + 4*L*w3**2 + 2*L*w3 + 2*L + n
+  EL: 4*L*w1**2 - 4*L*w1*w2 + 2*L*w1 - 4*L*w2*w3 + 2*L*w2 + 4*L*w3**2 + 2*L*w3 + 2*L + n
+  EL: 4*L*w1**2 - 4*L*w1*w3 + 2*L*w1 + 4*L*w2**2 - 4*L*w2*w3 + 2*L*w2 + 2*L*w3 + 2*L + n
+  solutions: [{n: 0, w1: -1/3, w2: -1/3, w3: -1/3}, {n: -4*L, w1: 1/3, w2: 1/3, w3: 1/3}]
+   gamma_tt t^2 on solution: -8*L/3  sum w = -1  sum w^2 = 1/3
+   gamma_tt t^2 on solution: 4*L/3  sum w = 1  sum w^2 = 1/3
+== anisotropic power family, lam = lam
+  gamma_tt t^2 = -4*L*lam*w1**2 - 8*L*lam*w1*w2 - 8*L*lam*w1*w3 + 8*L*lam*w1 - 4*L*lam*w2**2 - 8*L*lam*w2*w3 + 8*L*lam*w2 - 4*L*lam*w3**2 + 8*L*lam*w3 - 4*L*lam + 4*L*w1**2 + 4*L*w2**2 + 4*L*w3**2 + 4*L + n
+  EL: -t**2*(4*L*lam*w1**2 + 8*L*lam*w1*w2 + 8*L*lam*w1*w3 - 4*L*lam*w1 + 4*L*lam*w2**2 + 8*L*lam*w2*w3 - 4*L*lam*w2 + 4*L*lam*w3**2 - 4*L*lam*w3 + 4*L*w1 + 4*L*w2 + 4*L*w3 + n)
+  EL: -4*L*lam*w1 - 4*L*lam*w2 - 4*L*lam*w3 + 4*L*lam + 4*L*w1*w2 + 4*L*w1*w3 - 4*L*w2**2 - 4*L*w3**2 - 4*L - n
+  EL: -4*L*lam*w1 - 4*L*lam*w2 - 4*L*lam*w3 + 4*L*lam - 4*L*w1**2 + 4*L*w1*w2 + 4*L*w2*w3 - 4*L*w3**2 - 4*L - n
+  EL: -4*L*lam*w1 - 4*L*lam*w2 - 4*L*lam*w3 + 4*L*lam - 4*L*w1**2 + 4*L*w1*w3 - 4*L*w2**2 + 4*L*w2*w3 - 4*L - n
+  solutions: [{n: 0, w1: -w3/2 - sqrt(2*lam - 3*w3**2 - 2)/2, w2: -w3/2 + sqrt(2*lam - 3*w3**2 - 2)/2}, {n: 0, w1: -w3/2 + sqrt(2*lam - 3*w3**2 - 2)/2, w2: -w3/2 - sqrt(2*lam - 3*w3**2 - 2)/2}, {n: 0, w1: (lam - 1)/(3*lam), w2: (lam - 1)/(3*lam), w3: (lam - 1)/(3*lam)}, {n: -4*L, w1: 1/3, w2: 1/3, w3: 1/3}]
+   gamma_tt t^2 on solution: 0  sum w = 0  sum w^2 = lam - 1
+   gamma_tt t^2 on solution: 0  sum w = 0  sum w^2 = lam - 1
+   gamma_tt t^2 on solution: 4*L*(4*lam**2 - 5*lam + 1)/(3*lam**2)  sum w = (lam - 1)/lam  sum w^2 = (lam - 1)**2/(3*lam**2)
+   gamma_tt t^2 on solution: 4*L/3  sum w = 1  sum w^2 = 1/3

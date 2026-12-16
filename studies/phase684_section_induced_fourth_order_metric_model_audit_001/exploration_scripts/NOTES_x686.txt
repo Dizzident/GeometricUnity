@@ -1,0 +1,99 @@
+NOTES_x686 - section-induced theory: exact blocks, pulled-back Lagrangians, spectra, rigidity (2026-12-15)
+OUR construction (docs/OWN_COMPLETION_LINE.md).  Properties of our model only; no comparison with any measurement.
+
+SETTINGS  python3 (fractions, numpy object arrays, sympy), taskset -c 8-11, Pool(4) in s1 only, < 1 GB.
+ s1_blocks.py  (18 s)  -> s1_blocks.log    exact Ricci blocks, 16 random rational jets; X686_MUT=1,2 negative controls
+ s2_fluct.py sz sw (1 s each) -> s2_fluct.log   symbolic second variation, 4 signature cases; X686_MUT=1,2,3 controls
+ s3_table.py   (1 s)   -> s3_table.log     exact rational table of all variants + closed forms in lam
+ expectations_before_computing.txt  written before any script ran (after a hand derivation; not blind to the scout)
+
+CONVENTIONS
+ Y = bundle of symmetric 2-tensors over X^4, coords (x^c, g_pq).  G = g(dx,dx) + L[tr(g^-1 Dg g^-1 Dg) - lam (tr g^-1 Dg)^2],
+ Dg = dg - (Gam.g) dx, Gam = Levi-Civita connection of the section (Phase652/678 reading).  W = 1/(4 lam - 1).
+ Curvature: R^a_bcd = d_c Gam^a_db - ..., Ric_bd = R^a_bad; constant curvature: Ric = 3K g, R = 12K (sphere K > 0 for ++++).
+ Identity [hand, two lines]: G(-g; L) = -G(g; -L), and Ric_AB, |G_Y|^2 are unchanged under G -> -G.  So base (+,-,-,-), L > 0
+ (the repo's (7,7) convention, Phases 678-683) IS the "plus frame" (base ++++ or -+++) with L -> -L.  Everything below is
+ stated in the PLUS FRAME with signed L.  Total signatures at lam = 1/2: ++++ L>0 (13,1); ++++ L<0 (5,9); -+++ L>0 (9,5);
+ -+++ L<0 == +--- L>0 (7,7).
+ Spectral conventions (plus frame, box = g^ab nabla nabla): scalar (box - m0^2) dR = 0; spin two (box - 2K)(box - 2K - M^2) h = 0
+ (M^2 = 0 is the massless operator).  "Weight" = coefficient of the mode in the partial-fraction split of the quadratic action;
+ only relative weights matter because the overall factor (1 - r^2)/(2 kappa) has no fixed sign.
+
+RESULTS
+1. BLOCKS [exact; 16 random rational 3-jets, non-Einstein base, generic point value and generic first derivatives; base
+   signatures ++++ (7), +--- (7), -+++ (1), ++-- (1); lam in {1/2,0,1/3,2,3/7,4/15,2/7}; L in {1,-1,-5/3,2/3,7/2,3/5,9/4}]
+   in the adapted frame (horizontal lifts, vertical):
+     Ric_Y(H,H) = Ric_4 + W g/(4L)            (no Riem^2, no Weyl term)
+     Ric_Y(H,V) = 0                           (generic 3-jet: no gradient-of-curvature term)
+     Ric_Y(V,V) = -(5/(4L)) G_VV + ((W+5)/(4L)) G_VV.Pi_trace   i.e. mixed eigenvalues W/(4L) trace, -5/(4L) nine traceless
+     R_Y = R_4 + C/L, C = (5W - 45)/4  (= -10 at lam = 1/2)
+     G_AB G^AB = Ric_4^2 + (5/2) R^2 - (3a + 9b) R/L + (5a^2 + 9b^2)/L^2,  a = W/4 - C/2, b = -5/4 - C/2
+               = Ric^2 + (5/2) R^2 - (99/(2L)) R + 2115/(8L^2) at lam = 1/2.
+   ALL SCOUT BLOCK CLAIMS CONFIRMED EXACTLY, for every signature and sign of L.  The vertical "signs": the statement is about
+   MIXED eigenvalues (G^-1 Ric); the natural contraction G_AB G^AB = tr((G^-1 G_E)^2) is the sum of squared mixed eigenvalues
+   and carries NO leg signs in any signature.  Negative controls (wrong connection; wrong trace term) fail as they should.
+2. PULL-BACK ACTION [inferred from the records + hand]: Phase679: I[T] = <T,c> + (1/2)<T,DT> + (1/3)<T,Q> + (kappa/2)<T,T>,
+   so T = -c/kappa + O(kappa^-2) and I = -<c,c>/(2 kappa) + O(kappa^-2); Phase678 D1: c_j = -(G_Y)_j^k Gamma_k; pairing
+   <T,S> = sum g^jj(-scal(T_j S_j)) gives <c,c> = -G_AB G^AB.  Recorded: "leading term 2115/(16 kappa) exact" = (2115/8)/(2 kappa).
+   So the leading density is +|G_Y|^2/(2 kappa), natural contraction.  Family: c_r = (1 + r Omega^) c, Omega^ anticommutes with
+   odd elements, Omega^^2 = 1 => <c_r,c_r> = (1 - r^2)<c,c> [hand]; consistent with Phase679's A_I c = (1 - r^2)(99,-17).
+   Proportion and kappa are an OVERALL factor (1 - r^2)/(2 kappa) at leading order (zero at |r| = 1; sign flips for |r| > 1).
+   NOT determined by the records: that the 4D action is this density restricted to the section and integrated with the
+   4D volume (the records integrate over Y on a homogeneous background).  That is OUR ASSUMPTION A-686-1.  Next order in
+   1/kappa brings <c,Dc>/(2 kappa^2), with derivatives of curvature: not computed.
+3. FLUCTUATIONS.  For  al Ric^2 + be R^2 + ga R + de:  Ric^2 = Weyl^2/2 + R^2/3 - Euler/2, so cw = al/2, c2 = be + al/3.
+   [exact symbolic identities, s2, arbitrary functions, 4 signature cases of the half-space chart, al, be, ga, K symbolic]
+     TT sector:        EL = sqrt|g| [ (box - 2K)( ga_eff + 2 cw (box - 4K) ) h ],  ga_eff = ga + 24 c2 K
+     conformal sector: EL = -3 sqrt|g| (ga - 6 c2 box)(box + 4K) psi
+   (computed from the definition of curvature, no field equations used; this also verifies the removal of the Euler density:
+   al enters only through al/2 and be + al/3).  Hence K = -de/(6 ga); m0^2 = ga/(6 c2); M^2 = 2K - ga_eff/(2 cw);
+   weights [hand partial fractions]: massless Z0 = -2 cw M^2, massive spin-two -Z0 (ALWAYS opposite), scalar sign(ga_eff).
+   V1 (|G_Y|^2, lam = 1/2) [exact]:  (1/2) Weyl^2 + (17/6) R^2 - (99/(2L)) R + 2115/(8L^2)
+     K L = 235/264 (R L = 235/22); ga_eff L = 364/33; M^2 L = -37/4; m0^2 L = -99/34; M^2/K = -2442/235; m0^2/K = -13068/3995;
+     m0^2/M^2 = 198/629.
+     plus frame L > 0 (Euclidean (13,1); base -+++): K > 0, both squares NEGATIVE, weights (massless +, scalar +, massive -).
+     plus frame L < 0 (= REPO CONVENTION +---, L > 0, (7,7); also Euclidean (5,9)): K < 0, both squares POSITIVE
+       (M^2 = 37/(4|L|), m0^2 = 99/(34|L|)), weights (massless -, scalar -, massive +): still one wrong-sign mode.
+   SURPRISE relative to the scout (anticipated in my expectations file from the hand derivation): "both squares negative" is
+   convention-dependent; in the repo's own (7,7) convention both squares are positive and the failure is the opposite weight
+   of the massive spin-two mode alone.
+   Euclidean reading [hand, uses the recalled TT spectrum -box = (l(l+3)-2)K on the sphere]: on the sphere (L>0) the TT form
+   (X+2K)(X+4K-ga_eff)/4, X = -box, is negative on the lowest level l = 2 only and positive above; on the K<0 space (L<0) it is
+   positive on all TT modes.  A positive Euclidean form does not remove the opposite Lorentzian weights.
+4. RIGIDITY (s3_table.log has every number)
+   - Weyl^2 and R^2 coefficients 1/2 and 17/6: independent of lam, L, signature [exact].
+   - general lam [exact closed forms]: ga L = -9(25 lam - 7)/(4 lam - 1); K L = 5(235 lam^2 - 130 lam + 18)/(12(4 lam-1)(25 lam-7));
+     M^2 L = -(1675 lam^2 - 850 lam + 108)/(2(4 lam-1)(25 lam-7)); m0^2 L = -9(25 lam-7)/(17(4 lam-1)).
+     Sign theorem [exact]: ga^2 - 11 de and ga^2 - (34/3) de are negative definite in (a,b), so for EVERY lam
+     sign(M^2) = sign(m0^2) = -sign(K) and weights (massless, scalar | massive) = (s, s | -s).  At lam = 7/25 no critical point.
+     For 1/4 < lam < 7/25 the two L-sign cases swap roles.
+   - leg-weighted norms (not covariant on a Lorentzian base for the six off-diagonal fibre legs; listed for completeness):
+     trace leg negative: K L = 93/104, M^2 L = -483/52, m0^2 L = -39/14; nine legs negative: K L = -5/48, M^2 L = -179/8,
+     m0^2 L = -9/5; all vertical negative: K L = 39/152, M^2 L = -1113/76, m0^2 L = -57/26.  Same weight pattern always.
+   - horizontal legs only, |G_H|^2: K L = 7/4, M^2 = 0 EXACTLY (double spin-two root, zero weights: perfect square),
+     m0^2 L = -21/4 = -3K.  Degenerate, not one-signed.
+   - R_Y alone: R_4 - 10/L: second order, K L = 5/3 (R L = 20), massless mode only, no further number.
+     general lam: K L = 5(18 lam - 5)/(12(4 lam - 1)).
+   - equation instead of action: horizontal legs G_4 + (21/(4L)) g = 0: K L = 7/4, second order, massless only; the trace leg
+     wants R L = 21/2 and the nine legs R L = 15/2: no section solves all legs (Phase678's "no common zero", now for all sections
+     of constant curvature; for general sections the vertical legs force R = const twice with different values).
+   - Euclidean vs Lorentzian base: identical algebra; only sign(L) in the plus frame matters.
+   No variant containing the Ric^2 term has one sign of weight: the massive spin-two weight is -Z0 by algebra.
+5. VERDICT against the go criteria: NO-GO for the |G_Y|^2 action in every variant (numbers ARE independent of the proportion
+   and of kappa at leading order, but there is always one mode of opposite weight; and in the plus frame with L > 0 also two
+   negative squares).  The two second-order variants (R_Y alone; horizontal legs of the equation) pass trivially with a single
+   massless mode and one pure number each (R L = 20, resp. 21), but they are not what the first-order action gives, and the
+   equation variant is inconsistent on the vertical legs.
+
+NOT DONE
+ - vector and non-conformal scalar sectors of the second variation (assumed pure gauge / constraint as for any
+   diffeomorphism-invariant quadratic-curvature action); scalar weight sign is by hand partial fractions, not by a full
+   constrained analysis.
+ - bounds specific to constant-curvature backgrounds (allowed negative squares on K<0, spin-two window on K>0) not applied;
+   they cannot change the opposite-weight statement.
+ - next order in 1/kappa; the true (non-leading) critical point of the first-order action over a non-flat section.
+ - integrating over the fibre instead of restricting to the section (a different assumption; not explored).
+ - non-constant-curvature critical sections; a proof for all jets (16 random exact jets, not a symbolic identity).
+ - symbolic-in-lam block identity (lam sampled at 7 values; Phase678 has it symbolically on the round base).
+ - leg-weighted variant on a Lorentzian base is listed numerically only; it is not covariant.
+(edit to expectations file: one word replaced for word hygiene, after the runs)

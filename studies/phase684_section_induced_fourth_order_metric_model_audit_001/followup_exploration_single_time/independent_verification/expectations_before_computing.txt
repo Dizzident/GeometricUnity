@@ -1,0 +1,30 @@
+expectations_before_computing.txt  (verify688; written BEFORE any script was run and before opening the x688 directory)
+
+Setup I will use [hand]: Y = R^n x Pos(n) (n=4) is the solvable group R^n x| B (B = lower triangular, positive diagonal),
+via (v,b) -> (x=v, g=b^{-T}b^{-1}).  Left-invariant coframe theta=b^{-1}dx, w=b^{-1}db.  G = |theta|^2 + L[tr((w+w^T)^2) - 4 lam (tr w)^2].
+So everything is algebra of a left-invariant metric on a 14-dim solvable group.
+
+K1 [hand, expect CONFIRM]: g=e^{ct}u, fibre part = L[4c^2(1-4lam)dt^2 + tr(u^-1du)^2] => c=1/sqrt(N), N=4L(4lam-1). H = c/2, H^2 L = s2/16.
+K2: no prior; will compute.  Expect Ricci block-diagonal (base, trace, traceless) by O(4) invariance.
+K3 scalar [hand]: box = -(d_t^2 + 4H d_t) + Lap_S/L. phi=e^{-2Ht}chi => omega^2 = (|nu|^2+|rho|^2)/L - 4H^2, rho in h=log-eigenvalue
+   coordinates = (3,1,-1,-3)/4, |rho|^2=5/4. So m^2 L = 5/4 - s2/4: expect CONFIRM, but it is a continuum edge (gap), not a normalisable mode.
+K3 spinor: on N-invariant waves the Dirac symbol is i gamma.k + T, T = cubic Clifford element from the totally antisymmetric part of the
+   structure constants; T has no H-dependence (so lam-independence plausible) and anticommutes with the diagonal legs; omega^2 = |k|^2 - T^2.
+   Expect -T^2 = 5/(16 L) only if T^2 is scalar -- to be tested; may have several eigenvalues.
+K3 one-form: rough Laplacian symbol = (scalar symbol) 1 + Q, Q constant matrix; base legs: single constant by Schur (irreducible K-type).
+   Fibre legs: dt-leg and the nine S-legs are different K-types, constants may differ between rough and Hodge.
+MAIN SUSPICION (before computing): the N-invariant plane-wave ansatz only sees the MINIMAL principal series.  SL(4,R) has other tempered
+   series, induced from discrete series of the SL(2) factors of the (2,1,1) and (2,2) parabolics.  K-type check: the nine S-legs contain
+   SO(2)-weight 2 (=> weight-2 discrete series, like L2 harmonic 1-forms of the hyperbolic plane); the 128 spinor contains SO(2)-weights
+   3/2 and 5/2 (and the pair (5/2,3/2) for SO(2)xSO(2)).  If the operators are (-Casimir + K-invariant const), these give further shells with
+   edge lowered by |Lambda_sigma|^2:  (k-1)^2/8 per SL(2) factor of weight k, i.e. guess
+      one-form S-legs: extra branch 9/8 - s2/4;   spinor: 5/16-1/32=9/32, 5/16-9/32=1/32, 5/16-2/32=1/4, and 5/16-10/32 = 0 (gapless?).
+   Base legs carry only weights 0,+-1: no extra branch expected.
+K4: follows arithmetic if K3 holds: (5/4):(35/16):(5/16)=4:7:1. Expect CONFIRM as arithmetic on the minimal series only.
+K5: expect CONFIRM (Dirac current conservation; scalar KG form) -- but positivity of KG form says nothing about sign of m^2.
+K6: SUSPECT WRONG at lam=1/2. Sub-family: diagonal g, motion in x^1: metric -dt^2 + L dq^2 + exp(ct + (sqrt3/2) q) dx^2 (+flat). Gradient of exponent
+   has norm^2 = -1/N + 3/(4L): spacelike iff lam>1/3 => R^{1,k} x hyperbolic plane => COMPLETE. Timelike iff lam<1/3 => incomplete.
+   So expect threshold lam=1/3; lam=1/2 complete at least on this family. Generic geodesics: test numerically.
+K7: wall exp(-ct) u^{-1}(k,k); at fixed u it dies as t->+infinity, so zero-base-momentum shell = LATE-time asymptotics; wall speed vs light speed
+   ratio sqrt(4L/(3N)) (<1 iff lam>1/3).
+Pattern in n: |rho|^2 = n(n^2-1)/48; expect all constants to be Casimir/rho data.

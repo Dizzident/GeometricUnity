@@ -1,0 +1,42 @@
+lam=0.5000
+    ('timelike', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('timelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'future') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+lam=1.0000
+    ('timelike', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('timelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'future') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+lam=0.4000
+    ('timelike', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('timelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'future') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+lam=0.3333
+    ('timelike', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('timelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'future') {'bounded/slow': 1, 'exponential': 0, 'finite-time': 24}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+lam=0.3000
+    ('timelike', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('timelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'future') {'bounded/slow': 1, 'exponential': 0, 'finite-time': 24}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+lam=0.2700
+    ('timelike', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('timelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'future') {'bounded/slow': 25, 'exponential': 0, 'finite-time': 0}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('null', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'future') {'bounded/slow': 5, 'exponential': 0, 'finite-time': 20}  exponential growth rates of |v| per unit affine parameter (min,max): None
+    ('spacelike', 'past') {'bounded/slow': 0, 'exponential': 0, 'finite-time': 25}  exponential growth rates of |v| per unit affine parameter (min,max): None

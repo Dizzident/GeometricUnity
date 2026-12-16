@@ -1,0 +1,10 @@
+frame orthonormal for all lam (s symbolic): OK
+rho (legs 10..13): [-1, -1/2, 0, s/2]  others zero: True
+scalar: |rho_S|^2 - rho_t^2 = 5/4 - s**2/4  (= 5/4 - s^2/4, s^2 = 1/(4lam-1))
+T: number of Clifford monomials: 10  degrees: [3]
+  degree-1 part (should vanish after the rho shift): {}
+(Gamma^t T)^2 = {(): -5/16}
+ anticommutator term, Cartan leg 10: {}
+ anticommutator term, Cartan leg 11: {}
+ anticommutator term, Cartan leg 12: {}
+RESULT: x^2 = -(|nu|^2 + m2), m2 = 5/16  exact, independent of s (hence of lam): True

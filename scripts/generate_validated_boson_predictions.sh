@@ -607,6 +607,8 @@ dotnet run --no-build -c Release --project studies/phase681_small_constant_criti
 dotnet run --no-build -c Release --project studies/phase682_off_shell_definite_index_and_criticality_audit_001/Phase682OffShellDefiniteIndexAndCriticalityAudit.csproj
 # Phase683 is an exact structural audit of the draft; no dependency on Phase627.
 dotnet run --no-build -c Release --project studies/phase683_curved_base_fermion_slice_audit_001/Phase683CurvedBaseFermionSliceAudit.csproj
+# Phase684 is an exact structural audit of the draft; no dependency on Phase627.
+dotnet run --no-build -c Release --project studies/phase684_section_induced_fourth_order_metric_model_audit_001/Phase684SectionInducedFourthOrderMetricModelAudit.csproj
 dotnet run --no-build -c Release --project studies/phase627_full_mixed_metric_native_field_variation_audit_001/Phase627FullMixedMetricNativeFieldVariationAudit.csproj
 dotnet run --no-build -c Release --project studies/phase101_boson_prediction_package_001/Phase101BosonPredictionPackage.csproj
 dotnet run --no-build -c Release --project studies/phase202_boson_objective_completion_audit_001/Phase202BosonObjectiveCompletionAudit.csproj

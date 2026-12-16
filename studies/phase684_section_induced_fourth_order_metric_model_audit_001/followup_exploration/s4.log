@@ -1,0 +1,6 @@
+signature (1, 1, 1, 1)  expansion identity holds: True
+signature (-1, 1, 1, 1)  expansion identity holds: True
+signature (1, -1, -1, -1)  expansion identity holds: True
+base (1, 1, 1, 1)  fibre form signature (lam=1/2, per L>0): (9, 1)  total L>0: (13, 1)  total L<0: (5, 9)  normal bundle if induced is (3,1) [L>0 / L<0]: (10, 0) (2, 8)  if induced (1,3): (12, -2) (4, 6)
+base (-1, 1, 1, 1)  fibre form signature (lam=1/2, per L>0): (6, 4)  total L>0: (9, 5)  total L<0: (7, 7)  normal bundle if induced is (3,1) [L>0 / L<0]: (6, 4) (4, 6)  if induced (1,3): (8, 2) (6, 4)
+base (1, -1, -1, -1)  fibre form signature (lam=1/2, per L>0): (6, 4)  total L>0: (7, 7)  total L<0: (5, 9)  normal bundle if induced is (3,1) [L>0 / L<0]: (4, 6) (2, 8)  if induced (1,3): (6, 4) (4, 6)

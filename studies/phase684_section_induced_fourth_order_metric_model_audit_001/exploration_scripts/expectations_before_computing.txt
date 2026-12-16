@@ -1,0 +1,47 @@
+x686 - expectations written BEFORE any script of this exploration was run (2026-12-15).
+Honest status: written after reading OWN_COMPLETION_LINE.md, the Phase678 and Phase679 notes, the scout's
+expect.txt and ricY2.py, and after a hand derivation on paper (so not blind to the scout's numbers, and the
+hand derivation already changed my view on item 3 relative to the scout).  No code of mine had run.
+
+Item 1 (blocks at a point of the section, general jet, exact)
+ P(horizontal block = Ric_4 + W g/(4L), W = 1/(4 lam - 1); no Riem^2, no Weyl term)   0.93
+   reason: on the section the curvature of the section's connection annihilates the fibre point (the
+   section is parallel), so the O'Neill-type integrability tensor vanishes there.
+ P(vertical block = flat-fibre values W/(4L) on trace, -5/(4L) on the nine, no base curvature)   0.90
+ P(mixed block = 0 even with a generic 3-jet, i.e. no gradient-of-curvature term)   0.85
+ P(R_Y = R_4 - 10/L at lam = 1/2)   0.90 (follows from the above)
+ P(the same algebraic formulas hold for Lorentzian base and for L < 0)   0.95
+ P(|G_Y|^2 with the natural contraction G_AB G^AB carries NO relative leg signs, i.e. equals the sum of
+   squared mixed eigenvalues, in any signature)   0.97 (hand: it is tr((g^-1 G)^2))
+ P(hand value Ric^2 + (5/2) R^2 - (99/(2L)) R + 2115/(8 L^2) is right given the blocks)   0.97 (redone by hand)
+
+Item 2 (records)
+ P(records fix the leading on-shell action density as |G_Y|^2/(2 kappa) for r = 0, natural contraction)   0.85
+   (Phase679: "leading term 2115/(16 kappa) exact" = (2115/8)/(2 kappa))
+ P(proportion enters at leading order only as the overall factor (1 - r^2))   0.80 (hand algebra; Phase679
+   has A_I c = (1 - r^2)(...))
+ P(records determine that the 4D action is the density restricted to the section)   0.05  -> an ASSUMPTION of ours.
+
+Item 3 (spectrum; my own hand derivation, before computing)
+ P(constant-curvature critical point at R = 235/(22 L), i.e. L/rho^2 = 235/264, sign of R = sign of L in the
+   frame where the base metric is Euclidean or mostly-plus)   0.92
+ P(scalar equation  box dR = (gamma/(6 c2)) dR with c2 = beta + alpha/3 = 17/6, value -99/(34 L))   0.88
+ P(massive spin-two square, defined by (box - 2K - M^2) h = 0, equals -37/(4L) in that frame)   0.80
+ P(massive spin-two kinetic sign is opposite to the massless one in EVERY variant containing Ric^2)   0.93
+ P(scalar has the same sign as the massless spin-two mode)   0.80
+ EXPECTED SURPRISE relative to the scout: the SIGNS of both squares flip under L -> -L, and the repo's own
+ convention (base (+,-,-,-), L > 0, total (7,7)) is equivalent to mostly-plus with L < 0.  So in the repo's
+ convention I expect BOTH SQUARES POSITIVE (+37/(4L), +99/(34L)) on a background of negative K (mostly-plus
+ frame), with the massive spin-two mode of sign opposite to the other two.   P = 0.75
+ P(Gauss-Bonnet removal correct: only alpha/2 Weyl^2 + (beta + alpha/3) R^2 matter)   0.95
+
+Item 4 (rigidity)
+ P(Weyl^2 and R^2 coefficients 1/2 and 17/6 independent of lam, L, base signature)   0.90
+ P(for every lam, both squares have the same sign and the kinetic pattern is (massless, scalar | massive)
+   opposite)   0.75  (hand: two negative-definite quadratic forms in (a,b))
+ P(some variant of the |G_Y|^2 family has all squares >= 0 AND one kinetic sign)   0.03
+ P(the "R_Y alone" variant is a plain second-order action with only the massless mode, R L = 20)   0.9
+ P(the "equation" variant G_Y = 0 has no solution on any section; horizontal legs alone give R L = 21)   0.9
+
+Item 5: verdict expected NO-GO for the |G_Y|^2 action (P 0.95), but for a different stated reason than the
+ scout's in the repo's sign convention: one wrong-sign massive spin-two mode, not negative squares.

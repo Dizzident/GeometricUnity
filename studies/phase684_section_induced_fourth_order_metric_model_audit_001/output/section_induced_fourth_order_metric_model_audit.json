@@ -1,0 +1,644 @@
+{
+  "phaseId": "phase684-section-induced-fourth-order-metric-model-audit",
+  "terminalStatus": "section-induced-fourth-order-model-rigid-numbers-opposite-weight-spin-two-mode-no-go",
+  "checksPassed": 33,
+  "checksTotal": 33,
+  "promotedPhysicalMassClaimCount": 0,
+  "verdict": "A model of OURS (docs/OWN_COMPLETION_LINE.md), not anyone else\u0027s theory: the norm of the Einstein tensor of the total space of metrics over a four-dimensional base, restricted to a section whose own Levi-Civita connection defines the horizontal distribution, read as a Lagrangian for the section. (1) On the section the Ricci tensor of the total space is Ric_4 \u002B W g/(4L) (horizontal), 0 (mixed), W/(4L) and -5/(4L) (vertical): exact at every sampled jet, signature, lam and sign of L. (2) The restricted density at lam = 1/2 is Ric^2 \u002B (5/2) R^2 - (99/(2L)) R \u002B 2115/(8 L^2) = (1/2) Weyl^2 \u002B (17/6) R^2 - ... up to the Euler density; the two quadratic coefficients do not depend on lam, L or signature. (3) Constant-curvature critical point K L = 235/264; M^2 L = -37/4, m0^2 L = -99/34, ratio 198/629 in the plus frame; in the repo\u0027s convention (base (\u002B,-,-,-), L \u003E 0) both squares are positive and K is negative: the sign of the squares is frame dependent. (4) In every frame, for every lam and in every variant that contains the Ric^2 term, the massive spin-two mode enters with the weight opposite to the massless one. VERDICT: NO-GO. The numbers are rigid at leading order in 1/kappa, but the model fails its own go criterion (one sign of weight on everything that propagates). Assumptions of ours on which every number rests: restricting the density to the section, varying the metric at all, leading order in 1/kappa, the off-section rule of phase652, and the overall factor (1 - r^2) as a hand step. Nothing here is compared with any measurement; no physical claim is made. promotedPhysicalMassClaimCount = 0.",
+  "scope": "properties of a model of ours that failed its own go criterion; pure mathematics of the stated setting; reads no input file",
+  "checks": [
+    {
+      "id": "A1-ricci-blocks-of-total-space-on-the-section",
+      "passed": true,
+      "detail": "[exact, sampled at 20 rational jets of the section: generic value, first, second and third derivatives; base signatures (\u002B,\u002B,\u002B,\u002B), (\u002B,-,-,-), (-,\u002B,\u002B,\u002B), (\u002B,\u002B,-,-); lam in {1/2, 0, 1/3, 2, 3/7, 4/15, 2/7, 3/5, -1}; both signs of L] in the adapted frame (horizontal lifts, vertical): metric block diagonal with horizontal block g 20/20; Ricci symmetric 20/20; Ric_Y(H,H) = Ric_4 \u002B W g/(4L), W = 1/(4 lam - 1): 20/20; Ric_Y(H,V) = 0: 20/20; Ric_Y(V,V) = -(5/(4L)) G_VV \u002B ((W\u002B5)/(4L)) G_VV.Pi_trace (mixed values W/(4L) on the trace leg, -5/(4L) on the nine others): 20/20; G(trace,trace) = -4L(4 lam - 1): 20/20; R_Y = R_4 \u002B (5W - 45)/(4L): 20/20. Not a symbolic identity in the jet, L, lam: sampled exactly."
+    },
+    {
+      "id": "A2-jets-are-generic-and-third-derivatives-enter",
+      "passed": true,
+      "detail": "[exact] the base is not Einstein at the point in 20/20 jets, and the second-order part of the section\u0027s Christoffel symbols (third derivatives of the section) is nonzero and enters the 2-jet of the metric of Y in 20/20: the vanishing mixed block is tested against gradient-of-curvature terms"
+    },
+    {
+      "id": "A3-four-dimensional-ricci-two-ways",
+      "passed": true,
+      "detail": "[exact] the Ricci tensor of the section at the point from the series ring (Christoffel symbols by differentiation, degree 3) equals the one from the pointwise 2-jet formula in 20/20 jets; the same pointwise routine is the one applied to the 14 x 14 metric"
+    },
+    {
+      "id": "A4-norm-of-einstein-tensor-natural-contraction-general-lam",
+      "passed": true,
+      "detail": "[exact, same 20 jets] G_AB G^AB = tr((G^-1 G_E)^2) with the full inverse 14 x 14 metric equals Ric_4^2 \u002B (5/2) R^2 - (3a \u002B 9b) R/L \u002B (5a^2 \u002B 9b^2)/L^2, a = W/4 - C/2, b = -5/4 - C/2, C = (5W - 45)/4: 20/20. No leg signs enter in any signature."
+    },
+    {
+      "id": "A5-norm-of-einstein-tensor-at-lam-one-half",
+      "passed": true,
+      "detail": "[exact] at the 11 jets with lam = 1/2: G_AB G^AB = Ric^2 \u002B (5/2) R^2 - (99/(2L)) R \u002B 2115/(8 L^2) and R_Y = R_4 - 10/L: 11/11"
+    },
+    {
+      "id": "A6-sign-frame-map-is-exact",
+      "passed": true,
+      "detail": "[exact, two jets] G(-g; L) = -G(g; -L): with y -\u003E -y the 2-jet (value, first and second derivatives) of the 14 x 14 metric built from the negated section and L equals minus the one built from the section and -L (positive definite base: True; base (-,\u002B,\u002B,\u002B): True); Ric_AB equal, R_Y opposite, G_AB G^AB equal, Ric_4 equal, R_4 opposite (True, True). So base (\u002B,-,-,-) with L \u003E 0 (the repo\u0027s convention, total signature (7,7)) is the plus frame (base (-,\u002B,\u002B,\u002B)) with L -\u003E -L."
+    },
+    {
+      "id": "A7-total-signatures-by-exact-inertia",
+      "passed": true,
+      "detail": "[exact] inertia of the 14 x 14 metric at the point agrees with the count (base (p,q); fibre p(p\u002B1)/2 \u002B q(q\u002B1)/2 against pq, the trace leg changing side for lam \u003E 1/4, all fibre signs reversed for L \u003C 0) in 20/20 cases; at lam = 1/2: (\u002B,\u002B,\u002B,\u002B) L \u003E 0: (13,1); (\u002B,-,-,-) L \u003E 0: (7,7); (\u002B,\u002B,\u002B,\u002B) L \u003C 0: (5,9); (-,\u002B,\u002B,\u002B) L \u003E 0: (9,5); (\u002B,-,-,-) L \u003C 0: (5,9); (-,\u002B,\u002B,\u002B) L \u003C 0: (7,7); (\u002B,\u002B,-,-) L \u003E 0: (7,7)"
+    },
+    {
+      "id": "B1-contraction-to-four-dimensional-coefficients-general-lam",
+      "passed": true,
+      "detail": "[exact, rational functions of lam, units 1/L; input: the block statements of A1] mixed Einstein values on the section: rho_i \u002B a/L - R/2 (four horizontal, rho_i the mixed 4D Ricci values), a/L - R/2 (trace leg), b/L - R/2 (nine legs); sum of squares = Ric^2 \u002B (5/2) R^2 \u002B gamma R \u002B delta with gamma L = (- (225/4) lam \u002B (63/4)) / (lam - (1/4)) = -9(25 lam - 7)/(4 lam - 1) and delta L^2 = ((10575/32) lam^2 - (2925/16) lam \u002B (405/16)) / (lam^2 - (1/2) lam \u002B (1/16)) = 45(235 lam^2 - 130 lam \u002B 18)/(2 (4 lam - 1)^2); R_Y - R_4 = (5W - 45)/(4L): True. The scaling with L is by counting dimensions [hand] and is sampled through the jets of A4."
+    },
+    {
+      "id": "B2-coefficients-at-lam-one-half-and-weyl-form",
+      "passed": true,
+      "detail": "[exact] lam = 1/2: a = 21/4, b = 15/4, C = -10; Lagrangian Ric^2 \u002B (5/2) R^2 - (99/(2L)) R \u002B 2115/(8 L^2). With Weyl^2 = Riem^2 - 2 Ric^2 \u002B R^2/3 and the Euler density Riem^2 - 4 Ric^2 \u002B R^2 (4D definitions, typed in): Ric^2 = Weyl^2/2 \u002B R^2/3 - Euler/2 (True), so the Lagrangian is (1/2) Weyl^2 \u002B (17/6) R^2 - (99/(2L)) R \u002B 2115/(8 L^2) up to the Euler density; the coefficients 1/2 and 17/6 do not depend on lam (True). That the Euler density drops out of the fluctuation operators is checked, not assumed, in C3 and C5 (alpha enters only through alpha/2 and beta \u002B alpha/3)."
+    },
+    {
+      "id": "C0-euler-lagrange-extraction-self-test",
+      "passed": true,
+      "detail": "[exact] for five random sets of coefficient polynomials P_J (J over derivatives of order \u003C= 2), the pairings sum_J P_J d^J G_m with the six test monomials return sum_J (-1)^|J| d^J P_J at the point"
+    },
+    {
+      "id": "C1-backgrounds-have-constant-curvature",
+      "passed": true,
+      "detail": "[exact, to second order around the point] gbar = (1/(k z^2)) diag(sz, s1, s2, sw) has Ric = 3 K g, R = 12 K with K = -sz k: positive definite (\u002B\u002B\u002B\u002B), k = 1, z0 = 1: K = -1; mostly-plus, z timelike (-\u002B\u002B\u002B), k = 2/3, z0 = 3/2: K = 2/3; mostly-plus, w timelike (\u002B\u002B\u002B-), k = 3/2, z0 = 1/2: K = -3/2; signature (2,2) (-\u002B\u002B-), k = 1/2, z0 = 2: K = 1/2; mostly-minus, z timelike (\u002B---), k = 5/4, z0 = 1: K = -5/4; mostly-minus, w timelike (---\u002B), k = 1, z0 = 4/3: K = 1; mostly-plus, random quartic (\u002B\u002B\u002B-), k = 7/5, z0 = 5/3: K = -7/5; mostly-minus, random quartic (---\u002B), k = 3/4, z0 = 2/5: K = 3/4. A background with K \u003E 0 and a positive definite metric is not in this chart [not done]."
+    },
+    {
+      "id": "C2-tensor-family-is-transverse-traceless-and-first-order-part-drops",
+      "passed": true,
+      "detail": "[exact; 6 sign cases x the 15 monomials t^i w^j of degree \u003C= 4 (the complete 4-jet of the perturbation at the point) plus 2 random quartics at other points] h = F(z,w)(dx1 dx2 \u002B dx2 dx1): trace zero, divergence zero to third order around the point, the candidate operators have no other component: 92/92; the Euler-Lagrange expression of the first-order part of each of the four densities (Ric^2, R^2, R, 1) vanishes: 92/92"
+    },
+    {
+      "id": "C3-tensor-operator-identity",
+      "passed": true,
+      "detail": "[exact; 6 sign cases x the 15 monomials t^i w^j of degree \u003C= 4 (the complete 4-jet of the perturbation at the point) plus 2 random quartics at other points; from the definition of curvature, no field equation used] Euler-Lagrange expression of the second-order Lagrangian of sqrt|g| (alpha Ric^2 \u002B beta R^2 \u002B gamma (R - 6K)) at the point = sqrt|g| g^11 g^22 times alpha (box - 2K)(box \u002B 4K) h: 92/92; beta 24 K (box - 2K) h: 92/92; gamma (box - 2K) h: 92/92 (not vacuous: the alpha part is nonzero in 56 of them, among them all 20/20 perturbations that carry the fourth-order part: t^4, t^2 w^2, w^4 in each sign case and the random quartics; monomials odd in w and of low degree are annihilated at the point by both sides). Equivalently (box - 2K)(gamma_eff \u002B 2 cw (box - 4K)) h with cw = alpha/2, c2 = beta \u002B alpha/3, gamma_eff = gamma \u002B 24 c2 K."
+    },
+    {
+      "id": "C4-criticality-in-the-conformal-direction-for-general-constant-term",
+      "passed": true,
+      "detail": "[exact] g = gbar (1 \u002B eps psi): the first-order Euler-Lagrange expression is alpha * 0 \u002B beta * 0 (92/92) \u002B gamma e_R \u002B delta e_1 with e_R = 6 K e_1 (92/92) and e_1 = 2 sqrt|g| != 0 (92/92): it vanishes if and only if delta = -6 gamma K, i.e. K = -delta/(6 gamma). (That every direction is critical then follows from the symmetry of the background [hand]; the tensor direction is C2.)"
+    },
+    {
+      "id": "C5-conformal-operator-identity",
+      "passed": true,
+      "detail": "[exact; 6 sign cases x the 15 monomials t^i w^j of degree \u003C= 4 (the complete 4-jet of the perturbation at the point) plus 2 random quartics at other points] Euler-Lagrange expression of the second-order Lagrangian at the point = sqrt|g| times alpha 6 box (box \u002B 4K) psi: 92/92; beta 18 box (box \u002B 4K) psi: 92/92; gamma (-3)(box \u002B 4K) psi: 92/92 (not vacuous: the alpha part is nonzero in 38 of them, among them all 20/20 that carry the fourth-order part). Equivalently -3 sqrt|g| (gamma - 6 c2 box)(box \u002B 4K) psi."
+    },
+    {
+      "id": "D1-critical-point-and-spectrum-numbers-at-lam-one-half",
+      "passed": true,
+      "detail": "[exact arithmetic on the operators of C3-C5] constant-curvature critical point K L = 235/264 (R L = 235/22); gamma_eff L = 364/33; spin two: (box - 2K)(box - 2K - M^2) with M^2 L = -37/4; scalar: (box - m0^2) with m0^2 L = -99/34; m0^2/M^2 = 198/629; M^2/K = -2442/235; m0^2/K = -13068/3995. M^2 = 2K - gamma_eff/(2 cw), m0^2 = gamma/(6 c2), massless factor coefficient gamma_eff - 4 cw K = -2 cw M^2 = 37/4/L: True. Plus frame, signed L."
+    },
+    {
+      "id": "D2-spin-two-weights-are-opposite",
+      "passed": true,
+      "detail": "[exact algebra at 16 values of lam; the reading as weights is a hand step] 1/(alpha B (B - M^2)) = (1/(alpha M^2)) (1/(B - M^2) - 1/B), B = box - 2K: the two spin-two factors enter with coefficients \u002B1/(alpha M^2) and -1/(alpha M^2), exactly opposite whenever alpha != 0 and M^2 != 0. Scalar: the residue of 1/((B\u0027 \u002B 4K)(6 c2 B\u0027 - gamma)) at B\u0027 = m0^2 is 1/gamma_eff [exact]; that the scalar therefore carries the sign of gamma_eff, and that the factor (box \u002B 4K) is not a propagating mode, are imported from the exploration and its verification as hand arguments, not re-derived here."
+    },
+    {
+      "id": "D3-sign-frames-squares-are-frame-dependent-opposite-weight-is-not",
+      "passed": true,
+      "detail": "[exact arithmetic \u002B the map of A6; the sign convention for a weight is a hand choice] plus frame, L \u003E 0 (positive definite base, total (13,1); or base (-,\u002B,\u002B,\u002B), total (9,5)): K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -. Repo convention (base (\u002B,-,-,-), L \u003E 0, total (7,7)) = plus frame with L \u003C 0: K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B; there M^2 = 37/(4|L|) and m0^2 = 99/(34|L|) are both positive and K L = -235/264. In both frames exactly one of the three modes has the opposite weight: the massive spin-two mode. The earlier scout\u0027s \u0022both squares negative\u0022 is a statement about the plus frame with L \u003E 0 only."
+    },
+    {
+      "id": "D4-positive-definite-reading-on-the-sphere",
+      "passed": true,
+      "detail": "[arithmetic on a spectrum formula that is imported from the exploration, not re-derived here: transverse traceless levels -box = (l(l\u002B3) - 2) K on the four-sphere] with L \u003E 0 the form (X \u002B 2K)(X \u002B 4K - gamma_eff) is negative on the lowest level only: l=2: -, l=3: \u002B, l=4: \u002B, l=5: \u002B, l=6: \u002B, l=7: \u002B, l=8: \u002B. A positive form in the positive definite reading would not remove the opposite Lorentzian weights."
+    },
+    {
+      "id": "E1-closed-forms-in-lam",
+      "passed": true,
+      "detail": "[exact, rational functions] K L = 5(235 lam^2 - 130 lam \u002B 18)/(12 (4 lam - 1)(25 lam - 7)); M^2 L = -(1675 lam^2 - 850 lam \u002B 108)/(2 (4 lam - 1)(25 lam - 7)); m0^2 L = -9(25 lam - 7)/(17 (4 lam - 1)); gamma_eff L = (3100 lam^2 - 1600 lam \u002B 207)/(3 (4 lam - 1)(25 lam - 7)); M^2/m0^2 = 17(1675 lam^2 - 850 lam \u002B 108)/(18 (25 lam - 7)^2); M^2/K = -6(1675 lam^2 - 850 lam \u002B 108)/(5(235 lam^2 - 130 lam \u002B 18)); m0^2/K = -108(25 lam - 7)^2/(85(235 lam^2 - 130 lam \u002B 18))"
+    },
+    {
+      "id": "E2-discriminants-no-real-lam-makes-the-numerators-vanish",
+      "passed": true,
+      "detail": "[exact] discriminants of 235 lam^2 - 130 lam \u002B 18, 1675 lam^2 - 850 lam \u002B 108, 3100 lam^2 - 1600 lam \u002B 207: -20, -1100, -6800, all negative with positive leading coefficients: K, M^2, gamma_eff and gamma_eff - 4 cw K vanish for no real lam. K M^2 = -(5/24) N_K N_M/((4 lam - 1)(25 lam - 7))^2 \u003C 0, M^2 m0^2 = (9/34) N_M/(4 lam - 1)^2 \u003E 0, K gamma_eff = (5/36) N_K N_G/((4 lam - 1)(25 lam - 7))^2 \u003E 0: for every real lam other than 1/4 and 7/25, sign(M^2) = sign(m0^2) = -sign(K) and the pattern of weights is (s, s | -s)."
+    },
+    {
+      "id": "E3-sign-theorem-two-negative-definite-forms",
+      "passed": true,
+      "detail": "[exact] gamma^2 - 11 delta = -46 a^2 \u002B 54 ab - 18 b^2 (discriminant -396) and gamma^2 - (34/3) delta = -(143/3) a^2 \u002B 54 ab - 21 b^2 (discriminant -1088) are negative definite in (a, b); 5a - 3b = 15 identically, so (a, b) != (0, 0); M^2 gamma = -(gamma^2 - 11 delta) \u003E 0 and gamma_eff gamma = gamma^2 - (34/3) delta \u003C 0. Hence sign(M^2) = sign(m0^2) = sign(gamma) = -sign(K) and sign(gamma_eff) = sign(K) for every value of (a, b), not only for those reached by a real lam."
+    },
+    {
+      "id": "E4-no-critical-point-at-lam-seven-twenty-fifths",
+      "passed": true,
+      "detail": "[exact] at lam = 7/25 the coefficient of R vanishes while the constant term is 75/2/L^2 != 0: there is no constant-curvature critical point. lam = 1/4 is excluded (the fibre metric is degenerate, W has a pole)."
+    },
+    {
+      "id": "E5-table-of-sampled-lam-agrees-with-the-exploration",
+      "passed": true,
+      "detail": "[exact] K L, gamma_eff L, M^2 L, m0^2 L at lam = 0, 1/5, 13/50, 4/15, 27/100, 2/7, 1/3, 1/2, 1, 2 equal the exploration\u0027s printed values: 10/10; at 16 sampled lam (including 6/25, 251/1000, 279/1000, 561/2000 next to the two excluded values) sign(M^2) = sign(m0^2) = -sign(K), sign(gamma_eff) = sign(massless coefficient) = sign(K), cw = 1/2, c2 = 17/6: 16/16; for 1/4 \u003C lam \u003C 7/25 the two signs of L exchange roles (True)."
+    },
+    {
+      "id": "F1-leg-weighted-variants",
+      "passed": true,
+      "detail": "[exact arithmetic, lam = 1/2; these norms are not covariant on a Lorentzian base and are listed for completeness] trace leg entered with a minus sign: K L = 93/104, gamma_eff L = 144/13, M^2 L = -483/52, m0^2 L = -39/14; nine legs with a minus sign: K L = -5/48, gamma_eff L = 133/6, M^2 L = -179/8, m0^2 L = -9/5; all vertical legs with a minus sign: K L = 39/152, gamma_eff L = 288/19, M^2 L = -1113/76, m0^2 L = -57/26. cw = 1/2 and M^2 != 0 in each: the two spin-two factors keep opposite weights."
+    },
+    {
+      "id": "F2-horizontal-legs-only-is-a-perfect-square",
+      "passed": true,
+      "detail": "[exact arithmetic, lam = 1/2] |G_H|^2 = Ric^2 - (21/(2L)) R \u002B 441/(4 L^2): K L = 7/4, gamma_eff L = 7/2, M^2 L = 0, m0^2 L = -21/4; M^2 = 0 exactly (a double spin-two factor (box - 2K)^2, zero coefficient of the massless factor), m0^2 = -3K. Degenerate, not one-signed."
+    },
+    {
+      "id": "F3-scalar-curvature-of-the-total-space-alone",
+      "passed": true,
+      "detail": "[exact arithmetic] pull-back of R_Y alone: R_4 \u002B C/L, a second-order Lagrangian with the massless mode only; K L = -C/6 = 5(18 lam - 5)/(12 (4 lam - 1)), = 5/3 (R L = 20) at lam = 1/2; no further number"
+    },
+    {
+      "id": "F4-equation-variant-has-incompatible-legs",
+      "passed": true,
+      "detail": "[exact arithmetic] the leading-order equation G_Y = 0 pulled back instead of an action: horizontal legs G_4 \u002B (a/L) g = 0 give R L = 4a (= 21, K L = 7/4 at lam = 1/2; second order, massless mode only); the trace leg wants R L = 2a (= 21/2), the nine legs R L = 2b (= 15/2). 4a = 2a = 2b would need a = b = 0, excluded by 5a - 3b = 15 for every lam (True): no section of constant scalar curvature solves all legs."
+    },
+    {
+      "id": "G1-control-doubled-connection-fails",
+      "passed": true,
+      "detail": "[exact] with twice the section\u0027s Christoffel symbols in Dg the block statements of A1 fail on both jets tried (horizontal False/False, mixed False/False, vertical False/False, scalar False/False, frame True/True)"
+    },
+    {
+      "id": "G2-control-connection-frozen-at-the-point-fails",
+      "passed": true,
+      "detail": "[exact] with the Christoffel symbols frozen at their point value (the metric of Y at the point unchanged, only its derivatives changed) the block statements fail on both jets (horizontal False/False, mixed False/False, vertical False/False, scalar False/False); the frame check still holds, as it must"
+    },
+    {
+      "id": "G3-control-wrong-trace-term-fails",
+      "passed": true,
+      "detail": "[exact] with lam \u002B 1/10 in the metric and lam in the expected blocks the statements fail on both jets (horizontal False/False, vertical False/False, trace-leg norm False/False, scalar False/False) and the norm formula fails"
+    },
+    {
+      "id": "G4-control-wrong-operator-coefficients-fail",
+      "passed": true,
+      "detail": "[exact, the 15 monomials of the first sign case] the alpha part of the tensor identity fails with cw = alpha instead of alpha/2 on 7/15 monomials, with (box - 3K) instead of (box - 4K) on 4/15, with c2 = beta \u002B alpha/4 on 4/15; the alpha part of the conformal identity fails with c2 = beta \u002B alpha/4 on 6/15. One failing monomial refutes a wrong identity; the others are annihilated at the point by the difference of the two operators (for the wrong shift and the wrong c2 that difference is a multiple of K (box - 2K) h, which sees only 1, t, t^2, w^2)."
+    },
+    {
+      "id": "G5-control-wrong-lagrangian-coefficient-changes-the-numbers",
+      "passed": true,
+      "detail": "[exact] with 100 for 99: K L = 141/160, gamma_eff L = 397/40, M^2 L = -653/80, m0^2 L = -50/17; with 2116 for 2115: K L = 529/594, gamma_eff L = 6569/594, M^2 L = -167/18, m0^2 L = -99/34; with 3 for 5/2: K L = 235/264, gamma_eff L = 1433/66, M^2 L = -877/44, m0^2 L = -99/40: none reproduces 235/264, -37/4, -99/34"
+    }
+  ],
+  "results": {
+    "totalSpaceCases": [
+      {
+        "seed": 684001,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "1/2",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "521153853125/163617014016",
+        "RY": "-1115016287035/163617014016",
+        "normOfEinsteinTensor": "75506526310359891124795/495750505102072971264",
+        "totalSignature": "(13,1)"
+      },
+      {
+        "seed": 684002,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "1/2",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "-980620410625/148495060512",
+        "RY": "-2465571015745/148495060512",
+        "normOfEinsteinTensor": "5441117494408709405914565/7350260998820847234048",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684003,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "1/2",
+        "L": "-5/3",
+        "allBlockStatements": true,
+        "R4": "-15719443/92928000",
+        "RY": "541848557/92928000",
+        "normOfEinsteinTensor": "45859851389540089609/506622640128000000",
+        "totalSignature": "(5,9)"
+      },
+      {
+        "seed": 684004,
+        "baseSignature": "(-,\u002B,\u002B,\u002B)",
+        "lam": "1/2",
+        "L": "2/3",
+        "allBlockStatements": true,
+        "R4": "246884223/84399952",
+        "RY": "-1019115057/84399952",
+        "normOfEinsteinTensor": "8664736419059507887/21370055692806912",
+        "totalSignature": "(9,5)"
+      },
+      {
+        "seed": 684005,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "0",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "2909125090625/116141271846",
+        "RY": "728679596275/58070635923",
+        "normOfEinsteinTensor": "17695396240089634368590585/26977590052012944495432",
+        "totalSignature": "(14,0)"
+      },
+      {
+        "seed": 684006,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "1/3",
+        "L": "7/2",
+        "allBlockStatements": true,
+        "R4": "-535074261875/479675196054",
+        "RY": "-10940647773935/3357726372378",
+        "normOfEinsteinTensor": "761752826163331591041755/25565365967715926352324",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684007,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "2",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "321948454375/182940976656",
+        "RY": "-11924286510215/1280586836592",
+        "normOfEinsteinTensor": "8107690766985179456994935/34164638459431368961968",
+        "totalSignature": "(13,1)"
+      },
+      {
+        "seed": 684008,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "3/7",
+        "L": "-1",
+        "allBlockStatements": true,
+        "R4": "10745639298125/11276661487104",
+        "RY": "117873923425613/11276661487104",
+        "normOfEinsteinTensor": "40596313474728447304371007997/141292326994149551953674240",
+        "totalSignature": "(5,9)"
+      },
+      {
+        "seed": 684009,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "1/2",
+        "L": "-1",
+        "allBlockStatements": true,
+        "R4": "13392646960625/2734738289304",
+        "RY": "40740029853665/2734738289304",
+        "normOfEinsteinTensor": "4280566601514117173210761855/7478793510985368400804416",
+        "totalSignature": "(5,9)"
+      },
+      {
+        "seed": 684010,
+        "baseSignature": "(-,\u002B,\u002B,\u002B)",
+        "lam": "1/2",
+        "L": "-3/2",
+        "allBlockStatements": true,
+        "R4": "165341451875/14495514624",
+        "RY": "261978216035/14495514624",
+        "normOfEinsteinTensor": "277835041519678989910645/315179916321896792064",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684011,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "1/2",
+        "L": "3/5",
+        "allBlockStatements": true,
+        "R4": "-1945296791875/9852284806656",
+        "RY": "-166150043569475/9852284806656",
+        "normOfEinsteinTensor": "8099442751852031708370601375/10785279545718295033544704",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684012,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "4/15",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "-1193453066875/483798149136",
+        "RY": "2435033051645/483798149136",
+        "normOfEinsteinTensor": "88477271752392179607356975/624161730953118126790656",
+        "totalSignature": "(13,1)"
+      },
+      {
+        "seed": 684013,
+        "baseSignature": "(\u002B,\u002B,-,-)",
+        "lam": "1/2",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "925840600625/434032074982",
+        "RY": "-3414480149195/434032074982",
+        "normOfEinsteinTensor": "287504501590963214070878105/1695454579018624232702916",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684014,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "2/7",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "-725866154375/2835495187248",
+        "RY": "-7814604122495/2835495187248",
+        "normOfEinsteinTensor": "2279998500953776606486445/46207085959233164263296",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684015,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "1/2",
+        "L": "9/4",
+        "allBlockStatements": true,
+        "R4": "162117936875/5996439072",
+        "RY": "135467096555/5996439072",
+        "normOfEinsteinTensor": "3685097282455288213496705/2301266018829326155776",
+        "totalSignature": "(13,1)"
+      },
+      {
+        "seed": 684016,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "3/5",
+        "L": "5/7",
+        "allBlockStatements": true,
+        "R4": "-45900141875/49439514456",
+        "RY": "-762773101487/49439514456",
+        "normOfEinsteinTensor": "16252304513853595699670519/26072166289547018409984",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684017,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "-1",
+        "L": "-1/3",
+        "allBlockStatements": true,
+        "R4": "13221221445625/4390952994144",
+        "RY": "164709099743593/4390952994144",
+        "normOfEinsteinTensor": "703406961404209493346457605803/192804681967821584982927360",
+        "totalSignature": "(4,10)"
+      },
+      {
+        "seed": 684018,
+        "baseSignature": "(-,\u002B,\u002B,\u002B)",
+        "lam": "0",
+        "L": "2/3",
+        "allBlockStatements": true,
+        "R4": "-11111334333125/7184603013888",
+        "RY": "-145822640843525/7184603013888",
+        "normOfEinsteinTensor": "6098257610608063449602291955/5735391163018725902319616",
+        "totalSignature": "(10,4)"
+      },
+      {
+        "seed": 684019,
+        "baseSignature": "(\u002B,-,-,-)",
+        "lam": "1/2",
+        "L": "1",
+        "allBlockStatements": true,
+        "R4": "742055445625/184237522944",
+        "RY": "-1100319783815/184237522944",
+        "normOfEinsteinTensor": "7570011879176936804283785/67886929721081852854272",
+        "totalSignature": "(7,7)"
+      },
+      {
+        "seed": 684020,
+        "baseSignature": "(\u002B,\u002B,\u002B,\u002B)",
+        "lam": "1/2",
+        "L": "-1",
+        "allBlockStatements": true,
+        "R4": "7180490493125/712103212848",
+        "RY": "14301522621605/712103212848",
+        "normOfEinsteinTensor": "59365924085804560759226805/56343442860938221363456",
+        "totalSignature": "(5,9)"
+      }
+    ],
+    "fluctuationSamples": [
+      {
+        "case": "positive definite",
+        "K": "-1",
+        "family": "tensor",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "8",
+        "eulerLagrangeOfRSquared": "0",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "8"
+      },
+      {
+        "case": "positive definite",
+        "K": "-1",
+        "family": "conformal",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "48",
+        "eulerLagrangeOfRSquared": "144",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "8"
+      },
+      {
+        "case": "mostly-plus, z timelike",
+        "K": "2/3",
+        "family": "tensor",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-18",
+        "eulerLagrangeOfRSquared": "0",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-18"
+      },
+      {
+        "case": "mostly-plus, z timelike",
+        "K": "2/3",
+        "family": "conformal",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-48",
+        "eulerLagrangeOfRSquared": "-144",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-18"
+      },
+      {
+        "case": "mostly-plus, w timelike",
+        "K": "-3/2",
+        "family": "tensor",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-9/8",
+        "eulerLagrangeOfRSquared": "0",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-9/8"
+      },
+      {
+        "case": "mostly-plus, w timelike",
+        "K": "-3/2",
+        "family": "conformal",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-48",
+        "eulerLagrangeOfRSquared": "-144",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-9/8"
+      },
+      {
+        "case": "signature (2,2)",
+        "K": "1/2",
+        "family": "tensor",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "32",
+        "eulerLagrangeOfRSquared": "0",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "32"
+      },
+      {
+        "case": "signature (2,2)",
+        "K": "1/2",
+        "family": "conformal",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "48",
+        "eulerLagrangeOfRSquared": "144",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "32"
+      },
+      {
+        "case": "mostly-minus, z timelike",
+        "K": "-5/4",
+        "family": "tensor",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-25/2",
+        "eulerLagrangeOfRSquared": "0",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-25/2"
+      },
+      {
+        "case": "mostly-minus, z timelike",
+        "K": "-5/4",
+        "family": "conformal",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-48",
+        "eulerLagrangeOfRSquared": "-144",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-25/2"
+      },
+      {
+        "case": "mostly-minus, w timelike",
+        "K": "1",
+        "family": "tensor",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-2048/81",
+        "eulerLagrangeOfRSquared": "0",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-2048/81"
+      },
+      {
+        "case": "mostly-minus, w timelike",
+        "K": "1",
+        "family": "conformal",
+        "perturbation": "t^2 w^2",
+        "eulerLagrangeOfRicSquared": "-48",
+        "eulerLagrangeOfRSquared": "-144",
+        "eulerLagrangeOfR": "0",
+        "eulerLagrangeOfVolume": "0",
+        "firstOperatorAtPoint": "0",
+        "secondOperatorAtPoint": "-2048/81"
+      }
+    ],
+    "fluctuationSeconds": 0.1,
+    "spectrumAtLamOneHalf": {
+      "frame": "plus frame (base positive definite or (-,\u002B,\u002B,\u002B)), signed L; the repo\u0027s convention (\u002B,-,-,-), L \u003E 0 is this with L -\u003E -L",
+      "KTimesL": "235/264",
+      "RTimesL": "235/22",
+      "gammaEffTimesL": "364/33",
+      "spinTwoSquareTimesL": "-37/4",
+      "scalarSquareTimesL": "-99/34",
+      "scalarSquareOverSpinTwoSquare": "198/629",
+      "spinTwoSquareOverK": "-2442/235",
+      "scalarSquareOverK": "-13068/3995"
+    },
+    "signFrames": {
+      "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+      "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+    },
+    "closedFormsInLam": {
+      "gammaTimesL": "(- (225/4) lam \u002B (63/4)) / (lam - (1/4))",
+      "deltaTimesLSquared": "((10575/32) lam^2 - (2925/16) lam \u002B (405/16)) / (lam^2 - (1/2) lam \u002B (1/16))",
+      "KTimesL": "((47/48) lam^2 - (13/24) lam \u002B (3/40)) / (lam^2 - (53/100) lam \u002B (7/100))",
+      "spinTwoSquareTimesL": "(- (67/8) lam^2 \u002B (17/4) lam - (27/50)) / (lam^2 - (53/100) lam \u002B (7/100))",
+      "scalarSquareTimesL": "(- (225/68) lam \u002B (63/68)) / (lam - (1/4))",
+      "gammaEffTimesL": "((31/3) lam^2 - (16/3) lam \u002B (69/100)) / (lam^2 - (53/100) lam \u002B (7/100))"
+    },
+    "tableOfSampledLam": [
+      {
+        "lam": "0",
+        "values": "K L = 15/14, gamma_eff L = 69/7, M^2 L = -54/7, m0^2 L = -63/17",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      },
+      {
+        "lam": "1/5",
+        "values": "K L = 35/24, gamma_eff L = 55/6, M^2 L = -25/4, m0^2 L = -90/17",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      },
+      {
+        "lam": "13/50",
+        "values": "K L = -43/24, gamma_eff L = -28/3, M^2 L = 23/4, m0^2 L = 225/34",
+        "plusFrameLPositive": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B",
+        "repoConvention": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -"
+      },
+      {
+        "lam": "4/15",
+        "values": "K L = -5/6, gamma_eff L = -35/3, M^2 L = 10, m0^2 L = 45/17",
+        "plusFrameLPositive": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B",
+        "repoConvention": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -"
+      },
+      {
+        "lam": "27/100",
+        "values": "K L = -21/32, gamma_eff L = -33/2, M^2 L = 243/16, m0^2 L = 225/136",
+        "plusFrameLPositive": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B",
+        "repoConvention": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -"
+      },
+      {
+        "lam": "2/7",
+        "values": "K L = 5/6, gamma_eff L = 143/3, M^2 L = -46, m0^2 L = -9/17",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      },
+      {
+        "lam": "1/3",
+        "values": "K L = 35/48, gamma_eff L = 163/12, M^2 L = -97/8, m0^2 L = -36/17",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      },
+      {
+        "lam": "1/2",
+        "values": "K L = 235/264, gamma_eff L = 364/33, M^2 L = -37/4, m0^2 L = -99/34",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      },
+      {
+        "lam": "1",
+        "values": "K L = 205/216, gamma_eff L = 569/54, M^2 L = -311/36, m0^2 L = -54/17",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      },
+      {
+        "lam": "2",
+        "values": "K L = 1745/1806, gamma_eff L = 9407/903, M^2 L = -2554/301, m0^2 L = -387/119",
+        "plusFrameLPositive": "K \u002B, M^2 -, weights: massless \u002B, massive spin-two -, scalar \u002B, m0^2 -",
+        "repoConvention": "K -, M^2 \u002B, weights: massless -, massive spin-two \u002B, scalar -, m0^2 \u002B"
+      }
+    ],
+    "legWeightedVariants": {
+      "traceLegMinus": "K L = 93/104, gamma_eff L = 144/13, M^2 L = -483/52, m0^2 L = -39/14",
+      "nineLegsMinus": "K L = -5/48, gamma_eff L = 133/6, M^2 L = -179/8, m0^2 L = -9/5",
+      "allVerticalMinus": "K L = 39/152, gamma_eff L = 288/19, M^2 L = -1113/76, m0^2 L = -57/26"
+    },
+    "runSeconds": 3.9,
+    "peakWorkingSetGiB": 0.23,
+    "labels": {
+      "exact": "A1-A7, B1-B2, C0-C5, D1, E1-E5, F1-F4, G1-G5 (sampled where the detail says so)",
+      "imported": "the reading of the two spin-two coefficients and of the scalar residue as weights (D2), the sign convention of a weight (D3), the sphere spectrum formula (D4)",
+      "hand": "the overall factor (1 - r^2)/(2 kappa); restriction of the density to the section; the scaling with L; criticality in directions other than the conformal and the tensor one"
+    }
+  }
+}

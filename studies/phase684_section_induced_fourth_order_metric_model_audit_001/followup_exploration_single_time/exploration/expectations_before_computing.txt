@@ -1,0 +1,35 @@
+x688 - expectations written BEFORE any script (2026-12-15).  OUR construction; properties of our model only.
+Not blind: I have read the close-out, P674-676, P683 (+ addendum, x685 notes), P684, NOTES_x686/x687.  Hand reasoning only below.
+
+Setting: Y = {(x,g)}, base R^4 with flat connection, g positive definite, G = g dx dx + L[tr(g^-1dg g^-1dg) - lam (tr g^-1dg)^2], L > 0.
+Write g = e^sigma u, det u = 1.
+
+E1 [hand] fibre form = L[-4(4lam-1) dsigma^2 + tr(u^-1du u^-1du)]: total (13,1) iff lam > 1/4; (14,0) for lam < 1/4; degenerate at 1/4.
+E2 [hand] proper scale-time t = sqrt(N) sigma, N = 4L(4lam-1): G = -dt^2 + e^{t/sqrt N} u_ab dx dx + L ds^2(SL4/SO4).
+   NOT a warped product (the R^4 metric depends on the point u), but Y = Aff(4)/O(4) is homogeneous (20-dim group), and a 14-dim
+   solvable group R^4 x| (upper triangular) acts simply transitively.  Dilation x -> c x is an isometry only together with a shift of
+   sigma: the scale-time translation is a symmetry only combined with a base dilation; that Killing field is timelike only near its
+   fixed base point.  No globally timelike Killing field expected.
+E3 [hand] the fibre over a base point is totally geodesic (fixed set of x -> -x) and is the ultrastatic product R_t x SL4/SO4.
+   Inside it R_t x (maximal flat) = diagonal metrics = a FLAT four-dimensional Lorentzian totally geodesic submanifold (rank 3 + time).
+   I did not see this in the records; I expect it to be the most natural four-dimensional arena, and expect it to be a decree anyway.
+E4 [hand] Einstein tensor: same eigenvalues as recorded (21/4, 21/4, 15/4)/L times G; in (13,1) that reads: density along scale-time
+   NEGATIVE (-21/(4L)), pressures +21/(4L) (four base legs), +15/(4L) (nine).
+E5 [hand] geodesics: complete at lam = 1/2 (3-dim totally geodesic slices are R x hyperbolic plane); guess: incomplete towards small scale
+   for 1/4 < lam < 1/3 (the exponential wall becomes spacelike).  60% on the second half.
+E6 [hand] scalar, zero base momentum, tempered parameter nu on SL4/SO4: frequency in proper time omega^2 = (5/4 + |nu|^2)/L - 1/N,
+   amplitude damped as e^{-sigma}.  Edge at lam = 1/2: omega^2 L = 1, i.e. omega_sigma = 2, damping 1.  General lam:
+   omega^2 L = (10 lam - 3)/(2(4lam-1)), negative for lam < 3/10.  The 5/(4L) is the recorded Phase666 edge.
+E7 [standard + hand] plain spinor (128): positive conserved density, flow unitary after removing the same half-volume damping,
+   frequencies real.  Guess (50%): dispersion omega^2 = |nu|^2/L + c with ONE rigid c > 0; (30%) c = 0 (no gap, as for the Dirac
+   operator on a non-compact symmetric space); (20%) several branches / not of this form.
+E8 [hand] the recorded 1920-component system (vector-spinor + spinor, Phases 673/674/683): time symbol invertible (x685), so everything
+   propagates; an invariant Hermitian current should exist but its density should be INDEFINITE, hand count (1664, 256) up to
+   overall sign: gamma-trace part and the (time component, nu) pair against the gamma-traceless part.  No gauge symmetry to remove
+   them because Y is not Einstein.  x685 already reports exponents off the axis without the link term.
+E9 [hand] base momentum: still drops out as a label (dilation), but in this reading it is ordinary redshift: every mode tends at late
+   scale-time to its zero-momentum behaviour.  "Mass" candidates = edges of CONTINUA (the 3-parameter nu), not levels.
+   The edge is canonical; a ratio of two edges exists but will depend on lam (unforced) unless both edges are lam-free.
+E10 verdict guess before computing: go criterion (ratio of two rigid spectral numbers, definite pairing, no unforced choice) met with
+   probability ~15%.  Most likely failure: the only definite-pairing field is the plain spinor/scalar, the ratio depends on lam and on
+   which fields we put on Y (decree), and the four-dimensional arena is a decree.

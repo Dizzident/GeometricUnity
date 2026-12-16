@@ -1,0 +1,33 @@
+seed=1 sig=(1, 1, 1, 1) lam=1/2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=63528683949375/9185433439504  R_Y=-28325650445665/9185433439504
+seed=2 sig=(1, -1, -1, -1) lam=1/2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-136811449375/16101802647  R_Y=-297829475845/16101802647
+seed=3 sig=(1, 1, 1, 1) lam=1/2 L=-5/3: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=12564252625/309920688  R_Y=14423776753/309920688
+seed=4 sig=(-1, 1, 1, 1) lam=1/2 L=2/3: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-59215921396250/11564508839569  R_Y=-232683553989785/11564508839569
+seed=5 sig=(1, 1, 1, 1) lam=0 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=5684994348125/7101281621329  R_Y=-166162051836975/14202563242658
+seed=6 sig=(1, -1, -1, -1) lam=1/3 L=7/2: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=83935883125/5303917584  R_Y=72570345445/5303917584
+seed=7 sig=(1, 1, 1, 1) lam=2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=206451999720625/34945288693686  R_Y=-90221133979735/17472644346843
+seed=8 sig=(1, -1, -1, -1) lam=3/7 L=-1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-50711375/158669847  R_Y=2913304343/317339694
+seed=9 sig=(1, 1, 1, 1) lam=1/2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=188762914425/39845515808  R_Y=-209692243655/39845515808
+seed=10 sig=(1, -1, -1, -1) lam=1/2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-6545121439375/200760451969  R_Y=-8552725959065/200760451969
+seed=11 sig=(1, -1, -1, -1) lam=1/2 L=3/5: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-3307043896875/2565583978496  R_Y=-138200330615425/7696751935488
+seed=12 sig=(1, 1, 1, 1) lam=4/15 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=152433418721875/63349246682176  R_Y=627552768838195/63349246682176
+seed=13 sig=(1, 1, -1, -1) lam=1/2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-4143190474375/1424910140416  R_Y=-18392291878535/1424910140416
+seed=14 sig=(1, -1, -1, -1) lam=2/7 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-87869841875/134103990272  R_Y=-423129817555/134103990272
+seed=15 sig=(1, 1, 1, 1) lam=1/2 L=9/4: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=22286525/1714608  R_Y=14666045/1714608
+seed=16 sig=(1, -1, -1, -1) lam=1/2 L=1: ALL_OK=True {'GframeBlockDiag': True, 'RicSym': True, 'HH': True, 'mixedZero': True, 'VV': True, 'scalar': True, 'normG2': True, 'baseNotEinstein': True}
+      R4=-122169447500/157015273527  R_Y=-1692322182770/157015273527
+ALL CASES EXACT-OK: True
