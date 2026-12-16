@@ -1,0 +1,73 @@
+(a) direct check of E formula on explicit eigenfunctions (principal-minor products), symbolic lam [exact]
+  mu= (1, 0, 0, 0)  direct= (18*lam - 5)/(2*(4*lam - 1))  formula-direct= 0
+  mu= (1, 1, 0, 0)  direct= 4*(3*lam - 1)/(4*lam - 1)  formula-direct= 0
+  mu= (1, 1, 1, 0)  direct= 9*(2*lam - 1)/(2*(4*lam - 1))  formula-direct= 0
+  mu= (1, 1, 1, 1)  direct= -4/(4*lam - 1)  formula-direct= 0
+  mu= (2, 0, 0, 0)  direct= (24*lam - 7)/(4*lam - 1)  formula-direct= 0
+  mu= (2, 1, 0, 0)  direct= (50*lam - 17)/(2*(4*lam - 1))  formula-direct= 0
+  mu= (1, 0, 0, -1)  direct= 5  formula-direct= 0
+  mu= (1, 1, -1, -1)  direct= 8  formula-direct= 0
+  mu= (2, 1, 0, -1)  direct= (40*lam - 11)/(4*lam - 1)  formula-direct= 0
+  (mu=(1,0,0,0) is the function S_11 = (U U^T)_11, i.e. tr(U U^T A) with A=E_11: E L = 5/2 + lam/(1-4lam))
+
+(b) lam=0: lowest distinct eigenvalues E*L, total multiplicity, contributing mu  [exact]; complete below 49 since E*L>=sum mu_i^2 here
+   E L= 0  mult= 1  mu: [(0, 0, 0, 0)]
+   E L= 5/2  mult= 20  mu: [(1, 0, 0, 0), (0, 0, 0, -1)]
+   E L= 4  mult= 42  mu: [(1, 1, 1, 1), (1, 1, 0, 0), (0, 0, -1, -1), (-1, -1, -1, -1)]
+   E L= 9/2  mult= 20  mu: [(1, 1, 1, 0), (0, -1, -1, -1)]
+   E L= 5  mult= 84  mu: [(1, 0, 0, -1)]
+   E L= 13/2  mult= 252  mu: [(1, 1, 0, -1), (1, 0, -1, -1)]
+   E L= 7  mult= 140  mu: [(2, 0, 0, 0), (1, 1, 1, -1), (1, -1, -1, -1), (0, 0, 0, -2)]
+   E L= 8  mult= 105  mu: [(1, 1, -1, -1)]
+   E L= 17/2  mult= 272  mu: [(2, 1, 1, 1), (2, 1, 0, 0), (0, 0, -1, -2), (-1, -1, -1, -2)]
+   E L= 9  mult= 168  mu: [(2, 1, 1, 0), (0, -1, -1, -2)]
+   E L= 19/2  mult= 540  mu: [(2, 0, 0, -1), (1, 0, 0, -2)]
+   E L= 11  mult= 2178  mu: [(2, 1, 0, -1), (2, 0, -1, -1), (1, 1, 0, -2), (1, 0, -1, -2)]
+   E L= 23/2  mult= 708  mu: [(2, 1, 1, -1), (2, -1, -1, -1), (1, 1, 1, -2), (1, -1, -1, -2)]
+
+(b) lam=1/8: lowest distinct eigenvalues E*L, total multiplicity, contributing mu  [exact]; complete below 49 since E*L>=sum mu_i^2 here
+   E L= 0  mult= 1  mu: [(0, 0, 0, 0)]
+   E L= 11/4  mult= 20  mu: [(1, 0, 0, 0), (0, 0, 0, -1)]
+   E L= 5  mult= 124  mu: [(1, 1, 0, 0), (1, 0, 0, -1), (0, 0, -1, -1)]
+   E L= 27/4  mult= 272  mu: [(1, 1, 1, 0), (1, 1, 0, -1), (1, 0, -1, -1), (0, -1, -1, -1)]
+   E L= 8  mult= 247  mu: [(2, 0, 0, 0), (1, 1, 1, 1), (1, 1, 1, -1), (1, 1, -1, -1), (1, -1, -1, -1), (0, 0, 0, -2), (-1, -1, -1, -1)]
+   E L= 39/4  mult= 540  mu: [(2, 0, 0, -1), (1, 0, 0, -2)]
+   E L= 43/4  mult= 252  mu: [(2, 1, 0, 0), (0, 0, -1, -2)]
+   E L= 11  mult= 720  mu: [(2, 0, -1, -1), (1, 1, 0, -2)]
+   E L= 47/4  mult= 168  mu: [(2, -1, -1, -1), (1, 1, 1, -2)]
+   E L= 12  mult= 1458  mu: [(2, 1, 0, -1), (1, 0, -1, -2)]
+   E L= 51/4  mult= 1080  mu: [(2, 1, -1, -1), (1, 1, -1, -2)]
+   E L= 13  mult= 168  mu: [(2, 1, 1, 0), (0, -1, -1, -2)]
+   E L= 55/4  mult= 540  mu: [(2, 1, 1, -1), (1, -1, -1, -2)]
+
+(c) zero-charge sector of F (sum mu=0), lam-independent [exact]
+   E L= 0  mult= 1  mu: [(0, 0, 0, 0)]  ratio to first nonzero: 0
+   E L= 5  mult= 84  mu: [(1, 0, 0, -1)]  ratio to first nonzero: 1
+   E L= 8  mult= 105  mu: [(1, 1, -1, -1)]  ratio to first nonzero: 8/5
+   E L= 11  mult= 720  mu: [(2, 0, -1, -1), (1, 1, 0, -2)]  ratio to first nonzero: 11/5
+   E L= 14  mult= 825  mu: [(2, 0, 0, -2)]  ratio to first nonzero: 14/5
+   E L= 17  mult= 2640  mu: [(2, 1, -1, -2)]  ratio to first nonzero: 17/5
+   E L= 18  mult= 330  mu: [(3, -1, -1, -1), (1, 1, 1, -3)]  ratio to first nonzero: 18/5
+   E L= 22  mult= 8190  mu: [(3, 0, -1, -2), (2, 1, 0, -3)]  ratio to first nonzero: 22/5
+   E L= 24  mult= 825  mu: [(2, 2, -2, -2)]  ratio to first nonzero: 24/5
+   E L= 27  mult= 11200  mu: [(3, 1, -2, -2), (3, 0, 0, -3), (2, 2, -1, -3)]  ratio to first nonzero: 27/5
+   E L= 30  mult= 15625  mu: [(3, 1, -1, -3)]  ratio to first nonzero: 6
+   E L= 31  mult= 3960  mu: [(4, -1, -1, -2), (2, 1, 1, -4)]  ratio to first nonzero: 31/5
+   E L= 34  mult= 9450  mu: [(4, 0, -2, -2), (2, 2, 0, -4)]  ratio to first nonzero: 34/5
+   E L= 37  mult= 51300  mu: [(4, 0, -1, -3), (3, 2, -2, -3), (3, 1, 0, -4)]  ratio to first nonzero: 37/5
+
+(d) SU(4)/SO(4) alone (circle dropped): E L = Casimir, spherical = all Dynkin labels even [exact]
+   E L= 0  mult= 1  lambda: [(0, 0, 0, 0)]  Z4-invariant (descends to zero charge on F): [True]  ratio to first nonzero: 0
+   E L= 9/4  mult= 20  lambda: [(2, 2, 2, 0), (2, 0, 0, 0)]  Z4-invariant (descends to zero charge on F): [False, False]  ratio to first nonzero: 1
+   E L= 3  mult= 20  lambda: [(2, 2, 0, 0)]  Z4-invariant (descends to zero charge on F): [False]  ratio to first nonzero: 4/3
+   E L= 5  mult= 84  lambda: [(4, 2, 2, 0)]  Z4-invariant (descends to zero charge on F): [True]  ratio to first nonzero: 20/9
+   E L= 6  mult= 70  lambda: [(4, 4, 4, 0), (4, 0, 0, 0)]  Z4-invariant (descends to zero charge on F): [False, False]  ratio to first nonzero: 8/3
+   E L= 25/4  mult= 252  lambda: [(4, 4, 2, 0), (4, 2, 0, 0)]  Z4-invariant (descends to zero charge on F): [False, False]  ratio to first nonzero: 25/9
+   E L= 8  mult= 105  lambda: [(4, 4, 0, 0)]  Z4-invariant (descends to zero charge on F): [True]  ratio to first nonzero: 32/9
+   E L= 37/4  mult= 540  lambda: [(6, 4, 4, 0), (6, 2, 2, 0)]  Z4-invariant (descends to zero charge on F): [False, False]  ratio to first nonzero: 37/9
+   E L= 10  mult= 729  lambda: [(6, 4, 2, 0)]  Z4-invariant (descends to zero charge on F): [False]  ratio to first nonzero: 40/9
+   E L= 11  mult= 720  lambda: [(6, 6, 4, 0), (6, 2, 0, 0)]  Z4-invariant (descends to zero charge on F): [True, True]  ratio to first nonzero: 44/9
+   E L= 45/4  mult= 168  lambda: [(6, 6, 6, 0), (6, 0, 0, 0)]  Z4-invariant (descends to zero charge on F): [False, False]  ratio to first nonzero: 5
+   E L= 49/4  mult= 1080  lambda: [(6, 6, 2, 0), (6, 4, 0, 0)]  Z4-invariant (descends to zero charge on F): [False, False]  ratio to first nonzero: 49/9
+   E L= 14  mult= 825  lambda: [(8, 4, 4, 0)]  Z4-invariant (descends to zero charge on F): [True]  ratio to first nonzero: 56/9
+   E L= 15  mult= 1568  lambda: [(8, 6, 6, 0), (8, 2, 2, 0), (6, 6, 0, 0)]  Z4-invariant (descends to zero charge on F): [False, False, False]  ratio to first nonzero: 20/3

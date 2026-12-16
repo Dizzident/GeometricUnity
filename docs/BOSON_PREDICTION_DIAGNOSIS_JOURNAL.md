@@ -31113,3 +31113,17 @@ nothing, and the same analysis shows 128 components leaving the cone of the
 total metric. Four routes now: every one yields exact arithmetic, none a
 number that survives. Positivity can be bought with added assumptions;
 rigidity of a ratio has not been obtained with or without it.
+
+### Fifth route of our own line: the compact dual of the fibre (2026-12-16)
+
+Replacing the fibre by its compact dual and taking a metric product with a
+flat base gives, for the first time, a real base shell and a healthy free
+tower, but only below fibre parameter 1/4. At the adopted 1/2 the circle
+direction has the opposite sign, the squares are unbounded below and there
+are infinitely many zero multiplets. The ratios that do not depend on the
+fibre parameter (8/5, 11/5, ...) are Casimir ratios, the n = 4 instance of
+a formula valid for every n, with large degenerate multiplets and no
+selection rule. Explored once, not independently re-derived. Five routes,
+no surviving number. The pattern is now stable: with one length and no
+selection principle the constructions return representation-theory
+arithmetic, and health either fails or arrives without rigidity.
