@@ -1,0 +1,85 @@
+phase684 - predictions written BEFORE the first build or run of the recorded program (2026-12-15)
+
+What had been read when this was written
+  - the brief for this port, which states the exploration's results (label x686) and the verifier's (label verify686);
+  - both notes in full (NOTES_x686.txt, NOTES_verify686.txt), both expectations files, every script and every log of
+    the exploration and of its independent verification (copied unchanged into exploration_scripts/ and
+    independent_verification/);
+  - docs/OWN_COMPLETION_LINE.md (head), and the csproj, Num.cs head, Program.cs frame, STUDY.md head and output JSON
+    shape of phase683.
+  So this file is NOT blind: every number of the exploration was known.  It is a record of what the port expects to
+  reproduce, and of the few things that are new in the port.
+State of the code: nothing written, nothing compiled, nothing run.  Design fixed (see below).
+
+A. Copied from the exploration's own expectations file (written before ITS runs, after a hand derivation; not blind to
+   an earlier scout).  The probabilities are the exploration's, not mine.
+   Item 1 (blocks at a point of the section, general jet, exact)
+     horizontal block = Ric_4 + W g/(4L), W = 1/(4 lam - 1), no Riem^2 and no Weyl term              0.93
+     vertical block = flat-fibre values W/(4L) on the trace leg, -5/(4L) on the nine, no base curvature   0.90
+     mixed block = 0 even with a generic 3-jet (no gradient-of-curvature term)                       0.85
+     R_Y = R_4 - 10/L at lam = 1/2                                                                    0.90
+     the same formulas for a Lorentzian base and for L < 0                                            0.95
+     G_AB G^AB carries no relative leg signs in any signature (sum of squared mixed eigenvalues)      0.97
+     Ric^2 + (5/2) R^2 - (99/(2L)) R + 2115/(8 L^2) given the blocks                                  0.97
+   Item 2 (records): the 4D functional being the density RESTRICTED to the section is NOT in the records (0.05 that it
+     is) -> an assumption of ours.
+   Item 3 (spectrum): critical point R L = 235/22 (K L = 235/264) 0.92; scalar square -99/(34 L) 0.88; spin-two
+     square -37/(4L) in the plus frame 0.80; the massive spin-two weight opposite to the massless one in every variant
+     containing Ric^2 0.93; scalar weight with the sign of the massless spin-two one 0.80.
+   Item 4 (rigidity): Weyl^2 and R^2 coefficients 1/2 and 17/6 independent of lam, L, signature 0.90; the same sign
+     pattern for every lam 0.75; some variant with all squares >= 0 AND one sign of weight 0.03.
+   Item 5: NO-GO expected 0.95.
+
+B. The scout-versus-result surprise, recorded honestly
+   The scout that preceded the exploration reported "both squares negative".  The exploration's hand derivation
+   (before its runs) and then its runs, and independently the verifier, found that this is FRAME DEPENDENT:
+   G(-g; L) = -G(g; -L), and Ric_AB and G_AB G^AB do not change under G -> -G.  So the repo's own convention
+   (base (+,-,-,-), L > 0, total signature (7,7)) is the plus frame (base ++++ or -+++) with L -> -L.  In the plus
+   frame with L > 0 both squares are negative (M^2 L = -37/4, m0^2 L = -99/34, K > 0); in the repo's convention both
+   squares are POSITIVE (37/(4L), 99/(34L)) on a constant-curvature background of negative K, and the failure is the
+   opposite weight of the massive spin-two mode alone.  The exploration gave this 0.75 beforehand.
+   I expect the port to reproduce both statements exactly (95 %).
+
+C. What is new in the port, and what I expect
+   C-1  Blocks: recomputed with DIFFERENT jets (own generator, own seeds) and a different organisation (the section's
+        Christoffel symbols from a degree-3 truncated polynomial ring by actual differentiation; the 14 x 14 metric as
+        a degree-2 truncated polynomial in 14 variables; Ricci from the 2-jet at the point).  Expect every block
+        statement to hold at every jet: 95 %.  Expect the two ways of computing the 4D Ricci tensor (series ring,
+        pointwise 2-jet) to agree: 99 %.
+   C-2  A control the exploration did not run: the connection FROZEN at its point value (the x-dependence of the
+        section's Christoffel symbols dropped).  The metric at the point is unchanged, only its second derivatives
+        change.  Expect the horizontal block check to FAIL (the 4D Ricci term needs the derivative of the Christoffel
+        symbols): 85 %.  Doubled connection and wrong trace term: expect FAIL as in the exploration (97 %).
+   C-3  Sign-frame map as an exact statement about 2-jets: the 14 x 14 metric built from (-jet, L) equals minus the one
+        built from (jet, -L) after y -> -y, value, first and second derivatives; Ricci equal; scalar opposite; the
+        norm of the Einstein tensor equal.  Expect PASS: 93 % (the risk is my own index bookkeeping, not the claim).
+   C-4  Fluctuation operators without any computer algebra: second variation from truncated polynomial arithmetic
+        over Q around a point of the half-space chart, the Euler-Lagrange expression extracted by pairing with six test
+        monomials, the perturbation running over ALL fifteen monomials of degree <= 4 (so the operator identity is
+        tested on the complete 4-jet at the point), separately for the coefficient of alpha, beta, gamma.
+        Expect:  TT:   alpha: (box - 2K)(box + 4K) h; beta: 24 K (box - 2K) h; gamma: (box - 2K) h
+                 conf: alpha: 6 box (box + 4K) psi; beta: 18 box (box + 4K) psi; gamma: -3 (box + 4K) psi
+        (times the volume factor), in all six sign cases including two mostly-minus ones the exploration did not run
+        in this chart.  PASS: 85 % (the claim I trust at 97 %; the rest is the risk that my extraction of the
+        Euler-Lagrange expression has a normalisation slip, which the self-test C0 should catch first).
+   C-5  Criticality tested for general constant term (the verifier imposed delta = -6 gamma K and did not test other
+        values): the first-order Euler-Lagrange expression in the conformal direction should be
+        alpha * 0 + beta * 0 + gamma * e_gamma + delta * e_delta with e_gamma = 6 K e_delta, e_delta != 0.
+        PASS: 90 %.
+   C-6  Arithmetic (general-lam closed forms, discriminants -20, -1100, -6800, the two negative definite forms with
+        discriminants -396 and -1088, the table of ten sampled lam, the leg-weighted variants, the horizontal-only
+        perfect square, R_Y alone, the incompatible legs of the equation variant): PASS 98 %.
+   C-7  Total signatures at lam = 1/2 by exact inertia of the 14 x 14 metric: ++++ L>0 (13,1); ++++ L<0 (5,9);
+        -+++ L>0 (9,5); +--- L>0 (7,7).  PASS 95 %.
+   C-8  Run time: the exploration needed 18 s for 16 jets on 4 processes; I expect the port to need between 10 s and
+        3 minutes in total on 4 threads, well below 2 GiB.
+
+D. What I expect NOT to be able to do in this port
+   - a symbolic identity in the jet, L and lam for the blocks (sampled exactly instead);
+   - a constant-curvature background with K > 0 and a positive definite metric (the half-space chart does not have
+     one; the identities are polynomial in K) ;
+   - the vector sector and the non-conformal scalar; the scalar weight sign stays a hand argument.
+
+Verdict expected: the model's numbers are rigid (independent of the proportion and of kappa at leading order, by the
+hand step recorded in STUDY.md), and it fails its own go criterion: one mode of opposite weight in every variant
+containing the Ric^2 term.  NO-GO.  No number here is compared with any measurement.

@@ -1,0 +1,10 @@
+case C3  background residual max|E| = 6.5148639808497268874675576386817370796120423952561e-51
+  gamma_rr r^2 = -8.90590460635050  (exact: nu - 16 = -8.90590460635050 )
+== sector l0  covariance residuals: ['2.5e-39', '3.9e-39', '3.2e-39', '3.0e-39']  quadratic-in-kappa check at kappa=3: 2.3e-17
+   det M(kappa) coefficients (highest first): [4.94647977048e-5, -5.21342163819e-21, 0.000523451684802, -1.70220848787e-19, -0.000969582930277]
+   roots kappa: [-1.268053959, 1.268053959, -3.491456436*I, 3.491456436*I]
+   squared frequencies in proper time, omega^2 L = -kappa(kappa+shift)/|gamma_rr r^2|: see NOTES; |gamma_rr r^2| = 8.90590460635
+== sector l1  covariance residuals: ['4.9e-28', '2.0e-27', '3.4e-27', '7.3e-26']  quadratic-in-kappa check at kappa=3: 1.7e-17
+   det M(kappa) coefficients (highest first): [-1.03498151622e-7, 1.95807492770e-23, -9.66878757538e-7, 7.91335568392e-23, -1.34879322033e-6, 6.84578215356e-22, 2.41917012949e-6]
+   roots kappa: [-1.000000000, 1.000000000, -1.826625484*I, 1.826625484*I, -2.646777271*I, 2.646777271*I]
+   squared frequencies in proper time, omega^2 L = -kappa(kappa+shift)/|gamma_rr r^2|: see NOTES; |gamma_rr r^2| = 8.90590460635

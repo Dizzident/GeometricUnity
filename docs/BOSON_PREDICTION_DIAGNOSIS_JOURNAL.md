@@ -31073,3 +31073,30 @@ written was judged a dead end, and that the work restart as an attempt of
 our own. The marker and the rules of the new line are in
 `docs/OWN_COMPLETION_LINE.md`. From here on, results are ours and are
 labelled so; the honesty rules are unchanged.
+
+### Phase684: the first two routes of our own line both fail on sign (2026-12-15)
+
+A scoping agent ranked six routes and warned that the construction has one
+length only, so any numbers would be curvature-scale numbers. The first
+route makes the section metric dynamical and restricts the leading-order
+density to the section. It gives a fourth-order metric model with no free
+coefficient and a fixed ratio of two squares, confirmed by an independent
+re-derivation, and it fails because the massive spin-two mode always has
+the opposite weight. The scout expected negative squares; in the repo
+convention they are positive, and the frame dependence of that statement is
+recorded. A second route, the total space held fixed with the section
+moving in it, was explored once and not re-derived: second order, positive
+squares in the repo convention, four of ten components with the opposite
+kinetic sign. Both routes are rigid and both fail on sign. The assumptions
+that are ours are listed in `IMPLEMENTATION_P684.md`.
+
+A third route was scoped and re-derived the same day: a total signature
+with a single time, the fibre scale. It gave exact relations of mass-shell
+form in the shape momentum with fixed constants and positive pairings for
+simple fields, which looked like the first lead. The re-derivation showed
+the constants are not spectral edges (the plain spinor is gapless once all
+tempered series are included) and that the pattern is generic
+representation data, the same for smaller base dimensions. Three routes of
+ours, three sets of exact arithmetic, no number that survives. My first
+summary of the third route as a lead was written before verification and
+was labelled so.

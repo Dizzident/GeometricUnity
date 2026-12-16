@@ -1,0 +1,54 @@
+== mostly-plus, t timelike (K>0) sg -1 s (1, 1, 1)  K = -sg H^2 = H**2
+   [exact] h TT; (box h - 2K h)_xy = a^2 box_scalar(f cos kz), other components 0
+   EL_f = c a^3 B(B - M^2) f  remainder: 0
+   c = alpha/2    c/(cw*sgn-normalised) = 1
+   M^2 = -(6*H**2*alpha + 24*H**2*beta + gamma)/alpha   claim 2K - gaeff/(2cw): True
+   massless-factor coefficient -c M^2 = (6*H**2*alpha + 24*H**2*beta + gamma)/2  ; equals (c/(2cw))*(gaeff-4cwK): True
+   Einstein-only (al=be=0): EL_f = cE a^3 B f, cE = gamma/2  -> ratio (-c M^2)/cE * ga = 6*H**2*alpha + 24*H**2*beta + gamma
+   conformal: EL_phi = N a^3 (box+4K)(6 c2 box - ga) phi, N = 12  remainder: 0
+   conformal Einstein-only: EL/(a^3 (box+4K) phi) = -12*gamma
+== mostly-plus, sliced along a spacelike coordinate (K<0); polarisation x(time),y sg 1 s (-1, 1, 1)  K = -sg H^2 = -H**2
+   [exact] h TT; (box h - 2K h)_xy = a^2 box_scalar(f cos kz), other components 0
+   EL_f = c a^3 B(B - M^2) f  remainder: 0
+   c = -alpha/2    c/(cw*sgn-normalised) = -1
+   M^2 = (6*H**2*alpha + 24*H**2*beta - gamma)/alpha   claim 2K - gaeff/(2cw): True
+   massless-factor coefficient -c M^2 = (6*H**2*alpha + 24*H**2*beta - gamma)/2  ; equals (c/(2cw))*(gaeff-4cwK): True
+   Einstein-only (al=be=0): EL_f = cE a^3 B f, cE = -gamma/2  -> ratio (-c M^2)/cE * ga = -6*H**2*alpha - 24*H**2*beta + gamma
+   conformal: EL_phi = N a^3 (box+4K)(6 c2 box - ga) phi, N = 12  remainder: 0
+   conformal Einstein-only: EL/(a^3 (box+4K) phi) = -12*gamma
+== mostly-plus, spacelike slicing (K<0); wave depends on time z sg 1 s (1, 1, -1)  K = -sg H^2 = -H**2
+   [exact] h TT; (box h - 2K h)_xy = a^2 box_scalar(f cos kz), other components 0
+   EL_f = c a^3 B(B - M^2) f  remainder: 0
+   c = alpha/2    c/(cw*sgn-normalised) = 1
+   M^2 = (6*H**2*alpha + 24*H**2*beta - gamma)/alpha   claim 2K - gaeff/(2cw): True
+   massless-factor coefficient -c M^2 = -(6*H**2*alpha + 24*H**2*beta - gamma)/2  ; equals (c/(2cw))*(gaeff-4cwK): True
+   Einstein-only (al=be=0): EL_f = cE a^3 B f, cE = gamma/2  -> ratio (-c M^2)/cE * ga = -6*H**2*alpha - 24*H**2*beta + gamma
+   conformal: EL_phi = N a^3 (box+4K)(6 c2 box - ga) phi, N = 12  remainder: 0
+   conformal Einstein-only: EL/(a^3 (box+4K) phi) = -12*gamma
+== Euclidean (K<0 chart) sg 1 s (1, 1, 1)  K = -sg H^2 = -H**2
+   [exact] h TT; (box h - 2K h)_xy = a^2 box_scalar(f cos kz), other components 0
+   EL_f = c a^3 B(B - M^2) f  remainder: 0
+   c = alpha/2    c/(cw*sgn-normalised) = 1
+   M^2 = (6*H**2*alpha + 24*H**2*beta - gamma)/alpha   claim 2K - gaeff/(2cw): True
+   massless-factor coefficient -c M^2 = -(6*H**2*alpha + 24*H**2*beta - gamma)/2  ; equals (c/(2cw))*(gaeff-4cwK): True
+   Einstein-only (al=be=0): EL_f = cE a^3 B f, cE = gamma/2  -> ratio (-c M^2)/cE * ga = -6*H**2*alpha - 24*H**2*beta + gamma
+   conformal: EL_phi = N a^3 (box+4K)(6 c2 box - ga) phi, N = 12  remainder: 0
+   conformal Einstein-only: EL/(a^3 (box+4K) phi) = -12*gamma
+== mostly-minus, t timelike (K<0 in the sense Ric = 3K g) sg 1 s (-1, -1, -1)  K = -sg H^2 = -H**2
+   [exact] h TT; (box h - 2K h)_xy = a^2 box_scalar(f cos kz), other components 0
+   EL_f = c a^3 B(B - M^2) f  remainder: 0
+   c = alpha/2    c/(cw*sgn-normalised) = 1
+   M^2 = (6*H**2*alpha + 24*H**2*beta - gamma)/alpha   claim 2K - gaeff/(2cw): True
+   massless-factor coefficient -c M^2 = -(6*H**2*alpha + 24*H**2*beta - gamma)/2  ; equals (c/(2cw))*(gaeff-4cwK): True
+   Einstein-only (al=be=0): EL_f = cE a^3 B f, cE = gamma/2  -> ratio (-c M^2)/cE * ga = -6*H**2*alpha - 24*H**2*beta + gamma
+   conformal: EL_phi = N a^3 (box+4K)(6 c2 box - ga) phi, N = 12  remainder: 0
+   conformal Einstein-only: EL/(a^3 (box+4K) phi) = -12*gamma
+== mostly-minus, spacelike slicing (K>0 in the sense Ric = 3K g) sg -1 s (1, -1, -1)  K = -sg H^2 = H**2
+   [exact] h TT; (box h - 2K h)_xy = a^2 box_scalar(f cos kz), other components 0
+   EL_f = c a^3 B(B - M^2) f  remainder: 0
+   c = -alpha/2    c/(cw*sgn-normalised) = -1
+   M^2 = -(6*H**2*alpha + 24*H**2*beta + gamma)/alpha   claim 2K - gaeff/(2cw): True
+   massless-factor coefficient -c M^2 = -(6*H**2*alpha + 24*H**2*beta + gamma)/2  ; equals (c/(2cw))*(gaeff-4cwK): True
+   Einstein-only (al=be=0): EL_f = cE a^3 B f, cE = -gamma/2  -> ratio (-c M^2)/cE * ga = 6*H**2*alpha + 24*H**2*beta + gamma
+   conformal: EL_phi = N a^3 (box+4K)(6 c2 box - ga) phi, N = 12  remainder: 0
+   conformal Einstein-only: EL/(a^3 (box+4K) phi) = -12*gamma

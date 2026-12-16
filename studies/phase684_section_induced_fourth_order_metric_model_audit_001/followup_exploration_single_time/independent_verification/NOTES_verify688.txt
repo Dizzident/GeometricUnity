@@ -1,0 +1,94 @@
+NOTES_verify688 - independent re-derivation of the x688 claims K1-K7 (2026-12-15).  Properties of OUR model only.
+Own derivation completed BEFORE opening the x688 directory (expectations_before_computing.txt written first).
+Labels: [exact] sympy, [float], [hand], [standard], [inferred].
+
+SCRIPTS (python3, taskset -c 12-15; each prints its results; all < 1 min)
+ core.py               solvable-group frame, Koszul connection, Ricci, abstract Clifford algebra (exact, symbolic in l=sqrt(L), H)
+ k2_ricci.py           Ricci / Einstein eigenvalues, n = 2,3,4                                         [exact]
+ k3_minimal.py         scalar, one-form (rough AND Hodge), Dirac on the minimal principal series, n = 2,3,4; Lichnerowicz
+                       identity; Hermiticity of the slice generator                                    [exact]
+ branches_spinor.py, branches_spinor_gap.py   other tempered series for the spinor (n=4)               [float 1e-15, gap 0.25]
+ branches_oneform.py   other tempered series for one-forms (n = 2,3,4)                                 [float]
+ k1_k6.py, k6_detail.py, k6_forward.py   totally geodesic statements [exact]; geodesics [float]
+
+CONVENTIONS
+ Y = R^n x| B, B = lower triangular positive diagonal, (v,b) -> (x = v, g = b^{-T} b^{-1}); n = 4 unless stated.
+ Orthonormal left-invariant frame: X_i (base), E_T = d/dt = -H Id, V_r = diag(v_r)/(2 sqrt L) (v_r orthonormal traceless),
+ N_ij = e_ij/(sqrt(2L)), i > j.  eta = (+,...,+; - on E_T).  g = e^{2Ht} u, det u = 1; H = 1/(2 sqrt N), N = 4L(4lam-1),
+ H^2 L = s2/16, s2 = 1/(4lam-1).
+ Waves: characters of B, E_a f = kappa_a f, kappa_a = i k_a - (1/2) div E_a  (k real <=> tempered, minimal principal series),
+ div E_T = 4H, div V = 2 rho.v/sqrt L.  k_T = -omega.  |k|^2 = |nu|^2/L where the wave is exp((rho + i nu).h),
+ h_i = log eigenvalues of u (sum h = 0), nu in R^3 = {sum nu_i = 0} with the Euclidean norm sum nu_i^2;
+ in these coordinates the roots are (e_i - e_j)/2, rho = (3,1,-1,-3)/4, |rho|^2 = 5/4  (= 5 in the trace-form normalisation /4).
+ Every operator below has symbol (omega^2 - |nu|^2/L) 1 + constant matrix on these waves [exact]: connection matrices
+ along E_T and V_r vanish, so "m^2" is minus the eigenvalue of a constant matrix.
+
+RESULTS
+K1 CONFIRMED.  c = 1/sqrt N [hand]; signature (13,1) iff lam > 1/4 [hand]; homogeneous by construction [hand];
+   Gamma^X_{fibre,fibre} = 0, nabla E_T = 0 along the fibre, nabla_{X_i} E_T = H X_i [exact]; the diagonal subgroup has
+   vanishing connection coefficients in all directions => flat, totally geodesic, Lorentzian, 4-dimensional [exact].
+K2 CONFIRMED [exact].  Ric^a_a = 4H^2 on the 4 base legs + scale-time (5 legs), -5/(4L) on the 9 traceless legs;
+   R = 20H^2 - 45/(4L).  Einstein (mixed) eigenvalues at lam = 1/2: 21/(4L) x5, 15/(4L) x9.  (Lower-index G_tt = -21/(4L).)
+K3 minimal principal series: CONFIRMED [exact], and the one-form numbers are now exact rather than fitted:
+     scalar            m^2 L = 5/4 - s2/4
+     Dirac (128)       m^2 L = 5/16, all components, every lam.  Reason [exact]: symbol = i gamma.k + T, T = cubic Clifford
+                       element built from X and N legs only (no H), T^2 = -5/(16L) scalar; T anticommutes with diagonal legs.
+     one-form HODGE    ten fibre legs 5/4 - s2/4 ;  four base legs 35/16 - s2/16
+     one-form ROUGH    base 35/16 - 5 s2/16 ; scale-time leg 5/4 - s2/2 ; nine shape legs 5/2 - s2/4   (operator-dependent!)
+   All are EDGES OF CONTINUA (gaps), not normalisable modes.  Dispersion exact for all tempered nu [exact].
+K3 CORRECTED on "one constant per polarisation type" / on reading the constants as the bottom:
+   SL(4,R) has further tempered series, induced from discrete series of the SL(2) factors of the (2,1,1) and (2,2)
+   parabolics.  Explicit solutions: (unitary character of the remaining Cartan directions) x y^{ds} e^{i q (x + i y)} x const
+   polarisation, (x,y) the upper-half-plane coordinates of the SL(2) factor (x = n_21, y = a_2/a_1), ds > 0 <=> square
+   integrable in that plane (weight k = 1 + 2 ds).  The equation becomes algebraic.  Found, with nu_P the remaining
+   real momentum (2-dim for one plane, 1-dim for two planes):
+     spinor, one plane:   ds = 1/4 (k=3/2): m^2 L = 9/32 (12 polarisations);  ds = 3/4 (k=5/2): m^2 L = 1/32 (4)
+     spinor, two planes:  (1/4,1/4): m^2 L = 1/4 ;  (1/4,3/4) and (3/4,1/4): m^2 L = 0  -> omega^2 = nu_P^2/L, NO GAP
+     one-form (Hodge), nine shape legs, one plane ds = 1/2 (k=2): m^2 L = 9/8 - s2/4  (7/8 at lam = 1/2); coexact, not gradient
+     one-form base legs: no further branch (only weights 0, +-1).  scalar: none [standard].
+   Rule [hand + float]: m^2 L = (minimal-series constant) - sum over planes of (k-1)^2/8.  Predicted in the expectations file
+   before computing; the scan (step 1/200 one plane, 1/40 two planes) finds exactly these and nothing else.
+   So the plain spinor at zero base momentum is GAPLESS; its branch constants are {5/16, 9/32, 1/4, 1/32, 0}.
+K4 CONFIRMED as arithmetic on the minimal series only (5/4 : 35/16 : 5/16 = 4 : 7 : 1; 16 : 34 : 5 at lam 1/2).
+   With the other series the set of constants is larger and the lowest spinor constant is 0, so 4:7:1 is not a ratio of edges.
+K5 CONFIRMED [exact] for the spinor: with kappa = i k - div/2 the slice generator is Hermitian in the Clifford algebra
+   (this includes the 2H damping = growth of the base volume), i.e. psi^dagger psi dvol_t is conserved.  Scalar [standard],
+   with caveat: for lam < 3/10 the modes with |nu|^2 < s2/4 - 5/4 have imaginary omega (overdamped in phi, growing in the
+   unitary normalisation); no positive-frequency split there.  Same for one-form base legs (lam < 9/35), fibre (lam < 11/36).
+K6 CONFIRMED [float], with a sharper statement.  Generic backward geodesics (time-like and null; lam = 0.27 ... 3) reach
+   t -> -infinity at finite affine parameter; they approach a self-similar null direction v with Gamma(v,v) = mu v,
+   mu = (2/5) H at lam >= 0.4 (0.533 H at lam 0.3).  Forward: complete in all samples.  Exception [hand + float]: the family
+   with diagonal g and one base direction is R^{1,2} x (hyperbolic plane) for lam > 1/3 and is past-complete; incomplete for
+   lam < 1/3.  Zero base momentum: complete [hand].  Not proved in general.
+K7 CONFIRMED / sharpened [hand].  For base momentum p = |p| e_1 the term is |p|^2 e^{-2Ht} (u^{-1})_{11} = |p|^2 a_1^2, a CHARACTER
+   of B: on N-invariant waves the equation on the flat is constant-coefficient plus one exponential wall.  The wall normal has
+   norm^2 = 3/(4L) - 1/N: spacelike iff lam > 1/3 (static exponential wall in a boosted frame, total reflection, modified
+   Bessel functions; wall speed sqrt(4L/(3N)) of the limiting speed), timelike iff lam < 1/3 (wall in time only).  At fixed u
+   the wall term dies as t -> +infinity: the zero-base-momentum shell is the LATE-time behaviour; at early times every mode is
+   wall-dominated.  No shell in base momentum.  [not computed numerically]
+
+RIGIDITY
+ against: (1) the other tempered series above (spinor gapless; one-form edge 9/8 not 5/4);  (2) operator choice: rough vs Hodge
+   differ by Ricci terms (table);  (3) scalar and one-form constants depend on lam; lam < 3/10 changes their sign;
+   (4) boosts of the flat are not isometries: the Lorentz-form dispersion holds for waves invariant under ONE horospherical
+   group; the fixed shift vector (2H; rho/sqrt L) picks a frame, and m^2 = |rho|^2/L - 4H^2 is its Minkowski norm;
+   (5) pure representation data, same pattern for every n [exact n=2,3,4]:
+        scalar + (n/2)^2 H^2 = |rho|^2/L,  |rho|^2 = n(n^2-1)/48   (1/8, 1/2, 5/4)
+        spinor = |rho|^2/(4L)                                      (1/32, 1/8, 5/16)
+        base one-form (Hodge) + ((n-2)/2)^2 H^2 = [|rho|^2 + (n^2-1)/(4n)]/L   (1/2, 7/6, 35/16)
+      ratio 4n : 4n + 48/n : n  ->  n=2: 4:16:1, n=3: 12:28:3, n=4: 4:7:1.
+ for: on the minimal series the constants are exact, nu-independent and polarisation-independent within each K-type;
+   spinor constants are lam-free; complementary series are not tempered and do not enter the L2 spectrum [standard].
+
+DISCREPANCIES WITH x688 (after comparing NOTES_x688.txt)
+ none numerical: K1, K2, minimal-series K3, K4, K6 (incl. the complete special family), overdamping threshold 3/10 all agree
+ (they use upper triangular B and sigma = 2Ht; same content).  Their one-form constant (three-point float fit) is exact.
+ Their caveat (a) "other tempered series could lie lower [unknown]" is RESOLVED: they do, for the spinor down to 0 and for the
+ one-form fibre legs to 9/8 - s2/4.  Their table row "spinor m^2 = 5/16, depends on nothing" must be read as one branch of five.
+
+NOT CHECKED
+ the recorded 1920-component system and its forms (x688 items S4, S5); K-types beyond the constant-polarisation (lowest K-type)
+ ansatz in the SL(2) factors; a proof that the list of series is complete (it matches the weight count: spinor SO(2)-weights
+ up to 5/2, shape legs up to 2, and SL(3) has no discrete series) [standard, not computed]; exactness (the branch constants
+ are float 1e-15 on values predicted beforehand); geodesic statements beyond samples; the wall problem numerically;
+ isometry group; one-form positivity; curved base.

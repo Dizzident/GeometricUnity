@@ -1,0 +1,160 @@
+NOTES_x687 - fixed-Y moving-section model: area-type functionals of a section, critical sections, spectra (2026-12-15)
+OUR construction (docs/OWN_COMPLETION_LINE.md).  Properties of our model only; no comparison with any measurement.
+
+SETTINGS  python3 (sympy exact; one 40-digit float script), taskset -c 8-11, single thread each, < 1 GB.  Repo untouched.
+ core.py / corejet.py    Euler-Lagrange tensor of the induced volume (symbolic / assembled from a 2-jet at a point)
+ s0_check_EL.py, s0b_check_jet.py -> s0.log   core vs sympy's Euler operator on a reduced Lagrangian; corejet vs core (diagonal
+                             test only; the non-diagonal path is validated by s1c against s1d/s1e and by s3's residual)
+ s1_critical.py -> s1.log    constant, power-law and exponential families (isotropic)             [exact]
+ s1b_aniso.py   -> s1b.log   anisotropic power-law family                                         [exact]
+ s1d_cone_reduced.py, s1e_cone_solve.py -> s1e.log   cone family via a hand radial reduction      [exact algebra, hand reduction]
+ s1c_cone.py    -> s1c.log   cone family with the FULL Euler-Lagrange tensor (Groebner basis)      [exact]; third case (eta=-+++,
+                             sigma>0) did not finish inside the time limit and is not reported
+ s2_round.py    -> s2.log    constant-curvature gamma_0: critical horizontal sections, Hessian, squares, general lam [exact]
+ s2b_offslice_check.py -> s2b.log   spot-check of the phase678 off-slice Ricci data used by s2 (6 exact points) [exact, sampled]
+ s3_cone_fluct.py C1|C3 -> s3_C1.log, s3_C3.log   linearised operator about the cones, two symmetry sectors [float 40 digits]
+ s4_expansion.py -> s4.log   second-order expansion identity; signature bookkeeping                [exact]
+ expectations_before_computing.txt  written before any script (hand reasoning; not blind to x686/verify686/phase678).
+
+CONVENTIONS
+ Y fixed, built ONCE from gamma_0 (phase652 rule: gamma_0's connection on the whole fibre).  Section s: x -> g(x).
+ s^*G_ab = g_ab + L Gfib_g(D_a g, D_b g),  Gfib_g(h,k) = tr(g^-1 h g^-1 k) - lam tr(g^-1 h) tr(g^-1 k),  D = nabla^{gamma_0}
+ (flat gamma_0: D = d in affine coordinates).  "Plus frame" with signed L as in x686; the repo convention (base +---, L > 0,
+ total (7,7)) = plus frame, base -+++, L < 0.  Squares: (box_gbar - m^2) field = 0, box = gbar^ab nabla nabla, plus frame
+ (m^2 L is a pure number; a negative m^2 L means a positive square in the repo convention).  eps = gbar^-1 h.
+ Area-type functional: F = int d^4x sqrt|det s^*G| D(s(x)), D a function on Y (1; R_Y; |G_Y|^2).
+
+SURPRISES RELATIVE TO THE EXPECTATIONS FILE (first)
+ S1. Critical sections of the pure area DO exist in flat Y and are rigid, but none is horizontal: the power-law section
+     g = -4L dt^2/t^2 + c t^(2/3) dx^2 (the same for EVERY lam) and four cone sections with sqrt(34) numbers.  Expected only vaguely.
+ S2. My guess "critical timelike sections with induced constant curvature ~ 1/(16L)" was wrong: conformal sections are not
+     critical and the critical ones found are a static cylinder (cone) or have the wrong signature (power law).
+ S3. The one signature with a definite normal bundle, total (13,1), does carry critical sections with Lorentzian induced
+     metric (cones C1, C3) - all ten kinetic terms one sign - but each has negative-square modes: one forced by symmetry
+     (exponent exactly 1) and one more in the fully symmetric sector.  (Expected 30% healthy; it is not.)
+ S4. On the constant-curvature Y the critical horizontal section of the |G_Y|^2 functional sits at Kbar L = 235/264, the SAME
+     number as x686 (expected), but the fluctuation theory is second order with squares mT^2 L = -6574/4477, mS^2 L = -99/37:
+     in the repo convention ALL squares are positive; the failure is purely the kinetic signs (4 of 10 components opposite).
+
+RESULTS
+0. STRUCTURE [hand + exact checks]
+   - Flat Y is homogeneous under the affine group of the base (20-dim, global).  R_Y = -10/L and |G_Y|^2 = 2115/(8L^2)
+     (lam = 1/2) are constants on Y [records phase665/678 with K = 0; s2b at K-independent points].  Hence for flat gamma_0
+     F2 = constant x F1: there is only ONE functional (pure area).  F2 is new only for curved gamma_0.
+   - Expansion about a constant section eta, flat Y [exact identity at random rational data, three signatures, s4]:
+       sqrt|det s^*G|/sqrt|eta| = 1 + (1/2) tr e + (1/8)(tr e)^2 - (1/4) tr e^2
+                                  + (L/2) eta^ab [tr(d_a e d_b e) - lam d_a(tr e) d_b(tr e)] + O(3),   e = eta^-1 h.
+     Second order in derivatives (not fourth).  The linear term (1/2) tr e does not vanish: NO constant section is critical.
+   - Mean curvature of any horizontal section [exact]: H = -g/(2L(1-4lam)) (vertical, trace direction),
+     |H|^2 = -1/(L(4lam-1)) = -1/L at lam = 1/2 in the plus frame (= +1/L in the repo convention: the scout's 1/L).
+     Never zero: horizontal sections are never minimal, for flat or curved gamma_0 (E/Lag = g^-1/2 exactly).
+   - Symmetry: Diff(X) is NOT a symmetry.  The reparametrisation freedom of the submanifold is used up by writing it as a
+     section.  What remains is global: Aff(4) for flat gamma_0, the 10-dim isometry group for constant curvature.  No gauge
+     symmetry, no constraints: all TEN components of h propagate.
+   - Kinetic form [hand, standard second variation; signature count exact, s4]: for every area-type functional the
+     two-derivative part of the second variation is D x (normal-bundle metric) x (induced inverse metric).  Normal signature =
+     total - induced.  At lam = 1/2:  total (7,7) [repo], (9,5), (5,9) with a Lorentzian induced metric give normal (6,4),
+     (4,6), (8,2), (2,8): ALWAYS mixed.  Only total (13,1) (base ++++, L > 0) with a Lorentzian INDUCED metric (time taken
+     from the fibre trace direction) gives a definite normal bundle (10,0).
+1. F1, PURE AREA, FLAT Y (= F2 for flat data)
+   Critical sections found (families searched: isotropic and anisotropic power-law, exponential, cones; all with a 7-dim
+   stabiliser; a constant section would have 10 but is not critical):
+   P  [exact, every lam]  g = -4L dt^2/t^2 + sum c_i t^(2/3) dx_i^2 ;  induced = +(4L/3) dt^2/t^2 + same spatial part.
+      As metrics (T = log t): flat-sliced constant curvature, rate^2 1/(36|L|) for g and 1/(12|L|) for the induced metric
+      (ratio 3, lam-independent) [hand from the exact solution].  The t-direction changes sign between g and the induced
+      metric, so: base -+++, L>0 (9,5): induced ++++ (no propagation, normal (5,5)); base ++++, L<0 (5,9): induced
+      Lorentzian, normal (2,8); repo convention (7,7) with mixed c_i signs: induced (2,2).  Never healthy.
+      Exponential family: no non-degenerate solution.  Anisotropic exponents: only the isotropic solution.
+   Cones [exact polynomial system from the full Euler-Lagrange tensor, lam = 1/2, L > 0; float roots only for display]
+      g = (a eta + b x x/sigma)/sigma, nu = a + b:  nu^6 (nu-16)(25 nu^2 - 448 nu + 1920) = 0, 4752 a = 125 nu^3 - 1140 nu^2 - 432 nu
+      (nu = 16: degenerate induced metric).  nu/L = (224 +- 8 sqrt 34)/25.  induced: gamma_rr r^2 = nu - 16 L.
+      C1  eta = ++++, nu = 10.8259 L, a = 4.2750 L:  g ++++, induced -5.1741 L dT^2 + 6.1295 L dOmega_3^2  (static cylinder,
+          T = log r), total (13,1), normal (10,0).
+      C2  eta = ++++, nu = 7.0941 L, a = -3.3268 L:  g +--- (REPO convention (7,7)), induced ---- (definite: no propagation).
+      C3  eta = -+++ inside the null cone, nu = 7.0941 L: g ++++, induced -8.9059 L dT^2 + 12.5295 L dH_3^2, total (13,1).
+      C4  eta = -+++ inside the null cone, nu = 10.8259 L: g +---, induced ----.
+      Exact [sympy]: C1 a/L = (64 + 88 sqrt34)/135, sphere radius^2 = gamma_T r^2 = (8 sqrt34 - 16)L/5, radius^2/|gamma_rr r^2| =
+      (2 sqrt34 - 1)/9;  C3 |a|/L = (88 sqrt34 - 64)/135, gamma_T r^2 = (8 sqrt34 + 16)L/5, ratio (2 sqrt34 + 1)/9.
+      General lam [hand reduction, s1d/s1e]: 25 nu^2 - ... has discriminant ~ (120 lam - 26): cones exist only for lam >= 13/60;
+      numbers depend on lam (e.g. lam = 1/3: nu/L = (64 +- 8 sqrt 14)/25).
+   Fluctuations about C1 and C3 [float, 40 digits, s3]: modes h = r^(kappa-2) x structure; the reduced operator is a
+      T-independent quadratic pencil, det even in kappa (checked: odd coefficients ~1e-20); squared frequency in proper
+      time omega^2 = -kappa^2/|gamma_rr r^2|.
+        C1 symmetric sector (2 components): kappa = +-1.331838787 (REAL: negative square), +-4.475158423 i
+        C1 vector sector (3 components):    kappa = +-1 (REAL, exact by symmetry: translations of the apex are Jacobi fields
+                                            with kappa = -1, and roots pair as +-kappa), +-3.026547831 i, +-5.391373344 i
+        C3 symmetric: +-1.268053959 (REAL), +-3.491456436 i ;  C3 vector: +-1 (REAL), +-1.826625484 i, +-2.646777271 i
+      So the (13,1) cones have one-signed kinetic terms but negative squares: omega^2 L = -kappa^2 x 25/(176 -+ 8 sqrt 34).
+      The kappa = +-1 pair exists for ANY dilation-invariant critical section of a functional with translation symmetry [hand].
+2. F2 ON THE CONSTANT-CURVATURE Y (gamma_0 of curvature K0; K0 is not a parameter of Y - phase678), sections g = s gamma_0
+   Input: phase678's off-slice mixed Ricci eigenvalues (horizontal W/(4L) + 3K0 x_i - L K0^2 sum_j (x_i-x_j)^2, fibre (ij)
+   -5/(4L) + L K0^2 (x_i-x_j)^2, ...).  Spot-checked here by an own 14-dim exact computation of R_Y and |G_Y|^2 at six
+   off-slice points (bases ++++, -+++, +---; L = 1, -3/2, 5/7, -2, 3/4; lam = 1/2, 1/3): 6/6 [exact, sampled].
+   Density relative to sqrt|gamma_0|: V = sqrt(det(1+eps)) s^2 D.  First-order term vanishes at s* (checked) and, by the 10-dim
+   symmetry, in every direction [hand: an invariant symmetric tensor is a multiple of gamma_0].
+   Second order: Vbar (L/2) gbar^ab [tr(D_a eps D_b eps) - lam D_a tr eps D_b tr eps] + (1/2)[cT tr(epshat^2) + cS (tr eps)^2]
+   => (box - mT^2) epshat = 0 (nine components), (box - mS^2) tr eps = 0;  mT^2 = cT/(Vbar L), mS^2 = cS/(Vbar L (1/4 - lam)).
+   Kinetic prefactors: traceless ~ Vbar L, trace ~ Vbar L (1/4 - lam): OPPOSITE for lam > 1/4.
+   [exact, lam = 1/2]
+     D = 1 (area):   V = s^2, no critical s.
+     D = R_Y:        Kbar L = 5/3,  mT^2 L = -31/18,  mS^2 L = +1/2  (opposite signs: one negative square in every frame);
+                     mS^2/mT^2 = -9/31.
+     D = |G_Y|^2:    Kbar L = 235/264,  mT^2 L = -6574/4477,  mS^2 L = -99/37;  mS^2/mT^2 = 11979/6574,
+                     mT^2/Kbar = -157776/95645,  mS^2/Kbar = -26136/8695.   (4477 = 11^2 x 37.)
+     Components of the traceless field on the curved section [hand: box commutes to box+5K on the vector part and box+8K on
+     the longitudinal scalar part; TT reference operator box - 2K]:  TT: (mT^2 - 2Kbar) L = -174533/53724;
+     vector and longitudinal scalar: (mT^2 - 8Kbar) L = -115367/13431.   (R_Y variant: -91/18 and -271/18.)
+   [exact, general lam]  |G_Y|^2:  Kbar L as in x686;  mS^2 L = -9(25 lam-7)^2/((4 lam-1)(1675 lam^2-850 lam+108));
+     mT^2 L = -(2653750 lam^4 - 2867275 lam^3 + 1161425 lam^2 - 209027 lam + 14103)/(9(4 lam-1)(25 lam-7)(1675 lam^2-850 lam+108)).
+     R_Y:  mT^2 L = -(144 lam - 41)/(18(4 lam - 1)),  mS^2 L = 1/(2(4 lam - 1)).
+   Signs.  Lorentzian base (covariant split of the ten components): TT (5) sign s, vector (3) sign -s [the h_0i components of
+   the fibre form], longitudinal scalar (1) s, trace (1) -s at lam = 1/2.  Four of ten opposite = normal bundle (6,4).
+     repo convention (plus frame L < 0): |G_Y|^2: every square POSITIVE (6574/(4477|L|), 99/(37|L|), shifted ones too), Kbar L < 0;
+       fails on kinetic signs only.   plus frame L > 0, base -+++ (9,5): every square negative AND mixed kinetic signs.
+     Euclidean base, L > 0 (13,1): the horizontal critical section has a Euclidean induced metric; the quadratic form has
+       nine + and one - direction (trace) and negative m^2 L: not a propagating theory at all.
+3. F3, COMBINATIONS
+   - area + mu x density (principle: "volume plus curvature of Y"): V = s^2 (1 + mu D); Kbar L and both squares then depend
+     continuously on the unforced mu [hand].  Not rigid.
+   - harmonic-map energy of s: int sqrt|gamma_0| gamma_0^ab s^*G_ab needs a metric on the domain (Y fixes only gamma_0's
+     connection); its potential tr(gamma_0^-1 g) is linear in g: no constant or horizontal critical section [hand].
+   - restrictions.  Unimodular (det g = det gamma_0): removes the trace component only; the vector part keeps the opposite
+     sign; the condition that fixed s* is lost, so Kbar/K0 becomes free: a decree, and it does not help.
+     Conformal class (g = e^(2 phi) gamma_0 only): one scalar, one sign trivially, (box - mS^2) phi = 0 with mS^2 L = -99/37,
+     Kbar L = 235/264, ratio mS^2/Kbar = -26136/8695 (positive square in the repo convention).  This is a DECREE (nothing in
+     the functional confines the section to the conformal slice: the nine other components are not heavy, they have the
+     comparable square mT^2), and the number depends on lam and on the off-section rule.
+     Transversality of the traceless part (to remove the vector part): a decree; there is no symmetry behind it.
+4. RIGIDITY TABLE
+   quantity                          value (lam=1/2)          depends on
+   |H|^2 L (horizontal section)      -1                        lam (-1/(4lam-1)); not on gamma_0
+   P: rate^2 ratio induced/g         3                         nothing (lam-independent); choice of family P
+   cones: nu/L                       (224 +- 8 sqrt34)/25      lam; choice of cone; signature
+   C1: kappa (sym, vector)           1.3318.., 1 (exact)       lam [not scanned]; kappa = 1 forced
+   round Y, |G_Y|^2: Kbar L          235/264                   lam; density choice; off-section rule (phase652); NOT K0
+   round Y, |G_Y|^2: mT^2 L, mS^2 L  -6574/4477, -99/37        same
+   round Y, R_Y: Kbar L, mT^2 L, mS^2 L   5/3, -31/18, 1/2     same
+   flat vs curved gamma_0: flat has no horizontal critical section at all; curved has one (unforced choice of gamma_0 TYPE).
+5. VERDICT against the go criterion: NO-GO.
+   - repo convention (7,7), and (9,5), (5,9): every area-type functional has mixed kinetic signs about every section with a
+     Lorentzian induced metric (signature count, independent of the density, of lam > 1/4, of the critical section).  For the
+     |G_Y|^2 functional on the constant-curvature Y the squares are all positive and the anchor-free ratios are rigid given
+     lam, so the ONLY failing requirement there is the kinetic sign (vector part and trace).
+   - (13,1): one-signed kinetic terms are possible (C1, C3) but those critical sections have negative squares, one of them
+     forced by symmetry; they are static cylinders, not maximally symmetric, and their choice is unforced.
+   - No canonical restriction removes the opposite-sign components without a decree.  The root cause is the absence of any
+     gauge symmetry: a fixed Y breaks Diff(X) to a finite-dimensional group, so the vector part of h cannot be removed.
+
+NOT DONE
+ - higher harmonics about the cones (only the symmetric and the vector sector); kappa values are floats, not closed forms.
+ - cones for eta = -+++ outside the null cone and eta = ++--; non-diagonal / helical homogeneous families; a classification of
+   simply transitive affine subgroups; cohomogeneity-one (ODE) critical sections, of which there are many.
+ - tilted (non-horizontal) critical sections over the constant-curvature Y, in particular timelike ones in (13,1).
+ - densities that use the tangent/normal split of the section (e.g. the Einstein tensor of Y contracted with the tangent
+   plane): they would add two-derivative terms beyond the area factor.  Not examined.
+ - the off-slice Ricci formula is taken from phase678 (spot-checked at six points, not re-derived symbolically).
+ - the curvature shifts for the vector / longitudinal parts are hand (Lichnerowicz commutation), not computed.
+ - Lorentzian constant-curvature gamma_0: the s2 algebra is signature-blind given the eigenvalue formula (checked at two
+   Lorentzian off-slice points); the mode split was not computed on an explicit Lorentzian background.
+ - general-lam scan of the cone spectra; lam <= 1/4 (fibre form definite on a Euclidean base: then (14,0)/(4,10) totals).
+ - the relation to the repo's first-order action beyond leading order (same assumption A-686-1 as x686, now with Y fixed).

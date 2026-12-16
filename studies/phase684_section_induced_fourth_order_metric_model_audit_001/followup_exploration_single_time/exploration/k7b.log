@@ -1,0 +1,9 @@
+(i) e_1 + past time, in the 3-dim slice: stopped at s=200.000000 status=0 |v|_end=2.859e+00  norm drift rel. to |v|^2: 3.0e-14
+(i') e_1 + future time: stopped at s=200.000000 status=0 |v|_end=9.087e-01  norm drift rel. to |v|^2: 6.4e-15
+(ii) perturbed by 1e-3: stopped at s=20.507723 status=1 |v|_end=1.000e+10  norm drift rel. to |v|^2: 4.9e-16
+     |v| * (s_end - s) at s_end - s = 1e-1..1e-4: ['16.3625', '13.7901', '14.2337', '14.1470']
+     velocity weights near the end: base 0.193 roots 0.194 cartan 0.114 time 0.500
+(iii) no base velocity (fibre R x S, complete by product structure): stopped at s=200.000000 status=0 |v|_end=1.326e+00  norm drift rel. to |v|^2: 2.4e-13
+(iv) two base components, past: stopped at s=129.118966 status=1 |v|_end=1.000e+10  norm drift rel. to |v|^2: 8.2e-17
+     |v| * (s_end - s) at s_end - s = 1e-1..1e-4: ['967217910.9480', '99667244.3658', '9996667.0900', '999966.6301']
+     velocity weights near the end: base 0.000 roots 0.000 cartan 0.500 time 0.500

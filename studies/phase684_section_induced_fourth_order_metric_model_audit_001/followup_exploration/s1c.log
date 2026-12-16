@@ -1,0 +1,22 @@
+== eta=++++  sigma = 31081/44100  distinct factors of the EL numerators (b = nu - a):
+     a**3*nu**2 - 4*a**3*nu + 96*a**3 - a**2*nu**3 + 10*a**2*nu**2 + 32*a**2*nu + 8*a*nu**3 - 96*a*nu**2 + 2*nu**4 - 32*nu**3
+   Groebner basis (lex a > nu), factored:
+       7981535232*a**3 - 1773674496*a**2*nu + 13856832*a*nu**4 + 332563968*a*nu**3 - 7981535232*a*nu**2 - 399725*nu**8 + 13082372*nu**7 - 139425936*nu**6 + 588285504*nu**5 - 1219401216*nu**4 + 1773674496*nu**3
+       nu*(nu - 16)*(11664*a**2 - 25*nu**6 + 498*nu**5 - 2916*nu**4 + 5832*nu**3 - 11664*nu**2)
+       nu**4*(nu - 16)*(4752*a - 125*nu**3 + 1140*nu**2 + 432*nu)
+       nu**6*(nu - 16)*(25*nu**2 - 448*nu + 1920)
+   CRITICAL [float roots of exact polynomials]: a/L = -3.32684272  nu/L = 7.09409539 (224/25 - 8*sqrt(34)/25)  signature g: +---   induced: ----
+   CRITICAL [float roots of exact polynomials]: a/L = -3.32684272  nu/L = 7.09409539 (224/25 - 8*sqrt(34)/25)  signature g: +---   induced: ----
+   CRITICAL [float roots of exact polynomials]: a/L = 4.27499086  nu/L = 10.82590461 (8*sqrt(34)/25 + 224/25)  signature g: ++++   induced: +++-
+   CRITICAL [float roots of exact polynomials]: a/L = 4.27499086  nu/L = 10.82590461 (8*sqrt(34)/25 + 224/25)  signature g: ++++   induced: +++-
+== eta=-+++ sigma<0  sigma = -2029/1225  distinct factors of the EL numerators (b = nu - a):
+     a**3*nu**2 - 4*a**3*nu + 96*a**3 - a**2*nu**3 + 10*a**2*nu**2 + 32*a**2*nu + 8*a*nu**3 - 96*a*nu**2 + 2*nu**4 - 32*nu**3
+   Groebner basis (lex a > nu), factored:
+       7981535232*a**3 - 1773674496*a**2*nu + 13856832*a*nu**4 + 332563968*a*nu**3 - 7981535232*a*nu**2 - 399725*nu**8 + 13082372*nu**7 - 139425936*nu**6 + 588285504*nu**5 - 1219401216*nu**4 + 1773674496*nu**3
+       nu*(nu - 16)*(11664*a**2 - 25*nu**6 + 498*nu**5 - 2916*nu**4 + 5832*nu**3 - 11664*nu**2)
+       nu**4*(nu - 16)*(4752*a - 125*nu**3 + 1140*nu**2 + 432*nu)
+       nu**6*(nu - 16)*(25*nu**2 - 448*nu + 1920)
+   CRITICAL [float roots of exact polynomials]: a/L = -3.32684272  nu/L = 7.09409539 (224/25 - 8*sqrt(34)/25)  signature g: ++++   induced: +++-
+   CRITICAL [float roots of exact polynomials]: a/L = -3.32684272  nu/L = 7.09409539 (224/25 - 8*sqrt(34)/25)  signature g: ++++   induced: +++-
+   CRITICAL [float roots of exact polynomials]: a/L = 4.27499086  nu/L = 10.82590461 (8*sqrt(34)/25 + 224/25)  signature g: +---   induced: ----
+   CRITICAL [float roots of exact polynomials]: a/L = 4.27499086  nu/L = 10.82590461 (8*sqrt(34)/25 + 224/25)  signature g: +---   induced: ----

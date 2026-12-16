@@ -1,0 +1,149 @@
+NOTES_x688 - the Lorentzian (13,1) reading of the total space: scale as time (2026-12-15)
+OUR construction (docs/OWN_COMPLETION_LINE.md).  Properties of our model only; no comparison with any measurement; nothing
+here is a property of the draft, whose adopted signature is (7,7).  Scoping plus one trial; NOT independently re-derived.
+
+SETTINGS  python3 (numpy/scipy floats; sympy exact where marked), taskset -c 8-11, <= 4 threads, < 3 GB.  Repo untouched.
+ core.py            Y as the solvable group R^4 x| (upper triangular 4x4), left-invariant metric, Koszul connection, Ricci, gammas
+ k1_kinematics.py   -> k1.log   signature, Ricci/Einstein eigenvalues, expansion tensor, totally geodesic statements   [float]
+ k2_dirac.py        -> k2.log   plain 128-spinor: covariance + Lichnerowicz checks, frequencies at tempered nu           [float]
+ k8_exact_dirac.py  -> k8.log   EXACT proof of the spinor shell (Clifford monomials, sympy, s = 1/sqrt(4lam-1) symbolic) [exact]
+ k6_oneform.py      -> k6.log   one-forms (Hodge-de Rham operator = Maxwell branches + scalar branch)                   [float]
+ k7_geodesics.py, k7b_geod_check.py -> k7.log, k7b.log   geodesic completeness, sampled                                  [float]
+ k3_build1920.py    (run once; cross-check own spin connection vs the phase683 verifier's: 5.6e-17; its form search is superseded by k5)
+ k5_forms.py cs epsC -> k5.log  recorded 1920-component system: all invariant Hermitian forms, conservation, signatures [float]
+ k9_definite.py cs  -> k9_cs1.log  no definite member (convex optimisation on the multiplicity blocks); exponents with link [float]
+ The 1920 algebra (symbol, link, representation) is IMPORTED read-only from the phase683 verifier (vlib.Op); geometry is my own
+ (solvable frame, different from the reductive frame of x685).  Cross-check of the two: the 128+128 off-axis exponents at nu = 0
+ without link are +-0.23004 per unit proper time here = +-0.460 per unit tau in x685 (tau = 2 x proper time at L = 1).
+ expectations_before_computing.txt written before any script (hand reasoning; not blind to the records).
+
+CONVENTIONS  base R^4 flat, g positive definite, G = g dx dx + L[tr(g^-1dg g^-1dg) - lam (tr g^-1dg)^2], L > 0.
+ g = e^sigma u, det u = 1.  N = 4L(4lam-1), s = 1/sqrt(4lam-1), proper scale-time t = sqrt(N) sigma.  S = SL(4,R)/SO(4) with
+ metric L tr(u^-1du u^-1du).  Waves: functions of (t, Cartan part) only, e^{mu}; tempered: mu = -rho + i nu on the Cartan legs,
+ mu_t = -rho_t + x; x = i omega is an oscillation in proper time.  nu is measured in the orthonormal frame: k = nu.
+ lam = 1/2: N = 4L, s = 1.  Numbers below at L = 1 unless L is written.
+
+SURPRISES RELATIVE TO THE EXPECTATIONS FILE (first)
+ S1. EXACT relativistic shells exist.  For zero base momentum every field tried obeys omega^2 = |nu|^2 + m^2 on the whole
+     3-parameter tempered family, with ONE constant per polarisation type:
+       plain spinor (128, all components):   m^2 L = 5/16                    for EVERY lam   [exact, k8]
+       scalar (minimal):                     m^2 L = 5/4 - s^2/4            (= 1 at lam 1/2) [hand, exact; k1 check]
+       one-form, ten fibre legs:             m^2 L = 5/4 - s^2/4                             [float 1e-7, three lam]
+       one-form, four base legs:             m^2 L = 35/16 - s^2/16         (= 17/8)         [float 1e-7, fitted on three lam]
+     I had given 50% to a single rigid spinor constant and did not expect it to be lam-free.
+ S2. lam enters ONLY through the expansion rate H = s/(4 sqrt L) of base lengths (H^2 L = s^2/16):
+       m_scalar^2 + 4H^2 = 5/(4L),  m_vector,base^2 + H^2 = 35/(16L),  m_spinor^2 = 5/(16L):  lam-free ratios 4 : 7 : 1.
+     Reason [hand]: a constant-t slice with its induced metric does not depend on lam at all; lam only sets the clock.
+ S3. Geodesic completeness: my expectation (complete at lam 1/2) was WRONG.  Generic timelike and null geodesics reach scale
+     zero in FINITE affine parameter at every lam tried (frame velocity ~ 14/(s_end - s) in the example of k7b); the future
+     direction is complete in all samples.  Only special geodesics (velocity inside R_t x S, or in the 3-dim slices that are
+     R x hyperbolic plane) are past-complete.  [float, sampled; not proved]
+ S4. The recorded 1920-component system has NO definite conserved form in this signature either (details in 2).  Expected.
+ S5. With the link term and epsC = +1 (the choice used by x685) I find NO conserved invariant Hermitian form at all in the
+     block ansatz; with epsC = -1 exactly one, of signature (1664, 256).  Not expected.
+
+RESULTS
+1. KINEMATICS
+ - Signature [hand, k1]: fibre form = L[-4(4lam-1) dsigma^2 + tr(u^-1du)^2].  Total (13,1) iff lam > 1/4 (L > 0, base ++++);
+   (14,0) for lam < 1/4; degenerate at 1/4.  The single time is the overall scale.
+ - Form [hand]: G = -dt^2 + e^{t/sqrt N} u_ab dx^a dx^b + L ds^2(S).  NOT a warped product and not conformal to a product in
+   any way I could find: the R^4 metric depends on the point u of S.  Slices t = const are Riemannian homogeneous spaces
+   (R^4 x| SL(4,R))/SO(4), complete; unit lapse, no shift: t = const are Cauchy surfaces [standard criterion, hand].
+   Expansion tensor of the scale-time field [k1]: H on the four base legs, 0 on the nine shape legs; the field is geodesic.
+   Base leaves: flat, second fundamental form = H along t plus pure shear along the nine shape legs (mean curvature along t only).
+ - Homogeneity [exact by construction]: Y = Aff(4)/O(4), group dimension 20; the 14-dim solvable group acts simply transitively.
+   Whether the full isometry group is larger was NOT checked.  Scale-time translation is an isometry only together with a
+   base dilation; that Killing field has norm^2 = g(x,x) - 4N: timelike only inside g(x,x) < 16L(4lam-1).  No element of
+   aff(4) is timelike everywhere [hand].  So there is no conserved positive energy from symmetry; positivity below is of a
+   charge-type density.
+ - Totally geodesic pieces [k1, float 1e-15; hand]: the fibre over a base point = ultrastatic product R_t x S, signature (9,1).
+   Inside it R_t x (maximal flat of S) = diagonal metrics g = diag(e^{a_i}) = FLAT four-dimensional Lorentzian space with
+   metric L[sum da_i^2 - lam (sum da_i)^2].  Rank 3 plus scale-time.  Unique up to the group.  Symmetries of Y preserving
+   it: its four translations and the permutations S_4.  Boosts are NOT symmetries of Y.
+ - Ricci/Einstein [k1, float 1e-15, five (lam,L)]: Ric = W/(4L) G on the four base legs and on scale-time, -5/(4L) G on the
+   nine shape legs (W = 1/(4lam-1)); R = (5W - 45)/(4L).  lam = 1/2: Einstein eigenvalues 21/4, 21/4, 15/4 over L, as
+   recorded.  In (13,1) this reads: density along scale-time -21/(4L) (NEGATIVE), pressures +21/(4L) (base), +15/(4L) (shape).
+ - Geodesics: see S3.  The nature of the small-scale end (extendible or not) is unknown; curvature invariants are constant.
+2. POSITIVITY ON A SLICE t = const
+ - scalar [standard]: conserved symplectic (charge-type) form; damped-frame squared frequencies 5/4 - s^2/4 + |nu|^2 > 0 iff
+   lam > 3/10 at the edge (at lam < 3/10 the lowest modes are overdamped, not growing).
+ - plain spinor, 128 components [standard; checked]: density psi^dagger psi is positive definite and conserved; the reduced
+   generator is anti-Hermitian to 5e-16; Lichnerowicz identity and spin-connection covariance hold to 1e-15.
+   Point (ii) of the idea is TRUE for the plain spinor.
+ - one-form with gauge invariance (Maxwell type) [standard]: positive on the two-derivative physical polarisations.
+ - displacement-type field [hand, to the extent the records allow]: it is valued in the Lie algebra of the frame group, here
+   so(13,1), whose invariant form has 78 compact and 13 non-compact directions: the 13 boost-valued components carry the
+   opposite sign unless a gauge symmetry removes them.  Better than (7,7) (42 against 49), not cured.  Nothing computed.
+ - recorded system, vector-spinor 14 x 128 plus spinor 128 (operator of Phases 673/674, sphere-version Clifford conventions,
+   Levi-Civita connection, tempered waves) [float; ansatz = forms built from the two Dirac-type conjugations, with and
+   without the chirality element, in the five covariant block patterns]:
+     * time symbol invertible (condition number 12): all 1920 components propagate; no constraint, no gauge symmetry
+       (Y is not Einstein).
+     * without link: a 4-parameter family of conserved Hermitian currents, both Clifford signs.  Slice density = blocks
+       (3x3, 3x3) with multiplicity 64 and (1, 1) with multiplicity 768.  NO member is definite: the maximum of the lowest
+       eigenvalue over the family is 0 to 1e-14 (convex problem, 200 starts), and no 3x3 block can be made positive
+       together with any other block.  Fewest opposite-sign components found: 128 (100000 random members).
+     * with the leading-order link (Einstein eigenvalues of this Y), cs = +1: epsC = +1: no conserved form in the ansatz;
+       epsC = -1: one form, signature (1664, 256) up to overall sign.  cs = -1, epsC = -1: one form, signature (960, 960).
+     * exponents (cs = +1, epsC = -1; x = 0 real part means unitary-type oscillation): eps = 0 and 0.002: 256 of 1920 off the
+       axis at small nu (max Re x = 0.230), none at |nu| ~ 1; eps = 0.01: all on the axis in four samples; eps = 0.05: 256 off
+       at small nu; eps = 0.2: 512 off at every sampled nu.  On-axis modes carry both signs of norm (256 / 1664).
+     So for the recorded fermion system the change of signature removes the multi-time problem but NOT the indefinite pairing:
+     at least 128 (256 with the link) of 1920 components have the opposite sign, and negative-square modes occur in ranges of
+     the constant.  Proved: nothing.  Float + convex optimisation within the stated ansatz.  Unknown: forms outside it.
+3. DOES THE CENTRAL OBSTRUCTION SURVIVE?
+ - Yes as a statement: all non-zero base momenta are still equivalent (dilation).  In this reading it is ordinary redshift:
+   the momentum term is e^{-sigma} u^{-1}(p,p), an exponential wall on R_t x S.  On the flat its gradient is spacelike iff
+   lam > 1/3, i.e. the wall is a uniformly moving mirror and the region where it is negligible grows [hand; inferred that
+   the late-time frequencies for p != 0 are the p = 0 ones - NOT computed].
+ - What replaces mass: the constant in omega^2 = |nu|^2 + m^2 (S1).  The "second exponent" of Phases 675/676, which was a free
+   continuous label there, is here the frequency, fixed by nu; the remaining continuous label nu enters exactly like a
+   three-dimensional momentum.  So the continuum is not fatal in this reading; it is the shell.
+ - Rigidity table (L = 1)
+     quantity                               value                 lam = 1/2    depends on
+     |rho_S|^2 = edge of the scalar S-spectrum  5/4               5/4          nothing (= recorded Phase666 edge)
+     damping rate rho_t (all fields)        s/2                   1/2          lam
+     H^2                                    s^2/16                1/16         lam
+     scalar m^2 (minimal coupling)          5/4 - s^2/4           1            lam; a curvature coupling xi R shifts it (unforced)
+     spinor m^2 (no bare mass)              5/16                  5/16         nothing
+     one-form m^2, fibre legs               5/4 - s^2/4           1            lam
+     one-form m^2, base legs                35/16 - s^2/16        17/8         lam
+     lam-free: m_sc^2 + 4H^2 : m_v^2 + H^2 : m_sp^2 = 4 : 7 : 1;  at lam = 1/2: m_sc^2 : m_v^2 : m_sp^2 = 16 : 34 : 5.
+     m^2/H^2 (spinor) = 5(4lam-1): no separation between the shell constant and the expansion rate unless lam is large.
+ - Caveats on "edge": (a) only the waves of the minimal principal series were used; for the scalar this is the whole
+   spectrum [standard]; for spinors and one-forms other tempered series could lie lower [unknown].  (b) zero base momentum.
+4. FOUR-DIMENSIONAL IDENTIFICATIONS (each is a decree; none is forced)
+ I1. The flat of diagonal metrics over one base point (R_t x maximal flat).  Flat, Lorentzian, four-dimensional because the
+     rank is 3.  The observer calls m of S1 a mass and nu a momentum; the dispersion relations are exactly boost-invariant
+     although boosts are not symmetries.  Decrees: (i) the arena itself - base coordinates become an internal label and the
+     fields are not functions on the flat (a wave restricted to it is e^{(-rho + i nu).a}; invariant fields obey the radial
+     equation with six static inverse-sinh^2 walls a_i = a_j) [standard form, not computed]; (ii) the field content.
+     Rigid given (ii): the table above.
+ I2. Scale-time plus the base (five-dimensional, expanding at rate H), reduced to four by dropping one base direction
+     (zero momentum or a circle).  Mass = same constants; the reduction is a decree and a circle's length grows with
+     scale-time, so nothing is stabilised; m/H is of order one.  Nothing rigid beyond the table.
+ I3. Cone/cylinder critical sections of x687 (static R x S^3 or R x H^3).  Their fluctuation exponents are numbers, but each
+     has negative-square modes (one forced by symmetry), the choice of cone is unforced and depends on lam.  Not viable.
+5. TRIAL (done above): exact spinor shell; scalar and one-form shells; positivity of the recorded system.
+6. VERDICT
+ - Go criterion proposed: a ratio of two rigid spectral numbers, each from a canonically defined operator with a positive
+   definite conserved pairing, independent of lam and of any unforced choice, in an arena that is not a decree.
+ - Status: the numbers exist (4 : 7 : 1, exact for the spinor, float for the one-form) and the pairings are positive for
+   scalar, plain spinor and gauge-invariant one-form.  What fails: the field content is OURS (the recorded fermion system
+   is indefinite here too), the frequency edges depend on lam, the four-dimensional arena is a decree, and the numbers are
+   invariants of the homogeneous slice, i.e. representation theory of SL(4,R) with the affine extension.
+ - Probability that a recorded study meets the criterion in full: about 15% (unchanged from the expectation); that it
+   records the exact shells and the lam-free relations as rigid properties of our model with a positive pairing: about 80%.
+ - Most likely failure: no rule selects the field content or the arena, so the ratio is rigid but answers a question we
+   posed ourselves; second: non-minimal series lower the spinor or one-form edge.
+ - The close-out is NOT changed: it concerns the draft in (7,7), and its central statement (no base-momentum shell) holds
+   here as well.  What is new is outside its scope: in a signature the draft does not adopt, a shell exists in the SHAPE
+   momentum.  The close-out's "not examined" list (the Euclidean formulation) is the nearest entry; this is not that either.
+
+NOT DONE
+ - no independent re-derivation of anything here; the one-form constant 35/16 - s^2/16 is a three-point float fit.
+ - non-zero base momentum (the wall problem); non-minimal tempered series; the true bottom for spinors and one-forms.
+ - forms outside the block ansatz; cs = -1 beyond the signature table; the epsC = +1 case with link (x685's choice).
+ - the displacement-type field; the linearised metric; any interaction; anything quantum.
+ - the radial equation on the flat; the isometry group; extendibility at the small-scale end; an exact proof of S3.
+ - base dimension other than 4 (would show where 5/16 and 35/16 come from); curved base.

@@ -1,0 +1,26 @@
+== F1 area only  lam = 1/2  Vbar(s) = s**2
+   no critical s (density monotone)
+== F2 with R_Y  lam = 1/2  Vbar(s) = -2*s*(-6*K0*L + 5*s)/L
+   s* = 3*K0*L/5  Kbar L = 5/3  first-order term: 0
+   Vbar = 18*K0**2*L/5  cT = -31*K0**2*L/5  cS = -9*K0**2*L/20
+   mT2 L = -31/18   mS2 L = 1/2   mT2/Kbar = -31/30   mS2/Kbar = 3/10  mS2/mT2 = -9/31
+   kinetic prefactor traceless ~ Vbar L: 18*K0**2*L**2/5  ; trace ~ Vbar L (1/4-lam): -9*K0**2*L**2/10
+   [hand] component squares on a constant-curvature section: TT (box-2K-m2): m2 = -91/18 /L ; vector and longitudinal scalar: (mT2 - 8 Kbar) L = -271/18
+== F2 with |G_Y|^2  lam = 1/2  Vbar(s) = 9*(352*K0**2*L**2 - 528*K0*L*s + 235*s**2)/(8*L**2)
+   s* = 264*K0*L/235  Kbar L = 235/264  first-order term: 0
+   Vbar = 14652*K0**2/235  cT = -236664*K0**2/2585  cS = 9801*K0**2/235
+   mT2 L = -6574/4477   mS2 L = -99/37   mT2/Kbar = -157776/95645   mS2/Kbar = -26136/8695  mS2/mT2 = 11979/6574
+   kinetic prefactor traceless ~ Vbar L: 14652*K0**2*L/235  ; trace ~ Vbar L (1/4-lam): -3663*K0**2*L/235
+   [hand] component squares on a constant-curvature section: TT (box-2K-m2): m2 = -174533/53724 /L ; vector and longitudinal scalar: (mT2 - 8 Kbar) L = -115367/13431
+== F1 area only  lam = lam  Vbar(s) = s**2
+   no critical s (density monotone)
+== F2 with R_Y  lam = lam  Vbar(s) = -s*(-96*K0*L*lam + 24*K0*L + 90*lam*s - 25*s)/(2*L*(4*lam - 1))
+   s* = 12*K0*L*(4*lam - 1)/(5*(18*lam - 5))  Kbar L = 5*(18*lam - 5)/(12*(4*lam - 1))  first-order term: 0
+   Vbar = 72*K0**2*L*(4*lam - 1)/(5*(18*lam - 5))  cT = -4*K0**2*L*(144*lam - 41)/(5*(18*lam - 5))  cS = -9*K0**2*L*(4*lam - 1)/(5*(18*lam - 5))
+   mT2 L = -(144*lam - 41)/(18*(4*lam - 1))   mS2 L = 1/(2*(4*lam - 1))   mT2/Kbar = -2*(144*lam - 41)/(15*(18*lam - 5))   mS2/Kbar = 6/(5*(18*lam - 5))  mS2/mT2 = -9/(144*lam - 41)
+   kinetic prefactor traceless ~ Vbar L: 72*K0**2*L**2*(4*lam - 1)/(5*(18*lam - 5))  ; trace ~ Vbar L (1/4-lam): -18*K0**2*L**2*(4*lam - 1)**2/(5*(18*lam - 5))
+== F2 with |G_Y|^2  lam = lam  Vbar(s) = 9*(1408*K0**2*L**2*lam**2 - 704*K0**2*L**2*lam + 88*K0**2*L**2 - 2400*K0*L*lam**2*s + 1272*K0*L*lam*s - 168*K0*L*s + 1175*lam**2*s**2 - 650*lam*s**2 + 90*s**2)/(2*L**2*(4*lam - 1)**2)
+   s* = 12*K0*L*(100*lam**2 - 53*lam + 7)/(5*(235*lam**2 - 130*lam + 18))  Kbar L = 5*(235*lam**2 - 130*lam + 18)/(12*(4*lam - 1)*(25*lam - 7))  first-order term: 0
+   Vbar = 36*K0**2*(1675*lam**2 - 850*lam + 108)/(5*(235*lam**2 - 130*lam + 18))  cT = -4*K0**2*(2653750*lam**4 - 2867275*lam**3 + 1161425*lam**2 - 209027*lam + 14103)/(5*(4*lam - 1)*(25*lam - 7)*(235*lam**2 - 130*lam + 18))  cS = 81*K0**2*(25*lam - 7)**2/(5*(235*lam**2 - 130*lam + 18))
+   mT2 L = -(2653750*lam**4 - 2867275*lam**3 + 1161425*lam**2 - 209027*lam + 14103)/(9*(4*lam - 1)*(25*lam - 7)*(1675*lam**2 - 850*lam + 108))   mS2 L = -9*(25*lam - 7)**2/((4*lam - 1)*(1675*lam**2 - 850*lam + 108))   mT2/Kbar = -4*(2653750*lam**4 - 2867275*lam**3 + 1161425*lam**2 - 209027*lam + 14103)/(15*(235*lam**2 - 130*lam + 18)*(1675*lam**2 - 850*lam + 108))   mS2/Kbar = -108*(25*lam - 7)**3/(5*(235*lam**2 - 130*lam + 18)*(1675*lam**2 - 850*lam + 108))  mS2/mT2 = 81*(25*lam - 7)**3/(2653750*lam**4 - 2867275*lam**3 + 1161425*lam**2 - 209027*lam + 14103)
+   kinetic prefactor traceless ~ Vbar L: 36*K0**2*L*(1675*lam**2 - 850*lam + 108)/(5*(235*lam**2 - 130*lam + 18))  ; trace ~ Vbar L (1/4-lam): -9*K0**2*L*(4*lam - 1)*(1675*lam**2 - 850*lam + 108)/(5*(235*lam**2 - 130*lam + 18))

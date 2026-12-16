@@ -1,0 +1,32 @@
+expectations_before_computing (x687, fixed-Y moving-section model) - written 2026-12-15 BEFORE any script was run.
+Not blind: x686 / verify686 notes, phase678 STUDY sections 0-1 and OWN_COMPLETION_LINE were read; hand reasoning only below.
+
+E1 [hand] Pull-back for flat gamma_0: s^*G_ab = g_ab + L[tr(g^-1 d_a g g^-1 d_b g) - lam tr(g^-1 d_a g) tr(g^-1 d_b g)]
+   (curved gamma_0: d -> nabla^0).  Area density sqrt|det| = sqrt|g| (1 + (L/2) g^ab Gfib(d_a g, d_b g) + ...): a
+   "potential" sqrt|g| with NO stationary point plus a sigma-model kinetic term.  So a horizontal (parallel) section is
+   never minimal: mean curvature H = -(fibre gradient of log sqrt|g|) = -g/(2L(1-4lam)), |H|^2 = 1/(L(1-4lam)) = -W/L,
+   i.e. -1/L in the plus frame at lam = 1/2 (= +1/L in the repo convention): agrees with the scout's 1/L up to frame.
+E2 [hand] Flat Y is homogeneous under the affine group of the base (phase665), so |G_Y|^2 and R_Y are constants on Y
+   and F2 is a constant multiple of F1 for flat data.  F2 is a new functional only for curved gamma_0.
+E3 [hand] Round-base Y, sections g = s gamma_0: F1 density s^2, no critical s.  F2 density s^2 |G_Y|^2(s) is a quadratic
+   in s (phase678 eigenvalues): critical at K L / s = 235/264 (lam = 1/2), the same number as x686 (same function on the
+   slice); R_Y variant: 5/3.  By the SO(5) symmetry these are critical for all variations.
+E4 [hand] Kinetic term of every such functional at second order = (density) x (L/2) gbar^ab Gfib(nabla_a h, nabla_b h):
+   pure box on each of the ten components, no gauge invariance (only the isometries of Y preserving the section remain;
+   Diff(X) is NOT a symmetry), ten propagating components.  Signs = signs of the fibre metric: Lorentzian base gives
+   h_0i components opposite to the spatial ones (spin-one part of the traceless tensor opposite to spin-two) and at
+   lam = 1/2 the trace opposite again.  Expect: TT (s), vector (-s), longitudinal scalar (s), trace (-s).  NO-GO expected
+   for horizontal critical sections in every Lorentzian-base frame.  Two masses M_T^2, M_S^2 from the Hessian of the
+   density (needs phase678's off-slice L K^2 terms); I have no guess for their values or signs.
+E5 [hand] General statement expected: for area-type functionals the kinetic form is the normal-bundle metric, signature =
+   total minus tangent.  Total (7,7), (9,5), (5,9) with a Lorentzian induced metric always leaves an indefinite normal
+   bundle.  ONLY total (13,1) (Euclidean base, L > 0, lam > 1/4) with a section whose INDUCED metric is Lorentzian (the
+   single negative direction, the fibre trace, used up by the tangent space) has a definite normal bundle (10,0).
+   That is the one place a GO could hide; it is not the repo's (7,7) convention.  Guess: such critical sections exist as
+   homogeneous (group-orbit) sections with induced constant-curvature metric of curvature ~ 1/(16 L) (the conformal slice
+   is a 5-dim constant-curvature space of radius 4 sqrt L [hand]); but conformal sections themselves are NOT critical in
+   Y (the slice is not totally geodesic; II.k = -(1/2) k_ab on traceless k).  Guess 50%: a critical timelike homogeneous
+   section exists; guess 30%: its fluctuation squares are all non-negative.
+E6 [hand] Unimodular restriction removes the trace sign problem only; it does not touch the h_0i components; it is a decree.
+E7 Rigidity: any numbers depend on lam and on the choice flat vs constant-curvature gamma_0 and, in flat Y, on WHICH
+   homogeneous section (unforced).

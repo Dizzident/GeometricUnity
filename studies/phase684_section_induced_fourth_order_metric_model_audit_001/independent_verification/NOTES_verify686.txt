@@ -1,0 +1,123 @@
+NOTES_verify686 - independent re-derivation of the x686 claims (2026-12-15)
+Properties of OUR model only (docs/OWN_COMPLETION_LINE.md). No comparison with any measurement.
+Order of work: expectations_before_computing.txt -> own scripts -> runs finished -> only then x686/NOTES_x686.txt and its
+s2 log/script header were read (route/ was not opened at all). Nothing of theirs was reused.
+
+FILES (python3, fractions / numpy object arrays / sympy; taskset -c 12-15, single thread, < 1 GB)
+ c1_total_space.py N   -> c1_out.txt   (about 11 s per jet; 23 jets)   C1, C2
+ c3_second_variation.py [A B B2 C D E] -> c3_out.txt (about 10 s per case)  C3
+ c45_numbers.py        -> c45_out.txt  (1 s)  C4, C5, sign table
+
+WHAT I IMPLEMENTED (C1)
+ Coordinates x^0..3 and y_ij (i<=j); fibre point g = gamma(0) + y. Section gamma(x): a random rational CUBIC polynomial
+ metric (generic value, generic first, second, third derivatives; NOT normal coordinates; non-Einstein).
+ theta_ij = dy_ij - (Gam^k_mi(x) g_kj + Gam^k_mj(x) g_ik) dx^m, Gam = Christoffel symbols of gamma(x), used unchanged on
+ the whole fibre (phase652's choice).  G = g_mn dx^m dx^n + L[tr(g^-1 theta g^-1 theta) - lam (tr g^-1 theta)^2].
+ Exact 2-jet of the 14x14 metric at (x=0, y=0) by truncated-polynomial arithmetic over Q; Riemann from the 2-jet.
+ Curvature convention: R^a_bcd = d_c Gam^a_db - ..., Ric_bd = R^a_bad (round sphere has R > 0); Ric = 3K g, R = 12K.
+ Frame: horizontal e_m = d_m + N_ijm d_y_ij, vertical d_y. 4D Ricci from the same generic formula applied to gamma's 2-jet.
+
+RESULTS
+C1 [exact at 23 random rational jets; base signatures ++++, +---, -+++; (L,lam) in {(1,1/2),(-3/2,1/2),(2/3,0),(5/7,3/5),
+   (-1/3,4/15)}]  every item 23/23:
+   G(H,V) = 0 and G(H,H) = g in the frame; Ric_Y(H,H) = Ric_4 + W g/(4L); Ric_Y(H,V) = 0;
+   Ric_Y(V,V) = -(5/(4L)) G_VV + ((W+5)/(4L)) (trace projector); G(trace,trace) = -4L(4 lam - 1);
+   R_Y = R_4 + (5W-45)/(4L).   CONFIRMED.  Not a symbolic identity in the jet, L, lam: sampled exactly.
+   Why it holds [hand]: D gamma = 0, so the section is a horizontal submanifold, and the curvature of the linear connection
+   acting on the fibre point, R(X,Y).g, vanishes at g = gamma. The integrability tensor of the horizontal distribution
+   therefore vanishes along the whole section together with its derivatives along the section. Off the section this fails
+   (phase678's L K^2 terms). So it is NOT trivial, and it IS convention dependent in two ways:
+   (i) Ric_Y at a section point needs vertical second derivatives of G, i.e. the off-section horizontal distribution
+       (phase652's choice); another off-section rule would change the W/(4L) and -5/(4L) pieces at least;
+   (ii) the section plays two roles (it defines the connection, and it is the evaluation point). The claim is for both
+       roles locked together.
+C2 [exact, same 23 jets; the lam = 1/2 form at the 10 jets with lam = 1/2]
+   G_AB G^AB = Ric^2 + W R/(2L) + (5W^2+225)/(16L^2) + (5/2)(R + (5W-45)/(4L))^2
+             = Ric^2 + (5/2)R^2 - (99/(2L))R + 2115/(8L^2) at lam = 1/2.   CONFIRMED.
+   Contraction with the full inverse 14x14 metric (sum of squared mixed eigenvalues): no leg signs enter.
+C3 [exact symbolic identities; alpha, beta, gamma, H, k symbols; delta = -6 gamma K imposed]
+   Background g = sg dt^2 + e^{2Ht}(s1 dx^2 + s2 dy^2 + s3 dz^2), Ric = 3K g with K = -sg H^2 (checked). Six sign cases:
+   mostly-plus K>0; mostly-plus K<0 (two polarisation placements); Euclidean K<0; mostly-minus with either sign of K.
+   Tensor family h_xy = e^{2Ht} f(t) cos(kz), f arbitrary: checked traceless, divergence-free, and
+   (box h - 2K h)_xy = e^{2Ht} box_scalar(f cos kz).  Second-order Lagrangian formed from the definition of curvature
+   (no field equations), averaged over z, Euler-Lagrange in f:
+       EL_f = +-(alpha/2) sqrt|g| B (B - M^2) f,   B = scalar box on the mode,   M^2 = 2K - gamma_eff/(2 cw)
+   with zero remainder in all six cases (+- = sign of s1 s2 = sign of the polarisation norm). alpha and beta enter only
+   through cw = alpha/2 and c2 = beta + alpha/3 (so the removal of the topological combination is verified, not assumed).
+   Massless factor coefficient = (gamma_eff - 4 cw K)/2 = -cw M^2; reference alpha=beta=0: gamma/2.
+   Conformal family g -> exp(2 eps phi(t,z)) g, phi arbitrary:  EL_phi = 12 sqrt|g| (box + 4K)(6 c2 box - gamma) phi,
+   zero remainder in all six cases; reference alpha=beta=0: -12 gamma (box+4K) phi (sign opposite to the tensor one).
+   => K = -delta/(6 gamma) [hand: trace equation; consistent with the vanishing O(eps) term only for this delta - the
+      script imposes it, it does not test other delta], M^2 and m0^2 = gamma/(6 c2) as claimed.   CONFIRMED.
+   Opposite weights of the two spin-two factors [hand, partial fractions]: 1/(B(B-M^2)) = (1/M^2)(1/(B-M^2) - 1/B);
+   holds for any cw != 0, M^2 != 0.  Scalar: residue of 1/((B+4K)(6 c2 B - gamma)) at B = m0^2 is 1/gamma_eff, i.e. the
+   massive scalar has the weight sign of a tensor mode of a theory with Einstein coefficient gamma_eff [inferred: the
+   (box+4K) factor is not a propagating mode - it is removed by the constraint that conformal gauge drops (hand argument
+   via the contracted Bianchi identity); a full constrained analysis was NOT done].
+   My half-remembered literature form (expectations E3) was wrong by 2K; the claim is right.
+C4 [exact] K L = 235/264, gamma_eff L = 364/33, M^2 L = -37/4, m0^2 L = -99/34, ratio 198/629.   CONFIRMED.
+   Sign frames. C1/C2 are signature-blind (verified directly with base +--- and -+++ and both signs of L), and C3's
+   operator identity holds verbatim in terms of g's own box and K in every signature. For g mostly-minus put g' = -g:
+   Ric' = Ric, K' = -K, box' = -box, so (box - 2K - M^2) = -(box' - 2K' - (-M^2)): squares flip sign, and
+   gamma -> -gamma, i.e. L -> -L. This is the same statement as G(-g;L) = -G(g;-L) (g^-1 Dg is even in g; Ric_AB and
+   G_AB G^AB do not change under an overall sign of the Y metric) [hand + the direct runs].
+   Convention: box = g^ab nabla_a nabla_b; in a mostly-plus frame (box - m^2) with m^2 > 0 is the non-growing sign in the
+   flat limit; Euclidean: -box + m^2 positive for m^2 > 0.
+   Plus frame, L > 0 (Euclidean or mostly-plus base): K > 0, M^2 < 0, m0^2 < 0.
+   Repo convention (base +---, L > 0, total (7,7)) = plus frame with L < 0: K' < 0, M'^2 = 37/(4L) > 0, m0'^2 = 99/(34L) > 0.
+   Weights with a POSITIVE overall factor, mostly-plus normalisation in which +gamma R with gamma > 0 is the usual sign:
+   plus frame L>0: massless +, scalar +, massive spin-two -;  repo convention: massless -, scalar -, massive spin-two +.
+   Only the relative pattern (s, s | -s) is meaningful because the overall factor (1-r^2)/(2 kappa) has no fixed sign.
+C5 [exact] all three closed forms reproduced.   CONFIRMED.
+   Extra [exact]: the numerators 235l^2-130l+18, 1675l^2-850l+108 and that of gamma_eff (3100l^2-1600l+207) have negative
+   discriminants (-20, -1100, -6800): K, M^2, gamma_eff, gamma_eff-4cwK never vanish for real lam. Signs for L>0:
+   K, gamma_eff, (gamma_eff - 4 cw K) ~ sign((4lam-1)(25lam-7)); M^2 opposite; m0^2 ~ -sign((25lam-7)(4lam-1)).
+   So for every lam: sign(M^2) = sign(m0^2) = -sign(K); scalar and massless spin-two weights always agree; M^2/K < 0
+   always, so the special window 0 < M^2 < 2K on K > 0 backgrounds never occurs. lam = 7/25: gamma = 0, no constant-
+   curvature critical point. lam = 1/4 excluded (fibre metric degenerate).
+C6 [records only]
+   Supported: phase679 STUDY section 0: I[T] = <T,c> + (1/2)<T,DT> + (1/3)<T,Q> + (kappa/2)<T,T>; so T = -c/kappa + ...,
+   I = -<c,c>/(2 kappa) + O(kappa^-2) [hand]. Recorded exact: "leading term 2115/(16 kappa)" and the reproduced number
+   "-2115/8" (flat base, lam = 1/2, L = n_E = 1, r = 0) = (2115/8)/(2 kappa): equals my flat value of G_AB G^AB/(2 kappa),
+   sign included. phase678 D1: source c_j = -(Ric - R g/2)_j^k Gamma_k (identities on constant-curvature bases).
+   The factor (1 - r^2): the records give A_I c = (1-r^2)(99,-17) at r = 0, 1/2, 2, the exact r <-> -r equivalence, and
+   the SENTENCE "depends on the proportion only through one minus its square" (phase680 verification addendum). They do
+   NOT record the leading density at r != 0 as (1-r^2) times the r = 0 one; that step is a short hand argument
+   (Omega^ anticommutes with odd elements, Omega^^2 = 1), not a recorded computation.
+   ASSUMPTION, not in the records: (a) that for a non-flat, non-homogeneous section the density is still -<c,c>/(2 kappa)
+   with c built from the Einstein tensor of Y (D1 is recorded only for constant-curvature bases; the algebra is pointwise
+   so this is plausible [inferred]); (b) that the 4D functional is this density RESTRICTED to the section, integrated
+   with sqrt|g| d^4x; (c) that g is then varied (in the records g is a fixed background and only T is varied);
+   (d) that the next order (<c,Dc>/kappa^2, with derivatives of curvature) is negligible.
+   Verdict on C6: PARTLY SUPPORTED; the value and sign at r = 0 on the flat base are recorded; the rest is assumption.
+
+DISCREPANCIES WITH x686 (read after my runs): none in any formula or number. Their background chart (half-space) and
+ mine (exponential slicing) differ, their fluctuation families are functions of two variables, mine a z-harmonic times
+ f(t); same operators. Their weights (plus frame L<0: massless -, scalar -, massive +) agree with mine.
+
+WHAT MAY HAVE BEEN MISSED / CAVEATS
+ 1. Restriction to the section is a well-defined LOCAL functional of g (C1 shows the restricted density is a curvature
+    scalar of g), but it is a different problem from the 14D one: (i) g is not a variable of the phase679 action;
+    (ii) with Y fixed (built from a background gamma_0) and only the section varied, the varied section is no longer
+    horizontal, its induced metric is not s itself, and off-section curvature terms (phase678: L K^2 (x_i - x_j)^2) enter
+    at second order in the fluctuation: the second variation, hence M^2 and m0^2, would differ. NOT CHECKED.
+    (iii) integrating over the fibre instead is yet another functional (non-compact fibre, non-constant density).
+ 2. Vector sector and the non-conformal scalar: not computed by either of us. Expected [hand]: no further squares
+    (the massive spin-two mode carries its own lower-helicity parts with the same M^2 and the same weight sign).
+ 3. Scalar weight sign: hand argument only (see C3). For every lam it agrees with the massless spin-two sign, so even if
+    it were reversed the verdict would not improve.
+ 4. Other critical points: every Einstein metric with Ric = 3K g is critical (4D, the Weyl-squared variation vanishes
+    on Einstein metrics [hand]); non-Einstein critical points not examined.
+ 5. Background-specific lower bounds for K < 0 and the forbidden window for K > 0 do not come into play (C5 extra).
+
+NO-GO VERDICT: stands within the stated assumptions. Reason is algebraic: cw = 1/2 for every lam, L and signature, and
+ M^2 != 0 for every real lam, so the two spin-two factors always carry opposite weights.
+
+NOT CHECKED
+ - symbolic identity in the jet / L / lam for C1 (sampled exactly at 23 jets, 5 parameter pairs, 3 signatures);
+   signature ++-- ; lam = 1/4, 7/25.
+ - K > 0 Euclidean background directly (my chart has K = -sg H^2; the identity is polynomial in H and K: [inferred]).
+ - criticality for delta != -6 gamma K (K formula is by the hand trace argument plus the vanishing O(eps) term).
+ - vector sector; full constrained scalar analysis; anything beyond leading order in 1/kappa; variant 1(ii), 1(iii).
+ - x686's leg-weighted variants, the horizontal-only variant, and its s1/s3 scripts were not re-derived.
+ - phase679's pairing normalisation <c,c> = -G_AB G^AB was not recomputed (only the recorded number was matched).

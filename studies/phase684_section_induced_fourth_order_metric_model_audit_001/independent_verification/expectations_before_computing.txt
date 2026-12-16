@@ -1,0 +1,39 @@
+expectations_before_computing.txt  (verify686; written before any script of mine was run and
+before reading anything in scratchpad/x686 or scratchpad/route)
+
+Read so far: IMPLEMENTATION_P678.md, phase678 STUDY.md, the task message. Nothing else.
+
+What I will implement: coordinates (x^m, y_ij i<=j), fibre point g = gamma(0) + y, section gamma(x) a
+generic cubic polynomial metric (NOT normal coordinates), theta_ij = dy_ij - (Gam^k_mi g_kj + Gam^k_mj g_ik) dx^m
+with Gam the Christoffel symbols of gamma(x) (used on the whole fibre: phase652's choice),
+G = g_mn dx^m dx^n + L[ tr(g^-1 theta g^-1 theta) - lam (tr g^-1 theta)^2 ].
+
+E1 [hand] C1 should hold. Reason: the section is a horizontal submanifold (D gamma = 0) and the curvature
+   of the linear connection acting on the fibre point, R(X,Y).g, vanishes at g = gamma (metric
+   compatibility). So the O'Neill-type integrability tensor vanishes along the whole section, hence also
+   its horizontal derivatives there; Riem^2 and grad-curvature terms drop. Not "trivial": off the
+   section phase678 records L K^2 terms. It IS convention dependent: Ric_Y on the section needs vertical
+   derivatives of G, i.e. the off-section choice of horizontal distribution.
+   Risk I see: Ric(H,V) could pick up a gradient-of-R term; I expect 0 but with less confidence (80%).
+E2 [hand] Given C1, C2 is arithmetic: |Ric_Y|^2 + (5/2) R_Y^2 (n = 14: -R^2 + 14/4 R^2). I get by hand
+   Ric^2 + R/(2L) + 230/(16L^2) + (5/2)(R - 10/L)^2 = Ric^2 + 5/2 R^2 - 99/(2L) R + 2115/(8L^2). Agree.
+E3 [hand] K = -delta/(6 gamma) (quadratic terms do not contribute to the trace equation on Einstein
+   backgrounds in 4D). alpha Ric^2 + beta R^2 = (alpha/2) Weyl^2 + (beta + alpha/3) R^2 + topological:
+   cw, c2 as claimed. gamma_eff = gamma + 2 c2 R0 = gamma + 24 c2 K plausible. Check on the pure-Weyl limit
+   gamma_eff = 0: M^2 = 2K, the known partially-massless value: consistent. A half-remembered literature
+   form would give -4K where the claim has -6K in M^2 expanded; I do not trust my memory; to be DERIVED.
+   m0^2 = gamma/(6 c2) (NOT gamma_eff) expected from the trace equation.
+   Opposite weights of the two spin-two factors: automatic from partial fractions of a product of two
+   distinct factors with one overall coefficient; fails only if cw = 0 or M^2 = 0 (degenerate).
+   Extra expectation: massless spin-two weight ~ (gamma_eff - 4 cw K) = -2 cw M^2; scalar weight ~ gamma_eff.
+   These two could in principle differ in sign for some parameter values: to be checked for general lam.
+E4 [hand] Arithmetic from C2/C3: K L = 235/264, gamma_eff L = 364/33, M^2 L = -37/4, m0^2 L = -99/34,
+   ratio 198/629. Agree by hand. Sign frames: G(-g;L) = -G(g;-L) is correct pointwise in the fibre
+   (g^-1 Dg is even in g). Under an overall sign flip of the Y metric Ric_AB and G_AB G^AB are unchanged.
+   C1 is signature-blind algebra, so the C2 formula holds verbatim for a mostly-minus g with L > 0;
+   translating to g' = -g: K' = -K, box' = -box, squares flip sign. So I expect the claim to hold.
+E5 [hand] not computed in advance; expect agreement if C1-C3 hold (pure algebra).
+E6 no expectation; records not yet read.
+Things I suspect could be missed: (a) scalar weight vs massless spin-two weight sign for general lam;
+(b) the restriction of a 14D density to the section is a choice, not a derived variational principle;
+(c) the degenerate cases cw = 0 (never: alpha = 1), M^2 = 0, c2 = 0, gamma = 0, gamma_eff = 0 at special lam.

@@ -1,0 +1,104 @@
+chirality element squared: (1+0j)
+
+cs=1 epsC=1 constraints ['sym']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 1.3e-13
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0021+0.j  0.0409-0.j  0.4906+0.j -0.0034-0.j -0.0388-0.j -0.5928-0.j  0.0236+0.j  0.283 -0.j  0.002 -0.j -0.5692+0.j]  density signature (+,-,0): (896, 1024, 0)
+   full-matrix residual of form 1 : 5.1e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0026-0.j -0.048 +0.j -0.576 -0.j  0.004 +0.j  0.0454-0.j -0.3677+0.j -0.0495-0.j -0.5934+0.j -0.0041+0.j -0.4172-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 2.8e-14
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0004-0.j -0.0536+0.j -0.6436+0.j  0.0045-0.j  0.0532+0.j -0.1228+0.j  0.0622-0.j  0.7466+0.j  0.0052+0.j -0.0606-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 3 : 5.9e-12
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7083+0.j  0.0045-0.j  0.0543+0.j -0.0004-0.j  0.7038-0.j  0.0004-0.j -0.0002+0.j -0.0025-0.j -0.    -0.j  0.0001-0.j]  density signature (+,-,0): (256, 1664, 0)
+   signatures over the family (sampled): {(960, 960, 0): 7, (256, 1664, 0): 10, (1664, 256, 0): 2, (192, 1728, 0): 3, (1728, 192, 0): 2}
+
+cs=1 epsC=1 constraints ['sym', 'zero']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 3.2e-12
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7023+0.j -0.0059+0.j -0.0714+0.j  0.0005+0.j  0.7083-0.j  0.0024+0.j  0.    -0.j  0.0005-0.j  0.    +0.j  0.0024-0.j]  density signature (+,-,0): (256, 1664, 0)
+   full-matrix residual of form 1 : 6.6e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0071-0.j  0.0056+0.j  0.067 +0.j -0.0005+0.j  0.0015+0.j -0.1184+0.j -0.0806-0.j -0.9671-0.j -0.0067+0.j -0.199 -0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 1.2e-13
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0123+0.j  0.009 -0.j  0.108 +0.j -0.0007+0.j  0.0033+0.j -0.6932-0.j  0.0191+0.j  0.2297-0.j  0.0016+0.j -0.6741-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 3 : 8.6e-13
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.091 -0.j -0.082 +0.j -0.9841-0.j  0.0068-0.j -0.009 -0.j -0.0843-0.j -0.0034+0.j -0.0407-0.j -0.0003-0.j -0.0877+0.j]  density signature (+,-,0): (1792, 128, 0)
+   signatures over the family (sampled): {(1024, 896, 0): 5, (960, 960, 0): 7, (1664, 256, 0): 1, (1792, 128, 0): 3, (192, 1728, 0): 3, (896, 1024, 0): 3, (1728, 192, 0): 2}
+
+cs=1 epsC=1 constraints ['sym', 'zero', 'link']: dimension of the family of forms = 0
+chirality element squared: (1+0j)
+
+cs=1 epsC=-1 constraints ['sym']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 1.3e-13
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0021+0.j  0.0409-0.j  0.4906+0.j -0.0034-0.j -0.0388-0.j -0.5928-0.j  0.0236+0.j  0.283 -0.j  0.002 -0.j -0.5692+0.j]  density signature (+,-,0): (896, 1024, 0)
+   full-matrix residual of form 1 : 5.1e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0026-0.j -0.048 +0.j -0.576 -0.j  0.004 +0.j  0.0454-0.j -0.3677+0.j -0.0495-0.j -0.5934+0.j -0.0041+0.j -0.4172-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 2.8e-14
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0004-0.j -0.0536+0.j -0.6436+0.j  0.0045-0.j  0.0532+0.j -0.1228+0.j  0.0622-0.j  0.7466+0.j  0.0052+0.j -0.0606-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 3 : 5.9e-12
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7083+0.j  0.0045-0.j  0.0543+0.j -0.0004-0.j  0.7038-0.j  0.0004-0.j -0.0002+0.j -0.0025-0.j -0.    -0.j  0.0001-0.j]  density signature (+,-,0): (256, 1664, 0)
+   signatures over the family (sampled): {(960, 960, 0): 7, (256, 1664, 0): 10, (1664, 256, 0): 2, (192, 1728, 0): 3, (1728, 192, 0): 2}
+
+cs=1 epsC=-1 constraints ['sym', 'zero']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 3.2e-12
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7023+0.j -0.0059+0.j -0.0714+0.j  0.0005+0.j  0.7083-0.j  0.0024+0.j  0.    -0.j  0.0005-0.j  0.    +0.j  0.0024-0.j]  density signature (+,-,0): (256, 1664, 0)
+   full-matrix residual of form 1 : 6.6e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0071-0.j  0.0056+0.j  0.067 +0.j -0.0005+0.j  0.0015+0.j -0.1184+0.j -0.0806-0.j -0.9671-0.j -0.0067+0.j -0.199 -0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 1.2e-13
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0123+0.j  0.009 -0.j  0.108 +0.j -0.0007+0.j  0.0033+0.j -0.6932-0.j  0.0191+0.j  0.2297-0.j  0.0016+0.j -0.6741-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 3 : 8.6e-13
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.091 -0.j -0.082 +0.j -0.9841-0.j  0.0068-0.j -0.009 -0.j -0.0843-0.j -0.0034+0.j -0.0407-0.j -0.0003-0.j -0.0877+0.j]  density signature (+,-,0): (1792, 128, 0)
+   signatures over the family (sampled): {(1024, 896, 0): 5, (960, 960, 0): 7, (1664, 256, 0): 1, (1792, 128, 0): 3, (192, 1728, 0): 3, (896, 1024, 0): 3, (1728, 192, 0): 2}
+
+cs=1 epsC=-1 constraints ['sym', 'zero', 'link']: dimension of the family of forms = 1
+   full-matrix residual of form 0 : 1.0e-09
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7071-0.j  0.    +0.j  0.    +0.j -0.    -0.j  0.7071+0.j -0.    +0.j  0.    -0.j -0.    -0.j -0.    +0.j -0.    +0.j]  density signature (+,-,0): (256, 1664, 0)
+chirality element squared: (1+0j)
+
+cs=-1 epsC=1 constraints ['sym']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 8.0e-14
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0018-0.j  0.0037-0.j -0.0438-0.j  0.0003+0.j -0.0055+0.j  0.7076-0.j  0.0051-0.j -0.0608+0.j -0.0004+0.j -0.7026-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 1 : 6.5e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0068-0.j  0.0524-0.j -0.629 -0.j  0.0044+0.j -0.0456+0.j -0.0213+0.j  0.0639+0.j -0.7666-0.j -0.0053+0.j  0.0852+0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 7.1e-14
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0074-0.j  0.064 -0.j -0.7682-0.j  0.0053+0.j -0.0566+0.j -0.023 +0.j -0.0526+0.j  0.6311+0.j  0.0044+0.j -0.0296+0.j]  density signature (+,-,0): (1024, 896, 0)
+   full-matrix residual of form 3 : 3.3e-12
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7082-0.j -0.0037-0.j  0.0443-0.j -0.0003-0.j -0.7046-0.j -0.0023-0.j  0.0001-0.j -0.0006+0.j -0.    +0.j  0.0023-0.j]  density signature (+,-,0): (256, 1664, 0)
+   signatures over the family (sampled): {(960, 960, 0): 3, (256, 1664, 0): 7, (896, 1024, 0): 2, (192, 1728, 0): 5, (1024, 896, 0): 3, (1728, 192, 0): 3, (1664, 256, 0): 1}
+
+cs=-1 epsC=1 constraints ['sym', 'zero']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 3.2e-12
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.6922+0.j  0.0128+0.j -0.1537+0.j  0.0011+0.j -0.705 -0.j  0.0028+0.j  0.0001+0.j -0.0014+0.j -0.    -0.j -0.0027+0.j]  density signature (+,-,0): (256, 1664, 0)
+   full-matrix residual of form 1 : 5.4e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0059+0.j -0.0038+0.j  0.0459-0.j -0.0003+0.j -0.0021+0.j  0.0807+0.j  0.0827+0.j -0.9922-0.j -0.0069-0.j  0.0019-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 1.1e-13
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0118-0.j -0.0079-0.j  0.0949-0.j -0.0007+0.j -0.0039+0.j  0.7001+0.j -0.005 +0.j  0.0597+0.j  0.0004-0.j -0.705 +0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 3 : 1.2e-12
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.1497-0.j  0.0814-0.j -0.9772-0.j  0.0068-0.j  0.0682+0.j  0.0714-0.j  0.0034-0.j -0.0406-0.j -0.0003+0.j -0.068 -0.j]  density signature (+,-,0): (1792, 128, 0)
+   signatures over the family (sampled): {(960, 960, 0): 12, (1664, 256, 0): 1, (1728, 192, 0): 4, (192, 1728, 0): 3, (1792, 128, 0): 2, (1024, 896, 0): 1, (896, 1024, 0): 1}
+
+cs=-1 epsC=1 constraints ['sym', 'zero', 'link']: dimension of the family of forms = 0
+chirality element squared: (1+0j)
+
+cs=-1 epsC=-1 constraints ['sym']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 8.0e-14
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0018-0.j  0.0037-0.j -0.0438-0.j  0.0003+0.j -0.0055+0.j  0.7076-0.j  0.0051-0.j -0.0608+0.j -0.0004+0.j -0.7026-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 1 : 6.5e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0068-0.j  0.0524-0.j -0.629 -0.j  0.0044+0.j -0.0456+0.j -0.0213+0.j  0.0639+0.j -0.7666-0.j -0.0053+0.j  0.0852+0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 7.1e-14
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.0074-0.j  0.064 -0.j -0.7682-0.j  0.0053+0.j -0.0566+0.j -0.023 +0.j -0.0526+0.j  0.6311+0.j  0.0044+0.j -0.0296+0.j]  density signature (+,-,0): (1024, 896, 0)
+   full-matrix residual of form 3 : 3.3e-12
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.7082-0.j -0.0037-0.j  0.0443-0.j -0.0003-0.j -0.7046-0.j -0.0023-0.j  0.0001-0.j -0.0006+0.j -0.    +0.j  0.0023-0.j]  density signature (+,-,0): (256, 1664, 0)
+   signatures over the family (sampled): {(960, 960, 0): 3, (256, 1664, 0): 7, (896, 1024, 0): 2, (192, 1728, 0): 5, (1024, 896, 0): 3, (1728, 192, 0): 3, (1664, 256, 0): 1}
+
+cs=-1 epsC=-1 constraints ['sym', 'zero']: dimension of the family of forms = 4
+   full-matrix residual of form 0 : 3.2e-12
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.6922+0.j  0.0128+0.j -0.1537+0.j  0.0011+0.j -0.705 -0.j  0.0028+0.j  0.0001+0.j -0.0014+0.j -0.    -0.j -0.0027+0.j]  density signature (+,-,0): (256, 1664, 0)
+   full-matrix residual of form 1 : 5.4e-14
+   form 1 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0059+0.j -0.0038+0.j  0.0459-0.j -0.0003+0.j -0.0021+0.j  0.0807+0.j  0.0827+0.j -0.9922-0.j -0.0069-0.j  0.0019-0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 2 : 1.1e-13
+   form 2 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [-0.0118-0.j -0.0079-0.j  0.0949-0.j -0.0007+0.j -0.0039+0.j  0.7001+0.j -0.005 +0.j  0.0597+0.j  0.0004-0.j -0.705 +0.j]  density signature (+,-,0): (960, 960, 0)
+   full-matrix residual of form 3 : 1.2e-12
+   form 3 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.1497-0.j  0.0814-0.j -0.9772-0.j  0.0068-0.j  0.0682+0.j  0.0714-0.j  0.0034-0.j -0.0406-0.j -0.0003+0.j -0.068 -0.j]  density signature (+,-,0): (1792, 128, 0)
+   signatures over the family (sampled): {(960, 960, 0): 12, (1664, 256, 0): 1, (1728, 192, 0): 4, (192, 1728, 0): 3, (1792, 128, 0): 2, (1024, 896, 0): 1, (896, 1024, 0): 1}
+
+cs=-1 epsC=-1 constraints ['sym', 'zero', 'link']: dimension of the family of forms = 1
+   full-matrix residual of form 0 : 2.6e-13
+   form 0 coefficients (beta: zz-eta, zz-gg, z-nu, nu-z, nu-nu | beta*chir: same): [ 0.    +0.j  0.    +0.j -0.    +0.j  0.    -0.j -0.    +0.j  0.7071+0.j -0.    +0.j  0.    -0.j  0.    -0.j -0.7071+0.j]  density signature (+,-,0): (960, 960, 0)

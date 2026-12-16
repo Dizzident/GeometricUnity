@@ -1,0 +1,36 @@
+case sz=1 sw=1: background Ric = 3K g with K = -k  [exact]
+  TT family: trace = 0, divergence = [0, 0, 0, 0] [exact]
+  O(eps) part of the Lagrangian density is a total derivative: EL of it = 0 [exact]
+  TT: EL(second-order Lagrangian) - predicted factorised operator = 0 [exact, F arbitrary]
+  TT: other components of the predicted operator all zero: True
+  TT el has 17 terms; 4th derivative present: True
+  conformal: EL of the O(eps) part = 0 [exact; criticality]
+  conformal: EL - [ -3 sqrt|g| (ga - 6 c2 box)(box + 4K) psi ] = 0 [exact, psi arbitrary]
+  OK
+case sz=-1 sw=1: background Ric = 3K g with K = k  [exact]
+  TT family: trace = 0, divergence = [0, 0, 0, 0] [exact]
+  O(eps) part of the Lagrangian density is a total derivative: EL of it = 0 [exact]
+  TT: EL(second-order Lagrangian) - predicted factorised operator = 0 [exact, F arbitrary]
+  TT: other components of the predicted operator all zero: True
+  TT el has 17 terms; 4th derivative present: True
+  conformal: EL of the O(eps) part = 0 [exact; criticality]
+  conformal: EL - [ -3 sqrt|g| (ga - 6 c2 box)(box + 4K) psi ] = 0 [exact, psi arbitrary]
+  OK
+case sz=1 sw=-1: background Ric = 3K g with K = -k  [exact]
+  TT family: trace = 0, divergence = [0, 0, 0, 0] [exact]
+  O(eps) part of the Lagrangian density is a total derivative: EL of it = 0 [exact]
+  TT: EL(second-order Lagrangian) - predicted factorised operator = 0 [exact, F arbitrary]
+  TT: other components of the predicted operator all zero: True
+  TT el has 17 terms; 4th derivative present: True
+  conformal: EL of the O(eps) part = 0 [exact; criticality]
+  conformal: EL - [ -3 sqrt|g| (ga - 6 c2 box)(box + 4K) psi ] = 0 [exact, psi arbitrary]
+  OK
+case sz=-1 sw=-1: background Ric = 3K g with K = k  [exact]
+  TT family: trace = 0, divergence = [0, 0, 0, 0] [exact]
+  O(eps) part of the Lagrangian density is a total derivative: EL of it = 0 [exact]
+  TT: EL(second-order Lagrangian) - predicted factorised operator = 0 [exact, F arbitrary]
+  TT: other components of the predicted operator all zero: True
+  TT el has 17 terms; 4th derivative present: True
+  conformal: EL of the O(eps) part = 0 [exact; criticality]
+  conformal: EL - [ -3 sqrt|g| (ga - 6 c2 box)(box + 4K) psi ] = 0 [exact, psi arbitrary]
+  OK
