@@ -1,0 +1,44 @@
+verify689 - expectations written BEFORE any computation and before opening the x689 directory (2026-12-16).
+Properties of OUR model only.  Labels: [hand] unless stated.
+
+SETTING.  Y = R^4 x| B, left-invariant orthonormal frame (reused from chk/688/core.py, to be re-checked: Jacobi, torsion-free,
+metric-compatible, Ricci via the spinor curvature).  Waves at zero base momentum on the minimal series: E_a f = kappa_a f,
+kappa non-zero on the diagonal legs only; time exponent s = kappa_T.  Operator -> matrix pencil A s + B on C^1792.
+
+E1 (count).  A^{jb} = gamma^{jTb}: z_T does not appear with s (128 multipliers) and the j = T row has no s (primary constraint
+  C z_sp = 0, 128 equations; z_T is absent from it because the time leg is hypersurface-orthogonal).  A restricted to the 13
+  spatial legs is -gamma^T (gamma^j gamma^b - delta^{jb}), eigenvalues of the bracket: -1 (x 12*128) and 12 (x 128), invertible.
+  Secondary constraint: C A'^-1 (B' z_sp + N z_T) = 0, coefficient of z_T is W = C A'^-1 N (128 x 128).
+  Schur complement: deg det(A s + B) = 1664 - 128 = 1536 iff W invertible.  So 1536 = 12 x 128 whenever W is invertible; the
+  constraints are then second-class (the multiplier is determined).  I expect W = w * (invertible Clifford element) with
+  w proportional to  G_T/2 - sum_{a != b, both != T} t_a t_b  (curvature commutator gives the Einstein tensor; the two algebraic
+  terms give the quadratic piece; 13*12 = 156 for a uniform term).  So: S = 0 -> 1536 (G_T != 0); uniform c -> 1536 unless
+  c^2 = G_h/312 = 7/416 at lam = 1/2; link shape -> 1536 unless tau^2 = G_h/(24 (G_h^2 + 6 G_h G_f + 6 G_f^2)) = 7/7362.
+  The derivative terms of the secondary constraint should cancel for ANY leg-dependent t_a (choose the same t_a in the
+  left factor); leg dependence only adds algebraic terms (gradient of the diagonal tensor t), which do not involve the time
+  leg when t_T = t_X.  At W = 0 with a non-Einstein background there is no invariance; I expect the count to DROP (further
+  constraints), probably to 1536 - 256 = 1280, not to 1408 = 11 x 128 (the count of the invariant case, where the pencil is
+  singular).  On an Einstein background at the invariant point: singular pencil, 128 free functions, 1408 [standard].
+E2 (form).  Conserved form = z^dagger (beta A') z on ker C (pull-back of the kinetic form to the constraint surface = the
+  inverse Dirac bracket when non-degenerate).  Inertia additivity: sig(Omega|ker C) = sig(Omega) - sig(C Omega^-1 C^dagger),
+  Omega has (1536,128) (up to overall sign), so the form on the 1536 is DEFINITE iff the 128 x 128 Hermitian matrix
+  C Omega^-1 C^dagger has the sign of the 128 block, and is (1408,128) for the other sign.  With C^dagger ~ beta N this matrix
+  is W up to a fixed factor, so everything is decided by the sign of w: an EXACT algebraic statement, not a sampled one, and
+  independent of the shape momentum if W is.  Definite form + conservation => all exponents on the axis Re s = -div_T/2.
+  Expect: claims V2 (definite at c = 0.3, tau = 0.033 (just above sqrt(7/7362) = 0.03084), 0.05, 0.3; (1408,128) at tau = 0,
+  0.02, 0.028, c = 0.12 (below sqrt(7/416) = 0.1297)) all reproduced; 256 off-axis exponents plausible (128 pairs).
+E3.  Threshold formulas: expect CONFIRMED exactly, as the zero of w.  This is the would-be invariant point of the time leg.
+E4.  lam < 4/15: G_h = 45/(8L) - 6H^2 < 0 => w has the definite sign already at S = 0.  Expect confirmed.
+E5.  Imaginary coefficient: the beta-pairing is not preserved.  But I expect a conserved form to EXIST with the
+  chirality-twisted conjugate beta*Gamma (Gamma flips the relative Hermiticity of the even algebraic term against the odd
+  derivative term).  It should be indefinite (equal counts).  So "no conserved form" is probably too strong.
+E6.  (a),(b): if W is a constant matrix as an OPERATOR identity on the group (order zero in all thirteen spatial frame
+  derivatives, not only on characters), the sign statement holds for every function on the slice: all series and all base
+  momenta, modulo functional analysis.  Test: commuting-symbol test with all 13 momenta, and a faithful finite-dimensional
+  representation of the frame algebra.  Explicit non-minimal-series solutions (constant polarisation ansatz of chk/688) as a
+  spot check if time allows.  (c): opposite Clifford sign convention with a real coefficient is the same operator as ours
+  with an imaginary coefficient: "real" is convention-bound.  Sign of beta: flips the overall sign of the form only.
+  (d): the form above IS the constrained (Dirac-bracket) form; to be checked whether the other agent restricted to ker C.
+E7.  Assessment expected: this is the standard positivity bound of a massive-type vector-spinor (anticommutator of the lowest
+  component changes sign at the invariant line, as for the vector-spinor in an external field or on constant-curvature
+  backgrounds) [standard], evaluated with the Einstein eigenvalue of the time leg.  An inequality; fixes no number.

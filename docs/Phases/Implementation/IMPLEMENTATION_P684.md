@@ -130,6 +130,49 @@ The re-derivation removes the reading of these as rigid ratios:
 Reading: NO-GO as a source of a rigid ratio. A single time removes the
 several-times problem, not the indefinite pairing of the recorded system.
 
+## Follow-up exploration: a gauge principle for the vector-spinor (re-derived)
+
+Recorded in the study's `followup_exploration_vector_spinor_pairing/`, with
+an independent re-derivation beside it. Not part of the checks.
+
+Principle of ours, stated before use: the fermion operator must have the
+fermionic gauge invariance that removes the opposite-sign components of the
+vector-spinor. Result: NO-GO. The invariance needs an Einstein background;
+on the homogeneous total space that holds only at fibre parameter 1/5, which
+is not the adopted value and where no signature with a single time exists.
+The recorded 1920-component operator has a symbol of full rank off the null
+cone in every signature [exact]; it is the gauge-fixed form of the standard
+vector-spinor operator with the extra spinor as multiplier, one symbol
+coefficient away from the invariant family. Without a naturality
+restriction the principle is empty.
+
+Side finding, under a further assumption of ours (A-689-1: the extra spinor
+does not couple to the vector-spinor, contrary to the recorded reading), in
+the single-time signature:
+
+- The vector-spinor alone has 1536 propagating components and a conserved
+  form that is definite exactly when w = G_T/2 minus the sum over distinct
+  spatial legs of the products of the algebraic coefficients is negative
+  [exact on the minimal series, for every shape momentum; supported by an
+  exact operator identity elsewhere; unproved with base momentum]. At fibre
+  parameter 1/2 the thresholds are c^2 = 7/416 for a uniform term and
+  tau^2 = 7/7362 for the leading link shape, in units of the fibre scale.
+  Between fibre parameter 1/4 and 4/15 no algebraic term is needed.
+- This is the standard positivity bound for a vector-spinor with an
+  algebraic term, evaluated with the time-leg Einstein eigenvalue. It is an
+  inequality and fixes no number. The recorded leading link shape is
+  certified only on the other side of it.
+- The verifier found a further defect the exploration had not looked for:
+  128 of the 1536 components propagate along fibre shape directions faster
+  than the cone of the total metric, for every coefficient above threshold
+  [hand prediction confirmed in floating point].
+- Which sign of the coefficient is "real" depends on the Clifford sign
+  convention.
+
+Reading: a sector with a definite conserved form exists in a model of ours
+with two added assumptions; it is not causal with respect to the total
+metric and it selects no coefficient and no ratio. NO-GO.
+
 ## Not done
 
 Vector and remaining scalar sectors of the second variation; the next order

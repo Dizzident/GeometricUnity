@@ -1,0 +1,136 @@
+NOTES_x689 - a fermionic gauge principle for the vector-spinor: scoping plus trial (2026-12-15/16)
+OUR construction (docs/OWN_COMPLETION_LINE.md).  Properties of our model only; no comparison with any measurement; nothing here is a
+property of the draft.  One agent; NOT independently re-derived.  Repo untouched.
+
+SETTINGS  python3 (numpy/scipy), taskset -c 8-11, <= 4 threads, < 4 GB.  Labels: [exact] integer/modular arithmetic or exact matrix
+ identity; [float]; [hand]; [standard]; [inferred].
+ lib.py          Gaussian-integer gammas, rank mod p = 1000000009, geometry of Y (solvable frame after x688 core.py, extended to lam < 1/4)
+ s1_symbol.py    -> s1.log   recorded 1920 symbol: gauge direction, exact ranks, one-coefficient variant            [exact]
+ s2_family.py    -> s2.log   nine-coefficient natural symbol family and its gauge locus                              [exact at D = 14]
+ s3_integr.py L  -> s3_lamL.log   integrability C^j = 0 over isotropy-invariant S of Clifford degree <= 2 (+ chirality) [float]
+ s4_reduced.py   -> s4.log   reduced pairing of the invariant operator at symbol level, (13,1) and (7,7)              [exact identities]
+ s5_chiral.py L  -> s5_lamL.log   chiral-half invariance built on the Schouten tensor; counts                           [float]
+ s6_pairing.py L -> s6_lamL.log ; s7_scan.py L c:.. tau:.. -> s7_lamL.log   nu-free operator: conserved form on the propagating space [float]
+ expectations_before_computing.txt written first (hand reasoning, not blind to the records); one dated addition before s7 at lam 0.26.
+ Rerun: python3 s1_symbol.py ; s2_family.py ; s4_reduced.py ; s3_integr.py 0.5 ; s5_chiral.py 0.5 ; s6_pairing.py 0.5 (12 min) ;
+        s7_scan.py 0.5 tau:0.05 c:0.3 tau:0.028 tau:0.02 tau:0.033 c:0.12 (15 min) ; s7_scan.py 0.26 c:0 c:0.12
+
+CONVENTIONS  D = 14, gamma_a gamma_b + gamma_b gamma_a = 2 eta_ab (cs = +1 unless said), chir = product of all gammas.  Y: flat base,
+ positive-definite g, L = 1, W = 1/(4lam-1); legs 4 (base) | 9 (shape) | 1 (fibre trace = time for lam > 1/4).  Ric/G = W/4 on the five
+ (4+1), -5/4 on the nine; Einstein tensor/G: G_h = (45-3W)/8 on the five, G_f = (35-5W)/8 on the nine (21/4, 15/4 at lam 1/2).
+ Recorded operator (Phase673 STUDY.md sec.2): E_j = gamma_j^{ab}(d_a+T_a) zeta_b + (d_j+T_j) nu ; E_nu = d^a zeta_a - epsC T^a zeta_a.
+
+SURPRISES (first)
+ S1. Not expected in this form: the pairing problem of the vector-spinor in the single-time signature is cured WITHOUT any gauge
+     invariance once nu is removed.  The nu-free operator gamma^{jab}(D_a+S_a) zeta_b on the non-Einstein Y, (13,1), has 1536 = 12 x 128
+     propagating components (two sets of 128 constraints, no gauge symmetry), a conserved Lorentz-invariant form, and that form is
+     DEFINITE on the propagating space, with every exponent on the imaginary axis, when the real algebraic term is above a threshold
+     [float; lam 1/2: uniform c = 0.3 and the recorded leading link form S_a = tau G_a gamma_a at tau = 0.033, 0.05, 0.3; three shape
+     momenta including zero].  Below the threshold: signature (1408,128) and 256 exponents off the axis (tau = 0, 0.02, 0.028; c = 0.12).
+     The gauge-invariant point is the BOUNDARY of the healthy region, not the healthy region.
+ S2. Hand criterion found after S1 and then tested as a prediction: the sign is that of  G_j/2 - sum_{a != b, both != j} t_a t_b  on the
+     five-class (S_a = t_a gamma_a).  For 1/4 < lam < 4/15 the Einstein eigenvalue G_h is negative, so the criterion holds with NO
+     algebraic term at all.  Predicted before running, confirmed at lam = 0.26: S = 0 gives (1536,0,0), no exponent off the axis [float].
+ S3. A fermionic gauge invariance with HALF the parameters (one chirality, 64) exists on EVERY background, no curvature condition:
+     S_a = gamma_a (u P+ + v_a P-) with u v_ab = -(1/2) Schouten_ab = -(1/24)(Ric_ab - R g_ab/26)  [hand; float 1e-15 at lam 0.2, 0.3,
+     0.5, including on exact waves].  It is of compensator type (the parameter removes the gamma-trace of one chirality algebraically),
+     the count of propagating components stays 1536 [float, noisy to +-0.2], and no Lorentz-invariant conserved form exists for it
+     unless the background is Einstein (the two chiral algebraic terms are not adjoint to each other).  It cures nothing.
+ S4. The recorded system is exactly the gauge-FIXED form of the invariant operator: nu is the multiplier of the divergence condition.
+     Hence its signature (1664,256) with link in x688 = 1408 + two hyperbolic pairs of 128 [inferred from s4 + x688; not recomputed].
+
+RESULTS
+1. THE RECORDED OPERATOR AND ITS SYMBOL
+ - zeta-zeta block = the standard totally antisymmetric vector-spinor operator.  On zeta_b = P_b eps, nu = 0 the symbol gives
+   (E_j, E_nu) = (0, P.P eps)  [exact, (7,7), (13,1), (14,0), both Clifford signs].
+ - rank of the recorded symbol at integer momenta off the null cone: 1920 [exact]; at a null momentum 1024.  So NO gauge direction of
+   any kind at symbol level, in any signature and for every member of the recorded family (the members differ only in T, which is of
+   order zero).  This is x688's invertible time symbol.  The zeta-zeta block alone has rank 1792 - 128 [exact].
+ - curvature and link terms cannot restore it (the obstruction is in the principal part).  Compensator rewritings (nu shifting
+   algebraically) would need a term -mu zeta_j in E_j that the recorded operator does not have [hand].
+2. THE NATURAL FAMILY AND ITS GAUGE LOCUS
+ - symbols: E_j = a1 Pslash zeta_j + a2 gamma_j P.zeta + a3 P_j gamma.zeta + a4 gamma_j Pslash gamma.zeta + b1 P_j nu + b2 gamma_j Pslash nu,
+   E_nu = c1 P.zeta + c2 Pslash gamma.zeta + d Pslash nu.  A gauge direction (P_j eps + x gamma_j Pslash eps ; y Pslash eps) exists iff
+     a1(1+2x) + a3(1+14x) + b1 y = 0,  -a1 x + a2(1+x) + a4(1+14x) + b2 y = 0,  c1(1+x) + c2(1+14x) + d y = 0
+   [hand; exact check at D = 14 in (13,1) and (7,7): rank 1792 on the locus, 1920 off it].  One determinant condition: codimension one.
+   Up to field redefinitions zeta -> zeta + c gamma gamma.zeta + c' gamma nu, nu -> nu + c'' gamma.zeta the invariant members are the
+   standard operator plus a decoupled spinor [hand, standard].
+ - recorded member a = (1,-1,-1,1), b = (1,0), c = (1,0), d = 0: the first two conditions force x = y = 0, the third then reads c1 = 0.
+   Distance: ONE coefficient.  E_nu = d^a zeta_a would have to be gamma^{ab} d_a zeta_b (c2 = -c1), or nu removed/decoupled.  The
+   variant with c2 = -1 has rank 1920 - 128 [exact].
+ - integrability with delta zeta_a = (D_a+S_a) eps, delta nu = 0: the operator must be gamma^{jab}(D_a+S_a) zeta_b and the condition is
+   algebraic:  C^j = gamma^{jab}( Rspin_ab/2 + nabla_a S_b + S_a S_b ) = 0.   C^j(S=0) = (1/2) G^j_c gamma^c  [float 1e-15]: Einstein
+   tensor = 0, Weyl part free.  S = c gamma_a: Einstein space Ric = Lambda g with c^2 = -Lambda/(4(D-1)) = -Lambda/52 (for cs = +1) and
+   algebraic term (D-2) c = 12 c; chirality-dressed: S = gamma_a(c + c' chir), c^2 - chir^2 c'^2 = -Lambda/52 [float 1e-9 at lam 1/5].
+   Flat 14-space, any signature: S = 0 (c = 0); nothing fixed beyond the standard relative coefficients.
+ - homogeneous Y, S ranging over ALL isotropy-invariant terms of Clifford degree 1 and 2 (three each) and their chirality-dressed
+   copies, complex coefficients: solutions only at the Einstein point lam = 1/5 (then exactly the family above); at lam = 0.3, 0.5, 1.0
+   the minimum of |C| is 1.32, 0.78, 0.80 (60 starts, one minimum; |C| = 52, 92, 99 at S = 0) [float].  The complexified chiral rotation
+   had to be gauge-fixed: without that the minimiser runs to infinity along it, which is S3, not a solution.
+ - WITHOUT a naturality restriction the principle is empty: Y is a group manifold, the flat left-invariant spinor connection
+   S = -Omega gives C = 0 for every lam [float 1e-15]; it is not isotropy-invariant.  Likewise compensator shifts of nu, and S3.
+3. WHERE THE RECORDED OPERATOR SITS: outside the invariant family by the nu couplings (one coefficient at symbol level); it is the
+   gauge-fixed form.  Its T-terms have the shape of the invariant family's algebraic term: T_a = (n_E/kappa) G_a gamma_a.
+4. REDUCED PAIRING OF THE INVARIANT OPERATOR (symbol level)
+ - count: 14x128 - 128 (time component, no time derivative) - 128 (constraint) - 128 (gauge) = 1408 = 11 x 128 [exact ranks/identities].
+ - (13,1): density on the 13 non-time legs has signature (1536,128) [float]; on the constraint surface = T + gauge, the gauge
+   directions are null and on T (transverse gamma-traceless, 1408) the density is the identity: DEFINITE [exact identity Q Pi = Pi].
+ - (7,7): same algebra, but Q on T = (beta gamma^t) x eta: signature (704,704) for both conjugations [exact identity + float].
+   Still indefinite, because of the several time directions, as for the plain spinor.
+5. NUMBERS THE PRINCIPLE WOULD FIX, AND THE RECORDS
+ - fibre parameter lam = 1/5 (the only Einstein point of the homogeneous family; Ric = -5/(4L) G) - NOT the adopted 1/2.
+ - signatures available at lam = 1/5 [hand]: (14,0)/(0,14) and (4,10)/(10,4) with a definite base, (8,6)/(6,8) and (4,10) with a (1,3)
+   or (2,2) base.  NO single-time signature: single time needs a definite base and lam > 1/4.  This is the clean no-go.
+ - if one ignored that: c^2 L = 5/208 (c real for cs = +1), algebraic coefficient squared (12c)^2 L = 45/13; with the recorded leading
+   link form and G = 15/(2L): kappa^2 L/n_E^2 = 2340.  Rigid, but in a signature without time.
+ - proportion / member: the principle needs the plain (non-chiral) link shape, i.e. the anticommutator-type member; the commutator-type
+   member (T = 0) needs Einstein tensor = 0, which never holds on Y [hand].
+ - rescue by a non-homogeneous Einstein metric on the same manifold (R^14): exists trivially (flat, or constant-curvature with one time)
+   but discards the tautological metric, i.e. every recorded number; cost: the whole background is then a decree.
+   Rescue by invariance up to background equations with a source: the source would have to supply Einstein tensor eigenvalues
+   (21/4, 15/4)/L on (5|9) and transform; that is a new field content of ours.  Neither is forced by anything.
+6. THE TRIAL THAT WENT THE OTHER WAY (S1, S2) - a weaker principle of ours
+ - Assumption A-689-1 (ours, NOT in the records, contrary to the recorded reading that both fermion fields are coupled): nu does not
+   couple to zeta (b1 = c1 = 0); nu may keep a plain Dirac operator, whose pairing is positive (x688).
+ - Then on exact waves over the abelian quotient (functions of scale-time and the three Cartan shape directions, tempered, zero base
+   momentum) [float]:
+     member (lam = 1/2)                          propagating   off axis    signature on the propagating space
+     S = 0                                       1536          0 / 256*    (1408,128)        * at small shape momentum
+     S_a = tau G_a gamma_a, tau = 0.02, 0.028    1536          256         (1408,128)
+     S_a = tau G_a gamma_a, tau = 0.033, 0.05    1536          0           (1536,0)
+     S_a = tau G_a gamma_a, tau = 0.3            1536          0           (1536,0)          (two shape momenta only)
+     S = c gamma_a, c = 0.12                     1536          256         (1408,128)
+     S = c gamma_a, c = 0.3                      1536          0           (1536,0)
+     imaginary tau or c                          no conserved form in the family
+     lam = 0.26, S = 0 and c = 0.12              1536          0           (1536,0)
+ - threshold, hand formula bracketed by the table but not proved: tau*^2 = G_h / (24 (G_h^2 + 6 G_h G_f + 6 G_f^2)); lam = 1/2:
+   tau*^2 = 7/7362, i.e. kappa^2 L / n_E^2 < 7362/7 ~ 1051.7 (tau* = 0.03084; the nine-class value 1/1554 is NOT the threshold: 0.028
+   fails).  Uniform term: c*^2 = G_h/312 = 7/416.  For 1/4 < lam < 4/15 the threshold is zero.  Whether the relevant class is "the
+   five" or "the time leg" cannot be told apart here.
+ - this fixes NO number: it is an inequality on the constant (or a window in lam), and the leading link form is certified in the
+   records only for a LARGE constant (Phase673), i.e. on the wrong side of the threshold.
+ - with nu coupled as recorded the same link gives (1664,256) on 1920 (x688): the nu couplings are what bring the 128 back.
+
+VERDICT
+ - Principle as posed (fermionic gauge invariance, natural S): NO-GO.  A gauge-invariant member exists only on an Einstein background;
+   the homogeneous family has one, lam = 1/5, with no single-time signature; nothing natural of degree <= 2 exists at other lam; and
+   without naturality the principle is empty.  Go criterion not met (first clause fails).  Probability that a recorded study overturns
+   this: about 3%.  Most likely way to be wrong: an invariant term of Clifford degree >= 3 (not searched).
+ - Weaker form found in the trial (nu decoupled; constraints instead of gauge invariance): single-time background available, reduced
+   pairing definite on 1536 components [float, sampled], but NO coefficient is fixed.  Under the stated go criterion: not a go.
+   As a positive-pairing result for the vector-spinor it is the first in our line.  Probability that an exact study confirms the
+   definite pairing and the threshold on the whole tempered spectrum and at non-zero base momentum: about 60%; that it yields a
+   rigid dimensionless number: about 10%.  Most likely failure: other tempered series or base momentum move the threshold or
+   break definiteness; second: the true (not leading) link at a constant inside the healthy range differs from tau G gamma.
+ - first recorded study if pursued: "nu-free vector-spinor on the single-time total space: constraint count and sign of the conserved
+   form", exact arithmetic (frame with sqrt(2) and s = 1/sqrt(4lam-1) symbolic or modular), (i) the 1536 count and the secondary
+   constraint in closed form, (ii) proof or refutation of the threshold formula for all lam, (iii) S = 0 in the window 1/4 < lam < 4/15,
+   (iv) the same with the exact link solution of Phases 671/672 at a constant below threshold, (v) A-689-1 stated before use.
+
+NOT DONE
+ - no independent re-derivation; s3, s5, s6, s7 are float; the threshold formula is hand + three bracketing points.
+ - invariant terms of Clifford degree >= 3 in S; forms that are only isotropy-invariant (leg-dependent weights).
+ - other tempered series, non-zero base momentum, characteristic cones (whether propagation stays inside the light cone).
+ - (7,7) for the nu-free operator beyond the symbol-level statement; cs = -1 beyond s1.
+ - the recorded system with nu was not recomputed here (x688's numbers are quoted); the exact link solution was not used.
+ - lam = 1/5 in its indefinite signatures; curved base.

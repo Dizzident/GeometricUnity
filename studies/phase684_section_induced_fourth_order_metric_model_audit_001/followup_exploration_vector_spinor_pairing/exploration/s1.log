@@ -1,0 +1,7 @@
+(7,7) cs=+1 P.P=   8: (a) |E_j|=0 |E_nu - P.P eps|=0 (b) rank recorded=1920 (c) rank zeta-block=1664 (kernel>=128 explicit) (d) rank gamma-trace variant=1792
+(7,7) cs=-1 P.P=  10: (a) |E_j|=0 |E_nu - P.P eps|=0
+(13,1) cs=+1 P.P=  33: (a) |E_j|=0 |E_nu - P.P eps|=0 (b) rank recorded=1920 (c) rank zeta-block=1664 (kernel>=128 explicit) (d) rank gamma-trace variant=1792
+(13,1) cs=-1 P.P=  42: (a) |E_j|=0 |E_nu - P.P eps|=0 (b) rank recorded=1920 (c) rank zeta-block=1664 (kernel>=128 explicit) (d) rank gamma-trace variant=1792
+(14,0) cs=+1 P.P=  63: (a) |E_j|=0 |E_nu - P.P eps|=0 (b) rank recorded=1920 (c) rank zeta-block=1664 (kernel>=128 explicit) (d) rank gamma-trace variant=1792
+(14,0) cs=-1 P.P=  55: (a) |E_j|=0 |E_nu - P.P eps|=0
+(13,1) null momentum (3,4,0..,5): rank recorded = 1024

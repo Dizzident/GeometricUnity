@@ -1,0 +1,124 @@
+NOTES_verify689 - independent re-derivation of the x689 claims V1-V6 (2026-12-16).  Properties of OUR model only.
+Own derivation finished BEFORE the x689 directory was opened (expectations_before_computing.txt written first).
+Labels: [exact] integer arithmetic in Q(i, sqrt2) or Fractions; [float]; [hand]; [standard]; [inferred].
+
+SCRIPTS (python3, taskset -c 12-15, 4 threads; each prints its results)
+ core688.py      copy of chk/688/core.py (frame, Koszul connection); re-checked here, see v0
+ rs.py           frame loader (exact, cached), gammas, spin connection, the 1792 x 1792 operator on waves
+ v0_frame.py     Jacobi, torsion-free, metric-compatible [exact]; nabla gamma = 0, Ricci/Einstein from the spinor curvature [float 1e-16]
+ v12_pencil.py   -> v12_pencil.out   constraint structure, reduced generator, exponents, conserved form (V1, V2, V4, V5) [float], 1 min
+ v3_exact.py     -> v3_exact.out     W = C A'^-1 N exactly; threshold formula; commuting-symbol test; OPERATOR identity [exact], 1 min
+ v1_threshold.py -> v1_threshold.out Kronecker structure generic and at the thresholds; off-axis counts vs shape momentum [float], 1 min
+ v6a_series.py one|two -> v6a_one.out, v6a_two.out   other tempered series, explicit solutions [float], 15 min each
+ v7_speed.py     -> v7_speed.out     propagation speed along the shape legs at large shape momentum [float], 1 min
+
+CONVENTIONS
+ Frame of chk/688: Y = R^4 x| B, orthonormal left-invariant legs X_i (4 base), E_T (scale-time, eta = -1), V_r (3 diagonal shape),
+ N_ij (6 nilpotent shape); L = 1; H = 1/(4 sqrt(4 lam - 1)) (1/4 at lam = 1/2, 5/4 at lam = 0.26).
+ Clifford g_a g_b + g_b g_a = 2 eta_ab, eta = (+ x13, -).  Curvature sign: Dirac^2 = nabla^2 - R/4.  beta = g_T.
+ Mixed Einstein eigenvalues [exact in chk/688, float here]: G_h = 45/8 - 6 H^2 on (4 base + time), G_f = 35/8 - 10 H^2 on nine;
+ 21/4, 15/4 at lam = 1/2;  -15/4, -45/4 at lam = 0.26.  G_h < 0 iff lam < 4/15.  The two are never equal for lam > 1/4.
+ Operator: (O z)^j = gamma^{jab} [ (kappa_a + Sig_a + t_a gamma_a) z_b - Gamma^c_{ab} z_c ], gamma_a lower in the algebraic term.
+ Waves (minimal series, zero base momentum): kappa_V = i k - div/2, k real 3-vector, kappa_T = s, other kappa = 0.
+ Pencil: A s + B on C^1792.  A' = A on the 13 spatial legs, C = time row of B (128 x 1664), N = time column of B (1664 x 128).
+
+STRUCTURE (the whole result in four lines)
+ (1) A^{jb} = gamma^{jTb}: time row and time column of A vanish [exact]; the time component z_T never carries s (128 multipliers);
+     the time row is the primary constraint C z_sp = 0 (128), and z_T is absent from it (B_TT = 0 [exact zero in float]).
+     A' = -gamma^T (gamma^j gamma^b - delta^{jb}), inverse in closed form (gamma^b gamma^j - 12 delta) gamma^T / 12 [hand, used in v3].
+ (2) Secondary constraint C A'^-1 (B' z_sp + N z_T) = 0.  Coefficient of z_T:
+        W = C A'^-1 N = - w gamma^T,   w = G_T/2 - sum_{a != b, both spatial} t_a t_b                         [exact, v3]
+     for S = 0, uniform c (3 values), link shape (5 values), another class-wise t, at lam = 1/2 and 0.26.  W does not depend on the
+     shape momentum [exact].  Schur complement: deg det(A s + B) = 1664 - 128 = 1536 iff w != 0 [hand, confirmed float].
+ (3) beta B is anti-Hermitian for real t once kappa = i k - div/2 (formal self-adjointness, [float 1e-16]).  Hence C^dag = -beta N beta and
+        C Omega^-1 C^dag = w * 1_128,   Omega = beta A'  (Hermitian, signature (1536,128))                     [exact given (2)]
+     Inertia additivity: signature(Omega on ker C) = (1536,128) - signature(w 1_128).  So the conserved form on the constrained
+     space is (1536,0) iff w < 0 and (1408,128) iff w > 0.  This is an algebraic theorem for every shape momentum, not a sample.
+ (4) OPERATOR identity [exact]: with the thirteen spatial frame fields as non-commuting operators (tested in the faithful 5-dim
+     representation of the frame algebra, after checking that the symmetric second-order part vanishes) W is still the constant
+     matrix -w gamma^T.  It is not a property of characters only.
+
+RESULTS
+V1 CONFIRMED, with additions.  1536 = 12 x 128 finite exponents whenever w != 0: S = 0 (w = G_h/2 = 21/8), every uniform c with
+   c^2 != 7/416, every link tau with tau^2 != 7/7362 [exact criterion (2); float: rank C = 128, rank T^k = 1664, 1536, 1536, ...].
+   Blocks at infinity: 128 of size 2 (multiplier determined at the secondary stage): second-class in the usual sense, no invariance.
+   Exactly at w = 0 (float, c = sqrt(7/416) and tau = sqrt(7/7362)): rank T^k = 1664, 1536, 1408, 1408: 128 blocks of size 3, the
+   count DROPS to 1408 = 11 x 128, the multiplier is fixed one stage later, and the form on the 1408 is definite (1408,0).  The
+   pencil stays regular: no free function, because the nine-leg Einstein eigenvalue differs.  (My expectation of 1280 was wrong.)
+   128 exponents go to infinity like 1/|w| on both sides of w = 0 [float].  On an Einstein background at the invariant point the
+   pencil would be singular with 128 free functions and the same 1408 [standard; not computable here: no such lam > 1/4].
+V2 CONFIRMED and upgraded from sampled float to (3).  Reproduced [float]: (1536,0), no exponent off the axis Re s = -div_T/2, at
+   c = 0.3, tau = 0.033, 0.05, 0.3 (also c = -0.3, tau = -0.05, and |k| up to 300); (1408,128) at tau = 0, 0.02, 0.028, c = 0.12.
+   CORRECTION of detail: "256 exponents off the axis" holds at tau = 0.028 and c = 0.12 for all momenta tried, but at tau = 0 and
+   0.02 only near zero shape momentum (0 off-axis at k = (0.37,-0.52,0.81) and beyond).  An indefinite form does not force
+   off-axis exponents; the form signature is the invariant statement.
+V3 CONFIRMED [exact] for the time leg: threshold = zero of w.  Uniform: c*^2 = G_h/312 = 7/416.  Link: tau*^2 =
+   G_h/(24 (G_h^2 + 6 G_h G_f + 6 G_f^2)) = 7/7362.  Sign rule: definite iff sum t_a t_b > G_T/2.  "Five-class or time leg" is
+   decided: it is the TIME leg (G_T and the thirteen spatial t_a; t_T does not appear in the formula).
+   Limit: for fully leg-dependent t_a (not class-wise) W is NOT -w gamma^T; extra terms from the gradient of the diagonal tensor t
+   appear [exact].  The rule is a statement about class-wise (isotropy-compatible) t.
+V4 CONFIRMED [exact + float].  lam = 0.26: w(S=0) = G_h/2 = -15/8 < 0, form (1536,0), no off-axis exponent.  Holds on 1/4 < lam < 4/15.
+V5 CORRECTED.  With imaginary c or tau the beta-form is not conserved (residual O(1)), as claimed.  But a conserved form EXISTS:
+   the chirality-twisted conjugate beta*Gamma makes the operator formally self-adjoint (residual 1e-16) [hand, float].  It is
+   indefinite, (768,768) on the 1536, and all 1536 exponents are off the axis at the momentum tried.  So: "no definite conserved
+   form", not "no conserved form".  (x689 searched a 2-parameter family without the chirality element; within it the claim holds.)
+V6 (a) other tempered series: PARTLY CHECKED, no change of conclusion.  By (4) the sign statement is not tied to characters.
+       Explicit check [float]: constant-polarisation solutions of the chk/688 type (one SL(2) plane, ds = 1/4 ... 5/2, and two planes);
+       ansatz validated on the plain spinor (9/32 and 1/32 reproduced).  Solutions exist at ds = 1/4, 3/4, 5/4, 7/4; for w < 0
+       (tau = 0.05: 384 solutions, c = 0.3: 474) every exponent is on the axis and the form is positive on every solution.
+       For w > 0 the solutions found in this ansatz are also positive (the 128 negative directions are not in the lowest K-type).
+       Two planes (ds in {1/4,3/4,5/4,7/4}^2): 93 solutions at tau = 0.05, 21 at S = 0, all on the axis, form positive on all.
+       Not checked: higher K-types, completeness.
+   (b) base momentum: CHECKED AT IDENTITY LEVEL ONLY.  Frozen commuting symbols with base or nilpotent momenta give a W that is
+       linear in the momentum [exact] - an ordering artefact (the commutator term (1/2) c_ab^e kappa_e is missing in a frozen symbol);
+       the ordered identity (4) includes the base legs and has no such term.  So on any function on a constant-time slice,
+       C Omega^-1 C^* = w.  [hand] from this to "the form is non-negative on ker C in L2" needs the slice operator C restricted to
+       gamma-trace polarisations (a Dirac-type operator D with D D^* >= 12 |w|) to have no L2 kernel: not proved, not computed.
+       The wall problem was not solved numerically.
+   (c) conventions: with gamma' = i gamma (opposite Clifford sign) the same formula with real c' is our operator with c = i c'
+       [hand, two lines].  So "real coefficient above threshold" is bound to the convention gamma_a gamma_b + gamma_b gamma_a = +2 G_ab
+       with the time leg negative.  In the other convention the healthy branch is the imaginary one.  Invariant wording: the
+       commutator of the algebraic term must add to the spinor curvature with the sign of constant negative curvature.
+       Sign of beta / of the time leg in the conjugate: flips the overall sign of the form only.  With the operator +gamma^{jab} D_a
+       the 1536 carry the same sign as a plain spinor with +gamma^a D_a.
+   (d) CONFIRMED: both agents evaluate the form on the constrained solution space (x689 on the span of the finite-exponent
+       eigenvectors, here on ker C).  That is the pull-back of the kinetic form, i.e. the Dirac-bracket form.
+NEW, not in the claims (predicted by hand before running v7, then confirmed [float]):
+   PROPAGATION IS NOT INSIDE THE CONE OF G.  The secondary constraint is Theta^{bc} gamma_c zeta_b = 0 with Theta = diag(theta_a),
+   theta_j = G_j/2 - sum_{a != b, both != j} t_a t_b [hand].  The component it fixes moves on the cone of Theta: along the nine
+   fibre legs its speed is |theta_f/theta_h| in units of the speed of the cone of G.  Measured at |k| = 250, 300 on the minimal
+   series: exactly 128 of the 1536 exponents have |omega|/|k| -> 1.0658 (c = 0.3; predicted 1.0657), 1.8475 (c = 0.15; 1.8475),
+   1.2649 (tau = 0.05; 1.2648), 3.403 (tau = 0.033; 3.4029), 1.060 (tau = 0.3; 1.0591); the other 1408 have ratio 1.000.
+   Since G_h > G_f > 0 at lam = 1/2 one has |theta_f| > |theta_h| for EVERY coefficient above threshold: uniform c gives a speed
+   above 1 that tends to 1 only as c -> infinity; the link shape tends to 1295/1227 = 1.0554, not to 1.  The speed diverges at the
+   threshold.  Equivalent statement: some hypersurfaces that are space-like for G are characteristic.  Along base legs theta_X =
+   theta_T, so no excess there [hand, not testable on characters].
+
+ASSESSMENT
+ - Is the definiteness a known general fact?  YES [standard].  A massive-type vector-spinor has primary + secondary constraints; the
+   secondary one fixes the time component with coefficient (curvature term - algebraic term squared); the anticommutator of the
+   lowest component changes sign where that coefficient vanishes.  On a constant-curvature background that zero is the invariant
+   line; here c*^2 = G_T/(2 (D-1)(D-2)) = G_T/312 is that line evaluated with the Einstein eigenvalue of the time leg.  x689's
+   threshold is this standard bound on this background, and its "boundary of the healthy region" is the standard picture.
+ - The same standard analysis has a second half that x689 listed as not done: when the background is not Einstein the constraint
+   cone differs from the metric cone.  That half FAILS here (previous item) for all coefficients.
+ - Does it fix a number?  NO.  It is an inequality (sum t_a t_b > G_T/2; or a window 1/4 < lam < 4/15 with no term).  The threshold
+   values 7/416 and 7/7362 are the points where 128 components drop out (count 1408), not points selected by any rule of ours.
+   The speed ratio is a function of the free coefficient; its link-shape limit 1295/1227 is a number of the model but only as a
+   limit of a pathology.
+
+DISCREPANCIES WITH x689 (after comparing NOTES_x689.txt, s6, s7 logs)
+ none numerical: counts, signatures, off-axis counts at their momenta, G_h, G_f, thresholds all agree (they use rho = -div/2 and a
+ generalized eigen-solver; I use the Schur reduction).  Differences of statement:
+ 1. "256 off the axis below threshold" is momentum-dependent at tau = 0, 0.02 (their own table says so for S = 0; their tau = 0.02
+    log shows 0 at the third momentum).
+ 2. "imaginary: no conserved form" is true in their family only; the chirality-twisted form exists and is indefinite.
+ 3. Their open question "five-class or time leg" is settled (time leg), and the formula is proved for class-wise t, false for
+    general leg-dependent t.
+ 4. Their "not done: characteristic cones" turns out to be the weak point.
+ 5. Their count at the threshold was not stated; it is 1408 with a definite form.
+
+NOT CHECKED
+ higher K-types and completeness of the non-minimal series; the L2 step in V6(b); the wall problem with base momentum; lam other
+ than 1/2 and 0.26; (7,7); the nu-coupled recorded system; the chiral-half invariance and the Einstein point lam = 1/5 of x689
+ (their S3, sections 1-5: outside V1-V6); exactness of the self-adjointness residual (float 1e-16, gammas exact).
