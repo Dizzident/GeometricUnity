@@ -31065,3 +31065,11 @@ backgrounds studied, the draft as written does not determine a number that
 could be confronted with anything. That is not a statement that the
 programme is wrong, and it is not a statement about what a completed version
 would give. No promoted claim exists.
+
+### Dead end marked; our own line starts (2026-12-15)
+
+The user asked that the close-out be marked as the point where the draft as
+written was judged a dead end, and that the work restart as an attempt of
+our own. The marker and the rules of the new line are in
+`docs/OWN_COMPLETION_LINE.md`. From here on, results are ours and are
+labelled so; the honesty rules are unchanged.
