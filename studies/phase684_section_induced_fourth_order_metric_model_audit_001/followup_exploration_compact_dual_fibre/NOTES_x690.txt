@@ -1,0 +1,124 @@
+NOTES x690 -- compact-dual fibre route (OUR OWN construction, not the source model)
+Tags: [exact] exact rational/symbolic computation, [float] floating point, [hand] hand argument.
+Conventions: fibre point S = U U^T (symmetric unitary 4x4); tangent dS = i h S, h in Sym(4);
+metric L[tr h^2 - lam (tr h)^2]; x := lam/(1-4 lam); U(4) irreps lambda=(l1>=l2>=l3>=l4), charge = sum l_i;
+base flat, Y = X x F a metric product; scalar mode with -Laplace_F eigenvalue E has base shell p^2 = -m^2
+(base signature -+++), m^2 = E, i.e. the dimensionless number quoted is E*L = m^2 L.
+Assumptions A-690-1/2/3 as given by the lead; all were bought, none derived.
+
+Q1 GEOMETRY
+ - [exact] the form splits orthogonally: traceless part (9-dim) always +; trace direction h=1 has norm 4(1-4lam):
+   + for lam<1/4, null at lam=1/4 (degenerate metric), - for lam>1/4. Signature (10,0) / degenerate / (9,1).
+   At the adopted lam=1/2 the circle direction has the opposite sign (norm -4, same magnitude as at lam=0).
+ - [hand+exact] F = (U(1) x SU(4)/SO(4)) / Z_4, generator (z,S0) -> (z/i, i S0); free action (i*1 is a det-1 symmetric
+   unitary). SU(4)/SO(4) = {symmetric unitary, det 1} = SO(6)/(SO(3)xSO(3)), 9-dim, rank 3, simply connected.
+ - [exact] circle: central orbit {e^{i theta} 1} has length 4 pi sqrt(L |1-4lam|) (4 pi sqrt(L) at lam=0 and at 1/2,
+   2 sqrt(2) pi sqrt(L) at 1/8); the transverse period (S0 -> i S0 identification) is a quarter of that.
+ - [exact] SU(4)/SO(4) is Einstein, Ric = (1/L) g, scalar curvature 9/L (general n: constant n/(4L)).
+ - [exact] SU(4)/SO(4) is orientable and spin (isotropy rotation weights 2,1,1, even sum; SU(n)/SO(n) spin iff n even).
+   Spin module restricted to SO(4): (3/2,1/2)+(1/2,3/2) [exact], confirmed by explicit Clifford matrices [float].
+ - [exact] F = U(4)/O(4) is NOT orientable (the reflection diag(-1,1,1,1) acts with det -1 on Sym(4)); so F has no
+   spin structure. [hand] w2(TF) = w1(taut)^2 = 0 and w1(TF)^2 = 0, so pin structures of both kinds exist; no pin
+   operator was computed. (U(n)/O(n) orientable iff n odd.)
+
+Q2 SCALAR SPECTRUM
+ - [exact] spherical representations of (U(4),O(4)): lambda = 2 mu, all entries even, multiplicity one
+   (checked by character integration over both components of O(4) on 238 irreps, no mismatch).
+ - [exact] E L = C_U(lambda)/4 + (sum lambda)^2 x / 4, C_U = sum l_i (l_i + 5 - 2i); with lambda = 2 mu:
+       E L = sum mu_i^2 + (3 mu1 + mu2 - mu3 - 3 mu4)/2 + (sum mu_i)^2 * lam/(1-4lam).
+   Normalisation verified independently [exact, symbolic in lam]: explicit eigenfunctions (products of leading
+   principal minors of S) differentiated along geodesics at a generic exact unitary, 9 weights, all agree.
+   Example: S_11 = (U U^T)_11 (i.e. tr(U U^T A)): E L = 5/2 + lam/(1-4lam) = (5-18lam)/(2(1-4lam)).
+ - lam=0, lowest distinct E L (mult): 0(1), 5/2(20), 4(42), 9/2(20), 5(84), 13/2(252), 7(140), 8(105), 17/2(272),
+   9(168), 19/2(540), 11(2178), 23/2(708).  [exact]
+ - lam=1/8: 0(1), 11/4(20), 5(124), 27/4(272), 8(247), 39/4(540), 43/4(252), 11(720), 47/4(168), 12(1458),
+   51/4(1080), 13(168), 55/4(540).  [exact]
+ - lam=1/2 (adopted): there is NO lowest eigenvalue; see Q4.
+ - lam-independent part = zero-charge modes (sum mu = 0): E L (mult) = 5(84), 8(105), 11(720), 14(825), 17(2640),
+   18(330), 22(8190), 24(825), 27(11200), 30(15625), 31(3960), 34(9450), 37(51300).
+   Ratios to the first: 8/5, 11/5, 14/5, 17/5, 18/5, 22/5, 24/5, 27/5, 6, 31/5, 34/5, 37/5.  [exact]
+ - SU(4)/SO(4) alone (circle dropped, a different space with more modes): 9/4(20), 3(20), 5(84), 6(70), 25/4(252),
+   8(105), 37/4(540), 10(729), 11(720), ...; ratios 4/3, 20/9, 8/3, 25/9, 32/9, ... Only the modes with
+   sum(mu) = 0 mod 4 descend to zero-charge modes of F.  [exact]
+
+Q3 ONE-FORMS AND SPINOR
+ - Identity used [hand, standard]: on a locally symmetric G/K with metric from an Ad-invariant form on Lie(G), the
+   Hodge Laplacian on sections of G x_K Lambda^k(p*) is the Casimir of G for that form. Multiplicity of lambda in
+   one-forms = dim Hom_O(4)(V_lambda, Sym^2 C^4) = number of all-even nu = lambda + horizontal 2-strip (Pieri);
+   checked against the O(4) character integral on 238 irreps, no mismatch [exact].
+ - one-forms on F, zero charge (lam-independent): E L (mult) = 0(1), 2(15), 5(252), 6(175), 15/2(512), 8(210),
+   9(860), 11(2160). E=0 is the harmonic form d(theta) (b_1 = 1). E L = 2 is the SU(4) adjoint = Killing one-forms,
+   and 2 = 2 x Einstein constant, an independent consistency check of Q1.  [exact]
+   lam=0 full list starts 0(1), 2(15), 5/2(40), 4(210), 9/2(40), 5(432), 11/2(140), 6(333), 13/2(756), 7(630);
+   lam=1/8: 0(1), 2(15), 11/4(40), 17/4(128), 5(332), 23/4(140), 6(355), 27/4(796), 15/2(512), 31/4(600).
+ - spinor: F itself has no spin structure (non-orientable) -> stopped for F. On SU(4)/SO(4) (unique spin structure):
+   D^2 L = Casimir(lambda) + 9/8 (Parthasarathy; scal/8 = 9/8 [exact]; K-Casimir on spin module = 9/8 [float]).
+   D^2 L (mult): 57/16(80), 73/16(144), 89/16(240), 105/16(1120), 113/16(336), 129/16(1200), 137/16(480), ...
+   Lowest is on the 20-dim irreps (2,1,0,0),(2,2,1,0), each twice (also by hand: 4 x 6 - 4bar). No zero modes;
+   Friedrich bound 81/32 respected. Ratios 73/57, 89/57, 35/19, 113/57, 43/19.  [exact]
+
+Q4 HEALTH
+ - lam < 1/4, base (-+++): Y has signature (1,13); every scalar mode has m^2 L = E L >= 0 (zero only for the
+   constant), one common kinetic sign; one-forms likewise. Healthy at the free level. [hand + exact box check]
+ - lam = 1/4: degenerate fibre metric; charged modes go to +infinity as lam -> 1/4 from below.
+ - lam = 1/2 (adopted): the circle is a second time direction and it is closed (closed time-like curve of length
+   4 pi sqrt(L)). The fibre operator is ultrahyperbolic. [exact]
+     * m^2 L = sum mu_i^2 - (sum mu)^2/2 + (3mu1+mu2-mu3-3mu4)/2, unbounded below: det(S)^k has m^2 L = -4k^2;
+       shifting any mode by det(S)^k changes m^2 L by -4k^2 - 2k sum(mu).
+     * m^2 < 0 occurs exactly for some modes of |charge| >= 4 (none for |sum mu| <= 3): first ones
+       -4 (det S; and mu=(2,1,1,1), dim 10), -3 (mu=(2,2,2,0), dim 35), -6 (mu=(2,2,1,1), dim 20),
+       -10 (mu=(2,2,2,1)), -16 (det^2), plus conjugates. Count in box |mu_i|<=12: 3882 of 20475 irreps.
+     * infinitely many m^2 = 0 multiplets: mu=(k,k,1,0) for all k>=1 (hand-verified identity), and conjugates;
+       the first is mu=(1,1,1,0) (adjugate entries of S, dim 10).
+     * scalar kinetic signs stay common (the fibre measure is positive); the scalar pathology is wrong-sign m^2.
+       For one-forms the component along the circle has negative norm, i.e. a wrong-sign kinetic sector, and this
+       includes the zero-charge massless mode d(theta). [hand]
+     * SURPRISE (minor): the adjugate-type mode is massless exactly at lam = 3/(n+2), which equals the adopted 1/2
+       at n=4. I regard this as a coincidence of small numbers inside an already unhealthy sector; it is one of
+       infinitely many zero crossings.
+ - Truncation to zero charge: the centre U(1) acts by isometries, charge is additive, so the zero-charge sector is
+   closed under any U(1)-invariant interaction: consistent. It equals functions on F/U(1) = (SU(4)/SO(4))/Z_4,
+   9-dim, non-orientable, positive-definite, lam-independent. Given up: the 14th dimension (the direction dual to
+   the determinant/conformal factor of the fibre metric), every trace of lam, and spinors (the quotient is
+   non-orientable). For one-forms the zero-charge sector still contains d(theta)-components unless those are
+   dropped too. Dropping the circle outright (SU(4)/SO(4), Y 13-dim) keeps a spin structure and adds the
+   Z_4-charged modes (9/4, 3, ...).
+
+Q5 GENERICITY
+ - zero-charge E L for U(n)/O(n) [exact]:
+     n=2: 3, 10, 21, 36, ... = k(2k+1) (even-l modes of a round RP^2); ratios 10/3, 7, 12
+     n=3: 4, 9, 12, 19, 24, 30 ; ratios 9/4, 3, 19/4, 6
+     n=4: 5, 8, 11, 14, 17, 18 ; ratios 8/5, 11/5, 14/5, 17/5, 18/5
+     n=5: 6, 10, 13, 16, 20    ; ratios 5/3, 13/6, 8/3
+     n=6: 7, 12, 15, 18, 19    ; ratios 12/7, 15/7, 18/7
+   General: first = n+1, second (n>=4) = 2n, ratio 2n/(n+1); Einstein constant n/(4L); lowest charged scalar
+   (n+1)/2 + lam/(1-n lam). The n=4 numbers are simply the n=4 instance of the Casimir formula; nothing singles
+   them out. Small-n accidents only: Einstein constant exactly 1/L, SU(4)=Spin(6), the lam=3/(n+2) remark above.
+ - Inherited from the source model: only the symmetric pair (symmetric 4x4 matrices modulo orthogonal group) and
+   lam. NOT inherited: compactness (the dual is a different real form chosen by us); the product structure
+   (the source's fibre point measures base lengths -- that coupling is deleted by A-690-2); the Lorentzian
+   isotropy O(p,q) (the compact dual is tied to the O(4) form and forgets p,q); the field content; the rule
+   m^2 L = E; the scale L.
+
+Q6 VERDICT
+ - Does it yield an anchor-free dimensionless ratio from a healthy model? Only conditionally. For lam<1/4 the free
+   tower is healthy but all charged ratios depend on lam, and the adopted lam=1/2 is outside that range. At the
+   adopted lam=1/2 the full construction is unhealthy (closed second time direction, m^2 unbounded below, infinitely
+   many massless multiplets). Lam-independent ratios (8/5, 11/5, ...) exist only after truncating to zero charge,
+   which removes exactly the direction in which lam and the source's signature information live.
+ - Inputs bought: compact real form; metric product with flat base; three field types by fiat; identification of
+   fibre eigenvalue with base shell; zero-charge truncation; free-field level only (no stability, no dynamics for
+   L or for the circle size); no rule saying which of the multiplets (84, 105, 720, ... states each) is physical.
+ - What a sceptical reader would say: these are ratios of quadratic Casimirs of SU(4) on a space we chose; the same
+   recipe gives equally good-looking rationals for every n and every compact symmetric space; the numbers carry
+   no information from the source model beyond "4x4 symmetric matrices"; huge degenerate multiplets with no
+   selection rule do not resemble a small set of states; and the one parameter the source fixes (lam=1/2) makes the
+   untruncated model sick. Calling 8/5 a prediction of anything would be numerology. My verdict: NO-GO as a
+   prediction route; usable only as a clean worked example of why a compactified fibre gives generic
+   representation-theory ratios. No comparison with any measured value was made or is warranted.
+
+Expectations vs results: all expectations in expectations_before_computing.txt were met. Not anticipated: the
+infinite family of massless multiplets at lam=1/2, the wrong-sign one-form sector surviving zero-charge truncation,
+and that the first spinor level has Hom-multiplicity 2 per irrep (hand value agreed once counted correctly).
+Files: lib.py, q1_geometry.py/.log, q2_scalar.py/.log, q3_forms_spinor.py/.log, q4_health.py/.log,
+q5_genericity.py/.log, expectations_before_computing.txt, NOTES_x690.txt.

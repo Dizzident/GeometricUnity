@@ -1,0 +1,20 @@
+n=2: Einstein const of SU(n)/SO(n) = n/4 = 1/2 /L; zero-charge E L: ['0', '3', '10', '21', '36', '55', '78', '105', '136']
+      multiplicities: [1, 5, 9, 13, 17, 21, 25, 29, 33]
+      ratios to first nonzero: ['1', '10/3', '7', '12', '55/3', '26', '35', '136/3']
+n=3: Einstein const of SU(n)/SO(n) = n/4 = 3/4 /L; zero-charge E L: ['0', '4', '9', '12', '19', '24', '30', '33', '40']
+      multiplicities: [1, 27, 56, 125, 324, 343, 182, 880, 729]
+      ratios to first nonzero: ['1', '9/4', '3', '19/4', '6', '15/2', '33/4', '10']
+n=4: Einstein const of SU(n)/SO(n) = n/4 = 1 /L; zero-charge E L: ['0', '5', '8', '11', '14', '17', '18', '22', '24']
+      multiplicities: [1, 84, 105, 720, 825, 2640, 330, 8190, 825]
+      ratios to first nonzero: ['1', '8/5', '11/5', '14/5', '17/5', '18/5', '22/5', '24/5']
+n=5: Einstein const of SU(n)/SO(n) = n/4 = 5/4 /L; zero-charge E L: ['0', '6', '10', '13', '16', '20', '21', '25', '28']
+      multiplicities: [1, 200, 1176, 4500, 9975, 59049, 7700, 134904, 218625]
+      ratios to first nonzero: ['1', '5/3', '13/6', '8/3', '10/3', '7/2', '25/6', '14/3']
+n=6: Einstein const of SU(n)/SO(n) = n/4 = 3/2 /L; zero-charge E L: ['0', '7', '12', '15', '18', '19', '23', '24', '26']
+      multiplicities: [1, 405, 6720, 23366, 12740, 124740, 601965, 107800, 552825]
+      ratios to first nonzero: ['1', '12/7', '15/7', '18/7', '19/7', '23/7', '24/7', '26/7']
+
+general n [hand, checked above]: lowest zero-charge mode mu=(1,0..0,-1): E L = n+1 (dim of V_(2,0..0,-2));
+   next for n>=4: mu=(1,1,0..0,-1,-1): E L = 2n ; ratio 2n/(n+1): n=4 -> 8/5, n=5 -> 5/3, n=6 -> 12/7.
+   n=2: E L = k(2k+1) = l(l+1)/2 with l=2k: the even-l modes of a round 2-sphere of radius^2 2L, i.e. RP^2.
+   lowest charged scalar (function S_ij): E L = (n+1)/2 + lam/(1-n lam); pure circle det(S)^k: E L = n k^2/(1-n lam).

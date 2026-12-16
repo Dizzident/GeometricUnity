@@ -1,0 +1,18 @@
+[exact] norms of traceless basis: [2, 2, 2, 2, 2, 2, 2, 6, 12]
+[exact] norm of identity direction: -4*(4*lam - 1)
+[exact] cross terms identity/traceless: [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   lam= 0  identity norm= 4
+   lam= 1/8  identity norm= 2
+   lam= 1/4  identity norm= 0
+   lam= 1/2  identity norm= -4
+   lam= 1  identity norm= -12
+[exact] central orbit S=exp(i theta)1, theta in [0,2pi): length = 2 pi sqrt(L*|4(1-4lam)|) = 4 pi sqrt(L|1-4lam|)
+        transverse period (theta ~ theta+pi/2, since i*S0 is again det-1 symmetric unitary): pi sqrt(L|1-4lam|)
+[exact] det(i*1)= 1
+[exact] det of Ad(diag(-1,1,1,1)) on Sym(4): -1  -> F=U(4)/O(4) is non-orientable
+[exact] Ric == 1*g on SU(4)/SO(4): True ; scalar curvature = 9
+[exact] eigenvalues of ad(J12) on Sym0(4): {-2*I: 1, 2*I: 1, -I: 2, I: 2, 0: 3}
+   positive rotation weights: [1, 1, 2]  sum mod 2 = 0  -> isotropy lifts to Spin(9): M is spin
+   general n: weights 2,1^(n-2): sum = n mod 2 -> SU(n)/SO(n) spin iff n even [hand]
+[float] Casimir of so(4) on spin module (expect 9/8 * identity = scal/8): True [1.125 1.125]
+[float] torus weights (a,b) of spin module: [(np.float64(-2.0), np.float64(-1.0)), (np.float64(-2.0), np.float64(1.0)), (np.float64(-1.0), np.float64(-2.0)), (np.float64(-1.0), np.float64(-0.0)), (np.float64(-1.0), np.float64(0.0)), (np.float64(-1.0), np.float64(2.0)), (np.float64(-0.0), np.float64(-1.0)), (np.float64(0.0), np.float64(-1.0)), (np.float64(0.0), np.float64(1.0)), (np.float64(-0.0), np.float64(1.0)), (np.float64(1.0), np.float64(-2.0)), (np.float64(1.0), np.float64(-0.0)), (np.float64(1.0), np.float64(0.0)), (np.float64(1.0), np.float64(2.0)), (np.float64(2.0), np.float64(-1.0)), (np.float64(2.0), np.float64(1.0))]

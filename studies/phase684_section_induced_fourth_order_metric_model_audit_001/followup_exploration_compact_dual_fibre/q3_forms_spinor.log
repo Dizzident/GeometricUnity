@@ -1,0 +1,56 @@
+sanity [exact]: Hom_O4(Sym2,Sym2)= 2  (=2: trivial + traceless);  Hom_O4(triv,Sym2)= 1
+one-form multiplicity: character integral over both components of O(4) vs Pieri rule: 238 irreps compared, mismatches=0 [exact]
+Cartan-Helgason check (O(4)-invariants exist iff all entries even, multiplicity one): mismatches= 0  [exact]
+
+Identity used: on a locally symmetric space G/K with metric from an Ad-invariant form on Lie(G), the Hodge Laplacian on
+  sections of G x_K Lambda^k p* equals the Casimir of G for that form; so on the V_lambda-isotypic part it is E(lambda). [hand]
+
+one-forms on F, lam=0: E L, total mult, (lambda, mult of one-forms, of which exact-type i.e. also a scalar mode) [exact]
+   E L= 0  mult= 1  : [((0, 0, 0, 0), 1, 1)]
+   E L= 2  mult= 15  : [((1, 0, 0, -1), 1, 0)]
+   E L= 5/2  mult= 40  : [((2, 0, 0, 0), 2, 1), ((0, 0, 0, -2), 2, 1)]
+   E L= 4  mult= 210  : [((2, 2, 2, 2), 1, 1), ((2, 2, 0, 0), 2, 1), ((2, 1, 0, -1), 1, 0), ((1, 0, -1, -2), 1, 0), ((0, 0, -2, -2), 2, 1), ((-2, -2, -2, -2), 1, 1)]
+   E L= 9/2  mult= 40  : [((2, 2, 2, 0), 2, 1), ((0, -2, -2, -2), 2, 1)]
+   E L= 5  mult= 432  : [((3, 1, 0, 0), 1, 0), ((2, 2, 1, -1), 1, 0), ((2, 0, 0, -2), 3, 1), ((1, -1, -2, -2), 1, 0), ((0, 0, -1, -3), 1, 0)]
+   E L= 11/2  mult= 140  : [((3, 0, 0, -1), 1, 0), ((1, 0, 0, -3), 1, 0)]
+   E L= 6  mult= 333  : [((3, 2, 2, 1), 1, 0), ((3, 2, 1, 0), 1, 0), ((2, 1, -1, -2), 1, 0), ((0, -1, -2, -3), 1, 0), ((-1, -2, -2, -3), 1, 0)]
+   E L= 13/2  mult= 756  : [((2, 2, 0, -2), 3, 1), ((2, 0, -2, -2), 3, 1)]
+   E L= 7  mult= 630  : [((4, 0, 0, 0), 2, 1), ((3, 2, 0, -1), 1, 0), ((2, 2, 2, -2), 2, 1), ((2, -2, -2, -2), 2, 1), ((1, 0, -2, -3), 1, 0), ((0, 0, 0, -4), 2, 1)]
+
+one-forms on F, lam=1/8: E L, total mult, (lambda, mult of one-forms, of which exact-type i.e. also a scalar mode) [exact]
+   E L= 0  mult= 1  : [((0, 0, 0, 0), 1, 1)]
+   E L= 2  mult= 15  : [((1, 0, 0, -1), 1, 0)]
+   E L= 11/4  mult= 40  : [((2, 0, 0, 0), 2, 1), ((0, 0, 0, -2), 2, 1)]
+   E L= 17/4  mult= 128  : [((2, 1, 0, -1), 1, 0), ((1, 0, -1, -2), 1, 0)]
+   E L= 5  mult= 332  : [((2, 2, 0, 0), 2, 1), ((2, 0, 0, -2), 3, 1), ((0, 0, -2, -2), 2, 1)]
+   E L= 23/4  mult= 140  : [((3, 0, 0, -1), 1, 0), ((1, 0, 0, -3), 1, 0)]
+   E L= 6  mult= 355  : [((3, 1, 0, 0), 1, 0), ((2, 2, 1, -1), 1, 0), ((2, 1, -1, -2), 1, 0), ((1, -1, -2, -2), 1, 0), ((0, 0, -1, -3), 1, 0)]
+   E L= 27/4  mult= 796  : [((2, 2, 2, 0), 2, 1), ((2, 2, 0, -2), 3, 1), ((2, 0, -2, -2), 3, 1), ((0, -2, -2, -2), 2, 1)]
+   E L= 15/2  mult= 512  : [((3, 0, -1, -2), 1, 0), ((2, 1, 0, -3), 1, 0)]
+   E L= 31/4  mult= 600  : [((3, 1, 0, -2), 1, 0), ((2, 0, -1, -3), 1, 0)]
+
+one-forms on F, zero charge (lam-independent) [exact]
+   E L= 0  mult= 1  : [((0, 0, 0, 0), 1, 1)]
+   E L= 2  mult= 15  : [((1, 0, 0, -1), 1, 0)]
+   E L= 5  mult= 252  : [((2, 0, 0, -2), 3, 1)]
+   E L= 6  mult= 175  : [((2, 1, -1, -2), 1, 0)]
+   E L= 15/2  mult= 512  : [((3, 0, -1, -2), 1, 0), ((2, 1, 0, -3), 1, 0)]
+   E L= 8  mult= 210  : [((2, 2, -2, -2), 2, 1)]
+   E L= 9  mult= 860  : [((3, 1, -2, -2), 1, 0), ((3, 0, 0, -3), 1, 0), ((2, 2, -1, -3), 1, 0)]
+   E L= 11  mult= 2160  : [((4, 0, -2, -2), 3, 1), ((2, 2, 0, -4), 3, 1)]
+  -> E=0 is the harmonic one-form d(theta) (b_1=1); E L=2 is the adjoint of SU(4): Killing one-forms, 2 = 2 x Einstein constant.
+
+spin module character == (3/2,1/2)+(1/2,3/2): True  dim 16  [exact]; matches the explicit Clifford weights in q1 log [float]
+spinor spectrum on M=SU(4)/SO(4): D^2 L = Casimir(lambda) + 9/8  (Parthasarathy; scal/8 = 9/8, K-Casimir on spin module = 9/8 checked in q1)
+   D^2 L= 57/16  total mult= 80  : [((2, 2, 1, 0), 2), ((2, 1, 0, 0), 2)]
+   D^2 L= 73/16  total mult= 144  : [((3, 2, 2, 0), 2), ((3, 1, 1, 0), 2)]
+   D^2 L= 89/16  total mult= 240  : [((3, 3, 1, 0), 2), ((3, 2, 0, 0), 2)]
+   D^2 L= 105/16  total mult= 1120  : [((4, 3, 2, 0), 4), ((4, 2, 1, 0), 4)]
+   D^2 L= 113/16  total mult= 336  : [((4, 4, 3, 0), 2), ((4, 1, 0, 0), 2)]
+   D^2 L= 129/16  total mult= 1200  : [((5, 3, 3, 0), 2), ((5, 2, 2, 0), 2), ((4, 4, 1, 0), 2), ((4, 3, 0, 0), 2)]
+   D^2 L= 137/16  total mult= 480  : [((5, 4, 4, 0), 2), ((5, 1, 1, 0), 2)]
+   D^2 L= 145/16  total mult= 2880  : [((5, 4, 2, 0), 4), ((5, 3, 1, 0), 4)]
+   D^2 L= 153/16  total mult= 896  : [((5, 5, 3, 0), 2), ((5, 2, 0, 0), 2)]
+   D^2 L= 169/16  total mult= 4320  : [((6, 4, 3, 0), 4), ((6, 3, 2, 0), 4)]
+  Friedrich bound 9*scal/32 = 81/32 ;  lowest found: 57/16
+  ratios of D^2 to the lowest: [Fraction(1, 1), Fraction(73, 57), Fraction(89, 57), Fraction(35, 19), Fraction(113, 57), Fraction(43, 19)]

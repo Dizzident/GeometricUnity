@@ -173,6 +173,40 @@ Reading: a sector with a definite conserved form exists in a model of ours
 with two added assumptions; it is not causal with respect to the total
 metric and it selects no coefficient and no ratio. NO-GO.
 
+## Follow-up exploration: the compact dual of the fibre (explored once, not re-derived)
+
+Assumptions of ours, written before use. A-690-1: the fibre is replaced by
+its compact dual U(4)/O(4) with the same quadratic form on symmetric
+matrices. A-690-2: the total space is a metric product with a fixed flat
+base, so the fibre point no longer measures base lengths. A-690-3: a real
+scalar, one-forms and (where a spin structure exists) a spinor, with the
+fibre eigenvalue read as the base shell.
+
+- The 9 traceless directions are positive for every fibre parameter; the
+  trace direction has norm 4(1 - 4 lam). Below 1/4 the fibre is
+  positive-definite; at the adopted 1/2 the circle is a closed direction of
+  the opposite sign [exact].
+- Scalar spectrum [exact, normalisation cross-checked on explicit
+  eigenfunctions]: E L = sum mu_i^2 + (3 mu_1 + mu_2 - mu_3 - 3 mu_4)/2
+  + (sum mu_i)^2 lam/(1 - 4 lam). Modes of zero circle charge do not depend
+  on lam: 5, 8, 11, 14, 17, 18, ... (ratios 8/5, 11/5, ...).
+- At the adopted 1/2 the squares are unbounded below (the k-th power of the
+  determinant has -4 k^2) and there are infinitely many zero multiplets;
+  the circle component of one-forms has the opposite kinetic sign.
+- The compact dual is not orientable, so it carries no spin structure. With
+  the circle dropped, SU(4)/SO(4) is spin and Einstein (constant 1/L), and
+  the squared spinor operator starts at 57/16.
+- Genericity: for U(n)/O(n) the first zero-charge values are n+1 and 2n;
+  the n = 4 numbers are the n = 4 instance of a Casimir formula and nothing
+  singles them out. Only the symmetric pair and lam are inherited; the
+  compact real form, the product structure, the field content and the shell
+  rule are ours.
+
+Reading: a healthy free tower exists only below fibre parameter 1/4 or
+after truncating away the direction that carries the fibre parameter; what
+remains is ratios of quadratic Casimirs with large degenerate multiplets and
+no selection rule. NO-GO.
+
 ## Not done
 
 Vector and remaining scalar sectors of the second variation; the next order
